@@ -16,6 +16,7 @@
 // range to reach it, and mostly stops within two tiles of the water), and a fire curio keeps
 // away from it (never closer than two tiles, and it drifts to the driest spots).
 import Phaser from 'phaser';
+import { setTextureFilter } from './textureFilter';
 import { CURIO_MAX_WIDTH_PX, CURIO_SIZE_HEIGHT_PX, FLOAT_BOB_PX, FLOAT_LIFT_PX, type CurioSize } from '@/lib/curioBody';
 
 export interface IslandCurio {
@@ -217,7 +218,7 @@ export default class IslandCurios {
         ctx.drawImage(src, box.x, box.y, box.w, box.h, 0, 0, tex.width, tex.height);
         tex.refresh();
         // Painted art: smooth, not the map's hard pixels.
-        tex.setFilter(Phaser.Textures.FilterMode.LINEAR);
+        setTextureFilter(tex, Phaser.Textures.FilterMode.LINEAR);
       }
       const t = this.scene.textures.get(small).getSourceImage() as HTMLCanvasElement;
       w.aspect = t.width / t.height;
@@ -243,7 +244,7 @@ export default class IslandCurios {
       }
     };
     this.loadTexture('bond-heart', '/craft/heart_full.png', () => {
-      this.scene.textures.get('bond-heart').setFilter(Phaser.Textures.FilterMode.NEAREST);
+      setTextureFilter(this.scene.textures.get('bond-heart'), Phaser.Textures.FilterMode.NEAREST);
       make();
     });
   }

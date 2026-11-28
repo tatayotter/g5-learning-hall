@@ -500,6 +500,8 @@ export default function MapCanvas({
     let raf: number;
     const tick = () => {
       raf = requestAnimationFrame(tick);
+      // A page covers the map (its game loop sleeps too): nothing here can be seen.
+      if (pausedRef.current) return;
       const { x, y } = movement.getFloatPos();
       const isMoving = movement.isMoving();
       const facingRight = movement.isFacingRight();

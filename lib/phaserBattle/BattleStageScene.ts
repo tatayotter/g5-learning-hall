@@ -16,6 +16,8 @@
 // padding its source file happens to have. All curio art faces RIGHT (see
 // docs/STYLE_GUIDE.md), so only the right-side curio is mirrored.
 import Phaser from 'phaser';
+// Phaser re-uploads every texture to change its filter; this makes that a settings change only.
+import '@/lib/phaserMap/textureFilter';
 import {
   CURIO_SIZE_HEIGHT_PX, CURIO_MAX_WIDTH_PX, CURIO_SIZE_WEIGHT, FLOAT_LIFT_PX, FLOAT_BOB_PX,
   type CurioSize,
