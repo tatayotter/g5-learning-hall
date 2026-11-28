@@ -9,6 +9,7 @@
 // A squad (TownNpc.patrol) marches its route instead: the leader in front, the rest two abreast
 // behind, all in step; at each stop they all stand to attention (front pose), then march on.
 import Phaser from 'phaser';
+import { setTextureFilter } from './textureFilter';
 import { NPC_WALK_FRAMES, PATROL_ROUTES, type PatrolRoute, type TownNpc } from '@/lib/townNpcs';
 import type { Transform } from './ambience';
 import { OUTLINE_COLOR, outlineAlpha } from './outline';
@@ -150,7 +151,7 @@ export default class GuildNpcLayer {
       layer.npcs.push(npc);
       load(key, def.sheet, def.frameW, def.frameH, () => {
         if (!image.active) return;
-        scene.textures.get(key).setFilter(Phaser.Textures.FilterMode.LINEAR);
+        setTextureFilter(scene.textures.get(key), Phaser.Textures.FilterMode.LINEAR);
         const anim = `${key}:walk`;
         if (!scene.anims.exists(anim)) {
           scene.anims.create({ key: anim, frames: scene.anims.generateFrameNumbers(key, { start: 0, end: npc.idle - 1 }), frameRate: FPS, repeat: -1 });

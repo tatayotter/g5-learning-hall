@@ -381,6 +381,9 @@ export default function MapCanvas({
       // zooms by the same amount: everything still thinks in 896 x 504, it's just sharper.
       const cssW = containerRef.current.getBoundingClientRect().width || CANVAS_WIDTH;
       let sharp = Math.round(Math.min(2, Math.max(1, (cssW * (window.devicePixelRatio || 1)) / CANVAS_WIDTH)) * 4) / 4;
+      // Phones and tablets start on the plain picture: every one in the speed reports (perf_sample)
+      // was too slow for the sharp one and dropped back after a rough few seconds anyway.
+      if (window.matchMedia?.('(pointer: coarse)').matches) sharp = 1;
       // A device that struggles can be set back to the plain picture (localStorage g5_map_sharp = 1).
       let forced = false;
       try { const set = Number(localStorage.getItem('g5_map_sharp')); if (set >= 1 && set <= 2) { sharp = set; forced = true; } } catch { /* private mode */ }
@@ -415,7 +418,7 @@ export default function MapCanvas({
           console.info(`map: ${Math.round(game.loop.actualFps)} fps, back to the plain picture`);
           game.scale.resize(CANVAS_WIDTH, CANVAS_HEIGHT);
           game.scale.setZoom(1);
-          scene.cameras.main.setZoom(1);
+          scene.setCanvasScale(1);
         };
         sharpTimer = setTimeout(check, 4000);
       }
@@ -500,6 +503,8 @@ export default function MapCanvas({
     let raf: number;
     const tick = () => {
       raf = requestAnimationFrame(tick);
+      // A page covers the map (its game loop sleeps too): nothing here can be seen.
+      if (pausedRef.current) return;
       const { x, y } = movement.getFloatPos();
       const isMoving = movement.isMoving();
       const facingRight = movement.isFacingRight();

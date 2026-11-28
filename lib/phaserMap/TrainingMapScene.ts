@@ -65,6 +65,8 @@
 // since MapCanvas.tsx's DOM overlay needs the exact same numbers to
 // interpolate name tags/badges/bubbles in lockstep with the sprite.
 import Phaser from 'phaser';
+import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
+import { setTextureFilter } from './textureFilter';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -355,6 +357,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   // Everything that pans/zooms with the map: the tilemap layers plus the
   // swaying-grass container (see swayingGrass.ts), which sits between them.
   private tilemapLayers: (Phaser.Tilemaps.TilemapLayer | Phaser.GameObjects.Container)[] = [];
+  private viewCuller = new ViewCuller(this);
   private grass: SwayingGrass | null = null;
   // Bushes on Objects Base that bend in the wind (only maps whose bush is listed in swayingGrass's CLUMPS).
   private bushes: SwayingGrass | null = null;
@@ -488,6 +491,8 @@ export default class TrainingMapScene extends Phaser.Scene {
         this.groundFx.update(this.lastTransform, time, walkers, this.ambience?.nightLevel ?? 0, this.ambience?.rainNow ?? false);
       }
     }
+    // Last, once everything has moved: skip drawing what the camera can't see.
+    this.viewCuller.run();
   }
 
   // A soft warm round light (the kid's light at night, and the lamps').
@@ -804,12 +809,15 @@ export default class TrainingMapScene extends Phaser.Scene {
     const players: TrackedSprite[] = [...(this.self ? [this.self] : []), ...this.others.values(), ...(this.npcLayer?.npcs ?? [])];
     const live = new Set<Phaser.GameObjects.Sprite>();
     let any = false;
+    // Someone off screen needs no silhouette (each one shown costs a whole-view mask pass).
+    const v = viewRect(this.cameras.main);
     for (const p of players) {
       const img = p.image;
       if (!img.active) continue;
-      const cover = img.visible ? this.roofCover(p) : { side: null };
+      const seen = img.x > v.x - 64 && img.x < v.right + 64 && img.y > v.y - 64 && img.y < v.bottom + 96;
+      const cover = img.visible && seen ? this.roofCover(p) : { side: null };
       const behindRoof = cover.side === 'behind';
-      const covered = img.visible && (behindRoof || (this.ghostMasked
+      const covered = img.visible && seen && (behindRoof || (this.ghostMasked
         ? !!this.wildTrees?.near(p.x, p.y)
         : !!this.wildTrees?.covers(Math.round(p.x), Math.round(p.y)) || !!this.topLayer?.hasTileAt(Math.round(p.x), Math.round(p.y))));
       let ghost = this.ghosts.get(img);
@@ -836,12 +844,34 @@ export default class TrainingMapScene extends Phaser.Scene {
     for (const c of this.roofGhostLayers.values()) c.setVisible(c.list.some(g => (g as Phaser.GameObjects.Sprite).visible));
   }
 
+  /** The canvas is `sharp` times 896 x 504 (MapCanvas.tsx): the camera zooms from the top-left
+   *  corner by that much, so the scene keeps drawing in 896 x 504. Also called when MapCanvas
+   *  drops a slow phone back to the plain picture. */
+  setCanvasScale(sharp: number) {
+    this.cameras.main.setOrigin(0, 0).setZoom(sharp);
+    this.fitCameraToStrip();
+  }
+
+  // On a tall phone screen the page shows only a middle strip of the canvas (CSS crops the
+  // sides; often a quarter of its width). The camera draws just that strip: its viewport is the
+  // strip and it scrolls by the strip's left edge, so everything lands on the same pixels as
+  // before, but the phone's graphics chip doesn't paint the hidden three quarters.
+  private fitCameraToStrip() {
+    const cam = this.cameras.main;
+    const z = cam.zoom;
+    // A couple of spare pixels each side, so nothing at the strip's edge is ever cut short.
+    const side = Math.max(0, Math.floor((CANVAS_WIDTH - this.visibleCanvasW) / 2) - 2);
+    cam.setViewport(side * z, 0, (CANVAS_WIDTH - 2 * side) * z, CANVAS_HEIGHT * z);
+    cam.setScroll(side, 0);
+    setVisibleStrip(cam, side, CANVAS_WIDTH - side);
+  }
+
   create() {
     this.ready = true;
     // A canvas bigger than 896 x 504 (sharper on a phone, MapCanvas.tsx): the camera zooms from
     // the top-left corner so the scene keeps drawing in 896 x 504.
     const sharp = this.scale.width / CANVAS_WIDTH;
-    if (sharp !== 1) this.cameras.main.setOrigin(0, 0).setZoom(sharp);
+    this.setCanvasScale(sharp);
     const tap = (gx: number, gy: number) => {
       const t = this.lastTransform;
       this.onMapTap?.(Math.floor((gx - t.offsetX) / t.tileW), Math.floor((gy - t.offsetY) / t.tileH));
@@ -1023,7 +1053,7 @@ export default class TrainingMapScene extends Phaser.Scene {
     if (!this.scrollGlow) {
       // Pixel art (48 px wide): drawn with hard pixels, one art pixel per screen pixel at the usual zoom.
       this.scrollGlow = new ScrollGlow(this, onReady => this.ensureTexture('scroll:art', '/sprite/question-scroll.png', () => {
-        this.textures.get('scroll:art').setFilter(Phaser.Textures.FilterMode.NEAREST);
+        setTextureFilter(this.textures.get('scroll:art'), Phaser.Textures.FilterMode.NEAREST);
         onReady('scroll:art');
       }));
     }
@@ -1091,7 +1121,10 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.lastMapWidth = state.mapWidth;
     this.lastMapHeight = state.mapHeight;
     this.lastBackground = state.background;
-    if (state.visibleCanvasW !== undefined) this.visibleCanvasW = state.visibleCanvasW;
+    if (state.visibleCanvasW !== undefined) {
+      this.visibleCanvasW = state.visibleCanvasW;
+      if (this.ready) this.fitCameraToStrip();
+    }
     if (state.visibleCanvasTop !== undefined) this.visibleCanvasTop = state.visibleCanvasTop;
     if (state.visibleCanvasBottom !== undefined) this.visibleCanvasBottom = state.visibleCanvasBottom;
     const prevTransform = this.lastTransform;
@@ -1355,10 +1388,10 @@ export default class TrainingMapScene extends Phaser.Scene {
         // draws a single pixel despite otherwise reporting fully built.
         layer.setAlpha(bg.layerOpacity?.[layerName] ?? 1);
         layer.setScale(scale);
-        // A zoomed camera (the sharper canvas, MapCanvas.tsx) trips this Phaser line's tile
-        // culling (see "Camera" above): it drops the tiles left of and above the view's middle.
-        // Draw every tile instead; the maps are small enough.
-        if (this.cameras.main.zoom !== 1 && 'setSkipCull' in layer) layer.setSkipCull(true);
+        // This Phaser line's own tile culling drops tiles on a zoomed camera (the sharper canvas,
+        // MapCanvas.tsx; see "Camera" above), and drawing every tile instead made phones crawl
+        // (a town is ~6,000 tiles a frame). Our own culling keeps just the tiles in view.
+        cullToView(layer as Phaser.Tilemaps.TilemapLayer);
         const isAbove = bg.abovePlayerLayers.includes(layerName);
         layer.setDepth(isAbove ? 11 + depth : 1 + (depth - 1) * belowStep);
         depth++;
@@ -1632,7 +1665,8 @@ export default class TrainingMapScene extends Phaser.Scene {
         }
       });
     }
-    if (state.stepping && !this.lastStepping && this.self) {
+    // `stepping` flips once per tile stepped onto (one re-render per step, not two).
+    if (state.stepping !== this.lastStepping && this.self) {
       const img = this.self.image;
       // Animated avatars (the ssb3 walk cycle) already convey movement via
       // their own frames — layering this squash/stretch on top of that,
@@ -1944,7 +1978,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   /** Real bilinear filtering (FilterMode.LINEAR), for painted art that's drawn smaller or bigger
    *  than its pixels: the player avatars. */
   private setSmoothFilter(key: string) {
-    try { this.textures.get(key).setFilter(Phaser.Textures.FilterMode.LINEAR); } catch { /* older Phaser */ }
+    try { setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.LINEAR); } catch { /* older Phaser */ }
   }
 
   private setLinearFilter(key: string) {
@@ -1953,7 +1987,7 @@ export default class TrainingMapScene extends Phaser.Scene {
       // applied NEAREST (the raw `1` it used to pass) despite the name. Kept
       // that way so the map's current look doesn't change; use
       // FilterMode.LINEAR here to get the bilinear filtering described above.
-      this.textures.get(key).setFilter(Phaser.Textures.FilterMode.NEAREST);
+      setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
     } catch {
       // Silently ignore if the API differs in this Phaser build.
     }

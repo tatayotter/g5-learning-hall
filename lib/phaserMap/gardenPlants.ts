@@ -6,7 +6,7 @@
 // Only ripe plants sway (finds like shells lie still), so a kid can spot what's ready from far off. Like the grass
 // (swayingGrass.ts), the sway bends rather than rotates: the bottom 30% (soil and stem base)
 // stays put and every art-pixel row above slides sideways in proportion to its height, a
-// skew. Each plant gets its own speed, strength and start from its spot id, plus a smaller
+// skew (in 8 bands of rows). Each plant gets its own speed, strength and start from its spot id, plus a smaller
 // second wobble at another speed, so a row of plants never moves in lockstep. Short plants
 // lean 2 to 3.5 degrees, tall ones 5 to 7.
 //
@@ -29,6 +29,7 @@ const FRAME_W = 32;
 const ANCHOR = 0.3;
 const FRAME_OF = { ripe: 0, picked: 1, growing: 2 } as const;
 const RUSTLE_MS = 500;
+const BANDS = 8; // most slices a swaying plant is cut into
 
 interface Drawn {
   key: string;            // veggie + stage: redraw when it changes
@@ -144,10 +145,14 @@ export default class GardenPlants {
       add('ripe:base', seam, h - seam);
       const degrees = p.tall ? 5 + rand() * 2 : 2 + rand() * 1.5;
       const slope = Math.tan((degrees * Math.PI) / 180);
-      for (let r = 0; r < seam; r++) {
-        // Rows with nothing drawn in them still get an image; it's cheaper than reading pixels.
-        const image = add(`ripe:row:${r}`, r, 1);
-        rows.push({ image, x: left, reach: slope * (seam - r - 0.5) });
+      // Bands of a few art-pixel rows rather than one image per row: the lean is only 1 to 5 art
+      // pixels at the very top, so 8 steps look the same, and a town full of plants stays a few
+      // hundred images instead of 1,500 (each one costs a phone time every frame).
+      const band = Math.max(1, Math.ceil(seam / BANDS));
+      for (let r = 0; r < seam; r += band) {
+        const n = Math.min(band, seam - r);
+        const image = add(`ripe:band:${r}:${n}`, r, n);
+        rows.push({ image, x: left, reach: slope * (seam - r - n / 2) });
       }
     }
     this.drawn.set(p.id, {
