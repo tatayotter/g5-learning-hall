@@ -844,12 +844,34 @@ export default class TrainingMapScene extends Phaser.Scene {
     for (const c of this.roofGhostLayers.values()) c.setVisible(c.list.some(g => (g as Phaser.GameObjects.Sprite).visible));
   }
 
+  /** The canvas is `sharp` times 896 x 504 (MapCanvas.tsx): the camera zooms from the top-left
+   *  corner by that much, so the scene keeps drawing in 896 x 504. Also called when MapCanvas
+   *  drops a slow phone back to the plain picture. */
+  setCanvasScale(sharp: number) {
+    this.cameras.main.setOrigin(0, 0).setZoom(sharp);
+    this.fitCameraToStrip();
+  }
+
+  // On a tall phone screen the page shows only a middle strip of the canvas (CSS crops the
+  // sides; often a quarter of its width). The camera draws just that strip: its viewport is the
+  // strip and it scrolls by the strip's left edge, so everything lands on the same pixels as
+  // before, but the phone's graphics chip doesn't paint the hidden three quarters.
+  private fitCameraToStrip() {
+    const cam = this.cameras.main;
+    const z = cam.zoom;
+    // A couple of spare pixels each side, so nothing at the strip's edge is ever cut short.
+    const side = Math.max(0, Math.floor((CANVAS_WIDTH - this.visibleCanvasW) / 2) - 2);
+    cam.setViewport(side * z, 0, (CANVAS_WIDTH - 2 * side) * z, CANVAS_HEIGHT * z);
+    cam.setScroll(side, 0);
+    setVisibleStrip(cam, side, CANVAS_WIDTH - side);
+  }
+
   create() {
     this.ready = true;
     // A canvas bigger than 896 x 504 (sharper on a phone, MapCanvas.tsx): the camera zooms from
     // the top-left corner so the scene keeps drawing in 896 x 504.
     const sharp = this.scale.width / CANVAS_WIDTH;
-    if (sharp !== 1) this.cameras.main.setOrigin(0, 0).setZoom(sharp);
+    this.setCanvasScale(sharp);
     const tap = (gx: number, gy: number) => {
       const t = this.lastTransform;
       this.onMapTap?.(Math.floor((gx - t.offsetX) / t.tileW), Math.floor((gy - t.offsetY) / t.tileH));
@@ -1101,9 +1123,7 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.lastBackground = state.background;
     if (state.visibleCanvasW !== undefined) {
       this.visibleCanvasW = state.visibleCanvasW;
-      // The page crops the canvas to this middle strip: nothing beside it needs drawing.
-      const side = Math.max(0, (CANVAS_WIDTH - this.visibleCanvasW) / 2);
-      setVisibleStrip(this.cameras.main, side, CANVAS_WIDTH - side);
+      if (this.ready) this.fitCameraToStrip();
     }
     if (state.visibleCanvasTop !== undefined) this.visibleCanvasTop = state.visibleCanvasTop;
     if (state.visibleCanvasBottom !== undefined) this.visibleCanvasBottom = state.visibleCanvasBottom;
@@ -1645,7 +1665,8 @@ export default class TrainingMapScene extends Phaser.Scene {
         }
       });
     }
-    if (state.stepping && !this.lastStepping && this.self) {
+    // `stepping` flips once per tile stepped onto (one re-render per step, not two).
+    if (state.stepping !== this.lastStepping && this.self) {
       const img = this.self.image;
       // Animated avatars (the ssb3 walk cycle) already convey movement via
       // their own frames — layering this squash/stretch on top of that,
