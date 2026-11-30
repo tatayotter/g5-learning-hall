@@ -1695,7 +1695,10 @@ export default function Dashboard() {
             gauntletDayPools={gauntletDayPools}
             gauntletDaysDone={gauntletDaysDone}
             onEnterGauntletDay={(day) => setActiveGauntletDay(day)}
-            openTutorialDayName={openTutorialDayName}
+            // Only while the board tutorial can actually run: openTutorialDayName is set on almost
+            // every day (any unfinished quest), and the board keeps its classic look for it, which
+            // hid the Term exam Trial board from everyone.
+            openTutorialDayName={TUTORIALS_ON && showOnboarding ? openTutorialDayName : null}
             onEnterQuest={(questKey) => {
               setActiveQuest(questKey);
               // Land on the notes screen first, not the "ready" confirm
