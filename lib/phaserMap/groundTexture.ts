@@ -8,6 +8,7 @@
 // over are left out, so the texture runs on under them). paintGroundSteps turns that into the
 // texture, a strip at a time over a few frames, and it fades in when done.
 import Phaser from 'phaser';
+import { setTextureFilter } from './textureFilter';
 import { GROUND_LOOKS, paintGroundSteps, type GroundLook } from '@/lib/groundLooks';
 
 // Layers that make up the ground, and the ones among them that are never plain ground.
@@ -109,7 +110,7 @@ export default class GroundTexture {
     this.key = `ground:tex:${++textures}`;
     const tex = this.scene.textures.addCanvas(this.key, canvas);
     // Filtered like the tilesets (TrainingMapScene.setLinearFilter), so it lines up with them.
-    tex?.setFilter(Phaser.Textures.FilterMode.LINEAR);
+    if (tex) setTextureFilter(tex, Phaser.Textures.FilterMode.LINEAR);
     const pic = this.scene.add.image(0, 0, this.key).setOrigin(0, 0).setAlpha(0);
     this.container.add(pic);
     this.scene.tweens.add({ targets: pic, alpha: 1, duration: FADE_MS });

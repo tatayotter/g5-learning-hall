@@ -19,6 +19,7 @@
 // containers that follow the camera like the sky (ambience.ts). Purely visual. With "reduce
 // motion" on, none of it moves, so none of it is drawn.
 import Phaser from 'phaser';
+import { setTextureFilter } from './textureFilter';
 import type { GroundFxKinds } from '@/lib/wildlife';
 import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
 import { GLOW_DEPTH, type Transform } from './ambience';
@@ -239,7 +240,7 @@ export default class GroundFx {
       this.deepKey = makeShadeTexture(scene, cells, DEEP_COLOR, deepAt, liquid);
       // Nearest-neighbour scaling keeps the band edges crisp pixel steps, like the clouds.
       this.deep = scene.add.image(0, 0, this.deepKey).setOrigin(0, 0);
-      this.deep.texture.setFilter(Phaser.Textures.FilterMode.NEAREST);
+      setTextureFilter(this.deep.texture, Phaser.Textures.FilterMode.NEAREST);
     }
     if (kinds.embers) {
       // Open lava: lava on every side, so the glow starts inside the pool, not at its rim.
@@ -252,7 +253,7 @@ export default class GroundFx {
       };
       this.lavaGlowKey = makeShadeTexture(scene, cells, GLOW_COLOR, glowAt);
       this.lavaGlow = scene.add.image(0, 0, this.lavaGlowKey).setOrigin(0, 0).setDepth(GLOW_DEPTH).setBlendMode(Phaser.BlendModes.ADD).setVisible(false);
-      this.lavaGlow.texture.setFilter(Phaser.Textures.FilterMode.NEAREST);
+      setTextureFilter(this.lavaGlow.texture, Phaser.Textures.FilterMode.NEAREST);
     }
     if (kinds.shimmer) this.makeHaze();
     if (kinds.river) {

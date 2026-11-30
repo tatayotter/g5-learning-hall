@@ -277,6 +277,8 @@ function reachableFromSpawn(layout: { type: string }[][], spawn: { x: number; y:
 
 const ignoreLoadout = () => {};
 
+const NO_DUST: { id: number; x: number; y: number }[] = [];
+
 export default function TrainingMap({
   userId, battleState, userMonsters, caughtMonsters, questions, gradingUserId,
   onBattleStateChange, onMonsterExpGained, onHeal, onQuestionsAnswered, onWildEncounterRoll,
@@ -432,8 +434,8 @@ export default function TrainingMap({
   };
   const [stepping, setStepping] = useState(false);
   const [bumping, setBumping] = useState(false);
-  const [dustPuffs, setDustPuffs] = useState<{ id: number; x: number; y: number }[]>([]);
-  const dustIdRef = useRef(0);
+  // Footstep dust is no longer drawn (see the step handler); kept as a stable empty list for MapCanvas.
+  const dustPuffs = NO_DUST;
   const isLedgersHeart = !regionId || regionId === 'ledgers_heart';
   const region = !isLedgersHeart ? REGIONS[regionId!] : null;
   const activeRegion = region ?? REGIONS.ledgers_heart;
@@ -599,11 +601,11 @@ export default function TrainingMap({
       playFootstepTown();
     } else {
       playFootstepGrass();
-      const puffId = dustIdRef.current++;
-      setDustPuffs(prev => [...prev, { id: puffId, x: newX, y: newY }]);
-      setTimeout(() => setDustPuffs(prev => prev.filter(p => p.id !== puffId)), 450);
+      // (No footstep dust: the map stopped drawing it, and each puff cost two re-renders of
+      // this whole page per step.)
     }
-    pulse(setStepping);
+    // Flips once per step; the map squashes the sprite on each change.
+    setStepping(s => !s);
 
     if (isLedgersHeart) {
       const newState = { ...battleState, map_x: newX, map_y: newY };

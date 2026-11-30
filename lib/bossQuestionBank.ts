@@ -12,7 +12,7 @@
 // catches questions reworded in place (an edit or a translation), which keep
 // the count the same but would otherwise be graded against the new answers.
 import { supabase } from './supabase';
-import { buildBossQuestionPool, type BossQuestion } from './bossFightEngine';
+import { buildBossQuestionPool, taughtSoFar, type BossQuestion } from './bossFightEngine';
 
 const BANK_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const PAGE_SIZE = 1000; // PostgREST's default max rows per request
@@ -106,13 +106,15 @@ export function syncBossBank(grade: number, term: number): Promise<BossQuestion[
   return sync;
 }
 
+// The whole term stays on the device; fights and counts use only the weeks
+// that have started (taughtSoFar), so later weeks join without a re-download.
 export function bankSubjectQuestions(bank: BossQuestion[], subject: string): BossQuestion[] {
-  return bank.filter(q => q.subject === subject);
+  return taughtSoFar(bank.filter(q => q.subject === subject));
 }
 
 export function bankPoolCounts(bank: BossQuestion[]): Record<string, number> {
   const counts: Record<string, number> = {};
-  for (const q of bank) counts[q.subject] = (counts[q.subject] ?? 0) + 1;
+  for (const q of taughtSoFar(bank)) counts[q.subject] = (counts[q.subject] ?? 0) + 1;
   return counts;
 }
 

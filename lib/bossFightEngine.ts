@@ -98,7 +98,23 @@ export async function fetchBossQuestionPool(grade: number, subject: string, term
     .eq('subject', subject)
     .eq('term', term);
   if (error || !data) return [];
-  return data as BossQuestion[];
+  return taughtSoFar(data as BossQuestion[]);
+}
+
+// Today on the kid's device, as YYYY-MM-DD (week_starting_date's format).
+function localToday(): string {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+// The term's lessons are loaded weeks ahead, so the boss only asks weeks that
+// have already started: switched on early (review week), it never quizzes a
+// lesson kids haven't had, and later weeks join as they begin. Falls back to
+// every question if none have started (a misdated bank), so a fight is never empty.
+export function taughtSoFar<T extends { week_starting_date: string }>(questions: T[]): T[] {
+  const today = localToday();
+  const taught = questions.filter(q => !q.week_starting_date || q.week_starting_date <= today);
+  return taught.length > 0 ? taught : questions;
 }
 
 // Server-side grading, per question — correct_answer never reaches the
