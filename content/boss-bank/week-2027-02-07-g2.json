@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Synonyms and Antonyms",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Pick the word that means the same as \"quick\".",
+          "options": [
+            "fast",
+            "slow",
+            "sad",
+            "late"
+          ],
+          "correct_answer": "fast"
+        },
+        {
+          "tier": 1,
+          "question": "Pick the opposite of \"down\".",
+          "options": [
+            "up",
+            "under",
+            "low",
+            "below"
+          ],
+          "correct_answer": "up"
+        },
+        {
+          "tier": 2,
+          "question": "\"The giant was huge.\" Which word means the same as huge?",
+          "options": [
+            "very big",
+            "very small",
+            "very fast",
+            "very kind"
+          ],
+          "correct_answer": "very big"
+        },
+        {
+          "tier": 2,
+          "question": "Which pair are opposites?",
+          "options": [
+            "loud and quiet",
+            "loud and noisy",
+            "quiet and silent",
+            "big and huge"
+          ],
+          "correct_answer": "loud and quiet"
+        },
+        {
+          "tier": 3,
+          "question": "\"The soup is hot.\" Change hot to its opposite.",
+          "options": [
+            "The soup is cold.",
+            "The soup is warm.",
+            "The soup is spicy.",
+            "The soup is tasty."
+          ],
+          "correct_answer": "The soup is cold."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses a synonym of \"sad\"?",
+          "options": [
+            "The boy feels unhappy.",
+            "The boy feels glad.",
+            "The boy feels happy.",
+            "The boy feels excited."
+          ],
+          "correct_answer": "The boy feels unhappy."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Telling Time: a.m. and p.m.",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Is 5:00 in the morning a.m. or p.m.?",
+          "options": [
+            "a.m.",
+            "p.m.",
+            "noon",
+            "midnight"
+          ],
+          "correct_answer": "a.m."
+        },
+        {
+          "tier": 1,
+          "question": "Is 7:00 at night a.m. or p.m.?",
+          "options": [
+            "p.m.",
+            "a.m.",
+            "noon",
+            "morning"
+          ],
+          "correct_answer": "p.m."
+        },
+        {
+          "tier": 2,
+          "question": "Which activity happens at 1:00 p.m.?",
+          "options": [
+            "afternoon class",
+            "eating breakfast",
+            "waking up",
+            "sleeping at midnight"
+          ],
+          "correct_answer": "afternoon class"
+        },
+        {
+          "tier": 2,
+          "question": "Which time comes right after 11:59 a.m.?",
+          "options": [
+            "12:00 noon",
+            "12:00 midnight",
+            "1:00 a.m.",
+            "11:00 a.m."
+          ],
+          "correct_answer": "12:00 noon"
+        },
+        {
+          "tier": 3,
+          "question": "Mia sleeps at 9:00 p.m. and wakes up at 6:00 a.m. Which is true?",
+          "options": [
+            "She sleeps at night and wakes in the morning.",
+            "She sleeps in the morning.",
+            "She wakes up at night.",
+            "She sleeps at noon."
+          ],
+          "correct_answer": "She sleeps at night and wakes in the morning."
+        },
+        {
+          "tier": 3,
+          "question": "Put in order from earliest: 3:00 p.m., 8:00 a.m., 12:00 noon",
+          "options": [
+            "8:00 a.m., 12:00 noon, 3:00 p.m.",
+            "3:00 p.m., 12:00 noon, 8:00 a.m.",
+            "12:00 noon, 8:00 a.m., 3:00 p.m.",
+            "8:00 a.m., 3:00 p.m., 12:00 noon"
+          ],
+          "correct_answer": "8:00 a.m., 12:00 noon, 3:00 p.m."
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Magkasalungat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kabaligtaran ng \"matangkad\"?",
+          "options": [
+            "pandak",
+            "mataas",
+            "malaki",
+            "mahaba"
+          ],
+          "correct_answer": "pandak"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang kabaligtaran ng \"tuyo\"?",
+          "options": [
+            "basa",
+            "mainit",
+            "matigas",
+            "malinis"
+          ],
+          "correct_answer": "basa"
+        },
+        {
+          "tier": 2,
+          "question": "\"Mahaba ang buhok ni Ate.\" Ano ang kasalungat ng mahaba?",
+          "options": [
+            "maikli",
+            "makapal",
+            "maitim",
+            "makinis"
+          ],
+          "correct_answer": "maikli"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pares na magkasalungat?",
+          "options": [
+            "malakas at mahina",
+            "malakas at matibay",
+            "mahina at marupok",
+            "mabilis at matulin"
+          ],
+          "correct_answer": "malakas at mahina"
+        },
+        {
+          "tier": 3,
+          "question": "Palitan ng kasalungat: \"Maaga gumising si Ben.\"",
+          "options": [
+            "Huli gumising si Ben.",
+            "Maagang-maaga gumising si Ben.",
+            "Mabilis gumising si Ben.",
+            "Masayang gumising si Ben."
+          ],
+          "correct_answer": "Huli gumising si Ben."
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI pares na magkasalungat?",
+          "options": [
+            "masaya at maligaya",
+            "pasok at labas",
+            "akyat at baba",
+            "puti at itim"
+          ],
+          "correct_answer": "masaya at maligaya"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Drying and Boiling",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do we call the hot cloud above a boiling kettle?",
+          "options": [
+            "steam",
+            "smoke",
+            "fog over the field",
+            "ice"
+          ],
+          "correct_answer": "steam"
+        },
+        {
+          "tier": 1,
+          "question": "What helps a wet floor dry?",
+          "options": [
+            "sun and air",
+            "more water",
+            "a blanket",
+            "ice"
+          ],
+          "correct_answer": "sun and air"
+        },
+        {
+          "tier": 2,
+          "question": "Two shirts are wet. One is in the sun, one in the shade. Which dries first?",
+          "options": [
+            "the one in the sun",
+            "the one in the shade",
+            "both at the same time",
+            "neither will dry"
+          ],
+          "correct_answer": "the one in the sun"
+        },
+        {
+          "tier": 2,
+          "question": "Water in an open pan gets less after boiling. Where did it go?",
+          "options": [
+            "into the air as vapor",
+            "into the pan",
+            "into the stove",
+            "it turned to ice inside the pan"
+          ],
+          "correct_answer": "into the air as vapor"
+        },
+        {
+          "tier": 3,
+          "question": "Ice melts, then the water dries up. What made both changes happen?",
+          "options": [
+            "heat",
+            "cold",
+            "darkness",
+            "wind only at night"
+          ],
+          "correct_answer": "heat"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows water changing into a gas?",
+          "options": [
+            "salt left after sea water dries",
+            "ice in the freezer",
+            "rain filling a pail",
+            "water in a glass"
+          ],
+          "correct_answer": "salt left after sea water dries"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Pagdiriwang sa Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pagdiriwang para sa patron ng bayan?",
+          "options": [
+            "pista",
+            "pagsusulit",
+            "bakasyon",
+            "eleksiyon"
+          ],
+          "correct_answer": "pista"
+        },
+        {
+          "tier": 1,
+          "question": "Saang buwan ginaganap ang Santacruzan?",
+          "options": [
+            "Mayo",
+            "Enero",
+            "Setyembre",
+            "Nobyembre"
+          ],
+          "correct_answer": "Mayo"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang layunin ng Pista ng Ani?",
+          "options": [
+            "magpasalamat sa ani",
+            "magbenta ng laruan",
+            "magsimula ng bagong taon sa klase",
+            "maglinis ng ilog"
+          ],
+          "correct_answer": "magpasalamat sa ani"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang mabuting maitutulong ng bata sa paghahanda ng pista?",
+          "options": [
+            "magsabit ng banderitas kasama ang matanda",
+            "magtapon ng balat ng kendi",
+            "sirain ang dekorasyon",
+            "mag-ingay sa gabi"
+          ],
+          "correct_answer": "magsabit ng banderitas kasama ang matanda"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang ipagpatuloy ang mga tradisyon ng komunidad?",
+          "options": [
+            "para hindi makalimutan ang kultura",
+            "para maubos ang pera",
+            "para walang magtrabaho",
+            "para magalit at mag-away ang mga tao"
+          ],
+          "correct_answer": "para hindi makalimutan ang kultura"
+        },
+        {
+          "tier": 3,
+          "question": "Natapos ang pista at maraming kalat. Ano ang dapat gawin ng komunidad?",
+          "options": [
+            "magtulungan sa paglilinis",
+            "iwan sa kapitan",
+            "hintayin na lang ang malakas na ulan",
+            "magkalat pa"
+          ],
+          "correct_answer": "magtulungan sa paglilinis"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Typing Practice: Letters and Spaces",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which key makes a space?",
+          "options": [
+            "space bar",
+            "Enter",
+            "Shift",
+            "Backspace"
+          ],
+          "correct_answer": "space bar"
+        },
+        {
+          "tier": 1,
+          "question": "Which key erases?",
+          "options": [
+            "Backspace",
+            "Shift",
+            "Enter",
+            "space bar"
+          ],
+          "correct_answer": "Backspace"
+        },
+        {
+          "tier": 2,
+          "question": "Ben typed \"ilovemymom.\" What is missing?",
+          "options": [
+            "spaces between words",
+            "more letters",
+            "a picture",
+            "a new line after every word"
+          ],
+          "correct_answer": "spaces between words"
+        },
+        {
+          "tier": 2,
+          "question": "How do you type the capital letter M?",
+          "options": [
+            "hold Shift and press M",
+            "press M two times",
+            "press Enter then M",
+            "press space then M"
+          ],
+          "correct_answer": "hold Shift and press M"
+        },
+        {
+          "tier": 3,
+          "question": "Ana typed \"Helo.\" How can she fix it to \"Hello\"?",
+          "options": [
+            "Backspace the o, type lo",
+            "press Enter",
+            "press Shift",
+            "turn off the computer and start again"
+          ],
+          "correct_answer": "Backspace the o, type lo"
+        },
+        {
+          "tier": 3,
+          "question": "You finished one sentence and want the next one below it. Which key?",
+          "options": [
+            "Enter",
+            "space bar",
+            "Shift",
+            "Backspace"
+          ],
+          "correct_answer": "Enter"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagtutulungan ng mga Grupo para sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa pagtutulungan ng mga Pilipino?",
+          "options": [
+            "bayanihan",
+            "pista",
+            "palaro",
+            "parada"
+          ],
+          "correct_answer": "bayanihan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang grupong tumutulong sa pamayanan?",
+          "options": [
+            "barangay",
+            "laruan",
+            "kendi",
+            "bola"
+          ],
+          "correct_answer": "barangay"
+        },
+        {
+          "tier": 2,
+          "question": "Nagtulungan ang klase sa pagdidilig ng halaman. Ano ang nangyari?",
+          "options": [
+            "natapos agad ang gawain",
+            "hindi natapos",
+            "nag-away sila",
+            "nalanta at namatay ang mga halaman"
+          ],
+          "correct_answer": "natapos agad ang gawain"
+        },
+        {
+          "tier": 2,
+          "question": "May proyekto ang paaralan na mangolekta ng lumang damit para sa nasalanta. Ano ang gagawin mo?",
+          "options": [
+            "magbigay ng malinis na lumang damit",
+            "itago ang lahat ng damit",
+            "pagtawanan ang proyekto",
+            "magbigay ng punit, basa at maruming damit"
+          ],
+          "correct_answer": "magbigay ng malinis na lumang damit"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mas mabilis matapos ang gawain kapag magkakasama?",
+          "options": [
+            "Hati-hati ang trabaho",
+            "Mas kaunti ang tao",
+            "Walang gumagawa",
+            "Mas mabigat ang trabaho ng bawat isa"
+          ],
+          "correct_answer": "Hati-hati ang trabaho"
+        },
+        {
+          "tier": 3,
+          "question": "Ayaw tumulong ni Leo sa clean-up drive. Ano ang mabuting sabihin sa kaniya?",
+          "options": [
+            "Tara, mas masaya kapag sama-sama!",
+            "Bahala ka na.",
+            "Ikaw ang maglinis mag-isa.",
+            "Huwag ka nang sumali sa amin kahit kailan, Leo."
+          ],
+          "correct_answer": "Tara, mas masaya kapag sama-sama!"
+        }
+      ]
+    }
+  }
+}
