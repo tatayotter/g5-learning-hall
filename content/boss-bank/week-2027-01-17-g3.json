@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-17",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Suffixes (-ful, -less)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does \"-ful\" mean in \"cheerful\"?",
+          "options": [
+            "full of",
+            "without",
+            "again",
+            "before the start"
+          ],
+          "correct_answer": "full of"
+        },
+        {
+          "tier": 1,
+          "question": "Which word means \"without a home\"?",
+          "options": [
+            "homeless",
+            "homeful",
+            "homely",
+            "homeward"
+          ],
+          "correct_answer": "homeless"
+        },
+        {
+          "tier": 2,
+          "question": "Complete: \"Be ___ when you cross the street.\"",
+          "options": [
+            "careful",
+            "careless",
+            "caring",
+            "cared"
+          ],
+          "correct_answer": "careful"
+        },
+        {
+          "tier": 2,
+          "question": "Which word has BOTH a root word and a suffix?",
+          "options": [
+            "playful",
+            "play",
+            "plate",
+            "plane"
+          ],
+          "correct_answer": "playful"
+        },
+        {
+          "tier": 3,
+          "question": "A \"wireless\" mouse has ___.",
+          "options": [
+            "no wire",
+            "many wires",
+            "a wire again",
+            "a very long wire to the computer"
+          ],
+          "correct_answer": "no wire"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses the suffix correctly?",
+          "options": [
+            "The dark room made Ana fearful.",
+            "The dark room made Ana fearless and scared.",
+            "The bright room was very fearful of Ana.",
+            "Ana was helpful to be lost in the dark room."
+          ],
+          "correct_answer": "The dark room made Ana fearful."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Estimating Quotients",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Estimate 19 ÷ 2 by rounding 19 to 20.",
+          "options": [
+            "about 10",
+            "about 2",
+            "about 20",
+            "about 40"
+          ],
+          "correct_answer": "about 10"
+        },
+        {
+          "tier": 1,
+          "question": "Estimate 52 ÷ 5 by rounding 52 to 50.",
+          "options": [
+            "about 10",
+            "about 5",
+            "about 50",
+            "about 100"
+          ],
+          "correct_answer": "about 10"
+        },
+        {
+          "tier": 2,
+          "question": "Which compatible numbers are best for 47 ÷ 6?",
+          "options": [
+            "48 ÷ 6",
+            "40 ÷ 6",
+            "47 ÷ 10",
+            "50 ÷ 6"
+          ],
+          "correct_answer": "48 ÷ 6"
+        },
+        {
+          "tier": 2,
+          "question": "61 eggs are put in trays of 3. About how many trays?",
+          "options": [
+            "about 20",
+            "about 3",
+            "about 60",
+            "about 200"
+          ],
+          "correct_answer": "about 20"
+        },
+        {
+          "tier": 3,
+          "question": "Rico got 72 ÷ 8 = 90. Which estimate shows he made a mistake?",
+          "options": [
+            "72 ÷ 8 is about 9",
+            "72 ÷ 8 is about 90",
+            "72 ÷ 8 is about 900",
+            "72 ÷ 8 is about 80"
+          ],
+          "correct_answer": "72 ÷ 8 is about 9"
+        },
+        {
+          "tier": 3,
+          "question": "A class of 38 makes groups of 4. About how many groups?",
+          "options": [
+            "about 10",
+            "about 4",
+            "about 40",
+            "about 100"
+          ],
+          "correct_answer": "about 10"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pangatnig",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling pangatnig ang ginagamit sa pagpili?",
+          "options": [
+            "o",
+            "at",
+            "kaya",
+            "sapagkat"
+          ],
+          "correct_answer": "o"
+        },
+        {
+          "tier": 1,
+          "question": "\"Si Lolo ___ si Lola ay nagsimba.\" Ano ang angkop?",
+          "options": [
+            "at",
+            "o",
+            "kaya",
+            "pero"
+          ],
+          "correct_answer": "at"
+        },
+        {
+          "tier": 2,
+          "question": "\"Nanood siya ng TV ___ hindi niya natapos ang takdang-aralin.\" Ano ang angkop?",
+          "options": [
+            "kaya",
+            "o",
+            "at",
+            "sapagkat"
+          ],
+          "correct_answer": "kaya"
+        },
+        {
+          "tier": 2,
+          "question": "\"Masarap ang mangga ___ maasim pa ito.\" Ano ang angkop?",
+          "options": [
+            "pero",
+            "kaya",
+            "dahil",
+            "o"
+          ],
+          "correct_answer": "pero"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pangungusap ang may pangatnig na nagsasaad ng SANHI?",
+          "options": [
+            "Basa ang damit dahil naulanan siya.",
+            "Naulanan siya kaya basa ang damit.",
+            "Naulanan siya at nagkasakit.",
+            "Naulanan siya o nabasa sa gripo."
+          ],
+          "correct_answer": "Basa ang damit dahil naulanan siya."
+        },
+        {
+          "tier": 3,
+          "question": "Pagdugtungin: \"Nag-ensayo si Ana araw-araw.\" + \"Nanalo siya.\" Alin ang PINAKAANGKOP?",
+          "options": [
+            "Nag-ensayo si Ana araw-araw kaya nanalo siya.",
+            "Nag-ensayo si Ana araw-araw o nanalo siya.",
+            "Nag-ensayo si Ana araw-araw pero nanalo siya.",
+            "Nag-ensayo si Ana araw-araw dahil nanalo siya."
+          ],
+          "correct_answer": "Nag-ensayo si Ana araw-araw kaya nanalo siya."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Earth Materials: Rocks, Soil and Water",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which Earth material is used to make pots?",
+          "options": [
+            "clay",
+            "sand",
+            "gravel",
+            "salt water"
+          ],
+          "correct_answer": "clay"
+        },
+        {
+          "tier": 1,
+          "question": "Where is fresh water found?",
+          "options": [
+            "rivers",
+            "oceans",
+            "seas",
+            "salty bays"
+          ],
+          "correct_answer": "rivers"
+        },
+        {
+          "tier": 2,
+          "question": "Why is topsoil good for gardens?",
+          "options": [
+            "It is rich and helps plants grow",
+            "It is very hard like rock",
+            "It is salty like the sea",
+            "It has no water at all"
+          ],
+          "correct_answer": "It is rich and helps plants grow"
+        },
+        {
+          "tier": 2,
+          "question": "Which Earth material makes up mountains and cliffs?",
+          "options": [
+            "rocks",
+            "water",
+            "air",
+            "fresh rain from the clouds"
+          ],
+          "correct_answer": "rocks"
+        },
+        {
+          "tier": 3,
+          "question": "A farm on a hill keeps losing soil when it rains. What is the BEST fix?",
+          "options": [
+            "Plant trees and grass on the hill",
+            "Cut down all the plants",
+            "Pour salt water on the soil",
+            "Remove all the rocks"
+          ],
+          "correct_answer": "Plant trees and grass on the hill"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows ONE use each of rock, soil and water?",
+          "options": [
+            "road, garden, drinking",
+            "drinking, road, garden",
+            "garden, drinking, road",
+            "road, road, road"
+          ],
+          "correct_answer": "road, garden, drinking"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Paggalang sa Watawat at Pambansang Awit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan ilalagay ang kanang kamay habang inaawit ang Lupang Hinirang?",
+          "options": [
+            "sa dibdib",
+            "sa noo",
+            "sa bulsa",
+            "sa balikat ng katabi mo"
+          ],
+          "correct_answer": "sa dibdib"
+        },
+        {
+          "tier": 1,
+          "question": "Ilan ang bituin sa watawat ng Pilipinas?",
+          "options": [
+            "3",
+            "8",
+            "5",
+            "1"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang kinakatawan ng kulay pula sa watawat?",
+          "options": [
+            "katapangan",
+            "kapayapaan",
+            "pagkakapantay-pantay",
+            "kalinisan"
+          ],
+          "correct_answer": "katapangan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat gawin kapag itinataas ang watawat?",
+          "options": [
+            "Tumayo nang tuwid at humarap dito",
+            "Umupo at magkuwentuhan",
+            "Tumakbo sa palaruan",
+            "Kumain ng baon habang naglalakad sa pasilyo"
+          ],
+          "correct_answer": "Tumayo nang tuwid at humarap dito"
+        },
+        {
+          "tier": 3,
+          "question": "Nakita mong nakasabit sa sahig ang luma at punit na watawat. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Iulat sa guro para maayos itong maitabi",
+            "Gawin itong basahan",
+            "Paglaruan ito",
+            "Hayaan na lang sa sahig hanggang may kumuha"
+          ],
+          "correct_answer": "Iulat sa guro para maayos itong maitabi"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit may walong sinag ang araw sa watawat?",
+          "options": [
+            "Para sa 8 lalawigang unang lumaban sa Espanya",
+            "Dahil 8 ang bayani",
+            "Dahil 8 ang araw sa isang linggo",
+            "Dahil 8 ang kulay ng watawat"
+          ],
+          "correct_answer": "Para sa 8 lalawigang unang lumaban sa Espanya"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Changing Font, Size and Color",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which shortcut makes text bold?",
+          "options": [
+            "Ctrl + B",
+            "Ctrl + I",
+            "Ctrl + U",
+            "Ctrl + P"
+          ],
+          "correct_answer": "Ctrl + B"
+        },
+        {
+          "tier": 1,
+          "question": "What does font size control?",
+          "options": [
+            "how big the letters are",
+            "the letter style",
+            "the page color",
+            "the name of your file on the computer"
+          ],
+          "correct_answer": "how big the letters are"
+        },
+        {
+          "tier": 2,
+          "question": "You want only the word \"Title\" to be blue. What do you do first?",
+          "options": [
+            "select the word",
+            "select the whole page",
+            "print the page",
+            "close the program"
+          ],
+          "correct_answer": "select the word"
+        },
+        {
+          "tier": 2,
+          "question": "Which looks BEST for a title?",
+          "options": [
+            "big, bold and dark",
+            "tiny and light gray",
+            "white on white",
+            "very small and slanted"
+          ],
+          "correct_answer": "big, bold and dark"
+        },
+        {
+          "tier": 3,
+          "question": "Ben pressed Ctrl + I but his word did not change. What is the MOST likely reason?",
+          "options": [
+            "He did not select the word",
+            "The keyboard is too new",
+            "The word is too short",
+            "Italic only works on Mondays"
+          ],
+          "correct_answer": "He did not select the word"
+        },
+        {
+          "tier": 3,
+          "question": "Which poster is EASIEST to read?",
+          "options": [
+            "one simple font, dark color, big title",
+            "five fonts and rainbow colors",
+            "light yellow letters on white",
+            "tiny letters with no title at all"
+          ],
+          "correct_answer": "one simple font, dark color, big title"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paghikayat sa Kapuwa-bata na Tumupad sa Tungkulin",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang mabuting paraan ng paghikayat sa kaibigan?",
+          "options": [
+            "Maging mabuting halimbawa",
+            "Sigawan siya",
+            "Ipahiya siya",
+            "Huwag na siyang kausapin kahit kailan"
+          ],
+          "correct_answer": "Maging mabuting halimbawa"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang gagawin kapag natupad ng kaibigan ang tungkulin niya?",
+          "options": [
+            "Purihin siya",
+            "Inggitin siya",
+            "Pagtawanan siya",
+            "Huwag pansinin ang ginawa niya kahit maganda"
+          ],
+          "correct_answer": "Purihin siya"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang mahinahong paalala?",
+          "options": [
+            "\"Pakitapon natin sa basurahan, ha?\"",
+            "\"Ang kalat mo!\"",
+            "\"Isusumbong kita!\"",
+            "\"Wala kang kuwenta, ikaw ang pinakamakalat sa klase!\""
+          ],
+          "correct_answer": "\"Pakitapon natin sa basurahan, ha?\""
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi mabisa ang pananakot sa paghikayat?",
+          "options": [
+            "Natatakot pero hindi natututo ang kaibigan",
+            "Mas natututo ang kaibigan",
+            "Masaya ang kaibigan",
+            "Lagi itong gumagana sa lahat ng bata saanman at kailanman"
+          ],
+          "correct_answer": "Natatakot pero hindi natututo ang kaibigan"
+        },
+        {
+          "tier": 3,
+          "question": "Ayaw tumulong ng kaklase mo sa paglilinis ng silid. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Anyayahan at tulungan siya sa bahagi niya",
+            "Pagtawanan siya sa harap ng klase",
+            "Gawin mo na lang lahat at magalit",
+            "Isumbong agad nang hindi siya kinakausap"
+          ],
+          "correct_answer": "Anyayahan at tulungan siya sa bahagi niya"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasunod ng paghikayat?",
+          "options": [
+            "halimbawa, paalala, tulong, papuri",
+            "papuri, sigaw, tulong at halimbawa sa iba",
+            "sigaw, takot, papuri, paalala",
+            "tulong, sigaw, takot, papuri"
+          ],
+          "correct_answer": "halimbawa, paalala, tulong, papuri"
+        }
+      ]
+    }
+  }
+}
