@@ -1,0 +1,2289 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📚 English — Using an Encyclopedia\n\nAn **encyclopedia** is a set of books (or a website) with **facts about many topics**, arranged **alphabetically**. 🔤\n\n## 📖 Print Encyclopedia\n- **Volumes** — each book covers part of the alphabet (A, B, C–Ch…)\n- **Guide words** — at the top of each page, show the **first and last topics** on that page\n- **Index** — the last volume; lists topics and **where to find them**\n- Look up a person by **last name**: *Rizal, José* under **R**\n\n## 💻 Online Encyclopedia\n- Type a **keyword** in the search box\n- Check it is a **trusted** encyclopedia\n\n## ✅ Tips\n- Use a **keyword**, not a whole question: *volcano*, not *How do volcanoes erupt?*\n- Take **notes** in your **own words**\n\n**Key words:** encyclopedia, volume, guide words, index, keyword",
+        "quiz": [
+          {
+            "question": "How are topics arranged in an encyclopedia?",
+            "options": [
+              "alphabetically",
+              "by color",
+              "by size of the picture",
+              "by the year the topic was born"
+            ],
+            "correct_answer": "alphabetically"
+          },
+          {
+            "question": "What is one book of an encyclopedia set called?",
+            "options": [
+              "volume",
+              "chapter",
+              "page",
+              "the index card on a library shelf"
+            ],
+            "correct_answer": "volume"
+          },
+          {
+            "question": "What do guide words show?",
+            "options": [
+              "the first and last topics on the page",
+              "the author's name",
+              "the page color",
+              "how many pictures the whole book has"
+            ],
+            "correct_answer": "the first and last topics on the page"
+          },
+          {
+            "question": "Under which letter would you find \"Rizal, José\"?",
+            "options": [
+              "R",
+              "J",
+              "P",
+              "Z"
+            ],
+            "correct_answer": "R"
+          },
+          {
+            "question": "Which volume would have \"Mayon Volcano\"?",
+            "options": [
+              "M",
+              "V",
+              "P",
+              "A"
+            ],
+            "correct_answer": "M"
+          },
+          {
+            "question": "What is the best keyword for \"How do bees make honey?\"",
+            "options": [
+              "bees",
+              "how",
+              "do",
+              "make"
+            ],
+            "correct_answer": "bees"
+          },
+          {
+            "question": "What does the index help you do?",
+            "options": [
+              "find where a topic is",
+              "draw pictures",
+              "add new topics",
+              "change the alphabet order of the books"
+            ],
+            "correct_answer": "find where a topic is"
+          },
+          {
+            "question": "Guide words on a page are \"Frog\" and \"Fruit.\" Which topic is on that page?",
+            "options": [
+              "Front",
+              "Fish",
+              "Fudge",
+              "Gold"
+            ],
+            "correct_answer": "Front"
+          },
+          {
+            "question": "Why should you take notes in your own words?",
+            "options": [
+              "to show you understand and avoid copying",
+              "to make it longer",
+              "to make spelling mistakes",
+              "to finish faster than everyone else in the class"
+            ],
+            "correct_answer": "to show you understand and avoid copying"
+          },
+          {
+            "question": "Which is NOT found in an encyclopedia?",
+            "options": [
+              "your classmate's diary",
+              "facts about animals",
+              "facts about countries",
+              "facts about famous people"
+            ],
+            "correct_answer": "your classmate's diary"
+          },
+          {
+            "question": "What should you check about an online encyclopedia?",
+            "options": [
+              "it is trusted",
+              "it has games",
+              "it has many ads",
+              "it has bright colors and music"
+            ],
+            "correct_answer": "it is trusted"
+          },
+          {
+            "question": "Volumes are labeled A, B, C–Ch, Ci–Cz. Where is \"Coconut\"?",
+            "options": [
+              "Ci–Cz",
+              "C–Ch",
+              "B",
+              "A"
+            ],
+            "correct_answer": "Ci–Cz"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🧮 Mathematics — Finding a Percent of a Number\n\nLast week you found easy percents (10%, 25%, 50%). Now let's find **any percent**! 💯\n\n## ✖️ Method 1: Change to a Decimal and Multiply\n**35% of 80** → 0.35 × 80 = **28**\n\n## 🧩 Method 2: Use 10% and 5%\n**15% of 60** → 10% = 6, 5% = 3 → 6 + 3 = **9**\n\n## 🧩 Method 3: Use 1%\n**3% of 200** → 1% = 2 → 3 × 2 = **6**\n\n## 🛒 Word Problems\n- A ₱450 bag has a **20% discount** → 0.20 × 450 = **₱90 off** → pay **₱360**\n- 40 students, **35%** are boys → 0.35 × 40 = **14 boys**\n\n**Key words:** percent, decimal, discount, rate, base",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Find 15% of 60",
+          "expression": "15% of 60 = ?",
+          "steps": [
+            {
+              "label": "Find 10%",
+              "detail": "60 ÷ 10 = 6"
+            },
+            {
+              "label": "Find 5%",
+              "detail": "half of 10% → 6 ÷ 2 = 3"
+            },
+            {
+              "label": "Add",
+              "detail": "6 + 3 = 9"
+            },
+            {
+              "label": "Answer",
+              "detail": "15% of 60 = 9"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is 35% of 80?",
+            "options": [
+              "28",
+              "35",
+              "45",
+              "2.8"
+            ],
+            "correct_answer": "28"
+          },
+          {
+            "question": "What is 15% of 60?",
+            "options": [
+              "9",
+              "15",
+              "6",
+              "90"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What is 3% of 200?",
+            "options": [
+              "6",
+              "3",
+              "60",
+              "0.6"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "What is 1% of 500?",
+            "options": [
+              "5",
+              "50",
+              "1",
+              "500"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "To find 40% of a number, you can multiply by ___.",
+            "options": [
+              "0.40",
+              "40",
+              "4.0",
+              "0.04"
+            ],
+            "correct_answer": "0.40"
+          },
+          {
+            "question": "What is 60% of 50?",
+            "options": [
+              "30",
+              "60",
+              "20",
+              "300"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "What is 5% of 120?",
+            "options": [
+              "6",
+              "12",
+              "5",
+              "60"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "A ₱450 bag is 20% off. How much is the discount?",
+            "options": [
+              "₱90",
+              "₱20",
+              "₱360",
+              "₱45"
+            ],
+            "correct_answer": "₱90"
+          },
+          {
+            "question": "A ₱450 bag is 20% off. What is the sale price?",
+            "options": [
+              "₱360",
+              "₱90",
+              "₱430",
+              "₱470"
+            ],
+            "correct_answer": "₱360"
+          },
+          {
+            "question": "There are 40 pupils. 35% are boys. How many boys?",
+            "options": [
+              "14",
+              "35",
+              "26",
+              "4"
+            ],
+            "correct_answer": "14"
+          },
+          {
+            "question": "Mila saved 12% of ₱250. How much did she save?",
+            "options": [
+              "₱30",
+              "₱12",
+              "₱25",
+              "₱220"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "What is 75% of 120?",
+            "options": [
+              "90",
+              "75",
+              "30",
+              "100"
+            ],
+            "correct_answer": "90"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📍 Filipino — Pokus ng Pandiwa: Ganapan\n\nSa **pokus sa ganapan** (lokatibo), ang **paksa** ng pangungusap ay ang **lugar** kung saan ginawa ang kilos. 🏠\n\n## 🔑 Panlapi\n- **-an / -han** — *Pinaglutu**an** ni Nanay **ang kawali**.*\n- **pag-...-an** — *Pinagtaniman namin **ang bakuran**.*\n- **pinag-...-an** — *Pinagsulatan ko **ang pisara**.*\n\n## 🧩 Paano Malalaman?\nItanong: **\"Saan ginawa ang kilos?\"**\n- *Pinaglaruan ng mga bata **ang parke**.* → Saan naglaro? **ang parke** = paksa\n\n## 💡 Paghahambing\n- **Aktor:** *Naglaro **ang mga bata** sa parke.* (paksa = mga bata)\n- **Ganapan:** *Pinaglaruan ng mga bata **ang parke**.* (paksa = parke)\n\n**Mahahalagang salita:** pokus sa ganapan, lokatibo, paksa, -an/-han",
+        "quiz": [
+          {
+            "question": "Sa pokus sa ganapan, ano ang paksa?",
+            "options": [
+              "lugar ng kilos",
+              "gumagawa ng kilos",
+              "dahilan ng kilos",
+              "taong pinaglaanan ng regalo"
+            ],
+            "correct_answer": "lugar ng kilos"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng paksa sa pokus sa ganapan?",
+            "options": [
+              "Saan?",
+              "Bakit?",
+              "Sino?",
+              "Kailan ito ginawa ng tauhan?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Ano pa ang tawag sa pokus sa ganapan?",
+            "options": [
+              "lokatibo",
+              "kosatibo",
+              "aktor",
+              "benepaktibo"
+            ],
+            "correct_answer": "lokatibo"
+          },
+          {
+            "question": "\"Pinaglaruan ng mga bata ang parke.\" Ano ang paksa?",
+            "options": [
+              "ang parke",
+              "mga bata",
+              "pinaglaruan",
+              "ang laruan ng mga bata"
+            ],
+            "correct_answer": "ang parke"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus sa ganapan?",
+            "options": [
+              "pinagtaniman",
+              "nagtanim",
+              "itinanim",
+              "magtatanim kami bukas"
+            ],
+            "correct_answer": "pinagtaniman"
+          },
+          {
+            "question": "Alin ang panlaping madalas gamitin sa pokus sa ganapan?",
+            "options": [
+              "-an / -han",
+              "um-",
+              "ika-",
+              "ma-"
+            ],
+            "correct_answer": "-an / -han"
+          },
+          {
+            "question": "\"Pinagsulatan ko ang pisara.\" Saan ginawa ang kilos?",
+            "options": [
+              "sa pisara",
+              "sa papel",
+              "ako",
+              "sa kuwaderno ng kaklase"
+            ],
+            "correct_answer": "sa pisara"
+          },
+          {
+            "question": "Alin ang nasa pokus sa ganapan?",
+            "options": [
+              "Pinaglutuan ni Nanay ang kawali.",
+              "Nagluto si Nanay.",
+              "Niluto ni Nanay ang adobo.",
+              "Si Nanay ay masarap magluto ng adobo."
+            ],
+            "correct_answer": "Pinaglutuan ni Nanay ang kawali."
+          },
+          {
+            "question": "Gawing pokus sa ganapan: \"Naglaba si Ate sa batya.\"",
+            "options": [
+              "Pinaglabhan ni Ate ang batya.",
+              "Naglaba ang batya kay Ate.",
+              "Ikinalaba ni Ate ang batya.",
+              "Si Ate ay naglaba ng damit sa batya kahapon."
+            ],
+            "correct_answer": "Pinaglabhan ni Ate ang batya."
+          },
+          {
+            "question": "\"Naglaro ang mga bata sa parke.\" Anong pokus ito?",
+            "options": [
+              "aktor",
+              "ganapan",
+              "sanhi",
+              "layon"
+            ],
+            "correct_answer": "aktor"
+          },
+          {
+            "question": "\"Pinagtaniman namin ang bakuran.\" Ano ang ginawa sa bakuran?",
+            "options": [
+              "tinamnan",
+              "nilinisan",
+              "pininturahan",
+              "ginawang paradahan ng kotse"
+            ],
+            "correct_answer": "tinamnan"
+          },
+          {
+            "question": "Ano ang pagkakaiba ng pokus sa ganapan at pokus sa sanhi?",
+            "options": [
+              "Ganapan: lugar; Sanhi: dahilan",
+              "Pareho sila",
+              "Ganapan: dahilan; Sanhi: lugar",
+              "Walang pandiwa ang dalawa"
+            ],
+            "correct_answer": "Ganapan: lugar; Sanhi: dahilan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🚩 Science — PAGASA Storm Signals\n\nLast week you met tropical cyclones. Now let's understand **PAGASA's warning signals** so you know **what to do**! 🌀\n\n## 🌬️ Tropical Cyclone Wind Signals (TCWS)\n| Signal | Winds | What it means |\n|---|---|---|\n| **1** | strong breeze | minimal damage, light rain; stay alert |\n| **2** | gale-force | some damage to light houses, trees |\n| **3** | storm-force | heavy damage; **classes and work suspended** |\n| **4** | typhoon-force | very heavy damage; **evacuate** risky areas |\n| **5** | super typhoon | **extreme** damage |\n\n## 🌧️ Rainfall Warnings\n- **Yellow** — flooding possible in low areas\n- **Orange** — flooding **threatening**\n- **Red** — **serious flooding**; evacuate\n\n## 📻 Where to Get Updates\nPAGASA, radio, TV, official LGU pages\n\n**Key words:** TCWS, signal, rainfall warning, evacuate",
+        "quiz": [
+          {
+            "question": "What does TCWS stand for?",
+            "options": [
+              "Tropical Cyclone Wind Signal",
+              "Typhoon Cloud Weather System",
+              "Total Cold Wind Signal",
+              "Tropical City Water Supply"
+            ],
+            "correct_answer": "Tropical Cyclone Wind Signal"
+          },
+          {
+            "question": "Which signal has the weakest winds?",
+            "options": [
+              "Signal 1",
+              "Signal 3",
+              "Signal 5",
+              "Signal 4"
+            ],
+            "correct_answer": "Signal 1"
+          },
+          {
+            "question": "Which signal means super typhoon winds?",
+            "options": [
+              "Signal 5",
+              "Signal 2",
+              "Signal 1",
+              "Signal 3"
+            ],
+            "correct_answer": "Signal 5"
+          },
+          {
+            "question": "Which color rainfall warning means serious flooding?",
+            "options": [
+              "red",
+              "yellow",
+              "orange",
+              "green"
+            ],
+            "correct_answer": "red"
+          },
+          {
+            "question": "Which color rainfall warning is the lowest level?",
+            "options": [
+              "yellow",
+              "red",
+              "orange",
+              "purple"
+            ],
+            "correct_answer": "yellow"
+          },
+          {
+            "question": "At which signal are classes usually suspended for all levels?",
+            "options": [
+              "Signal 3",
+              "Signal 1",
+              "no signal",
+              "only after the storm leaves"
+            ],
+            "correct_answer": "Signal 3"
+          },
+          {
+            "question": "What should families in low areas do during a red rainfall warning?",
+            "options": [
+              "evacuate",
+              "go swimming",
+              "stay by the river",
+              "wait until water reaches the roof"
+            ],
+            "correct_answer": "evacuate"
+          },
+          {
+            "question": "Which agency issues storm signals?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "DOH",
+              "MMDA"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Under Signal 2, what damage can happen?",
+            "options": [
+              "some damage to light houses and trees",
+              "no damage at all",
+              "only light breeze",
+              "the whole city is destroyed"
+            ],
+            "correct_answer": "some damage to light houses and trees"
+          },
+          {
+            "question": "What does an orange rainfall warning mean?",
+            "options": [
+              "flooding is threatening",
+              "no rain",
+              "sunny weather",
+              "snow is coming"
+            ],
+            "correct_answer": "flooding is threatening"
+          },
+          {
+            "question": "Where can you get official storm updates?",
+            "options": [
+              "PAGASA and the radio",
+              "a random chain message",
+              "a meme page",
+              "a stranger's text"
+            ],
+            "correct_answer": "PAGASA and the radio"
+          },
+          {
+            "question": "Signal 4 is raised in your area. What should you expect?",
+            "options": [
+              "very heavy damage; be ready to evacuate",
+              "a nice sunny day",
+              "a light drizzle",
+              "no changes at all"
+            ],
+            "correct_answer": "very heavy damage; be ready to evacuate"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🗡️ Araling Panlipunan — Andres Bonifacio\n\nSi **Andres Bonifacio** ang **Ama ng Katipunan** at **Ama ng Rebolusyong Pilipino**. 🇵🇭\n\n## 👶 Kabataan\n- Isinilang noong **Nobyembre 30, 1863** sa **Tondo, Maynila**\n- Naulila nang maaga; **nagtinda ng abaniko at baston** para buhayin ang mga kapatid\n- **Hindi nakatapos** ng pag-aaral pero **nagbasa** ng maraming aklat (kasama ang *Noli* at *Fili*)\n\n## ⚔️ Bilang Lider\n- Itinatag ang **Katipunan** (1892)\n- Pinamunuan ang **Sigaw sa Pugad Lawin** (Agosto 1896) — **pinunit ang sedula**\n- Tinaguriang **Supremo**\n\n## 🕯️ Kamatayan\nNamatay noong **Mayo 10, 1897** sa **Bundok Buntis, Maragondon, Cavite**.\n\n## 📅 Araw ni Bonifacio\n**Nobyembre 30** — pambansang pista opisyal\n\n**Mahahalagang salita:** Supremo, Sigaw sa Pugad Lawin, sedula",
+        "quiz": [
+          {
+            "question": "Kailan isinilang si Andres Bonifacio?",
+            "options": [
+              "Nobyembre 30, 1863",
+              "Hunyo 19, 1861",
+              "Disyembre 30, 1896",
+              "Hulyo 7, 1892"
+            ],
+            "correct_answer": "Nobyembre 30, 1863"
+          },
+          {
+            "question": "Saan isinilang si Bonifacio?",
+            "options": [
+              "Tondo, Maynila",
+              "Calamba, Laguna",
+              "Kawit, Cavite",
+              "Malolos, Bulacan"
+            ],
+            "correct_answer": "Tondo, Maynila"
+          },
+          {
+            "question": "Ano ang ipinagbili ni Bonifacio noong bata pa siya?",
+            "options": [
+              "abaniko at baston",
+              "isda at gulay",
+              "kotse",
+              "lupa at bahay sa probinsiya"
+            ],
+            "correct_answer": "abaniko at baston"
+          },
+          {
+            "question": "Ano ang tawag kay Bonifacio bilang pinuno ng Katipunan?",
+            "options": [
+              "Supremo",
+              "Heneral",
+              "Pangulo",
+              "Gobernador"
+            ],
+            "correct_answer": "Supremo"
+          },
+          {
+            "question": "Ano ang pinunit ng mga Katipunero sa Sigaw sa Pugad Lawin?",
+            "options": [
+              "sedula",
+              "watawat",
+              "aklat",
+              "liham ni Rizal"
+            ],
+            "correct_answer": "sedula"
+          },
+          {
+            "question": "Kailan naganap ang Sigaw sa Pugad Lawin?",
+            "options": [
+              "Agosto 1896",
+              "Hulyo 1892",
+              "Hunyo 1898",
+              "Disyembre 1896"
+            ],
+            "correct_answer": "Agosto 1896"
+          },
+          {
+            "question": "Paano natuto si Bonifacio kahit hindi nakatapos ng pag-aaral?",
+            "options": [
+              "nagbasa ng maraming aklat",
+              "naglaro buong araw",
+              "natulog lang",
+              "nanood lang ng iba"
+            ],
+            "correct_answer": "nagbasa ng maraming aklat"
+          },
+          {
+            "question": "Ano ang sinisimbolo ng pagpunit ng sedula?",
+            "options": [
+              "paglaya mula sa Espanya",
+              "pagsuko",
+              "pagkakaibigan sa Espanya",
+              "pagbabayad ng buwis"
+            ],
+            "correct_answer": "paglaya mula sa Espanya"
+          },
+          {
+            "question": "Kailan ipinagdiriwang ang Araw ni Bonifacio?",
+            "options": [
+              "Nobyembre 30",
+              "Hunyo 12",
+              "Disyembre 30",
+              "Agosto 21"
+            ],
+            "correct_answer": "Nobyembre 30"
+          },
+          {
+            "question": "Saan namatay si Bonifacio?",
+            "options": [
+              "Maragondon, Cavite",
+              "Tondo, Maynila",
+              "Dapitan",
+              "Bagumbayan"
+            ],
+            "correct_answer": "Maragondon, Cavite"
+          },
+          {
+            "question": "Ano ang katangiang ipinakita ni Bonifacio sa pagtataguyod sa kaniyang mga kapatid?",
+            "options": [
+              "kasipagan at pagmamahal sa pamilya",
+              "katamaran",
+              "pagkamakasarili",
+              "pagmamataas sa mga kapitbahay"
+            ],
+            "correct_answer": "kasipagan at pagmamahal sa pamilya"
+          },
+          {
+            "question": "Bakit tinawag na Ama ng Rebolusyon si Bonifacio?",
+            "options": [
+              "Siya ang nagsimula ng himagsikan",
+              "Siya ang unang pangulo",
+              "Siya ang sumulat ng Noli",
+              "Siya ang dumating mula sa Espanya"
+            ],
+            "correct_answer": "Siya ang nagsimula ng himagsikan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🖼️ EPP (ICT) — Backdrops and Sprites\n\nEvery Scratch project has a **stage** with **backdrops** and **sprites** that act on it. 🎭\n\n## 🐱 Sprites\n- **Characters or objects** that move and act\n- Add one: **Choose a Sprite** button (bottom right)\n- 🖌️ **Paint** your own sprite in the **Costumes** tab\n- 📤 **Upload** a picture\n- Each sprite has its **own scripts**\n\n## 🏞️ Backdrops\n- The **background** of the stage\n- Add one: **Choose a Backdrop** button\n- Change backdrops to show a **new scene**: *switch backdrop to Forest*\n\n## 🎬 Making a Scene\n1. Pick a **backdrop** (e.g., beach)\n2. Add **2 sprites** (e.g., crab and fish)\n3. Give **each sprite** its own script\n4. Use **when backdrop switches to** to start new actions\n\n**Key words:** sprite, backdrop, stage, costume, paint editor",
+        "quiz": [
+          {
+            "question": "What is a sprite in Scratch?",
+            "options": [
+              "a character or object",
+              "the background",
+              "a sound",
+              "the green flag at the top of the screen"
+            ],
+            "correct_answer": "a character or object"
+          },
+          {
+            "question": "What is a backdrop?",
+            "options": [
+              "the stage background",
+              "a character",
+              "a block",
+              "a sound effect played at the end"
+            ],
+            "correct_answer": "the stage background"
+          },
+          {
+            "question": "Which tab lets you paint your own sprite?",
+            "options": [
+              "Costumes",
+              "Sounds",
+              "Code",
+              "File"
+            ],
+            "correct_answer": "Costumes"
+          },
+          {
+            "question": "Where is the \"Choose a Sprite\" button?",
+            "options": [
+              "bottom right",
+              "top left",
+              "in the Sound tab",
+              "inside the File menu"
+            ],
+            "correct_answer": "bottom right"
+          },
+          {
+            "question": "Does each sprite have its own scripts?",
+            "options": [
+              "yes",
+              "no",
+              "only the first sprite",
+              "only when the flag is clicked twice"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Which block changes the scene?",
+            "options": [
+              "switch backdrop to",
+              "move 10 steps",
+              "say Hello!",
+              "change size by 10"
+            ],
+            "correct_answer": "switch backdrop to"
+          },
+          {
+            "question": "Which hat block starts a script when the scene changes?",
+            "options": [
+              "when backdrop switches to",
+              "when green flag clicked",
+              "when this sprite clicked",
+              "when space key pressed"
+            ],
+            "correct_answer": "when backdrop switches to"
+          },
+          {
+            "question": "How can you add your own picture as a sprite?",
+            "options": [
+              "Upload",
+              "Delete",
+              "Hide",
+              "Stop"
+            ],
+            "correct_answer": "Upload"
+          },
+          {
+            "question": "You want a fish and a crab on a beach. What do you add?",
+            "options": [
+              "a beach backdrop and two sprites",
+              "two backdrops and no sprites",
+              "one sound",
+              "only a fish backdrop"
+            ],
+            "correct_answer": "a beach backdrop and two sprites"
+          },
+          {
+            "question": "What is the stage?",
+            "options": [
+              "where sprites perform",
+              "the code area",
+              "the block menu",
+              "the file list on your computer"
+            ],
+            "correct_answer": "where sprites perform"
+          },
+          {
+            "question": "Can the stage have more than one backdrop?",
+            "options": [
+              "yes",
+              "no",
+              "only one forever",
+              "only in black and white"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Which tool would you use to draw a sprite from scratch?",
+            "options": [
+              "Paint",
+              "Upload",
+              "Surprise",
+              "Delete"
+            ],
+            "correct_answer": "Paint"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔩 EPP (IA) — Pagkukumpuni ng Kagamitang Metal\n\nMaraming gamit sa bahay ang **gawa sa metal**: **upuang bakal**, **gripo**, **bisagra ng pinto**, **kaldero**, **gate**. Kapag nasira, kumpunihin natin! 🔧\n\n## 🔍 Karaniwang Sira\n- **Kalawang**\n- **Maluwag na turnilyo** o **bolt**\n- **Nabaluktot** na bahagi\n- **Maingay** o **matigas** na bisagra\n\n## 🧰 Kagamitan\n**Distornilyador**, **liyabe (wrench)**, **plais**, **martilyo**, **papel de liha/wire brush**, **langis**, **pinturang anti-kalawang**\n\n## 🪜 Pag-aalis ng Kalawang\n1. **Kuskusin** gamit ang **wire brush** o liha\n2. **Punasan** ang alikabok\n3. **Pahiran** ng **pinturang anti-kalawang (primer)**\n4. **Pinturahan** kapag tuyo na\n\n## 💡 Iba Pang Ayos\n- **Higpitan** ang maluwag na turnilyo\n- **Langisan** ang maingay na bisagra\n\n## ⚠️ Kaligtasan\n**Guwantes** at **salaming pangkaligtasan**; may **kasamang nakatatanda**.\n\n**Mahahalagang salita:** kalawang, liyabe, bisagra, primer",
+        "quiz": [
+          {
+            "question": "Ano ang karaniwang sira ng metal na naiiwan sa ulan?",
+            "options": [
+              "kalawang",
+              "bukbok",
+              "amag sa tela",
+              "anay na kumakain ng kahoy"
+            ],
+            "correct_answer": "kalawang"
+          },
+          {
+            "question": "Ano ang ginagamit pang-alis ng kalawang?",
+            "options": [
+              "wire brush o liha",
+              "tubig lang",
+              "tela na basa",
+              "papel na pambalot ng regalo"
+            ],
+            "correct_answer": "wire brush o liha"
+          },
+          {
+            "question": "Ano ang ipinapahid para hindi na kalawangin?",
+            "options": [
+              "pinturang anti-kalawang",
+              "tubig-alat",
+              "putik",
+              "suka at asin mula sa kusina"
+            ],
+            "correct_answer": "pinturang anti-kalawang"
+          },
+          {
+            "question": "Maingay ang bisagra ng pinto. Ano ang gagawin?",
+            "options": [
+              "langisan",
+              "basain",
+              "pukpukin nang malakas",
+              "hayaan na lang habambuhay"
+            ],
+            "correct_answer": "langisan"
+          },
+          {
+            "question": "Ano ang gamit ng liyabe (wrench)?",
+            "options": [
+              "paghigpit ng bolt",
+              "pagputol ng kahoy",
+              "pagpinta",
+              "pagsukat ng haba ng tubo"
+            ],
+            "correct_answer": "paghigpit ng bolt"
+          },
+          {
+            "question": "Maluwag ang turnilyo ng upuang bakal. Anong kasangkapan ang gagamitin?",
+            "options": [
+              "distornilyador",
+              "lagari",
+              "liha",
+              "pinturang pang-metal"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pag-alis ng kalawang?",
+            "options": [
+              "kuskusin ang kalawang",
+              "pinturahan agad",
+              "basain",
+              "takpan ng tela at hayaan"
+            ],
+            "correct_answer": "kuskusin ang kalawang"
+          },
+          {
+            "question": "Bakit pinupunasan ang metal bago pinturahan?",
+            "options": [
+              "para dumikit nang maayos ang pintura",
+              "para kuminang",
+              "para bumigat",
+              "para lumamig"
+            ],
+            "correct_answer": "para dumikit nang maayos ang pintura"
+          },
+          {
+            "question": "Ano ang dapat isuot sa pagkuskos ng kalawang?",
+            "options": [
+              "guwantes at salaming pangkaligtasan",
+              "tsinelas lang",
+              "sombrero lang at tsinelas na goma",
+              "wala"
+            ],
+            "correct_answer": "guwantes at salaming pangkaligtasan"
+          },
+          {
+            "question": "Ano ang primer?",
+            "options": [
+              "unang patong na pinturang panlaban sa kalawang",
+              "huling hakbang na paghuhugas",
+              "uri ng martilyo",
+              "uri ng turnilyo"
+            ],
+            "correct_answer": "unang patong na pinturang panlaban sa kalawang"
+          },
+          {
+            "question": "Alin ang gawa sa metal?",
+            "options": [
+              "gripo",
+              "basket na kawayan",
+              "unan",
+              "papel"
+            ],
+            "correct_answer": "gripo"
+          },
+          {
+            "question": "Ano ang pakinabang ng pagkukumpuni ng gamit na metal?",
+            "options": [
+              "tumatagal at nakatitipid",
+              "nasisira agad",
+              "nasasayang ang pera",
+              "bumibigat lang"
+            ],
+            "correct_answer": "tumatagal at nakatitipid"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 📋 GMRC — Pagsunod sa Alituntunin ng Pamayanan\n\nAng **alituntunin** ay mga **tuntunin o patakaran** na ginawa para sa **kaayusan**, **kalinisan** at **kaligtasan** ng lahat. 🏘️\n\n## 📌 Halimbawa ng Alituntunin\n- **Curfew** para sa mga bata\n- **Bawal magtapon ng basura** sa kalye at ilog\n- **Paghihiwalay ng basura** (nabubulok at di-nabubulok)\n- **Bawal mag-ingay** sa gabi\n- **Tumawid sa tamang tawiran**\n- **Bawal manigarilyo** sa pampublikong lugar\n\n## ✅ Bakit Sumunod?\n- **Maayos** at **ligtas** ang pamayanan\n- **Iginagalang** ang karapatan ng iba\n- Naiiwasan ang **multa** o parusa\n\n## 💡 Kahit Walang Nakatingin\nAng tunay na **disiplina** ay pagsunod **kahit walang nakakakita**.\n\n**Mahahalagang salita:** alituntunin, disiplina, curfew, kaayusan",
+        "quiz": [
+          {
+            "question": "Ano ang alituntunin?",
+            "options": [
+              "patakaran para sa kaayusan",
+              "laro sa kalye",
+              "pagkain sa pista",
+              "kanta tuwing umaga sa barangay"
+            ],
+            "correct_answer": "patakaran para sa kaayusan"
+          },
+          {
+            "question": "Ano ang curfew?",
+            "options": [
+              "oras na dapat nasa bahay na ang bata",
+              "oras ng kainan",
+              "oras ng palaro",
+              "oras ng pagbubukas ng palengke tuwing Linggo"
+            ],
+            "correct_answer": "oras na dapat nasa bahay na ang bata"
+          },
+          {
+            "question": "Bakit may alituntunin sa paghihiwalay ng basura?",
+            "options": [
+              "para mas madaling i-recycle at maging malinis",
+              "para mapagod ang tao",
+              "para dumami ang basura",
+              "para maging mas mabaho ang kalye"
+            ],
+            "correct_answer": "para mas madaling i-recycle at maging malinis"
+          },
+          {
+            "question": "Ano ang tunay na disiplina?",
+            "options": [
+              "pagsunod kahit walang nakatingin",
+              "pagsunod lang kapag may pulis o tanod sa paligid",
+              "pagsunod kapag may premyo",
+              "hindi pagsunod kailanman"
+            ],
+            "correct_answer": "pagsunod kahit walang nakatingin"
+          },
+          {
+            "question": "Hatinggabi na at nagpapatugtog nang malakas ang kapitbahay. Anong alituntunin ang nilalabag?",
+            "options": [
+              "bawal mag-ingay sa gabi",
+              "curfew ng bata",
+              "paghihiwalay ng basura",
+              "pagtawid sa tamang tawiran"
+            ],
+            "correct_answer": "bawal mag-ingay sa gabi"
+          },
+          {
+            "question": "May balat ng kendi ka at walang basurahan. Ano ang gagawin mo?",
+            "options": [
+              "itago sa bulsa at itapon mamaya",
+              "itapon sa kalye",
+              "isiksik sa halaman",
+              "ihulog sa kanal kapag walang nakakita"
+            ],
+            "correct_answer": "itago sa bulsa at itapon mamaya"
+          },
+          {
+            "question": "Ano ang maaaring mangyari kapag lumabag sa alituntunin?",
+            "options": [
+              "magmulta o maparusahan",
+              "mabigyan ng premyo",
+              "maging sikat",
+              "walang mangyayari kailanman"
+            ],
+            "correct_answer": "magmulta o maparusahan"
+          },
+          {
+            "question": "Saan dapat tumawid sa kalsada?",
+            "options": [
+              "sa tamang tawiran",
+              "kahit saan",
+              "sa gitna ng mga kotse",
+              "sa ilalim ng tulay ng sasakyan"
+            ],
+            "correct_answer": "sa tamang tawiran"
+          },
+          {
+            "question": "Alin ang HINDI pagsunod sa alituntunin?",
+            "options": [
+              "Manigarilyo sa parke na may karatulang bawal",
+              "Ihiwalay ang basura",
+              "Umuwi bago ang curfew",
+              "Tumawid sa pedestrian lane"
+            ],
+            "correct_answer": "Manigarilyo sa parke na may karatulang bawal"
+          },
+          {
+            "question": "Bakit sumusunod tayo sa alituntunin ng pamayanan?",
+            "options": [
+              "para sa kaayusan at kaligtasan ng lahat",
+              "para lang hindi mapagalitan",
+              "para mapagod",
+              "para magalit ang iba"
+            ],
+            "correct_answer": "para sa kaayusan at kaligtasan ng lahat"
+          },
+          {
+            "question": "Nakita mong itinatapon ng kalaro ang plastik sa ilog. Ano ang gagawin mo?",
+            "options": [
+              "Paalalahanan siya nang magalang",
+              "Gayahin siya",
+              "Tumawa",
+              "Magtapon din ng mas maraming plastik sa ilog"
+            ],
+            "correct_answer": "Paalalahanan siya nang magalang"
+          },
+          {
+            "question": "Sino ang gumagawa ng alituntunin ng barangay?",
+            "options": [
+              "mga opisyal ng barangay",
+              "mga bata sa palaruan",
+              "mga turista",
+              "mga tindero at mamimili sa mall"
+            ],
+            "correct_answer": "mga opisyal ng barangay"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🚦 MAPEH (Health) — Road Safety\n\nRoads can be **dangerous**. Follow the rules to stay safe! 🚸\n\n## 🚶 As a Pedestrian\n- Use the **pedestrian lane** (zebra crossing) or **overpass**\n- **Stop, look left-right-left, listen** before crossing\n- **Walk, don't run**\n- Walk on the **sidewalk**; if none, walk **facing traffic**\n\n## 🚦 Traffic Lights\n- 🔴 **Red** — stop\n- 🟡 **Yellow** — get ready / slow down\n- 🟢 **Green** — go (still look first!)\n\n## 🚗 As a Passenger\n- Wear a **seatbelt**\n- Kids under 12 sit in the **back** (Child Safety in Motor Vehicles Act)\n- **Don't** put your head or arms out\n- **Wear a helmet** on a motorcycle or bike\n\n## 📵 Stay Focused\n**No phones or earphones** while crossing.\n\n**Key words:** pedestrian, sidewalk, seatbelt, helmet, traffic light",
+        "quiz": [
+          {
+            "question": "Where should you cross the street?",
+            "options": [
+              "pedestrian lane",
+              "in the middle of the road",
+              "between parked cars",
+              "anywhere when the road looks empty"
+            ],
+            "correct_answer": "pedestrian lane"
+          },
+          {
+            "question": "What should you do before crossing?",
+            "options": [
+              "stop, look left-right-left, listen",
+              "run quickly",
+              "close your eyes",
+              "look at your phone"
+            ],
+            "correct_answer": "stop, look left-right-left, listen"
+          },
+          {
+            "question": "What does a red traffic light mean?",
+            "options": [
+              "stop",
+              "go",
+              "speed up",
+              "turn around and go home"
+            ],
+            "correct_answer": "stop"
+          },
+          {
+            "question": "What does a yellow light mean?",
+            "options": [
+              "get ready or slow down",
+              "go faster",
+              "stop forever",
+              "dance"
+            ],
+            "correct_answer": "get ready or slow down"
+          },
+          {
+            "question": "What should you always wear in a car?",
+            "options": [
+              "seatbelt",
+              "sunglasses",
+              "a hat",
+              "earphones playing loud music"
+            ],
+            "correct_answer": "seatbelt"
+          },
+          {
+            "question": "Where should children under 12 sit in a car?",
+            "options": [
+              "in the back seat",
+              "on the driver's lap",
+              "in the front seat",
+              "on the roof"
+            ],
+            "correct_answer": "in the back seat"
+          },
+          {
+            "question": "What should you wear when riding a bike?",
+            "options": [
+              "helmet",
+              "slippers",
+              "a cape",
+              "a big backpack full of books"
+            ],
+            "correct_answer": "helmet"
+          },
+          {
+            "question": "If there is no sidewalk, how should you walk?",
+            "options": [
+              "facing traffic",
+              "with your back to traffic",
+              "in the middle",
+              "zigzagging across"
+            ],
+            "correct_answer": "facing traffic"
+          },
+          {
+            "question": "Why shouldn't you use earphones while crossing?",
+            "options": [
+              "you might not hear cars",
+              "they get wet",
+              "they break easily",
+              "they are too loud for others"
+            ],
+            "correct_answer": "you might not hear cars"
+          },
+          {
+            "question": "Why should you walk, not run, across the street?",
+            "options": [
+              "you might trip or surprise drivers",
+              "running is faster",
+              "walking is boring",
+              "cars like running kids"
+            ],
+            "correct_answer": "you might trip or surprise drivers"
+          },
+          {
+            "question": "What is a pedestrian?",
+            "options": [
+              "a person walking",
+              "a car driver",
+              "a traffic light",
+              "a bus"
+            ],
+            "correct_answer": "a person walking"
+          },
+          {
+            "question": "Should you put your arm out of a moving jeepney?",
+            "options": [
+              "no, never",
+              "yes, to feel the wind",
+              "only on highways",
+              "only when it's sunny"
+            ],
+            "correct_answer": "no, never"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Encyclopedia topics are in **ABC order**\n- **Volumes** · **guide words** · **index**\n- People by **last name** · use a **keyword** · notes in your own words\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which volume would have \"Philippine Eagle\"?",
+            "options": [
+              "P",
+              "E",
+              "B",
+              "A"
+            ],
+            "correct_answer": "P"
+          },
+          {
+            "question": "Under which letter would you find \"Bonifacio, Andres\"?",
+            "options": [
+              "B",
+              "A",
+              "R",
+              "K"
+            ],
+            "correct_answer": "B"
+          },
+          {
+            "question": "Guide words are \"Ocean\" and \"Owl.\" Which topic is on the page?",
+            "options": [
+              "Orange",
+              "Penguin",
+              "Nest",
+              "Apple"
+            ],
+            "correct_answer": "Orange"
+          },
+          {
+            "question": "What is the best keyword for \"Why do leaves change color?\"",
+            "options": [
+              "leaves",
+              "why",
+              "do",
+              "change"
+            ],
+            "correct_answer": "leaves"
+          },
+          {
+            "question": "Which part of an encyclopedia set tells you where to find a topic?",
+            "options": [
+              "index",
+              "cover",
+              "spine",
+              "the first page of volume A"
+            ],
+            "correct_answer": "index"
+          },
+          {
+            "question": "What are the words at the top of each encyclopedia page called?",
+            "options": [
+              "guide words",
+              "titles",
+              "captions",
+              "page numbers"
+            ],
+            "correct_answer": "guide words"
+          },
+          {
+            "question": "Which is a good use of an encyclopedia?",
+            "options": [
+              "finding facts for a report",
+              "writing a diary",
+              "playing games",
+              "drawing cartoons for fun on weekends"
+            ],
+            "correct_answer": "finding facts for a report"
+          },
+          {
+            "question": "You copied a whole paragraph word for word. What should you do instead?",
+            "options": [
+              "write notes in your own words",
+              "copy more",
+              "change only one word",
+              "skip the topic"
+            ],
+            "correct_answer": "write notes in your own words"
+          },
+          {
+            "question": "Volumes: S, T, U–V, W–Z. Where is \"Volcano\"?",
+            "options": [
+              "U–V",
+              "W–Z",
+              "T",
+              "S"
+            ],
+            "correct_answer": "U–V"
+          },
+          {
+            "question": "What is an online encyclopedia?",
+            "options": [
+              "a website with facts on many topics",
+              "a game app",
+              "a chat room",
+              "a music player"
+            ],
+            "correct_answer": "a website with facts on many topics"
+          },
+          {
+            "question": "Which topic comes first in ABC order?",
+            "options": [
+              "Carabao",
+              "Coconut",
+              "Crab",
+              "Cow"
+            ],
+            "correct_answer": "Carabao"
+          },
+          {
+            "question": "Why are encyclopedias arranged alphabetically?",
+            "options": [
+              "to find topics quickly",
+              "to look pretty",
+              "to make the books heavier to carry",
+              "to hide topics"
+            ],
+            "correct_answer": "to find topics quickly"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- Percent → decimal, then multiply: 35% of 80 = 0.35 × 80 = 28\n- Use 10%, 5%, 1% to build other percents\n- Discount = % × price · Sale price = price − discount\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is 45% of 60?",
+            "options": [
+              "27",
+              "45",
+              "33",
+              "2.7"
+            ],
+            "correct_answer": "27"
+          },
+          {
+            "question": "What is 15% of 80?",
+            "options": [
+              "12",
+              "15",
+              "8",
+              "120"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "What is 2% of 350?",
+            "options": [
+              "7",
+              "2",
+              "35",
+              "70"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "What is 80% of 25?",
+            "options": [
+              "20",
+              "80",
+              "5",
+              "200"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Which decimal do you multiply by to find 65%?",
+            "options": [
+              "0.65",
+              "6.5",
+              "65",
+              "0.065"
+            ],
+            "correct_answer": "0.65"
+          },
+          {
+            "question": "A ₱600 pair of shoes is 15% off. How much is the discount?",
+            "options": [
+              "₱90",
+              "₱15",
+              "₱510",
+              "₱60"
+            ],
+            "correct_answer": "₱90"
+          },
+          {
+            "question": "A ₱600 pair of shoes is 15% off. What is the sale price?",
+            "options": [
+              "₱510",
+              "₱90",
+              "₱585",
+              "₱615"
+            ],
+            "correct_answer": "₱510"
+          },
+          {
+            "question": "In a class of 50, 30% wear glasses. How many wear glasses?",
+            "options": [
+              "15",
+              "30",
+              "35",
+              "20"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Leo spent 40% of his ₱150 allowance. How much did he spend?",
+            "options": [
+              "₱60",
+              "₱40",
+              "₱90",
+              "₱110"
+            ],
+            "correct_answer": "₱60"
+          },
+          {
+            "question": "Which is greater: 20% of 90 or 30% of 50?",
+            "options": [
+              "20% of 90",
+              "30% of 50",
+              "they are equal",
+              "you can't tell"
+            ],
+            "correct_answer": "20% of 90"
+          },
+          {
+            "question": "To find 5% of a number, you can take half of ___.",
+            "options": [
+              "10%",
+              "50%",
+              "1%",
+              "25%"
+            ],
+            "correct_answer": "10%"
+          },
+          {
+            "question": "A farmer harvested 400 mangoes. 5% were spoiled. How many were spoiled?",
+            "options": [
+              "20",
+              "5",
+              "40",
+              "380"
+            ],
+            "correct_answer": "20"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Pokus sa ganapan (lokatibo): paksa = **lugar ng kilos**\n- Panlapi: **-an/-han, pag-...-an, pinag-...-an**\n- Itanong: **\"Saan?\"**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Pinagsampayan ni Lola ang alambre.\" Ano ang paksa?",
+            "options": [
+              "ang alambre",
+              "Lola",
+              "pinagsampayan",
+              "ang mga damit na sinampay"
+            ],
+            "correct_answer": "ang alambre"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus sa ganapan?",
+            "options": [
+              "pinaghugasan",
+              "naghugas",
+              "hinugasan",
+              "maghuhugas kami mamaya"
+            ],
+            "correct_answer": "pinaghugasan"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng paksa sa pokus sa ganapan?",
+            "options": [
+              "Saan?",
+              "Bakit?",
+              "Para kanino?",
+              "Sino ang gumawa ng kilos?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Gawing pokus sa ganapan: \"Nag-aral si Ben sa mesa.\"",
+            "options": [
+              "Pinag-aralan ni Ben ang mesa.",
+              "Nag-aral ang mesa kay Ben.",
+              "Ikinaaral ni Ben ang mesa.",
+              "Si Ben ay nag-aral nang mabuti sa mesa kagabi."
+            ],
+            "correct_answer": "Pinag-aralan ni Ben ang mesa."
+          },
+          {
+            "question": "\"Pinagtulugan ng pusa ang kahon.\" Saan natulog ang pusa?",
+            "options": [
+              "sa kahon",
+              "sa kama",
+              "sa labas",
+              "sa kandungan ng may-ari"
+            ],
+            "correct_answer": "sa kahon"
+          },
+          {
+            "question": "Anong pokus ang \"Ikinatuwa ko ang regalo\"?",
+            "options": [
+              "sanhi",
+              "ganapan",
+              "aktor",
+              "layon"
+            ],
+            "correct_answer": "sanhi"
+          },
+          {
+            "question": "Alin ang nasa pokus sa ganapan?",
+            "options": [
+              "Pinagtaniman ng mga bata ang paso.",
+              "Nagtanim ang mga bata.",
+              "Itinanim ng mga bata ang buto.",
+              "Masipag magtanim ang mga bata sa paaralan."
+            ],
+            "correct_answer": "Pinagtaniman ng mga bata ang paso."
+          },
+          {
+            "question": "Ano ang tawag sa pokus sa ganapan sa ibang pangalan?",
+            "options": [
+              "lokatibo",
+              "kosatibo",
+              "instrumental",
+              "direksiyonal"
+            ],
+            "correct_answer": "lokatibo"
+          },
+          {
+            "question": "\"___ ng mga mangingisda ang dagat.\" (pokus sa ganapan)",
+            "options": [
+              "Pinangisdaan",
+              "Nangisda",
+              "Mangingisda",
+              "Ikinangisda nila"
+            ],
+            "correct_answer": "Pinangisdaan"
+          },
+          {
+            "question": "Sa \"Naglaro ang mga bata sa bakuran,\" ano ang paksa?",
+            "options": [
+              "ang mga bata",
+              "bakuran",
+              "naglaro",
+              "ang laruan"
+            ],
+            "correct_answer": "ang mga bata"
+          },
+          {
+            "question": "Anong panlapi ang nasa \"pinaglutuan\"?",
+            "options": [
+              "pinag-...-an",
+              "um-",
+              "ika-",
+              "ma-"
+            ],
+            "correct_answer": "pinag-...-an"
+          },
+          {
+            "question": "Bakit pokus sa ganapan ang \"Pinagsulatan ni Ana ang kuwaderno\"?",
+            "options": [
+              "ang paksa ay ang lugar ng pagsulat",
+              "ang paksa ay si Ana",
+              "ang paksa ay ang dahilan",
+              "walang paksa ang pangungusap"
+            ],
+            "correct_answer": "ang paksa ay ang lugar ng pagsulat"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **TCWS 1–5**: higher number = stronger winds and more damage\n- Signal 3: classes suspended · Signal 4–5: evacuate risky areas\n- Rainfall: **yellow → orange → red**\n- Get updates from PAGASA, radio, TV, LGU\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which signal has the strongest winds?",
+            "options": [
+              "Signal 5",
+              "Signal 1",
+              "Signal 2",
+              "Signal 3"
+            ],
+            "correct_answer": "Signal 5"
+          },
+          {
+            "question": "Put rainfall warnings from lowest to highest.",
+            "options": [
+              "yellow, orange, red",
+              "red, orange, yellow",
+              "orange, yellow, red",
+              "yellow, red, orange"
+            ],
+            "correct_answer": "yellow, orange, red"
+          },
+          {
+            "question": "Signal 1 is raised. What should you do?",
+            "options": [
+              "stay alert and listen to updates",
+              "evacuate right away",
+              "go to the beach",
+              "ignore the news and go out to play"
+            ],
+            "correct_answer": "stay alert and listen to updates"
+          },
+          {
+            "question": "What happens to classes at Signal 3?",
+            "options": [
+              "usually suspended",
+              "longer hours",
+              "outdoor field trip",
+              "a party"
+            ],
+            "correct_answer": "usually suspended"
+          },
+          {
+            "question": "A red rainfall warning is up. What should people near rivers do?",
+            "options": [
+              "evacuate to higher ground",
+              "go fishing",
+              "build sandcastles",
+              "stay by the river to watch the water"
+            ],
+            "correct_answer": "evacuate to higher ground"
+          },
+          {
+            "question": "Who announces the TCWS?",
+            "options": [
+              "PAGASA",
+              "the barangay store",
+              "a TV actor",
+              "a chain message"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "What does a higher signal number tell you?",
+            "options": [
+              "stronger winds",
+              "less rain",
+              "a sunny day",
+              "cooler air"
+            ],
+            "correct_answer": "stronger winds"
+          },
+          {
+            "question": "Which is a reliable source for storm news?",
+            "options": [
+              "PAGASA's official page",
+              "an unknown chat group",
+              "a prank video",
+              "a meme shared by a stranger"
+            ],
+            "correct_answer": "PAGASA's official page"
+          },
+          {
+            "question": "What kind of damage comes with Signal 4?",
+            "options": [
+              "very heavy damage",
+              "no damage",
+              "only a light breeze",
+              "only clouds"
+            ],
+            "correct_answer": "very heavy damage"
+          },
+          {
+            "question": "A yellow rainfall warning means ___.",
+            "options": [
+              "flooding possible in low areas",
+              "serious flooding everywhere",
+              "no rain",
+              "snow"
+            ],
+            "correct_answer": "flooding possible in low areas"
+          },
+          {
+            "question": "Why is it important to know storm signals?",
+            "options": [
+              "to prepare and stay safe",
+              "to skip school for fun",
+              "to scare people",
+              "it isn't important for kids at all"
+            ],
+            "correct_answer": "to prepare and stay safe"
+          },
+          {
+            "question": "What should a family prepare before a strong typhoon?",
+            "options": [
+              "go bag with water, food and flashlight",
+              "beach toys",
+              "kites",
+              "party balloons"
+            ],
+            "correct_answer": "go bag with water, food and flashlight"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- Isinilang: **Nob. 30, 1863**, Tondo · nagtinda ng abaniko at baston\n- Nagbasa ng maraming aklat · itinatag ang **Katipunan** · **Supremo**\n- **Sigaw sa Pugad Lawin** (Ago. 1896): pinunit ang sedula\n- Namatay: **Mayo 10, 1897**, Maragondon, Cavite\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saang lugar isinilang si Bonifacio?",
+            "options": [
+              "Tondo",
+              "Calamba",
+              "Kawit",
+              "Dapitan"
+            ],
+            "correct_answer": "Tondo"
+          },
+          {
+            "question": "Ano ang tawag kay Bonifacio bilang pinuno?",
+            "options": [
+              "Supremo",
+              "Hari",
+              "Datu",
+              "Obispo ng Maynila"
+            ],
+            "correct_answer": "Supremo"
+          },
+          {
+            "question": "Ano ang pinunit sa Sigaw sa Pugad Lawin?",
+            "options": [
+              "sedula",
+              "watawat",
+              "Noli Me Tangere",
+              "mapa"
+            ],
+            "correct_answer": "sedula"
+          },
+          {
+            "question": "Ano ang sedula?",
+            "options": [
+              "katibayan ng pagbabayad ng buwis sa Espanya",
+              "watawat ng Katipunan",
+              "liham ni Rizal",
+              "pahayagan"
+            ],
+            "correct_answer": "katibayan ng pagbabayad ng buwis sa Espanya"
+          },
+          {
+            "question": "Paano natuto si Bonifacio kahit hindi nakatapos?",
+            "options": [
+              "sa pagbabasa ng aklat",
+              "sa paglalaro",
+              "sa panonood ng palabas sa teatro",
+              "sa pagtulog"
+            ],
+            "correct_answer": "sa pagbabasa ng aklat"
+          },
+          {
+            "question": "Anong taon namatay si Bonifacio?",
+            "options": [
+              "1897",
+              "1896",
+              "1898",
+              "1863"
+            ],
+            "correct_answer": "1897"
+          },
+          {
+            "question": "Saang lalawigan namatay si Bonifacio?",
+            "options": [
+              "Cavite",
+              "Bulacan",
+              "Laguna",
+              "Batangas"
+            ],
+            "correct_answer": "Cavite"
+          },
+          {
+            "question": "Kailan ang pambansang pista opisyal para kay Bonifacio?",
+            "options": [
+              "Nobyembre 30",
+              "Disyembre 30",
+              "Hunyo 12",
+              "Hunyo 19"
+            ],
+            "correct_answer": "Nobyembre 30"
+          },
+          {
+            "question": "Bakit nagtinda si Bonifacio noong bata pa?",
+            "options": [
+              "para buhayin ang mga kapatid",
+              "para bumili ng laruan",
+              "para magbakasyon",
+              "para sumikat"
+            ],
+            "correct_answer": "para buhayin ang mga kapatid"
+          },
+          {
+            "question": "Ano ang simula ng Himagsikang Pilipino?",
+            "options": [
+              "Sigaw sa Pugad Lawin",
+              "pagdating ni Magellan",
+              "Kasunduan sa Paris",
+              "pagbukas ng Suez Canal"
+            ],
+            "correct_answer": "Sigaw sa Pugad Lawin"
+          },
+          {
+            "question": "Ano ang aral sa buhay ni Bonifacio?",
+            "options": [
+              "Kahit mahirap, kayang maglingkod sa bayan",
+              "Mayaman lang ang nagiging bayani",
+              "Huwag nang mag-aral",
+              "Sumuko kapag mahirap"
+            ],
+            "correct_answer": "Kahit mahirap, kayang maglingkod sa bayan"
+          },
+          {
+            "question": "Anong samahan ang itinatag ni Bonifacio noong 1892?",
+            "options": [
+              "Katipunan",
+              "La Liga Filipina",
+              "Propaganda",
+              "Kongreso"
+            ],
+            "correct_answer": "Katipunan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **Sprites** act · **Backdrops** set the scene · the **Stage** shows both\n- Add: Choose a Sprite / Choose a Backdrop · **Paint** or **Upload**\n- Each sprite has its own scripts · **when backdrop switches to** starts scene actions\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which shows the scene's background?",
+            "options": [
+              "backdrop",
+              "sprite",
+              "block",
+              "script of a sprite"
+            ],
+            "correct_answer": "backdrop"
+          },
+          {
+            "question": "Which acts and moves on the stage?",
+            "options": [
+              "sprite",
+              "backdrop",
+              "menu",
+              "file"
+            ],
+            "correct_answer": "sprite"
+          },
+          {
+            "question": "How do you add a picture from your computer as a sprite?",
+            "options": [
+              "Upload",
+              "Paint",
+              "Delete",
+              "Hide"
+            ],
+            "correct_answer": "Upload"
+          },
+          {
+            "question": "Which tab do you use to draw a new costume?",
+            "options": [
+              "Costumes",
+              "Code",
+              "Sounds",
+              "Settings"
+            ],
+            "correct_answer": "Costumes"
+          },
+          {
+            "question": "Your story moves from a house to a park. Which block helps?",
+            "options": [
+              "switch backdrop to Park",
+              "move 10 steps",
+              "say Park",
+              "play sound Park Birds until done"
+            ],
+            "correct_answer": "switch backdrop to Park"
+          },
+          {
+            "question": "Which block makes a sprite act when the scene changes?",
+            "options": [
+              "when backdrop switches to",
+              "when green flag clicked",
+              "when key pressed",
+              "forever"
+            ],
+            "correct_answer": "when backdrop switches to"
+          },
+          {
+            "question": "You have a cat and a dog sprite. Where do you put the dog's code?",
+            "options": [
+              "in the dog's own scripts",
+              "in the cat's scripts",
+              "in the backdrop only",
+              "nowhere"
+            ],
+            "correct_answer": "in the dog's own scripts"
+          },
+          {
+            "question": "What is the stage?",
+            "options": [
+              "the area where the project plays",
+              "the block menu",
+              "the paint brush",
+              "the list of sounds in the Sounds tab"
+            ],
+            "correct_answer": "the area where the project plays"
+          },
+          {
+            "question": "Which button picks a new background?",
+            "options": [
+              "Choose a Backdrop",
+              "Choose a Sprite",
+              "Choose a Sound",
+              "Choose a Block"
+            ],
+            "correct_answer": "Choose a Backdrop"
+          },
+          {
+            "question": "How many backdrops can a project have?",
+            "options": [
+              "many",
+              "only one",
+              "none",
+              "exactly two"
+            ],
+            "correct_answer": "many"
+          },
+          {
+            "question": "Which is a good sprite for an ocean scene?",
+            "options": [
+              "a fish",
+              "a cactus",
+              "a snowman",
+              "a bus"
+            ],
+            "correct_answer": "a fish"
+          },
+          {
+            "question": "Where is the Choose a Sprite button?",
+            "options": [
+              "bottom right of the screen",
+              "top of the code area",
+              "inside the Sounds tab next to the volume",
+              "in the File menu"
+            ],
+            "correct_answer": "bottom right of the screen"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- Sira: kalawang, maluwag na turnilyo/bolt, baluktot, maingay na bisagra\n- Gamit: distornilyador, liyabe, plais, martilyo, wire brush/liha, langis, primer\n- Kalawang: kuskusin → punasan → primer → pintura\n- Guwantes at salamin; may kasamang nakatatanda\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kulay-kapeng sira sa bakal na nababasa?",
+            "options": [
+              "kalawang",
+              "amag",
+              "bukbok",
+              "anay sa kahoy"
+            ],
+            "correct_answer": "kalawang"
+          },
+          {
+            "question": "Ano ang panghigpit ng bolt?",
+            "options": [
+              "liyabe",
+              "lagari",
+              "pintura",
+              "sandok"
+            ],
+            "correct_answer": "liyabe"
+          },
+          {
+            "question": "Ano ang gagawin sa maingay na bisagra?",
+            "options": [
+              "langisan",
+              "basain",
+              "pinturahan agad",
+              "pukpukin"
+            ],
+            "correct_answer": "langisan"
+          },
+          {
+            "question": "Ayusin ang pag-alis ng kalawang: (A) Pinturahan (B) Kuskusin (C) Lagyan ng primer",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "Bakit nilalagyan ng primer?",
+            "options": [
+              "para hindi agad kalawangin",
+              "para kuminang lang sa araw",
+              "para bumigat",
+              "para lumambot"
+            ],
+            "correct_answer": "para hindi agad kalawangin"
+          },
+          {
+            "question": "Anong kasangkapan ang pang-ikot ng turnilyo?",
+            "options": [
+              "distornilyador",
+              "liyabe",
+              "martilyo",
+              "lagaring pangkahoy"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang proteksiyon sa mata habang nagkukuskos?",
+            "options": [
+              "salaming pangkaligtasan",
+              "sombrero",
+              "tuwalya",
+              "maskara sa pista ng bayan"
+            ],
+            "correct_answer": "salaming pangkaligtasan"
+          },
+          {
+            "question": "Alin ang gamit na metal sa bahay?",
+            "options": [
+              "bisagra ng pinto",
+              "unan",
+              "basket na kawayan",
+              "kumot"
+            ],
+            "correct_answer": "bisagra ng pinto"
+          },
+          {
+            "question": "Ano ang mangyayari kung hindi aalisin ang kalawang?",
+            "options": [
+              "lalala at masisira ang metal",
+              "gaganda ang metal",
+              "titibay ang metal",
+              "walang mangyayari"
+            ],
+            "correct_answer": "lalala at masisira ang metal"
+          },
+          {
+            "question": "Bakit pinupunasan ang alikabok bago magpintura?",
+            "options": [
+              "para kumapit ang pintura",
+              "para lumamig",
+              "para bumigat",
+              "para mabasa at lumambot ang metal"
+            ],
+            "correct_answer": "para kumapit ang pintura"
+          },
+          {
+            "question": "Ano ang gamit ng plais?",
+            "options": [
+              "paghawak at pagbaluktot ng maliit na metal",
+              "pagpipinta",
+              "paglilinis ng sahig",
+              "pagsukat"
+            ],
+            "correct_answer": "paghawak at pagbaluktot ng maliit na metal"
+          },
+          {
+            "question": "Ano ang pakinabang ng pagkukumpuni ng sirang gate?",
+            "options": [
+              "tumatagal at nakatitipid",
+              "nasasayang ang pera",
+              "nasisira agad",
+              "walang silbi"
+            ],
+            "correct_answer": "tumatagal at nakatitipid"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Alituntunin: curfew, bawal magkalat, paghihiwalay ng basura, bawal mag-ingay sa gabi, tamang tawiran, bawal manigarilyo\n- Para sa kaayusan, kaligtasan at paggalang sa iba\n- Disiplina = sumunod kahit walang nakatingin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng alituntunin ng pamayanan?",
+            "options": [
+              "kaayusan at kaligtasan",
+              "pagpapahirap sa tao",
+              "pagpaparami ng basura",
+              "pag-iingay sa gabi habang tulog ang lahat"
+            ],
+            "correct_answer": "kaayusan at kaligtasan"
+          },
+          {
+            "question": "Alin ang alituntunin sa basura?",
+            "options": [
+              "ihiwalay ang nabubulok at di-nabubulok",
+              "itapon sa ilog",
+              "sunugin ang plastik",
+              "itambak sa kalye"
+            ],
+            "correct_answer": "ihiwalay ang nabubulok at di-nabubulok"
+          },
+          {
+            "question": "Lampas na sa curfew at nasa labas ka pa. Ano ang dapat gawin?",
+            "options": [
+              "umuwi agad",
+              "maglaro pa",
+              "magtago",
+              "pumunta sa ibang kalye"
+            ],
+            "correct_answer": "umuwi agad"
+          },
+          {
+            "question": "Ano ang disiplina?",
+            "options": [
+              "pagsunod kahit walang nakatingin",
+              "pagsunod kapag may premyo",
+              "pagsuway kapag walang nakakakita",
+              "pagtatago"
+            ],
+            "correct_answer": "pagsunod kahit walang nakatingin"
+          },
+          {
+            "question": "Saan dapat tumawid ang tao?",
+            "options": [
+              "sa pedestrian lane",
+              "kahit saan",
+              "sa gitna ng trapik",
+              "sa likod ng bus"
+            ],
+            "correct_answer": "sa pedestrian lane"
+          },
+          {
+            "question": "May karatulang \"Bawal Magtapon ng Basura Dito.\" Ano ang gagawin mo?",
+            "options": [
+              "sundin ito",
+              "magtapon pa rin",
+              "tanggalin ang karatula",
+              "magtapon nang palihim"
+            ],
+            "correct_answer": "sundin ito"
+          },
+          {
+            "question": "Ano ang mangyayari sa pamayanang walang sumusunod sa alituntunin?",
+            "options": [
+              "magulo at marumi",
+              "malinis at maayos",
+              "tahimik",
+              "ligtas"
+            ],
+            "correct_answer": "magulo at marumi"
+          },
+          {
+            "question": "Bakit bawal mag-ingay sa gabi?",
+            "options": [
+              "natutulog na ang mga kapitbahay",
+              "para malungkot sila",
+              "walang dahilan",
+              "para lang may tuntunin sa barangay hall"
+            ],
+            "correct_answer": "natutulog na ang mga kapitbahay"
+          },
+          {
+            "question": "Alin ang paglabag sa alituntunin?",
+            "options": [
+              "magsunog ng basura sa bakuran",
+              "ihiwalay ang basura",
+              "umuwi bago ang curfew",
+              "tumawid sa tamang tawiran"
+            ],
+            "correct_answer": "magsunog ng basura sa bakuran"
+          },
+          {
+            "question": "Sino ang nagpapatupad ng alituntunin ng barangay?",
+            "options": [
+              "barangay tanod at opisyal",
+              "mga bata",
+              "mga turista",
+              "mga hayop sa bukid"
+            ],
+            "correct_answer": "barangay tanod at opisyal"
+          },
+          {
+            "question": "Paano ka magiging huwaran sa pagsunod?",
+            "options": [
+              "sumunod at paalalahanan ang iba nang magalang",
+              "lumabag kapag walang nakakita",
+              "pagtawanan ang sumusunod",
+              "huwag pansinin ang tuntunin"
+            ],
+            "correct_answer": "sumunod at paalalahanan ang iba nang magalang"
+          },
+          {
+            "question": "Ano ang posibleng parusa sa paglabag?",
+            "options": [
+              "multa",
+              "premyo",
+              "medalya",
+              "bakasyon"
+            ],
+            "correct_answer": "multa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- Cross at the **pedestrian lane** · stop, look left-right-left, listen · walk, don't run\n- 🔴 stop · 🟡 slow down · 🟢 go (look first)\n- Seatbelt · kids under 12 in the back · helmet on bikes · no phones while crossing\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "What does a green light mean for pedestrians?",
+            "options": [
+              "go, but look first",
+              "stop",
+              "run fast without looking",
+              "sit down"
+            ],
+            "correct_answer": "go, but look first"
+          },
+          {
+            "question": "Which direction do you look first before crossing?",
+            "options": [
+              "left",
+              "up",
+              "down",
+              "behind you"
+            ],
+            "correct_answer": "left"
+          },
+          {
+            "question": "What is the zebra crossing?",
+            "options": [
+              "a pedestrian lane",
+              "a zoo animal path",
+              "a bus stop",
+              "a parking area"
+            ],
+            "correct_answer": "a pedestrian lane"
+          },
+          {
+            "question": "What should a passenger wear in a car?",
+            "options": [
+              "seatbelt",
+              "earphones",
+              "sunglasses",
+              "a cape"
+            ],
+            "correct_answer": "seatbelt"
+          },
+          {
+            "question": "Where should a 9-year-old sit in a car?",
+            "options": [
+              "back seat",
+              "front seat",
+              "driver's lap",
+              "trunk"
+            ],
+            "correct_answer": "back seat"
+          },
+          {
+            "question": "What protects your head on a bicycle?",
+            "options": [
+              "helmet",
+              "cap",
+              "hood",
+              "bandana"
+            ],
+            "correct_answer": "helmet"
+          },
+          {
+            "question": "Why is it unsafe to text while crossing?",
+            "options": [
+              "you don't watch for cars",
+              "your phone gets hot",
+              "it costs money",
+              "it is slow"
+            ],
+            "correct_answer": "you don't watch for cars"
+          },
+          {
+            "question": "There is no sidewalk. How should you walk?",
+            "options": [
+              "facing oncoming traffic",
+              "in the middle of the road",
+              "with your back to cars",
+              "zigzag"
+            ],
+            "correct_answer": "facing oncoming traffic"
+          },
+          {
+            "question": "What should you use to cross a very busy highway?",
+            "options": [
+              "overpass or pedestrian lane",
+              "jump over the barrier",
+              "run between cars",
+              "wait in the middle"
+            ],
+            "correct_answer": "overpass or pedestrian lane"
+          },
+          {
+            "question": "Why shouldn't you stick your head out of a moving vehicle?",
+            "options": [
+              "you could get hit",
+              "it's too windy",
+              "it's boring",
+              "it messes your hair"
+            ],
+            "correct_answer": "you could get hit"
+          },
+          {
+            "question": "What does a yellow traffic light tell drivers?",
+            "options": [
+              "slow down and get ready to stop",
+              "go faster",
+              "honk",
+              "turn on the radio"
+            ],
+            "correct_answer": "slow down and get ready to stop"
+          },
+          {
+            "question": "Who is a pedestrian?",
+            "options": [
+              "someone walking on the road",
+              "a jeepney driver",
+              "a traffic enforcer's car",
+              "a bus"
+            ],
+            "correct_answer": "someone walking on the road"
+          }
+        ]
+      }
+    }
+  }
+}

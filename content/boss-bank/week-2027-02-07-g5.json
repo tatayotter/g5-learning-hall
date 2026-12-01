@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Using an Encyclopedia",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In which volume would you look up \"Tarsier\"?",
+          "options": [
+            "T",
+            "S",
+            "R",
+            "the index card for animals"
+          ],
+          "correct_answer": "T"
+        },
+        {
+          "tier": 1,
+          "question": "What helps you find a topic in many volumes at once?",
+          "options": [
+            "index",
+            "cover",
+            "spine",
+            "the picture on the first page"
+          ],
+          "correct_answer": "index"
+        },
+        {
+          "tier": 2,
+          "question": "Guide words: \"Mango\" and \"Map.\" Which topic is on this page?",
+          "options": [
+            "Manila",
+            "Mars",
+            "Melon",
+            "Lizard"
+          ],
+          "correct_answer": "Manila"
+        },
+        {
+          "tier": 2,
+          "question": "Where would you find facts about Juan Luna?",
+          "options": [
+            "under L",
+            "under J",
+            "under P",
+            "under the letter of his first painting"
+          ],
+          "correct_answer": "under L"
+        },
+        {
+          "tier": 3,
+          "question": "You want facts on how rice is grown. Which keyword is best?",
+          "options": [
+            "rice",
+            "how",
+            "grown",
+            "is"
+          ],
+          "correct_answer": "rice"
+        },
+        {
+          "tier": 3,
+          "question": "An online page says it's an encyclopedia but has no author, many ads and typos. What should you do?",
+          "options": [
+            "use a trusted encyclopedia instead",
+            "copy everything from it",
+            "trust it because it says encyclopedia",
+            "share it with the class right away"
+          ],
+          "correct_answer": "use a trusted encyclopedia instead"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Finding a Percent of a Number",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is 20% of 45?",
+          "options": [
+            "9",
+            "20",
+            "4.5",
+            "25"
+          ],
+          "correct_answer": "9"
+        },
+        {
+          "tier": 1,
+          "question": "What is 1% of 900?",
+          "options": [
+            "9",
+            "90",
+            "1",
+            "0.9"
+          ],
+          "correct_answer": "9"
+        },
+        {
+          "tier": 2,
+          "question": "What is 35% of 120?",
+          "options": [
+            "42",
+            "35",
+            "85",
+            "48"
+          ],
+          "correct_answer": "42"
+        },
+        {
+          "tier": 2,
+          "question": "A ₱280 toy is 25% off. What is the sale price?",
+          "options": [
+            "₱210",
+            "₱70",
+            "₱255",
+            "₱305"
+          ],
+          "correct_answer": "₱210"
+        },
+        {
+          "tier": 3,
+          "question": "A school has 800 pupils. 45% are girls. How many are boys?",
+          "options": [
+            "440",
+            "360",
+            "45",
+            "755"
+          ],
+          "correct_answer": "440"
+        },
+        {
+          "tier": 3,
+          "question": "Store A: ₱500 bag, 30% off. Store B: ₱450 bag, 20% off. Which costs less after the discount?",
+          "options": [
+            "Store A (₱350)",
+            "Store B (₱360)",
+            "they cost the same",
+            "Store B (₱340)"
+          ],
+          "correct_answer": "Store A (₱350)"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pokus ng Pandiwa: Ganapan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sa pokus sa ganapan, ang paksa ay ang ___.",
+          "options": [
+            "lugar",
+            "gumagawa",
+            "dahilan",
+            "taong pinagbigyan ng regalo"
+          ],
+          "correct_answer": "lugar"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang pandiwang nasa pokus sa ganapan?",
+          "options": [
+            "pinagkainan",
+            "kumain",
+            "kinain",
+            "kakain kami mamayang gabi"
+          ],
+          "correct_answer": "pinagkainan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Pinagkainan ng pamilya ang mahabang mesa.\" Ano ang paksa?",
+          "options": [
+            "ang mahabang mesa",
+            "pamilya",
+            "pinagkainan",
+            "ang pagkain sa mesa"
+          ],
+          "correct_answer": "ang mahabang mesa"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nasa pokus sa ganapan?",
+          "options": [
+            "Pinagpintahan ni Leo ang pader.",
+            "Nagpinta si Leo.",
+            "Ipininta ni Leo ang larawan.",
+            "Si Leo ay mahusay magpinta ng mga larawan."
+          ],
+          "correct_answer": "Pinagpintahan ni Leo ang pader."
+        },
+        {
+          "tier": 3,
+          "question": "Gawing pokus sa ganapan: \"Nagluto si Tatay sa kalan.\"",
+          "options": [
+            "Pinaglutuan ni Tatay ang kalan.",
+            "Nagluto ang kalan kay Tatay.",
+            "Ikinaluto ni Tatay ang kalan.",
+            "Niluto ni Tatay ang kalan."
+          ],
+          "correct_answer": "Pinaglutuan ni Tatay ang kalan."
+        },
+        {
+          "tier": 3,
+          "question": "Paano naiiba ang \"Ikinatuwa ni Ana ang hardin\" sa \"Pinagtaniman ni Ana ang hardin\"?",
+          "options": [
+            "Sanhi ang una, ganapan ang ikalawa",
+            "Pareho silang ganapan",
+            "Pareho silang sanhi",
+            "Aktor ang dalawa"
+          ],
+          "correct_answer": "Sanhi ang una, ganapan ang ikalawa"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "PAGASA Storm Signals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which signal number is the highest?",
+          "options": [
+            "5",
+            "3",
+            "10",
+            "1"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 1,
+          "question": "Which rainfall warning color is the most serious?",
+          "options": [
+            "red",
+            "yellow",
+            "orange",
+            "green"
+          ],
+          "correct_answer": "red"
+        },
+        {
+          "tier": 2,
+          "question": "Signal 2 is up. What kind of damage can you expect?",
+          "options": [
+            "some damage to light houses and trees",
+            "no damage at all",
+            "only clouds",
+            "the whole city destroyed"
+          ],
+          "correct_answer": "some damage to light houses and trees"
+        },
+        {
+          "tier": 2,
+          "question": "Which warning tells people in low areas that flooding is threatening?",
+          "options": [
+            "orange",
+            "yellow",
+            "green",
+            "blue"
+          ],
+          "correct_answer": "orange"
+        },
+        {
+          "tier": 3,
+          "question": "A text says \"Signal 5 tomorrow, school canceled for a month!\" but PAGASA says Signal 1. What should you believe?",
+          "options": [
+            "PAGASA",
+            "the text message",
+            "both of them",
+            "neither, just guess"
+          ],
+          "correct_answer": "PAGASA"
+        },
+        {
+          "tier": 3,
+          "question": "Your town is under Signal 4 and a red rainfall warning. Your house is near a river. What should your family do?",
+          "options": [
+            "evacuate to a safe center now",
+            "wait until water enters the house",
+            "go out and watch the river",
+            "open all the windows and stay"
+          ],
+          "correct_answer": "evacuate to a safe center now"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Andres Bonifacio",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saang lugar isinilang si Andres Bonifacio?",
+          "options": [
+            "Tondo",
+            "Calamba",
+            "Kawit",
+            "Dapitan, Zamboanga del Norte"
+          ],
+          "correct_answer": "Tondo"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang titulo ni Bonifacio sa Katipunan?",
+          "options": [
+            "Supremo",
+            "Hari",
+            "Pangulo ng Republika",
+            "Gobernador-Heneral ng bansa"
+          ],
+          "correct_answer": "Supremo"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ginawa ng mga Katipunero sa Pugad Lawin?",
+          "options": [
+            "pinunit ang sedula",
+            "sinunog ang watawat",
+            "sumulat ng nobela",
+            "nagtayo ng paaralan para sa mga bata"
+          ],
+          "correct_answer": "pinunit ang sedula"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit natuto si Bonifacio kahit hindi nakapagtapos?",
+          "options": [
+            "masipag siyang magbasa",
+            "may tutor siya araw-araw",
+            "nag-aral siya sa Espanya",
+            "may nagturo sa kaniya sa paaralang mamahalin"
+          ],
+          "correct_answer": "masipag siyang magbasa"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang ipinahihiwatig ng pagpunit ng sedula?",
+          "options": [
+            "Hindi na susunod sa pamahalaang Espanyol",
+            "Nagbayad na sila ng buwis",
+            "Sumuko na sila",
+            "Kaibigan na nila ang Espanya"
+          ],
+          "correct_answer": "Hindi na susunod sa pamahalaang Espanyol"
+        },
+        {
+          "tier": 3,
+          "question": "Anong pagpapahalaga ang matututuhan sa kabataan ni Bonifacio?",
+          "options": [
+            "sipag at pagmamahal sa pamilya",
+            "katamaran",
+            "pagmamataas",
+            "pagiging makasarili sa lahat ng bagay"
+          ],
+          "correct_answer": "sipag at pagmamahal sa pamilya"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Backdrops and Sprites",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do we call characters in a Scratch project?",
+          "options": [
+            "sprites",
+            "backdrops",
+            "blocks",
+            "the buttons at the top of the screen"
+          ],
+          "correct_answer": "sprites"
+        },
+        {
+          "tier": 1,
+          "question": "What do we call the background of the stage?",
+          "options": [
+            "backdrop",
+            "costume",
+            "sprite",
+            "a sound clip played at the start"
+          ],
+          "correct_answer": "backdrop"
+        },
+        {
+          "tier": 2,
+          "question": "You want to draw your own spaceship sprite. What should you click?",
+          "options": [
+            "Paint",
+            "Upload",
+            "Delete",
+            "Stop"
+          ],
+          "correct_answer": "Paint"
+        },
+        {
+          "tier": 2,
+          "question": "A story goes from day to night. What should change?",
+          "options": [
+            "the backdrop",
+            "the sprite's name",
+            "the file name",
+            "the green flag color"
+          ],
+          "correct_answer": "the backdrop"
+        },
+        {
+          "tier": 3,
+          "question": "When the backdrop changes to Castle, a dragon should appear. Which blocks fit the dragon?",
+          "options": [
+            "when backdrop switches to Castle, then show",
+            "when green flag clicked, then hide forever",
+            "say Castle",
+            "move 10 steps only"
+          ],
+          "correct_answer": "when backdrop switches to Castle, then show"
+        },
+        {
+          "tier": 3,
+          "question": "You put the cat's walking code inside the dog sprite. What happens?",
+          "options": [
+            "the dog walks, not the cat",
+            "the cat walks",
+            "both walk",
+            "nothing can ever move again"
+          ],
+          "correct_answer": "the dog walks, not the cat"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagkukumpuni ng Kagamitang Metal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa mapulang-kayumangging sira sa bakal?",
+          "options": [
+            "kalawang",
+            "amag",
+            "bukbok",
+            "anay na kumakain sa kahoy"
+          ],
+          "correct_answer": "kalawang"
+        },
+        {
+          "tier": 1,
+          "question": "Anong kasangkapan ang panghigpit ng bolt?",
+          "options": [
+            "liyabe",
+            "liha",
+            "lagari",
+            "papel na pambalot"
+          ],
+          "correct_answer": "liyabe"
+        },
+        {
+          "tier": 2,
+          "question": "Ayusin: (A) Primer (B) Kuskusin ang kalawang (C) Pintura (D) Punasan",
+          "options": [
+            "B, D, A, C",
+            "A, B, C, D",
+            "C, A, D, B",
+            "D, C, B, A"
+          ],
+          "correct_answer": "B, D, A, C"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nilalangisan ang bisagra?",
+          "options": [
+            "para hindi maingay at madaling gumalaw",
+            "para kalawangin",
+            "para bumigat",
+            "para kumapit ang alikabok at dumi sa bisagra ng pinto"
+          ],
+          "correct_answer": "para hindi maingay at madaling gumalaw"
+        },
+        {
+          "tier": 3,
+          "question": "Pininturahan ni Ben ang kalawanging gate nang hindi kinuskos. Ano ang mangyayari?",
+          "options": [
+            "matutuklap ang pintura at babalik ang kalawang",
+            "mawawala ang kalawang",
+            "titibay ang gate",
+            "kikintab ito habambuhay"
+          ],
+          "correct_answer": "matutuklap ang pintura at babalik ang kalawang"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit kailangan ng salaming pangkaligtasan sa pagkukuskos ng kalawang?",
+          "options": [
+            "Maaaring tumalsik ang maliit na piraso sa mata",
+            "Para pumorma",
+            "Para hindi mapagod",
+            "Para mas mabilis matapos"
+          ],
+          "correct_answer": "Maaaring tumalsik ang maliit na piraso sa mata"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagsunod sa Alituntunin ng Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa oras na dapat nasa bahay na ang mga bata?",
+          "options": [
+            "curfew",
+            "recess",
+            "flag ceremony",
+            "oras ng pagbubukas ng tindahan"
+          ],
+          "correct_answer": "curfew"
+        },
+        {
+          "tier": 1,
+          "question": "Saan dapat itapon ang basura?",
+          "options": [
+            "sa tamang basurahan",
+            "sa kalye",
+            "sa ilog",
+            "sa bakanteng lote ng kapitbahay"
+          ],
+          "correct_answer": "sa tamang basurahan"
+        },
+        {
+          "tier": 2,
+          "question": "Walang tanod sa kanto pero may karatulang \"Bawal Tumawid.\" Ano ang gagawin mo?",
+          "options": [
+            "sumunod at hanapin ang tamang tawiran",
+            "tumawid na lang",
+            "tumakbo nang mabilis",
+            "tumawid habang may kasama"
+          ],
+          "correct_answer": "sumunod at hanapin ang tamang tawiran"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit may alituntunin laban sa pagsusunog ng basura?",
+          "options": [
+            "Nakasasama ang usok sa kalusugan",
+            "Mabango ang usok",
+            "Para dumami ang basura",
+            "Walang dahilan, utos lang"
+          ],
+          "correct_answer": "Nakasasama ang usok sa kalusugan"
+        },
+        {
+          "tier": 3,
+          "question": "Sinabi ng kaibigan mo na okay lang magkalat dahil may tagalinis naman. Ano ang pinakamabuting sagot?",
+          "options": [
+            "Tungkulin nating lahat ang kalinisan",
+            "Tama ka, magkalat tayo",
+            "Bahala na ang tagalinis",
+            "Huwag na lang tayong pumunta sa parke"
+          ],
+          "correct_answer": "Tungkulin nating lahat ang kalinisan"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang ugnayan ng disiplina at alituntunin?",
+          "options": [
+            "Ang disiplina ay kusang pagsunod sa alituntunin",
+            "Walang kaugnayan ang dalawa",
+            "Ang alituntunin ay para lang sa matatanda at hindi sa mga bata",
+            "Ang disiplina ay pagsuway"
+          ],
+          "correct_answer": "Ang disiplina ay kusang pagsunod sa alituntunin"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Road Safety",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What color traffic light means stop?",
+          "options": [
+            "red",
+            "green",
+            "yellow",
+            "blue with white stripes"
+          ],
+          "correct_answer": "red"
+        },
+        {
+          "tier": 1,
+          "question": "What should you wear when riding a bike?",
+          "options": [
+            "helmet",
+            "slippers",
+            "a cape",
+            "headphones playing music"
+          ],
+          "correct_answer": "helmet"
+        },
+        {
+          "tier": 2,
+          "question": "Why should children under 12 sit in the back seat?",
+          "options": [
+            "it is safer in a crash",
+            "the view is better",
+            "it is cooler",
+            "the driver needs more space for bags"
+          ],
+          "correct_answer": "it is safer in a crash"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the safest way to cross a busy road with no traffic light?",
+          "options": [
+            "use the pedestrian lane and look left-right-left",
+            "run across quickly",
+            "cross between parked cars",
+            "follow a stray dog across"
+          ],
+          "correct_answer": "use the pedestrian lane and look left-right-left"
+        },
+        {
+          "tier": 3,
+          "question": "The light turns green, but a car is still speeding toward the crossing. What should you do?",
+          "options": [
+            "wait until the car stops",
+            "cross right away because it's green",
+            "run in front of the car",
+            "wave and walk slowly"
+          ],
+          "correct_answer": "wait until the car stops"
+        },
+        {
+          "tier": 3,
+          "question": "Your friend walks home with earphones and looks at a phone. What is the best advice?",
+          "options": [
+            "Put them away so you can see and hear cars",
+            "Turn up the volume",
+            "Walk in the middle of the road",
+            "Walk faster while texting"
+          ],
+          "correct_answer": "Put them away so you can see and hear cars"
+        }
+      ]
+    }
+  }
+}
