@@ -1,0 +1,2266 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-03-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 💎 English — Diamond Outlining\n\nA **diamond outline** helps you plan an essay. It is shaped like a **diamond**: ◆\n\n## ◆ The Shape\n- **Top point (Introduction):** start with a **hook**, then narrow to your **thesis** (main idea)\n- **Wide middle (Body):** spread out into **main points** with **details and examples**\n- **Bottom point (Conclusion):** come back together — **restate** the thesis and **end strong**\n\n## 📝 Example: \"Why We Should Plant Trees\"\n- **Intro:** Hook question → Thesis: *Trees help people and the planet.*\n- **Body:** I. Clean air · II. Shade and cooler cities · III. Homes for animals\n- **Conclusion:** Restate thesis → call to action: *Plant one tree this year!* 🌳\n\n## ✅ Tips\n- Each body point **supports the thesis**\n- Use **Roman numerals** (I, II, III) for main points and **letters** (A, B) for details\n\n**Key words:** outline, thesis, hook, body, conclusion",
+        "quiz": [
+          {
+            "question": "What does a diamond outline help you do?",
+            "options": [
+              "plan an essay",
+              "draw a picture of a gem",
+              "solve a math problem quickly",
+              "spell new words"
+            ],
+            "correct_answer": "plan an essay"
+          },
+          {
+            "question": "What is the thesis?",
+            "options": [
+              "the main idea of the essay",
+              "the very last word of the essay",
+              "the name of the author on the cover",
+              "a picture"
+            ],
+            "correct_answer": "the main idea of the essay"
+          },
+          {
+            "question": "Where does the hook go?",
+            "options": [
+              "at the start of the introduction",
+              "in the middle of the third body paragraph",
+              "after the conclusion",
+              "nowhere"
+            ],
+            "correct_answer": "at the start of the introduction"
+          },
+          {
+            "question": "Which part of the diamond is the widest?",
+            "options": [
+              "the body",
+              "the introduction",
+              "the conclusion",
+              "the title"
+            ],
+            "correct_answer": "the body"
+          },
+          {
+            "question": "What does the conclusion do?",
+            "options": [
+              "restates the thesis and ends strong",
+              "introduces a brand-new topic",
+              "lists random facts not in the essay",
+              "nothing"
+            ],
+            "correct_answer": "restates the thesis and ends strong"
+          },
+          {
+            "question": "What should every body point do?",
+            "options": [
+              "support the thesis",
+              "talk about a different topic",
+              "repeat the hook word for word",
+              "be blank"
+            ],
+            "correct_answer": "support the thesis"
+          },
+          {
+            "question": "What are used for main points in an outline?",
+            "options": [
+              "Roman numerals",
+              "emojis",
+              "page numbers at the bottom of each page",
+              "colors"
+            ],
+            "correct_answer": "Roman numerals"
+          },
+          {
+            "question": "What are used for details under a main point?",
+            "options": [
+              "capital letters (A, B)",
+              "Roman numerals only",
+              "exclamation points",
+              "nothing"
+            ],
+            "correct_answer": "capital letters (A, B)"
+          },
+          {
+            "question": "Which is a good hook?",
+            "options": [
+              "Have you ever sat under a tree on a hot day?",
+              "Trees.",
+              "This essay is about trees and stuff.",
+              "The end."
+            ],
+            "correct_answer": "Have you ever sat under a tree on a hot day?"
+          },
+          {
+            "question": "Thesis: \"Trees help people and the planet.\" Which is a good body point?",
+            "options": [
+              "Trees clean the air.",
+              "My cousin likes basketball.",
+              "Phones are fun to use.",
+              "Rain is wet."
+            ],
+            "correct_answer": "Trees clean the air."
+          },
+          {
+            "question": "What is a call to action?",
+            "options": [
+              "asking readers to do something",
+              "a phone call to the teacher about your homework",
+              "a list of sources",
+              "a title"
+            ],
+            "correct_answer": "asking readers to do something"
+          },
+          {
+            "question": "Why is the outline shaped like a diamond?",
+            "options": [
+              "it starts narrow, widens, then narrows",
+              "because diamonds are expensive and shiny like a gem",
+              "because essays must be shiny",
+              "no reason"
+            ],
+            "correct_answer": "it starts narrow, widens, then narrows"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➕➖ Mathematics — Integers\n\n**Integers** are **whole numbers** and their **opposites**: …, −3, −2, −1, 0, 1, 2, 3, …\n\n## 📍 On the Number Line\n- **Negative** numbers are to the **left** of 0\n- **Positive** numbers are to the **right** of 0\n- **0** is **neither** positive nor negative\n\n## 🌡️ Real Life\n- **Below zero** temperature: **−5°C** 🥶\n- **Below sea level:** −10 m 🤿\n- **Owing money:** −₱50\n\n## 🔁 Opposites\nThe opposite of **7** is **−7**.\n\n## ⚖️ Comparing\nThe number **farther right** is **greater**: −2 > −5\n\n## ➕ Adding\n- Same signs: add, keep the sign → −3 + (−4) = **−7**\n- Different signs: subtract, keep the sign of the bigger number → −8 + 5 = **−3**\n\n**Key words:** integer, positive, negative, opposite, number line",
+        "quiz": [
+          {
+            "question": "What are integers?",
+            "options": [
+              "whole numbers and their opposites",
+              "only fractions and decimals",
+              "only numbers bigger than 100",
+              "letters"
+            ],
+            "correct_answer": "whole numbers and their opposites"
+          },
+          {
+            "question": "Where are negative numbers on the number line?",
+            "options": [
+              "to the left of 0",
+              "to the right of 0",
+              "exactly on top of 0",
+              "nowhere"
+            ],
+            "correct_answer": "to the left of 0"
+          },
+          {
+            "question": "Is 0 positive or negative?",
+            "options": [
+              "neither",
+              "positive",
+              "negative",
+              "both"
+            ],
+            "correct_answer": "neither"
+          },
+          {
+            "question": "What is the opposite of 7?",
+            "options": [
+              "−7",
+              "7",
+              "0",
+              "70"
+            ],
+            "correct_answer": "−7"
+          },
+          {
+            "question": "Which is greater, −2 or −5?",
+            "options": [
+              "−2",
+              "−5",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "−2"
+          },
+          {
+            "question": "Which integer means 5 degrees below zero?",
+            "options": [
+              "−5",
+              "5",
+              "0",
+              "50"
+            ],
+            "correct_answer": "−5"
+          },
+          {
+            "question": "A diver is 10 m below sea level. Which integer shows this?",
+            "options": [
+              "−10",
+              "10",
+              "0",
+              "100"
+            ],
+            "correct_answer": "−10"
+          },
+          {
+            "question": "Find −3 + (−4).",
+            "options": [
+              "−7",
+              "7",
+              "−1",
+              "1"
+            ],
+            "correct_answer": "−7"
+          },
+          {
+            "question": "Find −8 + 5.",
+            "options": [
+              "−3",
+              "3",
+              "−13",
+              "13"
+            ],
+            "correct_answer": "−3"
+          },
+          {
+            "question": "Find 6 + (−2).",
+            "options": [
+              "4",
+              "−4",
+              "8",
+              "−8"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Order from least to greatest: 3, −1, 0, −4.",
+            "options": [
+              "−4, −1, 0, 3",
+              "3, 0, −1, −4",
+              "0, −1, 3, −4",
+              "−1, −4, 0, 3"
+            ],
+            "correct_answer": "−4, −1, 0, 3"
+          },
+          {
+            "question": "You owe your friend ₱50. Which integer shows this?",
+            "options": [
+              "−50",
+              "50",
+              "0",
+              "500"
+            ],
+            "correct_answer": "−50"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ✍️ Filipino — Pagsulat ng Editoryal\n\nAng **editoryal** ay **artikulong naglalahad ng opinyon o paninindigan** ng pahayagan tungkol sa isang **napapanahong isyu**. 📰\n\n## 🧩 Mga Bahagi\n1. **Panimula** — ilahad ang **isyu**\n2. **Katawan** — ipaliwanag ang **paninindigan** gamit ang **datos at katwiran**\n3. **Wakas** — **mungkahi** o **panawagan** sa mambabasa\n\n## 📋 Mga Uri\n- **Nagpapaliwanag** — nililinaw ang isyu\n- **Nanghihikayat** — hinihikayat ang mambabasa na kumilos\n- **Namumuna** — pumupuna ng mali o kakulangan\n- **Nagpaparangal** — pinupuri ang isang tao o grupo\n\n## ✅ Mga Paalala\n- **Maikli** at **malinaw**\n- Gumamit ng **totoong datos**\n- **Magalang** kahit pumupuna\n\n**Mahahalagang salita:** editoryal, isyu, paninindigan, panawagan",
+        "quiz": [
+          {
+            "question": "Ano ang editoryal?",
+            "options": [
+              "artikulong naglalahad ng opinyon tungkol sa isyu",
+              "balitang walang opinyon tungkol sa laro",
+              "isang tula tungkol sa kalikasan",
+              "isang anunsiyo"
+            ],
+            "correct_answer": "artikulong naglalahad ng opinyon tungkol sa isyu"
+          },
+          {
+            "question": "Ano ang inilalahad sa panimula ng editoryal?",
+            "options": [
+              "ang isyu",
+              "ang mungkahi sa dulo ng artikulo",
+              "ang pangalan ng lahat ng mambabasa",
+              "ang presyo"
+            ],
+            "correct_answer": "ang isyu"
+          },
+          {
+            "question": "Ano ang makikita sa katawan ng editoryal?",
+            "options": [
+              "paninindigan na may datos at katwiran",
+              "listahan ng mga pangalan ng mag-aaral",
+              "isang tula na may tugma",
+              "wala"
+            ],
+            "correct_answer": "paninindigan na may datos at katwiran"
+          },
+          {
+            "question": "Ano ang madalas na laman ng wakas?",
+            "options": [
+              "mungkahi o panawagan",
+              "bagong isyu na walang kaugnayan",
+              "larawan ng sumulat",
+              "wala"
+            ],
+            "correct_answer": "mungkahi o panawagan"
+          },
+          {
+            "question": "Anong uri ng editoryal ang humihikayat sa mambabasa na kumilos?",
+            "options": [
+              "nanghihikayat",
+              "nagpaparangal",
+              "nagpapaliwanag",
+              "namumuna"
+            ],
+            "correct_answer": "nanghihikayat"
+          },
+          {
+            "question": "Anong uri ng editoryal ang pumupuri sa isang tao o grupo?",
+            "options": [
+              "nagpaparangal",
+              "namumuna",
+              "nanghihikayat",
+              "nagpapaliwanag"
+            ],
+            "correct_answer": "nagpaparangal"
+          },
+          {
+            "question": "Anong uri ng editoryal ang pumupuna sa mali?",
+            "options": [
+              "namumuna",
+              "nagpaparangal",
+              "nagpapaliwanag",
+              "nanghihikayat"
+            ],
+            "correct_answer": "namumuna"
+          },
+          {
+            "question": "Ano ang isyu?",
+            "options": [
+              "paksang pinag-uusapan at may iba't ibang pananaw",
+              "isang laro na nilalaro tuwing recess",
+              "isang uri ng tinapay na mabibili sa kantina",
+              "kanta"
+            ],
+            "correct_answer": "paksang pinag-uusapan at may iba't ibang pananaw"
+          },
+          {
+            "question": "Bakit gumagamit ng totoong datos sa editoryal?",
+            "options": [
+              "para kapani-paniwala ang paninindigan",
+              "para humaba ang artikulo nang walang saysay",
+              "para malito ang mambabasa",
+              "walang dahilan"
+            ],
+            "correct_answer": "para kapani-paniwala ang paninindigan"
+          },
+          {
+            "question": "Alin ang angkop na paksa ng editoryal sa paaralan?",
+            "options": [
+              "kakulangan ng basurahan sa paaralan",
+              "paboritong kulay ng iyong pusa",
+              "pangalan ng iyong lolo at lola",
+              "resipe"
+            ],
+            "correct_answer": "kakulangan ng basurahan sa paaralan"
+          },
+          {
+            "question": "Paano dapat pumuna sa editoryal?",
+            "options": [
+              "magalang at may batayan",
+              "pasigaw at puno ng insulto",
+              "walang batayan at puro hula",
+              "huwag pumuna"
+            ],
+            "correct_answer": "magalang at may batayan"
+          },
+          {
+            "question": "Alin ang halimbawa ng panawagan?",
+            "options": [
+              "Magdala tayo ng sariling baunan para mabawasan ang plastik.",
+              "May 500 mag-aaral sa paaralan.",
+              "Lunes ngayon.",
+              "Maaraw kahapon."
+            ],
+            "correct_answer": "Magdala tayo ng sariling baunan para mabawasan ang plastik."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌡️ Science — Climate Change\n\n**Climate change** is the **long-term change** in Earth's **temperature and weather patterns**. 🌍\n\n## 🔥 Cause: Greenhouse Gases\n- Burning **fossil fuels** (coal, oil, gas) releases **carbon dioxide (CO₂)** 🏭🚗\n- **Cutting forests** → fewer trees to absorb CO₂ 🌳\n- These gases **trap heat** like a **blanket** → **global warming**\n\n## 🌊 Effects\n- **Hotter** days and **stronger typhoons** 🌀\n- **Melting ice** → **rising sea levels**\n- **Droughts** and **floods** → harm to crops\n- **Coral bleaching** 🪸\n\n## ✅ What We Can Do\n- **Save electricity** 💡 · **Walk, bike, or ride** public transport 🚲\n- **Plant trees** · **Reduce, reuse, recycle** ♻️\n\n**Key words:** climate change, greenhouse gas, carbon dioxide, global warming, fossil fuel",
+        "quiz": [
+          {
+            "question": "What is climate change?",
+            "options": [
+              "a long-term change in Earth's temperature and weather",
+              "a single rainy afternoon in July",
+              "the change from day to night",
+              "a change of clothes"
+            ],
+            "correct_answer": "a long-term change in Earth's temperature and weather"
+          },
+          {
+            "question": "Which gas is a major greenhouse gas?",
+            "options": [
+              "carbon dioxide",
+              "oxygen that we breathe in",
+              "helium in party balloons",
+              "neon"
+            ],
+            "correct_answer": "carbon dioxide"
+          },
+          {
+            "question": "What do greenhouse gases do?",
+            "options": [
+              "trap heat",
+              "make the Earth colder every year",
+              "clean the air we breathe",
+              "nothing"
+            ],
+            "correct_answer": "trap heat"
+          },
+          {
+            "question": "Which releases a lot of carbon dioxide?",
+            "options": [
+              "burning fossil fuels",
+              "planting trees in the park",
+              "riding a bicycle to school",
+              "walking"
+            ],
+            "correct_answer": "burning fossil fuels"
+          },
+          {
+            "question": "What are fossil fuels?",
+            "options": [
+              "coal, oil and natural gas",
+              "wind, sunlight and water",
+              "rocks, sand and soil",
+              "fruits"
+            ],
+            "correct_answer": "coal, oil and natural gas"
+          },
+          {
+            "question": "Why does cutting forests add to climate change?",
+            "options": [
+              "fewer trees absorb carbon dioxide",
+              "trees make the air much hotter",
+              "forests produce greenhouse gases",
+              "no reason"
+            ],
+            "correct_answer": "fewer trees absorb carbon dioxide"
+          },
+          {
+            "question": "What happens when ice melts at the poles?",
+            "options": [
+              "sea levels rise",
+              "sea levels drop very low",
+              "the oceans freeze over",
+              "nothing"
+            ],
+            "correct_answer": "sea levels rise"
+          },
+          {
+            "question": "Which is an effect of climate change?",
+            "options": [
+              "stronger typhoons",
+              "fewer hot days everywhere on Earth",
+              "more snow in Manila every year",
+              "no effect"
+            ],
+            "correct_answer": "stronger typhoons"
+          },
+          {
+            "question": "What is coral bleaching?",
+            "options": [
+              "corals turning white from warm water",
+              "corals growing faster in hot water",
+              "corals changing into fish",
+              "coral painting"
+            ],
+            "correct_answer": "corals turning white from warm water"
+          },
+          {
+            "question": "Which action helps fight climate change?",
+            "options": [
+              "saving electricity",
+              "leaving lights on all day and night",
+              "burning plastic in the yard",
+              "cutting trees"
+            ],
+            "correct_answer": "saving electricity"
+          },
+          {
+            "question": "Which way of getting to school produces the least CO₂?",
+            "options": [
+              "walking",
+              "riding in a private car alone",
+              "being driven in a big truck",
+              "taking a plane"
+            ],
+            "correct_answer": "walking"
+          },
+          {
+            "question": "What do we call the warming of the whole Earth?",
+            "options": [
+              "global warming",
+              "global cooling",
+              "local weather",
+              "a heat wave"
+            ],
+            "correct_answer": "global warming"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏛️ Araling Panlipunan — Mga Programa ng Pamahalaan\n\nAng **pamahalaan** ay may mga **programa** para sa **kapakanan** ng mamamayan. 🇵🇭\n\n## 📚 Edukasyon\n- **Libreng edukasyon** sa pampublikong paaralan\n- **Free Tuition** sa mga state universities (RA 10931)\n\n## 🏥 Kalusugan\n- **PhilHealth** — tulong sa gastos sa ospital\n- **Libreng bakuna** sa health center 💉\n\n## 🍚 Kahirapan\n- **4Ps** (Pantawid Pamilyang Pilipino Program) — tulong-pinansiyal sa mahihirap na pamilya na may kondisyon (pag-aaral ng anak, check-up)\n\n## 🏗️ Imprastraktura\n- Pagpapagawa ng **kalsada, tulay, paliparan** 🛣️\n\n## 🌾 Agrikultura\n- Tulong sa **magsasaka**: binhi, pataba, makinarya\n\n## 🤝 Papel ng Mamamayan\n**Makilahok**, **magbayad ng buwis**, at **gamitin nang tama** ang mga programa.\n\n**Mahahalagang salita:** programa, kapakanan, 4Ps, PhilHealth, imprastraktura",
+        "quiz": [
+          {
+            "question": "Bakit may mga programa ang pamahalaan?",
+            "options": [
+              "para sa kapakanan ng mamamayan",
+              "para pahirapan ang mga tao",
+              "para lang may magawa ang mga opisyal",
+              "walang dahilan"
+            ],
+            "correct_answer": "para sa kapakanan ng mamamayan"
+          },
+          {
+            "question": "Ano ang 4Ps?",
+            "options": [
+              "tulong-pinansiyal sa mahihirap na pamilya",
+              "isang larong pambata tuwing pista",
+              "isang uri ng bakuna sa health center",
+              "isang kalsada"
+            ],
+            "correct_answer": "tulong-pinansiyal sa mahihirap na pamilya"
+          },
+          {
+            "question": "Anong programa ang tumutulong sa gastos sa ospital?",
+            "options": [
+              "PhilHealth",
+              "4Ps para sa pag-aaral lamang",
+              "Free Tuition sa kolehiyo",
+              "DPWH"
+            ],
+            "correct_answer": "PhilHealth"
+          },
+          {
+            "question": "Saan makakukuha ng libreng bakuna?",
+            "options": [
+              "sa health center",
+              "sa mall na may sinehan",
+              "sa palengke ng isda",
+              "sa sabungan"
+            ],
+            "correct_answer": "sa health center"
+          },
+          {
+            "question": "Ano ang imprastraktura?",
+            "options": [
+              "kalsada, tulay at paliparan",
+              "mga pagkaing inaangkat sa ibang bansa",
+              "mga damit na tinatahi sa pabrika",
+              "mga laruan"
+            ],
+            "correct_answer": "kalsada, tulay at paliparan"
+          },
+          {
+            "question": "Anong batas ang nagbigay ng libreng matrikula sa state universities?",
+            "options": [
+              "RA 10931",
+              "RA 1425",
+              "RA 9003",
+              "RA 7610"
+            ],
+            "correct_answer": "RA 10931"
+          },
+          {
+            "question": "Ano ang isang kondisyon ng 4Ps?",
+            "options": [
+              "pag-aaral ng mga anak",
+              "pagbili ng bagong kotse",
+              "paglipat sa ibang bansa",
+              "walang kondisyon"
+            ],
+            "correct_answer": "pag-aaral ng mga anak"
+          },
+          {
+            "question": "Paano tinutulungan ng pamahalaan ang magsasaka?",
+            "options": [
+              "binhi, pataba at makinarya",
+              "pagbabawal sa pagtatanim ng palay",
+              "pagkuha ng kanilang lupa nang walang bayad",
+              "wala"
+            ],
+            "correct_answer": "binhi, pataba at makinarya"
+          },
+          {
+            "question": "Saan nanggagaling ang pondo ng mga programa?",
+            "options": [
+              "buwis ng mamamayan",
+              "perang inimprenta lang nang walang hanggan",
+              "donasyon ng mga artista lamang",
+              "wala"
+            ],
+            "correct_answer": "buwis ng mamamayan"
+          },
+          {
+            "question": "Ano ang papel ng mamamayan sa mga programa?",
+            "options": [
+              "makilahok at gamitin nang tama",
+              "abusuhin ang tulong ng pamahalaan",
+              "huwag magbayad ng buwis kahit kailan",
+              "wala"
+            ],
+            "correct_answer": "makilahok at gamitin nang tama"
+          },
+          {
+            "question": "Paano nakatutulong ang bagong tulay sa isang bayan?",
+            "options": [
+              "mas mabilis ang biyahe at kalakalan",
+              "mas matagal ang biyahe ng mga tao",
+              "nawawalan ng trabaho ang lahat",
+              "wala"
+            ],
+            "correct_answer": "mas mabilis ang biyahe at kalakalan"
+          },
+          {
+            "question": "Ano ang libre sa pampublikong paaralan?",
+            "options": [
+              "matrikula o tuition",
+              "lahat ng laruan at gadget ng bata",
+              "pamasahe sa eroplano",
+              "bahay"
+            ],
+            "correct_answer": "matrikula o tuition"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# ❓ EPP (ICT) — Making a Quiz Game\n\nLet's make a **quiz game** in Scratch! 🎮\n\n## 🧩 Blocks You Need\n- **ask [question] and wait** — shows a question and a typing box\n- **answer** — holds what the player typed\n- **if <answer = …> then … else …** — checks right or wrong ✅❌\n- **variable \"score\"** — keeps points\n\n## 📝 Example\n**when green flag clicked**\n- **set score to 0**\n- **ask** \"What is 5 + 3?\" **and wait**\n- **if** answer = 8 **then** say \"Correct!\" · **change score by 1**\n- **else** say \"Try again!\"\n\n## 💡 Make It Better\n- Add **more questions** · **sounds** for right and wrong 🔔\n- Show the **final score** at the end\n\n**Key words:** ask and wait, answer, if-then-else, variable, score",
+        "quiz": [
+          {
+            "question": "Which block shows a question and lets the player type?",
+            "options": [
+              "ask and wait",
+              "move 10 steps",
+              "next costume",
+              "play sound"
+            ],
+            "correct_answer": "ask and wait"
+          },
+          {
+            "question": "Which block holds what the player typed?",
+            "options": [
+              "answer",
+              "score",
+              "costume",
+              "direction"
+            ],
+            "correct_answer": "answer"
+          },
+          {
+            "question": "Which block checks if the answer is right or wrong?",
+            "options": [
+              "if-then-else",
+              "forever",
+              "go to x y",
+              "hide"
+            ],
+            "correct_answer": "if-then-else"
+          },
+          {
+            "question": "What does a variable like \"score\" do?",
+            "options": [
+              "keeps track of points",
+              "changes the sprite's costume",
+              "plays music",
+              "draws a line"
+            ],
+            "correct_answer": "keeps track of points"
+          },
+          {
+            "question": "What should the score be set to at the start?",
+            "options": [
+              "0",
+              "100",
+              "the answer",
+              "−1"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "If the answer is right, what should happen to the score?",
+            "options": [
+              "change score by 1",
+              "set score to 0",
+              "delete the score",
+              "nothing"
+            ],
+            "correct_answer": "change score by 1"
+          },
+          {
+            "question": "What goes in the \"else\" part?",
+            "options": [
+              "what happens when the answer is wrong",
+              "what happens when the answer is right",
+              "the first question of the quiz",
+              "the title"
+            ],
+            "correct_answer": "what happens when the answer is wrong"
+          },
+          {
+            "question": "\"ask What is 5 + 3? and wait\" — which answer is correct?",
+            "options": [
+              "8",
+              "53",
+              "2",
+              "15"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which event starts the quiz when the flag is clicked?",
+            "options": [
+              "when green flag clicked",
+              "when I receive",
+              "when this sprite clicked",
+              "when backdrop switches"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "How can you make the quiz more fun?",
+            "options": [
+              "add sounds for right and wrong",
+              "remove all the questions",
+              "hide the score forever",
+              "make it silent"
+            ],
+            "correct_answer": "add sounds for right and wrong"
+          },
+          {
+            "question": "What should show at the end of the quiz?",
+            "options": [
+              "the final score",
+              "a blank screen with nothing",
+              "an error message",
+              "the first question again"
+            ],
+            "correct_answer": "the final score"
+          },
+          {
+            "question": "A player types \"eight\" but the program checks for 8. What happens?",
+            "options": [
+              "it is marked wrong",
+              "it is marked right",
+              "the program deletes itself",
+              "the score doubles"
+            ],
+            "correct_answer": "it is marked wrong"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🛍️ EPP — Pagbebenta ng Produkto\n\nMatapos gumawa ng produkto, kailangang **maibenta** ito nang maayos! 💵\n\n## 📣 Mga Paraan ng Pagbebenta\n- **Tuwirang pagbebenta** — sa tindahan, bahay-bahay, palengke\n- **Online** — social media, online shop (kasama ang magulang) 📱\n- **Sa paaralan** — school fair, kantina\n\n## 🗣️ Pakikitungo sa Mamimili\n- **Bumati** at **ngumiti** 😊\n- **Ipaliwanag** ang produkto nang **tapat**\n- **Magbigay ng tamang sukli** 💰\n- **Pasalamatan** ang mamimili\n\n## 🎁 Pag-akit ng Mamimili\n- **Maayos na balot** at **label**\n- **Malinis na puwesto**\n- **Promo**: \"Bili 3, libre 1\"\n\n## 📒 Pagtatala\nIsulat ang **benta**, **gastos**, at **tubo** araw-araw.\n\n**Mahahalagang salita:** pagbebenta, mamimili, sukli, promo, talaan",
+        "quiz": [
+          {
+            "question": "Ano ang tuwirang pagbebenta?",
+            "options": [
+              "pagbebenta nang harapan sa mamimili",
+              "pagtatago ng produkto sa bodega",
+              "pagbibigay nang libre sa lahat",
+              "pagtapon"
+            ],
+            "correct_answer": "pagbebenta nang harapan sa mamimili"
+          },
+          {
+            "question": "Sino ang dapat kasama ng bata sa online na pagbebenta?",
+            "options": [
+              "magulang",
+              "estranghero sa internet",
+              "kaklaseng hindi kilala",
+              "walang kailangan"
+            ],
+            "correct_answer": "magulang"
+          },
+          {
+            "question": "Ano ang unang gagawin kapag may lumapit na mamimili?",
+            "options": [
+              "bumati at ngumiti",
+              "sumimangot at huwag pansinin",
+              "sabihing sarado na kahit bukas",
+              "magtago"
+            ],
+            "correct_answer": "bumati at ngumiti"
+          },
+          {
+            "question": "Paano dapat ipaliwanag ang produkto?",
+            "options": [
+              "nang tapat",
+              "nang may kasinungalingan para mabenta",
+              "nang pasigaw at mabilis",
+              "huwag ipaliwanag"
+            ],
+            "correct_answer": "nang tapat"
+          },
+          {
+            "question": "Bakit mahalaga ang tamang sukli?",
+            "options": [
+              "para sa tiwala ng mamimili",
+              "para kumita nang higit sa dapat",
+              "para malito ang mamimili",
+              "hindi mahalaga"
+            ],
+            "correct_answer": "para sa tiwala ng mamimili"
+          },
+          {
+            "question": "Ano ang promo?",
+            "options": [
+              "espesyal na alok para makaakit ng mamimili",
+              "pagtataas ng presyo nang walang dahilan",
+              "pagsasara ng tindahan",
+              "utang"
+            ],
+            "correct_answer": "espesyal na alok para makaakit ng mamimili"
+          },
+          {
+            "question": "Paano maaakit ang mamimili sa produkto?",
+            "options": [
+              "maayos na balot at label",
+              "maruming lalagyan at walang pangalan",
+              "masungit na tindero",
+              "walang presyo"
+            ],
+            "correct_answer": "maayos na balot at label"
+          },
+          {
+            "question": "Ano ang dapat itala araw-araw?",
+            "options": [
+              "benta, gastos at tubo",
+              "pangalan ng lahat ng dumaan sa kalye",
+              "kulay ng damit ng mamimili",
+              "wala"
+            ],
+            "correct_answer": "benta, gastos at tubo"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos bumili ng mamimili?",
+            "options": [
+              "pasalamatan siya",
+              "sabihing bumalik siya bukas para magbayad ulit",
+              "huwag na siyang kausapin",
+              "magreklamo"
+            ],
+            "correct_answer": "pasalamatan siya"
+          },
+          {
+            "question": "Alin ang halimbawa ng promo?",
+            "options": [
+              "Bili 3, libre 1",
+              "Doble na ang presyo ngayon",
+              "Bawal tumingin sa paninda",
+              "Sarado kami"
+            ],
+            "correct_answer": "Bili 3, libre 1"
+          },
+          {
+            "question": "Saan maaaring magbenta ang mag-aaral sa paaralan?",
+            "options": [
+              "school fair",
+              "sa loob ng silid-aralan habang may klase",
+              "sa opisina ng prinsipal",
+              "sa CR"
+            ],
+            "correct_answer": "school fair"
+          },
+          {
+            "question": "Bakit dapat malinis ang puwesto?",
+            "options": [
+              "para magtiwala at bumili ang mamimili",
+              "para lumayo ang mga mamimili",
+              "para dumami ang langaw",
+              "walang dahilan"
+            ],
+            "correct_answer": "para magtiwala at bumili ang mamimili"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌏 GMRC — Mga Isyung Pangkapaligiran sa Pamayanan\n\nMaraming **problema sa kapaligiran** sa ating pamayanan. Bilang responsableng mamamayan, **kumilos** tayo! 💚\n\n## ⚠️ Mga Isyu\n- **Maling pagtatapon ng basura** → baha, sakit 🗑️\n- **Polusyon sa hangin** (usok ng sasakyan, pagsusunog)\n- **Polusyon sa tubig** (basura sa ilog at dagat) 🌊\n- **Pagputol ng puno** (illegal logging)\n- **Pag-aaksaya** ng tubig at kuryente\n\n## ✅ Ano ang Magagawa Ko?\n- **Sumunod** sa **RA 9003** (Ecological Solid Waste Management Act): paghiwalayin ang basura\n- **Magdala ng sariling baunan at bag** 🛍️\n- **Sumali** sa clean-up drive at tree planting 🌳\n- **Hikayatin** ang pamilya at kaibigan\n- **Iulat** sa barangay ang ilegal na pagtatapon\n\n**Mahahalagang salita:** isyung pangkapaligiran, polusyon, RA 9003, clean-up drive",
+        "quiz": [
+          {
+            "question": "Ano ang isyung pangkapaligiran?",
+            "options": [
+              "problema sa kalikasan at paligid",
+              "isang laro tungkol sa mga hayop",
+              "isang kanta tungkol sa ulan",
+              "isang pista"
+            ],
+            "correct_answer": "problema sa kalikasan at paligid"
+          },
+          {
+            "question": "Ano ang epekto ng maling pagtatapon ng basura?",
+            "options": [
+              "baha at sakit",
+              "mas malinis na kalye at ilog",
+              "mas sariwang hangin sa lungsod",
+              "wala"
+            ],
+            "correct_answer": "baha at sakit"
+          },
+          {
+            "question": "Ano ang RA 9003?",
+            "options": [
+              "batas sa wastong pamamahala ng basura",
+              "batas tungkol sa trapiko sa EDSA",
+              "batas tungkol sa pagtatanim ng palay",
+              "batas sa paaralan"
+            ],
+            "correct_answer": "batas sa wastong pamamahala ng basura"
+          },
+          {
+            "question": "Ano ang hinihiling ng RA 9003 sa bawat tahanan?",
+            "options": [
+              "paghiwalayin ang basura",
+              "sunugin ang lahat ng basura sa bakuran",
+              "itapon ang basura sa ilog",
+              "itago ang basura"
+            ],
+            "correct_answer": "paghiwalayin ang basura"
+          },
+          {
+            "question": "Alin ang nagdudulot ng polusyon sa hangin?",
+            "options": [
+              "pagsusunog ng basura",
+              "pagtatanim ng puno sa bakuran",
+              "pagbibisikleta papunta sa paaralan",
+              "paglalakad"
+            ],
+            "correct_answer": "pagsusunog ng basura"
+          },
+          {
+            "question": "Paano mababawasan ang plastik?",
+            "options": [
+              "magdala ng sariling baunan at bag",
+              "bumili ng maraming plastik na bote araw-araw",
+              "humingi ng maraming plastik na supot",
+              "wala"
+            ],
+            "correct_answer": "magdala ng sariling baunan at bag"
+          },
+          {
+            "question": "Ano ang illegal logging?",
+            "options": [
+              "ilegal na pagputol ng puno",
+              "pagtatanim ng puno sa bundok",
+              "pag-aalaga ng mga hayop sa gubat",
+              "pagsulat"
+            ],
+            "correct_answer": "ilegal na pagputol ng puno"
+          },
+          {
+            "question": "Nakita mong may nagtatapon ng basura sa ilog. Ano ang gagawin mo?",
+            "options": [
+              "iulat sa barangay o sa nakatatanda",
+              "sumali at magtapon din ng basura",
+              "manood lang at huwag nang pansinin",
+              "tumawa"
+            ],
+            "correct_answer": "iulat sa barangay o sa nakatatanda"
+          },
+          {
+            "question": "Ano ang clean-up drive?",
+            "options": [
+              "sama-samang paglilinis ng lugar",
+              "paligsahan sa pagmamaneho ng kotse",
+              "pagbebenta ng sasakyan",
+              "wala"
+            ],
+            "correct_answer": "sama-samang paglilinis ng lugar"
+          },
+          {
+            "question": "Paano mo mahihikayat ang pamilya na mangalaga sa kapaligiran?",
+            "options": [
+              "magsimula sa sariling halimbawa",
+              "pagalitan sila araw-araw nang pasigaw",
+              "huwag na silang kausapin",
+              "wala"
+            ],
+            "correct_answer": "magsimula sa sariling halimbawa"
+          },
+          {
+            "question": "Alin ang pag-aaksaya ng kuryente?",
+            "options": [
+              "iwanang bukas ang TV na walang nanonood",
+              "patayin ang ilaw kapag aalis",
+              "hugutin ang charger pagkatapos gamitin",
+              "gumamit ng natural na liwanag"
+            ],
+            "correct_answer": "iwanang bukas ang TV na walang nanonood"
+          },
+          {
+            "question": "Bakit tayong lahat ay may pananagutan sa kapaligiran?",
+            "options": [
+              "iisa ang mundong ating tinitirhan",
+              "dahil ang pamahalaan lang ang may tungkulin",
+              "dahil walang epekto ang ginagawa natin",
+              "wala"
+            ],
+            "correct_answer": "iisa ang mundong ating tinitirhan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 💉 MAPEH — Vaccination and Immunization\n\n## 🛡️ Key Terms\n- **Vaccine** — a medicine (usually a shot) that **trains** your body to fight a germ\n- **Immunization** — the **process** of becoming **protected (immune)** through vaccines\n- **Antibodies** — your body's **defenders** that fight germs 🦸\n\n## 🔬 How It Works\n1. The vaccine has a **weak, dead, or harmless part** of a germ\n2. The body makes **antibodies**\n3. If the real germ comes, the body **remembers** and fights fast!\n\n## 📅 Common Vaccines in the Philippines\n- **BCG** (tuberculosis) · **Measles (MMR)** · **Polio** · **HPV** (Grade 4-6 girls in school) · **Tetanus-diphtheria (Td)**\n\n## 👥 Herd Immunity\nWhen **many people** are vaccinated, germs **can't spread easily** — this protects babies and sick people who **can't** get vaccines.\n\n## 📒 Keep Records\nKeep your **vaccination card** safe!\n\n**Key words:** vaccine, immunization, antibodies, herd immunity",
+        "quiz": [
+          {
+            "question": "What is a vaccine?",
+            "options": [
+              "a medicine that trains the body to fight a germ",
+              "a vitamin you take to grow taller fast in just one week",
+              "a germ that makes you very sick on purpose",
+              "a bandage"
+            ],
+            "correct_answer": "a medicine that trains the body to fight a germ"
+          },
+          {
+            "question": "What is immunization?",
+            "options": [
+              "the process of becoming protected",
+              "the name of a germ that causes the flu",
+              "a kind of soap for hands",
+              "a sickness"
+            ],
+            "correct_answer": "the process of becoming protected"
+          },
+          {
+            "question": "What are antibodies?",
+            "options": [
+              "the body's germ fighters",
+              "germs that live in the stomach",
+              "bones in the arm",
+              "vitamins"
+            ],
+            "correct_answer": "the body's germ fighters"
+          },
+          {
+            "question": "What does a vaccine usually contain?",
+            "options": [
+              "a weak, dead or harmless part of a germ",
+              "a large amount of strong, live germs",
+              "only sugar and water",
+              "candy"
+            ],
+            "correct_answer": "a weak, dead or harmless part of a germ"
+          },
+          {
+            "question": "What happens when the real germ enters a vaccinated body?",
+            "options": [
+              "the body remembers and fights fast",
+              "the body forgets everything about the germ",
+              "the germ gets stronger",
+              "nothing"
+            ],
+            "correct_answer": "the body remembers and fights fast"
+          },
+          {
+            "question": "Which vaccine protects against tuberculosis?",
+            "options": [
+              "BCG",
+              "HPV",
+              "Td",
+              "MMR"
+            ],
+            "correct_answer": "BCG"
+          },
+          {
+            "question": "What is herd immunity?",
+            "options": [
+              "protection when many people are vaccinated",
+              "a vaccine for cows and goats only on a farm",
+              "a herd of animals that is sick",
+              "a farm"
+            ],
+            "correct_answer": "protection when many people are vaccinated"
+          },
+          {
+            "question": "Who is protected by herd immunity even if they can't get vaccines?",
+            "options": [
+              "babies and some sick people",
+              "only the strongest adults",
+              "nobody at all",
+              "only animals"
+            ],
+            "correct_answer": "babies and some sick people"
+          },
+          {
+            "question": "What should you keep after getting vaccinated?",
+            "options": [
+              "your vaccination card",
+              "the needle used for the shot",
+              "the empty bottle",
+              "nothing"
+            ],
+            "correct_answer": "your vaccination card"
+          },
+          {
+            "question": "Which vaccine is given to Grade 4-6 girls in school?",
+            "options": [
+              "HPV",
+              "BCG",
+              "Polio",
+              "Rabies"
+            ],
+            "correct_answer": "HPV"
+          },
+          {
+            "question": "Which disease does the MMR vaccine help prevent?",
+            "options": [
+              "measles",
+              "toothache",
+              "sunburn",
+              "colds"
+            ],
+            "correct_answer": "measles"
+          },
+          {
+            "question": "Why should most people get vaccinated?",
+            "options": [
+              "to protect themselves and others",
+              "to make germs spread faster",
+              "to skip school for a week and stay home to play",
+              "no reason"
+            ],
+            "correct_answer": "to protect themselves and others"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- ◆ **Intro:** hook → thesis · **Body:** main points + details · **Conclusion:** restate → end strong\n- Roman numerals for main points, letters for details\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which part of an essay states the main idea?",
+            "options": [
+              "the thesis",
+              "the hook question only",
+              "the list of sources",
+              "the page number"
+            ],
+            "correct_answer": "the thesis"
+          },
+          {
+            "question": "What grabs the reader's attention at the start?",
+            "options": [
+              "the hook",
+              "the conclusion",
+              "the last detail",
+              "the title page number"
+            ],
+            "correct_answer": "the hook"
+          },
+          {
+            "question": "In a diamond outline, the body is the ___ part.",
+            "options": [
+              "widest",
+              "narrowest",
+              "smallest",
+              "missing"
+            ],
+            "correct_answer": "widest"
+          },
+          {
+            "question": "Which part restates the thesis?",
+            "options": [
+              "conclusion",
+              "hook",
+              "first body detail",
+              "title"
+            ],
+            "correct_answer": "conclusion"
+          },
+          {
+            "question": "Under main point \"I. Clean air,\" which is a good detail?",
+            "options": [
+              "A. Trees take in carbon dioxide.",
+              "A. My bag is blue and red.",
+              "A. Basketball is a team sport.",
+              "A. Ice cream melts."
+            ],
+            "correct_answer": "A. Trees take in carbon dioxide."
+          },
+          {
+            "question": "Which symbol shows a main point in an outline?",
+            "options": [
+              "II.",
+              "b)",
+              "*",
+              "#"
+            ],
+            "correct_answer": "II."
+          },
+          {
+            "question": "Which is the best thesis for an essay about reading?",
+            "options": [
+              "Reading every day makes us smarter and happier.",
+              "Books.",
+              "I read.",
+              "This is my essay and it has words."
+            ],
+            "correct_answer": "Reading every day makes us smarter and happier."
+          },
+          {
+            "question": "What is a good way to end an essay?",
+            "options": [
+              "a call to action",
+              "a new topic that was never mentioned",
+              "a list of random words",
+              "stopping mid-sentence"
+            ],
+            "correct_answer": "a call to action"
+          },
+          {
+            "question": "Why plan with an outline before writing?",
+            "options": [
+              "to organize ideas clearly",
+              "to make writing take much longer",
+              "to skip the body paragraphs",
+              "no reason"
+            ],
+            "correct_answer": "to organize ideas clearly"
+          },
+          {
+            "question": "A body point does not support the thesis. What should you do?",
+            "options": [
+              "remove or change it",
+              "keep it and add more unrelated points",
+              "move it to the title",
+              "make it longer"
+            ],
+            "correct_answer": "remove or change it"
+          },
+          {
+            "question": "Which order follows the diamond?",
+            "options": [
+              "intro, body, conclusion",
+              "conclusion, body, intro",
+              "body, intro, conclusion",
+              "intro, conclusion, body"
+            ],
+            "correct_answer": "intro, body, conclusion"
+          },
+          {
+            "question": "In the conclusion, the ideas come ___.",
+            "options": [
+              "back together",
+              "further apart into new topics",
+              "to a stop with no ending",
+              "nowhere"
+            ],
+            "correct_answer": "back together"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Integers: …, −2, −1, 0, 1, 2, …\n- Left of 0 = negative · right = positive · 0 is neither\n- Farther right = greater\n- Same signs: add · different signs: subtract, keep the bigger number's sign\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a negative integer?",
+            "options": [
+              "−9",
+              "9",
+              "0",
+              "0.9"
+            ],
+            "correct_answer": "−9"
+          },
+          {
+            "question": "What is the opposite of −12?",
+            "options": [
+              "12",
+              "−12",
+              "0",
+              "1.2"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Which is greater, −1 or −10?",
+            "options": [
+              "−1",
+              "−10",
+              "equal",
+              "cannot tell"
+            ],
+            "correct_answer": "−1"
+          },
+          {
+            "question": "Which is the least: 4, −6, 0, −2?",
+            "options": [
+              "−6",
+              "−2",
+              "0",
+              "4"
+            ],
+            "correct_answer": "−6"
+          },
+          {
+            "question": "Find −5 + (−5).",
+            "options": [
+              "−10",
+              "10",
+              "0",
+              "−25"
+            ],
+            "correct_answer": "−10"
+          },
+          {
+            "question": "Find −9 + 4.",
+            "options": [
+              "−5",
+              "5",
+              "−13",
+              "13"
+            ],
+            "correct_answer": "−5"
+          },
+          {
+            "question": "Find 7 + (−10).",
+            "options": [
+              "−3",
+              "3",
+              "17",
+              "−17"
+            ],
+            "correct_answer": "−3"
+          },
+          {
+            "question": "Find −6 + 6.",
+            "options": [
+              "0",
+              "12",
+              "−12",
+              "36"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "A lift goes from the 3rd floor down 5 floors. Where is it now?",
+            "options": [
+              "−2 (2 floors below ground)",
+              "8",
+              "2",
+              "−8"
+            ],
+            "correct_answer": "−2 (2 floors below ground)"
+          },
+          {
+            "question": "It is 2°C. The temperature drops 6 degrees. What is it now?",
+            "options": [
+              "−4°C",
+              "4°C",
+              "8°C",
+              "−8°C"
+            ],
+            "correct_answer": "−4°C"
+          },
+          {
+            "question": "A submarine is at −40 m. It rises 15 m. What is its new depth?",
+            "options": [
+              "−25 m",
+              "−55 m",
+              "25 m",
+              "55 m"
+            ],
+            "correct_answer": "−25 m"
+          },
+          {
+            "question": "Which integer is between −3 and −1?",
+            "options": [
+              "−2",
+              "2",
+              "0",
+              "−4"
+            ],
+            "correct_answer": "−2"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Editoryal:** opinyon o paninindigan sa napapanahong isyu\n- Panimula (isyu) → Katawan (paninindigan + datos) → Wakas (mungkahi/panawagan)\n- Uri: nagpapaliwanag, nanghihikayat, namumuna, nagpaparangal\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan bahagi ng editoryal inilalahad ang isyu?",
+            "options": [
+              "panimula",
+              "wakas",
+              "pamagat ng pahayagan",
+              "talaan ng nilalaman"
+            ],
+            "correct_answer": "panimula"
+          },
+          {
+            "question": "Ano ang dapat suportahan ng datos sa editoryal?",
+            "options": [
+              "ang paninindigan",
+              "ang presyo ng pahayagan",
+              "ang pangalan ng patnugot",
+              "wala"
+            ],
+            "correct_answer": "ang paninindigan"
+          },
+          {
+            "question": "Ang editoryal na pumupuri sa mga guro sa Araw ng mga Guro ay ___.",
+            "options": [
+              "nagpaparangal",
+              "namumuna",
+              "nanghihikayat",
+              "nagpapaliwanag"
+            ],
+            "correct_answer": "nagpaparangal"
+          },
+          {
+            "question": "Ang editoryal na naglilinaw kung bakit tumaas ang presyo ng bigas ay ___.",
+            "options": [
+              "nagpapaliwanag",
+              "nagpaparangal",
+              "namumuna",
+              "nanghihikayat"
+            ],
+            "correct_answer": "nagpapaliwanag"
+          },
+          {
+            "question": "Ang editoryal na nagsasabing mali ang pagtatapon ng basura sa paaralan ay ___.",
+            "options": [
+              "namumuna",
+              "nagpaparangal",
+              "nagpapaliwanag",
+              "naglalarawan"
+            ],
+            "correct_answer": "namumuna"
+          },
+          {
+            "question": "Ang editoryal na nag-aanyaya sa lahat na magtanim ng puno ay ___.",
+            "options": [
+              "nanghihikayat",
+              "nagpaparangal",
+              "nagpapaliwanag",
+              "namumuna"
+            ],
+            "correct_answer": "nanghihikayat"
+          },
+          {
+            "question": "Ano ang paninindigan?",
+            "options": [
+              "matibay na posisyon o opinyon",
+              "isang uri ng upuan",
+              "isang balita na walang opinyon",
+              "laro"
+            ],
+            "correct_answer": "matibay na posisyon o opinyon"
+          },
+          {
+            "question": "Ano ang dapat iwasan sa pagsulat ng editoryal?",
+            "options": [
+              "insulto at walang batayang paratang",
+              "totoong datos at magalang na pananalita",
+              "malinaw na panimula",
+              "panawagan"
+            ],
+            "correct_answer": "insulto at walang batayang paratang"
+          },
+          {
+            "question": "Bakit dapat napapanahon ang isyu ng editoryal?",
+            "options": [
+              "para mahalaga at kaugnay sa mambabasa",
+              "para walang makaintindi sa artikulo",
+              "para luma at nakalimutan na ito",
+              "walang dahilan"
+            ],
+            "correct_answer": "para mahalaga at kaugnay sa mambabasa"
+          },
+          {
+            "question": "Alin ang pinakamahusay na pamagat ng editoryal tungkol sa baha?",
+            "options": [
+              "Linisin ang Kanal, Iwasan ang Baha",
+              "Ang Aking Paboritong Kulay",
+              "Ulan",
+              "Bakasyon sa Beach"
+            ],
+            "correct_answer": "Linisin ang Kanal, Iwasan ang Baha"
+          },
+          {
+            "question": "Ano ang nagagawa ng mahusay na wakas?",
+            "options": [
+              "nag-iiwan ng panawagan sa mambabasa",
+              "nagdadagdag ng bagong isyu na walang kaugnayan",
+              "nag-uulit ng lahat ng datos",
+              "wala"
+            ],
+            "correct_answer": "nag-iiwan ng panawagan sa mambabasa"
+          },
+          {
+            "question": "Ano ang pagkakaiba ng balita at editoryal?",
+            "options": [
+              "may opinyon ang editoryal; wala ang balita",
+              "may opinyon ang balita; wala ang editoryal",
+              "pareho silang walang laman",
+              "pareho silang tula"
+            ],
+            "correct_answer": "may opinyon ang editoryal; wala ang balita"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Climate change:** long-term change in temperature and weather\n- **Cause:** greenhouse gases (CO₂) from fossil fuels and cutting forests trap heat\n- **Effects:** hotter days, stronger typhoons, rising seas, droughts, coral bleaching\n- **Help:** save energy, walk or bike, plant trees, reduce-reuse-recycle\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What traps heat around the Earth like a blanket?",
+            "options": [
+              "greenhouse gases",
+              "clouds of pure oxygen",
+              "the Moon's shadow",
+              "sand"
+            ],
+            "correct_answer": "greenhouse gases"
+          },
+          {
+            "question": "Which human activity adds the most CO₂?",
+            "options": [
+              "burning coal, oil and gas",
+              "planting mangroves on the coast",
+              "using solar panels on roofs",
+              "walking"
+            ],
+            "correct_answer": "burning coal, oil and gas"
+          },
+          {
+            "question": "Why are trees important against climate change?",
+            "options": [
+              "they absorb CO₂",
+              "they release large amounts of CO₂",
+              "they make the air hotter",
+              "they block the rain"
+            ],
+            "correct_answer": "they absorb CO₂"
+          },
+          {
+            "question": "What happens to sea levels as polar ice melts?",
+            "options": [
+              "they rise",
+              "they fall",
+              "they freeze",
+              "they stay exactly the same forever"
+            ],
+            "correct_answer": "they rise"
+          },
+          {
+            "question": "Coral bleaching is caused by ___.",
+            "options": [
+              "warmer ocean water",
+              "colder ocean water",
+              "too many fish",
+              "sunscreen only"
+            ],
+            "correct_answer": "warmer ocean water"
+          },
+          {
+            "question": "Which is a clean energy source?",
+            "options": [
+              "solar power",
+              "coal power plant",
+              "diesel generator",
+              "burning old tires"
+            ],
+            "correct_answer": "solar power"
+          },
+          {
+            "question": "Which habit saves electricity?",
+            "options": [
+              "unplugging chargers when not in use",
+              "leaving the aircon on in an empty room",
+              "keeping the fridge door open",
+              "using many bulbs at noon"
+            ],
+            "correct_answer": "unplugging chargers when not in use"
+          },
+          {
+            "question": "How can climate change affect farmers?",
+            "options": [
+              "droughts and floods can ruin crops",
+              "it always gives them bigger harvests",
+              "it has no effect on farms at all",
+              "crops grow in winter"
+            ],
+            "correct_answer": "droughts and floods can ruin crops"
+          },
+          {
+            "question": "Which island countries are most at risk from rising seas?",
+            "options": [
+              "low-lying island nations",
+              "countries in high mountains",
+              "countries with deserts",
+              "none"
+            ],
+            "correct_answer": "low-lying island nations"
+          },
+          {
+            "question": "Which is an example of reusing?",
+            "options": [
+              "refilling a water bottle",
+              "throwing a bottle after one use",
+              "burning bottles in the yard",
+              "buying new bottles daily"
+            ],
+            "correct_answer": "refilling a water bottle"
+          },
+          {
+            "question": "Is one hot day the same as climate change?",
+            "options": [
+              "no, climate change is over many years",
+              "yes, every hot day is climate change",
+              "yes, if it is hotter than yesterday",
+              "nobody knows"
+            ],
+            "correct_answer": "no, climate change is over many years"
+          },
+          {
+            "question": "Which helps the most if a whole school does it?",
+            "options": [
+              "planting trees and cutting waste",
+              "burning leaves every afternoon",
+              "driving each pupil alone by car",
+              "leaving lights on"
+            ],
+            "correct_answer": "planting trees and cutting waste"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Edukasyon: libreng pampublikong paaralan, Free Tuition (RA 10931)\n- Kalusugan: PhilHealth, libreng bakuna · Kahirapan: 4Ps\n- Imprastraktura: kalsada, tulay · Agrikultura: binhi, pataba, makinarya\n- Mamamayan: makilahok, magbayad ng buwis, gamitin nang tama\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling programa ang nagbibigay ng tulong-pinansiyal sa mahihirap na pamilya?",
+            "options": [
+              "4Ps",
+              "PhilHealth para sa ospital lamang",
+              "Free Tuition sa kolehiyo",
+              "Build programang tulay"
+            ],
+            "correct_answer": "4Ps"
+          },
+          {
+            "question": "Aling programa ang tumutulong sa bayad sa ospital?",
+            "options": [
+              "PhilHealth",
+              "4Ps",
+              "RA 10931",
+              "DepEd"
+            ],
+            "correct_answer": "PhilHealth"
+          },
+          {
+            "question": "Ano ang ibinibigay ng RA 10931?",
+            "options": [
+              "libreng matrikula sa state universities",
+              "libreng kotse sa bawat pamilya na may garahe",
+              "libreng bahay sa lahat ng tao",
+              "libreng cellphone"
+            ],
+            "correct_answer": "libreng matrikula sa state universities"
+          },
+          {
+            "question": "Ang pagpapagawa ng tulay ay halimbawa ng programang ___.",
+            "options": [
+              "imprastraktura",
+              "pangkalusugan sa health center",
+              "pang-edukasyon sa paaralan",
+              "pang-isports"
+            ],
+            "correct_answer": "imprastraktura"
+          },
+          {
+            "question": "Saan kinukuha ang pondo para sa mga programa ng pamahalaan?",
+            "options": [
+              "buwis",
+              "bulsa ng mga artista",
+              "pera mula sa laro",
+              "wala"
+            ],
+            "correct_answer": "buwis"
+          },
+          {
+            "question": "Ano ang dapat gawin ng pamilyang tumatanggap ng 4Ps?",
+            "options": [
+              "papasukin ang mga anak sa paaralan",
+              "bumili ng mamahaling gadget para sa buong pamilya",
+              "huwag magpa-check-up kahit kailan",
+              "wala"
+            ],
+            "correct_answer": "papasukin ang mga anak sa paaralan"
+          },
+          {
+            "question": "Ano ang pakinabang ng libreng bakuna?",
+            "options": [
+              "proteksiyon laban sa sakit",
+              "dagdag na sakit sa katawan",
+              "dagdag na gastos sa pamilya",
+              "wala"
+            ],
+            "correct_answer": "proteksiyon laban sa sakit"
+          },
+          {
+            "question": "Paano tinutulungan ng pamahalaan ang mga magsasaka?",
+            "options": [
+              "nagbibigay ng binhi at makinarya",
+              "kinukuha ang kanilang ani nang libre",
+              "pinagbabawalan silang magtanim",
+              "wala"
+            ],
+            "correct_answer": "nagbibigay ng binhi at makinarya"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang nagbabayad ng buwis?",
+            "options": [
+              "walang pondo para sa mga programa",
+              "dadami ang mga paaralan at ospital",
+              "bababa ang presyo ng lahat",
+              "wala"
+            ],
+            "correct_answer": "walang pondo para sa mga programa"
+          },
+          {
+            "question": "Bakit mahalaga ang mabuting kalsada?",
+            "options": [
+              "napapabilis ang biyahe at kalakalan",
+              "lalong bumabagal ang biyahe ng lahat",
+              "dumarami ang aksidente",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "napapabilis ang biyahe at kalakalan"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral sa programa ng pamahalaan?",
+            "options": [
+              "mag-aral nang mabuti at alagaan ang gamit ng paaralan",
+              "sirain ang mga upuan sa paaralan at mga aklat sa silid-aklatan",
+              "sayangin ang libreng aklat",
+              "wala"
+            ],
+            "correct_answer": "mag-aral nang mabuti at alagaan ang gamit ng paaralan"
+          },
+          {
+            "question": "Ano ang kapakanan?",
+            "options": [
+              "kabutihan at kagalingan ng tao",
+              "isang uri ng buwis",
+              "isang kalsada sa probinsiya",
+              "laro"
+            ],
+            "correct_answer": "kabutihan at kagalingan ng tao"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **ask and wait** shows a question · **answer** holds what was typed\n- **if-then-else** checks right or wrong · **score** variable keeps points\n- Set score to 0 at the start; show the final score at the end\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which block lets the player type a reply?",
+            "options": [
+              "ask and wait",
+              "say for 2 seconds",
+              "think",
+              "switch costume"
+            ],
+            "correct_answer": "ask and wait"
+          },
+          {
+            "question": "Where is the player's typed reply stored?",
+            "options": [
+              "answer",
+              "costume",
+              "x position",
+              "volume"
+            ],
+            "correct_answer": "answer"
+          },
+          {
+            "question": "Which block decides between right and wrong?",
+            "options": [
+              "if-then-else",
+              "repeat 10",
+              "glide",
+              "stamp"
+            ],
+            "correct_answer": "if-then-else"
+          },
+          {
+            "question": "What is a variable?",
+            "options": [
+              "a storage for a value that can change",
+              "a sprite's costume that the player wears",
+              "a sound effect",
+              "a backdrop picture"
+            ],
+            "correct_answer": "a storage for a value that can change"
+          },
+          {
+            "question": "Why set score to 0 at the start?",
+            "options": [
+              "so each game starts fresh",
+              "so the score is always 100",
+              "so the game never ends",
+              "no reason"
+            ],
+            "correct_answer": "so each game starts fresh"
+          },
+          {
+            "question": "A player answers right. Which block adds a point?",
+            "options": [
+              "change score by 1",
+              "set score to 0",
+              "hide variable",
+              "stop all"
+            ],
+            "correct_answer": "change score by 1"
+          },
+          {
+            "question": "A player answers wrong. Where does \"Try again!\" go?",
+            "options": [
+              "in the else part",
+              "in the then part",
+              "before the green flag",
+              "in a forever loop"
+            ],
+            "correct_answer": "in the else part"
+          },
+          {
+            "question": "\"ask What is the capital of the Philippines? and wait\" — what should the check be?",
+            "options": [
+              "answer = Manila",
+              "answer = 8",
+              "answer = Cebu",
+              "answer = blank"
+            ],
+            "correct_answer": "answer = Manila"
+          },
+          {
+            "question": "What can make the quiz more exciting?",
+            "options": [
+              "sound effects and a timer",
+              "removing all the questions",
+              "hiding the score forever",
+              "no feedback"
+            ],
+            "correct_answer": "sound effects and a timer"
+          },
+          {
+            "question": "How do you add a second question?",
+            "options": [
+              "add another ask and if-then-else",
+              "delete the first question and start the quiz over",
+              "change the sprite's color",
+              "nothing"
+            ],
+            "correct_answer": "add another ask and if-then-else"
+          },
+          {
+            "question": "Which shows the player's total at the end?",
+            "options": [
+              "say join \"Score: \" score",
+              "say Hello to the player at the start",
+              "move 10 steps",
+              "next costume"
+            ],
+            "correct_answer": "say join \"Score: \" score"
+          },
+          {
+            "question": "Why test the quiz before sharing?",
+            "options": [
+              "to make sure answers are checked correctly",
+              "to make it slower to play for all the players",
+              "to add more bugs",
+              "no reason"
+            ],
+            "correct_answer": "to make sure answers are checked correctly"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 6)\n\n- Paraan: tuwiran, online (kasama ang magulang), sa paaralan\n- Mamimili: bumati, ipaliwanag nang tapat, tamang sukli, pasalamatan\n- Akitin: maayos na balot, malinis na puwesto, promo\n- Itala ang benta, gastos at tubo\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang tuwirang pagbebenta?",
+            "options": [
+              "pagbebenta sa palengke",
+              "pagtatago ng paninda sa bahay",
+              "pagbibigay ng paninda nang libre",
+              "pagtapon"
+            ],
+            "correct_answer": "pagbebenta sa palengke"
+          },
+          {
+            "question": "Ano ang dapat gawin bago magbenta online?",
+            "options": [
+              "humingi ng pahintulot at tulong ng magulang",
+              "ibigay ang address sa estranghero na nakilala mo online",
+              "magbenta nang palihim",
+              "wala"
+            ],
+            "correct_answer": "humingi ng pahintulot at tulong ng magulang"
+          },
+          {
+            "question": "Bumili ang mamimili ng ₱35 at nagbayad ng ₱50. Magkano ang sukli?",
+            "options": [
+              "₱15",
+              "₱25",
+              "₱85",
+              "₱5"
+            ],
+            "correct_answer": "₱15"
+          },
+          {
+            "question": "Ano ang dapat sabihin pagkatapos bumili ang mamimili?",
+            "options": [
+              "Salamat po!",
+              "Bilisan mo, marami pang naghihintay!",
+              "Huwag ka nang bumalik.",
+              "Wala"
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Bakit dapat tapat sa pagpapaliwanag ng produkto?",
+            "options": [
+              "para magtiwala at bumalik ang mamimili",
+              "para mabenta kahit sira ang paninda at luma na",
+              "para malito ang mamimili",
+              "wala"
+            ],
+            "correct_answer": "para magtiwala at bumalik ang mamimili"
+          },
+          {
+            "question": "Alin ang nakaaakit ng mamimili?",
+            "options": [
+              "malinis na puwesto at maayos na balot",
+              "maruming mesa at walang presyo",
+              "masungit na tindero",
+              "sirang paninda"
+            ],
+            "correct_answer": "malinis na puwesto at maayos na balot"
+          },
+          {
+            "question": "\"Bili 2, libre 1\" — ano ito?",
+            "options": [
+              "promo",
+              "utang",
+              "buwis",
+              "sukli"
+            ],
+            "correct_answer": "promo"
+          },
+          {
+            "question": "Bakit nagtatala ng benta araw-araw?",
+            "options": [
+              "para malaman kung kumikita",
+              "para may maisulat lang sa kuwaderno",
+              "para malito sa pera",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malaman kung kumikita"
+          },
+          {
+            "question": "Saan maaaring magbenta ang mag-aaral nang may pahintulot?",
+            "options": [
+              "sa school fair",
+              "sa loob ng klase habang may pagsusulit",
+              "sa opisina ng guro nang walang paalam",
+              "sa kalsada sa gabi"
+            ],
+            "correct_answer": "sa school fair"
+          },
+          {
+            "question": "May reklamo ang mamimili tungkol sa produkto. Ano ang gagawin?",
+            "options": [
+              "makinig nang magalang at ayusin",
+              "sigawan siya at paalisin",
+              "sabihing kasalanan niya",
+              "huwag pansinin"
+            ],
+            "correct_answer": "makinig nang magalang at ayusin"
+          },
+          {
+            "question": "Ano ang label ng produkto?",
+            "options": [
+              "pangalan, presyo at impormasyon ng produkto",
+              "larawan ng tindero sa pasaporte at ng tindahan",
+              "resibo ng kuryente",
+              "wala"
+            ],
+            "correct_answer": "pangalan, presyo at impormasyon ng produkto"
+          },
+          {
+            "question": "Alin ang tamang ugali ng mahusay na tindero?",
+            "options": [
+              "magalang at tapat",
+              "madaya at masungit",
+              "tamad at walang pakialam",
+              "maingay at bastos"
+            ],
+            "correct_answer": "magalang at tapat"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Isyu: maling pagtatapon ng basura, polusyon sa hangin at tubig, illegal logging, pag-aaksaya\n- RA 9003: paghiwalayin ang basura\n- Kumilos: sariling baunan at bag, clean-up drive, tree planting, hikayatin ang iba, iulat sa barangay\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong batas ang tungkol sa wastong pamamahala ng basura?",
+            "options": [
+              "RA 9003",
+              "RA 10931",
+              "RA 1425",
+              "RA 7610"
+            ],
+            "correct_answer": "RA 9003"
+          },
+          {
+            "question": "Alin ang isyung pangkapaligiran?",
+            "options": [
+              "polusyon sa ilog",
+              "pista ng barangay",
+              "paligsahan sa pagkanta",
+              "kaarawan"
+            ],
+            "correct_answer": "polusyon sa ilog"
+          },
+          {
+            "question": "Ano ang nangyayari kapag barado ng basura ang kanal?",
+            "options": [
+              "baha",
+              "mas malinis na kalye",
+              "mas maraming isda",
+              "wala"
+            ],
+            "correct_answer": "baha"
+          },
+          {
+            "question": "Ano ang mabuting kapalit ng plastik na supot?",
+            "options": [
+              "eco bag",
+              "mas maraming plastik na supot",
+              "styrofoam na lalagyan",
+              "wala"
+            ],
+            "correct_answer": "eco bag"
+          },
+          {
+            "question": "Bakit masama ang pagsusunog ng basura?",
+            "options": [
+              "dumudumi ang hangin at nakasasama sa baga",
+              "dahil lumilinis ang hangin",
+              "dahil nawawala ang lahat ng problema",
+              "hindi ito masama"
+            ],
+            "correct_answer": "dumudumi ang hangin at nakasasama sa baga"
+          },
+          {
+            "question": "Nakita mong may nagputol ng puno nang walang permit. Ano ang dapat gawin?",
+            "options": [
+              "iulat sa kinauukulan",
+              "tumulong sa pagputol",
+              "bumili ng kahoy sa kaniya",
+              "manahimik"
+            ],
+            "correct_answer": "iulat sa kinauukulan"
+          },
+          {
+            "question": "Ano ang naitutulong ng tree planting?",
+            "options": [
+              "dagdag na puno at malinis na hangin",
+              "mas maraming polusyon",
+              "mas mainit na paligid",
+              "wala"
+            ],
+            "correct_answer": "dagdag na puno at malinis na hangin"
+          },
+          {
+            "question": "Paano ka makatitipid ng tubig sa bahay?",
+            "options": [
+              "isara ang gripo habang nagsasabon",
+              "iwanang bukas ang gripo",
+              "maglaro gamit ang hose buong hapon",
+              "maligo nang dalawang oras"
+            ],
+            "correct_answer": "isara ang gripo habang nagsasabon"
+          },
+          {
+            "question": "Ano ang unang hakbang para hikayatin ang iba na mangalaga sa kapaligiran?",
+            "options": [
+              "maging mabuting halimbawa",
+              "magalit sa kanila araw-araw",
+              "huwag nang gumawa ng kahit ano",
+              "wala"
+            ],
+            "correct_answer": "maging mabuting halimbawa"
+          },
+          {
+            "question": "Bakit dapat paghiwalayin ang nabubulok at di-nabubulok?",
+            "options": [
+              "para ma-compost at ma-recycle",
+              "para mas dumami ang basura",
+              "para mas mahirap kolektahin",
+              "walang dahilan"
+            ],
+            "correct_answer": "para ma-compost at ma-recycle"
+          },
+          {
+            "question": "Saan maaaring iulat ang ilegal na pagtatapon ng basura?",
+            "options": [
+              "sa barangay",
+              "sa sinehan",
+              "sa tindahan ng laruan",
+              "sa kantina"
+            ],
+            "correct_answer": "sa barangay"
+          },
+          {
+            "question": "Ano ang papel ng kabataan sa pangangalaga ng kapaligiran?",
+            "options": [
+              "kumilos at maging halimbawa",
+              "maghintay na lang sa matatanda",
+              "magkalat dahil bata pa",
+              "wala"
+            ],
+            "correct_answer": "kumilos at maging halimbawa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Vaccine** trains the body · **immunization** = becoming protected · **antibodies** fight germs\n- BCG (TB) · MMR (measles) · Polio · HPV · Td\n- **Herd immunity** protects those who can't be vaccinated\n- Keep your vaccination card\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What does a vaccine teach the body to do?",
+            "options": [
+              "fight a germ",
+              "grow taller quickly",
+              "stay awake all night",
+              "digest food faster"
+            ],
+            "correct_answer": "fight a germ"
+          },
+          {
+            "question": "What do we call becoming protected through vaccines?",
+            "options": [
+              "immunization",
+              "infection",
+              "digestion",
+              "dehydration"
+            ],
+            "correct_answer": "immunization"
+          },
+          {
+            "question": "Which body defenders are made after a vaccine?",
+            "options": [
+              "antibodies",
+              "red bones",
+              "taste buds",
+              "hair cells"
+            ],
+            "correct_answer": "antibodies"
+          },
+          {
+            "question": "Which vaccine helps prevent polio?",
+            "options": [
+              "polio vaccine",
+              "BCG for tuberculosis",
+              "HPV for older girls",
+              "rabies vaccine for dog bites"
+            ],
+            "correct_answer": "polio vaccine"
+          },
+          {
+            "question": "A newborn baby gets a shot that leaves a small mark on the arm. It protects against TB. Which vaccine is it?",
+            "options": [
+              "BCG",
+              "MMR",
+              "HPV",
+              "Td"
+            ],
+            "correct_answer": "BCG"
+          },
+          {
+            "question": "What does Td protect against?",
+            "options": [
+              "tetanus and diphtheria",
+              "toothache and dandruff",
+              "tired eyes",
+              "sunburn"
+            ],
+            "correct_answer": "tetanus and diphtheria"
+          },
+          {
+            "question": "Why does a vaccine use a weak or dead germ?",
+            "options": [
+              "so the body learns without getting very sick",
+              "so the person gets as sick as possible and weak for days",
+              "so the germ grows stronger",
+              "no reason"
+            ],
+            "correct_answer": "so the body learns without getting very sick"
+          },
+          {
+            "question": "Herd immunity happens when ___.",
+            "options": [
+              "many people are vaccinated",
+              "only one person is vaccinated",
+              "nobody gets vaccinated",
+              "animals get sick"
+            ],
+            "correct_answer": "many people are vaccinated"
+          },
+          {
+            "question": "Why is herd immunity good for newborn babies?",
+            "options": [
+              "germs can't reach them easily",
+              "babies get stronger germs from everyone around them",
+              "babies need no protection",
+              "no reason"
+            ],
+            "correct_answer": "germs can't reach them easily"
+          },
+          {
+            "question": "Where do you record the vaccines you received?",
+            "options": [
+              "vaccination card",
+              "school ID",
+              "library card",
+              "report card"
+            ],
+            "correct_answer": "vaccination card"
+          },
+          {
+            "question": "A friend is scared of shots. What can you say?",
+            "options": [
+              "\"It hurts a little, but it protects you.\"",
+              "\"Shots are useless, skip them.\" and never get any",
+              "\"Run away from the nurse.\"",
+              "\"Cry loudly.\""
+            ],
+            "correct_answer": "\"It hurts a little, but it protects you.\""
+          },
+          {
+            "question": "Where can families get free vaccines?",
+            "options": [
+              "at the health center",
+              "at the toy store",
+              "at the movie house",
+              "at the arcade"
+            ],
+            "correct_answer": "at the health center"
+          }
+        ]
+      }
+    }
+  }
+}
