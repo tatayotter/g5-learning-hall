@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Noun Complements",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which verb is a linking verb?",
+          "options": [
+            "was",
+            "threw",
+            "painted",
+            "kicked the ball hard"
+          ],
+          "correct_answer": "was"
+        },
+        {
+          "tier": 1,
+          "question": "In \"Ana is a dancer,\" what is the subject complement?",
+          "options": [
+            "dancer",
+            "Ana",
+            "is",
+            "a"
+          ],
+          "correct_answer": "dancer"
+        },
+        {
+          "tier": 2,
+          "question": "In \"The club made Leo treasurer,\" what is the object complement?",
+          "options": [
+            "treasurer",
+            "Leo",
+            "club",
+            "made"
+          ],
+          "correct_answer": "treasurer"
+        },
+        {
+          "tier": 2,
+          "question": "In \"My brother became a pilot,\" what does \"pilot\" rename?",
+          "options": [
+            "my brother",
+            "became",
+            "nothing",
+            "a different person in the family"
+          ],
+          "correct_answer": "my brother"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has an object complement?",
+          "options": [
+            "We chose Mia our leader.",
+            "Mia is our leader.",
+            "Mia leads well.",
+            "Mia was happy to lead the whole class."
+          ],
+          "correct_answer": "We chose Mia our leader."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has a subject complement?",
+          "options": [
+            "The winner was Carlo.",
+            "Carlo won a trophy.",
+            "They named Carlo champion.",
+            "Carlo ran faster than all the other runners."
+          ],
+          "correct_answer": "The winner was Carlo."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Discounts and Sales Tax",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a discount do to the price?",
+          "options": [
+            "lowers it",
+            "raises it",
+            "doubles it",
+            "keeps it exactly the same"
+          ],
+          "correct_answer": "lowers it"
+        },
+        {
+          "tier": 1,
+          "question": "What does sales tax do to the price?",
+          "options": [
+            "raises it",
+            "lowers it",
+            "cuts it in half",
+            "makes it free"
+          ],
+          "correct_answer": "raises it"
+        },
+        {
+          "tier": 2,
+          "question": "A ₱600 bag is 10% off. What is the sale price?",
+          "options": [
+            "₱540",
+            "₱60",
+            "₱590",
+            "₱660"
+          ],
+          "correct_answer": "₱540"
+        },
+        {
+          "tier": 2,
+          "question": "A ₱150 item has 12% VAT. How much is the tax?",
+          "options": [
+            "₱18",
+            "₱12",
+            "₱168",
+            "₱132"
+          ],
+          "correct_answer": "₱18"
+        },
+        {
+          "tier": 3,
+          "question": "A ₱2,000 phone is 15% off. What is the sale price?",
+          "options": [
+            "₱1,700",
+            "₱300",
+            "₱1,985",
+            "₱2,300"
+          ],
+          "correct_answer": "₱1,700"
+        },
+        {
+          "tier": 3,
+          "question": "A ₱500 toy is 20% off, then 12% tax is added to the sale price. What is the total?",
+          "options": [
+            "₱448",
+            "₱400",
+            "₱460",
+            "₱540"
+          ],
+          "correct_answer": "₱448"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pokus ng Pandiwa: Direksiyonal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong panlapi ang madalas sa pokus na direksiyonal?",
+          "options": [
+            "-an / -han",
+            "-in",
+            "um-",
+            "ma- sa unahan ng salita"
+          ],
+          "correct_answer": "-an / -han"
+        },
+        {
+          "tier": 1,
+          "question": "\"Pinuntahan ni Lito ang plaza.\" Ano ang paksa?",
+          "options": [
+            "ang plaza",
+            "Lito",
+            "pinuntahan",
+            "walang paksa"
+          ],
+          "correct_answer": "ang plaza"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nasa pokus na direksiyonal?",
+          "options": [
+            "Sinulatan ni Mia ang kaniyang guro.",
+            "Kinain ni Mia ang saging.",
+            "Tumakbo si Mia.",
+            "Si Mia ay masayang naglaro sa parke."
+          ],
+          "correct_answer": "Sinulatan ni Mia ang kaniyang guro."
+        },
+        {
+          "tier": 2,
+          "question": "\"Kinuha ni Ben ang lapis.\" Anong pokus ito?",
+          "options": [
+            "pokus sa layon",
+            "pokus sa direksiyon",
+            "pokus sa tagaganap",
+            "pokus sa gamit"
+          ],
+          "correct_answer": "pokus sa layon"
+        },
+        {
+          "tier": 3,
+          "question": "Gawing pokus na direksiyonal: \"Nagpadala si Ate ng pera kay Lola.\"",
+          "options": [
+            "Pinadalhan ni Ate ng pera si Lola.",
+            "Ipinadala ni Ate ang pera.",
+            "Nagpadala si Ate.",
+            "Pera ang ipinadala ni Ate sa bahay."
+          ],
+          "correct_answer": "Pinadalhan ni Ate ng pera si Lola."
+        },
+        {
+          "tier": 3,
+          "question": "\"Tinawagan ni Kuya ang bumbero.\" Ano ang direksiyon ng kilos?",
+          "options": [
+            "ang bumbero",
+            "Kuya",
+            "tinawagan",
+            "telepono"
+          ],
+          "correct_answer": "ang bumbero"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Before, During and After a Typhoon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Who issues typhoon wind signals in the Philippines?",
+          "options": [
+            "PAGASA",
+            "DepEd",
+            "DTI",
+            "the barangay basketball league"
+          ],
+          "correct_answer": "PAGASA"
+        },
+        {
+          "tier": 1,
+          "question": "Which wind signal is the strongest?",
+          "options": [
+            "Signal No. 5",
+            "Signal No. 1",
+            "Signal No. 2",
+            "Signal No. 3"
+          ],
+          "correct_answer": "Signal No. 5"
+        },
+        {
+          "tier": 2,
+          "question": "What should you prepare before a typhoon?",
+          "options": [
+            "a go bag",
+            "a pool party",
+            "a kite",
+            "a trip to the beach with friends"
+          ],
+          "correct_answer": "a go bag"
+        },
+        {
+          "tier": 2,
+          "question": "Why avoid walking in floodwater?",
+          "options": [
+            "it may hide germs, drains and live wires",
+            "it is too clean",
+            "it is always shallow",
+            "it is good for your skin and feet"
+          ],
+          "correct_answer": "it may hide germs, drains and live wires"
+        },
+        {
+          "tier": 3,
+          "question": "What disease can you get from floodwater?",
+          "options": [
+            "leptospirosis",
+            "chickenpox",
+            "a toothache",
+            "a sprain from running"
+          ],
+          "correct_answer": "leptospirosis"
+        },
+        {
+          "tier": 3,
+          "question": "After a typhoon, why remove standing water around the house?",
+          "options": [
+            "to stop mosquitoes that spread dengue",
+            "to make the yard shiny",
+            "to water the plants",
+            "to keep the frogs from singing at night"
+          ],
+          "correct_answer": "to stop mosquitoes that spread dengue"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Emilio Jacinto at ang Kartilya",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang \"Utak ng Katipunan\"?",
+          "options": [
+            "Emilio Jacinto",
+            "Andres Bonifacio",
+            "Jose Rizal",
+            "Apolinario Mabini"
+          ],
+          "correct_answer": "Emilio Jacinto"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang Kartilya?",
+          "options": [
+            "mga aral ng Katipunan",
+            "isang sandata",
+            "isang barko",
+            "isang awit tuwing pista"
+          ],
+          "correct_answer": "mga aral ng Katipunan"
+        },
+        {
+          "tier": 2,
+          "question": "Kanino naging kalihim at tagapayo si Emilio Jacinto?",
+          "options": [
+            "Andres Bonifacio",
+            "Jose Rizal",
+            "Emilio Aguinaldo",
+            "Juan Luna na pintor sa Europa"
+          ],
+          "correct_answer": "Andres Bonifacio"
+        },
+        {
+          "tier": 2,
+          "question": "Anong pahayagan ang pinamatnugutan ni Jacinto?",
+          "options": [
+            "Kalayaan",
+            "La Solidaridad",
+            "Noli Me Tangere",
+            "Diaryo Tagalog sa Maynila"
+          ],
+          "correct_answer": "Kalayaan"
+        },
+        {
+          "tier": 3,
+          "question": "Ayon sa Kartilya, paano dapat tingnan ang tao?",
+          "options": [
+            "pantay-pantay anuman ang kulay o yaman",
+            "mas mataas ang mayaman",
+            "mas mababa ang mahirap",
+            "ayon sa tangkad at itsura"
+          ],
+          "correct_answer": "pantay-pantay anuman ang kulay o yaman"
+        },
+        {
+          "tier": 3,
+          "question": "Paano maisasabuhay ng bata ang Kartilya ngayon?",
+          "options": [
+            "ipagtanggol ang inaaping kaklase",
+            "sumali sa panunukso",
+            "sayangin ang oras",
+            "manlait ng kaklaseng mahirap"
+          ],
+          "correct_answer": "ipagtanggol ang inaaping kaklase"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Loops",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a loop do?",
+          "options": [
+            "repeats steps",
+            "deletes steps",
+            "changes the backdrop",
+            "stops the computer from working"
+          ],
+          "correct_answer": "repeats steps"
+        },
+        {
+          "tier": 1,
+          "question": "Which loop never stops on its own?",
+          "options": [
+            "forever",
+            "repeat 5",
+            "repeat until",
+            "say Hello for 2 seconds"
+          ],
+          "correct_answer": "forever"
+        },
+        {
+          "tier": 2,
+          "question": "Which loop stops when a condition is true?",
+          "options": [
+            "repeat until",
+            "forever",
+            "repeat 10",
+            "when green flag clicked"
+          ],
+          "correct_answer": "repeat until"
+        },
+        {
+          "tier": 2,
+          "question": "To draw a square, which loop is correct?",
+          "options": [
+            "repeat 4 [move 50, turn 90]",
+            "repeat 3 [move 50, turn 90]",
+            "repeat 4 [move 50, turn 60]",
+            "forever [say square]"
+          ],
+          "correct_answer": "repeat 4 [move 50, turn 90]"
+        },
+        {
+          "tier": 3,
+          "question": "A sprite should bounce 3 times but bounces 6. What should you fix?",
+          "options": [
+            "the repeat number",
+            "the backdrop",
+            "the sprite's color",
+            "the volume of the sound effect"
+          ],
+          "correct_answer": "the repeat number"
+        },
+        {
+          "tier": 3,
+          "question": "How many times does \"repeat 4 [repeat 3 [clap]]\" clap?",
+          "options": [
+            "12",
+            "7",
+            "4",
+            "3"
+          ],
+          "correct_answer": "12"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Kaligtasan sa Kuryente",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang octopus connection?",
+          "options": [
+            "maraming plug sa iisang outlet",
+            "isang uri ng hayop",
+            "bagong bentilador",
+            "isang mahabang kurdon na bago"
+          ],
+          "correct_answer": "maraming plug sa iisang outlet"
+        },
+        {
+          "tier": 1,
+          "question": "Paano ang tamang paghugot ng plug?",
+          "options": [
+            "hawakan ang ulo ng plug",
+            "hilahin ang kurdon",
+            "sipain ang kurdon",
+            "basain muna ang kamay bago hugutin"
+          ],
+          "correct_answer": "hawakan ang ulo ng plug"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang dapat mag-ayos ng sirang kawad?",
+          "options": [
+            "lisensiyadong elektrisyan",
+            "batang kapitbahay",
+            "kaklase",
+            "kahit sinong may gunting at tape"
+          ],
+          "correct_answer": "lisensiyadong elektrisyan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit bawal humawak ng saksakan kapag basa ang kamay?",
+          "options": [
+            "mas madaling makuryente",
+            "madudumihan ang saksakan",
+            "lalamig ang kamay",
+            "mawawala ang kuryente sa buong barangay"
+          ],
+          "correct_answer": "mas madaling makuryente"
+        },
+        {
+          "tier": 3,
+          "question": "Saan bawal magpalipad ng saranggola?",
+          "options": [
+            "malapit sa kawad ng kuryente",
+            "sa malawak na parke",
+            "sa bukid",
+            "sa tabing-dagat na malayo sa poste"
+          ],
+          "correct_answer": "malapit sa kawad ng kuryente"
+        },
+        {
+          "tier": 3,
+          "question": "May usok at spark sa saksakan. Ano ang tamang gawin?",
+          "options": [
+            "lumayo at sabihan agad ang nakatatanda",
+            "hawakan ito",
+            "buhusan ng tubig",
+            "takpan ng kumot at kalimutan na lang"
+          ],
+          "correct_answer": "lumayo at sabihan agad ang nakatatanda"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paggalang sa mga Simbolong Panrelihiyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong simbolong panrelihiyon ang madalas makita sa itaas ng simbahan?",
+          "options": [
+            "krus",
+            "bituin at buwan",
+            "orasan",
+            "bandila ng paaralan sa tuktok"
+          ],
+          "correct_answer": "krus"
+        },
+        {
+          "tier": 1,
+          "question": "Saan sumasamba ang mga Muslim?",
+          "options": [
+            "mosque",
+            "palengke",
+            "sinehan",
+            "bahay-kubo sa tabing-ilog"
+          ],
+          "correct_answer": "mosque"
+        },
+        {
+          "tier": 2,
+          "question": "Paano kumilos sa loob ng lugar ng pagsamba?",
+          "options": [
+            "tahimik at maayos",
+            "maingay",
+            "tumatakbo",
+            "kumakain habang naglalakad sa gitna"
+          ],
+          "correct_answer": "tahimik at maayos"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit inaalis ang sapatos sa ilang lugar ng pagsamba?",
+          "options": [
+            "bahagi ito ng kanilang tuntunin at paggalang",
+            "para lumamig ang paa",
+            "para tumakbo",
+            "para hindi madumihan ang medyas"
+          ],
+          "correct_answer": "bahagi ito ng kanilang tuntunin at paggalang"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklase kang iba ang relihiyon. Ano ang tamang gawin?",
+          "options": [
+            "igalang ang kaniyang paniniwala",
+            "pagtawanan siya",
+            "iwasan siya",
+            "pilitin siyang sumama sa iyong simbahan"
+          ],
+          "correct_answer": "igalang ang kaniyang paniniwala"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang paggalang sa relihiyon ng iba?",
+          "options": [
+            "nagdadala ito ng pagkakaisa at kapayapaan",
+            "para mag-away",
+            "para sumikat",
+            "para lang hindi mapagalitan ng guro sa klase"
+          ],
+          "correct_answer": "nagdadala ito ng pagkakaisa at kapayapaan"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Basic First Aid",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is first aid?",
+          "options": [
+            "first help before a doctor arrives",
+            "a surgery",
+            "a vitamin",
+            "a sport played after school"
+          ],
+          "correct_answer": "first help before a doctor arrives"
+        },
+        {
+          "tier": 1,
+          "question": "What number do you call for a serious emergency?",
+          "options": [
+            "911",
+            "123",
+            "000",
+            "the number of your best friend"
+          ],
+          "correct_answer": "911"
+        },
+        {
+          "tier": 2,
+          "question": "For a nosebleed, what should the person do?",
+          "options": [
+            "sit up and lean forward",
+            "lie flat",
+            "lean the head far back",
+            "jump up and down to stop it"
+          ],
+          "correct_answer": "sit up and lean forward"
+        },
+        {
+          "tier": 2,
+          "question": "What should you put on a minor burn?",
+          "options": [
+            "cool running water",
+            "toothpaste",
+            "butter",
+            "ice cream from the freezer"
+          ],
+          "correct_answer": "cool running water"
+        },
+        {
+          "tier": 3,
+          "question": "What does RICE stand for?",
+          "options": [
+            "Rest, Ice, Compression, Elevation",
+            "Run, Ice, Cool, Exercise",
+            "Rest, Itch, Cream, Eat",
+            "Rub, Ice, Cover, Elevate, Exercise"
+          ],
+          "correct_answer": "Rest, Ice, Compression, Elevation"
+        },
+        {
+          "tier": 3,
+          "question": "A classmate has a small, bleeding cut. What should you do first?",
+          "options": [
+            "wear gloves and wash it with clean water",
+            "put dirt on it",
+            "ignore it",
+            "cover it with a leaf from the garden"
+          ],
+          "correct_answer": "wear gloves and wash it with clean water"
+        }
+      ]
+    }
+  }
+}
