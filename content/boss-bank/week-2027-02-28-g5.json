@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-28",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Researching an Indigenous Group",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You want to learn what the T'boli eat. Which research question is best?",
+          "options": [
+            "What foods do the T'boli grow and cook?",
+            "Are the T'boli nice or mean to visitors from the city?",
+            "Why are the T'boli so different from everyone else?",
+            "What is my favorite food from the city mall?"
+          ],
+          "correct_answer": "What foods do the T'boli grow and cook?"
+        },
+        {
+          "tier": 1,
+          "question": "You find two websites with different facts about the Ifugao. What should you do?",
+          "options": [
+            "check a third trusted source",
+            "pick the one with more pictures and bright colors",
+            "use both and mix the facts together without checking",
+            "give up on the report"
+          ],
+          "correct_answer": "check a third trusted source"
+        },
+        {
+          "tier": 2,
+          "question": "Which note is written in your own words?",
+          "options": [
+            "The Badjao live on boats and fish for food.",
+            "\"The Badjao are a seafaring people of the Sulu Archipelago.\" (copied)",
+            "Badjao = ???",
+            "I don't know, I will just copy the whole page later."
+          ],
+          "correct_answer": "The Badjao live on boats and fish for food."
+        },
+        {
+          "tier": 2,
+          "question": "Why should you avoid saying \"all Aeta people are the same\"?",
+          "options": [
+            "it is a stereotype",
+            "it is a proven fact from experts",
+            "it makes the report longer and more interesting",
+            "teachers like strong opinions in reports"
+          ],
+          "correct_answer": "it is a stereotype"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best way to organize a report on the Mangyan?",
+          "options": [
+            "sections: home, food, crafts, beliefs",
+            "one long paragraph with every fact mixed together in any order",
+            "a list of random words with no headings",
+            "only pictures and no words at all"
+          ],
+          "correct_answer": "sections: home, food, crafts, beliefs"
+        },
+        {
+          "tier": 3,
+          "question": "Why list your sources at the end?",
+          "options": [
+            "to give credit and let readers check",
+            "to make the report look longer than it really is",
+            "because teachers like long lists of websites",
+            "to hide where the facts came from"
+          ],
+          "correct_answer": "to give credit and let readers check"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Mean (Average)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Four test scores are 85, 90, 75 and 90. What is the mean?",
+          "options": [
+            "85",
+            "90",
+            "340",
+            "80"
+          ],
+          "correct_answer": "85"
+        },
+        {
+          "tier": 1,
+          "question": "Ana's mean score on 3 quizzes is 8. She wants a mean of 9 after the 4th quiz. What must she score?",
+          "options": [
+            "12",
+            "9",
+            "10",
+            "8"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 2,
+          "question": "The mean of 5 numbers is 12. One number, 20, is removed. What is the mean of the 4 that are left?",
+          "options": [
+            "10",
+            "12",
+            "8",
+            "15"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 2,
+          "question": "A class collected 15, 20, 25 and 40 bottles in 4 days. What is the average per day?",
+          "options": [
+            "25",
+            "100",
+            "20",
+            "40"
+          ],
+          "correct_answer": "25"
+        },
+        {
+          "tier": 3,
+          "question": "Which set has a mean of 6?",
+          "options": [
+            "4, 6, 8",
+            "2, 4, 6",
+            "6, 8, 10",
+            "1, 6, 12"
+          ],
+          "correct_answer": "4, 6, 8"
+        },
+        {
+          "tier": 3,
+          "question": "The mean height of 3 kids is 130 cm. Two are 125 cm and 128 cm. How tall is the third?",
+          "options": [
+            "137 cm",
+            "130 cm",
+            "253 cm",
+            "390 cm"
+          ],
+          "correct_answer": "137 cm"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Request Form",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Nakasulat sa form: \"PANGALAN (Apelyido, Pangalan, G.I.)\". Paano mo isusulat ang pangalang Maria Santos Cruz?",
+          "options": [
+            "CRUZ, MARIA S.",
+            "Maria Santos Cruz na nakasulat sa maliliit na titik",
+            "Santos Maria Cruz kahit hindi ito ang hinihinging ayos",
+            "Mia (palayaw lang)"
+          ],
+          "correct_answer": "CRUZ, MARIA S."
+        },
+        {
+          "tier": 1,
+          "question": "Humihiram ka ng projector para sa ulat. Alin ang angkop na Layunin?",
+          "options": [
+            "Para sa ulat sa Agham sa Biyernes.",
+            "Kasi gusto ko lang manood ng pelikula sa bahay.",
+            "Wala, basta kailangan ko lang talaga ngayon din.",
+            "Para maipakita sa kaibigan ko na may projector ako."
+          ],
+          "correct_answer": "Para sa ulat sa Agham sa Biyernes."
+        },
+        {
+          "tier": 2,
+          "question": "Nakalimutan mong pirmahan ang form. Ano ang maaaring mangyari?",
+          "options": [
+            "hindi ito tatanggapin",
+            "mas mabilis itong maaaprubahan ng opisina",
+            "walang mangyayari kahit kailan dahil hindi mahalaga ang pirma",
+            "magiging mas maganda ang form kahit walang lagda"
+          ],
+          "correct_answer": "hindi ito tatanggapin"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit binabasa muna ang buong form bago punan?",
+          "options": [
+            "para malaman ang lahat ng hinihingi",
+            "para mapagod lang at tumagal ang pagpupuno ng form",
+            "para may maipakita sa kaklase na nagbabasa ka",
+            "para makalimutan ang mga hinihingi ng form"
+          ],
+          "correct_answer": "para malaman ang lahat ng hinihingi"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasulat ng petsa sa form?",
+          "options": [
+            "Marso 3, 2027",
+            "3 Marso dalawampu't pito na nakasulat nang buo at walang taon",
+            "noong isang araw",
+            "bukas o sa makalawa"
+          ],
+          "correct_answer": "Marso 3, 2027"
+        },
+        {
+          "tier": 3,
+          "question": "Paano naiiba ang request form sa liham-kahilingan?",
+          "options": [
+            "may nakahandang patlang ang form",
+            "mas mahaba at mas pormal palagi ang form kaysa sa anumang liham",
+            "walang pinagkaiba ang dalawa sa lahat ng bagay",
+            "ang form ay laging isinusulat bilang tula na may tugma"
+          ],
+          "correct_answer": "may nakahandang patlang ang form"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Earth's Rotation: Day and Night",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "If you watch the sky from sunrise to noon, the Sun climbs higher. What is really happening?",
+          "options": [
+            "Earth is rotating",
+            "the Sun is climbing a ladder in space every morning",
+            "the Moon is pushing the Sun higher into the sky",
+            "the clouds are lifting the Sun up slowly"
+          ],
+          "correct_answer": "Earth is rotating"
+        },
+        {
+          "tier": 1,
+          "question": "Manila and New York are about 12 hours apart. Why?",
+          "options": [
+            "they are on opposite sides of Earth",
+            "New York has broken clocks that run slow",
+            "the Sun visits New York first every single day",
+            "people in New York sleep during the day on purpose"
+          ],
+          "correct_answer": "they are on opposite sides of Earth"
+        },
+        {
+          "tier": 2,
+          "question": "How many times does Earth rotate in one week?",
+          "options": [
+            "7",
+            "1",
+            "24",
+            "52"
+          ],
+          "correct_answer": "7"
+        },
+        {
+          "tier": 2,
+          "question": "Which statement about rotation and revolution is correct?",
+          "options": [
+            "rotation gives day and night; revolution gives the year",
+            "rotation gives the year; revolution gives day and night",
+            "both take exactly 24 hours to finish",
+            "neither has anything to do with Earth"
+          ],
+          "correct_answer": "rotation gives day and night; revolution gives the year"
+        },
+        {
+          "tier": 3,
+          "question": "A globe lit by a flashlight is turned slowly. What does the dark side show?",
+          "options": [
+            "places having night",
+            "places having summer",
+            "places with no people living there at all",
+            "places under the ocean"
+          ],
+          "correct_answer": "places having night"
+        },
+        {
+          "tier": 3,
+          "question": "If Earth rotated faster, what would happen to the length of a day?",
+          "options": [
+            "it would be shorter",
+            "it would be longer than it is now by many hours",
+            "it would stay exactly the same as always",
+            "there would be no days anymore at all"
+          ],
+          "correct_answer": "it would be shorter"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Unang Labanan ng Himagsikan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit pinili ng Katipunan na lusubin ang imbakan ng pulbura sa San Juan del Monte?",
+          "options": [
+            "para makakuha ng pulbura at armas",
+            "para makapamasyal sa magandang bayan ng San Juan kasama ang pamilya",
+            "para makipagkaibigan sa mga sundalong Espanyol na nagbabantay",
+            "para magtinda ng pagkain sa mga sundalo"
+          ],
+          "correct_answer": "para makakuha ng pulbura at armas"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang naging tugon ng Espanya matapos ang Labanan sa San Juan del Monte?",
+          "options": [
+            "nagdeklara ng batas militar sa 8 lalawigan",
+            "nagbigay ng kalayaan agad sa buong bansa nang walang laban",
+            "umalis ang lahat ng Espanyol sa Pilipinas kinabukasan",
+            "nakipagkasundo agad sa Katipunan at nagbayad ng buwis"
+          ],
+          "correct_answer": "nagdeklara ng batas militar sa 8 lalawigan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalaga ang tagumpay sa Binakayan at Dalahican?",
+          "options": [
+            "pinalakas nito ang loob ng mga rebolusyonaryo",
+            "dahil dito natapos agad ang buong himagsikan sa loob ng isang araw",
+            "dahil dito nagkasundo ang Espanya at Amerika na umalis",
+            "wala itong naging epekto sa himagsikan"
+          ],
+          "correct_answer": "pinalakas nito ang loob ng mga rebolusyonaryo"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakikita ngayon ang alaala ng walong lalawigan?",
+          "options": [
+            "sa walong sinag ng araw sa watawat",
+            "sa walong kulay ng bahaghari na nakapinta sa Malacañang",
+            "sa walong pulo na pinangalanan sa kanila",
+            "sa walong awit na kinakanta tuwing Pasko"
+          ],
+          "correct_answer": "sa walong sinag ng araw sa watawat"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang ipinapakita ng pagkakaroon ng Magdalo at Magdiwang?",
+          "options": [
+            "may dalawang pangkat ng Katipunan sa Cavite",
+            "may dalawang hari ang Pilipinas noong panahong iyon",
+            "may dalawang bansa na sumakop sa Cavite noong 1896",
+            "walang kinalaman ang dalawa sa himagsikan"
+          ],
+          "correct_answer": "may dalawang pangkat ng Katipunan sa Cavite"
+        },
+        {
+          "tier": 3,
+          "question": "Anong aral ang makukuha natin sa mga unang labanan?",
+          "options": [
+            "ang tapang at pagkakaisa ay mahalaga",
+            "dapat laging sumuko kapag kulang ang armas at mahirap ang laban",
+            "mas mabuting huwag nang lumaban para sa kalayaan kahit kailan",
+            "ang digmaan ay laging masaya at madali"
+          ],
+          "correct_answer": "ang tapang at pagkakaisa ay mahalaga"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making a Simple Game",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Your apple-catching game never adds points. The script says \"if touching apple then set score to 0\". What is the bug?",
+          "options": [
+            "it should be \"change score by 1\"",
+            "the apple sprite should be painted a darker shade of red",
+            "the backdrop needs to be changed to a forest picture",
+            "the game needs more background music to work"
+          ],
+          "correct_answer": "it should be \"change score by 1\""
+        },
+        {
+          "tier": 1,
+          "question": "The score keeps the old number from the last game. What should you add?",
+          "options": [
+            "set score to 0 when green flag clicked",
+            "a new costume for the player sprite before each round",
+            "a louder sound when the game ends",
+            "nothing, old scores are fine to keep forever"
+          ],
+          "correct_answer": "set score to 0 when green flag clicked"
+        },
+        {
+          "tier": 2,
+          "question": "You want the player to lose when touching a rock. Which code fits?",
+          "options": [
+            "if touching rock then stop all",
+            "if touching rock then change score by 10 and keep playing",
+            "when green flag clicked: hide the rock forever",
+            "forever: say hello to the rock"
+          ],
+          "correct_answer": "if touching rock then stop all"
+        },
+        {
+          "tier": 2,
+          "question": "Your player moves right but not left. What is missing?",
+          "options": [
+            "a script for the left arrow key",
+            "a bigger player sprite with a new costume",
+            "a second backdrop for the left side of the stage",
+            "a sound effect for moving right"
+          ],
+          "correct_answer": "a script for the left arrow key"
+        },
+        {
+          "tier": 3,
+          "question": "Why should the falling apple go back to the top after it is caught?",
+          "options": [
+            "so the game keeps going",
+            "so the apple can rest at the bottom of the screen",
+            "so the score goes down by one point each time",
+            "so the game ends right away"
+          ],
+          "correct_answer": "so the game keeps going"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows good testing?",
+          "options": [
+            "play, find a bug, fix it, play again",
+            "finish coding and share it without ever playing it once",
+            "play once and never change anything even if it breaks",
+            "delete the game if one bug is found"
+          ],
+          "correct_answer": "play, find a bug, fix it, play again"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagpapalit ng Sirang Saksakan (sa Gabay ng Nakatatanda)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Pinatay na ni Tatay ang breaker pero may ilaw pa ang tester. Ano ang dapat gawin?",
+          "options": [
+            "hanapin at patayin ang tamang breaker",
+            "ituloy na lang ang pagpapalit dahil maliit lang naman ang kuryente",
+            "hawakan ang kawad para malaman kung malakas ang kuryente",
+            "basain ang saksakan para mawala ang kuryente"
+          ],
+          "correct_answer": "hanapin at patayin ang tamang breaker"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit gumagamit ng tester kahit pinatay na ang breaker?",
+          "options": [
+            "para siguradong walang kuryente",
+            "para mas maganda ang itsura ng saksakan pagkatapos palitan",
+            "dahil kailangan lang itong dalhin pero hindi gagamitin",
+            "para mas mabilis matapos ang trabaho kahit delikado"
+          ],
+          "correct_answer": "para siguradong walang kuryente"
+        },
+        {
+          "tier": 2,
+          "question": "Anong senyales ang nagpapakitang kailangan nang palitan ang saksakan?",
+          "options": [
+            "may bitak, sunog o maluwag",
+            "bago at malinis pa ang saksakan at maayos ang lahat ng bahagi nito",
+            "maganda ang kulay at tugma sa pintura ng pader",
+            "nasa tamang taas at madaling abutin ng matatanda"
+          ],
+          "correct_answer": "may bitak, sunog o maluwag"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tungkulin ng bata habang nagpapalit ng saksakan ang elektrisyan?",
+          "options": [
+            "mag-abot ng gamit at makinig",
+            "hawakan ang kawad habang may kuryente pa para makatulong",
+            "buksan ang breaker habang nagtatrabaho ang elektrisyan",
+            "maglaro malapit sa saksakan"
+          ],
+          "correct_answer": "mag-abot ng gamit at makinig"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat nakatayo sa tuyong sahig?",
+          "options": [
+            "para hindi dumaloy ang kuryente sa katawan",
+            "para hindi madumihan ang sapatos at medyas habang nagtatrabaho",
+            "para mas komportable at hindi mapagod ang paa",
+            "walang dahilan, kahit basa ay ayos lang"
+          ],
+          "correct_answer": "para hindi dumaloy ang kuryente sa katawan"
+        },
+        {
+          "tier": 3,
+          "question": "Pagkatapos palitan, paano susubukan ang saksakan?",
+          "options": [
+            "buksan ang breaker at isaksak ang ilaw",
+            "hawakan ang loob ng saksakan gamit ang daliri para maramdaman",
+            "buhusan ng tubig ang saksakan para malaman kung may tagas",
+            "isaksak ang maraming appliance nang sabay-sabay"
+          ],
+          "correct_answer": "buksan ang breaker at isaksak ang ilaw"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Mapagbigay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "May ₱20 ka at may kaklaseng nawalan ng pamasahe. Ano ang mapagbigay na pasya?",
+          "options": [
+            "tulungan siya sa abot ng kaya",
+            "sabihing wala kang pera kahit mayroon para hindi ka mabawasan",
+            "ipahiram pero singilin nang doble bukas ng umaga",
+            "pagtawanan siya dahil nawalan siya ng pera"
+          ],
+          "correct_answer": "tulungan siya sa abot ng kaya"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit hindi pagiging mapagbigay ang pagbibigay para lang makita at purihin?",
+          "options": [
+            "dahil hindi ito bukal sa loob",
+            "dahil mas maganda kapag maraming nakakakita at pumapalakpak",
+            "dahil dapat laging may litrato ang pagtulong para sa social media",
+            "dahil masama ang anumang pagbibigay"
+          ],
+          "correct_answer": "dahil hindi ito bukal sa loob"
+        },
+        {
+          "tier": 2,
+          "question": "Paano maibabahagi ang iyong talento sa pag-awit?",
+          "options": [
+            "umawit sa programa para sa may sakit",
+            "umawit lang kapag may bayad at maraming nanonood",
+            "itago ang talento para walang makaalam kahit kailan",
+            "pagtawanan ang ibang umaawit"
+          ],
+          "correct_answer": "umawit sa programa para sa may sakit"
+        },
+        {
+          "tier": 2,
+          "question": "Nakita mong kulang ang pagkain ng kapitbahay matapos ang bagyo. Ano ang magandang gawin?",
+          "options": [
+            "magbahagi kasama ang pamilya",
+            "magkunwaring hindi mo nakita para hindi mabawasan ang pagkain ninyo",
+            "ipagsabi sa buong barangay na kulang ang pagkain nila",
+            "hintayin na lang na may ibang tumulong"
+          ],
+          "correct_answer": "magbahagi kasama ang pamilya"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang magandang epekto ng pagiging mapagbigay sa sarili?",
+          "options": [
+            "masaya at panatag ang loob",
+            "nagiging madamot at mainggitin sa iba araw-araw",
+            "nawawalan ng kaibigan at kakampi sa paaralan",
+            "nagiging malungkot"
+          ],
+          "correct_answer": "masaya at panatag ang loob"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ka magiging mapagbigay kahit wala kang pera?",
+          "options": [
+            "magbigay ng oras at tulong",
+            "maghintay na lang na yumaman bago tumulong sa iba",
+            "humingi muna ng pera sa magulang bago tumulong",
+            "huwag nang tumulong"
+          ],
+          "correct_answer": "magbigay ng oras at tulong"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Dance Steps in 3/4 Time",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Music goes ONE-two-three, ONE-two-three. Which step fits it?",
+          "options": [
+            "waltz",
+            "a marching step that counts one-two, one-two",
+            "a four-count cha-cha step from Latin dance",
+            "a two-count polka hop"
+          ],
+          "correct_answer": "waltz"
+        },
+        {
+          "tier": 1,
+          "question": "How is the mazurka different from the redoba?",
+          "options": [
+            "mazurka ends with a hop",
+            "mazurka ends with two quick cuts like the redoba always does",
+            "there is no difference between the two at all",
+            "mazurka is done sitting on a chair"
+          ],
+          "correct_answer": "mazurka ends with a hop"
+        },
+        {
+          "tier": 2,
+          "question": "A dancer steps on count 1, closes on toes on count 2, and steps in place on count 3. What step is it?",
+          "options": [
+            "waltz balance",
+            "mazurka with a high jump at the very end",
+            "redoba with two cuts and a slide",
+            "a two-step march"
+          ],
+          "correct_answer": "waltz balance"
+        },
+        {
+          "tier": 2,
+          "question": "Why is counting aloud helpful when learning 3/4 steps?",
+          "options": [
+            "it keeps you on the beat",
+            "it makes the music louder for everyone in the room",
+            "it replaces the need for any music",
+            "it makes the dance shorter"
+          ],
+          "correct_answer": "it keeps you on the beat"
+        },
+        {
+          "tier": 3,
+          "question": "Which describes the accent in 3/4 time?",
+          "options": [
+            "strong-weak-weak",
+            "weak-weak-strong, with the last beat loudest of all",
+            "all three beats are equally strong and loud",
+            "strong-strong-strong-weak"
+          ],
+          "correct_answer": "strong-weak-weak"
+        },
+        {
+          "tier": 3,
+          "question": "Which Philippine folk dance is known for 3/4 steps?",
+          "options": [
+            "Mazurka Boholana",
+            "a hip-hop dance performed in 4/4 time on stage",
+            "a marching drill done by soldiers in 2/4",
+            "a modern pop dance"
+          ],
+          "correct_answer": "Mazurka Boholana"
+        }
+      ]
+    }
+  }
+}
