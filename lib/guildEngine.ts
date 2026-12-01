@@ -5,6 +5,7 @@ import type { GuildKey } from '@/lib/dailyChecklist';
 import { GUILD_MONSTERS, MonsterDef } from '@/lib/monsterConfig';
 import type { QualityTier } from '@/lib/curioQuality';
 import { cachedRead } from '@/lib/offlineReads';
+import { USERS, gradeToNumber } from '@/lib/userSession';
 import {
   playingGuildsOffline, saveGuildPool, loadGuildPool, saveSubclassProfile, loadSubclassProfile, updateSavedSubclassProfile,
 } from '@/lib/offlineGuilds';
@@ -37,6 +38,18 @@ export interface SubclassProfile {
 export const MIN_GRADE_STAGE = 2;
 export const MAX_GRADE_STAGE = 6;
 const GRADE_STAGE_COUNT = MAX_GRADE_STAGE - MIN_GRADE_STAGE + 1; // 5
+
+// A kid moves up a grade after this many different questions at their current grade are
+// answered right. A fixed number, not a share of the bank, so adding questions to a grade
+// never makes it slower to finish. A grade with fewer questions than this needs all of them.
+export const GRADE_STAGE_MOVE_UP = 150;
+
+// Kids never start more than one grade below their own (a Grade 5 kid starts on Grade 4).
+export function startingGradeStage(ownGrade: string | number | undefined): number {
+  const n = ownGrade === undefined || ownGrade === '' ? NaN : gradeToNumber(ownGrade);
+  if (!Number.isFinite(n)) return MIN_GRADE_STAGE;
+  return Math.max(MIN_GRADE_STAGE, Math.min(MAX_GRADE_STAGE, n - 1));
+}
 
 // 1-based index of a grade stage within [MIN_GRADE_STAGE, MAX_GRADE_STAGE] —
 // used both for the "filled stars" difficulty display and as the reward
@@ -321,7 +334,8 @@ async function fetchQuestionPoolOnline<T extends { id: string } = GuildQuestionR
     return { pool, stage };
   }
 
-  const startStage = (profile?.[stageField] as number | undefined) ?? MIN_GRADE_STAGE;
+  const storedStage = (profile?.[stageField] as number | undefined) ?? MIN_GRADE_STAGE;
+  const startStage = Math.max(storedStage, startingGradeStage(USERS[USER_ID]?.grade));
   const startPool = await fetchNonEmptyPoolFrom(startStage);
   const currentStage = startPool.stage;
   let stagePool = startPool.pool;
@@ -330,12 +344,14 @@ async function fetchQuestionPoolOnline<T extends { id: string } = GuildQuestionR
   // exists across all grades rather than an empty pool.
   if (stagePool.length === 0) stagePool = await fetchPool(null);
 
-  // If we skipped forward past unauthored stages, persist the corrected
-  // stage now so future sessions don't redo the same skip-forward walk.
-  if (currentStage !== startStage) await updateSubclassProfile(USER_ID, { [stageField]: currentStage } as Partial<SubclassProfile>);
+  // If we skipped forward (past unauthored stages, or up to the kid's starting
+  // grade), persist the corrected stage now so future sessions don't redo it.
+  if (currentStage !== storedStage) await updateSubclassProfile(USER_ID, { [stageField]: currentStage } as Partial<SubclassProfile>);
 
   const remaining = stagePool.filter((q) => !completedIds.has(q.id));
-  if (remaining.length > 0) {
+  const doneHere = stagePool.length - remaining.length;
+  const movesUp = remaining.length === 0 || doneHere >= GRADE_STAGE_MOVE_UP;
+  if (remaining.length > 0 && (!movesUp || currentStage >= MAX_GRADE_STAGE)) {
     return withTopUp(remaining, stagePool).slice(0, PREFETCH_BATCH_SIZE);
   }
 
@@ -343,9 +359,15 @@ async function fetchQuestionPoolOnline<T extends { id: string } = GuildQuestionR
     const { pool: nextPool, stage: nextStage } = await fetchNonEmptyPoolFrom(currentStage + 1);
     if (nextPool.length > 0) {
       await updateSubclassProfile(USER_ID, { [stageField]: nextStage } as Partial<SubclassProfile>);
-      return nextPool.slice(0, PREFETCH_BATCH_SIZE);
+      // Fresh questions first: older players already answered some of the next grade.
+      const nextRemaining = nextPool.filter((q) => !completedIds.has(q.id));
+      return (nextRemaining.length > 0 ? withTopUp(nextRemaining, nextPool) : nextPool).slice(0, PREFETCH_BATCH_SIZE);
     }
   }
+
+  // Reached the move-up number but there is no higher grade with questions:
+  // keep serving what's left here rather than wiping their history.
+  if (remaining.length > 0) return withTopUp(remaining, stagePool).slice(0, PREFETCH_BATCH_SIZE);
 
   // Already at (or past) the highest reachable stage and its pool is
   // exhausted — prestige: wipe history for this guild and recycle it.
@@ -355,8 +377,8 @@ async function fetchQuestionPoolOnline<T extends { id: string } = GuildQuestionR
 
 // Callers must pass only correctly-answered question ids — a wrong answer
 // should never be marked completed, since fetchQuestionPool treats
-// "completed" as "done with this grade" and advances the player once every
-// question in their current grade is completed. See hooks/useTimeAttack.ts's
+// "completed" as "done with this grade" and advances the player once
+// GRADE_STAGE_MOVE_UP questions (or every question) in their current grade are completed. See hooks/useTimeAttack.ts's
 // submitResult for where that correct-only filtering happens.
 // A plain batch insert used to fail whole (23505 / HTTP 409, nothing saved) when any
 // single row was already recorded for this user + quest_type — including the same
