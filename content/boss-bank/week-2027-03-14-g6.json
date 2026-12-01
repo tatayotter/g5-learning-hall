@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-03-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Making a Survey Form",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a survey collect?",
+          "options": [
+            "answers from many people",
+            "one person's private diary entries",
+            "pictures for an art contest",
+            "spelling words for a quiz"
+          ],
+          "correct_answer": "answers from many people"
+        },
+        {
+          "tier": 1,
+          "question": "Which is an open-ended question?",
+          "options": [
+            "What would make recess more fun?",
+            "Do you like recess? Yes or No",
+            "Rate recess from 1 to 5 stars",
+            "Pick one: tag or hide-and-seek"
+          ],
+          "correct_answer": "What would make recess more fun?"
+        },
+        {
+          "tier": 2,
+          "question": "Which question is leading?",
+          "options": [
+            "You love vegetables, don't you?",
+            "How often do you eat vegetables?",
+            "Which vegetable do you like most?",
+            "Do you eat vegetables at lunch?"
+          ],
+          "correct_answer": "You love vegetables, don't you?"
+        },
+        {
+          "tier": 2,
+          "question": "Why should each question have only one idea?",
+          "options": [
+            "so answers are clear",
+            "so the survey looks longer and harder",
+            "so people get confused and stop",
+            "so it uses more ink"
+          ],
+          "correct_answer": "so answers are clear"
+        },
+        {
+          "tier": 3,
+          "question": "Which item should be removed from a class survey?",
+          "options": [
+            "Write your home address.",
+            "What is your favorite subject?",
+            "How do you get to school?",
+            "What sport do you play?"
+          ],
+          "correct_answer": "Write your home address."
+        },
+        {
+          "tier": 3,
+          "question": "Your survey asks, \"Do you like reading and drawing?\" How should you fix it?",
+          "options": [
+            "split it into two questions",
+            "make it a leading question instead",
+            "add a third hobby to the same question",
+            "remove the question mark"
+          ],
+          "correct_answer": "split it into two questions"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Simple Algebraic Expressions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a variable?",
+          "options": [
+            "a letter for an unknown number",
+            "a number that never changes at all",
+            "a plus or minus sign",
+            "a kind of shape"
+          ],
+          "correct_answer": "a letter for an unknown number"
+        },
+        {
+          "tier": 1,
+          "question": "Write \"7 more than a number.\"",
+          "options": [
+            "n + 7",
+            "7n",
+            "n − 7",
+            "7 − n"
+          ],
+          "correct_answer": "n + 7"
+        },
+        {
+          "tier": 2,
+          "question": "Write \"6 times a number.\"",
+          "options": [
+            "6n",
+            "n + 6",
+            "n − 6",
+            "n ÷ 6"
+          ],
+          "correct_answer": "6n"
+        },
+        {
+          "tier": 2,
+          "question": "If x = 9, what is 3x?",
+          "options": [
+            "27",
+            "39",
+            "12",
+            "6"
+          ],
+          "correct_answer": "27"
+        },
+        {
+          "tier": 3,
+          "question": "If n = 4, what is 5n − 2?",
+          "options": [
+            "18",
+            "22",
+            "7",
+            "52"
+          ],
+          "correct_answer": "18"
+        },
+        {
+          "tier": 3,
+          "question": "Mia has m stickers. She gives away 6 and then gets 10 more. Which expression shows her stickers now?",
+          "options": [
+            "m − 6 + 10",
+            "m + 6 − 10",
+            "6m + 10",
+            "m − 16"
+          ],
+          "correct_answer": "m − 6 + 10"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Liham Paanyaya",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang liham paanyaya?",
+          "options": [
+            "sulat na nag-aanyaya",
+            "sulat na nagrereklamo sa tindahan",
+            "sulat na humihingi ng tawad",
+            "resibo ng binili sa palengke"
+          ],
+          "correct_answer": "sulat na nag-aanyaya"
+        },
+        {
+          "tier": 1,
+          "question": "Saan isinusulat ang address ng sumulat at petsa?",
+          "options": [
+            "pamuhatan",
+            "lagda sa pinakadulo ng liham",
+            "bating pangwakas bago ang lagda",
+            "katawan ng liham"
+          ],
+          "correct_answer": "pamuhatan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang angkop na bating pangwakas sa pormal na liham?",
+          "options": [
+            "Lubos na gumagalang,",
+            "Mahal kong kaibigan,",
+            "Uy, kumusta ka diyan,",
+            "Hoy, ikaw,"
+          ],
+          "correct_answer": "Lubos na gumagalang,"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat malinaw sa liham paanyaya?",
+          "options": [
+            "petsa, oras at lugar",
+            "paboritong pagkain ng sumulat",
+            "presyo ng mga dekorasyon",
+            "kulay ng papel na ginamit"
+          ],
+          "correct_answer": "petsa, oras at lugar"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit humihingi ng RSVP sa liham paanyaya?",
+          "options": [
+            "para malaman kung ilan ang dadalo",
+            "para humingi ng regalo sa bisita",
+            "para pahabain lang ang liham",
+            "walang dahilan"
+          ],
+          "correct_answer": "para malaman kung ilan ang dadalo"
+        },
+        {
+          "tier": 3,
+          "question": "Inaanyayahan mo ang barangay kapitan sa inyong programa. Alin ang pinakamahusay na simula ng katawan?",
+          "options": [
+            "Magalang po naming kayong inaanyayahan sa aming programa sa Marso 20.",
+            "Punta ka sa programa namin, kap.",
+            "May programa kami, bahala ka kung pupunta.",
+            "Hoy, kapitan, halika."
+          ],
+          "correct_answer": "Magalang po naming kayong inaanyayahan sa aming programa sa Marso 20."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Caring for the Earth",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does reduce mean?",
+          "options": [
+            "use less",
+            "throw away more each day",
+            "buy new things often",
+            "burn waste outside"
+          ],
+          "correct_answer": "use less"
+        },
+        {
+          "tier": 1,
+          "question": "Which is an example of reusing?",
+          "options": [
+            "using a jar as a pencil cup",
+            "throwing the jar after one use",
+            "breaking the jar into pieces",
+            "burning the jar in the yard"
+          ],
+          "correct_answer": "using a jar as a pencil cup"
+        },
+        {
+          "tier": 2,
+          "question": "Which waste is biodegradable?",
+          "options": [
+            "vegetable peels",
+            "plastic wrappers",
+            "glass bottles",
+            "metal cans"
+          ],
+          "correct_answer": "vegetable peels"
+        },
+        {
+          "tier": 2,
+          "question": "Why are the 3 Rs important?",
+          "options": [
+            "they cut waste and save resources",
+            "they make more garbage every day",
+            "they make factories use more plastic",
+            "they are not important"
+          ],
+          "correct_answer": "they cut waste and save resources"
+        },
+        {
+          "tier": 3,
+          "question": "Why should we refuse single-use plastic when we can?",
+          "options": [
+            "less plastic ends up in seas and landfills",
+            "it makes plastic last longer in stores",
+            "it helps factories make more plastic",
+            "no reason at all"
+          ],
+          "correct_answer": "less plastic ends up in seas and landfills"
+        },
+        {
+          "tier": 3,
+          "question": "A school wants to cut its trash in half. Which plan works best?",
+          "options": [
+            "refuse and reduce first, then reuse and recycle",
+            "buy more plastic cups and recycle some",
+            "burn all the trash every Friday",
+            "bury the trash in the playground"
+          ],
+          "correct_answer": "refuse and reduce first, then reuse and recycle"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Panukalang Programa para sa Bayan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang panukalang programa?",
+          "options": [
+            "mungkahing plano para sa problema",
+            "isang kuwento tungkol sa bayani noong panahon ng Espanyol",
+            "isang awit tungkol sa bayan",
+            "isang laro tuwing pista"
+          ],
+          "correct_answer": "mungkahing plano para sa problema"
+        },
+        {
+          "tier": 1,
+          "question": "Aling bahagi ng panukala ang nagsasabi ng problema?",
+          "options": [
+            "suliranin",
+            "pamagat ng programa",
+            "badyet at gastos",
+            "listahan ng kagamitan"
+          ],
+          "correct_answer": "suliranin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang badyet sa panukala?",
+          "options": [
+            "halagang kailangan",
+            "pangalan ng pinuno ng programa",
+            "oras ng pagpupulong",
+            "bilang ng kasapi"
+          ],
+          "correct_answer": "halagang kailangan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang malinaw at nasusukat na layunin?",
+          "options": [
+            "Makapagtanim ng 100 puno sa loob ng 2 buwan.",
+            "Maging maganda ang lahat ng bagay.",
+            "Basta masaya ang lahat.",
+            "Gumanda ang barangay."
+          ],
+          "correct_answer": "Makapagtanim ng 100 puno sa loob ng 2 buwan."
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang alamin muna ang tunay na problema?",
+          "options": [
+            "para tama ang solusyon",
+            "para humaba ang panukala nang walang saysay",
+            "para malito ang mga opisyal",
+            "walang dahilan"
+          ],
+          "correct_answer": "para tama ang solusyon"
+        },
+        {
+          "tier": 3,
+          "question": "Madalas bumaha sa inyong kalye dahil barado ang kanal. Alin ang pinakaangkop na panukala?",
+          "options": [
+            "regular na paglilinis ng kanal at tamang pagtatapon ng basura",
+            "pagtatapon ng mas maraming basura sa kanal",
+            "pagputol ng mga puno sa tabi ng kalye",
+            "paghihintay na lang na tumigil ang ulan"
+          ],
+          "correct_answer": "regular na paglilinis ng kanal at tamang pagtatapon ng basura"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Sharing and Presenting Your Project",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What should you do before presenting a project?",
+          "options": [
+            "test it",
+            "delete half of the files",
+            "rename it to random letters",
+            "skip testing to save time"
+          ],
+          "correct_answer": "test it"
+        },
+        {
+          "tier": 1,
+          "question": "What does back up mean?",
+          "options": [
+            "keep an extra copy",
+            "delete the main file",
+            "print only the cover",
+            "turn off the computer"
+          ],
+          "correct_answer": "keep an extra copy"
+        },
+        {
+          "tier": 2,
+          "question": "What happens in a demo?",
+          "options": [
+            "you show how it works",
+            "you read your password aloud",
+            "you stay silent the whole time",
+            "you close the project"
+          ],
+          "correct_answer": "you show how it works"
+        },
+        {
+          "tier": 2,
+          "question": "Why talk about problems you solved?",
+          "options": [
+            "it shows what you learned",
+            "it makes the audience laugh at you",
+            "it wastes everyone's time",
+            "no reason at all"
+          ],
+          "correct_answer": "it shows what you learned"
+        },
+        {
+          "tier": 3,
+          "question": "Your project uses pictures from the internet. What should you include?",
+          "options": [
+            "credits for each source",
+            "nothing, since it's online",
+            "your home address",
+            "a fake source name"
+          ],
+          "correct_answer": "credits for each source"
+        },
+        {
+          "tier": 3,
+          "question": "The school computer can't open your file during the presentation. What is the best plan?",
+          "options": [
+            "open your backup or exported copy",
+            "give up and sit down",
+            "blame your classmates",
+            "delete the project"
+          ],
+          "correct_answer": "open your backup or exported copy"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagsusuri ng Kita",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Paano kinukuwenta ang tubo?",
+          "options": [
+            "benta − puhunan",
+            "puhunan − benta ng araw",
+            "benta + puhunan ng linggo",
+            "benta × puhunan"
+          ],
+          "correct_answer": "benta − puhunan"
+        },
+        {
+          "tier": 1,
+          "question": "20 pirasong puto × ₱5 = ?",
+          "options": [
+            "₱100",
+            "₱25",
+            "₱120",
+            "₱15"
+          ],
+          "correct_answer": "₱100"
+        },
+        {
+          "tier": 2,
+          "question": "Benta ₱400, puhunan ₱250. Magkano ang tubo?",
+          "options": [
+            "₱150",
+            "₱650",
+            "₱250",
+            "₱100"
+          ],
+          "correct_answer": "₱150"
+        },
+        {
+          "tier": 2,
+          "question": "Kailan masasabing lugi?",
+          "options": [
+            "mas malaki ang puhunan kaysa benta",
+            "mas malaki ang benta kaysa puhunan",
+            "pareho ang benta at puhunan",
+            "maraming mamimili"
+          ],
+          "correct_answer": "mas malaki ang puhunan kaysa benta"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinusuri kung aling produkto ang pinakamabenta?",
+          "options": [
+            "para gumawa pa nito nang mas marami",
+            "para itigil agad ang paggawa nito",
+            "para itago ito sa mamimili",
+            "walang dahilan"
+          ],
+          "correct_answer": "para gumawa pa nito nang mas marami"
+        },
+        {
+          "tier": 3,
+          "question": "Lunes: benta ₱200, puhunan ₱120. Martes: benta ₱150, puhunan ₱160. Ano ang kabuuang tubo sa dalawang araw?",
+          "options": [
+            "₱70",
+            "₱80",
+            "₱90",
+            "₱350"
+          ],
+          "correct_answer": "₱70"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikilahok sa mga Programang Pangkalikasan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pakikilahok?",
+          "options": [
+            "aktibong pagsali",
+            "panonood lang mula sa malayo",
+            "pag-iwas sa lahat ng gawain",
+            "pagrereklamo sa ingay"
+          ],
+          "correct_answer": "aktibong pagsali"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa tuwing Earth Hour?",
+          "options": [
+            "pinapatay ang ilaw nang isang oras",
+            "binubuksan ang lahat ng ilaw buong gabi",
+            "nagtatanim ng puno buong araw",
+            "walang ginagawa"
+          ],
+          "correct_answer": "pinapatay ang ilaw nang isang oras"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ecobrick?",
+          "options": [
+            "boteng puno ng tuyong plastik na basura",
+            "laryong gawa sa semento at bakal para sa bahay",
+            "larong nilalaro sa kalye",
+            "pagkaing gawa sa gulay"
+          ],
+          "correct_answer": "boteng puno ng tuyong plastik na basura"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat ipagpatuloy ang mabuting gawi kahit tapos na ang programa?",
+          "options": [
+            "para tuloy-tuloy ang tulong sa kalikasan",
+            "dahil bawal itong itigil ng batas at ng barangay",
+            "para lang mapuri ng mga guro",
+            "walang dahilan"
+          ],
+          "correct_answer": "para tuloy-tuloy ang tulong sa kalikasan"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo mahihikayat ang mga kaklase na sumali sa Gulayan sa Paaralan?",
+          "options": [
+            "ipaliwanag ang pakinabang at mag-imbita",
+            "pilitin sila nang pasigaw",
+            "pagtawanan ang ayaw sumali",
+            "huwag na silang kausapin"
+          ],
+          "correct_answer": "ipaliwanag ang pakinabang at mag-imbita"
+        },
+        {
+          "tier": 3,
+          "question": "May clean-up drive sa dalampasigan pero umuulan nang mahina at ligtas naman. Ano ang pinakamabuting gawin?",
+          "options": [
+            "dumalo nang may tamang gamit at sundin ang mga tagapangasiwa",
+            "huwag pumunta at magkunwaring may sakit",
+            "pumunta pero manood lang sa gilid",
+            "pumunta at magkalat ng meryenda"
+          ],
+          "correct_answer": "dumalo nang may tamang gamit at sundin ang mga tagapangasiwa"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Year-End Showcase: Filipino Identity",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a kundiman?",
+          "options": [
+            "a heartfelt Filipino song",
+            "a fast dance with bamboo poles",
+            "a woven mat from Samar",
+            "a gong from Mindanao"
+          ],
+          "correct_answer": "a heartfelt Filipino song"
+        },
+        {
+          "tier": 1,
+          "question": "Which instrument is part of a rondalla?",
+          "options": [
+            "bandurria",
+            "kulintang gongs",
+            "drum set from abroad",
+            "electric keyboard"
+          ],
+          "correct_answer": "bandurria"
+        },
+        {
+          "tier": 2,
+          "question": "Which dance features bamboo poles clapping together?",
+          "options": [
+            "Tinikling",
+            "Cariñosa with a fan",
+            "Singkil of the Maranao royalty",
+            "Itik-Itik like a duck"
+          ],
+          "correct_answer": "Tinikling"
+        },
+        {
+          "tier": 2,
+          "question": "Why do T'nalak designs matter to the T'boli?",
+          "options": [
+            "they carry cultural meaning and dreams",
+            "they are made only to sell to tourists",
+            "they have no meaning at all",
+            "they copy modern logos"
+          ],
+          "correct_answer": "they carry cultural meaning and dreams"
+        },
+        {
+          "tier": 3,
+          "question": "Why explain the meaning of your showcase number?",
+          "options": [
+            "to help others appreciate our culture",
+            "to make the show much longer",
+            "to make the audience confused",
+            "no reason at all"
+          ],
+          "correct_answer": "to help others appreciate our culture"
+        },
+        {
+          "tier": 3,
+          "question": "Your group will perform Singkil. Which preparation shows the most respect for the culture?",
+          "options": [
+            "research its Maranao meaning and practice the proper steps",
+            "change the steps to a funny dance",
+            "wear random costumes without checking",
+            "skip practice and improvise"
+          ],
+          "correct_answer": "research its Maranao meaning and practice the proper steps"
+        }
+      ]
+    }
+  }
+}

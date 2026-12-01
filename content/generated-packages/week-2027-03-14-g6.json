@@ -1,0 +1,2266 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-03-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📋 English — Making a Survey Form\n\nA **survey** collects **opinions or facts** from many people by asking the **same questions**. 📊\n\n## 🧩 Parts of a Survey Form\n1. **Title** — what the survey is about\n2. **Short introduction** — purpose and a polite request 🙏\n3. **Questions** — clear and simple\n4. **Thank-you line** at the end\n\n## ❓ Types of Questions\n- **Yes/No:** *Do you eat breakfast every day?*\n- **Multiple choice:** *What is your favorite fruit? ☐ Mango ☐ Banana ☐ Apple*\n- **Rating scale:** *How much do you like reading? 1 2 3 4 5*\n- **Open-ended:** *What can make our canteen better?*\n\n## ✅ Good Survey Tips\n- **One idea** per question\n- **No leading questions** (❌ *Don't you agree that homework is bad?*)\n- Keep it **short**\n- **Respect privacy** — don't ask for addresses\n\n**Key words:** survey, respondent, question types, leading question",
+        "quiz": [
+          {
+            "question": "What does a survey collect?",
+            "options": [
+              "opinions or facts from many people",
+              "only one person's secret diary",
+              "pictures of animals in a zoo",
+              "a list of spelling words"
+            ],
+            "correct_answer": "opinions or facts from many people"
+          },
+          {
+            "question": "What is a respondent?",
+            "options": [
+              "a person who answers the survey",
+              "the person who prints the paper",
+              "the school principal only",
+              "a pencil"
+            ],
+            "correct_answer": "a person who answers the survey"
+          },
+          {
+            "question": "Which is a yes/no question?",
+            "options": [
+              "Do you eat breakfast every day?",
+              "What is your favorite food and why?",
+              "How many hours do you sleep, and where?",
+              "Describe your house."
+            ],
+            "correct_answer": "Do you eat breakfast every day?"
+          },
+          {
+            "question": "Which is a multiple-choice question?",
+            "options": [
+              "What is your favorite fruit? ☐ Mango ☐ Banana ☐ Apple",
+              "Do you like fruit? Yes or No",
+              "Write about fruits.",
+              "Fruit."
+            ],
+            "correct_answer": "What is your favorite fruit? ☐ Mango ☐ Banana ☐ Apple"
+          },
+          {
+            "question": "Which is an open-ended question?",
+            "options": [
+              "What can make our canteen better?",
+              "Do you like the canteen? Yes or No",
+              "Rate the canteen from 1 to 5",
+              "Pick one: A or B"
+            ],
+            "correct_answer": "What can make our canteen better?"
+          },
+          {
+            "question": "What is a rating scale?",
+            "options": [
+              "choosing a number like 1 to 5",
+              "writing a long essay about your feelings",
+              "drawing a picture of your answer",
+              "no answer"
+            ],
+            "correct_answer": "choosing a number like 1 to 5"
+          },
+          {
+            "question": "Which is a leading question?",
+            "options": [
+              "Don't you agree that homework is bad?",
+              "How do you feel about homework?",
+              "How many minutes do you spend on homework?",
+              "Do you do homework?"
+            ],
+            "correct_answer": "Don't you agree that homework is bad?"
+          },
+          {
+            "question": "Why avoid leading questions?",
+            "options": [
+              "they push people toward one answer",
+              "they make surveys too short and easy",
+              "they are always funny",
+              "no reason"
+            ],
+            "correct_answer": "they push people toward one answer"
+          },
+          {
+            "question": "What should a survey end with?",
+            "options": [
+              "a thank-you line",
+              "a list of more homework",
+              "a scary message",
+              "nothing"
+            ],
+            "correct_answer": "a thank-you line"
+          },
+          {
+            "question": "Which question has two ideas and should be split?",
+            "options": [
+              "Do you like math and science?",
+              "Do you like math?",
+              "Do you like science?",
+              "How old are you?"
+            ],
+            "correct_answer": "Do you like math and science?"
+          },
+          {
+            "question": "Which should NOT be asked in a class survey?",
+            "options": [
+              "your home address",
+              "your favorite color",
+              "your favorite sport",
+              "how you get to school"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "Why keep a survey short?",
+            "options": [
+              "so people finish it",
+              "so people get bored and stop",
+              "so it uses more paper",
+              "no reason"
+            ],
+            "correct_answer": "so people finish it"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔤 Mathematics — Simple Algebraic Expressions\n\nAn **algebraic expression** uses **numbers**, **letters (variables)**, and **operations**. ✏️\n\n## 🔠 Variables\nA **variable** is a **letter** that stands for an **unknown number**: *x, n, a*\n\n## 🗣️ Words to Expressions\n| Words | Expression |\n|---|---|\n| a number plus 5 | **n + 5** |\n| 3 less than a number | **n − 3** |\n| twice a number | **2n** |\n| a number divided by 4 | **n ÷ 4** or **n/4** |\n\n## 🧮 Evaluating\nIf **n = 6**: **n + 5** = 6 + 5 = **11**; **2n** = 2 × 6 = **12**\n\n## 💡 Note\n**2n** means **2 × n**. **n − 3** is **not** the same as **3 − n**!\n\n**Key words:** variable, expression, evaluate, coefficient",
+        "quiz": [
+          {
+            "question": "What is a variable?",
+            "options": [
+              "a letter that stands for a number",
+              "a number that never changes",
+              "a math sign like plus",
+              "a shape"
+            ],
+            "correct_answer": "a letter that stands for a number"
+          },
+          {
+            "question": "Write \"a number plus 5\" as an expression.",
+            "options": [
+              "n + 5",
+              "5n",
+              "n − 5",
+              "5 − n"
+            ],
+            "correct_answer": "n + 5"
+          },
+          {
+            "question": "Write \"3 less than a number\" as an expression.",
+            "options": [
+              "n − 3",
+              "3 − n",
+              "3n",
+              "n + 3"
+            ],
+            "correct_answer": "n − 3"
+          },
+          {
+            "question": "Write \"twice a number\" as an expression.",
+            "options": [
+              "2n",
+              "n + 2",
+              "n − 2",
+              "n ÷ 2"
+            ],
+            "correct_answer": "2n"
+          },
+          {
+            "question": "Write \"a number divided by 4.\"",
+            "options": [
+              "n ÷ 4",
+              "4 ÷ n",
+              "4n",
+              "n − 4"
+            ],
+            "correct_answer": "n ÷ 4"
+          },
+          {
+            "question": "What does 2n mean?",
+            "options": [
+              "2 × n",
+              "2 + n",
+              "n − 2",
+              "2 ÷ n"
+            ],
+            "correct_answer": "2 × n"
+          },
+          {
+            "question": "If n = 6, what is n + 5?",
+            "options": [
+              "11",
+              "65",
+              "1",
+              "30"
+            ],
+            "correct_answer": "11"
+          },
+          {
+            "question": "If n = 6, what is 2n?",
+            "options": [
+              "12",
+              "26",
+              "8",
+              "62"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "If x = 10, what is x − 4?",
+            "options": [
+              "6",
+              "14",
+              "40",
+              "104"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "If a = 12, what is a ÷ 3?",
+            "options": [
+              "4",
+              "9",
+              "15",
+              "36"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Ana has n pesos. She gets ₱20 more. Which expression shows her money?",
+            "options": [
+              "n + 20",
+              "n − 20",
+              "20n",
+              "20 − n"
+            ],
+            "correct_answer": "n + 20"
+          },
+          {
+            "question": "Each box has 8 pens. How many pens are in b boxes?",
+            "options": [
+              "8b",
+              "b + 8",
+              "b − 8",
+              "8 − b"
+            ],
+            "correct_answer": "8b"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 💌 Filipino — Liham Paanyaya\n\nAng **liham paanyaya** ay **sulat na nag-aanyaya** sa isang tao na **dumalo** sa isang **okasyon o gawain**. 🎉\n\n## 🧩 Mga Bahagi\n1. **Pamuhatan** — address ng sumulat at petsa\n2. **Patunguhan** — pangalan at address ng padadalhan (sa pormal)\n3. **Bating panimula** — *Mahal kong Lola,* / *Ginoong Santos:*\n4. **Katawan** — **Ano** ang okasyon, **kailan**, **saan**, at **bakit** siya inaanyayahan\n5. **Bating pangwakas** — *Lubos na gumagalang,* / *Nagmamahal,*\n6. **Lagda** — pangalan ng sumulat\n\n## 📝 Mga Paalala\n- **Malinaw** ang **petsa, oras, at lugar** 📅\n- **Magalang** ang pananalita\n- Maaaring humingi ng **tugon** (RSVP)\n\n**Mahahalagang salita:** liham paanyaya, pamuhatan, bating panimula, lagda",
+        "quiz": [
+          {
+            "question": "Ano ang liham paanyaya?",
+            "options": [
+              "sulat na nag-aanyaya sa okasyon",
+              "sulat na humihingi ng paumanhin sa nagawang mali",
+              "sulat na nagrereklamo sa produkto",
+              "resibo"
+            ],
+            "correct_answer": "sulat na nag-aanyaya sa okasyon"
+          },
+          {
+            "question": "Ano ang pamuhatan?",
+            "options": [
+              "address ng sumulat at petsa",
+              "pangalan ng padadalhan at kaniyang trabaho",
+              "huling pangungusap ng liham",
+              "larawan"
+            ],
+            "correct_answer": "address ng sumulat at petsa"
+          },
+          {
+            "question": "Alin ang halimbawa ng bating panimula?",
+            "options": [
+              "Mahal kong Lola,",
+              "Nagmamahal,",
+              "Lubos na gumagalang,",
+              "Paalam,"
+            ],
+            "correct_answer": "Mahal kong Lola,"
+          },
+          {
+            "question": "Alin ang halimbawa ng bating pangwakas?",
+            "options": [
+              "Lubos na gumagalang,",
+              "Mahal kong Tito,",
+              "Ginoong Santos:",
+              "Magandang araw"
+            ],
+            "correct_answer": "Lubos na gumagalang,"
+          },
+          {
+            "question": "Ano ang lagda?",
+            "options": [
+              "pangalan ng sumulat",
+              "address ng padadalhan",
+              "petsa ng okasyon",
+              "pamagat"
+            ],
+            "correct_answer": "pangalan ng sumulat"
+          },
+          {
+            "question": "Ano ang dapat malinaw sa katawan ng liham paanyaya?",
+            "options": [
+              "petsa, oras at lugar",
+              "paboritong kulay ng sumulat",
+              "presyo ng mga regalo",
+              "wala"
+            ],
+            "correct_answer": "petsa, oras at lugar"
+          },
+          {
+            "question": "Paano dapat ang pananalita sa liham paanyaya?",
+            "options": [
+              "magalang",
+              "pabalang at pasigaw",
+              "puno ng biro at insulto",
+              "walang ayos"
+            ],
+            "correct_answer": "magalang"
+          },
+          {
+            "question": "Ano ang RSVP?",
+            "options": [
+              "paghingi ng tugon kung dadalo",
+              "isang uri ng regalo sa kaarawan",
+              "pangalan ng isang lugar",
+              "pagkain"
+            ],
+            "correct_answer": "paghingi ng tugon kung dadalo"
+          },
+          {
+            "question": "Saan isinusulat ang pangalan at address ng padadalhan sa pormal na liham?",
+            "options": [
+              "patunguhan",
+              "lagda",
+              "bating pangwakas",
+              "katawan"
+            ],
+            "correct_answer": "patunguhan"
+          },
+          {
+            "question": "Inaanyayahan mo si Ginoong Reyes na magsalita sa programa. Anong bating panimula ang angkop?",
+            "options": [
+              "Ginoong Reyes:",
+              "Hoy Reyes,",
+              "Pare,",
+              "Uy!"
+            ],
+            "correct_answer": "Ginoong Reyes:"
+          },
+          {
+            "question": "Bakit sinasabi ang dahilan ng pag-anyaya?",
+            "options": [
+              "para malaman niya kung bakit siya mahalaga sa okasyon",
+              "para humaba ang liham nang walang saysay",
+              "para malito siya sa okasyon",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malaman niya kung bakit siya mahalaga sa okasyon"
+          },
+          {
+            "question": "Alin ang tamang pagkakasunod?",
+            "options": [
+              "bating panimula, katawan, bating pangwakas, lagda",
+              "lagda, katawan, bating panimula, pamuhatan",
+              "katawan, lagda, pamuhatan, bating panimula",
+              "lagda lamang"
+            ],
+            "correct_answer": "bating panimula, katawan, bating pangwakas, lagda"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌍 Science — Caring for the Earth\n\nOur Earth gives us **air, water, food, and shelter**. Let's **take care of it**! 💚\n\n## ♻️ The 3 Rs (plus more!)\n- **Reduce** — use **less** (bring a water bottle, avoid single-use plastic)\n- **Reuse** — use things **again** (jars as containers)\n- **Recycle** — turn waste into **new products** (paper, cans, bottles)\n- **Refuse** — say **no** to things you don't need 🙅\n\n## 🌱 Protect Nature\n- **Plant trees** and **mangroves** 🌳\n- **Protect wildlife** — don't buy products from endangered animals\n- **Conserve water and electricity** 💡💧\n- **Segregate** waste: biodegradable, recyclable, residual\n\n## 🌊 Protect Oceans\n- **Don't throw** plastic in rivers and seas — it harms **turtles and fish** 🐢\n\n**Key words:** reduce, reuse, recycle, conserve, biodegradable",
+        "quiz": [
+          {
+            "question": "What does reduce mean?",
+            "options": [
+              "use less",
+              "throw away more things",
+              "buy many new things",
+              "burn waste"
+            ],
+            "correct_answer": "use less"
+          },
+          {
+            "question": "What does reuse mean?",
+            "options": [
+              "use something again",
+              "throw it away after one use",
+              "break it into pieces",
+              "bury it"
+            ],
+            "correct_answer": "use something again"
+          },
+          {
+            "question": "What does recycle mean?",
+            "options": [
+              "turn waste into new products",
+              "throw waste into the river so it floats away",
+              "burn waste in the yard",
+              "hide waste"
+            ],
+            "correct_answer": "turn waste into new products"
+          },
+          {
+            "question": "What does refuse mean in caring for the Earth?",
+            "options": [
+              "say no to things you don't need",
+              "say yes to every free plastic bag",
+              "refuse to clean your room",
+              "refuse to eat"
+            ],
+            "correct_answer": "say no to things you don't need"
+          },
+          {
+            "question": "Which is an example of reusing?",
+            "options": [
+              "using a glass jar as a pencil holder",
+              "throwing the jar away right after use",
+              "breaking the jar on the floor",
+              "burning the jar"
+            ],
+            "correct_answer": "using a glass jar as a pencil holder"
+          },
+          {
+            "question": "Which waste is biodegradable?",
+            "options": [
+              "fruit peels",
+              "plastic bottles",
+              "glass jars",
+              "metal cans"
+            ],
+            "correct_answer": "fruit peels"
+          },
+          {
+            "question": "Why are mangroves important?",
+            "options": [
+              "they protect coasts and are homes for sea life",
+              "they make the sea dirtier and saltier",
+              "they block all the fish from swimming",
+              "no reason"
+            ],
+            "correct_answer": "they protect coasts and are homes for sea life"
+          },
+          {
+            "question": "How does plastic in the ocean harm animals?",
+            "options": [
+              "turtles and fish may eat it or get trapped",
+              "it gives the animals more food",
+              "it makes the animals stronger",
+              "it doesn't harm them"
+            ],
+            "correct_answer": "turtles and fish may eat it or get trapped"
+          },
+          {
+            "question": "Which habit conserves electricity?",
+            "options": [
+              "turning off lights when leaving",
+              "leaving the TV on all night",
+              "opening the fridge for a long time",
+              "charging devices all day"
+            ],
+            "correct_answer": "turning off lights when leaving"
+          },
+          {
+            "question": "What should you bring to avoid single-use plastic?",
+            "options": [
+              "a reusable water bottle",
+              "many plastic straws",
+              "plastic cups for each drink",
+              "nothing"
+            ],
+            "correct_answer": "a reusable water bottle"
+          },
+          {
+            "question": "Why should we not buy products from endangered animals?",
+            "options": [
+              "to protect them from dying out",
+              "to make them more popular as pets at home",
+              "to help hunters earn more",
+              "no reason"
+            ],
+            "correct_answer": "to protect them from dying out"
+          },
+          {
+            "question": "Which three groups do we segregate waste into?",
+            "options": [
+              "biodegradable, recyclable, residual",
+              "red, blue and green",
+              "big, medium and small",
+              "hot, warm and cold"
+            ],
+            "correct_answer": "biodegradable, recyclable, residual"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 💡 Araling Panlipunan — Panukalang Programa para sa Bayan\n\nAng **panukalang programa** ay **mungkahing plano** para **lutasin ang isang problema** sa komunidad o bansa. 📝\n\n## 🧩 Mga Bahagi ng Panukala\n1. **Pamagat** — pangalan ng programa\n2. **Suliranin** — anong problema ang lulutasin?\n3. **Layunin** — ano ang gustong makamit? 🎯\n4. **Mga gawain** — ano ang gagawin, sino ang gagawa\n5. **Kailangang kagamitan at badyet** 💰\n6. **Inaasahang bunga** — ano ang magbabago?\n\n## 📖 Halimbawa\n- **Pamagat:** *Basura Mo, Ipunin Mo!*\n- **Suliranin:** maraming basura sa paligid ng paaralan\n- **Layunin:** mabawasan ang basura nang 50% sa loob ng 3 buwan\n- **Gawain:** maglagay ng hiwalay na basurahan, magturo ng segregation\n- **Bunga:** mas malinis na paaralan 🌿\n\n## 🤝 Papel ng Kabataan\n**Magmungkahi**, **makilahok**, at **makipagtulungan** sa barangay at SK.\n\n**Mahahalagang salita:** panukala, suliranin, layunin, badyet, bunga",
+        "quiz": [
+          {
+            "question": "Ano ang panukalang programa?",
+            "options": [
+              "mungkahing plano para lutasin ang problema",
+              "isang kuwento tungkol sa isang bayani",
+              "isang awit tungkol sa bayan",
+              "isang laro"
+            ],
+            "correct_answer": "mungkahing plano para lutasin ang problema"
+          },
+          {
+            "question": "Ano ang unang bahagi ng panukala?",
+            "options": [
+              "pamagat",
+              "inaasahang bunga sa dulo",
+              "badyet at gastos",
+              "listahan ng kagamitan"
+            ],
+            "correct_answer": "pamagat"
+          },
+          {
+            "question": "Ano ang suliranin sa panukala?",
+            "options": [
+              "ang problemang lulutasin",
+              "ang pangalan ng programa",
+              "ang perang kailangan",
+              "ang kulay ng papel"
+            ],
+            "correct_answer": "ang problemang lulutasin"
+          },
+          {
+            "question": "Ano ang layunin?",
+            "options": [
+              "ang gustong makamit",
+              "ang problemang lulutasin",
+              "ang listahan ng mga tao",
+              "ang petsa"
+            ],
+            "correct_answer": "ang gustong makamit"
+          },
+          {
+            "question": "Ano ang badyet?",
+            "options": [
+              "halagang kailangan sa programa",
+              "pangalan ng pinuno ng programa",
+              "oras ng pagpupulong",
+              "wala"
+            ],
+            "correct_answer": "halagang kailangan sa programa"
+          },
+          {
+            "question": "Ano ang inaasahang bunga?",
+            "options": [
+              "ang magbabago dahil sa programa",
+              "ang problemang lulutasin ng komunidad",
+              "ang unang gawain",
+              "ang pamagat"
+            ],
+            "correct_answer": "ang magbabago dahil sa programa"
+          },
+          {
+            "question": "Sa halimbawa, ano ang suliranin?",
+            "options": [
+              "maraming basura sa paligid ng paaralan",
+              "walang guro sa paaralan at walang klase buong taon",
+              "walang tubig sa barangay",
+              "maraming aso sa kalye"
+            ],
+            "correct_answer": "maraming basura sa paligid ng paaralan"
+          },
+          {
+            "question": "Sa halimbawa, ano ang isa sa mga gawain?",
+            "options": [
+              "maglagay ng hiwalay na basurahan",
+              "magtanim ng palay sa paaralan sa likod ng gusali",
+              "magtayo ng bagong gusali",
+              "magbenta ng kendi"
+            ],
+            "correct_answer": "maglagay ng hiwalay na basurahan"
+          },
+          {
+            "question": "Bakit dapat malinaw ang layunin?",
+            "options": [
+              "para masukat kung nagtagumpay",
+              "para malito ang mga kasali sa programa",
+              "para humaba ang panukala",
+              "walang dahilan"
+            ],
+            "correct_answer": "para masukat kung nagtagumpay"
+          },
+          {
+            "question": "Paano makikilahok ang kabataan sa programa ng barangay?",
+            "options": [
+              "magmungkahi at makipagtulungan sa SK",
+              "magreklamo lang at huwag tumulong",
+              "sirain ang mga proyekto ng barangay",
+              "wala"
+            ],
+            "correct_answer": "magmungkahi at makipagtulungan sa SK"
+          },
+          {
+            "question": "Ano ang SK?",
+            "options": [
+              "Sangguniang Kabataan",
+              "Samahan ng Kalabaw at Kambing",
+              "Sentro ng Kalakal",
+              "wala"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Alin ang mabuting panukalang programa para sa baha?",
+            "options": [
+              "paglilinis ng kanal at tamang pagtatapon ng basura",
+              "pagtatapon ng basura sa ilog araw-araw",
+              "pagputol ng lahat ng puno sa bundok",
+              "wala"
+            ],
+            "correct_answer": "paglilinis ng kanal at tamang pagtatapon ng basura"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🎬 EPP (ICT) — Sharing and Presenting Your Project\n\nTime to show your **best ICT project** of the year! 🌟\n\n## 🗂️ Prepare\n- **Test** your project (does the game run? are slides in order?) ✅\n- **Export** in the right format (PDF, MP4, or a project link)\n- **Back up** your file (USB, cloud folder with a parent's help) 💾\n\n## 🎤 Present\n1. **Introduce** your project: name, purpose\n2. **Demo** it — show how it works 🖥️\n3. Explain **how you made it** (tools, blocks, steps)\n4. Share **problems you solved** (debugging!) 🐞\n5. **Ask for questions**\n\n## 🛡️ Share Safely\n- **Class-only** or **school site** · no **personal info** · **credit** sources\n\n## 💬 Reflect\n*What went well? What would I improve next time?*\n\n**Key words:** demo, back up, export, reflect, credit",
+        "quiz": [
+          {
+            "question": "What should you do first before presenting?",
+            "options": [
+              "test your project",
+              "delete your project",
+              "rename it to xyz",
+              "skip testing to save time"
+            ],
+            "correct_answer": "test your project"
+          },
+          {
+            "question": "What does back up mean?",
+            "options": [
+              "save an extra copy",
+              "delete the main copy",
+              "print it on paper only",
+              "turn off the computer"
+            ],
+            "correct_answer": "save an extra copy"
+          },
+          {
+            "question": "What is a demo?",
+            "options": [
+              "showing how your project works",
+              "a long silent pause",
+              "a list of your passwords",
+              "a game you didn't make"
+            ],
+            "correct_answer": "showing how your project works"
+          },
+          {
+            "question": "What should you explain during your presentation?",
+            "options": [
+              "how you made it",
+              "your home address",
+              "your friend's secrets",
+              "nothing"
+            ],
+            "correct_answer": "how you made it"
+          },
+          {
+            "question": "Why share problems you solved?",
+            "options": [
+              "to show what you learned",
+              "to make the project look bad",
+              "to waste time",
+              "no reason"
+            ],
+            "correct_answer": "to show what you learned"
+          },
+          {
+            "question": "Where is a safe place to share your project?",
+            "options": [
+              "your school's site",
+              "a random website",
+              "a stranger's group chat",
+              "anywhere"
+            ],
+            "correct_answer": "your school's site"
+          },
+          {
+            "question": "What should you do at the end of your talk?",
+            "options": [
+              "ask for questions",
+              "leave without a word",
+              "turn off the projector right away",
+              "shout"
+            ],
+            "correct_answer": "ask for questions"
+          },
+          {
+            "question": "What does reflect mean?",
+            "options": [
+              "think about what went well and what to improve",
+              "copy someone else's project",
+              "delete your work",
+              "nothing"
+            ],
+            "correct_answer": "think about what went well and what to improve"
+          },
+          {
+            "question": "Your game crashes during the demo. What should you do?",
+            "options": [
+              "stay calm and explain the bug",
+              "cry and run away",
+              "blame the audience",
+              "delete the game"
+            ],
+            "correct_answer": "stay calm and explain the bug"
+          },
+          {
+            "question": "Who should help you save to a cloud folder?",
+            "options": [
+              "a parent or teacher",
+              "a stranger online",
+              "nobody",
+              "a game friend"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "Why give credit for images you used?",
+            "options": [
+              "it is honest and fair",
+              "to get in trouble",
+              "to make the file bigger",
+              "no reason"
+            ],
+            "correct_answer": "it is honest and fair"
+          },
+          {
+            "question": "Which is a good reflection question?",
+            "options": [
+              "What would I improve next time?",
+              "How can I copy my friend's work?",
+              "How do I skip this project?",
+              "Why is the sky blue?"
+            ],
+            "correct_answer": "What would I improve next time?"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 📈 EPP — Pagsusuri ng Kita\n\nMatapos magbenta, **suriin** ang **kita** para malaman kung **matagumpay** ang negosyo! 💵\n\n## 🧮 Mga Pormula\n- **Kabuuang benta** = dami ng nabenta × presyo\n- **Tubo (kita)** = kabuuang benta − kabuuang puhunan\n- Kung **negatibo** → **lugi** 📉\n\n## 🧾 Halimbawa\n- Nabenta: **40 pirasong polvoron** × ₱6 = **₱240**\n- Puhunan: **₱150**\n- **Tubo:** ₱240 − ₱150 = **₱90** 📈\n\n## 🔍 Pagsusuri\n- Aling produkto ang **pinakamabenta**?\n- Saan **makatitipid** sa puhunan?\n- Paano **mapapataas** ang benta? (promo, mas magandang balot)\n\n## 📒 Talaan\nItala **araw-araw** ang **benta**, **gastos**, at **tubo**.\n\n**Mahahalagang salita:** kita, tubo, benta, puhunan, lugi",
+        "quiz": [
+          {
+            "question": "Paano kinukuwenta ang kabuuang benta?",
+            "options": [
+              "dami ng nabenta × presyo",
+              "puhunan + tubo − presyo",
+              "presyo − dami ng nabenta",
+              "wala"
+            ],
+            "correct_answer": "dami ng nabenta × presyo"
+          },
+          {
+            "question": "Paano kinukuwenta ang tubo?",
+            "options": [
+              "benta − puhunan",
+              "puhunan − benta",
+              "benta + puhunan",
+              "benta × puhunan"
+            ],
+            "correct_answer": "benta − puhunan"
+          },
+          {
+            "question": "40 polvoron × ₱6 = ?",
+            "options": [
+              "₱240",
+              "₱46",
+              "₱200",
+              "₱24"
+            ],
+            "correct_answer": "₱240"
+          },
+          {
+            "question": "Benta ₱240, puhunan ₱150. Magkano ang tubo?",
+            "options": [
+              "₱90",
+              "₱390",
+              "₱150",
+              "₱100"
+            ],
+            "correct_answer": "₱90"
+          },
+          {
+            "question": "Ano ang lugi?",
+            "options": [
+              "mas malaki ang puhunan kaysa benta",
+              "mas malaki ang benta kaysa puhunan",
+              "pantay ang benta at puhunan",
+              "wala"
+            ],
+            "correct_answer": "mas malaki ang puhunan kaysa benta"
+          },
+          {
+            "question": "Benta ₱100, puhunan ₱130. Ano ang resulta?",
+            "options": [
+              "lugi ng ₱30",
+              "tubo ng ₱30",
+              "tubo ng ₱230",
+              "pantay"
+            ],
+            "correct_answer": "lugi ng ₱30"
+          },
+          {
+            "question": "Bakit sinusuri ang kita?",
+            "options": [
+              "para malaman kung matagumpay ang negosyo",
+              "para lang may maisulat sa papel",
+              "para malito sa pera",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malaman kung matagumpay ang negosyo"
+          },
+          {
+            "question": "Paano mapapataas ang benta?",
+            "options": [
+              "magkaroon ng promo at magandang balot",
+              "itaas ang presyo nang sobra-sobra",
+              "isara ang tindahan nang madalas",
+              "wala"
+            ],
+            "correct_answer": "magkaroon ng promo at magandang balot"
+          },
+          {
+            "question": "Ano ang dapat itala araw-araw?",
+            "options": [
+              "benta, gastos at tubo",
+              "pangalan ng lahat ng dumaan",
+              "kulay ng damit ng mamimili",
+              "wala"
+            ],
+            "correct_answer": "benta, gastos at tubo"
+          },
+          {
+            "question": "25 tinapay × ₱8 = ?",
+            "options": [
+              "₱200",
+              "₱33",
+              "₱180",
+              "₱250"
+            ],
+            "correct_answer": "₱200"
+          },
+          {
+            "question": "Benta ₱500, puhunan ₱320. Magkano ang tubo?",
+            "options": [
+              "₱180",
+              "₱820",
+              "₱200",
+              "₱320"
+            ],
+            "correct_answer": "₱180"
+          },
+          {
+            "question": "Bakit inaalam ang pinakamabentang produkto?",
+            "options": [
+              "para mas maraming gawin nito",
+              "para itigil agad ang paggawa nito",
+              "para itago sa mamimili",
+              "wala"
+            ],
+            "correct_answer": "para mas maraming gawin nito"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌳 GMRC — Pakikilahok sa mga Programang Pangkalikasan\n\nAng **pakikilahok** ay **aktibong pagsali** sa mga **gawain** para sa **kalikasan**. 💚\n\n## 🌱 Mga Programang Pangkalikasan\n- **Tree planting** at **mangrove planting** 🌳\n- **Clean-up drive** sa kalsada, ilog, at dalampasigan 🏖️\n- **Recycling** at **ecobrick** making ♻️\n- **Earth Hour** — patayin ang ilaw nang isang oras 💡\n- **Gulayan sa Paaralan** 🥬\n\n## ✅ Paano Makilahok?\n- **Sumali** sa programa ng **paaralan, barangay, o SK**\n- **Hikayatin** ang pamilya at kaibigan\n- **Ipagpatuloy** ang mabuting gawi kahit tapos na ang programa\n- **Magmungkahi** ng bagong programa\n\n## 💡 Tandaan\nAng **maliit na kilos ng marami** ay **malaking tulong** sa kalikasan!\n\n**Mahahalagang salita:** pakikilahok, programang pangkalikasan, Earth Hour, ecobrick",
+        "quiz": [
+          {
+            "question": "Ano ang pakikilahok?",
+            "options": [
+              "aktibong pagsali sa gawain",
+              "panonood lang mula sa malayo",
+              "pag-iwas sa lahat ng gawain",
+              "pagrereklamo"
+            ],
+            "correct_answer": "aktibong pagsali sa gawain"
+          },
+          {
+            "question": "Ano ang Earth Hour?",
+            "options": [
+              "pagpatay ng ilaw nang isang oras",
+              "pagbukas ng lahat ng ilaw buong gabi",
+              "pagtatanim ng isang oras lamang",
+              "wala"
+            ],
+            "correct_answer": "pagpatay ng ilaw nang isang oras"
+          },
+          {
+            "question": "Ano ang ecobrick?",
+            "options": [
+              "boteng plastik na pinuno ng malinis na plastik na basura",
+              "laryong gawa sa semento at bakal",
+              "isang laro na nilalaro sa labas",
+              "wala"
+            ],
+            "correct_answer": "boteng plastik na pinuno ng malinis na plastik na basura"
+          },
+          {
+            "question": "Alin ang programang pangkalikasan?",
+            "options": [
+              "clean-up drive sa dalampasigan",
+              "paligsahan sa pagkain ng kendi",
+              "pagbili ng bagong cellphone",
+              "wala"
+            ],
+            "correct_answer": "clean-up drive sa dalampasigan"
+          },
+          {
+            "question": "Ano ang Gulayan sa Paaralan?",
+            "options": [
+              "pagtatanim ng gulay sa paaralan",
+              "pagbebenta ng gulay sa mall",
+              "pagluluto ng gulay sa bahay lang",
+              "wala"
+            ],
+            "correct_answer": "pagtatanim ng gulay sa paaralan"
+          },
+          {
+            "question": "Saan maaaring sumali sa programang pangkalikasan?",
+            "options": [
+              "paaralan, barangay o SK",
+              "sinehan at mall lamang",
+              "wala, hindi puwede ang bata",
+              "online games"
+            ],
+            "correct_answer": "paaralan, barangay o SK"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos ng programa?",
+            "options": [
+              "ipagpatuloy ang mabuting gawi",
+              "bumalik sa dating masamang gawi",
+              "kalimutan ang lahat ng natutunan",
+              "wala"
+            ],
+            "correct_answer": "ipagpatuloy ang mabuting gawi"
+          },
+          {
+            "question": "Paano mo mahihikayat ang pamilya na sumali?",
+            "options": [
+              "imbitahan sila at ipaliwanag ang kahalagahan",
+              "pilitin sila nang pasigaw",
+              "huwag na silang kausapin",
+              "wala"
+            ],
+            "correct_answer": "imbitahan sila at ipaliwanag ang kahalagahan"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtatanim ng bakawan?",
+            "options": [
+              "pinoprotektahan nito ang baybayin",
+              "nagpapadumi ito ng dagat at ng mga ilog",
+              "nagpapalaki ng alon",
+              "walang dahilan"
+            ],
+            "correct_answer": "pinoprotektahan nito ang baybayin"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"maliit na kilos ng marami\"?",
+            "options": [
+              "simpleng gawain ng maraming tao ay malaking tulong",
+              "walang silbi ang maliit na gawain",
+              "dapat iisang tao lang ang kumilos",
+              "wala"
+            ],
+            "correct_answer": "simpleng gawain ng maraming tao ay malaking tulong"
+          },
+          {
+            "question": "Ano ang maimumungkahi mong programa sa paaralan?",
+            "options": [
+              "pag-iipon ng recyclable na basura",
+              "pagsusunog ng basura sa likod ng paaralan",
+              "pagtatapon ng basura sa kanal",
+              "wala"
+            ],
+            "correct_answer": "pag-iipon ng recyclable na basura"
+          },
+          {
+            "question": "Bakit dapat makilahok ang kabataan?",
+            "options": [
+              "sila ang magmamana ng kalikasan",
+              "dahil wala silang ibang magawa sa bahay",
+              "dahil pinipilit lang sila",
+              "wala"
+            ],
+            "correct_answer": "sila ang magmamana ng kalikasan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🇵🇭 MAPEH — Year-End Showcase: Filipino Identity\n\nLet's celebrate **who we are as Filipinos** through **music, art, and dance**! 🎉\n\n## 🎵 Music\n- **Kundiman** — slow, heartfelt love songs (e.g., *Bayan Ko*)\n- **Rondalla** — string band with **bandurria**, **octavina**, **guitar** 🎸\n- **Kulintang** — gong music from Mindanao\n\n## 🎨 Art\n- **Weaving**: **T'nalak** (T'boli), **Inabel** (Ilocos)\n- **Jeepney art**, **banig** (woven mats), **okir** designs (Maranao)\n\n## 💃 Dance\n- **Tinikling** (bamboo) · **Singkil** (Maranao royal dance) · **Cariñosa** (fan and handkerchief)\n\n## 🎭 Showcase Plan\n1. **Choose** a Filipino art form 2. **Research** its meaning 3. **Practice/create** 4. **Present** and **explain** its **cultural meaning** 5. **Respect** every culture shown 🤝\n\n**Key words:** Filipino identity, kundiman, rondalla, T'nalak, Singkil",
+        "quiz": [
+          {
+            "question": "What is a kundiman?",
+            "options": [
+              "a slow, heartfelt Filipino song",
+              "a fast rock song from abroad",
+              "a dance with bamboo poles",
+              "a woven mat"
+            ],
+            "correct_answer": "a slow, heartfelt Filipino song"
+          },
+          {
+            "question": "What is a rondalla?",
+            "options": [
+              "a string band",
+              "a gong ensemble",
+              "a drum solo",
+              "a choir with no instruments"
+            ],
+            "correct_answer": "a string band"
+          },
+          {
+            "question": "Which is a rondalla instrument?",
+            "options": [
+              "bandurria",
+              "kulintang gong",
+              "piano",
+              "trumpet"
+            ],
+            "correct_answer": "bandurria"
+          },
+          {
+            "question": "Where does kulintang music come from?",
+            "options": [
+              "Mindanao",
+              "Ilocos",
+              "Batanes Islands",
+              "Bicol"
+            ],
+            "correct_answer": "Mindanao"
+          },
+          {
+            "question": "What is T'nalak?",
+            "options": [
+              "a woven cloth of the T'boli",
+              "a type of rice cake eaten at fiestas",
+              "a bamboo dance",
+              "a song"
+            ],
+            "correct_answer": "a woven cloth of the T'boli"
+          },
+          {
+            "question": "Which dance uses bamboo poles?",
+            "options": [
+              "Tinikling",
+              "Singkil",
+              "Cariñosa",
+              "Pandanggo"
+            ],
+            "correct_answer": "Tinikling"
+          },
+          {
+            "question": "Which is a royal dance of the Maranao?",
+            "options": [
+              "Singkil",
+              "Tinikling",
+              "Cariñosa",
+              "Itik-Itik"
+            ],
+            "correct_answer": "Singkil"
+          },
+          {
+            "question": "Which dance uses a fan and a handkerchief?",
+            "options": [
+              "Cariñosa",
+              "Tinikling",
+              "Singkil",
+              "Maglalatik"
+            ],
+            "correct_answer": "Cariñosa"
+          },
+          {
+            "question": "What are okir designs?",
+            "options": [
+              "Maranao curving patterns",
+              "Ilocano woven blankets for sleeping on",
+              "Tagalog love songs",
+              "modern logos"
+            ],
+            "correct_answer": "Maranao curving patterns"
+          },
+          {
+            "question": "Why explain the cultural meaning of your piece?",
+            "options": [
+              "so others understand and appreciate it",
+              "so the show takes longer",
+              "to make others feel bad",
+              "no reason"
+            ],
+            "correct_answer": "so others understand and appreciate it"
+          },
+          {
+            "question": "What is Inabel?",
+            "options": [
+              "woven cloth from Ilocos",
+              "a gong from Mindanao",
+              "a dance from Leyte",
+              "a jeepney"
+            ],
+            "correct_answer": "woven cloth from Ilocos"
+          },
+          {
+            "question": "How should we treat cultures shown in the showcase?",
+            "options": [
+              "with respect",
+              "with jokes and laughter",
+              "by ignoring them",
+              "by copying them wrongly"
+            ],
+            "correct_answer": "with respect"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- Survey: title, short intro, clear questions, thank-you line\n- Question types: yes/no, multiple choice, rating scale, open-ended\n- One idea per question · no leading questions · keep it short · respect privacy\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call the people who answer a survey?",
+            "options": [
+              "respondents",
+              "authors",
+              "editors",
+              "printers of the survey paper"
+            ],
+            "correct_answer": "respondents"
+          },
+          {
+            "question": "\"Rate the school canteen from 1 to 5.\" What type of question is this?",
+            "options": [
+              "rating scale",
+              "open-ended essay question",
+              "yes/no",
+              "leading"
+            ],
+            "correct_answer": "rating scale"
+          },
+          {
+            "question": "\"Why do you like reading?\" What type of question is this?",
+            "options": [
+              "open-ended",
+              "yes/no",
+              "rating scale",
+              "multiple choice"
+            ],
+            "correct_answer": "open-ended"
+          },
+          {
+            "question": "\"Do you walk to school?\" What type of question is this?",
+            "options": [
+              "yes/no",
+              "open-ended",
+              "rating scale",
+              "essay"
+            ],
+            "correct_answer": "yes/no"
+          },
+          {
+            "question": "Which question is fair and not leading?",
+            "options": [
+              "What is your favorite subject?",
+              "Isn't Math the most boring subject?",
+              "You hate homework, right?",
+              "Science is the best, don't you think?"
+            ],
+            "correct_answer": "What is your favorite subject?"
+          },
+          {
+            "question": "Which question should be split into two?",
+            "options": [
+              "Do you like dogs and cats?",
+              "Do you like dogs?",
+              "How old are you?",
+              "What grade are you in?"
+            ],
+            "correct_answer": "Do you like dogs and cats?"
+          },
+          {
+            "question": "Where does the purpose of the survey go?",
+            "options": [
+              "the introduction",
+              "the last question",
+              "the thank-you line",
+              "nowhere"
+            ],
+            "correct_answer": "the introduction"
+          },
+          {
+            "question": "Which is a privacy problem in a survey?",
+            "options": [
+              "asking for a home address",
+              "asking for a favorite fruit",
+              "asking how many siblings",
+              "asking about hobbies"
+            ],
+            "correct_answer": "asking for a home address"
+          },
+          {
+            "question": "A survey has 60 questions. What is the problem?",
+            "options": [
+              "it is too long",
+              "it is too short",
+              "it has no title",
+              "nothing"
+            ],
+            "correct_answer": "it is too long"
+          },
+          {
+            "question": "Which is the best survey title?",
+            "options": [
+              "Our Class Reading Habits",
+              "Questions",
+              "Survey Thing",
+              "Untitled Paper"
+            ],
+            "correct_answer": "Our Class Reading Habits"
+          },
+          {
+            "question": "After collecting answers, what can you make to show results?",
+            "options": [
+              "a chart or graph",
+              "a poem about the class",
+              "a recipe",
+              "a map"
+            ],
+            "correct_answer": "a chart or graph"
+          },
+          {
+            "question": "Which closing line is best?",
+            "options": [
+              "Thank you for answering our survey!",
+              "Bye.",
+              "That's it, go away.",
+              "No more."
+            ],
+            "correct_answer": "Thank you for answering our survey!"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Variable = letter for an unknown number\n- n + 5 · n − 3 · 2n · n ÷ 4\n- Evaluate: replace the letter with the number, then compute\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is an algebraic expression?",
+            "options": [
+              "x + 7",
+              "7 + 3",
+              "15",
+              "8 × 2"
+            ],
+            "correct_answer": "x + 7"
+          },
+          {
+            "question": "Write \"5 more than y.\"",
+            "options": [
+              "y + 5",
+              "5y",
+              "y − 5",
+              "5 − y"
+            ],
+            "correct_answer": "y + 5"
+          },
+          {
+            "question": "Write \"a number minus 9.\"",
+            "options": [
+              "n − 9",
+              "9 − n",
+              "9n",
+              "n + 9"
+            ],
+            "correct_answer": "n − 9"
+          },
+          {
+            "question": "Write \"4 times a number.\"",
+            "options": [
+              "4n",
+              "n + 4",
+              "n − 4",
+              "n ÷ 4"
+            ],
+            "correct_answer": "4n"
+          },
+          {
+            "question": "Write \"a number divided by 2.\"",
+            "options": [
+              "n ÷ 2",
+              "2 ÷ n",
+              "2n",
+              "n − 2"
+            ],
+            "correct_answer": "n ÷ 2"
+          },
+          {
+            "question": "If y = 8, what is y + 5?",
+            "options": [
+              "13",
+              "85",
+              "3",
+              "40"
+            ],
+            "correct_answer": "13"
+          },
+          {
+            "question": "If n = 15, what is n − 9?",
+            "options": [
+              "6",
+              "24",
+              "9",
+              "159"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "If n = 7, what is 4n?",
+            "options": [
+              "28",
+              "47",
+              "11",
+              "3"
+            ],
+            "correct_answer": "28"
+          },
+          {
+            "question": "If n = 20, what is n ÷ 2?",
+            "options": [
+              "10",
+              "22",
+              "18",
+              "40"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "A pencil costs p pesos. How much are 3 pencils?",
+            "options": [
+              "3p",
+              "p + 3",
+              "p − 3",
+              "3 − p"
+            ],
+            "correct_answer": "3p"
+          },
+          {
+            "question": "Ben is b years old. His sister is 4 years younger. Which expression shows her age?",
+            "options": [
+              "b − 4",
+              "b + 4",
+              "4b",
+              "4 − b"
+            ],
+            "correct_answer": "b − 4"
+          },
+          {
+            "question": "If m = 5, what is 2m + 1?",
+            "options": [
+              "11",
+              "8",
+              "15",
+              "25"
+            ],
+            "correct_answer": "11"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- Bahagi: pamuhatan · patunguhan · bating panimula · katawan · bating pangwakas · lagda\n- Katawan: ano, kailan, saan, bakit inaanyayahan\n- Magalang · malinaw ang petsa, oras at lugar · RSVP\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan isinusulat ang petsa ng pagsulat ng liham?",
+            "options": [
+              "pamuhatan",
+              "lagda",
+              "bating pangwakas",
+              "katawan"
+            ],
+            "correct_answer": "pamuhatan"
+          },
+          {
+            "question": "Alin ang angkop na bating panimula sa isang kaibigan?",
+            "options": [
+              "Mahal kong Ana,",
+              "Lubos na gumagalang,",
+              "Nagmamahal,",
+              "Paalam na,"
+            ],
+            "correct_answer": "Mahal kong Ana,"
+          },
+          {
+            "question": "Alin ang angkop na bating pangwakas sa liham sa punong-guro?",
+            "options": [
+              "Lubos na gumagalang,",
+              "Mahal kong Ana,",
+              "Uy!",
+              "Hoy,"
+            ],
+            "correct_answer": "Lubos na gumagalang,"
+          },
+          {
+            "question": "Saan nakalagay ang pangalan ng sumulat sa dulo?",
+            "options": [
+              "lagda",
+              "pamuhatan",
+              "patunguhan",
+              "bating panimula"
+            ],
+            "correct_answer": "lagda"
+          },
+          {
+            "question": "Aling impormasyon ang dapat nasa katawan ng liham paanyaya?",
+            "options": [
+              "petsa, oras at lugar ng okasyon",
+              "presyo ng mga pagkain sa handaan",
+              "pangalan ng lahat ng kapitbahay",
+              "wala"
+            ],
+            "correct_answer": "petsa, oras at lugar ng okasyon"
+          },
+          {
+            "question": "Bakit humihingi ng RSVP?",
+            "options": [
+              "para malaman kung ilan ang dadalo",
+              "para humingi ng pera sa bisita para sa handaan",
+              "para pahabain ang liham",
+              "wala"
+            ],
+            "correct_answer": "para malaman kung ilan ang dadalo"
+          },
+          {
+            "question": "Inaanyayahan mo ang lolo mo sa iyong pagtatapos. Paano ka susulat?",
+            "options": [
+              "magalang at may pagmamahal",
+              "pabalang at pasigaw",
+              "puno ng insulto",
+              "walang ayos"
+            ],
+            "correct_answer": "magalang at may pagmamahal"
+          },
+          {
+            "question": "Ano ang patunguhan?",
+            "options": [
+              "pangalan at address ng padadalhan",
+              "pangalan ng sumulat sa dulo ng liham",
+              "huling pangungusap",
+              "petsa"
+            ],
+            "correct_answer": "pangalan at address ng padadalhan"
+          },
+          {
+            "question": "Alin ang pinakamahusay na pangungusap sa katawan ng liham paanyaya?",
+            "options": [
+              "Inaanyayahan ka po namin sa Family Day sa Marso 20, 9:00 n.u., sa aming paaralan.",
+              "Pumunta ka na lang kahit kailan.",
+              "May party.",
+              "Bahala ka kung pupunta ka."
+            ],
+            "correct_answer": "Inaanyayahan ka po namin sa Family Day sa Marso 20, 9:00 n.u., sa aming paaralan."
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos isulat ang liham?",
+            "options": [
+              "basahin ulit at itama ang mali",
+              "itapon agad",
+              "ibigay nang hindi binabasa ulit",
+              "wala"
+            ],
+            "correct_answer": "basahin ulit at itama ang mali"
+          },
+          {
+            "question": "Ano ang layunin ng liham paanyaya?",
+            "options": [
+              "mag-anyaya sa isang okasyon",
+              "magreklamo sa isang tindahan",
+              "humingi ng tawad",
+              "wala"
+            ],
+            "correct_answer": "mag-anyaya sa isang okasyon"
+          },
+          {
+            "question": "Alin ang dapat iwasan sa liham paanyaya?",
+            "options": [
+              "malabong petsa at oras",
+              "magalang na pananalita",
+              "malinaw na lugar",
+              "maayos na lagda"
+            ],
+            "correct_answer": "malabong petsa at oras"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- Reduce · Reuse · Recycle · Refuse\n- Plant trees and mangroves · protect wildlife · conserve water and electricity\n- Segregate: biodegradable, recyclable, residual\n- Keep plastic out of rivers and seas\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Bringing your own bag instead of using plastic bags is an example of ___.",
+            "options": [
+              "reducing",
+              "recycling",
+              "burning",
+              "littering"
+            ],
+            "correct_answer": "reducing"
+          },
+          {
+            "question": "Turning old newspapers into new paper is ___.",
+            "options": [
+              "recycling",
+              "reducing",
+              "refusing",
+              "wasting paper"
+            ],
+            "correct_answer": "recycling"
+          },
+          {
+            "question": "Saying no to a free plastic straw is ___.",
+            "options": [
+              "refusing",
+              "recycling",
+              "reusing",
+              "littering"
+            ],
+            "correct_answer": "refusing"
+          },
+          {
+            "question": "Using an old tin can as a plant pot is ___.",
+            "options": [
+              "reusing",
+              "reducing",
+              "refusing",
+              "burning"
+            ],
+            "correct_answer": "reusing"
+          },
+          {
+            "question": "Which is recyclable?",
+            "options": [
+              "aluminum cans",
+              "banana peels from lunch",
+              "used tissue",
+              "food scraps"
+            ],
+            "correct_answer": "aluminum cans"
+          },
+          {
+            "question": "Which is residual waste (cannot be recycled or composted)?",
+            "options": [
+              "used diapers",
+              "newspapers",
+              "glass bottles",
+              "vegetable peels"
+            ],
+            "correct_answer": "used diapers"
+          },
+          {
+            "question": "What can biodegradable waste become?",
+            "options": [
+              "compost",
+              "plastic",
+              "glass",
+              "metal"
+            ],
+            "correct_answer": "compost"
+          },
+          {
+            "question": "Why should we keep plastic out of the sea?",
+            "options": [
+              "sea animals can be harmed",
+              "plastic feeds the fish in the ocean",
+              "plastic cleans the water",
+              "no reason"
+            ],
+            "correct_answer": "sea animals can be harmed"
+          },
+          {
+            "question": "Which helps conserve water?",
+            "options": [
+              "fixing leaking faucets",
+              "washing the car daily with a hose",
+              "leaving the faucet running",
+              "long showers"
+            ],
+            "correct_answer": "fixing leaking faucets"
+          },
+          {
+            "question": "Why plant mangroves?",
+            "options": [
+              "they protect coasts from big waves",
+              "they block sunlight from the sea",
+              "they make the beach dirty",
+              "no reason"
+            ],
+            "correct_answer": "they protect coasts from big waves"
+          },
+          {
+            "question": "Which product should you NOT buy to protect wildlife?",
+            "options": [
+              "items made from endangered animals",
+              "vegetables from a local farm",
+              "recycled paper notebooks",
+              "cloth bags"
+            ],
+            "correct_answer": "items made from endangered animals"
+          },
+          {
+            "question": "Which is the best order to try first?",
+            "options": [
+              "refuse and reduce before recycling",
+              "recycle first, then buy more",
+              "burn first, then recycle",
+              "throw away first"
+            ],
+            "correct_answer": "refuse and reduce before recycling"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Panukala: pamagat → suliranin → layunin → gawain → kagamitan at badyet → inaasahang bunga\n- Malinaw at nasusukat ang layunin\n- Kabataan: magmungkahi, makilahok, makipagtulungan sa barangay at SK\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling bahagi ng panukala ang nagsasabi ng problema?",
+            "options": [
+              "suliranin",
+              "pamagat ng programa",
+              "badyet",
+              "bunga"
+            ],
+            "correct_answer": "suliranin"
+          },
+          {
+            "question": "Aling bahagi ang nagsasabi ng gustong makamit?",
+            "options": [
+              "layunin",
+              "suliranin",
+              "badyet",
+              "pamagat"
+            ],
+            "correct_answer": "layunin"
+          },
+          {
+            "question": "Aling bahagi ang tungkol sa perang kailangan?",
+            "options": [
+              "badyet",
+              "layunin",
+              "suliranin",
+              "pamagat"
+            ],
+            "correct_answer": "badyet"
+          },
+          {
+            "question": "Aling bahagi ang nagsasabi ng magbabago dahil sa programa?",
+            "options": [
+              "inaasahang bunga",
+              "pamagat",
+              "suliranin",
+              "badyet ng buong programa"
+            ],
+            "correct_answer": "inaasahang bunga"
+          },
+          {
+            "question": "Alin ang malinaw at nasusukat na layunin?",
+            "options": [
+              "Mabawasan ang basura nang 50% sa loob ng 3 buwan.",
+              "Gumanda ang lahat.",
+              "Maging masaya.",
+              "Basta malinis."
+            ],
+            "correct_answer": "Mabawasan ang basura nang 50% sa loob ng 3 buwan."
+          },
+          {
+            "question": "Alin ang angkop na pamagat ng programa laban sa dengue?",
+            "options": [
+              "Taob-Lata Kontra Dengue",
+              "Ang Aking Bakasyon sa Probinsiya",
+              "Masarap na Ulam",
+              "Laro sa Kalye"
+            ],
+            "correct_answer": "Taob-Lata Kontra Dengue"
+          },
+          {
+            "question": "Ano ang angkop na gawain sa programa laban sa dengue?",
+            "options": [
+              "linisin ang mga naiipong tubig",
+              "mag-ipon ng tubig sa lumang gulong",
+              "magtapon ng lata sa bakuran",
+              "wala"
+            ],
+            "correct_answer": "linisin ang mga naiipong tubig"
+          },
+          {
+            "question": "Sino ang maaaring katuwang ng kabataan sa programa ng barangay?",
+            "options": [
+              "Sangguniang Kabataan",
+              "mga turista sa beach",
+              "mga artista sa TV",
+              "wala"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Bakit isinasama ang badyet sa panukala?",
+            "options": [
+              "para malaman kung magkano ang kailangan",
+              "para humaba ang panukala",
+              "para malito ang mga opisyal",
+              "wala"
+            ],
+            "correct_answer": "para malaman kung magkano ang kailangan"
+          },
+          {
+            "question": "Ano ang dapat unang alamin bago gumawa ng panukala?",
+            "options": [
+              "ang tunay na problema sa komunidad",
+              "ang paboritong kulay ng kapitan",
+              "ang presyo ng cellphone",
+              "wala"
+            ],
+            "correct_answer": "ang tunay na problema sa komunidad"
+          },
+          {
+            "question": "Paano malalaman kung nagtagumpay ang programa?",
+            "options": [
+              "ihambing ang resulta sa layunin",
+              "hulaan na lang kung tagumpay",
+              "huwag nang suriin",
+              "wala"
+            ],
+            "correct_answer": "ihambing ang resulta sa layunin"
+          },
+          {
+            "question": "Ano ang papel ng mag-aaral sa panukalang programa?",
+            "options": [
+              "magmungkahi at makilahok",
+              "maghintay lang sa matatanda",
+              "sirain ang mga proyekto",
+              "wala"
+            ],
+            "correct_answer": "magmungkahi at makilahok"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- Prepare: test → export → back up\n- Present: introduce → demo → how you made it → problems solved → questions\n- Share safely: class-only or school site, no personal info, give credit\n- Reflect: what went well, what to improve\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Why test your project before the presentation?",
+            "options": [
+              "to catch problems early",
+              "to make it run slower on every computer",
+              "to delete parts of it",
+              "no reason"
+            ],
+            "correct_answer": "to catch problems early"
+          },
+          {
+            "question": "Where can you back up your project?",
+            "options": [
+              "a USB drive or cloud folder",
+              "the trash bin",
+              "a stranger's computer",
+              "nowhere"
+            ],
+            "correct_answer": "a USB drive or cloud folder"
+          },
+          {
+            "question": "What do you do during a demo?",
+            "options": [
+              "show the project working",
+              "read a list of passwords",
+              "stay silent",
+              "close the project"
+            ],
+            "correct_answer": "show the project working"
+          },
+          {
+            "question": "Which detail should you share about how you made your game?",
+            "options": [
+              "the blocks and steps you used",
+              "your home address",
+              "your friend's password and username",
+              "nothing"
+            ],
+            "correct_answer": "the blocks and steps you used"
+          },
+          {
+            "question": "Why talk about bugs you fixed?",
+            "options": [
+              "it shows your problem-solving",
+              "it makes the audience laugh at you",
+              "it wastes time",
+              "no reason"
+            ],
+            "correct_answer": "it shows your problem-solving"
+          },
+          {
+            "question": "Which setting keeps your project safest online?",
+            "options": [
+              "class-only",
+              "public to everyone",
+              "no password at all",
+              "share with strangers"
+            ],
+            "correct_answer": "class-only"
+          },
+          {
+            "question": "You used a free sound effect from a website. What should you do?",
+            "options": [
+              "credit the website",
+              "say you made it",
+              "hide the sound",
+              "delete the credits"
+            ],
+            "correct_answer": "credit the website"
+          },
+          {
+            "question": "What should you say at the end?",
+            "options": [
+              "\"Any questions?\"",
+              "\"Go away.\"",
+              "nothing at all",
+              "\"I'm done, bye!\" and run"
+            ],
+            "correct_answer": "\"Any questions?\""
+          },
+          {
+            "question": "Your project file won't open on the school computer. What can help?",
+            "options": [
+              "use your backup copy",
+              "give up right away",
+              "blame the teacher",
+              "cry"
+            ],
+            "correct_answer": "use your backup copy"
+          },
+          {
+            "question": "What does reflect mean after a project?",
+            "options": [
+              "think about how to improve",
+              "forget the project",
+              "copy a classmate's project",
+              "delete everything"
+            ],
+            "correct_answer": "think about how to improve"
+          },
+          {
+            "question": "Which is the best project introduction?",
+            "options": [
+              "\"My project is a quiz game that tests Science facts.\"",
+              "\"Um... this is a thing.\"",
+              "\"I don't know what this is.\"",
+              "Silence."
+            ],
+            "correct_answer": "\"My project is a quiz game that tests Science facts.\""
+          },
+          {
+            "question": "Why export your project before sharing?",
+            "options": [
+              "so others can open it easily",
+              "so it gets deleted from the computer",
+              "so it gets slower",
+              "no reason"
+            ],
+            "correct_answer": "so others can open it easily"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 6)\n\n- Kabuuang benta = dami × presyo\n- Tubo = benta − puhunan (negatibo = lugi)\n- Suriin ang pinakamabenta, saan makatitipid, paano mapapataas ang benta\n- Itala araw-araw\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "30 kakanin × ₱10 = ?",
+            "options": [
+              "₱300",
+              "₱40",
+              "₱310",
+              "₱3"
+            ],
+            "correct_answer": "₱300"
+          },
+          {
+            "question": "Benta ₱300, puhunan ₱180. Magkano ang tubo?",
+            "options": [
+              "₱120",
+              "₱480",
+              "₱180",
+              "₱100"
+            ],
+            "correct_answer": "₱120"
+          },
+          {
+            "question": "Benta ₱150, puhunan ₱200. Ano ang resulta?",
+            "options": [
+              "lugi ng ₱50",
+              "tubo ng ₱50",
+              "tubo ng ₱350",
+              "pantay"
+            ],
+            "correct_answer": "lugi ng ₱50"
+          },
+          {
+            "question": "Ano ang pormula ng tubo?",
+            "options": [
+              "benta − puhunan",
+              "puhunan − benta",
+              "benta + puhunan",
+              "benta ÷ puhunan"
+            ],
+            "correct_answer": "benta − puhunan"
+          },
+          {
+            "question": "Kailan masasabing lugi ang negosyo?",
+            "options": [
+              "kapag mas malaki ang puhunan kaysa benta",
+              "kapag mas malaki ang benta kaysa puhunan",
+              "kapag maraming mamimili",
+              "wala"
+            ],
+            "correct_answer": "kapag mas malaki ang puhunan kaysa benta"
+          },
+          {
+            "question": "Paano makatitipid sa puhunan?",
+            "options": [
+              "bumili ng sangkap nang maramihan sa tamang presyo",
+              "bumili ng pinakamahal na sangkap",
+              "sayangin ang sangkap",
+              "wala"
+            ],
+            "correct_answer": "bumili ng sangkap nang maramihan sa tamang presyo"
+          },
+          {
+            "question": "Alin ang paraan para tumaas ang benta?",
+            "options": [
+              "magandang balot at promo",
+              "masungit na pakikitungo sa mamimili",
+              "maruming puwesto",
+              "wala"
+            ],
+            "correct_answer": "magandang balot at promo"
+          },
+          {
+            "question": "Nabenta mo ang 50 cookies na tig-₱5. Magkano ang benta?",
+            "options": [
+              "₱250",
+              "₱55",
+              "₱200",
+              "₱500"
+            ],
+            "correct_answer": "₱250"
+          },
+          {
+            "question": "Puhunan ₱400, benta ₱650. Magkano ang tubo?",
+            "options": [
+              "₱250",
+              "₱1,050",
+              "₱400",
+              "₱200"
+            ],
+            "correct_answer": "₱250"
+          },
+          {
+            "question": "Bakit nagtatala ng benta araw-araw?",
+            "options": [
+              "para makita kung umuunlad ang negosyo",
+              "para lang may maisulat",
+              "para malito",
+              "wala"
+            ],
+            "correct_answer": "para makita kung umuunlad ang negosyo"
+          },
+          {
+            "question": "Mas mabenta ang turon kaysa banana cue. Ano ang matalinong gawin?",
+            "options": [
+              "gumawa ng mas maraming turon",
+              "itigil ang paggawa ng turon",
+              "itaas nang sobra ang presyo ng turon",
+              "wala"
+            ],
+            "correct_answer": "gumawa ng mas maraming turon"
+          },
+          {
+            "question": "Ano ang kita?",
+            "options": [
+              "perang natira matapos ibawas ang puhunan",
+              "perang inutang sa tindahan",
+              "perang ginastos sa sangkap",
+              "wala"
+            ],
+            "correct_answer": "perang natira matapos ibawas ang puhunan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Pakikilahok = aktibong pagsali\n- Tree/mangrove planting · clean-up drive · recycling at ecobrick · Earth Hour · Gulayan sa Paaralan\n- Sumali sa paaralan, barangay, SK · hikayatin ang iba · ipagpatuloy · magmungkahi\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa tuwing Earth Hour?",
+            "options": [
+              "pinapatay ang ilaw nang isang oras",
+              "binubuksan ang lahat ng ilaw buong gabi",
+              "nagtatanim buong araw",
+              "wala"
+            ],
+            "correct_answer": "pinapatay ang ilaw nang isang oras"
+          },
+          {
+            "question": "Ano ang laman ng ecobrick?",
+            "options": [
+              "malinis at tuyong plastik na basura",
+              "buhangin at semento na ihahalo sa tubig",
+              "tubig at sabon",
+              "pagkain"
+            ],
+            "correct_answer": "malinis at tuyong plastik na basura"
+          },
+          {
+            "question": "Alin ang aktibong pakikilahok?",
+            "options": [
+              "pagsali sa clean-up drive",
+              "panonood lang sa nagtatrabaho",
+              "pagrereklamo sa ingay",
+              "pagtulog"
+            ],
+            "correct_answer": "pagsali sa clean-up drive"
+          },
+          {
+            "question": "Ano ang naitutulong ng Gulayan sa Paaralan?",
+            "options": [
+              "sariwang gulay at aral sa pagtatanim",
+              "mas maraming basura sa paaralan at kalat",
+              "mas maraming plastik",
+              "wala"
+            ],
+            "correct_answer": "sariwang gulay at aral sa pagtatanim"
+          },
+          {
+            "question": "Sino ang nag-oorganisa ng programang pangkalikasan sa barangay?",
+            "options": [
+              "barangay at SK",
+              "mga turista",
+              "mga artista",
+              "walang nag-oorganisa"
+            ],
+            "correct_answer": "barangay at SK"
+          },
+          {
+            "question": "Tapos na ang clean-up drive. Ano ang dapat gawin?",
+            "options": [
+              "panatilihing malinis ang lugar",
+              "magkalat ulit dahil tapos na at maglaro na lang",
+              "kalimutan ang lahat",
+              "wala"
+            ],
+            "correct_answer": "panatilihing malinis ang lugar"
+          },
+          {
+            "question": "Paano mo maiimbitahan ang kaibigan na sumali sa tree planting?",
+            "options": [
+              "ipaliwanag kung bakit mahalaga ang puno",
+              "pilitin siya nang pasigaw",
+              "pagtawanan siya kapag ayaw",
+              "wala"
+            ],
+            "correct_answer": "ipaliwanag kung bakit mahalaga ang puno"
+          },
+          {
+            "question": "Bakit mahalaga ang bakawan sa baybayin?",
+            "options": [
+              "proteksiyon laban sa alon at tirahan ng isda",
+              "nagpapadumi ng tubig",
+              "nagpapalaki ng baha",
+              "wala"
+            ],
+            "correct_answer": "proteksiyon laban sa alon at tirahan ng isda"
+          },
+          {
+            "question": "Alin ang maaaring imungkahing programa?",
+            "options": [
+              "pag-iipon ng bote para sa recycling",
+              "pagsusunog ng plastik",
+              "pagtatapon ng basura sa ilog tuwing gabi",
+              "wala"
+            ],
+            "correct_answer": "pag-iipon ng bote para sa recycling"
+          },
+          {
+            "question": "Ano ang mangyayari kung maraming tao ang gagawa ng maliit na kilos?",
+            "options": [
+              "malaking tulong sa kalikasan",
+              "walang mangyayari",
+              "lalala ang problema sa buong mundo",
+              "wala"
+            ],
+            "correct_answer": "malaking tulong sa kalikasan"
+          },
+          {
+            "question": "Bakit dapat makilahok ang kabataan sa mga programang pangkalikasan?",
+            "options": [
+              "sila ang magmamana ng mundo",
+              "dahil wala silang ginagawa",
+              "dahil pinilit lang sila",
+              "wala"
+            ],
+            "correct_answer": "sila ang magmamana ng mundo"
+          },
+          {
+            "question": "Ano ang maaari mong gawin sa bahay pagkatapos ng Earth Hour?",
+            "options": [
+              "patuloy na magtipid ng kuryente",
+              "buksan ang lahat ng ilaw buong gabi",
+              "iwanang nakasaksak ang lahat",
+              "wala"
+            ],
+            "correct_answer": "patuloy na magtipid ng kuryente"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- Music: kundiman · rondalla (bandurria, octavina, guitar) · kulintang\n- Art: T'nalak · Inabel · banig · okir · jeepney art\n- Dance: Tinikling · Singkil · Cariñosa\n- Showcase: choose → research → practice → present the meaning → respect every culture\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which song type is slow and heartfelt?",
+            "options": [
+              "kundiman",
+              "rap",
+              "rock",
+              "polka"
+            ],
+            "correct_answer": "kundiman"
+          },
+          {
+            "question": "Which instrument belongs to a rondalla?",
+            "options": [
+              "octavina",
+              "kulintang",
+              "drum set",
+              "flute"
+            ],
+            "correct_answer": "octavina"
+          },
+          {
+            "question": "Which music uses a row of small gongs?",
+            "options": [
+              "kulintang",
+              "rondalla",
+              "kundiman",
+              "choir"
+            ],
+            "correct_answer": "kulintang"
+          },
+          {
+            "question": "Which people weave T'nalak?",
+            "options": [
+              "T'boli",
+              "Ilocano",
+              "Ivatan",
+              "Tagalog"
+            ],
+            "correct_answer": "T'boli"
+          },
+          {
+            "question": "Inabel weaving comes from which region?",
+            "options": [
+              "Ilocos",
+              "Mindanao",
+              "Visayas",
+              "Bicol"
+            ],
+            "correct_answer": "Ilocos"
+          },
+          {
+            "question": "Which dance features a princess and clapping bamboo poles in Maranao style?",
+            "options": [
+              "Singkil",
+              "Cariñosa",
+              "Tinikling",
+              "Itik-Itik"
+            ],
+            "correct_answer": "Singkil"
+          },
+          {
+            "question": "A dancer waves a fan and a white handkerchief in a playful courtship dance. Which dance is it?",
+            "options": [
+              "Cariñosa",
+              "Singkil",
+              "Maglalatik",
+              "Tinikling"
+            ],
+            "correct_answer": "Cariñosa"
+          },
+          {
+            "question": "What is banig?",
+            "options": [
+              "a woven mat",
+              "a string instrument",
+              "a gong",
+              "a dance step"
+            ],
+            "correct_answer": "a woven mat"
+          },
+          {
+            "question": "Which art form shows bright colors on public vehicles?",
+            "options": [
+              "jeepney art",
+              "okir",
+              "banig",
+              "T'nalak"
+            ],
+            "correct_answer": "jeepney art"
+          },
+          {
+            "question": "What is the first step in preparing a showcase number?",
+            "options": [
+              "choose an art form",
+              "perform it right away",
+              "clean up the stage",
+              "clap"
+            ],
+            "correct_answer": "choose an art form"
+          },
+          {
+            "question": "Why share the meaning of a dance or artwork?",
+            "options": [
+              "to help others appreciate our culture",
+              "to make the show longer",
+              "to confuse the audience",
+              "no reason"
+            ],
+            "correct_answer": "to help others appreciate our culture"
+          },
+          {
+            "question": "How should the audience treat every culture shown?",
+            "options": [
+              "with respect",
+              "with laughter",
+              "with boredom",
+              "by leaving"
+            ],
+            "correct_answer": "with respect"
+          }
+        ]
+      }
+    }
+  }
+}
