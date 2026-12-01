@@ -1,0 +1,2285 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📍 English — Prepositional Phrases as Adverbs\n\nA **prepositional phrase** starts with a **preposition** (in, on, at, under, after, before, with, during...) and ends with a **noun or pronoun**. 🧩\n- *under **the table*** · *after **lunch*** · *with **care***\n\n## 🏃 Used as an Adverb\nWhen a prepositional phrase **describes a verb**, it acts like an **adverb**. It answers:\n- **Where?** → *The cat slept **under the bed**.*\n- **When?** → *We eat **after class**.*\n- **How?** → *She sang **with joy**.*\n- **Why?** → *He stayed home **because of the rain**.*\n\n## 🆚 Adjective Phrase vs Adverb Phrase\n- *The girl **with the red bag** is my sister.* → describes **girl** (noun) → **adjective** phrase\n- *She walked **with a smile**.* → describes **walked** (verb) → **adverb** phrase\n\n**Key words:** preposition, prepositional phrase, adverb phrase, object of the preposition",
+        "quiz": [
+          {
+            "question": "What does a prepositional phrase start with?",
+            "options": [
+              "a preposition",
+              "a verb",
+              "an adjective",
+              "a period at the end of a sentence"
+            ],
+            "correct_answer": "a preposition"
+          },
+          {
+            "question": "In \"The cat slept under the bed,\" what is the prepositional phrase?",
+            "options": [
+              "under the bed",
+              "the cat",
+              "slept",
+              "slept under"
+            ],
+            "correct_answer": "under the bed"
+          },
+          {
+            "question": "In \"The cat slept under the bed,\" what question does the phrase answer?",
+            "options": [
+              "Where?",
+              "When?",
+              "How?",
+              "How many cats were sleeping?"
+            ],
+            "correct_answer": "Where?"
+          },
+          {
+            "question": "\"We eat after class.\" What does \"after class\" tell?",
+            "options": [
+              "when",
+              "where",
+              "how",
+              "why we are hungry"
+            ],
+            "correct_answer": "when"
+          },
+          {
+            "question": "\"She sang with joy.\" What does \"with joy\" tell?",
+            "options": [
+              "how",
+              "where",
+              "when",
+              "who she sang with"
+            ],
+            "correct_answer": "how"
+          },
+          {
+            "question": "A prepositional phrase that describes a verb acts as an ___.",
+            "options": [
+              "adverb",
+              "adjective",
+              "noun",
+              "the subject of the sentence"
+            ],
+            "correct_answer": "adverb"
+          },
+          {
+            "question": "Which phrase is used as an adverb?",
+            "options": [
+              "She walked with a smile.",
+              "The girl with the red bag left.",
+              "The house on the hill is old.",
+              "The book about dogs is mine."
+            ],
+            "correct_answer": "She walked with a smile."
+          },
+          {
+            "question": "Which phrase is used as an adjective?",
+            "options": [
+              "The boy in the blue shirt waved.",
+              "He ran in the rain.",
+              "They met at noon.",
+              "She whispered with care."
+            ],
+            "correct_answer": "The boy in the blue shirt waved."
+          },
+          {
+            "question": "In \"He stayed home because of the rain,\" what does the phrase tell?",
+            "options": [
+              "why",
+              "where",
+              "when",
+              "how many"
+            ],
+            "correct_answer": "why"
+          },
+          {
+            "question": "What is the object of the preposition in \"during the storm\"?",
+            "options": [
+              "storm",
+              "during",
+              "the",
+              "the whole phrase"
+            ],
+            "correct_answer": "storm"
+          },
+          {
+            "question": "Find the adverb phrase: \"The children played in the park.\"",
+            "options": [
+              "in the park",
+              "the children",
+              "played",
+              "children played"
+            ],
+            "correct_answer": "in the park"
+          },
+          {
+            "question": "Which word is a preposition?",
+            "options": [
+              "beneath",
+              "quickly",
+              "happy",
+              "run"
+            ],
+            "correct_answer": "beneath"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🥧 Mathematics — Making a Pie Graph\n\nA **pie graph** (circle graph) shows how a **whole** is divided into **parts**. The whole circle = **100%** = **360°**. 🔵\n\n## 🧮 Steps to Make One\n1. Find the **total**\n2. Find each part's **fraction** or **percent** of the total\n3. Change to **degrees**: **percent × 360°**\n4. Draw each **sector** with a **protractor**\n5. **Label** and add a **title**\n\n## 📊 Example: 40 pupils' favorite fruit\n| Fruit | Pupils | % | Degrees |\n|---|---|---|---|\n| Mango | 20 | 50% | 180° |\n| Banana | 10 | 25% | 90° |\n| Apple | 10 | 25% | 90° |\n\n## 💡 Handy Facts\n50% = 180° · 25% = 90° · 10% = 36° · 75% = 270°\n\n**Key words:** pie graph, sector, percent, degrees, protractor",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Percent to Degrees",
+          "expression": "25% of a pie graph",
+          "steps": [
+            {
+              "label": "Write as a decimal",
+              "detail": "25% = 0.25"
+            },
+            {
+              "label": "Multiply by 360°",
+              "detail": "0.25 × 360° = 90°"
+            },
+            {
+              "label": "Draw",
+              "detail": "Use a protractor to draw a 90° sector"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does a whole pie graph stand for?",
+            "options": [
+              "100%",
+              "50%",
+              "10%",
+              "the number of colors used"
+            ],
+            "correct_answer": "100%"
+          },
+          {
+            "question": "How many degrees are in a whole circle?",
+            "options": [
+              "360°",
+              "180°",
+              "100°",
+              "90°"
+            ],
+            "correct_answer": "360°"
+          },
+          {
+            "question": "What part of a circle is 50%?",
+            "options": [
+              "180°",
+              "90°",
+              "360°",
+              "50°"
+            ],
+            "correct_answer": "180°"
+          },
+          {
+            "question": "What part of a circle is 25%?",
+            "options": [
+              "90°",
+              "25°",
+              "45°",
+              "180°"
+            ],
+            "correct_answer": "90°"
+          },
+          {
+            "question": "What part of a circle is 10%?",
+            "options": [
+              "36°",
+              "10°",
+              "100°",
+              "3.6°"
+            ],
+            "correct_answer": "36°"
+          },
+          {
+            "question": "What tool is used to draw the sectors?",
+            "options": [
+              "protractor",
+              "ruler only",
+              "thermometer",
+              "a calculator for money"
+            ],
+            "correct_answer": "protractor"
+          },
+          {
+            "question": "20 out of 40 pupils like mango. What percent is that?",
+            "options": [
+              "50%",
+              "20%",
+              "40%",
+              "25%"
+            ],
+            "correct_answer": "50%"
+          },
+          {
+            "question": "15 out of 60 pupils like ube. How many degrees is their sector?",
+            "options": [
+              "90°",
+              "15°",
+              "60°",
+              "180°"
+            ],
+            "correct_answer": "90°"
+          },
+          {
+            "question": "A sector is 270°. What percent is that?",
+            "options": [
+              "75%",
+              "27%",
+              "25%",
+              "70%"
+            ],
+            "correct_answer": "75%"
+          },
+          {
+            "question": "What is each slice of a pie graph called?",
+            "options": [
+              "sector",
+              "row",
+              "axis",
+              "bar"
+            ],
+            "correct_answer": "sector"
+          },
+          {
+            "question": "What is the FIRST step in making a pie graph?",
+            "options": [
+              "find the total",
+              "draw the circle",
+              "color the sectors",
+              "write the title last"
+            ],
+            "correct_answer": "find the total"
+          },
+          {
+            "question": "Out of ₱200 allowance, Ben spends ₱50 on food. How many degrees is the food sector?",
+            "options": [
+              "90°",
+              "50°",
+              "180°",
+              "45°"
+            ],
+            "correct_answer": "90°"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ✍️ Filipino — Pagbabago ng Wakas ng Kuwento\n\nAng **wakas** ay ang **katapusan** ng kuwento — kung paano nalutas ang **suliranin**. Maaari tayong **gumawa ng bagong wakas**! 📖\n\n## 🔄 Paano Magpalit ng Wakas?\n1. **Basahin** at unawain ang buong kuwento\n2. Alamin ang **suliranin** at mga **tauhan**\n3. Mag-isip ng **ibang paraan** ng paglutas\n4. Siguraduhing **angkop** ito sa **ugali ng tauhan** at sa **mga naunang pangyayari**\n5. Isulat ito nang **malinaw**\n\n## 💡 Mga Uri ng Wakas\n- **Masaya** — nalutas ang problema nang maganda\n- **Malungkot** — hindi naging maganda ang kinalabasan\n- **Bitin (open ending)** — hinahayaan ang mambabasa na mag-isip\n\n## 📖 Halimbawa\n*Orihinal:* Naligaw si Lito sa gubat at umiyak hanggang gabi.\n*Bagong wakas:* Naalala ni Lito ang turo ng tatay niya — sundan ang ilog. Nakauwi siya bago dumilim.\n\n**Mahahalagang salita:** wakas, suliranin, banghay, angkop",
+        "quiz": [
+          {
+            "question": "Ano ang wakas ng kuwento?",
+            "options": [
+              "ang katapusan kung paano nalutas ang suliranin",
+              "ang pamagat",
+              "ang simula ng kuwento",
+              "ang pangalan ng may-akda at ng tagaguhit ng mga larawan sa kuwento"
+            ],
+            "correct_answer": "ang katapusan kung paano nalutas ang suliranin"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagpapalit ng wakas?",
+            "options": [
+              "basahin at unawain ang buong kuwento",
+              "isulat agad ang bagong wakas",
+              "palitan ang pamagat",
+              "burahin ang lahat ng tauhan at gumawa ng bagong kuwento"
+            ],
+            "correct_answer": "basahin at unawain ang buong kuwento"
+          },
+          {
+            "question": "Ano ang dapat isaalang-alang sa bagong wakas?",
+            "options": [
+              "angkop sa ugali ng tauhan at sa pangyayari",
+              "pinakamahaba ito",
+              "walang kinalaman sa kuwento",
+              "may bagong tauhang hindi kilala at hindi nabanggit kahit minsan"
+            ],
+            "correct_answer": "angkop sa ugali ng tauhan at sa pangyayari"
+          },
+          {
+            "question": "Anong uri ng wakas ang hinahayaan ang mambabasa na mag-isip?",
+            "options": [
+              "bitin (open ending)",
+              "masaya",
+              "malungkot",
+              "wakas na may listahan ng aral"
+            ],
+            "correct_answer": "bitin (open ending)"
+          },
+          {
+            "question": "Sa halimbawa, paano nakauwi si Lito sa bagong wakas?",
+            "options": [
+              "sinundan niya ang ilog",
+              "lumipad siya",
+              "natulog siya sa puno",
+              "tinawag niya ang mga hayop para ihatid siya"
+            ],
+            "correct_answer": "sinundan niya ang ilog"
+          },
+          {
+            "question": "Bakit binabago ang wakas ng kuwento?",
+            "options": [
+              "para mapalawak ang pag-iisip at pagkamalikhain",
+              "para humaba ang kuwento",
+              "para mawala ang aral",
+              "para hindi na basahin ng iba ang orihinal na kuwento kailanman"
+            ],
+            "correct_answer": "para mapalawak ang pag-iisip at pagkamalikhain"
+          },
+          {
+            "question": "Alin ang HINDI angkop na bagong wakas para sa matapang na tauhan?",
+            "options": [
+              "Tumakbo siya at nagtago habambuhay.",
+              "Hinarap niya ang problema.",
+              "Humingi siya ng tulong at lumaban.",
+              "Ipinagtanggol niya ang kaibigan."
+            ],
+            "correct_answer": "Tumakbo siya at nagtago habambuhay."
+          },
+          {
+            "question": "Ano ang suliranin sa kuwento?",
+            "options": [
+              "ang problemang kinakaharap ng tauhan",
+              "ang tagpuan",
+              "ang pamagat",
+              "ang bilang ng pahina at kabanata ng buong aklat"
+            ],
+            "correct_answer": "ang problemang kinakaharap ng tauhan"
+          },
+          {
+            "question": "Anong uri ng wakas kung nalutas nang maganda ang problema?",
+            "options": [
+              "masaya",
+              "malungkot",
+              "bitin",
+              "walang wakas"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Sa \"Ang Kuneho at ang Pagong,\" alin ang posibleng bagong wakas?",
+            "options": [
+              "Hindi natulog ang Kuneho pero tinulungan niya ang Pagong na matapos.",
+              "Naging ibon ang Pagong.",
+              "Lumipad ang Kuneho sa buwan.",
+              "Walang karera na nangyari."
+            ],
+            "correct_answer": "Hindi natulog ang Kuneho pero tinulungan niya ang Pagong na matapos."
+          },
+          {
+            "question": "Ano ang dapat manatili kahit binago ang wakas?",
+            "options": [
+              "ang mga tauhan at naunang pangyayari",
+              "ang bagong pamagat lang",
+              "wala",
+              "ang kulay ng aklat at ang larawan sa pabalat nito"
+            ],
+            "correct_answer": "ang mga tauhan at naunang pangyayari"
+          },
+          {
+            "question": "Paano dapat isulat ang bagong wakas?",
+            "options": [
+              "malinaw at maayos",
+              "magulo at mahirap intindihin",
+              "walang bantas",
+              "isang salita lang"
+            ],
+            "correct_answer": "malinaw at maayos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ⚙️ Science — Pulleys and Their Uses\n\nA **pulley** is a **simple machine** made of a **wheel** with a **groove** and a **rope** around it. It helps us **lift** things more easily. 🏗️\n\n## 1️⃣ Fixed Pulley\n- The wheel is **attached** to one place (does not move)\n- **Changes the direction** of the force: pull **down** to lift **up**\n- Example: **flagpole**, **well** (balon)\n\n## 2️⃣ Movable Pulley\n- The wheel **moves** with the load\n- Makes lifting **easier** (less force needed)\n- Example: some **construction cranes**\n\n## 3️⃣ Compound Pulley (Block and Tackle)\n- Uses **fixed + movable** pulleys together\n- Needs **much less force**\n- Example: **cranes**, **elevators**, **sailboats**\n\n## 💡 Trade-off\nLess force → you pull the rope a **longer distance**.\n\n**Key words:** pulley, fixed, movable, compound, simple machine, load",
+        "quiz": [
+          {
+            "question": "What is a pulley?",
+            "options": [
+              "a wheel with a groove and a rope",
+              "a slanted surface",
+              "a lever with a fulcrum",
+              "a type of screw for wood"
+            ],
+            "correct_answer": "a wheel with a groove and a rope"
+          },
+          {
+            "question": "What does a fixed pulley do?",
+            "options": [
+              "changes the direction of the force",
+              "moves with the load",
+              "makes the load lighter by half",
+              "removes all the work needed to lift any heavy load"
+            ],
+            "correct_answer": "changes the direction of the force"
+          },
+          {
+            "question": "Which uses a fixed pulley?",
+            "options": [
+              "a flagpole",
+              "a ramp",
+              "a seesaw",
+              "a pair of scissors"
+            ],
+            "correct_answer": "a flagpole"
+          },
+          {
+            "question": "In a movable pulley, what moves with the load?",
+            "options": [
+              "the wheel",
+              "the ceiling",
+              "the person",
+              "nothing moves at all"
+            ],
+            "correct_answer": "the wheel"
+          },
+          {
+            "question": "What is a compound pulley?",
+            "options": [
+              "fixed and movable pulleys together",
+              "a pulley with no rope",
+              "a broken pulley",
+              "a pulley made only of wood with no groove at all"
+            ],
+            "correct_answer": "fixed and movable pulleys together"
+          },
+          {
+            "question": "Which machine uses a compound pulley?",
+            "options": [
+              "a crane",
+              "a broom",
+              "a knife",
+              "a doorknob"
+            ],
+            "correct_answer": "a crane"
+          },
+          {
+            "question": "What kind of machine is a pulley?",
+            "options": [
+              "simple machine",
+              "complex computer",
+              "electric motor",
+              "a vehicle with wheels"
+            ],
+            "correct_answer": "simple machine"
+          },
+          {
+            "question": "With a fixed pulley, to lift a flag up, you pull the rope ___.",
+            "options": [
+              "down",
+              "up",
+              "sideways",
+              "in circles"
+            ],
+            "correct_answer": "down"
+          },
+          {
+            "question": "What is the trade-off when a pulley uses less force?",
+            "options": [
+              "you pull the rope a longer distance",
+              "the load gets heavier",
+              "the rope gets shorter",
+              "the load disappears"
+            ],
+            "correct_answer": "you pull the rope a longer distance"
+          },
+          {
+            "question": "What is the object being lifted called?",
+            "options": [
+              "the load",
+              "the effort",
+              "the groove",
+              "the axle"
+            ],
+            "correct_answer": "the load"
+          },
+          {
+            "question": "What does the groove in the wheel do?",
+            "options": [
+              "holds the rope in place",
+              "makes noise",
+              "cuts the rope",
+              "makes the wheel heavier"
+            ],
+            "correct_answer": "holds the rope in place"
+          },
+          {
+            "question": "Why do builders use pulleys?",
+            "options": [
+              "to lift heavy materials more easily",
+              "to make work harder",
+              "to dig holes",
+              "to paint walls"
+            ],
+            "correct_answer": "to lift heavy materials more easily"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌐 Araling Panlipunan — Globalisasyon\n\nAng **globalisasyon** ay ang **mabilis na pag-uugnayan** ng mga bansa sa **kalakalan**, **teknolohiya**, **kultura** at **paglalakbay**. 🌏✈️\n\n## 🛒 Mga Anyo\n- **Ekonomiko** — kalakalan, mga produktong galing sa ibang bansa, BPO\n- **Teknolohikal** — internet, social media, cellphone\n- **Kultural** — K-pop, pagkain, pelikula mula sa iba't ibang bansa\n- **Politikal** — samahan ng mga bansa (ASEAN, UN)\n\n## 👍 Mabuting Epekto\n- Mas maraming **trabaho** (hal. BPO, OFW)\n- Mas mabilis na **komunikasyon**\n- Mas maraming **pagpipiliang produkto**\n\n## 👎 Hindi Mabuting Epekto\n- Maaaring **mapabayaan** ang sariling kultura at produkto\n- **Brain drain** — pag-alis ng mga propesyonal sa bansa\n- Kompetisyon sa **maliliit na negosyo**\n\n## 🇵🇭 Ano ang Magagawa Natin?\n**Tangkilikin** ang sariling produkto at **ipagmalaki** ang kultura habang natututo sa mundo.\n\n**Mahahalagang salita:** globalisasyon, kalakalan, BPO, OFW, brain drain",
+        "quiz": [
+          {
+            "question": "Ano ang globalisasyon?",
+            "options": [
+              "mabilis na pag-uugnayan ng mga bansa",
+              "pagsasara ng mga bansa",
+              "pag-iwas sa ibang bansa",
+              "pagbabawal ng kalakalan sa buong mundo"
+            ],
+            "correct_answer": "mabilis na pag-uugnayan ng mga bansa"
+          },
+          {
+            "question": "Alin ang halimbawa ng globalisasyong teknolohikal?",
+            "options": [
+              "internet at social media",
+              "pagtatanim ng palay",
+              "pangingisda gamit ang bangka",
+              "paglalaba sa ilog"
+            ],
+            "correct_answer": "internet at social media"
+          },
+          {
+            "question": "Alin ang halimbawa ng globalisasyong kultural?",
+            "options": [
+              "pagkahilig sa K-pop",
+              "pag-aani ng mais",
+              "pagbabayad ng buwis",
+              "pagboto sa halalan ng barangay"
+            ],
+            "correct_answer": "pagkahilig sa K-pop"
+          },
+          {
+            "question": "Ano ang BPO?",
+            "options": [
+              "negosyong nagbibigay ng serbisyo sa ibang bansa",
+              "isang uri ng pagkain",
+              "isang laro",
+              "isang malakas na bagyo na nabubuo sa Karagatang Pasipiko"
+            ],
+            "correct_answer": "negosyong nagbibigay ng serbisyo sa ibang bansa"
+          },
+          {
+            "question": "Ano ang brain drain?",
+            "options": [
+              "pag-alis ng mga propesyonal sa bansa",
+              "pagkakasakit ng utak",
+              "pagbaha sa lungsod",
+              "pagdami ng paaralan sa probinsiya"
+            ],
+            "correct_answer": "pag-alis ng mga propesyonal sa bansa"
+          },
+          {
+            "question": "Alin ang mabuting epekto ng globalisasyon?",
+            "options": [
+              "mas mabilis na komunikasyon",
+              "pagkawala ng sariling kultura",
+              "pagsasara ng maliliit na tindahan",
+              "pag-alis ng mga doktor at nars"
+            ],
+            "correct_answer": "mas mabilis na komunikasyon"
+          },
+          {
+            "question": "Alin ang hindi mabuting epekto ng globalisasyon?",
+            "options": [
+              "napapabayaan ang sariling produkto",
+              "mas maraming trabaho",
+              "mas mabilis na balita",
+              "mas maraming pagpipiliang produkto sa mga tindahan"
+            ],
+            "correct_answer": "napapabayaan ang sariling produkto"
+          },
+          {
+            "question": "Anong samahan ng mga bansa sa Timog-Silangang Asya ang kasapi ang Pilipinas?",
+            "options": [
+              "ASEAN",
+              "NBA",
+              "FIFA",
+              "PAGASA"
+            ],
+            "correct_answer": "ASEAN"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral sa sariling bansa sa gitna ng globalisasyon?",
+            "options": [
+              "tangkilikin ang sariling produkto",
+              "itapon ang lokal na produkto",
+              "kalimutan ang sariling wika",
+              "huwag nang mag-aral ng kasaysayan"
+            ],
+            "correct_answer": "tangkilikin ang sariling produkto"
+          },
+          {
+            "question": "Sino ang OFW?",
+            "options": [
+              "Pilipinong nagtatrabaho sa ibang bansa",
+              "dayuhang turista",
+              "isang uri ng barko",
+              "isang ahensiya ng pamahalaan na nangangalaga sa kalikasan"
+            ],
+            "correct_answer": "Pilipinong nagtatrabaho sa ibang bansa"
+          },
+          {
+            "question": "Paano nakaaapekto ang globalisasyon sa maliliit na negosyo?",
+            "options": [
+              "nagkakaroon sila ng malalaking kakumpitensiya",
+              "lalo silang nagiging nag-iisa",
+              "walang epekto",
+              "nawawala ang lahat ng mamimili sa mundo"
+            ],
+            "correct_answer": "nagkakaroon sila ng malalaking kakumpitensiya"
+          },
+          {
+            "question": "Bakit mahalagang ipagmalaki ang sariling kultura sa panahon ng globalisasyon?",
+            "options": [
+              "para hindi ito mawala habang natututo tayo sa mundo",
+              "para iwasan ang ibang bansa",
+              "para hindi na makipag-usap sa iba",
+              "walang dahilan"
+            ],
+            "correct_answer": "para hindi ito mawala habang natututo tayo sa mundo"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📦 EPP (ICT) — Variables\n\nA **variable** is like a **labeled box** that **stores a value** (a number or word) that can **change**. 📦\n\n## 🎮 Example: A Score\n- Make a variable called **score**\n- **set score to 0** — start at zero\n- **change score by 1** — add 1 each time you catch a star ⭐\n- **show variable score** — display it on screen\n\n## 🧩 Variable Blocks\n| Block | What it does |\n|---|---|\n| **set [x] to (5)** | puts a value in the box (replaces the old one) |\n| **change [x] by (1)** | adds to the value |\n| **(x)** | uses the current value |\n\n## 💡 Good Names\nUse names that **describe** the value: **score**, **lives**, **timer** (not *a*, *b*, *thing*).\n\n## 🔄 Example\nset lives to 3 → touched enemy → change lives by **−1** → lives = **2**\n\n**Key words:** variable, value, set, change, score",
+        "quiz": [
+          {
+            "question": "What is a variable?",
+            "options": [
+              "a labeled box that stores a value",
+              "a sprite costume",
+              "a sound effect",
+              "a background picture for the stage"
+            ],
+            "correct_answer": "a labeled box that stores a value"
+          },
+          {
+            "question": "Which block puts a new value in a variable?",
+            "options": [
+              "set [score] to (0)",
+              "change [score] by (1)",
+              "say Hello",
+              "move 10 steps"
+            ],
+            "correct_answer": "set [score] to (0)"
+          },
+          {
+            "question": "Which block adds to a variable's value?",
+            "options": [
+              "change [score] by (1)",
+              "set [score] to (0)",
+              "show sprite",
+              "when green flag clicked"
+            ],
+            "correct_answer": "change [score] by (1)"
+          },
+          {
+            "question": "score is 5. After \"change score by 1,\" what is score?",
+            "options": [
+              "6",
+              "5",
+              "1",
+              "51"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "score is 5. After \"set score to 0,\" what is score?",
+            "options": [
+              "0",
+              "5",
+              "6",
+              "50"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "lives is 3. After \"change lives by -1,\" what is lives?",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "-1"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which is the best variable name for counting stars caught?",
+            "options": [
+              "stars",
+              "x",
+              "thing",
+              "abc"
+            ],
+            "correct_answer": "stars"
+          },
+          {
+            "question": "Why do games use a score variable?",
+            "options": [
+              "to keep track of points that change",
+              "to change the backdrop",
+              "to play music",
+              "to make the sprite bigger"
+            ],
+            "correct_answer": "to keep track of points that change"
+          },
+          {
+            "question": "Why do we \"set score to 0\" when the game starts?",
+            "options": [
+              "so every new game starts from zero",
+              "to end the game",
+              "to delete the sprite",
+              "to make the score 100"
+            ],
+            "correct_answer": "so every new game starts from zero"
+          },
+          {
+            "question": "A variable's value can ___.",
+            "options": [
+              "change while the program runs",
+              "never change",
+              "only be a color",
+              "only be used once in the whole program"
+            ],
+            "correct_answer": "change while the program runs"
+          },
+          {
+            "question": "timer is 10. It changes by -1 every second. What is it after 4 seconds?",
+            "options": [
+              "6",
+              "14",
+              "4",
+              "10"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Which block shows the variable on the stage?",
+            "options": [
+              "show variable [score]",
+              "hide variable [score]",
+              "set [score] to (0)",
+              "change [score] by (1)"
+            ],
+            "correct_answer": "show variable [score]"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 📝 EPP — Pagpaplano ng Proyekto\n\nBago gumawa ng **proyekto** (hal. lalagyan ng lapis, bird house, apron), kailangan ng **plano ng proyekto**. 📐\n\n## 📋 Mga Bahagi ng Plano\n1. **Pangalan ng proyekto**\n2. **Layunin** — bakit ito gagawin\n3. **Disenyo / guhit** — sketch na may sukat\n4. **Mga kagamitan at materyales** — listahan\n5. **Talaan ng gastos** — presyo ng bawat materyales\n6. **Mga hakbang sa paggawa** — sunod-sunod\n7. **Pagtataya (evaluation)** — paano susukatin kung maganda ang gawa\n\n## 💰 Pagkuwenta ng Gastos\n- Halaga = **dami × presyo bawat isa**\n- Halimbawa: 2 piraso ng kahoy × ₱25 = **₱50**\n\n## 💡 Mga Paalala\n- **Gumamit ng recycled** materyales kung maaari\n- **Kaligtasan** muna sa paggamit ng kasangkapan\n\n**Mahahalagang salita:** plano ng proyekto, layunin, disenyo, talaan ng gastos, pagtataya",
+        "quiz": [
+          {
+            "question": "Ano ang dapat gawin bago magsimula ng proyekto?",
+            "options": [
+              "gumawa ng plano ng proyekto",
+              "bumili agad ng kahit ano",
+              "simulan agad nang walang plano",
+              "hiramin ang proyekto ng kaklase"
+            ],
+            "correct_answer": "gumawa ng plano ng proyekto"
+          },
+          {
+            "question": "Anong bahagi ng plano ang nagsasabi kung bakit gagawin ang proyekto?",
+            "options": [
+              "layunin",
+              "disenyo",
+              "talaan ng gastos",
+              "pangalan ng tindahan na pagbibilhan"
+            ],
+            "correct_answer": "layunin"
+          },
+          {
+            "question": "Ano ang disenyo sa plano ng proyekto?",
+            "options": [
+              "guhit o sketch na may sukat",
+              "listahan ng presyo",
+              "listahan ng pangalan ng kaklase",
+              "kuwento tungkol sa proyekto"
+            ],
+            "correct_answer": "guhit o sketch na may sukat"
+          },
+          {
+            "question": "Paano kinukuwenta ang halaga ng materyales?",
+            "options": [
+              "dami × presyo bawat isa",
+              "presyo − dami",
+              "dami + kulay",
+              "presyo ÷ pangalan ng tindahan"
+            ],
+            "correct_answer": "dami × presyo bawat isa"
+          },
+          {
+            "question": "Kailangan mo ng 3 piraso ng kahoy na tig-₱20. Magkano lahat?",
+            "options": [
+              "₱60",
+              "₱23",
+              "₱20",
+              "₱320"
+            ],
+            "correct_answer": "₱60"
+          },
+          {
+            "question": "Ano ang pagtataya sa plano ng proyekto?",
+            "options": [
+              "paraan ng pagsukat kung maganda ang gawa",
+              "pagbili ng materyales",
+              "paglilinis ng mesa",
+              "pagkuha ng larawan ng sarili habang hawak ang natapos na gawa"
+            ],
+            "correct_answer": "paraan ng pagsukat kung maganda ang gawa"
+          },
+          {
+            "question": "Bakit mainam gumamit ng recycled na materyales?",
+            "options": [
+              "nakatitipid at nakatutulong sa kalikasan",
+              "mas mahal ito",
+              "mas madaling masira",
+              "para magkalat sa bahay at mapagalitan ng magulang"
+            ],
+            "correct_answer": "nakatitipid at nakatutulong sa kalikasan"
+          },
+          {
+            "question": "Saang bahagi nakasulat ang sunod-sunod na paggawa?",
+            "options": [
+              "mga hakbang sa paggawa",
+              "layunin",
+              "pangalan ng proyekto",
+              "talaan ng gastos"
+            ],
+            "correct_answer": "mga hakbang sa paggawa"
+          },
+          {
+            "question": "Ano ang unang dapat isipin sa paggamit ng kasangkapan?",
+            "options": [
+              "kaligtasan",
+              "bilis",
+              "kulay",
+              "presyo ng kasangkapan sa mall"
+            ],
+            "correct_answer": "kaligtasan"
+          },
+          {
+            "question": "Kailangan mo ng 2 lata ng pintura na tig-₱45 at 1 brush na ₱30. Magkano lahat?",
+            "options": [
+              "₱120",
+              "₱75",
+              "₱90",
+              "₱105"
+            ],
+            "correct_answer": "₱120"
+          },
+          {
+            "question": "Bakit mahalaga ang talaan ng gastos?",
+            "options": [
+              "para alam kung magkano ang kailangang pera",
+              "para humaba ang plano",
+              "para may maipakita lang",
+              "walang dahilan"
+            ],
+            "correct_answer": "para alam kung magkano ang kailangang pera"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang plano ang proyekto?",
+            "options": [
+              "maaaring masayang ang oras at materyales",
+              "laging perpekto ang gawa",
+              "mas mura ito palagi",
+              "mas mabilis itong matatapos palagi"
+            ],
+            "correct_answer": "maaaring masayang ang oras at materyales"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🙏 GMRC — Kawanggawa Bunga ng Pananampalataya\n\nAng **kawanggawa** ay **pagtulong sa kapuwa nang walang hinihintay na kapalit**. Para sa maraming tao, ito ay **bunga ng kanilang pananampalataya**. 💛\n\n## ✨ Sa Iba't Ibang Relihiyon\n- **Kristiyano** — *\"Mahalin mo ang iyong kapuwa gaya ng iyong sarili.\"*\n- **Islam** — **Zakat**: pagbibigay ng bahagi ng yaman sa mahihirap\n- Halos lahat ng relihiyon ay nagtuturo ng **pagtulong** at **pagmamalasakit**\n\n## 🤲 Mga Halimbawa ng Kawanggawa\n- **Pagbibigay** ng pagkain, damit at gamit sa nangangailangan\n- **Pagboboluntaryo** sa outreach, feeding program, paglilinis\n- **Pagdalaw** sa maysakit o matanda\n- **Pagtuturo** sa batang nahihirapan sa aralin\n\n## 💡 Tamang Paraan\n- **Bukal sa loob** at **walang kapalit**\n- **Hindi ipinagmamalaki** o ipinapakita para sumikat\n- Kahit **maliit** ay may halaga\n\n**Mahahalagang salita:** kawanggawa, pananampalataya, zakat, boluntaryo",
+        "quiz": [
+          {
+            "question": "Ano ang kawanggawa?",
+            "options": [
+              "pagtulong nang walang hinihintay na kapalit",
+              "pagtulong para bayaran",
+              "pag-iipon para sa sarili",
+              "pagbibigay para lang ipagmayabang sa iba at sa social media"
+            ],
+            "correct_answer": "pagtulong nang walang hinihintay na kapalit"
+          },
+          {
+            "question": "Ano ang zakat sa Islam?",
+            "options": [
+              "pagbibigay ng bahagi ng yaman sa mahihirap",
+              "isang pagkain",
+              "isang pista",
+              "isang uri ng damit na isinusuot tuwing dasal"
+            ],
+            "correct_answer": "pagbibigay ng bahagi ng yaman sa mahihirap"
+          },
+          {
+            "question": "Anong turo ng Kristiyano ang tungkol sa kawanggawa?",
+            "options": [
+              "Mahalin mo ang iyong kapuwa gaya ng iyong sarili",
+              "Unahin mo lagi ang sarili mo",
+              "Huwag kang tumulong sa iba",
+              "Magtipon ka lang ng yaman para sa sarili at sa iyong pamilya"
+            ],
+            "correct_answer": "Mahalin mo ang iyong kapuwa gaya ng iyong sarili"
+          },
+          {
+            "question": "Alin ang halimbawa ng kawanggawa?",
+            "options": [
+              "pagboboluntaryo sa feeding program",
+              "pagbili ng bagong laruan para sa sarili",
+              "panonood ng TV maghapon",
+              "paglalaro ng online games buong gabi"
+            ],
+            "correct_answer": "pagboboluntaryo sa feeding program"
+          },
+          {
+            "question": "Paano dapat gawin ang kawanggawa?",
+            "options": [
+              "bukal sa loob at walang kapalit",
+              "may kapalit na bayad",
+              "para sumikat online",
+              "kapag may nakakakita lang na kamera"
+            ],
+            "correct_answer": "bukal sa loob at walang kapalit"
+          },
+          {
+            "question": "Mahalaga ba ang maliit na kawanggawa?",
+            "options": [
+              "Oo, may halaga ito",
+              "Hindi",
+              "Kapag malaki lang",
+              "Kapag mayaman lang ang nagbibigay"
+            ],
+            "correct_answer": "Oo, may halaga ito"
+          },
+          {
+            "question": "Ang kaklase mo ay nahihirapan sa math. Anong kawanggawa ang magagawa mo?",
+            "options": [
+              "turuan siya nang may pasensiya",
+              "pagtawanan siya",
+              "hayaan siyang bumagsak",
+              "kopyahin ang sagot niya at ipagkalat"
+            ],
+            "correct_answer": "turuan siya nang may pasensiya"
+          },
+          {
+            "question": "Bakit hindi dapat ipagmalaki ang kawanggawa?",
+            "options": [
+              "dahil dapat ito ay galing sa puso, hindi para sumikat",
+              "para walang tumulong",
+              "dahil masama ang pagtulong",
+              "para magalit ang tinulungan"
+            ],
+            "correct_answer": "dahil dapat ito ay galing sa puso, hindi para sumikat"
+          },
+          {
+            "question": "Paano nauugnay ang pananampalataya sa kawanggawa?",
+            "options": [
+              "itinuturo ng pananampalataya ang pagmamahal sa kapuwa",
+              "walang kaugnayan",
+              "pinipigilan nito ang pagtulong",
+              "para lang ito sa mga pari, pastor at imam sa kanilang lugar ng pagsamba"
+            ],
+            "correct_answer": "itinuturo ng pananampalataya ang pagmamahal sa kapuwa"
+          },
+          {
+            "question": "Alin ang HINDI kawanggawa?",
+            "options": [
+              "pagbibigay ng sirang gamit para lang maalis sa bahay",
+              "pagdalaw sa matandang maysakit",
+              "pagbibigay ng pagkain sa nagugutom",
+              "paglilinis ng parke nang kusang-loob"
+            ],
+            "correct_answer": "pagbibigay ng sirang gamit para lang maalis sa bahay"
+          },
+          {
+            "question": "Ano ang boluntaryo?",
+            "options": [
+              "taong kusang tumutulong nang walang bayad",
+              "taong may mataas na sahod",
+              "taong ayaw tumulong",
+              "taong nagbebenta ng pagkain sa labas ng paaralan tuwing hapon"
+            ],
+            "correct_answer": "taong kusang tumutulong nang walang bayad"
+          },
+          {
+            "question": "Ano ang mararamdaman ng taong tumutulong nang bukal sa loob?",
+            "options": [
+              "kagalakan at kapayapaan",
+              "galit at inggit",
+              "pagod at pagsisisi",
+              "takot at hiya"
+            ],
+            "correct_answer": "kagalakan at kapayapaan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎭 MAPEH (Arts) — Elements of Drama: Character, Plot, Setting\n\nA **drama** is a story **acted out** on stage by actors. Every drama has key **elements**. 🎬\n\n## 👤 Character\nThe **people** (or animals) in the story.\n- **Protagonist** — the main character (the hero)\n- **Antagonist** — the one who works **against** the protagonist\n\n## 📈 Plot\nThe **sequence of events**:\n1. **Exposition** — introduces characters and setting\n2. **Rising action** — the problem builds up\n3. **Climax** — the most **exciting** or tense moment\n4. **Falling action** — things start to settle\n5. **Resolution** — the problem is solved\n\n## 🏞️ Setting\n**Where** and **when** the story happens (place, time, season).\n\n## 💬 Others\n**Dialogue** (what characters say), **conflict** (the problem), **theme** (the message)\n\n**Key words:** character, protagonist, antagonist, plot, climax, setting",
+        "quiz": [
+          {
+            "question": "What is a drama?",
+            "options": [
+              "a story acted out on stage",
+              "a painting",
+              "a song with no words",
+              "a dance with no story"
+            ],
+            "correct_answer": "a story acted out on stage"
+          },
+          {
+            "question": "Who is the protagonist?",
+            "options": [
+              "the main character",
+              "the villain",
+              "the audience",
+              "the person who sells tickets"
+            ],
+            "correct_answer": "the main character"
+          },
+          {
+            "question": "Who is the antagonist?",
+            "options": [
+              "the one who works against the main character",
+              "the hero",
+              "the director",
+              "the stage light operator who works behind the audience"
+            ],
+            "correct_answer": "the one who works against the main character"
+          },
+          {
+            "question": "What is the plot?",
+            "options": [
+              "the sequence of events",
+              "the place of the story",
+              "the costume",
+              "the list of actors' names"
+            ],
+            "correct_answer": "the sequence of events"
+          },
+          {
+            "question": "What is the setting?",
+            "options": [
+              "where and when the story happens",
+              "the main character",
+              "the climax",
+              "the music played during breaks between the scenes"
+            ],
+            "correct_answer": "where and when the story happens"
+          },
+          {
+            "question": "What is the most exciting part of the plot?",
+            "options": [
+              "climax",
+              "exposition",
+              "resolution",
+              "the curtain call at the end"
+            ],
+            "correct_answer": "climax"
+          },
+          {
+            "question": "Which part of the plot introduces the characters and setting?",
+            "options": [
+              "exposition",
+              "climax",
+              "falling action",
+              "the final bow of the actors"
+            ],
+            "correct_answer": "exposition"
+          },
+          {
+            "question": "Which part of the plot solves the problem?",
+            "options": [
+              "resolution",
+              "rising action",
+              "exposition",
+              "the ticket booth"
+            ],
+            "correct_answer": "resolution"
+          },
+          {
+            "question": "What do we call the words the characters say?",
+            "options": [
+              "dialogue",
+              "setting",
+              "plot",
+              "props"
+            ],
+            "correct_answer": "dialogue"
+          },
+          {
+            "question": "What is the conflict in a drama?",
+            "options": [
+              "the problem in the story",
+              "the stage",
+              "the audience",
+              "the costume"
+            ],
+            "correct_answer": "the problem in the story"
+          },
+          {
+            "question": "\"A small fishing village at sunrise\" describes the ___.",
+            "options": [
+              "setting",
+              "plot",
+              "climax",
+              "antagonist"
+            ],
+            "correct_answer": "setting"
+          },
+          {
+            "question": "In which part does the problem build up?",
+            "options": [
+              "rising action",
+              "resolution",
+              "exposition",
+              "the end credits"
+            ],
+            "correct_answer": "rising action"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- Prepositional phrase = preposition + noun/pronoun\n- As an **adverb**, it tells **where, when, how, why** about a verb\n- As an **adjective**, it describes a noun\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In \"The dog hid behind the door,\" what is the prepositional phrase?",
+            "options": [
+              "behind the door",
+              "the dog",
+              "hid",
+              "hid behind"
+            ],
+            "correct_answer": "behind the door"
+          },
+          {
+            "question": "\"We will meet before sunset.\" What does the phrase tell?",
+            "options": [
+              "when",
+              "where",
+              "how",
+              "why we are meeting"
+            ],
+            "correct_answer": "when"
+          },
+          {
+            "question": "\"He opened the box with care.\" What does the phrase tell?",
+            "options": [
+              "how",
+              "where",
+              "when",
+              "what is inside the box"
+            ],
+            "correct_answer": "how"
+          },
+          {
+            "question": "\"The birds flew over the river.\" What does the phrase tell?",
+            "options": [
+              "where",
+              "when",
+              "how",
+              "how many birds there were"
+            ],
+            "correct_answer": "where"
+          },
+          {
+            "question": "Which sentence has an adverb phrase?",
+            "options": [
+              "Lia danced on the stage.",
+              "The girl on the stage is Lia.",
+              "The book on the shelf is red.",
+              "The man with glasses is my uncle."
+            ],
+            "correct_answer": "Lia danced on the stage."
+          },
+          {
+            "question": "Which sentence has an adjective phrase?",
+            "options": [
+              "The cake on the table is mine.",
+              "She ran to school.",
+              "We swam in the sea.",
+              "They left after dinner."
+            ],
+            "correct_answer": "The cake on the table is mine."
+          },
+          {
+            "question": "What is the object of the preposition in \"across the street\"?",
+            "options": [
+              "street",
+              "across",
+              "the",
+              "the whole phrase"
+            ],
+            "correct_answer": "street"
+          },
+          {
+            "question": "Which word is a preposition?",
+            "options": [
+              "during",
+              "slowly",
+              "bright",
+              "jump"
+            ],
+            "correct_answer": "during"
+          },
+          {
+            "question": "\"She was absent because of a fever.\" What does the phrase tell?",
+            "options": [
+              "why",
+              "where",
+              "when",
+              "how many days"
+            ],
+            "correct_answer": "why"
+          },
+          {
+            "question": "Find the adverb phrase: \"Ben waited at the bus stop.\"",
+            "options": [
+              "at the bus stop",
+              "Ben",
+              "waited",
+              "Ben waited"
+            ],
+            "correct_answer": "at the bus stop"
+          },
+          {
+            "question": "A prepositional phrase that tells about a verb is an ___ phrase.",
+            "options": [
+              "adverb",
+              "adjective",
+              "noun",
+              "verb"
+            ],
+            "correct_answer": "adverb"
+          },
+          {
+            "question": "Which sentence has TWO adverb phrases?",
+            "options": [
+              "We played in the yard after lunch.",
+              "We played.",
+              "We played happily.",
+              "The yard is big and green."
+            ],
+            "correct_answer": "We played in the yard after lunch."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Whole circle = 100% = 360°\n- Degrees = percent × 360° · 50% = 180°, 25% = 90°, 10% = 36°\n- Find the total → percent → degrees → draw → label\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "How many degrees does 100% take on a pie graph?",
+            "options": [
+              "360°",
+              "100°",
+              "180°",
+              "90°"
+            ],
+            "correct_answer": "360°"
+          },
+          {
+            "question": "What percent is a 180° sector?",
+            "options": [
+              "50%",
+              "18%",
+              "25%",
+              "100%"
+            ],
+            "correct_answer": "50%"
+          },
+          {
+            "question": "What percent is a 90° sector?",
+            "options": [
+              "25%",
+              "9%",
+              "50%",
+              "90%"
+            ],
+            "correct_answer": "25%"
+          },
+          {
+            "question": "A class of 30 has 6 pupils who like science best. What percent is that?",
+            "options": [
+              "20%",
+              "6%",
+              "30%",
+              "24%"
+            ],
+            "correct_answer": "20%"
+          },
+          {
+            "question": "What is 20% of 360°?",
+            "options": [
+              "72°",
+              "20°",
+              "36°",
+              "180°"
+            ],
+            "correct_answer": "72°"
+          },
+          {
+            "question": "A family spends 75% of its budget on food and bills. How many degrees is that sector?",
+            "options": [
+              "270°",
+              "75°",
+              "180°",
+              "300°"
+            ],
+            "correct_answer": "270°"
+          },
+          {
+            "question": "10 of 40 pupils walk to school. How many degrees is the \"walk\" sector?",
+            "options": [
+              "90°",
+              "10°",
+              "40°",
+              "36°"
+            ],
+            "correct_answer": "90°"
+          },
+          {
+            "question": "What tool measures the angle of each sector?",
+            "options": [
+              "protractor",
+              "ruler",
+              "compass for directions",
+              "thermometer"
+            ],
+            "correct_answer": "protractor"
+          },
+          {
+            "question": "All sectors of a pie graph add up to ___.",
+            "options": [
+              "360°",
+              "180°",
+              "100°",
+              "90°"
+            ],
+            "correct_answer": "360°"
+          },
+          {
+            "question": "Three sectors are 180°, 90° and x. What is x?",
+            "options": [
+              "90°",
+              "180°",
+              "270°",
+              "360°"
+            ],
+            "correct_answer": "90°"
+          },
+          {
+            "question": "A sector is 36°. What percent is it?",
+            "options": [
+              "10%",
+              "36%",
+              "3.6%",
+              "20%"
+            ],
+            "correct_answer": "10%"
+          },
+          {
+            "question": "What should every pie graph have?",
+            "options": [
+              "a title and labels",
+              "only one color",
+              "no numbers",
+              "an x-axis and y-axis"
+            ],
+            "correct_answer": "a title and labels"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Wakas**: kung paano nalutas ang suliranin\n- Bagong wakas: angkop sa tauhan at sa naunang pangyayari\n- Uri: masaya, malungkot, bitin (open ending)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang wakas?",
+            "options": [
+              "katapusan ng kuwento",
+              "simula ng kuwento",
+              "pamagat",
+              "tagpuan"
+            ],
+            "correct_answer": "katapusan ng kuwento"
+          },
+          {
+            "question": "Anong uri ng wakas ang hindi tiyak ang kinalabasan?",
+            "options": [
+              "bitin (open ending)",
+              "masaya",
+              "malungkot",
+              "walang uri"
+            ],
+            "correct_answer": "bitin (open ending)"
+          },
+          {
+            "question": "Ano ang dapat gawin muna bago baguhin ang wakas?",
+            "options": [
+              "unawain ang buong kuwento",
+              "burahin ang mga tauhan at magsimula sa wala",
+              "palitan ang pamagat",
+              "huwag basahin"
+            ],
+            "correct_answer": "unawain ang buong kuwento"
+          },
+          {
+            "question": "Ano ang dapat na katangian ng bagong wakas?",
+            "options": [
+              "angkop sa tauhan at pangyayari",
+              "walang kinalaman sa kuwento",
+              "may bagong tauhang hindi kilala",
+              "isang salita lang"
+            ],
+            "correct_answer": "angkop sa tauhan at pangyayari"
+          },
+          {
+            "question": "Anong uri ng wakas kung hindi naging maganda ang kinalabasan?",
+            "options": [
+              "malungkot",
+              "masaya",
+              "bitin",
+              "nakakatawa"
+            ],
+            "correct_answer": "malungkot"
+          },
+          {
+            "question": "Ang tauhan ay mabait at matulungin. Alin ang angkop na bagong wakas?",
+            "options": [
+              "Tinulungan niya ang kaaway na nasa panganib.",
+              "Nanakit siya ng iba.",
+              "Nagnakaw siya.",
+              "Nagsinungaling siya sa lahat ng kaibigan at pamilya niya."
+            ],
+            "correct_answer": "Tinulungan niya ang kaaway na nasa panganib."
+          },
+          {
+            "question": "Ano ang suliranin?",
+            "options": [
+              "problemang hinaharap ng tauhan",
+              "pangalan ng pangunahing tauhan sa kuwento",
+              "lugar ng kuwento",
+              "oras ng kuwento"
+            ],
+            "correct_answer": "problemang hinaharap ng tauhan"
+          },
+          {
+            "question": "Bakit nakatutulong ang pagbabago ng wakas?",
+            "options": [
+              "nahahasa ang pagkamalikhain",
+              "nasasayang ang oras ng mambabasa at manunulat",
+              "nawawala ang aral",
+              "humahaba lang"
+            ],
+            "correct_answer": "nahahasa ang pagkamalikhain"
+          },
+          {
+            "question": "Sa \"Ang Pagong at ang Matsing,\" alin ang posibleng bagong wakas?",
+            "options": [
+              "Humingi ng tawad ang Matsing at nagbahagi ng saging.",
+              "Naging eroplano ang Pagong.",
+              "Lumipad ang puno.",
+              "Walang saging na tumubo kailanman sa buong gubat at bayan."
+            ],
+            "correct_answer": "Humingi ng tawad ang Matsing at nagbahagi ng saging."
+          },
+          {
+            "question": "Ano ang dapat manatili sa bagong wakas?",
+            "options": [
+              "ang tauhan at naunang pangyayari",
+              "ang bagong pamagat na mas mahaba at mas makulay",
+              "wala",
+              "ang kulay ng pabalat"
+            ],
+            "correct_answer": "ang tauhan at naunang pangyayari"
+          },
+          {
+            "question": "Anong bahagi ng banghay ang wakas?",
+            "options": [
+              "huling bahagi",
+              "unang bahagi",
+              "gitnang bahagi",
+              "wala sa banghay"
+            ],
+            "correct_answer": "huling bahagi"
+          },
+          {
+            "question": "Paano isusulat ang bagong wakas?",
+            "options": [
+              "malinaw at maayos",
+              "magulo",
+              "walang bantas",
+              "sa ibang wika"
+            ],
+            "correct_answer": "malinaw at maayos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Fixed pulley**: changes direction (flagpole, well)\n- **Movable pulley**: moves with the load, less force\n- **Compound pulley**: fixed + movable, much less force (cranes)\n- Less force → longer rope pull\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A flagpole uses which kind of pulley?",
+            "options": [
+              "fixed",
+              "movable",
+              "compound",
+              "no pulley"
+            ],
+            "correct_answer": "fixed"
+          },
+          {
+            "question": "Which pulley moves together with the load?",
+            "options": [
+              "movable",
+              "fixed",
+              "broken",
+              "none"
+            ],
+            "correct_answer": "movable"
+          },
+          {
+            "question": "Which pulley combines fixed and movable pulleys?",
+            "options": [
+              "compound",
+              "single fixed",
+              "single movable",
+              "flat"
+            ],
+            "correct_answer": "compound"
+          },
+          {
+            "question": "What does a fixed pulley change?",
+            "options": [
+              "the direction of the force",
+              "the weight of the load being lifted up",
+              "the color of the rope",
+              "the size of the wheel"
+            ],
+            "correct_answer": "the direction of the force"
+          },
+          {
+            "question": "What do cranes often use to lift heavy loads?",
+            "options": [
+              "compound pulleys",
+              "ramps",
+              "screws",
+              "wedges"
+            ],
+            "correct_answer": "compound pulleys"
+          },
+          {
+            "question": "What does the rope sit in on a pulley wheel?",
+            "options": [
+              "the groove",
+              "the axle",
+              "the handle",
+              "the load"
+            ],
+            "correct_answer": "the groove"
+          },
+          {
+            "question": "When a pulley lets you use less force, what else happens?",
+            "options": [
+              "you pull the rope farther",
+              "the load gets heavier and harder to lift",
+              "the rope breaks",
+              "the load floats"
+            ],
+            "correct_answer": "you pull the rope farther"
+          },
+          {
+            "question": "To lift water from a well with a fixed pulley, you pull the rope ___.",
+            "options": [
+              "down",
+              "up",
+              "sideways",
+              "in a circle"
+            ],
+            "correct_answer": "down"
+          },
+          {
+            "question": "A pulley is a kind of ___.",
+            "options": [
+              "simple machine",
+              "computer",
+              "engine",
+              "battery"
+            ],
+            "correct_answer": "simple machine"
+          },
+          {
+            "question": "What do we call the object lifted by a pulley?",
+            "options": [
+              "load",
+              "effort",
+              "fulcrum",
+              "groove"
+            ],
+            "correct_answer": "load"
+          },
+          {
+            "question": "Why do sailboats use pulleys?",
+            "options": [
+              "to raise and lower sails easily",
+              "to make the boat heavy",
+              "to catch fish",
+              "to steer with the motor when there is no wind"
+            ],
+            "correct_answer": "to raise and lower sails easily"
+          },
+          {
+            "question": "Which needs the LEAST force to lift the same load?",
+            "options": [
+              "compound pulley",
+              "fixed pulley",
+              "no pulley",
+              "a single rope with no wheel"
+            ],
+            "correct_answer": "compound pulley"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- **Globalisasyon**: ugnayan ng mga bansa sa kalakalan, teknolohiya, kultura, politika\n- Mabuti: trabaho (BPO, OFW), komunikasyon, produkto\n- Hindi mabuti: napapabayaan ang sariling kultura, brain drain, kompetisyon\n- Tangkilikin ang sariling produkto\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang globalisasyon?",
+            "options": [
+              "ugnayan ng mga bansa sa iba't ibang larangan",
+              "pagsasara ng hangganan",
+              "pag-iwas sa ibang bansa",
+              "pagbabawal ng internet at pakikipag-usap sa ibang bansa"
+            ],
+            "correct_answer": "ugnayan ng mga bansa sa iba't ibang larangan"
+          },
+          {
+            "question": "Alin ang halimbawa ng globalisasyong ekonomiko?",
+            "options": [
+              "pag-aangkat at pagluluwas ng produkto",
+              "pagsayaw ng tinikling",
+              "pagdarasal",
+              "paglalaro ng sipa at patintero sa kalye tuwing hapon"
+            ],
+            "correct_answer": "pag-aangkat at pagluluwas ng produkto"
+          },
+          {
+            "question": "Ano ang brain drain?",
+            "options": [
+              "pag-alis ng mga propesyonal sa bansa",
+              "sakit sa ulo",
+              "pagbaha",
+              "pagdami ng aklat sa mga silid-aklatan ng paaralan"
+            ],
+            "correct_answer": "pag-alis ng mga propesyonal sa bansa"
+          },
+          {
+            "question": "Sino ang OFW?",
+            "options": [
+              "Pilipinong nagtatrabaho sa ibang bansa",
+              "dayuhang turista",
+              "pulis",
+              "guro sa probinsiya na nagtuturo sa maliit na paaralan"
+            ],
+            "correct_answer": "Pilipinong nagtatrabaho sa ibang bansa"
+          },
+          {
+            "question": "Alin ang mabuting epekto ng globalisasyon?",
+            "options": [
+              "mas maraming trabaho gaya ng BPO",
+              "pagkawala ng sariling kultura",
+              "pagsara ng maliliit na tindahan",
+              "brain drain"
+            ],
+            "correct_answer": "mas maraming trabaho gaya ng BPO"
+          },
+          {
+            "question": "Alin ang hindi mabuting epekto?",
+            "options": [
+              "napapabayaan ang lokal na produkto",
+              "mas mabilis na komunikasyon",
+              "mas maraming trabaho",
+              "mas maraming pagpipiliang produkto sa palengke at mall"
+            ],
+            "correct_answer": "napapabayaan ang lokal na produkto"
+          },
+          {
+            "question": "Ano ang ASEAN?",
+            "options": [
+              "samahan ng mga bansa sa Timog-Silangang Asya",
+              "isang pagkain",
+              "isang malakas na bagyo sa Timog-Silangang Asya",
+              "isang laro"
+            ],
+            "correct_answer": "samahan ng mga bansa sa Timog-Silangang Asya"
+          },
+          {
+            "question": "Anong anyo ng globalisasyon ang pagkahilig sa pelikula ng ibang bansa?",
+            "options": [
+              "kultural",
+              "ekonomiko",
+              "politikal",
+              "heograpikal"
+            ],
+            "correct_answer": "kultural"
+          },
+          {
+            "question": "Pumili ang pamilya ni Ana ng tsinelas na gawa sa Marikina kaysa sa imported. Ano ang ipinapakita nito?",
+            "options": [
+              "pagtangkilik sa sariling produkto",
+              "pag-aaksaya ng pera",
+              "pag-iwas sa lahat ng tindahan",
+              "pagsuporta lang sa mga dayuhang kompanya"
+            ],
+            "correct_answer": "pagtangkilik sa sariling produkto"
+          },
+          {
+            "question": "Ano ang dulot ng internet sa globalisasyon?",
+            "options": [
+              "mas mabilis na ugnayan ng mga tao sa mundo",
+              "mas mabagal na balita",
+              "pagkawala ng komunikasyon ng mga tao sa buong mundo",
+              "walang epekto"
+            ],
+            "correct_answer": "mas mabilis na ugnayan ng mga tao sa mundo"
+          },
+          {
+            "question": "Ano ang BPO?",
+            "options": [
+              "negosyong nagbibigay ng serbisyo sa ibang bansa",
+              "isang ahensiya ng panahon",
+              "isang uri ng pagkain",
+              "isang sayaw"
+            ],
+            "correct_answer": "negosyong nagbibigay ng serbisyo sa ibang bansa"
+          },
+          {
+            "question": "Bakit dapat ipagmalaki ang sariling kultura?",
+            "options": [
+              "para hindi ito mawala",
+              "para iwasan ang mundo",
+              "para hindi makipag-usap",
+              "walang dahilan"
+            ],
+            "correct_answer": "para hindi ito mawala"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Variable** = labeled box that stores a value that can change\n- **set** replaces the value · **change** adds to it\n- Use clear names: score, lives, timer\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What does a variable store?",
+            "options": [
+              "a value that can change",
+              "a sprite",
+              "a backdrop",
+              "a sound"
+            ],
+            "correct_answer": "a value that can change"
+          },
+          {
+            "question": "score is 10. After \"change score by 5,\" what is score?",
+            "options": [
+              "15",
+              "10",
+              "5",
+              "105"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "score is 10. After \"set score to 3,\" what is score?",
+            "options": [
+              "3",
+              "13",
+              "10",
+              "7"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "lives is 5. After two \"change lives by -1\" blocks, what is lives?",
+            "options": [
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which block resets a variable to a new value?",
+            "options": [
+              "set",
+              "change",
+              "show",
+              "hide"
+            ],
+            "correct_answer": "set"
+          },
+          {
+            "question": "Which block increases a variable?",
+            "options": [
+              "change by 1",
+              "set to 0",
+              "hide variable",
+              "say"
+            ],
+            "correct_answer": "change by 1"
+          },
+          {
+            "question": "Which is the best name for a variable that counts coins?",
+            "options": [
+              "coins",
+              "a",
+              "x1",
+              "stuff"
+            ],
+            "correct_answer": "coins"
+          },
+          {
+            "question": "Why set score to 0 at the start of a game?",
+            "options": [
+              "so each game starts fresh",
+              "to end the game",
+              "to delete the sprite",
+              "to win right away"
+            ],
+            "correct_answer": "so each game starts fresh"
+          },
+          {
+            "question": "timer starts at 30 and changes by -1 every second. What is it after 10 seconds?",
+            "options": [
+              "20",
+              "40",
+              "10",
+              "30"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Can a variable's value change while the program runs?",
+            "options": [
+              "Yes",
+              "No",
+              "Only on weekends",
+              "Only once"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Which block makes the variable visible on the stage?",
+            "options": [
+              "show variable",
+              "hide variable",
+              "set variable",
+              "change variable"
+            ],
+            "correct_answer": "show variable"
+          },
+          {
+            "question": "In a game, which is a good use of a variable?",
+            "options": [
+              "counting lives left",
+              "choosing the sprite color once",
+              "the name of the project file",
+              "the backdrop picture"
+            ],
+            "correct_answer": "counting lives left"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 EPP Friday Review (Grade 6)\n\n- Plano: pangalan, layunin, disenyo, materyales, gastos, hakbang, pagtataya\n- Halaga = dami × presyo bawat isa\n- Recycled na materyales · kaligtasan muna\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang dapat gawin bago ang proyekto?",
+            "options": [
+              "gumawa ng plano",
+              "bumili agad",
+              "simulan agad",
+              "hiramin ang gawa ng iba"
+            ],
+            "correct_answer": "gumawa ng plano"
+          },
+          {
+            "question": "Anong bahagi ang may guhit at sukat?",
+            "options": [
+              "disenyo",
+              "layunin",
+              "pagtataya",
+              "pangalan"
+            ],
+            "correct_answer": "disenyo"
+          },
+          {
+            "question": "Anong bahagi ang nagsasabi kung bakit gagawin ang proyekto?",
+            "options": [
+              "layunin",
+              "talaan ng gastos",
+              "disenyo",
+              "mga hakbang"
+            ],
+            "correct_answer": "layunin"
+          },
+          {
+            "question": "4 na piraso ng kahoy na tig-₱15. Magkano lahat?",
+            "options": [
+              "₱60",
+              "₱19",
+              "₱45",
+              "₱415"
+            ],
+            "correct_answer": "₱60"
+          },
+          {
+            "question": "Paano kinukuwenta ang halaga ng materyales?",
+            "options": [
+              "dami × presyo bawat isa",
+              "dami + presyo",
+              "presyo − dami",
+              "dami ÷ presyo"
+            ],
+            "correct_answer": "dami × presyo bawat isa"
+          },
+          {
+            "question": "Ano ang pagtataya?",
+            "options": [
+              "pagsukat kung maganda ang natapos na gawa",
+              "pagbili ng pako",
+              "paglilinis",
+              "pagguhit ng bagong disenyo para sa susunod na proyekto"
+            ],
+            "correct_answer": "pagsukat kung maganda ang natapos na gawa"
+          },
+          {
+            "question": "Bakit gumamit ng recycled na materyales?",
+            "options": [
+              "nakatitipid at nakatutulong sa kalikasan",
+              "mas mahal",
+              "mas madaling masira",
+              "nakakalat sa bahay at mahirap linisin"
+            ],
+            "correct_answer": "nakatitipid at nakatutulong sa kalikasan"
+          },
+          {
+            "question": "Saan nakalista ang sunod-sunod na paggawa?",
+            "options": [
+              "mga hakbang sa paggawa",
+              "layunin",
+              "disenyo",
+              "pangalan ng proyekto at ng gumawa nito"
+            ],
+            "correct_answer": "mga hakbang sa paggawa"
+          },
+          {
+            "question": "Ano ang dapat unahin sa paggamit ng martilyo at lagari?",
+            "options": [
+              "kaligtasan",
+              "bilis",
+              "kulay",
+              "ingay"
+            ],
+            "correct_answer": "kaligtasan"
+          },
+          {
+            "question": "Ano ang maaaring mangyari kung walang plano?",
+            "options": [
+              "masasayang ang materyales",
+              "perpekto palagi",
+              "mas mura palagi",
+              "mas mabilis at mas maganda palagi ang gawa"
+            ],
+            "correct_answer": "masasayang ang materyales"
+          },
+          {
+            "question": "3 kahon ng pako na tig-₱20 at 1 lata ng pintura na ₱50. Magkano lahat?",
+            "options": [
+              "₱110",
+              "₱70",
+              "₱90",
+              "₱60"
+            ],
+            "correct_answer": "₱110"
+          },
+          {
+            "question": "Bakit mahalaga ang talaan ng gastos?",
+            "options": [
+              "para alam ang kailangang pera",
+              "para humaba ang papel",
+              "walang dahilan",
+              "para may maipakita lang sa guro at magulang"
+            ],
+            "correct_answer": "para alam ang kailangang pera"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- **Kawanggawa**: pagtulong nang walang kapalit\n- Kristiyano: mahalin ang kapuwa · Islam: **zakat**\n- Bukal sa loob · hindi ipinagmamalaki · kahit maliit ay mahalaga\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kawanggawa?",
+            "options": [
+              "pagtulong nang walang kapalit",
+              "pagtulong na may bayad",
+              "pagtulong para sumikat",
+              "pagbebenta ng gamit sa kapitbahay sa mababang presyo"
+            ],
+            "correct_answer": "pagtulong nang walang kapalit"
+          },
+          {
+            "question": "Ano ang zakat?",
+            "options": [
+              "pagbibigay ng bahagi ng yaman sa mahihirap ayon sa Islam",
+              "isang pista",
+              "isang pagkain",
+              "isang laro ng mga bata tuwing pista ng bayan sa plaza"
+            ],
+            "correct_answer": "pagbibigay ng bahagi ng yaman sa mahihirap ayon sa Islam"
+          },
+          {
+            "question": "Alin ang kawanggawa?",
+            "options": [
+              "pagdalaw sa matandang maysakit",
+              "pagbili ng laruan para sa sarili",
+              "pagtulog maghapon",
+              "paglalaro buong araw"
+            ],
+            "correct_answer": "pagdalaw sa matandang maysakit"
+          },
+          {
+            "question": "Paano dapat gawin ang kawanggawa?",
+            "options": [
+              "bukal sa loob",
+              "napipilitan",
+              "may bayad",
+              "para i-post online"
+            ],
+            "correct_answer": "bukal sa loob"
+          },
+          {
+            "question": "Mahalaga ba ang maliit na tulong?",
+            "options": [
+              "Oo",
+              "Hindi",
+              "Kapag malaki lang",
+              "Kapag may kamera"
+            ],
+            "correct_answer": "Oo"
+          },
+          {
+            "question": "Ang isang grupo ng kabataan ay naglinis ng dalampasigan nang walang bayad. Anong uri ng gawain ito?",
+            "options": [
+              "kawanggawa",
+              "negosyo",
+              "paligsahan na may premyo",
+              "takdang-aralin na may grado"
+            ],
+            "correct_answer": "kawanggawa"
+          },
+          {
+            "question": "Paano nauugnay ang pananampalataya sa kawanggawa?",
+            "options": [
+              "itinuturo nito ang pagmamahal sa kapuwa",
+              "walang kaugnayan",
+              "pinipigilan nito ang pagtulong",
+              "para sa matatanda lang na laging nagsisimba"
+            ],
+            "correct_answer": "itinuturo nito ang pagmamahal sa kapuwa"
+          },
+          {
+            "question": "Alin ang HINDI kawanggawa?",
+            "options": [
+              "pagbibigay para lang ipagmayabang",
+              "pagtuturo sa nahihirapang kaklase",
+              "paglilinis ng parke",
+              "pagbabahagi ng baon"
+            ],
+            "correct_answer": "pagbibigay para lang ipagmayabang"
+          },
+          {
+            "question": "Anong turo ng Kristiyano ang tungkol sa kawanggawa?",
+            "options": [
+              "Mahalin ang kapuwa gaya ng sarili",
+              "Unahin ang sarili",
+              "Huwag tumulong",
+              "Magtipon ng yaman para sa sariling kinabukasan"
+            ],
+            "correct_answer": "Mahalin ang kapuwa gaya ng sarili"
+          },
+          {
+            "question": "May bagyo sa kabilang bayan. Anong kawanggawa ang magagawa ng klase?",
+            "options": [
+              "mag-ipon ng donasyon",
+              "huwag pansinin",
+              "pagtawanan",
+              "itago ang mga gamit"
+            ],
+            "correct_answer": "mag-ipon ng donasyon"
+          },
+          {
+            "question": "Ano ang mararamdaman ng tumutulong nang bukal sa loob?",
+            "options": [
+              "kagalakan",
+              "galit",
+              "inggit",
+              "takot"
+            ],
+            "correct_answer": "kagalakan"
+          },
+          {
+            "question": "Bakit hindi dapat ipagmayabang ang kawanggawa?",
+            "options": [
+              "dapat galing ito sa puso",
+              "para walang tumulong",
+              "masama ang tumulong",
+              "para magalit ang iba at hindi na sila tumulong"
+            ],
+            "correct_answer": "dapat galing ito sa puso"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Character**: protagonist (hero), antagonist (against)\n- **Plot**: exposition → rising action → climax → falling action → resolution\n- **Setting**: where and when · dialogue, conflict, theme\n\nKeep creating! 🌟",
+        "quiz": [
+          {
+            "question": "Who is the main character in a drama?",
+            "options": [
+              "protagonist",
+              "antagonist",
+              "audience",
+              "director"
+            ],
+            "correct_answer": "protagonist"
+          },
+          {
+            "question": "Who works against the main character?",
+            "options": [
+              "antagonist",
+              "protagonist",
+              "narrator",
+              "stagehand"
+            ],
+            "correct_answer": "antagonist"
+          },
+          {
+            "question": "What is the setting?",
+            "options": [
+              "where and when the story happens",
+              "the main problem",
+              "the most exciting part of the whole play",
+              "the actors"
+            ],
+            "correct_answer": "where and when the story happens"
+          },
+          {
+            "question": "What is the climax?",
+            "options": [
+              "the most exciting or tense part",
+              "the beginning",
+              "the ending",
+              "the title written on the poster outside"
+            ],
+            "correct_answer": "the most exciting or tense part"
+          },
+          {
+            "question": "Which comes first in a plot?",
+            "options": [
+              "exposition",
+              "climax",
+              "resolution",
+              "falling action"
+            ],
+            "correct_answer": "exposition"
+          },
+          {
+            "question": "Which comes right after the climax?",
+            "options": [
+              "falling action",
+              "exposition",
+              "rising action",
+              "the title"
+            ],
+            "correct_answer": "falling action"
+          },
+          {
+            "question": "What is dialogue?",
+            "options": [
+              "the words characters say",
+              "the stage",
+              "the costumes",
+              "the lights and sounds used on the stage"
+            ],
+            "correct_answer": "the words characters say"
+          },
+          {
+            "question": "\"A busy market in Manila during Christmas\" is the ___.",
+            "options": [
+              "setting",
+              "plot",
+              "climax",
+              "character"
+            ],
+            "correct_answer": "setting"
+          },
+          {
+            "question": "What is the conflict?",
+            "options": [
+              "the problem in the story",
+              "the stage set",
+              "the audience",
+              "the music"
+            ],
+            "correct_answer": "the problem in the story"
+          },
+          {
+            "question": "Which part solves the problem?",
+            "options": [
+              "resolution",
+              "rising action",
+              "exposition",
+              "climax"
+            ],
+            "correct_answer": "resolution"
+          },
+          {
+            "question": "What do we call the order of events in a story?",
+            "options": [
+              "plot",
+              "setting",
+              "theme",
+              "dialogue"
+            ],
+            "correct_answer": "plot"
+          },
+          {
+            "question": "What is the theme of a drama?",
+            "options": [
+              "its message or lesson",
+              "its stage",
+              "its costumes",
+              "its ticket price and the time it starts"
+            ],
+            "correct_answer": "its message or lesson"
+          }
+        ]
+      }
+    }
+  }
+}
