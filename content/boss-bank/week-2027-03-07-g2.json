@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-03-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Summarizing a Story and Its Lesson",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a summary tell?",
+          "options": [
+            "the main parts",
+            "every single word in the book",
+            "only the title of the book",
+            "the name of the printer"
+          ],
+          "correct_answer": "the main parts"
+        },
+        {
+          "tier": 1,
+          "question": "Which part of a story tells where it happens?",
+          "options": [
+            "beginning",
+            "end",
+            "lesson",
+            "back cover"
+          ],
+          "correct_answer": "beginning"
+        },
+        {
+          "tier": 2,
+          "question": "A cat was stuck on a roof. A firefighter used a ladder to save it. What is the problem?",
+          "options": [
+            "the cat was stuck",
+            "the firefighter had a red truck",
+            "the ladder was very long and heavy",
+            "the roof was blue"
+          ],
+          "correct_answer": "the cat was stuck"
+        },
+        {
+          "tier": 2,
+          "question": "The fox could not reach the grapes, so he said they were sour. What is the lesson?",
+          "options": [
+            "Don't pretend you don't want what you can't get.",
+            "Grapes always taste sweet in the summer.",
+            "Foxes are good at climbing tall trees.",
+            "Eat fruit every day."
+          ],
+          "correct_answer": "Don't pretend you don't want what you can't get."
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best summary?",
+          "options": [
+            "Lia lost her pencil, asked her teacher, and found it in her bag.",
+            "Lia has long hair and a pink bag with a cat on it.",
+            "The pencil was yellow.",
+            "Lia likes school a lot."
+          ],
+          "correct_answer": "Lia lost her pencil, asked her teacher, and found it in her bag."
+        },
+        {
+          "tier": 3,
+          "question": "Why should a summary leave out tiny details?",
+          "options": [
+            "so only the big ideas are told",
+            "so the summary becomes longer than the story",
+            "so nobody understands the story",
+            "so it has more pages"
+          ],
+          "correct_answer": "so only the big ideas are told"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Measuring Capacity: Milliliters and Liters",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which unit is used for a small cup of juice?",
+          "options": [
+            "mL",
+            "L",
+            "kg",
+            "m"
+          ],
+          "correct_answer": "mL"
+        },
+        {
+          "tier": 1,
+          "question": "How many mL make 1 L?",
+          "options": [
+            "1,000",
+            "100",
+            "10",
+            "500"
+          ],
+          "correct_answer": "1,000"
+        },
+        {
+          "tier": 2,
+          "question": "Which holds about 10 liters?",
+          "options": [
+            "a pail",
+            "a spoon",
+            "an eye dropper",
+            "a bottle cap"
+          ],
+          "correct_answer": "a pail"
+        },
+        {
+          "tier": 2,
+          "question": "4 L = ___ mL",
+          "options": [
+            "4,000",
+            "400",
+            "40",
+            "4"
+          ],
+          "correct_answer": "4,000"
+        },
+        {
+          "tier": 3,
+          "question": "A pitcher has 750 mL of juice. You pour out 250 mL. How much is left?",
+          "options": [
+            "500 mL",
+            "1,000 mL",
+            "250 mL",
+            "750 mL"
+          ],
+          "correct_answer": "500 mL"
+        },
+        {
+          "tier": 3,
+          "question": "Two jugs hold 3 L and 4 L. How much do they hold together?",
+          "options": [
+            "7 L",
+            "1 L",
+            "12 L",
+            "34 L"
+          ],
+          "correct_answer": "7 L"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Babala at Paunawa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa karatulang nagsasabi ng panganib?",
+          "options": [
+            "babala",
+            "paunawa",
+            "tula",
+            "bugtong"
+          ],
+          "correct_answer": "babala"
+        },
+        {
+          "tier": 1,
+          "question": "\"May bakuna sa Sabado sa health center.\" Ano ito?",
+          "options": [
+            "paunawa",
+            "babala",
+            "awit",
+            "bugtong"
+          ],
+          "correct_answer": "paunawa"
+        },
+        {
+          "tier": 2,
+          "question": "\"Mag-ingat! Madulas ang daan.\" Ano ang dapat mong gawin?",
+          "options": [
+            "maglakad nang dahan-dahan",
+            "tumakbo nang mabilis sa daan",
+            "magpadulas na parang laro",
+            "huwag pansinin"
+          ],
+          "correct_answer": "maglakad nang dahan-dahan"
+        },
+        {
+          "tier": 2,
+          "question": "Saan mo madalas makita ang \"Bawal manigarilyo\"?",
+          "options": [
+            "sa ospital at paaralan",
+            "sa loob ng iyong kuwaderno",
+            "sa ilalim ng dagat",
+            "sa langit"
+          ],
+          "correct_answer": "sa ospital at paaralan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakasulat ang \"Bawal pumasok. May ginagawa.\"?",
+          "options": [
+            "para walang masaktan",
+            "para maraming pumasok at manood",
+            "para gumanda ang daan",
+            "walang dahilan"
+          ],
+          "correct_answer": "para walang masaktan"
+        },
+        {
+          "tier": 3,
+          "question": "Nabasa ng kapatid mo ang babala pero lalapit pa rin siya sa malalim na tubig. Ano ang gagawin mo?",
+          "options": [
+            "paalalahanan siya at sabihan ang matanda",
+            "hayaan siya at maglaro ka na lang",
+            "sumama ka rin sa kaniya",
+            "pagtawanan siya"
+          ],
+          "correct_answer": "paalalahanan siya at sabihan ang matanda"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Soil and Rocks Around Us",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which soil is best for growing plants?",
+          "options": [
+            "loam",
+            "sand",
+            "clay",
+            "gravel"
+          ],
+          "correct_answer": "loam"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a small rock?",
+          "options": [
+            "pebble",
+            "boulder",
+            "mountain",
+            "cliff"
+          ],
+          "correct_answer": "pebble"
+        },
+        {
+          "tier": 2,
+          "question": "Which soil lets water pass through very fast?",
+          "options": [
+            "sand",
+            "clay",
+            "loam",
+            "mud"
+          ],
+          "correct_answer": "sand"
+        },
+        {
+          "tier": 2,
+          "question": "What slowly breaks down to make soil?",
+          "options": [
+            "rocks",
+            "clouds",
+            "plastic",
+            "glass"
+          ],
+          "correct_answer": "rocks"
+        },
+        {
+          "tier": 3,
+          "question": "Why is clay good for making pots?",
+          "options": [
+            "it is sticky and can be shaped",
+            "it lets water flow out very fast",
+            "it is loose like beach sand",
+            "it is see-through"
+          ],
+          "correct_answer": "it is sticky and can be shaped"
+        },
+        {
+          "tier": 3,
+          "question": "Your plant in sandy soil keeps drying out. What can help?",
+          "options": [
+            "mix in loam",
+            "add more sand",
+            "put it on a rock",
+            "stop watering it"
+          ],
+          "correct_answer": "mix in loam"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pangangalaga sa Kalikasan ng Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang bahagi ng kalikasan?",
+          "options": [
+            "puno",
+            "kotse",
+            "telebisyon",
+            "cellphone"
+          ],
+          "correct_answer": "puno"
+        },
+        {
+          "tier": 1,
+          "question": "Saan dapat ilagay ang balat ng saging?",
+          "options": [
+            "sa nabubulok na basurahan",
+            "sa ilog para tangayin ng tubig",
+            "sa kalsada",
+            "sa kanal"
+          ],
+          "correct_answer": "sa nabubulok na basurahan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nakasasama sa kalikasan?",
+          "options": [
+            "pagsunog ng basura",
+            "pagtatanim ng puno",
+            "pagtitipid ng tubig",
+            "paglilinis ng ilog"
+          ],
+          "correct_answer": "pagsunog ng basura"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat paghiwalayin ang basura?",
+          "options": [
+            "para madaling ma-recycle at mabulok",
+            "para mas dumami ang basura sa bawat bahay at kalye",
+            "para mas mabaho ang paligid",
+            "walang dahilan"
+          ],
+          "correct_answer": "para madaling ma-recycle at mabulok"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatutulong ang bata sa kalikasan?",
+          "options": [
+            "magtanim ng halaman sa bakuran",
+            "magtapon ng plastik sa ilog",
+            "pumitas ng lahat ng bulaklak",
+            "magsunog ng dahon"
+          ],
+          "correct_answer": "magtanim ng halaman sa bakuran"
+        },
+        {
+          "tier": 3,
+          "question": "Pinutol ang isang puno sa barangay ninyo. Ano ang pinakamabuting gawin?",
+          "options": [
+            "magtanim ng bagong puno",
+            "pumutol pa ng iba",
+            "pabayaan na lang",
+            "magalit sa lahat"
+          ],
+          "correct_answer": "magtanim ng bagong puno"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Healthy Habits: Posture and Eye Breaks",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How should your back be when using a computer?",
+          "options": [
+            "straight",
+            "bent",
+            "twisted",
+            "curled up"
+          ],
+          "correct_answer": "straight"
+        },
+        {
+          "tier": 1,
+          "question": "What does the 20-20-20 rule help?",
+          "options": [
+            "your eyes",
+            "your shoes",
+            "your hair",
+            "your bag"
+          ],
+          "correct_answer": "your eyes"
+        },
+        {
+          "tier": 2,
+          "question": "How long should you look far away in an eye break?",
+          "options": [
+            "20 seconds",
+            "2 hours",
+            "2 days",
+            "1 second"
+          ],
+          "correct_answer": "20 seconds"
+        },
+        {
+          "tier": 2,
+          "question": "Why should the screen be at eye level?",
+          "options": [
+            "so you don't bend your neck",
+            "so the screen looks bigger",
+            "so the battery lasts longer",
+            "so it plays louder"
+          ],
+          "correct_answer": "so you don't bend your neck"
+        },
+        {
+          "tier": 3,
+          "question": "What should you do after an hour on the tablet?",
+          "options": [
+            "stand up and stretch",
+            "play for one more hour",
+            "move closer to the screen",
+            "stop blinking"
+          ],
+          "correct_answer": "stand up and stretch"
+        },
+        {
+          "tier": 3,
+          "question": "Mia's eyes hurt after playing a long time. What is the best thing to do?",
+          "options": [
+            "stop, rest her eyes and look far away",
+            "turn the brightness all the way up",
+            "hold the tablet closer",
+            "keep playing faster"
+          ],
+          "correct_answer": "stop, rest her eyes and look far away"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pasasalamat sa mga Manggagawa ng Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang nagtuturo sa atin sa paaralan?",
+          "options": [
+            "guro",
+            "bumbero",
+            "magsasaka",
+            "basurero"
+          ],
+          "correct_answer": "guro"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat sabihin sa tumulong sa iyo?",
+          "options": [
+            "Salamat po!",
+            "Bilisan mo!",
+            "Umalis ka!",
+            "Wala"
+          ],
+          "correct_answer": "Salamat po!"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang nagtatanim ng gulay at palay?",
+          "options": [
+            "magsasaka",
+            "pulis",
+            "nars",
+            "guro"
+          ],
+          "correct_answer": "magsasaka"
+        },
+        {
+          "tier": 2,
+          "question": "Paano mo matutulungan ang basurero?",
+          "options": [
+            "paghiwalayin ang basura",
+            "ikalat ang basura sa kalsada para may trabaho siya",
+            "sirain ang basurahan",
+            "itapon sa kanal"
+          ],
+          "correct_answer": "paghiwalayin ang basura"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat igalang ang lahat ng manggagawa?",
+          "options": [
+            "mahalaga ang bawat trabaho sa pamayanan",
+            "dahil mahalaga lang ang mayayaman sa ating pamayanan",
+            "dahil wala silang ginagawa",
+            "hindi kailangan"
+          ],
+          "correct_answer": "mahalaga ang bawat trabaho sa pamayanan"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto mong pasalamatan ang mga bumbero sa inyong bayan. Ano ang magandang gawin?",
+          "options": [
+            "gumawa ng card at ibigay sa kanila",
+            "tawagan sila kahit walang sunog",
+            "pagtawanan ang kanilang trak",
+            "huwag na lang"
+          ],
+          "correct_answer": "gumawa ng card at ibigay sa kanila"
+        }
+      ]
+    }
+  }
+}

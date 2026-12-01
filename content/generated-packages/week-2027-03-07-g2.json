@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-03-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📖 English — Summarizing a Story and Its Lesson\n\nA **summary** tells the **most important parts** of a story in a **few sentences**. ✂️\n\n## 🧩 Use Beginning, Middle, End\n- **Beginning:** Who is in the story? Where is it?\n- **Middle:** What is the **problem**?\n- **End:** How is the problem **solved**?\n\n## 💡 The Lesson\nThe **lesson** (or **moral**) is what the story **teaches us**.\n- *The Ant and the Grasshopper* → **Work hard and get ready for the future.** 🐜\n\n## ✅ A Good Summary\n- Is **short**\n- Has only the **big ideas**\n- Uses **your own words**\n\n**Key words:** summary, beginning, middle, end, lesson",
+        "quiz": [
+          {
+            "question": "What is a summary?",
+            "options": [
+              "a short telling of the big parts",
+              "a list of every word in the story",
+              "a drawing of the main character only",
+              "a new story"
+            ],
+            "correct_answer": "a short telling of the big parts"
+          },
+          {
+            "question": "A summary should be ___.",
+            "options": [
+              "short",
+              "longer than the whole story itself",
+              "full of tiny details that don't matter",
+              "copied word for word"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "What do we tell in the beginning part?",
+            "options": [
+              "who and where",
+              "how the problem was solved in the end",
+              "the lesson of the story",
+              "the page numbers"
+            ],
+            "correct_answer": "who and where"
+          },
+          {
+            "question": "What do we tell in the middle part?",
+            "options": [
+              "the problem",
+              "the names of the author's pets and friends",
+              "the title of the next book",
+              "the cover color"
+            ],
+            "correct_answer": "the problem"
+          },
+          {
+            "question": "What do we tell in the end part?",
+            "options": [
+              "how the problem is solved",
+              "who the characters are and where they live",
+              "the first word of the story",
+              "nothing"
+            ],
+            "correct_answer": "how the problem is solved"
+          },
+          {
+            "question": "What is the lesson of a story?",
+            "options": [
+              "what the story teaches us",
+              "the longest word found in the story",
+              "the number of pages in the book",
+              "the price"
+            ],
+            "correct_answer": "what the story teaches us"
+          },
+          {
+            "question": "Another word for the lesson of a story is ___.",
+            "options": [
+              "moral",
+              "title",
+              "author",
+              "cover"
+            ],
+            "correct_answer": "moral"
+          },
+          {
+            "question": "The ant worked hard all summer. What is the lesson?",
+            "options": [
+              "Work hard and get ready.",
+              "Play all day and never think about tomorrow.",
+              "Ants are very small and black.",
+              "Summer is hot."
+            ],
+            "correct_answer": "Work hard and get ready."
+          },
+          {
+            "question": "Which is NOT part of a good summary?",
+            "options": [
+              "tiny details",
+              "the big ideas",
+              "your own words",
+              "the problem and the ending"
+            ],
+            "correct_answer": "tiny details"
+          },
+          {
+            "question": "A summary uses ___.",
+            "options": [
+              "your own words",
+              "the exact same sentences copied from the book",
+              "only pictures and no words at all",
+              "silly words"
+            ],
+            "correct_answer": "your own words"
+          },
+          {
+            "question": "A boy lost his dog, looked everywhere, and found it at the park. What is the problem?",
+            "options": [
+              "he lost his dog",
+              "he went to the park to play with his friends",
+              "he had a big lunch",
+              "the dog is brown"
+            ],
+            "correct_answer": "he lost his dog"
+          },
+          {
+            "question": "Which is the best summary of that story?",
+            "options": [
+              "A boy lost his dog and found it at the park.",
+              "A boy woke up, ate bread, wore a red shirt, and saw a bird.",
+              "The dog likes bones.",
+              "The park is big."
+            ],
+            "correct_answer": "A boy lost his dog and found it at the park."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🥛 Mathematics — Measuring Capacity: Milliliters and Liters\n\n**Capacity** is **how much liquid** a container can hold. 🫗\n\n## 📏 Two Units\n- **Milliliter (mL)** — for **small** amounts 💧\n  - a spoon of medicine, a small cup\n- **Liter (L)** — for **big** amounts 🪣\n  - a big water bottle, a pail\n\n## 🔁 Remember\n**1 liter = 1,000 milliliters**\n\n## 🧃 Compare\n- A juice box: about **250 mL**\n- A big soft drink bottle: about **1.5 L**\n- A pail: about **10 L**\n\n**Key words:** capacity, milliliter, liter, container",
+        "quiz": [
+          {
+            "question": "What is capacity?",
+            "options": [
+              "how much a container can hold",
+              "how heavy a box is when it is full of rocks",
+              "how long a table is from end to end",
+              "how hot water is"
+            ],
+            "correct_answer": "how much a container can hold"
+          },
+          {
+            "question": "Which unit is for small amounts of liquid?",
+            "options": [
+              "milliliter",
+              "liter",
+              "kilogram",
+              "meter"
+            ],
+            "correct_answer": "milliliter"
+          },
+          {
+            "question": "Which unit is for big amounts of liquid?",
+            "options": [
+              "liter",
+              "milliliter",
+              "centimeter",
+              "gram"
+            ],
+            "correct_answer": "liter"
+          },
+          {
+            "question": "1 liter = ___ milliliters.",
+            "options": [
+              "1,000",
+              "100",
+              "10",
+              "1"
+            ],
+            "correct_answer": "1,000"
+          },
+          {
+            "question": "Which would you measure in milliliters?",
+            "options": [
+              "a spoon of medicine",
+              "a swimming pool full of water",
+              "a big water tank on the roof",
+              "a river"
+            ],
+            "correct_answer": "a spoon of medicine"
+          },
+          {
+            "question": "Which would you measure in liters?",
+            "options": [
+              "a pail of water",
+              "a drop of rain",
+              "a spoon of syrup",
+              "an eye drop"
+            ],
+            "correct_answer": "a pail of water"
+          },
+          {
+            "question": "A juice box holds about ___.",
+            "options": [
+              "250 mL",
+              "250 L",
+              "2 L",
+              "1,000 L"
+            ],
+            "correct_answer": "250 mL"
+          },
+          {
+            "question": "Which holds more?",
+            "options": [
+              "1 liter",
+              "500 milliliters",
+              "100 milliliters",
+              "10 milliliters"
+            ],
+            "correct_answer": "1 liter"
+          },
+          {
+            "question": "Which holds the least?",
+            "options": [
+              "a teaspoon",
+              "a pail",
+              "a bathtub",
+              "a water jug"
+            ],
+            "correct_answer": "a teaspoon"
+          },
+          {
+            "question": "2 liters = ___ milliliters.",
+            "options": [
+              "2,000",
+              "200",
+              "20",
+              "2"
+            ],
+            "correct_answer": "2,000"
+          },
+          {
+            "question": "Mom used 300 mL of milk and then 200 mL more. How much did she use?",
+            "options": [
+              "500 mL",
+              "100 mL",
+              "300 mL",
+              "50 mL"
+            ],
+            "correct_answer": "500 mL"
+          },
+          {
+            "question": "A pail holds 10 L. You poured out 4 L. How much is left?",
+            "options": [
+              "6 L",
+              "14 L",
+              "4 L",
+              "10 L"
+            ],
+            "correct_answer": "6 L"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ⚠️ Filipino — Babala at Paunawa\n\n## 🚫 Babala\nNagsasabi ng **panganib** — para tayo ay **mag-ingat**.\n- **Mag-ingat! Madulas ang sahig.**\n- **Bawal lumangoy. Malalim!**\n- **Huwag hawakan. Mainit!** 🔥\n\n## 📢 Paunawa\nNagbibigay ng **impormasyon** o **paalala**.\n- **Walang pasok bukas.**\n- **Sarado ang tindahan tuwing Linggo.**\n- **Magsuot ng face mask sa loob.**\n\n## 👀 Saan Makikita?\nSa **daan**, **paaralan**, **ospital**, **parke**, **tindahan**\n\n## ✅ Bakit Mahalaga?\nPara tayo ay **ligtas** at **may alam**.\n\n**Mahahalagang salita:** babala, paunawa, panganib, paalala",
+        "quiz": [
+          {
+            "question": "Ano ang babala?",
+            "options": [
+              "nagsasabi ng panganib",
+              "isang kuwento tungkol sa isang prinsesa",
+              "isang awit na kinakanta sa umaga",
+              "isang laro"
+            ],
+            "correct_answer": "nagsasabi ng panganib"
+          },
+          {
+            "question": "Ano ang paunawa?",
+            "options": [
+              "nagbibigay ng impormasyon o paalala",
+              "isang uri ng pagkain na niluluto sa pista",
+              "isang hayop na nakatira sa gubat",
+              "isang kulay"
+            ],
+            "correct_answer": "nagbibigay ng impormasyon o paalala"
+          },
+          {
+            "question": "\"Mag-ingat! Madulas ang sahig.\" Ano ito?",
+            "options": [
+              "babala",
+              "paunawa",
+              "tula",
+              "bugtong"
+            ],
+            "correct_answer": "babala"
+          },
+          {
+            "question": "\"Walang pasok bukas.\" Ano ito?",
+            "options": [
+              "paunawa",
+              "babala",
+              "tula",
+              "awit"
+            ],
+            "correct_answer": "paunawa"
+          },
+          {
+            "question": "\"Huwag hawakan. Mainit!\" Ano ang dapat mong gawin?",
+            "options": [
+              "huwag itong hawakan",
+              "hawakan agad para malaman kung gaano kainit",
+              "ipahawak sa kaibigan mo",
+              "tumakbo"
+            ],
+            "correct_answer": "huwag itong hawakan"
+          },
+          {
+            "question": "Saan madalas makita ang babala?",
+            "options": [
+              "sa daan at parke",
+              "sa loob lang ng iyong kuwaderno sa bahay",
+              "sa ilalim ng iyong kama",
+              "sa ulap"
+            ],
+            "correct_answer": "sa daan at parke"
+          },
+          {
+            "question": "\"Bawal lumangoy. Malalim!\" Bakit ito nakasulat?",
+            "options": [
+              "para walang malunod",
+              "para mas maraming tao ang lumangoy doon",
+              "para maganda ang tanawin sa ilog",
+              "wala lang"
+            ],
+            "correct_answer": "para walang malunod"
+          },
+          {
+            "question": "\"Sarado ang tindahan tuwing Linggo.\" Ano ang sinasabi nito?",
+            "options": [
+              "walang bukas na tindahan sa Linggo",
+              "laging bukas ang tindahan araw-araw kahit gabi",
+              "may libreng pagkain sa Linggo",
+              "may sale"
+            ],
+            "correct_answer": "walang bukas na tindahan sa Linggo"
+          },
+          {
+            "question": "Bakit mahalaga ang babala?",
+            "options": [
+              "para tayo ay ligtas",
+              "para tayo ay mapagod at masaktan",
+              "para may mabasa lang tayo",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "para tayo ay ligtas"
+          },
+          {
+            "question": "Alin ang babala?",
+            "options": [
+              "Mag-ingat sa aso!",
+              "May pulong ang mga magulang sa Biyernes.",
+              "Bukas ang aklatan hanggang alas-singko.",
+              "Maligayang pagdating!"
+            ],
+            "correct_answer": "Mag-ingat sa aso!"
+          },
+          {
+            "question": "Alin ang paunawa?",
+            "options": [
+              "May pulong ang mga magulang sa Biyernes.",
+              "Huwag tumawid! Mabilis ang sasakyan.",
+              "Mag-ingat! May live wire.",
+              "Bawal umakyat!"
+            ],
+            "correct_answer": "May pulong ang mga magulang sa Biyernes."
+          },
+          {
+            "question": "Nakita mo ang \"Bawal pumitas ng bulaklak.\" Ano ang gagawin mo?",
+            "options": [
+              "huwag pumitas",
+              "pumitas ng marami para iuwi sa bahay",
+              "sirain ang karatula para walang makabasa",
+              "magtago"
+            ],
+            "correct_answer": "huwag pumitas"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🪨 Science — Soil and Rocks Around Us\n\n## 🌱 Soil\nThe **top layer of the ground** where **plants grow**.\n- **Loam** — dark, soft, **best for plants** 🌻\n- **Clay** — sticky, holds a lot of water\n- **Sand** — loose, water flows through fast 🏖️\n\n## 🪨 Rocks\n**Hard, solid** pieces of the Earth.\n- Big **boulders**, small **pebbles**, tiny **sand**\n- Rocks slowly **break down** into soil over a long time\n\n## 🏠 How We Use Them\n- **Soil** — for growing food 🥕\n- **Rocks** — for building houses, roads, walls\n\n**Key words:** soil, loam, clay, sand, rock, pebble",
+        "quiz": [
+          {
+            "question": "What is soil?",
+            "options": [
+              "the top layer of ground where plants grow",
+              "the water at the bottom of the sea",
+              "the air we breathe every day",
+              "a kind of cloud"
+            ],
+            "correct_answer": "the top layer of ground where plants grow"
+          },
+          {
+            "question": "Which soil is best for plants?",
+            "options": [
+              "loam",
+              "sand on the beach",
+              "hard clay that cracks in the sun",
+              "rock"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "Which soil is sticky and holds a lot of water?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "pebbles"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil is loose and lets water flow fast?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "mud"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "What are rocks like?",
+            "options": [
+              "hard and solid",
+              "soft and fluffy like a pillow",
+              "wet and runny like water",
+              "see-through"
+            ],
+            "correct_answer": "hard and solid"
+          },
+          {
+            "question": "What is a small, smooth rock called?",
+            "options": [
+              "pebble",
+              "boulder",
+              "mountain",
+              "cloud"
+            ],
+            "correct_answer": "pebble"
+          },
+          {
+            "question": "What is a very big rock called?",
+            "options": [
+              "boulder",
+              "pebble",
+              "grain",
+              "seed"
+            ],
+            "correct_answer": "boulder"
+          },
+          {
+            "question": "What happens to rocks over a very long time?",
+            "options": [
+              "they break down into soil",
+              "they grow bigger like trees every day",
+              "they turn into water in one night",
+              "they fly"
+            ],
+            "correct_answer": "they break down into soil"
+          },
+          {
+            "question": "What do we use soil for?",
+            "options": [
+              "growing food",
+              "making glass windows for the school",
+              "cooking rice on the stove",
+              "drinking"
+            ],
+            "correct_answer": "growing food"
+          },
+          {
+            "question": "What can we use rocks for?",
+            "options": [
+              "building roads and walls",
+              "planting rice seeds in the field",
+              "making clothes for the family",
+              "eating"
+            ],
+            "correct_answer": "building roads and walls"
+          },
+          {
+            "question": "Which color is loam usually?",
+            "options": [
+              "dark brown",
+              "bright pink with stripes",
+              "see-through like glass",
+              "white"
+            ],
+            "correct_answer": "dark brown"
+          },
+          {
+            "question": "Where can you find a lot of sand?",
+            "options": [
+              "at the beach",
+              "inside a refrigerator at home",
+              "in a cup of milk",
+              "in the sky"
+            ],
+            "correct_answer": "at the beach"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🌳 Makabansa — Pangangalaga sa Kalikasan ng Komunidad\n\nAng **kalikasan** ay ang **mga puno, halaman, hayop, ilog, at hangin** sa ating paligid. 🌿\n\n## ✅ Paano Natin Ito Aalagaan?\n- **Magtanim** ng puno at halaman 🌱\n- **Itapon ang basura sa tamang lalagyan** 🗑️\n- **Paghiwalayin** ang nabubulok at di-nabubulok\n- **Huwag magtapon** ng basura sa **ilog at kanal**\n- **Magtipid** ng tubig at kuryente 💡\n- **Sumali** sa **paglilinis** ng barangay\n\n## ❌ Iwasan\n- Pagsunog ng basura 🔥\n- Pagputol ng puno nang walang kapalit\n\n## 💚 Bakit?\nPara may **malinis na hangin, tubig, at pagkain** tayo.\n\n**Mahahalagang salita:** kalikasan, pangangalaga, basura, magtanim",
+        "quiz": [
+          {
+            "question": "Ano ang kalikasan?",
+            "options": [
+              "mga puno, halaman, hayop, ilog at hangin",
+              "mga laruan at gadget na binibili sa mall",
+              "mga sasakyan sa kalsada tuwing umaga",
+              "mga gusali"
+            ],
+            "correct_answer": "mga puno, halaman, hayop, ilog at hangin"
+          },
+          {
+            "question": "Alin ang paraan ng pag-aalaga sa kalikasan?",
+            "options": [
+              "magtanim ng puno",
+              "magtapon ng basura sa ilog para mawala agad",
+              "pumutol ng maraming puno araw-araw",
+              "magsunog"
+            ],
+            "correct_answer": "magtanim ng puno"
+          },
+          {
+            "question": "Saan dapat itapon ang basura?",
+            "options": [
+              "sa tamang lalagyan",
+              "sa ilog para tangayin ng tubig palayo",
+              "sa kalsada sa harap ng bahay ng kapitbahay",
+              "sa kanal"
+            ],
+            "correct_answer": "sa tamang lalagyan"
+          },
+          {
+            "question": "Bakit hindi dapat magtapon ng basura sa kanal?",
+            "options": [
+              "babaha",
+              "dahil gaganda ang kanal kapag may basura",
+              "dahil kakainin ito ng mga isda at sila ay lalaki",
+              "wala lang"
+            ],
+            "correct_answer": "babaha"
+          },
+          {
+            "question": "Ano ang dapat iwasan?",
+            "options": [
+              "pagsunog ng basura",
+              "pagtatanim ng halaman sa bakuran",
+              "paghihiwalay ng basura",
+              "pagtitipid ng tubig"
+            ],
+            "correct_answer": "pagsunog ng basura"
+          },
+          {
+            "question": "Paano makatitipid ng kuryente?",
+            "options": [
+              "patayin ang ilaw kapag hindi gamit",
+              "buksan ang lahat ng ilaw buong araw at gabi",
+              "iwanang bukas ang TV kahit walang nanonood",
+              "sirain ang switch"
+            ],
+            "correct_answer": "patayin ang ilaw kapag hindi gamit"
+          },
+          {
+            "question": "Ano ang nabubulok na basura?",
+            "options": [
+              "balat ng saging",
+              "bote ng plastik na walang laman",
+              "lata ng sardinas",
+              "baso na gawa sa salamin"
+            ],
+            "correct_answer": "balat ng saging"
+          },
+          {
+            "question": "Ano ang mangyayari kung aalagaan natin ang kalikasan?",
+            "options": [
+              "may malinis na hangin at tubig",
+              "mawawala ang lahat ng puno at hayop",
+              "dudumi ang ilog at dagat",
+              "walang mangyayari"
+            ],
+            "correct_answer": "may malinis na hangin at tubig"
+          },
+          {
+            "question": "May paglilinis sa barangay ninyo. Ano ang gagawin mo?",
+            "options": [
+              "sumali at tumulong",
+              "matulog na lang buong araw sa bahay",
+              "magkalat pa para may linisin sila",
+              "magtago"
+            ],
+            "correct_answer": "sumali at tumulong"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtatanim ng puno?",
+            "options": [
+              "nagbibigay ito ng malinis na hangin",
+              "nagdadala ito ng maraming basura sa paligid",
+              "nagpapainit ito ng ating mundo",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "nagbibigay ito ng malinis na hangin"
+          },
+          {
+            "question": "Paano makatitipid ng tubig?",
+            "options": [
+              "isara ang gripo habang nagsisipilyo",
+              "hayaang bukas ang gripo habang naglalaro sa labas",
+              "gamitin ang hose sa paglalaro buong araw",
+              "maligo nang tatlong oras"
+            ],
+            "correct_answer": "isara ang gripo habang nagsisipilyo"
+          },
+          {
+            "question": "Sino ang dapat mag-alaga sa kalikasan?",
+            "options": [
+              "tayong lahat",
+              "ang mga hayop lamang sa gubat at bundok",
+              "ang mga taga-ibang bansa lamang",
+              "walang dapat"
+            ],
+            "correct_answer": "tayong lahat"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🪑 Computer — Healthy Habits: Posture and Eye Breaks\n\nUsing a computer or tablet? Keep your **body** and **eyes** healthy! 💪👀\n\n## 🪑 Good Posture\n- **Sit up straight** with your **back** against the chair\n- **Feet flat** on the floor\n- Screen at **eye level**, about an **arm's length** away\n- **Relax** your shoulders\n\n## 👀 Eye Breaks: the 20-20-20 Rule\nEvery **20 minutes**, look at something **20 feet away** (far!) for **20 seconds**. 🌳\n\n## 🤸 Move Around\n- **Stand up** and **stretch** every hour\n- Don't use gadgets **too long**\n- **Blink** often\n\n**Key words:** posture, eye break, stretch, screen time",
+        "quiz": [
+          {
+            "question": "What is good posture?",
+            "options": [
+              "sitting up straight",
+              "slouching low on the chair with your head down",
+              "lying on your tummy on the floor",
+              "bending very close"
+            ],
+            "correct_answer": "sitting up straight"
+          },
+          {
+            "question": "Where should your feet be?",
+            "options": [
+              "flat on the floor",
+              "up on the table beside the keyboard",
+              "tucked under you on the chair",
+              "on the screen"
+            ],
+            "correct_answer": "flat on the floor"
+          },
+          {
+            "question": "How far should the screen be?",
+            "options": [
+              "about an arm's length",
+              "as close to your nose as you can get it",
+              "on the other side of the room",
+              "on the floor"
+            ],
+            "correct_answer": "about an arm's length"
+          },
+          {
+            "question": "Where should the top of the screen be?",
+            "options": [
+              "at eye level",
+              "far below your knees on the floor",
+              "high up near the ceiling",
+              "behind you"
+            ],
+            "correct_answer": "at eye level"
+          },
+          {
+            "question": "What is the 20-20-20 rule for?",
+            "options": [
+              "resting your eyes",
+              "counting how many games you can play in a day",
+              "charging your tablet every 20 minutes",
+              "typing fast"
+            ],
+            "correct_answer": "resting your eyes"
+          },
+          {
+            "question": "Every 20 minutes, how long should you look far away?",
+            "options": [
+              "20 seconds",
+              "20 hours",
+              "2 days",
+              "1 week"
+            ],
+            "correct_answer": "20 seconds"
+          },
+          {
+            "question": "What should you do every hour of computer use?",
+            "options": [
+              "stand up and stretch",
+              "sit very still and never move at all",
+              "eat a big meal in front of the screen",
+              "sleep"
+            ],
+            "correct_answer": "stand up and stretch"
+          },
+          {
+            "question": "Your eyes feel tired and dry. What can help?",
+            "options": [
+              "blink and look far away",
+              "stare at the screen harder and longer",
+              "rub your eyes very hard",
+              "turn up brightness"
+            ],
+            "correct_answer": "blink and look far away"
+          },
+          {
+            "question": "Why is good posture important?",
+            "options": [
+              "it keeps your back healthy",
+              "it makes your games load much faster",
+              "it makes the screen brighter",
+              "no reason"
+            ],
+            "correct_answer": "it keeps your back healthy"
+          },
+          {
+            "question": "Which is a healthy habit?",
+            "options": [
+              "taking breaks",
+              "using a tablet all day without stopping",
+              "sitting with a bent back for hours",
+              "holding it close"
+            ],
+            "correct_answer": "taking breaks"
+          },
+          {
+            "question": "Ben slouches and his back hurts. What should he do?",
+            "options": [
+              "sit up straight",
+              "slouch even lower in the chair",
+              "play longer without any break",
+              "lie down on the keyboard"
+            ],
+            "correct_answer": "sit up straight"
+          },
+          {
+            "question": "Where should your back be?",
+            "options": [
+              "against the chair",
+              "far away from the chair, bent forward",
+              "on the floor",
+              "on the desk"
+            ],
+            "correct_answer": "against the chair"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🙏 GMRC — Pasasalamat sa mga Manggagawa ng Pamayanan\n\nMaraming **manggagawa** ang **tumutulong** sa ating pamayanan araw-araw! 👷\n\n## 👥 Sino Sila?\n- **Guro** — nagtuturo 👩‍🏫\n- **Doktor at nars** — nag-aalaga sa maysakit 🩺\n- **Magsasaka** — nagtatanim ng pagkain 🌾\n- **Basurero** — nangongolekta ng basura 🚛\n- **Pulis at bumbero** — nagbabantay at nagliligtas 🚒\n- **Tindero** — nagbebenta ng kailangan natin\n\n## 💐 Paano Magpasalamat?\n- Sabihing **\"Salamat po!\"**\n- **Ngumiti** at **bumati**\n- **Gumawa ng card** o liham\n- **Tumulong** — hal., itapon nang tama ang basura\n\n**Mahahalagang salita:** pasasalamat, manggagawa, pamayanan, paggalang",
+        "quiz": [
+          {
+            "question": "Sino ang nagtuturo sa paaralan?",
+            "options": [
+              "guro",
+              "bumbero",
+              "magsasaka",
+              "tindero"
+            ],
+            "correct_answer": "guro"
+          },
+          {
+            "question": "Sino ang nagtatanim ng ating pagkain?",
+            "options": [
+              "magsasaka",
+              "pulis",
+              "guro",
+              "nars"
+            ],
+            "correct_answer": "magsasaka"
+          },
+          {
+            "question": "Sino ang nangongolekta ng basura?",
+            "options": [
+              "basurero",
+              "doktor",
+              "guro",
+              "magsasaka"
+            ],
+            "correct_answer": "basurero"
+          },
+          {
+            "question": "Sino ang pumapatay ng sunog?",
+            "options": [
+              "bumbero",
+              "tindero",
+              "guro",
+              "magsasaka"
+            ],
+            "correct_answer": "bumbero"
+          },
+          {
+            "question": "Sino ang nag-aalaga sa maysakit sa ospital?",
+            "options": [
+              "nars",
+              "basurero",
+              "magsasaka",
+              "tindero"
+            ],
+            "correct_answer": "nars"
+          },
+          {
+            "question": "Ano ang sasabihin mo sa manggagawang tumulong sa iyo?",
+            "options": [
+              "Salamat po!",
+              "Bilisan mo naman, ang tagal mo!",
+              "Ayoko sa iyo, umalis ka na!",
+              "Wala"
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Paano mo matutulungan ang basurero?",
+            "options": [
+              "itapon nang tama ang basura",
+              "ikalat ang basura sa kalsada para may trabaho siya",
+              "sirain ang basurahan sa kanto",
+              "itago ang basura"
+            ],
+            "correct_answer": "itapon nang tama ang basura"
+          },
+          {
+            "question": "Alin ang paraan ng pasasalamat?",
+            "options": [
+              "gumawa ng card",
+              "sigawan ang manggagawa habang nagtatrabaho",
+              "huwag pansinin ang tumutulong sa iyo",
+              "magreklamo"
+            ],
+            "correct_answer": "gumawa ng card"
+          },
+          {
+            "question": "Bakit dapat tayong magpasalamat sa mga manggagawa?",
+            "options": [
+              "tinutulungan nila tayo",
+              "dahil wala silang ginagawa para sa pamayanan",
+              "dahil gusto lang nila ng regalo palagi",
+              "hindi kailangan"
+            ],
+            "correct_answer": "tinutulungan nila tayo"
+          },
+          {
+            "question": "Nakita mo ang guard ng paaralan sa umaga. Ano ang gagawin mo?",
+            "options": [
+              "ngumiti at bumati",
+              "dumaan nang hindi tumitingin o nagsasalita",
+              "tawanan siya kasama ng mga kaklase",
+              "tumakbo"
+            ],
+            "correct_answer": "ngumiti at bumati"
+          },
+          {
+            "question": "Sino ang nagbabantay para tayo ay ligtas?",
+            "options": [
+              "pulis",
+              "tindero ng isda sa palengke",
+              "magsasaka sa bukid",
+              "panadero"
+            ],
+            "correct_answer": "pulis"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa manggagawa?",
+            "options": [
+              "magsalita nang magalang",
+              "utusan sila nang pasigaw at walang \"po\"",
+              "pagtawanan ang kanilang trabaho",
+              "umiwas"
+            ],
+            "correct_answer": "magsalita nang magalang"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **Summary:** short, big ideas, your own words\n- Beginning (who, where) → Middle (problem) → End (solution)\n- **Lesson / moral:** what the story teaches\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A good summary tells ___.",
+            "options": [
+              "only the big ideas",
+              "every small thing that happened in the story",
+              "the color of each page",
+              "the author's age"
+            ],
+            "correct_answer": "only the big ideas"
+          },
+          {
+            "question": "Which part tells the problem?",
+            "options": [
+              "middle",
+              "beginning",
+              "the title on the cover",
+              "the last page number"
+            ],
+            "correct_answer": "middle"
+          },
+          {
+            "question": "Which part tells how the problem was fixed?",
+            "options": [
+              "end",
+              "beginning",
+              "middle",
+              "title"
+            ],
+            "correct_answer": "end"
+          },
+          {
+            "question": "Which part tells who is in the story?",
+            "options": [
+              "beginning",
+              "end",
+              "the lesson at the very end of the book",
+              "the back cover"
+            ],
+            "correct_answer": "beginning"
+          },
+          {
+            "question": "What do we call what a story teaches?",
+            "options": [
+              "the lesson",
+              "the title",
+              "the cover",
+              "the page"
+            ],
+            "correct_answer": "the lesson"
+          },
+          {
+            "question": "The tortoise was slow but did not stop, and he won. What is the lesson?",
+            "options": [
+              "Keep going and don't give up.",
+              "Rabbits are fast runners in every race they join.",
+              "Tortoises live in water and on land.",
+              "Racing is fun."
+            ],
+            "correct_answer": "Keep going and don't give up."
+          },
+          {
+            "question": "Is a summary long or short?",
+            "options": [
+              "short",
+              "longer than the story",
+              "as long as a whole book with many chapters",
+              "very, very long"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "Should you copy the story's sentences in a summary?",
+            "options": [
+              "no, use your own words",
+              "yes, copy every word exactly as written",
+              "yes, but only the longest sentences",
+              "copy the pictures"
+            ],
+            "correct_answer": "no, use your own words"
+          },
+          {
+            "question": "A girl's kite got stuck in a tree. Her dad helped get it down. What is the end?",
+            "options": [
+              "Dad got the kite down.",
+              "A girl had a red kite that she loved very much.",
+              "The kite got stuck in a tall tree.",
+              "It was windy."
+            ],
+            "correct_answer": "Dad got the kite down."
+          },
+          {
+            "question": "Which detail is too small for a summary?",
+            "options": [
+              "the girl wore blue socks",
+              "the kite got stuck",
+              "Dad helped her",
+              "she flew a kite"
+            ],
+            "correct_answer": "the girl wore blue socks"
+          },
+          {
+            "question": "Why do we write summaries?",
+            "options": [
+              "to tell the main points quickly",
+              "to make a story much longer and harder to read",
+              "to change the ending of the story",
+              "to draw"
+            ],
+            "correct_answer": "to tell the main points quickly"
+          },
+          {
+            "question": "A boy shared his lunch with a hungry friend. What is the lesson?",
+            "options": [
+              "Sharing is kind.",
+              "Lunch is eaten at twelve o'clock every day.",
+              "Friends should always bring their own lunch.",
+              "Food is tasty."
+            ],
+            "correct_answer": "Sharing is kind."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **Capacity:** how much a container holds\n- **mL** for small amounts · **L** for big amounts\n- **1 L = 1,000 mL**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What unit would you use for a cup of tea?",
+            "options": [
+              "milliliters",
+              "liters",
+              "meters",
+              "kilograms"
+            ],
+            "correct_answer": "milliliters"
+          },
+          {
+            "question": "What unit would you use for a water tank?",
+            "options": [
+              "liters",
+              "milliliters",
+              "centimeters",
+              "grams"
+            ],
+            "correct_answer": "liters"
+          },
+          {
+            "question": "A liter is the same as how many milliliters?",
+            "options": [
+              "1,000",
+              "10",
+              "100",
+              "1"
+            ],
+            "correct_answer": "1,000"
+          },
+          {
+            "question": "3 liters = ___ milliliters.",
+            "options": [
+              "3,000",
+              "300",
+              "30",
+              "3"
+            ],
+            "correct_answer": "3,000"
+          },
+          {
+            "question": "Which holds more water?",
+            "options": [
+              "a bucket",
+              "a small glass",
+              "a spoon",
+              "a bottle cap"
+            ],
+            "correct_answer": "a bucket"
+          },
+          {
+            "question": "Which holds less water?",
+            "options": [
+              "a cup",
+              "a pail",
+              "a drum",
+              "a bathtub"
+            ],
+            "correct_answer": "a cup"
+          },
+          {
+            "question": "Which is about 1 liter?",
+            "options": [
+              "a big water bottle",
+              "an eye dropper",
+              "a teaspoon",
+              "a whole swimming pool"
+            ],
+            "correct_answer": "a big water bottle"
+          },
+          {
+            "question": "You drank 200 mL of milk and 300 mL of juice. How much did you drink?",
+            "options": [
+              "500 mL",
+              "100 mL",
+              "600 mL",
+              "230 mL"
+            ],
+            "correct_answer": "500 mL"
+          },
+          {
+            "question": "A jug has 5 L of water. You use 2 L. How much is left?",
+            "options": [
+              "3 L",
+              "7 L",
+              "2 L",
+              "5 L"
+            ],
+            "correct_answer": "3 L"
+          },
+          {
+            "question": "Which is more: 1 L or 900 mL?",
+            "options": [
+              "1 L",
+              "900 mL",
+              "they are the same",
+              "neither"
+            ],
+            "correct_answer": "1 L"
+          },
+          {
+            "question": "A bottle holds 500 mL. How much do 2 bottles hold?",
+            "options": [
+              "1,000 mL",
+              "500 mL",
+              "250 mL",
+              "50 mL"
+            ],
+            "correct_answer": "1,000 mL"
+          },
+          {
+            "question": "Which word means how much a container holds?",
+            "options": [
+              "capacity",
+              "how long it is",
+              "how heavy it is",
+              "how tall it is"
+            ],
+            "correct_answer": "capacity"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Babala:** nagsasabi ng panganib → mag-ingat!\n- **Paunawa:** nagbibigay ng impormasyon o paalala\n- Makikita sa daan, paaralan, ospital, parke at tindahan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang nagsasabi ng panganib?",
+            "options": [
+              "babala",
+              "paunawa",
+              "kuwento",
+              "awit"
+            ],
+            "correct_answer": "babala"
+          },
+          {
+            "question": "Alin ang nagbibigay ng impormasyon?",
+            "options": [
+              "paunawa",
+              "babala",
+              "bugtong",
+              "tula"
+            ],
+            "correct_answer": "paunawa"
+          },
+          {
+            "question": "\"Mag-ingat! Mabangis na aso.\" Ano ito?",
+            "options": [
+              "babala",
+              "paunawa",
+              "tula",
+              "awit"
+            ],
+            "correct_answer": "babala"
+          },
+          {
+            "question": "\"Bukas ang klinika mula alas-otso.\" Ano ito?",
+            "options": [
+              "paunawa",
+              "babala",
+              "kuwento",
+              "bugtong"
+            ],
+            "correct_answer": "paunawa"
+          },
+          {
+            "question": "Nakita mo ang \"Bawal tumawid dito.\" Ano ang gagawin mo?",
+            "options": [
+              "tumawid sa tamang tawiran",
+              "tumawid agad kahit maraming sasakyan",
+              "tumakbo sa gitna ng kalsada",
+              "huwag pansinin ang karatula"
+            ],
+            "correct_answer": "tumawid sa tamang tawiran"
+          },
+          {
+            "question": "\"Basa ang pintura.\" Ano ang dapat gawin?",
+            "options": [
+              "huwag hawakan",
+              "hawakan para malaman kung tuyo na",
+              "sumandal agad sa pader",
+              "sulatan ito ng pangalan mo"
+            ],
+            "correct_answer": "huwag hawakan"
+          },
+          {
+            "question": "Saan mo makikita ang \"Tahimik po. May nagpapagaling.\"?",
+            "options": [
+              "sa ospital",
+              "sa palaruan sa parke kung saan masaya",
+              "sa palengke na maingay",
+              "sa beach"
+            ],
+            "correct_answer": "sa ospital"
+          },
+          {
+            "question": "Bakit may babala sa tabi ng ilog?",
+            "options": [
+              "para mag-ingat ang mga tao",
+              "para maglaro ang mga bata sa malalim na tubig",
+              "para gumanda lang ang ilog",
+              "wala"
+            ],
+            "correct_answer": "para mag-ingat ang mga tao"
+          },
+          {
+            "question": "Alin ang paunawa?",
+            "options": [
+              "Walang klase sa Lunes.",
+              "Huwag hawakan! May kuryente.",
+              "Mag-ingat! Matarik.",
+              "Bawal lumapit!"
+            ],
+            "correct_answer": "Walang klase sa Lunes."
+          },
+          {
+            "question": "Alin ang babala?",
+            "options": [
+              "Mag-ingat! Mainit ang kalan.",
+              "Magpupulong tayo bukas.",
+              "Bukas ang aklatan.",
+              "Salamat sa pagbisita."
+            ],
+            "correct_answer": "Mag-ingat! Mainit ang kalan."
+          },
+          {
+            "question": "Ano ang makukuha natin sa pagbasa ng paunawa?",
+            "options": [
+              "impormasyon",
+              "sakit at sugat sa katawan",
+              "gulo sa paaralan",
+              "wala"
+            ],
+            "correct_answer": "impormasyon"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag may nabasang babala?",
+            "options": [
+              "sundin ito",
+              "hindi pansinin at gawin ang gusto mo",
+              "pagtawanan ang karatula",
+              "itapon ito"
+            ],
+            "correct_answer": "sundin ito"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Soil:** top layer of ground · **Loam** best for plants · **Clay** sticky · **Sand** loose\n- **Rocks:** hard and solid · boulder (big), pebble (small)\n- Rocks break down into soil over a long time\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Where do plants grow?",
+            "options": [
+              "in soil",
+              "on top of hard rocks with no soil",
+              "inside a glass of milk",
+              "in the clouds"
+            ],
+            "correct_answer": "in soil"
+          },
+          {
+            "question": "Which soil is dark and soft?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "rock"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "Which soil feels sticky when wet?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "pebble"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil is found on the beach?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "mud pie"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Which is hard and solid?",
+            "options": [
+              "a rock",
+              "a pillow",
+              "water",
+              "air"
+            ],
+            "correct_answer": "a rock"
+          },
+          {
+            "question": "Which is bigger?",
+            "options": [
+              "a boulder",
+              "a pebble",
+              "a grain of sand",
+              "a seed"
+            ],
+            "correct_answer": "a boulder"
+          },
+          {
+            "question": "Rocks turn into soil ___.",
+            "options": [
+              "very slowly",
+              "in one minute",
+              "in one day",
+              "never"
+            ],
+            "correct_answer": "very slowly"
+          },
+          {
+            "question": "What is a good use for soil?",
+            "options": [
+              "planting vegetables",
+              "building tall buildings with only soil",
+              "making a window",
+              "cooking"
+            ],
+            "correct_answer": "planting vegetables"
+          },
+          {
+            "question": "What is a good use for rocks?",
+            "options": [
+              "making walls",
+              "planting seeds in them",
+              "drinking",
+              "wearing"
+            ],
+            "correct_answer": "making walls"
+          },
+          {
+            "question": "Water flows fast through which soil?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "rock"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "A farmer wants to plant corn. Which soil should he pick?",
+            "options": [
+              "loam",
+              "sand from the beach",
+              "sticky clay",
+              "pebbles"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "What is a pebble?",
+            "options": [
+              "a small rock",
+              "a big mountain",
+              "a kind of soil that is wet",
+              "a seed"
+            ],
+            "correct_answer": "a small rock"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Magtanim ng puno · itapon ang basura sa tamang lalagyan · paghiwalayin ang basura\n- Huwag magtapon sa ilog at kanal · magtipid ng tubig at kuryente\n- Iwasan ang pagsunog ng basura\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang tamang gawin sa basura?",
+            "options": [
+              "paghiwalayin ang nabubulok at di-nabubulok",
+              "ihalo ang lahat at itapon sa ilog",
+              "sunugin sa bakuran tuwing gabi",
+              "itago sa ilalim ng kama"
+            ],
+            "correct_answer": "paghiwalayin ang nabubulok at di-nabubulok"
+          },
+          {
+            "question": "Ano ang naibibigay ng mga puno?",
+            "options": [
+              "malinis na hangin",
+              "maraming basura at dumi sa kalsada",
+              "baha at init sa paligid",
+              "usok"
+            ],
+            "correct_answer": "malinis na hangin"
+          },
+          {
+            "question": "Alin ang di-nabubulok na basura?",
+            "options": [
+              "bote ng plastik",
+              "balat ng mangga",
+              "tirang kanin",
+              "dahon"
+            ],
+            "correct_answer": "bote ng plastik"
+          },
+          {
+            "question": "Bakit masama ang pagsunog ng basura?",
+            "options": [
+              "dumudumi ang hangin",
+              "dahil lumilinis ang hangin sa paligid",
+              "dahil nawawala ang mga peste at walang epekto",
+              "hindi ito masama"
+            ],
+            "correct_answer": "dumudumi ang hangin"
+          },
+          {
+            "question": "Ano ang mangyayari kapag barado ang kanal?",
+            "options": [
+              "babaha",
+              "lilinis ang paligid ng barangay",
+              "dadami ang isda sa kanal",
+              "walang mangyayari"
+            ],
+            "correct_answer": "babaha"
+          },
+          {
+            "question": "Paano makatitipid ng kuryente?",
+            "options": [
+              "patayin ang bentilador kapag aalis",
+              "iwanang bukas ang ilaw sa kuwarto buong araw",
+              "buksan ang lahat ng appliances",
+              "magcharge buong gabi"
+            ],
+            "correct_answer": "patayin ang bentilador kapag aalis"
+          },
+          {
+            "question": "Paano makatitipid ng tubig?",
+            "options": [
+              "gumamit ng tabo sa paliligo",
+              "buksan ang gripo at iwanan nang matagal",
+              "maglaro gamit ang hose buong hapon",
+              "maghugas nang paulit-ulit"
+            ],
+            "correct_answer": "gumamit ng tabo sa paliligo"
+          },
+          {
+            "question": "Sino ang dapat mangalaga sa kalikasan?",
+            "options": [
+              "lahat tayo",
+              "ang mga puno at halaman lamang",
+              "ang mga hayop sa gubat",
+              "ang mga guro lamang"
+            ],
+            "correct_answer": "lahat tayo"
+          },
+          {
+            "question": "Ano ang maaari mong itanim sa bakuran?",
+            "options": [
+              "gulay o puno",
+              "plastik at lata na gamit na",
+              "bato at semento",
+              "basura"
+            ],
+            "correct_answer": "gulay o puno"
+          },
+          {
+            "question": "May nakita kang basura sa daan. Ano ang gagawin mo?",
+            "options": [
+              "pulutin at itapon sa basurahan",
+              "sipain ito papunta sa kanal",
+              "hayaan na lang para iba ang pumulot",
+              "dagdagan pa"
+            ],
+            "correct_answer": "pulutin at itapon sa basurahan"
+          },
+          {
+            "question": "Bakit dapat malinis ang ilog?",
+            "options": [
+              "dahil dito nakatira ang mga isda",
+              "para mas maraming basura ang matapon doon",
+              "para dumami ang lamok at peste",
+              "hindi kailangan"
+            ],
+            "correct_answer": "dahil dito nakatira ang mga isda"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng malinis na komunidad?",
+            "options": [
+              "malusog ang mga tao",
+              "dumadami ang sakit at lamok",
+              "bumabaho ang paligid",
+              "nag-aaway ang tao"
+            ],
+            "correct_answer": "malusog ang mga tao"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Sit up straight · feet flat · back on the chair\n- Screen at eye level, an arm's length away\n- **20-20-20:** every 20 minutes, look 20 feet away for 20 seconds\n- Stand up and stretch · blink often\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "How should you sit at the computer?",
+            "options": [
+              "up straight",
+              "bent forward with your nose on the screen",
+              "sideways with your feet on the desk",
+              "upside down"
+            ],
+            "correct_answer": "up straight"
+          },
+          {
+            "question": "How far away should a tablet be from your eyes?",
+            "options": [
+              "about an arm's length",
+              "touching your nose",
+              "across the street",
+              "in another room"
+            ],
+            "correct_answer": "about an arm's length"
+          },
+          {
+            "question": "In the 20-20-20 rule, how often do you rest your eyes?",
+            "options": [
+              "every 20 minutes",
+              "every 20 days",
+              "once a year",
+              "never"
+            ],
+            "correct_answer": "every 20 minutes"
+          },
+          {
+            "question": "What do you look at during an eye break?",
+            "options": [
+              "something far away",
+              "the screen, even closer than before",
+              "the brightest light in the room",
+              "nothing, close your eyes forever"
+            ],
+            "correct_answer": "something far away"
+          },
+          {
+            "question": "What helps dry eyes?",
+            "options": [
+              "blinking",
+              "staring without blinking",
+              "rubbing them with dirty hands",
+              "using gadgets longer"
+            ],
+            "correct_answer": "blinking"
+          },
+          {
+            "question": "Your neck feels stiff after using the computer. What can help?",
+            "options": [
+              "stretch",
+              "keep looking down for another hour",
+              "bend your neck lower",
+              "play more games"
+            ],
+            "correct_answer": "stretch"
+          },
+          {
+            "question": "Where should your shoulders be?",
+            "options": [
+              "relaxed",
+              "pulled up high near your ears",
+              "pushed forward toward the screen",
+              "on the table"
+            ],
+            "correct_answer": "relaxed"
+          },
+          {
+            "question": "Which is a bad habit?",
+            "options": [
+              "using a gadget for hours without a break",
+              "sitting up straight",
+              "taking eye breaks",
+              "stretching every hour"
+            ],
+            "correct_answer": "using a gadget for hours without a break"
+          },
+          {
+            "question": "Where should you look when the screen is set up right?",
+            "options": [
+              "straight ahead",
+              "far down at your lap",
+              "up at the ceiling",
+              "behind you"
+            ],
+            "correct_answer": "straight ahead"
+          },
+          {
+            "question": "Why take breaks from screens?",
+            "options": [
+              "to rest your eyes and body",
+              "to make the battery bigger and stronger",
+              "to make the screen brighter",
+              "no reason"
+            ],
+            "correct_answer": "to rest your eyes and body"
+          },
+          {
+            "question": "Ana uses her tablet in bed, lying on her tummy. What should she do?",
+            "options": [
+              "sit up at a table",
+              "keep lying down for many hours",
+              "hold it closer to her eyes",
+              "turn off the lights"
+            ],
+            "correct_answer": "sit up at a table"
+          },
+          {
+            "question": "What should touch the floor when you sit?",
+            "options": [
+              "your feet",
+              "your elbows",
+              "your head",
+              "nothing"
+            ],
+            "correct_answer": "your feet"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Guro · doktor at nars · magsasaka · basurero · pulis at bumbero · tindero\n- Magpasalamat: \"Salamat po!\" · ngumiti · gumawa ng card · tumulong\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang nagtatanim ng palay?",
+            "options": [
+              "magsasaka",
+              "bumbero",
+              "nars",
+              "guro"
+            ],
+            "correct_answer": "magsasaka"
+          },
+          {
+            "question": "Sino ang tumutulong kapag may sunog?",
+            "options": [
+              "bumbero",
+              "tindero",
+              "magsasaka",
+              "guro"
+            ],
+            "correct_answer": "bumbero"
+          },
+          {
+            "question": "Sino ang tumitingin sa atin kapag may sakit?",
+            "options": [
+              "doktor",
+              "basurero",
+              "magsasaka",
+              "tindero"
+            ],
+            "correct_answer": "doktor"
+          },
+          {
+            "question": "Sino ang nagbebenta ng gulay sa palengke?",
+            "options": [
+              "tindero",
+              "pulis",
+              "bumbero",
+              "doktor"
+            ],
+            "correct_answer": "tindero"
+          },
+          {
+            "question": "Ano ang sasabihin mo sa nars na nag-alaga sa iyo?",
+            "options": [
+              "Salamat po!",
+              "Ang sakit naman ng ginawa mo!",
+              "Umalis ka na diyan!",
+              "Wala"
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Paano magpapasalamat sa iyong guro?",
+            "options": [
+              "gumawa ng card para sa kaniya",
+              "huwag makinig habang nagtuturo siya",
+              "mag-ingay sa klase buong araw",
+              "magtago"
+            ],
+            "correct_answer": "gumawa ng card para sa kaniya"
+          },
+          {
+            "question": "Bakit mahalaga ang basurero?",
+            "options": [
+              "pinapanatili niyang malinis ang paligid",
+              "dahil siya ang nagdadala ng basura sa bahay mo",
+              "dahil wala siyang ginagawang trabaho",
+              "hindi siya mahalaga"
+            ],
+            "correct_answer": "pinapanatili niyang malinis ang paligid"
+          },
+          {
+            "question": "Alin ang HINDI pagpapasalamat?",
+            "options": [
+              "sigawan ang tindero",
+              "ngumiti sa guard",
+              "bumati sa guro",
+              "gumawa ng card"
+            ],
+            "correct_answer": "sigawan ang tindero"
+          },
+          {
+            "question": "Paano mo matutulungan ang mga manggagawa?",
+            "options": [
+              "sumunod sa mga patakaran",
+              "guluhin sila habang nagtatrabaho",
+              "sirain ang kanilang mga gamit",
+              "magreklamo palagi"
+            ],
+            "correct_answer": "sumunod sa mga patakaran"
+          },
+          {
+            "question": "Ano ang dapat sabihin sa pagtawag sa nakatatandang manggagawa?",
+            "options": [
+              "po at opo",
+              "hoy, ikaw diyan, bilisan mo",
+              "walang sasabihin kahit kailan",
+              "sumigaw"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Sino ang nagbabantay sa trapiko sa kalsada?",
+            "options": [
+              "pulis trapiko",
+              "magsasaka sa bukid",
+              "panadero sa tindahan",
+              "nars"
+            ],
+            "correct_answer": "pulis trapiko"
+          },
+          {
+            "question": "Ano ang nararamdaman ng manggagawa kapag pinasalamatan?",
+            "options": [
+              "masaya",
+              "galit na galit at malungkot",
+              "pagod at inis sa iyo",
+              "wala"
+            ],
+            "correct_answer": "masaya"
+          }
+        ]
+      }
+    }
+  }
+}
