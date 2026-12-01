@@ -1,0 +1,1639 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-31",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 👉 English — This, That, These, Those\n\nThese words **point** to things! 👆\n\n## 🤏 Near Me\n- **this** — one thing: *This is my cup.*\n- **these** — many things: *These are my shoes.*\n\n## 👋 Far From Me\n- **that** — one thing: *That is a bird.*\n- **those** — many things: *Those are stars.*\n\n## 💡 Tip\n- One thing → **this** or **that**\n- Many things → **these** or **those**\n\n**Key words:** this, that, these, those",
+        "quiz": [
+          {
+            "question": "You hold one ball. \"___ is my ball.\"",
+            "options": [
+              "This",
+              "Those",
+              "These"
+            ],
+            "correct_answer": "This"
+          },
+          {
+            "question": "A plane is far in the sky. \"___ is a plane.\"",
+            "options": [
+              "That",
+              "These",
+              "This"
+            ],
+            "correct_answer": "That"
+          },
+          {
+            "question": "You hold two pencils. \"___ are my pencils.\"",
+            "options": [
+              "These",
+              "That",
+              "This"
+            ],
+            "correct_answer": "These"
+          },
+          {
+            "question": "Birds are far on a tree. \"___ are birds.\"",
+            "options": [
+              "Those",
+              "This",
+              "These"
+            ],
+            "correct_answer": "Those"
+          },
+          {
+            "question": "Which word is for ONE thing NEAR you?",
+            "options": [
+              "this",
+              "those",
+              "these"
+            ],
+            "correct_answer": "this"
+          },
+          {
+            "question": "Which word is for MANY things FAR away?",
+            "options": [
+              "those",
+              "this",
+              "that"
+            ],
+            "correct_answer": "those"
+          },
+          {
+            "question": "Which word is for ONE thing FAR away?",
+            "options": [
+              "that",
+              "these",
+              "this"
+            ],
+            "correct_answer": "that"
+          },
+          {
+            "question": "Which word is for MANY things NEAR you?",
+            "options": [
+              "these",
+              "that",
+              "those"
+            ],
+            "correct_answer": "these"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "These are my toys.",
+              "This are my toys.",
+              "That are my toys."
+            ],
+            "correct_answer": "These are my toys."
+          },
+          {
+            "question": "You point to a far house. What do you say?",
+            "options": [
+              "\"That is a house.\"",
+              "\"These is a house.\"",
+              "\"Those is a house.\""
+            ],
+            "correct_answer": "\"That is a house.\""
+          },
+          {
+            "question": "You hold three apples. What do you say?",
+            "options": [
+              "\"These are apples.\"",
+              "\"This are apples.\"",
+              "\"That are apples.\""
+            ],
+            "correct_answer": "\"These are apples.\""
+          },
+          {
+            "question": "Stars are in the sky. What do you say?",
+            "options": [
+              "\"Those are stars.\"",
+              "\"These is stars.\"",
+              "\"This are stars.\"",
+              "\"This is a star in my hand.\""
+            ],
+            "correct_answer": "\"Those are stars.\""
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📅 Mathematics — Days, Weeks and the Calendar\n\nA **calendar** helps us know the **day** and **date**! 🗓️\n\n## 📆 Days of the Week\n**Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday**\n- There are **7 days** in a week\n\n## 🗓️ Months of the Year\n**January, February, March, April, May, June, July, August, September, October, November, December**\n- There are **12 months** in a year\n\n## 🔢 Fun Facts\n- Most months have **30 or 31** days\n- **February** has **28** days (29 in a leap year)\n- A year has **365** days\n\n## 🔍 Reading a Calendar\nFind the **month**, then the **date**, then look up to see the **day**.\n\n**Key words:** day, week, month, year, calendar, date",
+        "quiz": [
+          {
+            "question": "How many days are in a week?",
+            "options": [
+              "7",
+              "5",
+              "10",
+              "12"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "How many months are in a year?",
+            "options": [
+              "12",
+              "7",
+              "10",
+              "30"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "What day comes after Monday?",
+            "options": [
+              "Tuesday",
+              "Sunday",
+              "Friday"
+            ],
+            "correct_answer": "Tuesday"
+          },
+          {
+            "question": "What day comes before Saturday?",
+            "options": [
+              "Friday",
+              "Sunday",
+              "Monday"
+            ],
+            "correct_answer": "Friday"
+          },
+          {
+            "question": "What is the first month of the year?",
+            "options": [
+              "January",
+              "December",
+              "June"
+            ],
+            "correct_answer": "January"
+          },
+          {
+            "question": "What is the last month of the year?",
+            "options": [
+              "December",
+              "January",
+              "November"
+            ],
+            "correct_answer": "December"
+          },
+          {
+            "question": "Which month has only 28 or 29 days?",
+            "options": [
+              "February",
+              "March",
+              "July"
+            ],
+            "correct_answer": "February"
+          },
+          {
+            "question": "What month comes after March?",
+            "options": [
+              "April",
+              "May",
+              "February"
+            ],
+            "correct_answer": "April"
+          },
+          {
+            "question": "Today is Wednesday. What day is tomorrow?",
+            "options": [
+              "Thursday",
+              "Tuesday",
+              "Friday"
+            ],
+            "correct_answer": "Thursday"
+          },
+          {
+            "question": "How many days are in 2 weeks?",
+            "options": [
+              "14",
+              "7",
+              "12",
+              "21"
+            ],
+            "correct_answer": "14"
+          },
+          {
+            "question": "Christmas is on December 25. What month is it in?",
+            "options": [
+              "December",
+              "November",
+              "January"
+            ],
+            "correct_answer": "December"
+          },
+          {
+            "question": "Which days have no school for most kids?",
+            "options": [
+              "Saturday and Sunday",
+              "Monday and Tuesday",
+              "Wednesday and Thursday"
+            ],
+            "correct_answer": "Saturday and Sunday"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔁 Filipino — Magkasingkahulugan\n\nAng **magkasingkahulugan** ay mga salitang **pareho ang ibig sabihin**! 🤝\n\n## ✏️ Mga Halimbawa\n- **maganda** = **marikit**\n- **masaya** = **maligaya**\n- **malaki** = **malawak** (para sa lugar)\n- **mabilis** = **matulin**\n- **matalino** = **marunong**\n- **bahay** = **tahanan**\n- **ina** = **nanay**\n\n## 💡 Gamit\nPara hindi paulit-ulit ang salita sa ating sinasabi o isinusulat.\n\n**Mahahalagang salita:** magkasingkahulugan, pareho, kahulugan",
+        "quiz": [
+          {
+            "question": "Ano ang magkasingkahulugan?",
+            "options": [
+              "pareho ang kahulugan",
+              "magkaiba ang kahulugan",
+              "magkatunog"
+            ],
+            "correct_answer": "pareho ang kahulugan"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"maganda\"?",
+            "options": [
+              "marikit",
+              "pangit",
+              "maliit"
+            ],
+            "correct_answer": "marikit"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"masaya\"?",
+            "options": [
+              "maligaya",
+              "malungkot",
+              "galit"
+            ],
+            "correct_answer": "maligaya"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"mabilis\"?",
+            "options": [
+              "matulin",
+              "mabagal",
+              "mabigat"
+            ],
+            "correct_answer": "matulin"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"bahay\"?",
+            "options": [
+              "tahanan",
+              "paaralan",
+              "palengke"
+            ],
+            "correct_answer": "tahanan"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"matalino\"?",
+            "options": [
+              "marunong",
+              "tamad",
+              "mahina"
+            ],
+            "correct_answer": "marunong"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"ina\"?",
+            "options": [
+              "nanay",
+              "tatay",
+              "lola"
+            ],
+            "correct_answer": "nanay"
+          },
+          {
+            "question": "Alin ang magkasingkahulugan?",
+            "options": [
+              "masaya — maligaya",
+              "masaya — malungkot",
+              "malaki — maliit"
+            ],
+            "correct_answer": "masaya — maligaya"
+          },
+          {
+            "question": "\"Matulin tumakbo ang kabayo.\" Ano ang kahulugan ng matulin?",
+            "options": [
+              "mabilis",
+              "mabagal",
+              "mataba"
+            ],
+            "correct_answer": "mabilis"
+          },
+          {
+            "question": "\"Marikit ang bulaklak.\" Ano ang kahulugan ng marikit?",
+            "options": [
+              "maganda",
+              "pangit",
+              "malanta"
+            ],
+            "correct_answer": "maganda"
+          },
+          {
+            "question": "Alin ang HINDI magkasingkahulugan?",
+            "options": [
+              "mataas — mababa",
+              "bahay — tahanan",
+              "ina — nanay"
+            ],
+            "correct_answer": "mataas — mababa"
+          },
+          {
+            "question": "Bakit gumagamit ng magkasingkahulugan?",
+            "options": [
+              "Para hindi paulit-ulit ang salita",
+              "Para humaba ang kuwento",
+              "Para malito ang bumabasa"
+            ],
+            "correct_answer": "Para hindi paulit-ulit ang salita"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🧊 Science — Melting and Freezing\n\nWater can **change**! 💧❄️\n\n## 🔥 Melting\nA **solid** turns into a **liquid** when it gets **warm**.\n- Ice → water\n- Ice cream melts in the sun 🍦\n- Butter melts in a hot pan 🧈\n\n## ❄️ Freezing\nA **liquid** turns into a **solid** when it gets **very cold**.\n- Water → ice (in the freezer)\n- Juice → ice pop 🍭\n\n## 🔄 They Go Back and Forth!\nIce can melt into water. Water can freeze into ice again.\n\n**Key words:** melt, freeze, solid, liquid, warm, cold",
+        "quiz": [
+          {
+            "question": "What happens to ice in the sun?",
+            "options": [
+              "It melts.",
+              "It freezes.",
+              "It grows bigger."
+            ],
+            "correct_answer": "It melts."
+          },
+          {
+            "question": "What happens to water in the freezer?",
+            "options": [
+              "It freezes.",
+              "It melts.",
+              "It turns into air."
+            ],
+            "correct_answer": "It freezes."
+          },
+          {
+            "question": "Melting changes a solid into a ___.",
+            "options": [
+              "liquid",
+              "rock",
+              "toy"
+            ],
+            "correct_answer": "liquid"
+          },
+          {
+            "question": "Freezing changes a liquid into a ___.",
+            "options": [
+              "solid",
+              "gas",
+              "cloud"
+            ],
+            "correct_answer": "solid"
+          },
+          {
+            "question": "What makes things melt?",
+            "options": [
+              "heat",
+              "cold",
+              "wind"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "What makes things freeze?",
+            "options": [
+              "cold",
+              "heat",
+              "light"
+            ],
+            "correct_answer": "cold"
+          },
+          {
+            "question": "Which will melt fast on a hot day?",
+            "options": [
+              "ice cream",
+              "a rock",
+              "a spoon"
+            ],
+            "correct_answer": "ice cream"
+          },
+          {
+            "question": "How do we make ice pops?",
+            "options": [
+              "Freeze juice.",
+              "Melt juice.",
+              "Boil juice.",
+              "Put juice in the sun all day."
+            ],
+            "correct_answer": "Freeze juice."
+          },
+          {
+            "question": "Butter is put in a hot pan. What happens?",
+            "options": [
+              "It melts.",
+              "It freezes.",
+              "It becomes ice."
+            ],
+            "correct_answer": "It melts."
+          },
+          {
+            "question": "Can melted ice become ice again?",
+            "options": [
+              "Yes, if we freeze it.",
+              "No, never.",
+              "Only if we heat it."
+            ],
+            "correct_answer": "Yes, if we freeze it."
+          },
+          {
+            "question": "Where does water freeze at home?",
+            "options": [
+              "in the freezer",
+              "on the stove",
+              "in the sun",
+              "in a hot pot on the stove"
+            ],
+            "correct_answer": "in the freezer"
+          },
+          {
+            "question": "Which is a solid?",
+            "options": [
+              "ice",
+              "water",
+              "juice"
+            ],
+            "correct_answer": "ice"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🏞️ Makabansa — Pag-aalaga sa mga Pampublikong Lugar\n\nAng **pampublikong lugar** ay para sa **lahat**! Kaya dapat natin itong **alagaan**. 🌳\n\n## 📍 Mga Halimbawa\n- **Parke** 🌳\n- **Palaruan** 🛝\n- **Silid-aklatan** 📚\n- **Plaza**\n- **Health center** 🏥\n\n## ✅ Paano Mag-alaga?\n- **Itapon** ang basura sa basurahan\n- **Huwag sulatan** o **sirain** ang upuan at pader\n- **Huwag pumitas** ng bulaklak\n- **Pumila** at **maghintay** ng pagkakataon\n- **Mag-ingat** sa paggamit ng gamit\n\n## 💡 Bakit?\nPara **malinis**, **maganda** at **magamit pa** ng ibang tao.\n\n**Mahahalagang salita:** pampublikong lugar, parke, alagaan, basura",
+        "quiz": [
+          {
+            "question": "Para kanino ang pampublikong lugar?",
+            "options": [
+              "para sa lahat",
+              "para sa iisang tao",
+              "para sa hayop lang"
+            ],
+            "correct_answer": "para sa lahat"
+          },
+          {
+            "question": "Alin ang pampublikong lugar?",
+            "options": [
+              "parke",
+              "kuwarto mo",
+              "kusina ninyo"
+            ],
+            "correct_answer": "parke"
+          },
+          {
+            "question": "Saan dapat itapon ang balat ng kendi sa parke?",
+            "options": [
+              "sa basurahan",
+              "sa damuhan",
+              "sa upuan",
+              "sa ilalim ng puno sa parke"
+            ],
+            "correct_answer": "sa basurahan"
+          },
+          {
+            "question": "Ano ang HINDI dapat gawin sa pader ng plaza?",
+            "options": [
+              "sulatan",
+              "tingnan",
+              "dumaan sa tabi"
+            ],
+            "correct_answer": "sulatan"
+          },
+          {
+            "question": "May magandang bulaklak sa parke. Ano ang gagawin mo?",
+            "options": [
+              "Tingnan lang",
+              "Pitasin",
+              "Tapakan"
+            ],
+            "correct_answer": "Tingnan lang"
+          },
+          {
+            "question": "Maraming bata sa duyan sa palaruan. Ano ang gagawin mo?",
+            "options": [
+              "Pumila at maghintay",
+              "Itulak sila",
+              "Umiyak",
+              "Umupo sa duyan buong araw"
+            ],
+            "correct_answer": "Pumila at maghintay"
+          },
+          {
+            "question": "Paano kumilos sa silid-aklatan?",
+            "options": [
+              "tahimik",
+              "maingay",
+              "tumatakbo"
+            ],
+            "correct_answer": "tahimik"
+          },
+          {
+            "question": "Bakit dapat alagaan ang pampublikong lugar?",
+            "options": [
+              "Para magamit pa ng iba",
+              "Para tayo lang ang gumamit",
+              "Para masira"
+            ],
+            "correct_answer": "Para magamit pa ng iba"
+          },
+          {
+            "question": "Nakita mong may kalat sa palaruan. Ano ang mabuting gawin?",
+            "options": [
+              "Pulutin at itapon",
+              "Dagdagan pa",
+              "Sipain"
+            ],
+            "correct_answer": "Pulutin at itapon"
+          },
+          {
+            "question": "Alin ang mabuting gawi sa parke?",
+            "options": [
+              "Gamitin nang maingat ang upuan",
+              "Tumayo sa upuan",
+              "Sirain ang ilaw"
+            ],
+            "correct_answer": "Gamitin nang maingat ang upuan"
+          },
+          {
+            "question": "Ano ang mangyayari kung lahat ay nagkakalat sa parke?",
+            "options": [
+              "Dudumi at babaho ito",
+              "Gaganda ito",
+              "Lalaki ito",
+              "Magiging masaya ang lahat ng tao"
+            ],
+            "correct_answer": "Dudumi at babaho ito"
+          },
+          {
+            "question": "Sino ang dapat mag-alaga sa pampublikong lugar?",
+            "options": [
+              "lahat tayo",
+              "ang Kapitan lang",
+              "walang dapat mag-alaga"
+            ],
+            "correct_answer": "lahat tayo"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🖱️ Computer — Using the Mouse: Click, Double-Click, Drag\n\nThe **mouse** helps us tell the computer what to do! 🐭\n\n## 👆 Click\nPress the **left button once**.\n- To **choose** or **select** something\n\n## 👆👆 Double-Click\nPress the left button **two times fast**.\n- To **open** a file or program\n\n## ✋ Drag\n**Hold** the left button, **move** the mouse, then **let go**.\n- To **move** things on the screen\n\n## 🖐️ Holding the Mouse\n- Put your **hand** on top\n- **Pointer finger** on the left button\n- Move it **gently**\n\n**Key words:** mouse, click, double-click, drag, pointer",
+        "quiz": [
+          {
+            "question": "What is a click?",
+            "options": [
+              "press the button once",
+              "press it three times",
+              "shake the mouse",
+              "press it with your whole hand"
+            ],
+            "correct_answer": "press the button once"
+          },
+          {
+            "question": "What is a double-click?",
+            "options": [
+              "press two times fast",
+              "press once slowly",
+              "lift the mouse"
+            ],
+            "correct_answer": "press two times fast"
+          },
+          {
+            "question": "How do you open a file?",
+            "options": [
+              "double-click it",
+              "shake the mouse",
+              "turn off the computer"
+            ],
+            "correct_answer": "double-click it"
+          },
+          {
+            "question": "How do you move a picture on the screen?",
+            "options": [
+              "drag it",
+              "blow on it",
+              "tap the screen hard"
+            ],
+            "correct_answer": "drag it"
+          },
+          {
+            "question": "What do you do FIRST when you drag?",
+            "options": [
+              "hold the button",
+              "let go",
+              "close the computer"
+            ],
+            "correct_answer": "hold the button"
+          },
+          {
+            "question": "Which finger goes on the left button?",
+            "options": [
+              "pointer finger",
+              "thumb",
+              "pinky toe"
+            ],
+            "correct_answer": "pointer finger"
+          },
+          {
+            "question": "How should you move the mouse?",
+            "options": [
+              "gently",
+              "very hard",
+              "by throwing it"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "You want to choose one picture. What do you do?",
+            "options": [
+              "click it once",
+              "double-click it",
+              "drag it away"
+            ],
+            "correct_answer": "click it once"
+          },
+          {
+            "question": "What do you do LAST when you drag?",
+            "options": [
+              "let go of the button",
+              "hold the button",
+              "turn off the mouse",
+              "press the button again and again"
+            ],
+            "correct_answer": "let go of the button"
+          },
+          {
+            "question": "What moves on the screen when you move the mouse?",
+            "options": [
+              "the pointer",
+              "the keyboard",
+              "the speaker"
+            ],
+            "correct_answer": "the pointer"
+          },
+          {
+            "question": "Where should your hand be on the mouse?",
+            "options": [
+              "on top of it",
+              "under it",
+              "far from it"
+            ],
+            "correct_answer": "on top of it"
+          },
+          {
+            "question": "You want to open a game. What do you do?",
+            "options": [
+              "double-click its icon",
+              "drag the screen",
+              "shake the mouse fast",
+              "hit the keyboard with both hands"
+            ],
+            "correct_answer": "double-click its icon"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🎉 GMRC — Mga Pambansang Pagdiriwang\n\nMay mga **espesyal na araw** na ipinagdiriwang ng buong **Pilipinas**! 🇵🇭\n\n## 📅 Ilan sa mga Pambansang Pagdiriwang\n- **Bagong Taon** — Enero 1\n- **Araw ng Kagitingan** — Abril 9\n- **Araw ng Kalayaan** — Hunyo 12 🇵🇭\n- **Araw ng mga Bayani** — huling Lunes ng Agosto\n- **Araw ni Bonifacio** — Nobyembre 30\n- **Pasko** — Disyembre 25 🎄\n- **Araw ni Rizal** — Disyembre 30\n\n## 🙌 Paano Makibahagi?\n- **Makinig** sa kuwento ng araw na iyon\n- **Igalang** ang watawat at Lupang Hinirang\n- **Makisali** sa programa sa paaralan\n- **Magdiwang** kasama ang pamilya\n\n**Mahahalagang salita:** pagdiriwang, kalayaan, bayani, watawat",
+        "quiz": [
+          {
+            "question": "Kailan ang Araw ng Kalayaan?",
+            "options": [
+              "Hunyo 12",
+              "Disyembre 25",
+              "Enero 1"
+            ],
+            "correct_answer": "Hunyo 12"
+          },
+          {
+            "question": "Kailan ang Pasko?",
+            "options": [
+              "Disyembre 25",
+              "Hunyo 12",
+              "Abril 9"
+            ],
+            "correct_answer": "Disyembre 25"
+          },
+          {
+            "question": "Kailan ang Araw ni Rizal?",
+            "options": [
+              "Disyembre 30",
+              "Nobyembre 30",
+              "Hunyo 12"
+            ],
+            "correct_answer": "Disyembre 30"
+          },
+          {
+            "question": "Kailan ang Araw ni Bonifacio?",
+            "options": [
+              "Nobyembre 30",
+              "Disyembre 30",
+              "Enero 1"
+            ],
+            "correct_answer": "Nobyembre 30"
+          },
+          {
+            "question": "Anong araw ang Enero 1?",
+            "options": [
+              "Bagong Taon",
+              "Pasko",
+              "Araw ng Kalayaan"
+            ],
+            "correct_answer": "Bagong Taon"
+          },
+          {
+            "question": "Ano ang ginagawa natin kapag inaawit ang Lupang Hinirang?",
+            "options": [
+              "Tumayo nang tuwid",
+              "Maglaro",
+              "Kumain",
+              "Umupo at makipagkuwentuhan"
+            ],
+            "correct_answer": "Tumayo nang tuwid"
+          },
+          {
+            "question": "May programa sa paaralan para sa Araw ng mga Bayani. Ano ang gagawin mo?",
+            "options": [
+              "Makisali at makinig",
+              "Umuwi na lang",
+              "Mag-ingay",
+              "Manood lang ng cellphone sa likod"
+            ],
+            "correct_answer": "Makisali at makinig"
+          },
+          {
+            "question": "Bakit natin ipinagdiriwang ang Araw ng Kalayaan?",
+            "options": [
+              "Para alalahanin ang kalayaan ng bansa",
+              "Para lang walang pasok",
+              "Para kumain lang"
+            ],
+            "correct_answer": "Para alalahanin ang kalayaan ng bansa"
+          },
+          {
+            "question": "Alin ang paggalang sa watawat?",
+            "options": [
+              "Huwag itong itapon sa sahig",
+              "Gawin itong basahan",
+              "Sulatan ito",
+              "Ilagay ito sa ilalim ng mesa"
+            ],
+            "correct_answer": "Huwag itong itapon sa sahig"
+          },
+          {
+            "question": "Sino ang inaalala tuwing Araw ng mga Bayani?",
+            "options": [
+              "ang mga bayani ng bansa",
+              "ang mga artista",
+              "ang mga atleta lang",
+              "ang mga artista sa telebisyon at radyo"
+            ],
+            "correct_answer": "ang mga bayani ng bansa"
+          },
+          {
+            "question": "Paano ipinagdiriwang ng pamilya ang Pasko?",
+            "options": [
+              "Sama-samang nagdiriwang",
+              "Nag-aaway",
+              "Natutulog buong araw",
+              "Hiwa-hiwalay na kumakain sa kuwarto"
+            ],
+            "correct_answer": "Sama-samang nagdiriwang"
+          },
+          {
+            "question": "Ano ang dapat maramdaman sa pambansang pagdiriwang?",
+            "options": [
+              "pagmamalaki sa bansa",
+              "inis",
+              "takot"
+            ],
+            "correct_answer": "pagmamalaki sa bansa"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **this** — one, near · **these** — many, near\n- **that** — one, far · **those** — many, far\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "You hold one doll. \"___ is my doll.\"",
+            "options": [
+              "This",
+              "These",
+              "Those"
+            ],
+            "correct_answer": "This"
+          },
+          {
+            "question": "Kites are far in the sky. \"___ are kites.\"",
+            "options": [
+              "Those",
+              "These",
+              "This"
+            ],
+            "correct_answer": "Those"
+          },
+          {
+            "question": "A dog is far away. \"___ is a dog.\"",
+            "options": [
+              "That",
+              "These",
+              "Those"
+            ],
+            "correct_answer": "That"
+          },
+          {
+            "question": "You hold four crayons. \"___ are crayons.\"",
+            "options": [
+              "These",
+              "That",
+              "This"
+            ],
+            "correct_answer": "These"
+          },
+          {
+            "question": "Which word means MANY things near?",
+            "options": [
+              "these",
+              "this",
+              "that"
+            ],
+            "correct_answer": "these"
+          },
+          {
+            "question": "Which word means ONE thing far?",
+            "options": [
+              "that",
+              "those",
+              "these"
+            ],
+            "correct_answer": "that"
+          },
+          {
+            "question": "Which word means ONE thing near?",
+            "options": [
+              "this",
+              "those",
+              "these"
+            ],
+            "correct_answer": "this"
+          },
+          {
+            "question": "Which word means MANY things far?",
+            "options": [
+              "those",
+              "this",
+              "these"
+            ],
+            "correct_answer": "those"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "Those are boats.",
+              "Those is boats.",
+              "This are boats.",
+              "That are the boats over there."
+            ],
+            "correct_answer": "Those are boats."
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "This is my hat.",
+              "These is my hat.",
+              "Those is my hat."
+            ],
+            "correct_answer": "This is my hat."
+          },
+          {
+            "question": "You point at cows far in a field. What do you say?",
+            "options": [
+              "\"Those are cows.\"",
+              "\"These is cows.\"",
+              "\"This are cows.\""
+            ],
+            "correct_answer": "\"Those are cows.\""
+          },
+          {
+            "question": "You hold two eggs. What do you say?",
+            "options": [
+              "\"These are eggs.\"",
+              "\"That is eggs.\"",
+              "\"Those is eggs.\"",
+              "\"This are the eggs in my hands.\""
+            ],
+            "correct_answer": "\"These are eggs.\""
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **7** days in a week · **12** months in a year\n- February has **28** (or 29) days\n- Read a calendar: month → date → day\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What day comes after Friday?",
+            "options": [
+              "Saturday",
+              "Thursday",
+              "Monday"
+            ],
+            "correct_answer": "Saturday"
+          },
+          {
+            "question": "What day comes before Monday?",
+            "options": [
+              "Sunday",
+              "Tuesday",
+              "Saturday"
+            ],
+            "correct_answer": "Sunday"
+          },
+          {
+            "question": "What month comes after June?",
+            "options": [
+              "July",
+              "May",
+              "August"
+            ],
+            "correct_answer": "July"
+          },
+          {
+            "question": "What month comes before October?",
+            "options": [
+              "September",
+              "November",
+              "August"
+            ],
+            "correct_answer": "September"
+          },
+          {
+            "question": "How many days are in 3 weeks?",
+            "options": [
+              "21",
+              "14",
+              "10",
+              "7"
+            ],
+            "correct_answer": "21"
+          },
+          {
+            "question": "How many days are in a year?",
+            "options": [
+              "365",
+              "100",
+              "12",
+              "30"
+            ],
+            "correct_answer": "365"
+          },
+          {
+            "question": "Today is Sunday. What day was yesterday?",
+            "options": [
+              "Saturday",
+              "Monday",
+              "Friday"
+            ],
+            "correct_answer": "Saturday"
+          },
+          {
+            "question": "Which is the second month of the year?",
+            "options": [
+              "February",
+              "March",
+              "January"
+            ],
+            "correct_answer": "February"
+          },
+          {
+            "question": "Independence Day is June 12. What month is it in?",
+            "options": [
+              "June",
+              "July",
+              "January"
+            ],
+            "correct_answer": "June"
+          },
+          {
+            "question": "How many school days are there from Monday to Friday?",
+            "options": [
+              "5",
+              "7",
+              "2",
+              "6"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Which month do we celebrate New Year?",
+            "options": [
+              "January",
+              "December",
+              "March"
+            ],
+            "correct_answer": "January"
+          },
+          {
+            "question": "What helps us know the date?",
+            "options": [
+              "a calendar",
+              "a ruler",
+              "a spoon"
+            ],
+            "correct_answer": "a calendar"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Magkasingkahulugan** = pareho ang ibig sabihin\n- maganda = marikit · masaya = maligaya · mabilis = matulin\n- bahay = tahanan · matalino = marunong\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kasingkahulugan ng \"mabait\"?",
+            "options": [
+              "mabuti",
+              "masama",
+              "pilyo",
+              "malupit sa kapwa"
+            ],
+            "correct_answer": "mabuti"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"tahanan\"?",
+            "options": [
+              "bahay",
+              "paaralan",
+              "simbahan"
+            ],
+            "correct_answer": "bahay"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"matulin\"?",
+            "options": [
+              "mabilis",
+              "mabagal",
+              "maliit"
+            ],
+            "correct_answer": "mabilis"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"marunong\"?",
+            "options": [
+              "matalino",
+              "tamad",
+              "antok"
+            ],
+            "correct_answer": "matalino"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"marikit\"?",
+            "options": [
+              "maganda",
+              "marumi",
+              "mabaho"
+            ],
+            "correct_answer": "maganda"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"nanay\"?",
+            "options": [
+              "ina",
+              "ama",
+              "kuya"
+            ],
+            "correct_answer": "ina"
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"malaki\"?",
+            "options": [
+              "malawak",
+              "maliit",
+              "makitid"
+            ],
+            "correct_answer": "malawak"
+          },
+          {
+            "question": "Alin ang magkasingkahulugan?",
+            "options": [
+              "bahay — tahanan",
+              "araw — gabi",
+              "init — lamig",
+              "init ng araw — lamig ng gabi"
+            ],
+            "correct_answer": "bahay — tahanan"
+          },
+          {
+            "question": "\"Maligaya ang mga bata sa pista.\" Ano ang ibig sabihin ng maligaya?",
+            "options": [
+              "masaya",
+              "pagod",
+              "takot"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Alin ang HINDI magkasingkahulugan?",
+            "options": [
+              "mabilis — mabagal",
+              "ina — nanay",
+              "maganda — marikit"
+            ],
+            "correct_answer": "mabilis — mabagal"
+          },
+          {
+            "question": "Palitan ang \"masaya\": \"Masaya ang pamilya.\"",
+            "options": [
+              "Maligaya ang pamilya.",
+              "Malungkot ang pamilya.",
+              "Galit ang pamilya."
+            ],
+            "correct_answer": "Maligaya ang pamilya."
+          },
+          {
+            "question": "Ano ang tawag sa mga salitang pareho ang kahulugan?",
+            "options": [
+              "magkasingkahulugan",
+              "magkasalungat",
+              "magkatugma",
+              "magkatunog na salita sa tula"
+            ],
+            "correct_answer": "magkasingkahulugan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Melting**: solid → liquid (heat)\n- **Freezing**: liquid → solid (cold)\n- Ice ⇄ water\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Ice turns into water. What is this called?",
+            "options": [
+              "melting",
+              "freezing",
+              "boiling"
+            ],
+            "correct_answer": "melting"
+          },
+          {
+            "question": "Water turns into ice. What is this called?",
+            "options": [
+              "freezing",
+              "melting",
+              "drying",
+              "boiling in a big pot"
+            ],
+            "correct_answer": "freezing"
+          },
+          {
+            "question": "Which needs heat?",
+            "options": [
+              "melting",
+              "freezing",
+              "sleeping"
+            ],
+            "correct_answer": "melting"
+          },
+          {
+            "question": "Which needs cold?",
+            "options": [
+              "freezing",
+              "melting",
+              "cooking",
+              "cooking on a hot stove"
+            ],
+            "correct_answer": "freezing"
+          },
+          {
+            "question": "A candle near a fire gets soft and drips. What happened?",
+            "options": [
+              "It melted.",
+              "It froze.",
+              "It grew."
+            ],
+            "correct_answer": "It melted."
+          },
+          {
+            "question": "Where should you put ice cream so it won't melt?",
+            "options": [
+              "in the freezer",
+              "in the sun",
+              "on the stove",
+              "in a bag under the hot sun"
+            ],
+            "correct_answer": "in the freezer"
+          },
+          {
+            "question": "Water is a ___.",
+            "options": [
+              "liquid",
+              "solid",
+              "rock"
+            ],
+            "correct_answer": "liquid"
+          },
+          {
+            "question": "Ice is a ___.",
+            "options": [
+              "solid",
+              "liquid",
+              "gas"
+            ],
+            "correct_answer": "solid"
+          },
+          {
+            "question": "Chocolate in a hot car becomes soft. Why?",
+            "options": [
+              "Heat melted it.",
+              "Cold froze it.",
+              "Wind blew it.",
+              "It was sitting in the cold car."
+            ],
+            "correct_answer": "Heat melted it."
+          },
+          {
+            "question": "Juice is put in the freezer overnight. What happens?",
+            "options": [
+              "It becomes an ice pop.",
+              "It becomes hot.",
+              "It disappears.",
+              "It turns into a warm drink right away."
+            ],
+            "correct_answer": "It becomes an ice pop."
+          },
+          {
+            "question": "Can water change back and forth from ice?",
+            "options": [
+              "Yes",
+              "No",
+              "Only on Sunday"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Which melts the fastest in the sun?",
+            "options": [
+              "an ice cube",
+              "a stone",
+              "a coin"
+            ],
+            "correct_answer": "an ice cube"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Pampublikong lugar: parke, palaruan, silid-aklatan, plaza, health center\n- Itapon ang basura sa basurahan · huwag sulatan o sirain · huwag pumitas · pumila\n- Para sa lahat, alagaan ng lahat!\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pampublikong lugar?",
+            "options": [
+              "silid-aklatan",
+              "kuwarto mo",
+              "banyo ninyo",
+              "kusina sa bahay ng kaibigan"
+            ],
+            "correct_answer": "silid-aklatan"
+          },
+          {
+            "question": "May bote ka ng tubig na wala nang laman sa parke. Ano ang gagawin mo?",
+            "options": [
+              "Itapon sa basurahan",
+              "Iwan sa damuhan",
+              "Ihagis sa puno",
+              "Itago sa ilalim ng upuan sa parke"
+            ],
+            "correct_answer": "Itapon sa basurahan"
+          },
+          {
+            "question": "Ano ang tamang gawin sa palaruan?",
+            "options": [
+              "Maghintay ng pagkakataon",
+              "Itulak ang iba",
+              "Sirain ang duyan",
+              "Umakyat sa duyan kahit may nakaupo"
+            ],
+            "correct_answer": "Maghintay ng pagkakataon"
+          },
+          {
+            "question": "Alin ang paninira sa pampublikong lugar?",
+            "options": [
+              "Sulatan ang pader",
+              "Umupo nang maayos",
+              "Magtapon sa basurahan"
+            ],
+            "correct_answer": "Sulatan ang pader"
+          },
+          {
+            "question": "Paano kumilos sa health center?",
+            "options": [
+              "tahimik at maayos",
+              "tumatakbo",
+              "sumisigaw"
+            ],
+            "correct_answer": "tahimik at maayos"
+          },
+          {
+            "question": "Bakit hindi dapat pumitas ng bulaklak sa plaza?",
+            "options": [
+              "Para magamit at makita ng lahat",
+              "Para sa atin lang",
+              "Para malanta"
+            ],
+            "correct_answer": "Para magamit at makita ng lahat"
+          },
+          {
+            "question": "Sino ang gumagamit ng pampublikong lugar?",
+            "options": [
+              "lahat ng tao",
+              "isang pamilya lang",
+              "mga hayop lang"
+            ],
+            "correct_answer": "lahat ng tao"
+          },
+          {
+            "question": "Nakita mong may batang nagsusulat sa upuan sa parke. Ano ang sasabihin mo?",
+            "options": [
+              "\"Huwag nating sulatan iyan.\"",
+              "\"Sulatan pa natin!\"",
+              "Wala"
+            ],
+            "correct_answer": "\"Huwag nating sulatan iyan.\""
+          },
+          {
+            "question": "Ano ang mangyayari kung aalagaan natin ang parke?",
+            "options": [
+              "Malinis at maganda ito",
+              "Dudumi ito",
+              "Masisira ito",
+              "Mawawala ang lahat ng puno"
+            ],
+            "correct_answer": "Malinis at maganda ito"
+          },
+          {
+            "question": "Alin ang mabuting gawi sa silid-aklatan?",
+            "options": [
+              "Ibalik ang aklat sa lugar nito",
+              "Punitin ang aklat",
+              "Sulatan ang aklat",
+              "Iuwi ang aklat nang walang paalam"
+            ],
+            "correct_answer": "Ibalik ang aklat sa lugar nito"
+          },
+          {
+            "question": "Saan ka maglalaro ng duyan at padulasan?",
+            "options": [
+              "palaruan",
+              "silid-aklatan",
+              "health center"
+            ],
+            "correct_answer": "palaruan"
+          },
+          {
+            "question": "Paano ka makatutulong sa malinis na plaza?",
+            "options": [
+              "Huwag magkalat",
+              "Magtapon kahit saan",
+              "Mag-iwan ng pagkain sa sahig"
+            ],
+            "correct_answer": "Huwag magkalat"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- **Click** — once, to choose\n- **Double-click** — two times fast, to open\n- **Drag** — hold, move, let go, to move things\n- Hold the mouse gently, pointer finger on the left button\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "How many times do you press for a double-click?",
+            "options": [
+              "2",
+              "1",
+              "5"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which action opens a folder?",
+            "options": [
+              "double-click",
+              "drag",
+              "shake"
+            ],
+            "correct_answer": "double-click"
+          },
+          {
+            "question": "Which action moves a file to a new place?",
+            "options": [
+              "drag",
+              "single click",
+              "turn off"
+            ],
+            "correct_answer": "drag"
+          },
+          {
+            "question": "Which action selects one thing?",
+            "options": [
+              "click once",
+              "drag",
+              "double-click"
+            ],
+            "correct_answer": "click once"
+          },
+          {
+            "question": "What are the steps to drag?",
+            "options": [
+              "hold, move, let go",
+              "let go, hold, move",
+              "move, shake, throw"
+            ],
+            "correct_answer": "hold, move, let go"
+          },
+          {
+            "question": "Which button do you usually press?",
+            "options": [
+              "the left button",
+              "the power button",
+              "the bottom of the mouse"
+            ],
+            "correct_answer": "the left button"
+          },
+          {
+            "question": "What is the arrow on the screen called?",
+            "options": [
+              "the pointer",
+              "the keyboard",
+              "the monitor"
+            ],
+            "correct_answer": "the pointer"
+          },
+          {
+            "question": "How should you hold the mouse?",
+            "options": [
+              "gently with your hand on top",
+              "with both feet",
+              "very tightly and shake it"
+            ],
+            "correct_answer": "gently with your hand on top"
+          },
+          {
+            "question": "You double-clicked too slowly and nothing opened. What should you do?",
+            "options": [
+              "Click two times faster",
+              "Throw the mouse",
+              "Turn off the computer",
+              "Click once and wait for an hour"
+            ],
+            "correct_answer": "Click two times faster"
+          },
+          {
+            "question": "You want to put a picture in the trash bin. What do you do?",
+            "options": [
+              "drag it to the bin",
+              "shake the mouse",
+              "blow on the screen"
+            ],
+            "correct_answer": "drag it to the bin"
+          },
+          {
+            "question": "Which finger clicks the left button?",
+            "options": [
+              "pointer finger",
+              "pinky",
+              "thumb"
+            ],
+            "correct_answer": "pointer finger"
+          },
+          {
+            "question": "What should you do with the mouse when you are done?",
+            "options": [
+              "put it down gently",
+              "drop it",
+              "throw it",
+              "leave it hanging off the table"
+            ],
+            "correct_answer": "put it down gently"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Bagong Taon (Ene 1) · Araw ng Kagitingan (Abr 9) · Araw ng Kalayaan (Hun 12)\n- Araw ni Bonifacio (Nob 30) · Pasko (Dis 25) · Araw ni Rizal (Dis 30)\n- Makinig, igalang ang watawat, makisali, magdiwang kasama ang pamilya\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong pagdiriwang ang Hunyo 12?",
+            "options": [
+              "Araw ng Kalayaan",
+              "Pasko",
+              "Bagong Taon"
+            ],
+            "correct_answer": "Araw ng Kalayaan"
+          },
+          {
+            "question": "Anong pagdiriwang ang Disyembre 25?",
+            "options": [
+              "Pasko",
+              "Araw ni Rizal",
+              "Araw ng Kalayaan"
+            ],
+            "correct_answer": "Pasko"
+          },
+          {
+            "question": "Kailan ang Araw ng Kagitingan?",
+            "options": [
+              "Abril 9",
+              "Hunyo 12",
+              "Enero 1"
+            ],
+            "correct_answer": "Abril 9"
+          },
+          {
+            "question": "Sino ang inaalala tuwing Disyembre 30?",
+            "options": [
+              "José Rizal",
+              "Andres Bonifacio",
+              "Lapu-Lapu"
+            ],
+            "correct_answer": "José Rizal"
+          },
+          {
+            "question": "Sino ang inaalala tuwing Nobyembre 30?",
+            "options": [
+              "Andres Bonifacio",
+              "José Rizal",
+              "Emilio Aguinaldo"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Anong araw ang unang araw ng taon?",
+            "options": [
+              "Bagong Taon",
+              "Pasko",
+              "Araw ng mga Bayani"
+            ],
+            "correct_answer": "Bagong Taon"
+          },
+          {
+            "question": "Ano ang gagawin mo kapag itinataas ang watawat?",
+            "options": [
+              "Tumayo at tumingin sa watawat",
+              "Maupo at maglaro",
+              "Tumakbo",
+              "Umupo at makipagkuwentuhan sa katabi"
+            ],
+            "correct_answer": "Tumayo at tumingin sa watawat"
+          },
+          {
+            "question": "Paano ka makikibahagi sa programa ng paaralan para sa Araw ng Kalayaan?",
+            "options": [
+              "Sumali sa programa",
+              "Lumiban",
+              "Matulog",
+              "Manood ng cartoons sa bahay"
+            ],
+            "correct_answer": "Sumali sa programa"
+          },
+          {
+            "question": "Bakit may Araw ng mga Bayani?",
+            "options": [
+              "Para alalahanin ang mga bayani",
+              "Para lang may pasyalan",
+              "Para lang may handaan",
+              "Para may bagong damit ang lahat ng bata"
+            ],
+            "correct_answer": "Para alalahanin ang mga bayani"
+          },
+          {
+            "question": "Alin ang paggalang sa Lupang Hinirang?",
+            "options": [
+              "Umawit nang may paggalang",
+              "Magtawanan",
+              "Maglaro habang umaawit",
+              "Umawit nang pasigaw at pabiro"
+            ],
+            "correct_answer": "Umawit nang may paggalang"
+          },
+          {
+            "question": "Ano ang nararamdaman ng batang mahal ang bansa tuwing Araw ng Kalayaan?",
+            "options": [
+              "pagmamalaki",
+              "inis",
+              "pagkabagot"
+            ],
+            "correct_answer": "pagmamalaki"
+          },
+          {
+            "question": "Paano ipinagdiriwang ng pamilya ang Bagong Taon?",
+            "options": [
+              "Sama-samang nagsasalo",
+              "Nag-aaway",
+              "Hiwa-hiwalay"
+            ],
+            "correct_answer": "Sama-samang nagsasalo"
+          }
+        ]
+      }
+    }
+  }
+}
