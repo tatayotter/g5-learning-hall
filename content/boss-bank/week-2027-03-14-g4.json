@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-03-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Subject-Verb Agreement",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"The baby ___ a lot.\"",
+          "options": [
+            "sleeps",
+            "sleep",
+            "are sleeping now",
+            "have slept all day"
+          ],
+          "correct_answer": "sleeps"
+        },
+        {
+          "tier": 1,
+          "question": "\"The farmers ___ rice.\"",
+          "options": [
+            "plant",
+            "plants",
+            "is planting it",
+            "has planted it"
+          ],
+          "correct_answer": "plant"
+        },
+        {
+          "tier": 2,
+          "question": "\"My friends ___ at the park yesterday.\"",
+          "options": [
+            "were",
+            "was",
+            "is",
+            "has"
+          ],
+          "correct_answer": "were"
+        },
+        {
+          "tier": 2,
+          "question": "\"Carlo and his sister ___ the dog every day.\"",
+          "options": [
+            "walk",
+            "walks",
+            "is walking it",
+            "has walked it"
+          ],
+          "correct_answer": "walk"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence is correct?",
+          "options": [
+            "The bus stops here.",
+            "The bus stop here every day.",
+            "The bus are stopping here.",
+            "The bus have stopped here."
+          ],
+          "correct_answer": "The bus stops here."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has a mistake?",
+          "options": [
+            "The cookies tastes sweet.",
+            "The cookie tastes sweet.",
+            "The cookies taste sweet.",
+            "My cookie is sweet."
+          ],
+          "correct_answer": "The cookies tastes sweet."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Adding and Subtracting Decimals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What must you line up when adding decimals?",
+          "options": [
+            "decimal points",
+            "the first digits",
+            "the last digits only",
+            "nothing at all"
+          ],
+          "correct_answer": "decimal points"
+        },
+        {
+          "tier": 1,
+          "question": "2.4 + 5.3 = ?",
+          "options": [
+            "7.7",
+            "7.3",
+            "2.9",
+            "77"
+          ],
+          "correct_answer": "7.7"
+        },
+        {
+          "tier": 2,
+          "question": "9.6 − 4.25 = ?",
+          "options": [
+            "5.35",
+            "5.45",
+            "13.85",
+            "5.25"
+          ],
+          "correct_answer": "5.35"
+        },
+        {
+          "tier": 2,
+          "question": "₱45.50 + ₱24.75 = ?",
+          "options": [
+            "₱70.25",
+            "₱69.25",
+            "₱20.75",
+            "₱70.75"
+          ],
+          "correct_answer": "₱70.25"
+        },
+        {
+          "tier": 3,
+          "question": "Leo had ₱200.00. He bought a book for ₱125.50. How much is left?",
+          "options": [
+            "₱74.50",
+            "₱75.50",
+            "₱325.50",
+            "₱84.50"
+          ],
+          "correct_answer": "₱74.50"
+        },
+        {
+          "tier": 3,
+          "question": "A pail has 5.5 L of water. Mom adds 2.75 L, then uses 3.25 L. How much is in the pail now?",
+          "options": [
+            "5.0 L",
+            "8.25 L",
+            "4.5 L",
+            "11.5 L"
+          ],
+          "correct_answer": "5.0 L"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagsulat ng Maikling Talambuhay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang talambuhay?",
+          "options": [
+            "kuwento ng buhay ng totoong tao",
+            "kuwentong kathang-isip tungkol sa diwata",
+            "tula tungkol sa kalikasan at bundok",
+            "listahan ng mga bilihin sa palengke"
+          ],
+          "correct_answer": "kuwento ng buhay ng totoong tao"
+        },
+        {
+          "tier": 1,
+          "question": "Anong uri ang talambuhay na isinulat mo tungkol sa sarili?",
+          "options": [
+            "pansarili",
+            "pang-iba na tungkol sa bayani",
+            "alamat ng isang lugar",
+            "pabula na may hayop"
+          ],
+          "correct_answer": "pansarili"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang dapat unang isulat sa talambuhay?",
+          "options": [
+            "pangalan at kapanganakan",
+            "mga parangal noong matanda na",
+            "aral ng buhay sa pinakadulo",
+            "pangalan ng apo at kaibigan"
+          ],
+          "correct_answer": "pangalan at kapanganakan"
+        },
+        {
+          "tier": 2,
+          "question": "Paano dapat ayusin ang mga pangyayari sa talambuhay?",
+          "options": [
+            "ayon sa panahon",
+            "ayon sa haba ng bawat salita",
+            "pahalo-halo kahit walang ayos",
+            "ayon sa paboritong kulay"
+          ],
+          "correct_answer": "ayon sa panahon"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit kailangang mangalap ng impormasyon bago sumulat ng talambuhay ng iba?",
+          "options": [
+            "para totoo ang nilalaman",
+            "para makapag-imbento ng mga pangyayari",
+            "para humaba lang ang sulatin",
+            "walang dahilan"
+          ],
+          "correct_answer": "para totoo ang nilalaman"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakaangkop na pangwakas sa talambuhay ng isang guro?",
+          "options": [
+            "Hanggang ngayon, siya ay inspirasyon ng kaniyang mga mag-aaral.",
+            "Noong unang panahon, may isang dragon sa bundok.",
+            "Ang langit ay asul at maganda ngayong araw.",
+            "Masarap kumain ng mangga tuwing tag-araw."
+          ],
+          "correct_answer": "Hanggang ngayon, siya ay inspirasyon ng kaniyang mga mag-aaral."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Sun and Shadows",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Why does the Sun seem to move across the sky?",
+          "options": [
+            "Earth rotates",
+            "the Sun walks around the Earth every day",
+            "clouds push the Sun from east to west",
+            "the wind carries it"
+          ],
+          "correct_answer": "Earth rotates"
+        },
+        {
+          "tier": 1,
+          "question": "When are shadows the shortest?",
+          "options": [
+            "noon",
+            "early morning at sunrise",
+            "late afternoon at sunset",
+            "midnight under the Moon"
+          ],
+          "correct_answer": "noon"
+        },
+        {
+          "tier": 2,
+          "question": "In the morning, where do shadows point?",
+          "options": [
+            "west",
+            "east toward the rising Sun",
+            "straight up into the sky",
+            "north toward the mountains"
+          ],
+          "correct_answer": "west"
+        },
+        {
+          "tier": 2,
+          "question": "What does a sundial use to tell time?",
+          "options": [
+            "a shadow",
+            "a battery and gears",
+            "a bell that rings every hour",
+            "water dripping into a cup"
+          ],
+          "correct_answer": "a shadow"
+        },
+        {
+          "tier": 3,
+          "question": "Your shadow is long and in front of you as you walk east. What time is it most likely?",
+          "options": [
+            "afternoon",
+            "exactly noon",
+            "early morning",
+            "midnight"
+          ],
+          "correct_answer": "afternoon"
+        },
+        {
+          "tier": 3,
+          "question": "A toy's shadow grows bigger on the wall. What most likely happened?",
+          "options": [
+            "the flashlight moved closer to the toy",
+            "the flashlight moved much farther away",
+            "the wall moved away from the toy",
+            "the toy became transparent"
+          ],
+          "correct_answer": "the flashlight moved closer to the toy"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ako Bilang Mabuting Mamamayang Pilipino",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang mamamayan?",
+          "options": [
+            "kasapi ng bansa",
+            "isang uri ng halaman sa bukid",
+            "isang laruan na gawa sa kahoy",
+            "isang hayop sa gubat"
+          ],
+          "correct_answer": "kasapi ng bansa"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang karapatan ng bata?",
+          "options": [
+            "makapag-aral",
+            "magtrabaho buong araw sa pabrika",
+            "hindi kumain nang maraming araw",
+            "mawalan ng pangalan"
+          ],
+          "correct_answer": "makapag-aral"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang tungkulin ng bata?",
+          "options": [
+            "sumunod sa batas",
+            "maglaro lang buong araw at gabi",
+            "magkalat sa plaza at parke",
+            "huwag pumasok sa paaralan"
+          ],
+          "correct_answer": "sumunod sa batas"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat kasama ng karapatan?",
+          "options": [
+            "tungkulin",
+            "laruan at kendi",
+            "maraming pera sa bulsa",
+            "bagong cellphone"
+          ],
+          "correct_answer": "tungkulin"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat igalang ang karapatan ng iba?",
+          "options": [
+            "pantay ang karapatan ng lahat",
+            "dahil mas mahalaga lang ang sarili mong karapatan",
+            "dahil walang karapatan ang ibang tao",
+            "walang dahilan"
+          ],
+          "correct_answer": "pantay ang karapatan ng lahat"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklase kang inaagawan ng baon araw-araw. Ano ang dapat gawin ng mabuting mamamayan?",
+          "options": [
+            "ipaalam sa guro para maprotektahan siya",
+            "sumali sa pang-aagaw ng baon",
+            "manood lang at tumawa",
+            "huwag makialam kahit kailan"
+          ],
+          "correct_answer": "ipaalam sa guro para maprotektahan siya"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Sharing Your Project Safely",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Who should you ask before sharing a project online?",
+          "options": [
+            "a parent or teacher",
+            "a stranger you met in a game",
+            "nobody, just post it quickly",
+            "an online friend you never met"
+          ],
+          "correct_answer": "a parent or teacher"
+        },
+        {
+          "tier": 1,
+          "question": "Which is personal information?",
+          "options": [
+            "your phone number",
+            "the title of your Scratch project",
+            "a drawing of a mango tree",
+            "your favorite color"
+          ],
+          "correct_answer": "your phone number"
+        },
+        {
+          "tier": 2,
+          "question": "What does giving credit mean?",
+          "options": [
+            "telling who made what you used",
+            "saying you made everything yourself",
+            "hiding where you got pictures",
+            "deleting other people's work"
+          ],
+          "correct_answer": "telling who made what you used"
+        },
+        {
+          "tier": 2,
+          "question": "Why use class-only sharing for school projects?",
+          "options": [
+            "only people you know can see it",
+            "so strangers everywhere can see it",
+            "so the project gets deleted",
+            "so it loads slower"
+          ],
+          "correct_answer": "only people you know can see it"
+        },
+        {
+          "tier": 3,
+          "question": "Someone comments, \"Send me your address and I'll send a prize!\" What should you do?",
+          "options": [
+            "don't reply and tell an adult",
+            "send your address to get the prize",
+            "send your school name instead",
+            "reply with your phone number"
+          ],
+          "correct_answer": "don't reply and tell an adult"
+        },
+        {
+          "tier": 3,
+          "question": "Your project video shows your school uniform and name tag. What is the safest fix?",
+          "options": [
+            "remove or blur those parts before sharing",
+            "add your home address to the video",
+            "share it on a public site right away",
+            "make the name tag bigger"
+          ],
+          "correct_answer": "remove or blur those parts before sharing"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Ligtas na Paggamit ng mga Kagamitan sa Bahay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Paano dapat ang kamay kapag hahawak sa saksakan?",
+          "options": [
+            "tuyo",
+            "basa galing sa paghuhugas ng pinggan",
+            "may sabon pa mula sa paliligo",
+            "may hawak na basang tuwalya"
+          ],
+          "correct_answer": "tuyo"
+        },
+        {
+          "tier": 1,
+          "question": "Paano hawakan ang kutsilyo?",
+          "options": [
+            "sa hawakan",
+            "sa matalim na bahagi ng talim",
+            "sa dulo habang tumatakbo",
+            "pahagis sa kasama"
+          ],
+          "correct_answer": "sa hawakan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang gamit ng pot holder?",
+          "options": [
+            "panghawak sa mainit na kaldero",
+            "pamunas ng basang sahig sa kusina",
+            "pantakip sa mukha kapag natutulog",
+            "laruan ng pusa"
+          ],
+          "correct_answer": "panghawak sa mainit na kaldero"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat isaksak ang maraming kagamitan sa iisang saksakan?",
+          "options": [
+            "maaaring mag-init at magdulot ng sunog",
+            "para mas lumakas ang ilaw sa bahay",
+            "para mas bumilis ang pag-init ng plantsa",
+            "walang dahilan"
+          ],
+          "correct_answer": "maaaring mag-init at magdulot ng sunog"
+        },
+        {
+          "tier": 3,
+          "question": "Saan dapat itago ang mga kemikal na panlinis?",
+          "options": [
+            "malayo sa abot ng bata",
+            "sa tabi ng pagkain sa mesa",
+            "sa ilalim ng kama ng sanggol",
+            "sa loob ng ref kasama ng inumin"
+          ],
+          "correct_answer": "malayo sa abot ng bata"
+        },
+        {
+          "tier": 3,
+          "question": "Naamoy mo ang gas sa kusina. Ano ang pinakaligtas na gawin?",
+          "options": [
+            "huwag magsindi, buksan ang bintana at tawagin ang nakatatanda",
+            "magsindi ng posporo para malaman kung saan galing",
+            "buksan ang kalan para subukan",
+            "hayaan na lang at matulog"
+          ],
+          "correct_answer": "huwag magsindi, buksan ang bintana at tawagin ang nakatatanda"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagmamahal sa Bayan sa Araw-araw",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang Pambansang Awit ng Pilipinas?",
+          "options": [
+            "Lupang Hinirang",
+            "Bahay Kubo na kinakanta ng bata",
+            "Leron Leron Sinta sa paaralan",
+            "Paru-parong Bukid sa pista"
+          ],
+          "correct_answer": "Lupang Hinirang"
+        },
+        {
+          "tier": 1,
+          "question": "Kailan maipapakita ang pagmamahal sa bayan?",
+          "options": [
+            "araw-araw",
+            "tuwing kaarawan mo lamang",
+            "isang beses lang sa buong buhay",
+            "hindi kailanman kahit minsan"
+          ],
+          "correct_answer": "araw-araw"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pagtangkilik sa produktong Pilipino?",
+          "options": [
+            "pagbili ng gawang lokal",
+            "pagbili lang ng imported na laruan",
+            "hindi pagbili ng kahit ano kahit kailangan",
+            "pagtatapon ng lokal na produkto"
+          ],
+          "correct_answer": "pagbili ng gawang lokal"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit pagmamahal sa bayan ang pag-aaral nang mabuti?",
+          "options": [
+            "nagiging handa tayong tumulong sa bayan",
+            "dahil may baon tayo araw-araw sa paaralan",
+            "dahil may recess at laro tuwing hapon",
+            "hindi ito pagmamahal sa bayan"
+          ],
+          "correct_answer": "nagiging handa tayong tumulong sa bayan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI nagpapakita ng pagmamahal sa bayan?",
+          "options": [
+            "pagkakalat sa parke",
+            "pag-awit ng Lupang Hinirang nang tuwid",
+            "pagsunod sa batas trapiko",
+            "pagtatanim ng puno sa bakuran"
+          ],
+          "correct_answer": "pagkakalat sa parke"
+        },
+        {
+          "tier": 3,
+          "question": "Habang inaawit ang Lupang Hinirang, nagkukuwentuhan ang mga kaklase mo. Ano ang pinakamabuting gawin?",
+          "options": [
+            "tumayo nang tuwid at kumanta para maging halimbawa",
+            "sumali sa kuwentuhan para hindi ka maiba",
+            "umalis sa pila at maglaro",
+            "tawanan sila nang malakas"
+          ],
+          "correct_answer": "tumayo nang tuwid at kumanta para maging halimbawa"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Year-End Showcase: Music, Art and Dance",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a showcase?",
+          "options": [
+            "a program to perform and display our work",
+            "a long written test with hard questions",
+            "a store that sells toys and snacks",
+            "a holiday with no school"
+          ],
+          "correct_answer": "a program to perform and display our work"
+        },
+        {
+          "tier": 1,
+          "question": "What do we call practice before a show?",
+          "options": [
+            "rehearsal",
+            "recess with snacks and games",
+            "dismissal at the end of the day",
+            "vacation in the summer"
+          ],
+          "correct_answer": "rehearsal"
+        },
+        {
+          "tier": 2,
+          "question": "Which is a Philippine folk dance?",
+          "options": [
+            "Itik-Itik",
+            "ballet from France",
+            "the waltz from Austria",
+            "hip-hop from America"
+          ],
+          "correct_answer": "Itik-Itik"
+        },
+        {
+          "tier": 2,
+          "question": "Why do artworks in a display need labels?",
+          "options": [
+            "so viewers know the title and artist",
+            "so the artwork looks messy and hard to understand",
+            "so nobody can see the art",
+            "so it costs more money"
+          ],
+          "correct_answer": "so viewers know the title and artist"
+        },
+        {
+          "tier": 3,
+          "question": "Why is a steady beat important in a group song?",
+          "options": [
+            "everyone stays together",
+            "everyone sings at a different speed",
+            "the song ends much faster",
+            "the audience leaves early"
+          ],
+          "correct_answer": "everyone stays together"
+        },
+        {
+          "tier": 3,
+          "question": "A dancer slips a little during the show. What is the best thing to do?",
+          "options": [
+            "get up, smile and continue with the group",
+            "stop the music and walk off the stage",
+            "cry loudly in the middle of the stage",
+            "blame the dancer next to you"
+          ],
+          "correct_answer": "get up, smile and continue with the group"
+        }
+      ]
+    }
+  }
+}

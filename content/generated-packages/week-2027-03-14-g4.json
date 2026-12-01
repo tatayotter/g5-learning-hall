@@ -1,0 +1,2266 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-03-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🤝 English — Subject-Verb Agreement\n\nThe **subject** and the **verb** must **agree** (match) in **number**. ✅\n\n## 1️⃣ Singular Subject → Verb + **s**\n- The dog **barks**. · She **sings**. · Ben **runs**.\n\n## 👥 Plural Subject → Verb with **no s**\n- The dogs **bark**. · They **sing**. · Ben and Ana **run**.\n\n## ⚠️ Special Cases\n- **I** and **you** use the verb **without s**: I **play**. You **play**.\n- **is / are**: The cat **is** cute. The cats **are** cute.\n- **was / were**: He **was** late. They **were** late.\n- **has / have**: She **has** a pen. We **have** pens.\n- Two subjects joined by **and** = **plural**\n\n**Key words:** subject, verb, singular, plural, agree",
+        "quiz": [
+          {
+            "question": "What must the subject and verb do?",
+            "options": [
+              "agree in number",
+              "rhyme with each other",
+              "have the same first letter",
+              "be very long"
+            ],
+            "correct_answer": "agree in number"
+          },
+          {
+            "question": "\"The dog ___ loudly.\"",
+            "options": [
+              "barks",
+              "bark",
+              "barking now",
+              "to bark"
+            ],
+            "correct_answer": "barks"
+          },
+          {
+            "question": "\"The dogs ___ loudly.\"",
+            "options": [
+              "bark",
+              "barks",
+              "is barking",
+              "has barked loudly"
+            ],
+            "correct_answer": "bark"
+          },
+          {
+            "question": "\"She ___ a song.\"",
+            "options": [
+              "sings",
+              "sing",
+              "are singing",
+              "have sung it"
+            ],
+            "correct_answer": "sings"
+          },
+          {
+            "question": "\"They ___ to school.\"",
+            "options": [
+              "walk",
+              "walks",
+              "is walking",
+              "has walked there"
+            ],
+            "correct_answer": "walk"
+          },
+          {
+            "question": "\"I ___ basketball.\"",
+            "options": [
+              "play",
+              "plays",
+              "is playing",
+              "has played it"
+            ],
+            "correct_answer": "play"
+          },
+          {
+            "question": "\"The cat ___ cute.\"",
+            "options": [
+              "is",
+              "are",
+              "were",
+              "have"
+            ],
+            "correct_answer": "is"
+          },
+          {
+            "question": "\"The cats ___ cute.\"",
+            "options": [
+              "are",
+              "is",
+              "was",
+              "has"
+            ],
+            "correct_answer": "are"
+          },
+          {
+            "question": "\"Ben and Ana ___ friends.\"",
+            "options": [
+              "are",
+              "is",
+              "was",
+              "has"
+            ],
+            "correct_answer": "are"
+          },
+          {
+            "question": "\"He ___ late yesterday.\"",
+            "options": [
+              "was",
+              "were",
+              "are",
+              "have"
+            ],
+            "correct_answer": "was"
+          },
+          {
+            "question": "\"We ___ two pencils.\"",
+            "options": [
+              "have",
+              "has",
+              "is",
+              "was"
+            ],
+            "correct_answer": "have"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "My mother cooks dinner.",
+              "My mother cook dinner.",
+              "My mother are cooking dinner.",
+              "My mother have cook dinner."
+            ],
+            "correct_answer": "My mother cooks dinner."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➕ Mathematics — Adding and Subtracting Decimals\n\n## 📏 The Golden Rule\n**Line up the decimal points!** Then add or subtract like whole numbers. 📐\n\n## ➕ Adding\n```\n  3.45\n+ 2.30\n------\n  5.75\n```\n\n## ➖ Subtracting\n```\n  8.50\n− 3.25\n------\n  5.25\n```\n\n## 💡 Tips\n- Add **zeros** so both numbers have the **same number of decimal places**: 4.5 → **4.50**\n- **Bring down** the decimal point in the answer\n- Money: ₱25.75 + ₱10.50 = **₱36.25** 💰\n\n**Key words:** decimal point, line up, add, subtract, place value",
+        "quiz": [
+          {
+            "question": "What is the most important rule when adding decimals?",
+            "options": [
+              "line up the decimal points",
+              "line up the first digits on the left",
+              "ignore the decimal points",
+              "add only the whole numbers"
+            ],
+            "correct_answer": "line up the decimal points"
+          },
+          {
+            "question": "3.45 + 2.30 = ?",
+            "options": [
+              "5.75",
+              "5.57",
+              "6.75",
+              "1.15"
+            ],
+            "correct_answer": "5.75"
+          },
+          {
+            "question": "8.50 − 3.25 = ?",
+            "options": [
+              "5.25",
+              "5.35",
+              "11.75",
+              "5.15"
+            ],
+            "correct_answer": "5.25"
+          },
+          {
+            "question": "1.2 + 3.5 = ?",
+            "options": [
+              "4.7",
+              "4.5",
+              "2.3",
+              "47"
+            ],
+            "correct_answer": "4.7"
+          },
+          {
+            "question": "6.8 − 2.3 = ?",
+            "options": [
+              "4.5",
+              "9.1",
+              "4.6",
+              "45"
+            ],
+            "correct_answer": "4.5"
+          },
+          {
+            "question": "4.5 is the same as ___.",
+            "options": [
+              "4.50",
+              "4.05",
+              "45.0",
+              "0.45"
+            ],
+            "correct_answer": "4.50"
+          },
+          {
+            "question": "2.75 + 1.25 = ?",
+            "options": [
+              "4.00",
+              "3.90",
+              "4.10",
+              "1.50"
+            ],
+            "correct_answer": "4.00"
+          },
+          {
+            "question": "10.00 − 4.35 = ?",
+            "options": [
+              "5.65",
+              "6.65",
+              "5.75",
+              "14.35"
+            ],
+            "correct_answer": "5.65"
+          },
+          {
+            "question": "₱25.75 + ₱10.50 = ?",
+            "options": [
+              "₱36.25",
+              "₱35.25",
+              "₱36.75",
+              "₱15.25"
+            ],
+            "correct_answer": "₱36.25"
+          },
+          {
+            "question": "You have ₱50.00 and spend ₱18.75. How much is left?",
+            "options": [
+              "₱31.25",
+              "₱32.25",
+              "₱68.75",
+              "₱31.75"
+            ],
+            "correct_answer": "₱31.25"
+          },
+          {
+            "question": "A ribbon is 3.6 m. You cut 1.4 m. How long is the rest?",
+            "options": [
+              "2.2 m",
+              "5.0 m",
+              "2.4 m",
+              "1.2 m"
+            ],
+            "correct_answer": "2.2 m"
+          },
+          {
+            "question": "0.5 + 0.25 = ?",
+            "options": [
+              "0.75",
+              "0.30",
+              "0.525",
+              "7.5"
+            ],
+            "correct_answer": "0.75"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 👤 Filipino — Pagsulat ng Maikling Talambuhay\n\nAng **talambuhay** ay **kuwento ng buhay** ng isang **totoong tao**. 📖\n\n## 📋 Dalawang Uri\n- **Talambuhay na pang-iba** — isinulat tungkol sa **ibang tao** (hal., tungkol kay Jose Rizal)\n- **Pansariling talambuhay** (awtobiyograpiya) — isinulat ng tao **tungkol sa sarili**\n\n## 🧩 Mga Nilalaman\n1. **Pangalan**, **kapanganakan** (petsa at lugar)\n2. **Pamilya** — magulang, kapatid\n3. **Pag-aaral**\n4. **Mahahalagang pangyayari** at **nagawa** 🏆\n5. **Katangian** at **aral** sa buhay\n\n## ✍️ Paalala\n- Isulat nang **sunod-sunod** ayon sa **panahon**\n- Gumamit ng **totoong impormasyon**\n\n**Mahahalagang salita:** talambuhay, kapanganakan, awtobiyograpiya, nagawa",
+        "quiz": [
+          {
+            "question": "Ano ang talambuhay?",
+            "options": [
+              "kuwento ng buhay ng totoong tao",
+              "isang kuwentong kathang-isip na may diwata",
+              "isang tula tungkol sa kalikasan",
+              "isang awit"
+            ],
+            "correct_answer": "kuwento ng buhay ng totoong tao"
+          },
+          {
+            "question": "Ano ang pansariling talambuhay?",
+            "options": [
+              "isinulat ng tao tungkol sa sarili",
+              "isinulat tungkol sa isang hayop sa gubat",
+              "isinulat tungkol sa isang lugar sa mapa",
+              "isang liham"
+            ],
+            "correct_answer": "isinulat ng tao tungkol sa sarili"
+          },
+          {
+            "question": "Ano ang tawag sa pansariling talambuhay sa Ingles?",
+            "options": [
+              "autobiography",
+              "biography of a hero",
+              "fairy tale",
+              "poem"
+            ],
+            "correct_answer": "autobiography"
+          },
+          {
+            "question": "Ano ang unang karaniwang isinusulat sa talambuhay?",
+            "options": [
+              "pangalan at kapanganakan",
+              "ang wakas ng buhay ng tao",
+              "ang paboritong pagkain lang",
+              "ang presyo ng aklat"
+            ],
+            "correct_answer": "pangalan at kapanganakan"
+          },
+          {
+            "question": "Paano isinusulat ang mga pangyayari sa talambuhay?",
+            "options": [
+              "sunod-sunod ayon sa panahon",
+              "pabaligtad mula sa wakas papunta sa simula",
+              "kahit anong ayos nang walang sistema",
+              "pahalo-halo"
+            ],
+            "correct_answer": "sunod-sunod ayon sa panahon"
+          },
+          {
+            "question": "Bakit dapat totoo ang impormasyon sa talambuhay?",
+            "options": [
+              "dahil totoong tao ang paksa",
+              "para maging nakakatawa ang kuwento",
+              "para humaba ang sulatin",
+              "walang dahilan"
+            ],
+            "correct_answer": "dahil totoong tao ang paksa"
+          },
+          {
+            "question": "Alin ang HINDI kasama sa talambuhay?",
+            "options": [
+              "kathang-isip na dragon",
+              "pamilya",
+              "pag-aaral",
+              "nagawa sa buhay"
+            ],
+            "correct_answer": "kathang-isip na dragon"
+          },
+          {
+            "question": "Isinulat mo ang buhay ni Jose Rizal. Anong uri ito?",
+            "options": [
+              "talambuhay na pang-iba",
+              "pansariling talambuhay",
+              "alamat tungkol sa isang lugar",
+              "pabula"
+            ],
+            "correct_answer": "talambuhay na pang-iba"
+          },
+          {
+            "question": "Ano ang kapanganakan?",
+            "options": [
+              "petsa at lugar kung saan isinilang",
+              "petsa ng pagtatapos sa kolehiyo",
+              "lugar ng kaniyang trabaho",
+              "pangalan ng kaibigan"
+            ],
+            "correct_answer": "petsa at lugar kung saan isinilang"
+          },
+          {
+            "question": "Ano ang maaaring matutuhan sa talambuhay ng bayani?",
+            "options": [
+              "aral at inspirasyon sa buhay",
+              "paano magluto ng adobo",
+              "paano maglaro ng basketball",
+              "wala"
+            ],
+            "correct_answer": "aral at inspirasyon sa buhay"
+          },
+          {
+            "question": "Alin ang angkop na pangungusap para sa pansariling talambuhay?",
+            "options": [
+              "Ako ay isinilang sa Iloilo noong 2016.",
+              "Siya ay isang bayani na namatay sa Bagumbayan.",
+              "Noong unang panahon, may isang diwata.",
+              "Masarap ang mangga."
+            ],
+            "correct_answer": "Ako ay isinilang sa Iloilo noong 2016."
+          },
+          {
+            "question": "Ano ang \"nagawa\" sa talambuhay?",
+            "options": [
+              "mga tagumpay at ambag ng tao",
+              "mga pagkaing kinain niya araw-araw",
+              "mga damit na isinuot niya",
+              "wala"
+            ],
+            "correct_answer": "mga tagumpay at ambag ng tao"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌤️ Science — The Sun and Shadows\n\nThe **Sun** is our main **light source**. As it **moves across the sky**, **shadows change**! ☀️\n\n## 🌍 Why Does the Sun Seem to Move?\nThe **Earth rotates** from **west to east**, so the Sun **appears** to move from **east to west**.\n\n## 📏 Shadow Length and Direction\n| Time | Sun | Shadow |\n|---|---|---|\n| Morning | low, **east** | **long**, points **west** |\n| Noon | **high** | **shortest** |\n| Afternoon | low, **west** | **long**, points **east** |\n\n## 🕰️ Sundial\nAn old **clock** that uses a **shadow** to tell time! The shadow moves as the Sun moves.\n\n## 🔬 Shadow Facts\n- Shadow is on the **opposite side** of the light\n- **Closer** light source → **bigger** shadow\n\n**Key words:** shadow, rotation, sundial, east, west",
+        "quiz": [
+          {
+            "question": "What is our main light source during the day?",
+            "options": [
+              "the Sun",
+              "the Moon",
+              "the stars at night",
+              "a lamp post"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Why does the Sun seem to move across the sky?",
+            "options": [
+              "the Earth rotates",
+              "the Sun walks around the Earth",
+              "clouds push the Sun along",
+              "the wind blows it"
+            ],
+            "correct_answer": "the Earth rotates"
+          },
+          {
+            "question": "Where does the Sun appear in the morning?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Where does the Sun appear in the late afternoon?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "directly overhead"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "When are shadows shortest?",
+            "options": [
+              "at noon",
+              "at sunrise",
+              "at sunset",
+              "at night"
+            ],
+            "correct_answer": "at noon"
+          },
+          {
+            "question": "In the morning, shadows point ___.",
+            "options": [
+              "west",
+              "east",
+              "up",
+              "south"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "In the afternoon, shadows point ___.",
+            "options": [
+              "east",
+              "west",
+              "up",
+              "north"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "What is a sundial?",
+            "options": [
+              "a clock that uses a shadow",
+              "a lamp that shines at night",
+              "a toy that spins",
+              "a map of the sky"
+            ],
+            "correct_answer": "a clock that uses a shadow"
+          },
+          {
+            "question": "Shadows form on the ___ side of the light source.",
+            "options": [
+              "opposite",
+              "same",
+              "top",
+              "bottom"
+            ],
+            "correct_answer": "opposite"
+          },
+          {
+            "question": "What happens to a shadow when the light gets closer?",
+            "options": [
+              "it gets bigger",
+              "it gets smaller",
+              "it disappears",
+              "it turns red"
+            ],
+            "correct_answer": "it gets bigger"
+          },
+          {
+            "question": "A tree's shadow is long and points west. What time is it likely?",
+            "options": [
+              "morning",
+              "noon",
+              "afternoon",
+              "midnight"
+            ],
+            "correct_answer": "morning"
+          },
+          {
+            "question": "Why are shadows long in the morning?",
+            "options": [
+              "the Sun is low",
+              "the Sun is very high",
+              "there is no Sun",
+              "trees grow at night"
+            ],
+            "correct_answer": "the Sun is low"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🇵🇭 Araling Panlipunan — Ako Bilang Mabuting Mamamayang Pilipino\n\nAng **mamamayan** ay **kasapi ng bansa**. Bilang batang Pilipino, may **karapatan** at **tungkulin** tayo! 🙋\n\n## ⚖️ Mga Karapatan ng Bata\n- Mabuhay at magkaroon ng **pangalan**\n- **Makapag-aral** 📚\n- Maging **malusog** at **ligtas**\n- **Makapaglaro** at magpahinga\n\n## ✅ Mga Tungkulin\n- **Sumunod** sa magulang, guro, at batas\n- **Mag-aral** nang mabuti\n- **Igalang** ang watawat at Pambansang Awit 🇵🇭\n- **Alagaan** ang kapaligiran\n- **Tangkilikin** ang sariling produkto\n- **Igalang** ang karapatan ng iba\n\n## 💡 Tandaan\nAng **karapatan** ay may kasamang **tungkulin**!\n\n**Mahahalagang salita:** mamamayan, karapatan, tungkulin, batas",
+        "quiz": [
+          {
+            "question": "Ano ang mamamayan?",
+            "options": [
+              "kasapi ng isang bansa",
+              "isang uri ng halaman sa bukid",
+              "isang hayop sa gubat",
+              "isang laruan"
+            ],
+            "correct_answer": "kasapi ng isang bansa"
+          },
+          {
+            "question": "Alin ang karapatan ng bata?",
+            "options": [
+              "makapag-aral",
+              "magtrabaho buong araw sa pabrika",
+              "hindi kumain kahit kailan",
+              "walang pangalan"
+            ],
+            "correct_answer": "makapag-aral"
+          },
+          {
+            "question": "Alin ang tungkulin ng bata?",
+            "options": [
+              "mag-aral nang mabuti",
+              "maglaro lamang buong araw at gabi",
+              "magkalat sa paaralan",
+              "huwag sumunod"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Paano igagalang ang Pambansang Awit?",
+            "options": [
+              "tumayo nang tuwid at kumanta",
+              "maupo at maglaro habang tumutugtog",
+              "tumakbo at mag-ingay",
+              "matulog"
+            ],
+            "correct_answer": "tumayo nang tuwid at kumanta"
+          },
+          {
+            "question": "Ano ang dapat kasama ng karapatan?",
+            "options": [
+              "tungkulin",
+              "laruan",
+              "pera",
+              "regalo"
+            ],
+            "correct_answer": "tungkulin"
+          },
+          {
+            "question": "Paano mo matatangkilik ang sariling produkto?",
+            "options": [
+              "bumili ng gawang Pilipino",
+              "bumili lang ng gawa sa ibang bansa",
+              "huwag bumili ng kahit ano",
+              "itapon"
+            ],
+            "correct_answer": "bumili ng gawang Pilipino"
+          },
+          {
+            "question": "Alin ang karapatang maglibang?",
+            "options": [
+              "makapaglaro at magpahinga",
+              "magtrabaho buong araw nang walang pahinga",
+              "mag-aral nang walang tigil sa gabi",
+              "wala"
+            ],
+            "correct_answer": "makapaglaro at magpahinga"
+          },
+          {
+            "question": "Ano ang dapat gawin sa batas?",
+            "options": [
+              "sumunod dito",
+              "balewalain ang lahat ng batas",
+              "sirain ang mga karatula",
+              "magreklamo"
+            ],
+            "correct_answer": "sumunod dito"
+          },
+          {
+            "question": "Paano mo maaalagaan ang kapaligiran?",
+            "options": [
+              "itapon ang basura sa tamang lugar",
+              "magtapon ng basura sa ilog",
+              "pumutol ng puno sa parke",
+              "magsunog"
+            ],
+            "correct_answer": "itapon ang basura sa tamang lugar"
+          },
+          {
+            "question": "Bakit dapat igalang ang karapatan ng iba?",
+            "options": [
+              "pantay-pantay ang karapatan ng lahat",
+              "dahil mas mahalaga ang karapatan mo lang",
+              "dahil walang karapatan ang iba",
+              "wala"
+            ],
+            "correct_answer": "pantay-pantay ang karapatan ng lahat"
+          },
+          {
+            "question": "Paano igagalang ang watawat?",
+            "options": [
+              "huwag itong dumihan at itaas nang maayos",
+              "gamitin itong pamunas ng mesa",
+              "itapon sa sahig pagkatapos gamitin",
+              "gupitin"
+            ],
+            "correct_answer": "huwag itong dumihan at itaas nang maayos"
+          },
+          {
+            "question": "Ano ang mararamdaman ng bayan kung mabuting mamamayan ang lahat?",
+            "options": [
+              "mapayapa at maunlad",
+              "magulo at mahirap",
+              "malungkot at takot",
+              "wala"
+            ],
+            "correct_answer": "mapayapa at maunlad"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔒 EPP (ICT) — Sharing Your Project Safely\n\nYou made a great project! Before sharing it **online**, think **SAFE**. 🛡️\n\n## ✅ Before You Share\n- **Ask a parent or teacher** first\n- **Check** your project for **personal info**\n- Share only on **safe sites** your school allows\n\n## 🚫 Never Share\n- **Full name**, **address**, **phone number**\n- **School name** and **photos in uniform** 🏫\n- **Passwords** 🔑\n\n## 👀 Settings\n- Use **private** or **class-only** sharing\n- Turn off **location** on photos 📍\n\n## 💬 Comments\n- Be **kind** in comments\n- **Tell an adult** if someone sends mean or strange messages\n\n## ©️ Give Credit\nIf you used someone else's picture or music, **say where it came from**.\n\n**Key words:** share, personal information, privacy, credit",
+        "quiz": [
+          {
+            "question": "What should you do before sharing a project online?",
+            "options": [
+              "ask a parent or teacher",
+              "post it right away without asking",
+              "send it to strangers first",
+              "nothing"
+            ],
+            "correct_answer": "ask a parent or teacher"
+          },
+          {
+            "question": "Which is personal information?",
+            "options": [
+              "your home address",
+              "your favorite color",
+              "the title of your project",
+              "a drawing of a tree"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "Which should you NEVER share online?",
+            "options": [
+              "your password",
+              "a drawing of a cat",
+              "the name of your project",
+              "a picture of a flower"
+            ],
+            "correct_answer": "your password"
+          },
+          {
+            "question": "What does private sharing mean?",
+            "options": [
+              "only chosen people can see it",
+              "everyone in the world can see it",
+              "nobody can ever open it again",
+              "it gets deleted"
+            ],
+            "correct_answer": "only chosen people can see it"
+          },
+          {
+            "question": "Why turn off location on photos?",
+            "options": [
+              "so strangers can't find where you are",
+              "so the photo looks brighter",
+              "so the file gets bigger",
+              "no reason"
+            ],
+            "correct_answer": "so strangers can't find where you are"
+          },
+          {
+            "question": "Someone sends you a strange message. What do you do?",
+            "options": [
+              "tell an adult",
+              "reply with your address",
+              "send them your photo",
+              "keep it secret"
+            ],
+            "correct_answer": "tell an adult"
+          },
+          {
+            "question": "How should you write comments on others' projects?",
+            "options": [
+              "kindly",
+              "with mean words",
+              "with bad jokes about them",
+              "with your password"
+            ],
+            "correct_answer": "kindly"
+          },
+          {
+            "question": "You used a song made by someone else. What should you do?",
+            "options": [
+              "give credit",
+              "say you made it yourself",
+              "hide that you used it",
+              "nothing"
+            ],
+            "correct_answer": "give credit"
+          },
+          {
+            "question": "Which photo is NOT safe to post?",
+            "options": [
+              "you in your school uniform with the school name",
+              "a drawing of a mango",
+              "your Scratch project screen",
+              "a picture of a cloud"
+            ],
+            "correct_answer": "you in your school uniform with the school name"
+          },
+          {
+            "question": "Which site is best for sharing a school project?",
+            "options": [
+              "a site your school allows",
+              "a random site you just found",
+              "a site that asks for your address",
+              "any site"
+            ],
+            "correct_answer": "a site your school allows"
+          },
+          {
+            "question": "What does giving credit mean?",
+            "options": [
+              "saying who made something you used",
+              "taking the work and saying it's yours",
+              "deleting other people's work",
+              "paying money"
+            ],
+            "correct_answer": "saying who made something you used"
+          },
+          {
+            "question": "Why do we keep personal information private?",
+            "options": [
+              "to stay safe",
+              "to make friends faster online",
+              "to get more likes",
+              "no reason"
+            ],
+            "correct_answer": "to stay safe"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🏠 EPP — Ligtas na Paggamit ng mga Kagamitan sa Bahay\n\nMaraming **kagamitan** sa bahay ang **nakatutulong** — pero maaaring **mapanganib** kung mali ang paggamit! ⚠️\n\n## 🔌 Mga Kagamitang De-kuryente\n- **Tuyong kamay** sa paghawak ng saksakan\n- **Hugutin** sa saksakan pagkatapos gamitin (plantsa, bentilador)\n- **Huwag isaksak** nang sabay-sabay sa iisang saksakan (overload)\n- Iwasan ang **putol na kordon**\n\n## 🔪 Matatalim na Kagamitan\n- **Hawakan sa hawakan** ang kutsilyo at gunting ✂️\n- **Ibaba** nang **nakaturo pababa** o **palayo**\n- **Ligpitin** pagkatapos gamitin\n\n## 🔥 Sa Kusina\n- **Huwag iwanan** ang niluluto sa kalan\n- **Isara** ang gas pagkatapos magluto\n- Gumamit ng **pot holder** sa mainit na kaldero 🧤\n\n## 🧴 Kemikal\n- **Itago** ang panlinis **malayo sa abot ng bata**\n\n**Mahahalagang salita:** kagamitan, ligtas, saksakan, overload",
+        "quiz": [
+          {
+            "question": "Paano dapat ang kamay kapag hahawak sa saksakan?",
+            "options": [
+              "tuyo",
+              "basa galing sa paghuhugas",
+              "may sabon pa",
+              "may hawak na tubig"
+            ],
+            "correct_answer": "tuyo"
+          },
+          {
+            "question": "Ano ang dapat gawin sa plantsa pagkatapos gamitin?",
+            "options": [
+              "hugutin sa saksakan",
+              "iwanang nakasaksak buong gabi",
+              "ilagay sa kama habang mainit",
+              "takpan ng kumot"
+            ],
+            "correct_answer": "hugutin sa saksakan"
+          },
+          {
+            "question": "Ano ang overload?",
+            "options": [
+              "sobrang daming nakasaksak sa iisang saksakan",
+              "walang nakasaksak sa saksakan",
+              "malinis na saksakan",
+              "bagong saksakan"
+            ],
+            "correct_answer": "sobrang daming nakasaksak sa iisang saksakan"
+          },
+          {
+            "question": "Paano hawakan ang kutsilyo?",
+            "options": [
+              "sa hawakan",
+              "sa talim",
+              "sa dulo",
+              "pahagis"
+            ],
+            "correct_answer": "sa hawakan"
+          },
+          {
+            "question": "Paano ilapag ang gunting?",
+            "options": [
+              "nakaturo palayo sa tao",
+              "nakaturo sa kaibigan mo",
+              "nakatayo sa gilid ng mesa",
+              "sa sahig"
+            ],
+            "correct_answer": "nakaturo palayo sa tao"
+          },
+          {
+            "question": "Ano ang gagawin kapag may putol na kordon?",
+            "options": [
+              "huwag gamitin at ipaayos",
+              "gamitin pa rin habang basa ang kamay",
+              "balutin ng papel at gamitin",
+              "hawakan ang putol na bahagi"
+            ],
+            "correct_answer": "huwag gamitin at ipaayos"
+          },
+          {
+            "question": "Ano ang dapat gawin sa gas pagkatapos magluto?",
+            "options": [
+              "isara ito",
+              "iwanang bukas buong araw",
+              "sindihan ulit kahit walang niluluto",
+              "wala"
+            ],
+            "correct_answer": "isara ito"
+          },
+          {
+            "question": "Ano ang gamit ng pot holder?",
+            "options": [
+              "panghawak sa mainit na kaldero",
+              "pamunas ng sahig",
+              "pantakip sa mukha",
+              "laruan"
+            ],
+            "correct_answer": "panghawak sa mainit na kaldero"
+          },
+          {
+            "question": "Saan dapat itago ang mga panlinis na kemikal?",
+            "options": [
+              "malayo sa abot ng bata",
+              "sa tabi ng pagkain ng sanggol",
+              "sa ilalim ng unan",
+              "sa mesa ng kainan"
+            ],
+            "correct_answer": "malayo sa abot ng bata"
+          },
+          {
+            "question": "Bakit hindi dapat iwanan ang niluluto sa kalan?",
+            "options": [
+              "maaaring magdulot ng sunog",
+              "para mas masarap ang luto",
+              "para mas mabilis maluto",
+              "walang dahilan"
+            ],
+            "correct_answer": "maaaring magdulot ng sunog"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos gamitin ang kutsilyo?",
+            "options": [
+              "hugasan at ligpitin",
+              "iwan sa gilid ng mesa nang nakatayo",
+              "ilagay sa bulsa",
+              "ibigay sa sanggol"
+            ],
+            "correct_answer": "hugasan at ligpitin"
+          },
+          {
+            "question": "Sino ang dapat tumulong sa batang gagamit ng kalan?",
+            "options": [
+              "nakatatanda",
+              "nakababatang kapatid",
+              "kaibigang kaedad mo",
+              "walang kailangan"
+            ],
+            "correct_answer": "nakatatanda"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🇵🇭 GMRC — Pagmamahal sa Bayan sa Araw-araw\n\nAng **pagmamahal sa bayan** ay hindi lang tuwing **Araw ng Kalayaan** — magagawa ito **araw-araw**! ❤️\n\n## 🌞 Mga Simpleng Paraan\n- **Tumayo nang tuwid** at **kumanta** sa **Lupang Hinirang** tuwing flag ceremony 🎶\n- **Igalang** ang **watawat**\n- **Gamitin** ang **wikang Filipino** at sariling wika nang may pagmamalaki\n- **Tangkilikin** ang **produktong Pilipino** 🥭\n- **Sumunod** sa batas at patakaran\n- **Panatilihing malinis** ang paligid\n- **Mag-aral nang mabuti** para makatulong sa bayan\n\n## 💬 Tandaan\n*Ang batang mabait at masipag ay **bayani** sa sariling paraan!* 🦸\n\n**Mahahalagang salita:** pagmamahal sa bayan, Lupang Hinirang, watawat, tangkilik",
+        "quiz": [
+          {
+            "question": "Kailan maipapakita ang pagmamahal sa bayan?",
+            "options": [
+              "araw-araw",
+              "tuwing kaarawan mo lamang",
+              "isang beses lang sa buhay",
+              "hindi kailanman"
+            ],
+            "correct_answer": "araw-araw"
+          },
+          {
+            "question": "Ano ang Pambansang Awit ng Pilipinas?",
+            "options": [
+              "Lupang Hinirang",
+              "Bahay Kubo",
+              "Leron Leron Sinta",
+              "Paru-parong Bukid"
+            ],
+            "correct_answer": "Lupang Hinirang"
+          },
+          {
+            "question": "Paano dapat tumayo habang inaawit ang Lupang Hinirang?",
+            "options": [
+              "tuwid at magalang",
+              "nakasandal at naglalaro",
+              "nakaupo at nagkukuwentuhan",
+              "tumatalon"
+            ],
+            "correct_answer": "tuwid at magalang"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa watawat?",
+            "options": [
+              "huwag itong dumihan at ingatan",
+              "gamitin itong panlinis ng sapatos",
+              "iwanan sa sahig pagkatapos",
+              "gupit-gupitin"
+            ],
+            "correct_answer": "huwag itong dumihan at ingatan"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng tangkilikin ang produktong Pilipino?",
+            "options": [
+              "bumili at gumamit ng gawang Pilipino",
+              "bumili lang ng gawa sa ibang bansa dahil mas maganda raw",
+              "huwag gumamit ng kahit ano",
+              "itapon"
+            ],
+            "correct_answer": "bumili at gumamit ng gawang Pilipino"
+          },
+          {
+            "question": "Paano nakatutulong sa bayan ang pag-aaral nang mabuti?",
+            "options": [
+              "nagiging handa tayong maglingkod paglaki",
+              "dahil may baon tayo araw-araw",
+              "dahil may recess",
+              "hindi ito nakatutulong"
+            ],
+            "correct_answer": "nagiging handa tayong maglingkod paglaki"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagmamahal sa bayan?",
+            "options": [
+              "pagtatapon ng basura sa basurahan",
+              "pagsulat sa pader ng paaralan gamit ang pentel pen",
+              "pagsira ng mga halaman sa parke",
+              "pagkakalat"
+            ],
+            "correct_answer": "pagtatapon ng basura sa basurahan"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang wikang Filipino?",
+            "options": [
+              "gamitin ito nang tama at may galang",
+              "pagtawanan ang mga nagsasalita nito",
+              "iwasang gamitin kahit kailan",
+              "wala"
+            ],
+            "correct_answer": "gamitin ito nang tama at may galang"
+          },
+          {
+            "question": "Bakit masasabing bayani ang batang mabait at masipag?",
+            "options": [
+              "nakatutulong siya sa bayan sa sariling paraan",
+              "dahil may kapa siya at lumilipad sa langit tuwing gabi",
+              "dahil sikat siya sa TV",
+              "wala"
+            ],
+            "correct_answer": "nakatutulong siya sa bayan sa sariling paraan"
+          },
+          {
+            "question": "Ano ang dapat gawin sa batas at patakaran?",
+            "options": [
+              "sumunod",
+              "balewalain",
+              "sirain",
+              "pagtawanan"
+            ],
+            "correct_answer": "sumunod"
+          },
+          {
+            "question": "Nakita mong may naglalaro habang flag ceremony. Ano ang gagawin mo?",
+            "options": [
+              "paalalahanan siya nang mahinahon",
+              "sumali sa paglalaro",
+              "tumawa nang malakas",
+              "wala"
+            ],
+            "correct_answer": "paalalahanan siya nang mahinahon"
+          },
+          {
+            "question": "Ano ang maaari mong gawin ngayon para sa bayan?",
+            "options": [
+              "panatilihing malinis ang paligid",
+              "magkalat sa paaralan araw-araw",
+              "mag-aksaya ng tubig at kuryente",
+              "wala"
+            ],
+            "correct_answer": "panatilihing malinis ang paligid"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎭 MAPEH — Year-End Showcase: Music, Art and Dance\n\nIt's time to **show what we learned** this year! 🎉 A **showcase** is a program where we **perform** and **display** our work.\n\n## 🎵 Music\n- Sing a song with correct **pitch** and **rhythm**\n- Play simple **instruments** (drums, shakers, rondalla-style) 🥁\n\n## 🎨 Art\n- **Display** your best artworks: festival art, drawings, crafts\n- Add a **label**: title, your name, materials used 🏷️\n\n## 💃 Dance\n- Perform a **folk dance** (e.g., **Tinikling**, **Itik-Itik**) or a group dance\n- Remember the **steps**, **counts**, and **formations**\n\n## 🗓️ Planning the Showcase\n1. **Choose** your numbers 2. **Practice** 3. **Prepare** costumes and props 4. **Perform** with confidence 5. **Be a good audience** 👏\n\n**Key words:** showcase, perform, display, rehearsal, audience",
+        "quiz": [
+          {
+            "question": "What is a showcase?",
+            "options": [
+              "a program where we perform and display our work",
+              "a test with many hard questions",
+              "a store that sells toys",
+              "a field trip"
+            ],
+            "correct_answer": "a program where we perform and display our work"
+          },
+          {
+            "question": "What should you add beside your artwork in a display?",
+            "options": [
+              "a label with title and name",
+              "nothing at all, leave it blank",
+              "your home address and phone",
+              "a price tag"
+            ],
+            "correct_answer": "a label with title and name"
+          },
+          {
+            "question": "Which is a Philippine folk dance?",
+            "options": [
+              "Tinikling",
+              "ballet from France",
+              "hip-hop from America",
+              "the waltz from Austria"
+            ],
+            "correct_answer": "Tinikling"
+          },
+          {
+            "question": "What do we call practice before a show?",
+            "options": [
+              "rehearsal",
+              "recess",
+              "vacation",
+              "dismissal"
+            ],
+            "correct_answer": "rehearsal"
+          },
+          {
+            "question": "What should performers remember in a dance?",
+            "options": [
+              "steps, counts and formations",
+              "only the color of their shoes",
+              "the price of their costumes",
+              "nothing"
+            ],
+            "correct_answer": "steps, counts and formations"
+          },
+          {
+            "question": "Which is a simple instrument?",
+            "options": [
+              "shaker",
+              "cellphone",
+              "pillow",
+              "pencil case"
+            ],
+            "correct_answer": "shaker"
+          },
+          {
+            "question": "Why do we practice before the showcase?",
+            "options": [
+              "to perform with confidence",
+              "to forget the steps",
+              "to make the show longer for no reason",
+              "no reason"
+            ],
+            "correct_answer": "to perform with confidence"
+          },
+          {
+            "question": "What does a good audience do?",
+            "options": [
+              "watches quietly and claps",
+              "talks loudly during the show",
+              "walks around and plays",
+              "leaves early"
+            ],
+            "correct_answer": "watches quietly and claps"
+          },
+          {
+            "question": "What are props?",
+            "options": [
+              "objects used in a performance",
+              "the audience's chairs",
+              "the school bell",
+              "snacks"
+            ],
+            "correct_answer": "objects used in a performance"
+          },
+          {
+            "question": "Which shows good rhythm in music?",
+            "options": [
+              "keeping a steady beat",
+              "playing as fast as possible",
+              "stopping randomly in the middle",
+              "shouting the song"
+            ],
+            "correct_answer": "keeping a steady beat"
+          },
+          {
+            "question": "What should you do if you make a small mistake on stage?",
+            "options": [
+              "keep going and smile",
+              "stop and cry",
+              "run off the stage and hide backstage",
+              "blame others"
+            ],
+            "correct_answer": "keep going and smile"
+          },
+          {
+            "question": "What is the first step in planning a showcase?",
+            "options": [
+              "choose the numbers",
+              "perform on stage",
+              "clap for others",
+              "clean up"
+            ],
+            "correct_answer": "choose the numbers"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- Singular subject → verb + s (She runs) · Plural → no s (They run)\n- I/you → no s · is/are · was/were · has/have\n- Two subjects joined by \"and\" = plural\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "\"My brother ___ the dishes every night.\"",
+            "options": [
+              "washes",
+              "wash",
+              "are washing",
+              "have washed them"
+            ],
+            "correct_answer": "washes"
+          },
+          {
+            "question": "\"The birds ___ in the morning.\"",
+            "options": [
+              "sing",
+              "sings",
+              "is singing",
+              "has sung loudly"
+            ],
+            "correct_answer": "sing"
+          },
+          {
+            "question": "\"You ___ very kind.\"",
+            "options": [
+              "are",
+              "is",
+              "was",
+              "has"
+            ],
+            "correct_answer": "are"
+          },
+          {
+            "question": "\"Lola ___ a garden.\"",
+            "options": [
+              "has",
+              "have",
+              "are",
+              "were"
+            ],
+            "correct_answer": "has"
+          },
+          {
+            "question": "\"The children ___ happy yesterday.\"",
+            "options": [
+              "were",
+              "was",
+              "is",
+              "has"
+            ],
+            "correct_answer": "were"
+          },
+          {
+            "question": "\"Mia and Leo ___ to the market.\"",
+            "options": [
+              "go",
+              "goes",
+              "is going",
+              "has gone there"
+            ],
+            "correct_answer": "go"
+          },
+          {
+            "question": "\"The teacher ___ the lesson.\"",
+            "options": [
+              "explains",
+              "explain",
+              "are explaining",
+              "have explained it"
+            ],
+            "correct_answer": "explains"
+          },
+          {
+            "question": "Which subject is plural?",
+            "options": [
+              "the boys",
+              "the boy",
+              "she",
+              "he"
+            ],
+            "correct_answer": "the boys"
+          },
+          {
+            "question": "Which subject is singular?",
+            "options": [
+              "my cat",
+              "my cats",
+              "we",
+              "they"
+            ],
+            "correct_answer": "my cat"
+          },
+          {
+            "question": "Which sentence has correct agreement?",
+            "options": [
+              "The flowers smell sweet.",
+              "The flowers smells sweet.",
+              "The flowers is sweet.",
+              "The flowers has smell."
+            ],
+            "correct_answer": "The flowers smell sweet."
+          },
+          {
+            "question": "Which sentence is wrong?",
+            "options": [
+              "He play the guitar.",
+              "He plays the guitar.",
+              "They play the guitar.",
+              "I play the guitar."
+            ],
+            "correct_answer": "He play the guitar."
+          },
+          {
+            "question": "\"Each of the pupils ___ a book.\"",
+            "options": [
+              "has",
+              "have",
+              "are",
+              "were"
+            ],
+            "correct_answer": "has"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Line up the decimal points\n- Add zeros to make the same number of places\n- Add or subtract, then bring down the decimal point\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "4.6 + 2.3 = ?",
+            "options": [
+              "6.9",
+              "6.3",
+              "7.9",
+              "2.3"
+            ],
+            "correct_answer": "6.9"
+          },
+          {
+            "question": "9.75 − 4.50 = ?",
+            "options": [
+              "5.25",
+              "5.75",
+              "14.25",
+              "4.25"
+            ],
+            "correct_answer": "5.25"
+          },
+          {
+            "question": "12.4 + 3.65 = ?",
+            "options": [
+              "16.05",
+              "15.05",
+              "16.5",
+              "4.89"
+            ],
+            "correct_answer": "16.05"
+          },
+          {
+            "question": "7.0 − 2.8 = ?",
+            "options": [
+              "4.2",
+              "5.2",
+              "9.8",
+              "4.8"
+            ],
+            "correct_answer": "4.2"
+          },
+          {
+            "question": "0.6 + 0.4 = ?",
+            "options": [
+              "1.0",
+              "0.10",
+              "10",
+              "0.2"
+            ],
+            "correct_answer": "1.0"
+          },
+          {
+            "question": "5.25 + 2.5 = ?",
+            "options": [
+              "7.75",
+              "5.50",
+              "7.30",
+              "2.75"
+            ],
+            "correct_answer": "7.75"
+          },
+          {
+            "question": "₱100.00 − ₱64.25 = ?",
+            "options": [
+              "₱35.75",
+              "₱36.75",
+              "₱164.25",
+              "₱45.75"
+            ],
+            "correct_answer": "₱35.75"
+          },
+          {
+            "question": "A notebook costs ₱28.50 and a pen costs ₱12.25. What is the total?",
+            "options": [
+              "₱40.75",
+              "₱40.25",
+              "₱16.25",
+              "₱39.75"
+            ],
+            "correct_answer": "₱40.75"
+          },
+          {
+            "question": "Ana ran 2.5 km on Monday and 3.25 km on Tuesday. How far in all?",
+            "options": [
+              "5.75 km",
+              "5.30 km",
+              "0.75 km",
+              "6.75 km"
+            ],
+            "correct_answer": "5.75 km"
+          },
+          {
+            "question": "A jug has 2.0 L of juice. You pour 0.75 L. How much is left?",
+            "options": [
+              "1.25 L",
+              "1.75 L",
+              "2.75 L",
+              "1.35 L"
+            ],
+            "correct_answer": "1.25 L"
+          },
+          {
+            "question": "Which is the same as 3.4?",
+            "options": [
+              "3.40",
+              "3.04",
+              "34.0",
+              "0.34"
+            ],
+            "correct_answer": "3.40"
+          },
+          {
+            "question": "Why do we add a zero to 6.5 when subtracting 2.25?",
+            "options": [
+              "to have the same number of decimal places",
+              "to make the number bigger",
+              "to remove the decimal point",
+              "no reason"
+            ],
+            "correct_answer": "to have the same number of decimal places"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Talambuhay:** kuwento ng buhay ng totoong tao\n- Pang-iba (tungkol sa iba) · pansarili (tungkol sa sarili)\n- Pangalan, kapanganakan, pamilya, pag-aaral, nagawa, katangian\n- Sunod-sunod ayon sa panahon · totoong impormasyon\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Tungkol kanino ang talambuhay?",
+            "options": [
+              "isang totoong tao",
+              "isang diwata sa gubat",
+              "isang hayop na nagsasalita",
+              "isang robot sa pelikula"
+            ],
+            "correct_answer": "isang totoong tao"
+          },
+          {
+            "question": "Isinulat ni Lea ang kuwento ng sariling buhay. Anong uri ito?",
+            "options": [
+              "pansariling talambuhay",
+              "talambuhay na pang-iba",
+              "pabula tungkol sa hayop",
+              "alamat"
+            ],
+            "correct_answer": "pansariling talambuhay"
+          },
+          {
+            "question": "Isinulat ni Ben ang buhay ni Andres Bonifacio. Anong uri ito?",
+            "options": [
+              "talambuhay na pang-iba",
+              "pansariling talambuhay",
+              "tula",
+              "bugtong"
+            ],
+            "correct_answer": "talambuhay na pang-iba"
+          },
+          {
+            "question": "Alin ang dapat unang isulat?",
+            "options": [
+              "pangalan at kapanganakan",
+              "mga nagawa sa pagtanda",
+              "aral sa buhay sa dulo",
+              "wakas"
+            ],
+            "correct_answer": "pangalan at kapanganakan"
+          },
+          {
+            "question": "Paano dapat ayusin ang mga pangyayari?",
+            "options": [
+              "ayon sa panahon",
+              "ayon sa haba ng salita",
+              "ayon sa kulay",
+              "kahit paano"
+            ],
+            "correct_answer": "ayon sa panahon"
+          },
+          {
+            "question": "Alin ang HINDI dapat isama?",
+            "options": [
+              "mga gawa-gawang pangyayari",
+              "pangalan ng magulang at mga kapatid",
+              "paaralang pinasukan",
+              "mga parangal"
+            ],
+            "correct_answer": "mga gawa-gawang pangyayari"
+          },
+          {
+            "question": "Ano ang \"kapanganakan\"?",
+            "options": [
+              "kailan at saan isinilang",
+              "kailan nagtapos sa paaralan",
+              "saan nagtrabaho",
+              "sino ang kaibigan"
+            ],
+            "correct_answer": "kailan at saan isinilang"
+          },
+          {
+            "question": "Bakit nagbabasa tayo ng talambuhay ng bayani?",
+            "options": [
+              "para matuto sa kanilang buhay",
+              "para matakot sa kanila",
+              "para malito sa kasaysayan ng bansa natin",
+              "wala"
+            ],
+            "correct_answer": "para matuto sa kanilang buhay"
+          },
+          {
+            "question": "Alin ang pangungusap mula sa pansariling talambuhay?",
+            "options": [
+              "Ang paborito kong asignatura ay Agham.",
+              "Siya ay ipinanganak sa Calamba.",
+              "Noong unang panahon, may isang hari na mabait at matalino.",
+              "Ang langit ay asul."
+            ],
+            "correct_answer": "Ang paborito kong asignatura ay Agham."
+          },
+          {
+            "question": "Alin ang pangungusap mula sa talambuhay na pang-iba?",
+            "options": [
+              "Siya ay naging guro sa loob ng 30 taon.",
+              "Ako ay nasa ikaapat na baitang.",
+              "Ang aking nanay ay si Rosa.",
+              "Mahilig ako sa aso."
+            ],
+            "correct_answer": "Siya ay naging guro sa loob ng 30 taon."
+          },
+          {
+            "question": "Ano ang dapat gawin bago sumulat ng talambuhay ng ibang tao?",
+            "options": [
+              "mangalap ng totoong impormasyon",
+              "mag-imbento ng mga pangyayari",
+              "kopyahin ang kuwento ng iba sa internet",
+              "wala"
+            ],
+            "correct_answer": "mangalap ng totoong impormasyon"
+          },
+          {
+            "question": "Ano ang katangian sa talambuhay?",
+            "options": [
+              "ugali ng tao tulad ng masipag at matapang",
+              "haba ng buhok ng tao",
+              "presyo ng kaniyang bahay",
+              "wala"
+            ],
+            "correct_answer": "ugali ng tao tulad ng masipag at matapang"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- Earth rotates west to east → Sun seems to move east to west\n- Morning: long shadow pointing west · Noon: shortest · Afternoon: long shadow pointing east\n- Sundial uses a shadow to tell time\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In which direction does the Earth rotate?",
+            "options": [
+              "west to east",
+              "east to west",
+              "north to south",
+              "it does not rotate"
+            ],
+            "correct_answer": "west to east"
+          },
+          {
+            "question": "Sunrise happens on which side of the sky?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Which side of the sky do we face to watch the sunset?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "south"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "At 8 AM, which way do shadows point?",
+            "options": [
+              "west",
+              "east",
+              "straight up",
+              "nowhere"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "At 4 PM, which way do shadows point?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "up"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "At what time is a flagpole's shadow shortest?",
+            "options": [
+              "noon",
+              "7 AM",
+              "5 PM",
+              "6 AM"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "What tool uses a shadow to show the time?",
+            "options": [
+              "sundial",
+              "thermometer",
+              "compass",
+              "ruler"
+            ],
+            "correct_answer": "sundial"
+          },
+          {
+            "question": "Why does a sundial's shadow move?",
+            "options": [
+              "the Sun's position changes",
+              "the sundial spins by itself",
+              "the wind pushes it",
+              "it never moves"
+            ],
+            "correct_answer": "the Sun's position changes"
+          },
+          {
+            "question": "You stand facing the morning Sun. Where is your shadow?",
+            "options": [
+              "behind you",
+              "in front of you",
+              "on your left",
+              "above you"
+            ],
+            "correct_answer": "behind you"
+          },
+          {
+            "question": "A shadow is long. Is the Sun high or low?",
+            "options": [
+              "low",
+              "high",
+              "exactly overhead",
+              "gone"
+            ],
+            "correct_answer": "low"
+          },
+          {
+            "question": "A flashlight moves closer to a toy. The shadow becomes ___.",
+            "options": [
+              "bigger",
+              "smaller",
+              "blue",
+              "invisible"
+            ],
+            "correct_answer": "bigger"
+          },
+          {
+            "question": "Which statement is true?",
+            "options": [
+              "The Sun only seems to move because Earth spins.",
+              "The Sun walks across the sky every day.",
+              "Shadows never change length.",
+              "Shadows point toward the Sun."
+            ],
+            "correct_answer": "The Sun only seems to move because Earth spins."
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Karapatan: pangalan, pag-aaral, kalusugan, kaligtasan, paglalaro\n- Tungkulin: sumunod, mag-aral, igalang ang watawat, alagaan ang kapaligiran, tangkilikin ang sariling produkto\n- Karapatan + tungkulin = mabuting mamamayan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ang pag-aaral ay isang ___ ng bata.",
+            "options": [
+              "karapatan",
+              "parusa",
+              "laro",
+              "regalo"
+            ],
+            "correct_answer": "karapatan"
+          },
+          {
+            "question": "Ang pagsunod sa batas ay isang ___.",
+            "options": [
+              "tungkulin",
+              "karapatan lamang",
+              "laro sa paaralan",
+              "pagkain"
+            ],
+            "correct_answer": "tungkulin"
+          },
+          {
+            "question": "Alin ang karapatan sa kalusugan?",
+            "options": [
+              "makakain ng masustansiyang pagkain",
+              "kumain lang ng kendi buong araw at walang gulay",
+              "hindi magpatingin sa doktor",
+              "wala"
+            ],
+            "correct_answer": "makakain ng masustansiyang pagkain"
+          },
+          {
+            "question": "Alin ang tungkulin sa kapaligiran?",
+            "options": [
+              "itapon ang basura sa tamang lugar",
+              "magkalat sa kalsada at parke",
+              "magsunog ng plastik sa bakuran tuwing gabi",
+              "wala"
+            ],
+            "correct_answer": "itapon ang basura sa tamang lugar"
+          },
+          {
+            "question": "Ano ang gagawin mo kapag inaawit ang Lupang Hinirang?",
+            "options": [
+              "tumayo nang tuwid at kumanta",
+              "maglaro at magkuwentuhan",
+              "umupo at kumain",
+              "umalis"
+            ],
+            "correct_answer": "tumayo nang tuwid at kumanta"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa karapatan ng iba?",
+            "options": [
+              "hindi mang-api ng kapuwa",
+              "agawin ang laruan ng iba",
+              "pagtawanan ang ibang bata",
+              "wala"
+            ],
+            "correct_answer": "hindi mang-api ng kapuwa"
+          },
+          {
+            "question": "Ano ang mangyayari kung karapatan lang ang alam ng lahat pero walang tungkulin?",
+            "options": [
+              "magkakagulo",
+              "magiging maayos ang lahat",
+              "walang magbabago",
+              "wala"
+            ],
+            "correct_answer": "magkakagulo"
+          },
+          {
+            "question": "Alin ang tangkilik sa sariling produkto?",
+            "options": [
+              "pagbili ng tsokolateng gawa sa Davao",
+              "pagbili lang ng imported na kendi mula sa ibang bansa",
+              "hindi pagbili ng kahit ano",
+              "wala"
+            ],
+            "correct_answer": "pagbili ng tsokolateng gawa sa Davao"
+          },
+          {
+            "question": "Sino ang mamamayang Pilipino?",
+            "options": [
+              "kasapi ng bansang Pilipinas",
+              "dayuhang turista na nagbabakasyon",
+              "isang hayop sa gubat",
+              "wala"
+            ],
+            "correct_answer": "kasapi ng bansang Pilipinas"
+          },
+          {
+            "question": "Ano ang karapatang makapaglaro?",
+            "options": [
+              "magkaroon ng oras para maglibang",
+              "magtrabaho buong araw",
+              "mag-aral buong gabi",
+              "wala"
+            ],
+            "correct_answer": "magkaroon ng oras para maglibang"
+          },
+          {
+            "question": "Bakit tungkulin ang pag-aaral nang mabuti?",
+            "options": [
+              "para makatulong sa bayan paglaki",
+              "para lang may baon araw-araw",
+              "para makapaglaro sa klase kasama ang mga kaibigan",
+              "wala"
+            ],
+            "correct_answer": "para makatulong sa bayan paglaki"
+          },
+          {
+            "question": "Paano ka magiging mabuting mamamayan sa paaralan?",
+            "options": [
+              "sumunod sa patakaran ng paaralan",
+              "sirain ang upuan at mesa",
+              "mag-ingay habang may klase at maglaro sa loob ng silid",
+              "magkalat"
+            ],
+            "correct_answer": "sumunod sa patakaran ng paaralan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- Ask a parent or teacher before sharing\n- Never share: full name, address, phone, school, passwords\n- Use private or class-only sharing · turn off location\n- Be kind in comments · give credit\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Who should you ask before sharing your project online?",
+            "options": [
+              "a parent or teacher",
+              "a stranger in a game",
+              "nobody at all",
+              "an online friend you never met"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "Which is safe to include in a shared project?",
+            "options": [
+              "a drawing of your favorite animal",
+              "your home address and the name of your street",
+              "your phone number",
+              "your password"
+            ],
+            "correct_answer": "a drawing of your favorite animal"
+          },
+          {
+            "question": "What does class-only sharing mean?",
+            "options": [
+              "only your class can see it",
+              "the whole world can see it",
+              "nobody can see it ever",
+              "only strangers can see it"
+            ],
+            "correct_answer": "only your class can see it"
+          },
+          {
+            "question": "A photo shows your house number. What should you do?",
+            "options": [
+              "don't post it",
+              "post it right away",
+              "add your phone number too",
+              "share it widely"
+            ],
+            "correct_answer": "don't post it"
+          },
+          {
+            "question": "Someone online asks where you live. What do you do?",
+            "options": [
+              "don't answer and tell an adult",
+              "tell them your address and your phone number",
+              "send a map",
+              "invite them over"
+            ],
+            "correct_answer": "don't answer and tell an adult"
+          },
+          {
+            "question": "What is a kind comment?",
+            "options": [
+              "\"Great colors! I like it.\"",
+              "\"This is the worst.\"",
+              "\"You should quit.\"",
+              "\"Boring!\""
+            ],
+            "correct_answer": "\"Great colors! I like it.\""
+          },
+          {
+            "question": "You used a picture from a website. What should you write?",
+            "options": [
+              "where the picture came from",
+              "that you drew it yourself",
+              "nothing at all",
+              "a fake name"
+            ],
+            "correct_answer": "where the picture came from"
+          },
+          {
+            "question": "Why should location be turned off on photos?",
+            "options": [
+              "it can show where you are",
+              "it makes photos blurry and dark when you print them",
+              "it uses less battery",
+              "no reason"
+            ],
+            "correct_answer": "it can show where you are"
+          },
+          {
+            "question": "Which is personal information?",
+            "options": [
+              "your school's name",
+              "the topic of your project",
+              "a picture of a tree",
+              "the color blue"
+            ],
+            "correct_answer": "your school's name"
+          },
+          {
+            "question": "Someone leaves a mean comment on your project. What should you do?",
+            "options": [
+              "tell an adult and don't reply rudely",
+              "reply with mean words",
+              "share your address with them",
+              "delete your whole account and hide"
+            ],
+            "correct_answer": "tell an adult and don't reply rudely"
+          },
+          {
+            "question": "Which is the safest place to share a school project?",
+            "options": [
+              "your school's learning site",
+              "an unknown website",
+              "a chat with strangers",
+              "a public forum asking for your address"
+            ],
+            "correct_answer": "your school's learning site"
+          },
+          {
+            "question": "Why give credit to others' work?",
+            "options": [
+              "it is honest and fair",
+              "to get in trouble",
+              "to make the project longer",
+              "no reason"
+            ],
+            "correct_answer": "it is honest and fair"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 4)\n\n- Kuryente: tuyong kamay, hugutin pagkatapos, iwasan ang overload at putol na kordon\n- Matatalim: hawakan sa hawakan, ibaba nang nakaturo palayo, ligpitin\n- Kusina: huwag iwanan ang niluluto, isara ang gas, pot holder\n- Kemikal: malayo sa abot ng bata\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang panganib ng basang kamay sa saksakan?",
+            "options": [
+              "makuryente",
+              "lilinis ang saksakan",
+              "mas mabilis ang kuryente",
+              "wala"
+            ],
+            "correct_answer": "makuryente"
+          },
+          {
+            "question": "Bakit hindi dapat isaksak ang maraming kagamitan sa iisang saksakan?",
+            "options": [
+              "maaaring mag-init at magdulot ng sunog",
+              "para mas lumakas ang kuryente",
+              "para mas mura ang bayarin",
+              "walang dahilan"
+            ],
+            "correct_answer": "maaaring mag-init at magdulot ng sunog"
+          },
+          {
+            "question": "Paano iaabot ang gunting sa iba?",
+            "options": [
+              "ang hawakan ang nakaharap sa kaniya",
+              "ang talim ang nakaharap sa kaniya para mabilis",
+              "ihagis ito sa kaniya",
+              "ilagay sa sahig"
+            ],
+            "correct_answer": "ang hawakan ang nakaharap sa kaniya"
+          },
+          {
+            "question": "Ano ang dapat gawin sa kutsilyo pagkatapos gamitin?",
+            "options": [
+              "hugasan at ilagay sa lalagyan",
+              "iwan sa lababo na may tubig at sabon",
+              "ilagay sa ilalim ng unan",
+              "ipahiram sa sanggol"
+            ],
+            "correct_answer": "hugasan at ilagay sa lalagyan"
+          },
+          {
+            "question": "Ano ang gagamitin sa paghawak ng mainit na kaldero?",
+            "options": [
+              "pot holder",
+              "basang tuwalya",
+              "hubad na kamay",
+              "papel"
+            ],
+            "correct_answer": "pot holder"
+          },
+          {
+            "question": "Ano ang dapat gawin bago umalis sa kusina?",
+            "options": [
+              "isara ang gas at kalan",
+              "iwanang bukas ang apoy",
+              "maglagay ng papel sa kalan",
+              "wala"
+            ],
+            "correct_answer": "isara ang gas at kalan"
+          },
+          {
+            "question": "Saan dapat itago ang bleach?",
+            "options": [
+              "sa mataas na lugar na hindi abot ng bata",
+              "sa tabi ng inumin sa ref",
+              "sa ilalim ng kama ng sanggol sa kuwarto",
+              "sa mesa"
+            ],
+            "correct_answer": "sa mataas na lugar na hindi abot ng bata"
+          },
+          {
+            "question": "Ano ang gagawin kapag may sira ang kordon ng bentilador?",
+            "options": [
+              "huwag gamitin at ipaayos sa nakatatanda",
+              "balutan ng tape habang nakasaksak",
+              "hawakan ang sira",
+              "gamitin pa rin"
+            ],
+            "correct_answer": "huwag gamitin at ipaayos sa nakatatanda"
+          },
+          {
+            "question": "Ano ang gagawin kapag may amoy ng gas sa kusina?",
+            "options": [
+              "huwag magsindi at sabihan agad ang nakatatanda",
+              "magsindi ng posporo para tingnan",
+              "buksan ang kalan",
+              "wala"
+            ],
+            "correct_answer": "huwag magsindi at sabihan agad ang nakatatanda"
+          },
+          {
+            "question": "Bakit dapat ligpitin agad ang matatalim na gamit?",
+            "options": [
+              "para walang masugatan",
+              "para mawala ang mga ito",
+              "para mapagod ka",
+              "wala"
+            ],
+            "correct_answer": "para walang masugatan"
+          },
+          {
+            "question": "Ano ang dapat gawin sa plantsa kapag aalis ka sandali?",
+            "options": [
+              "hugutin sa saksakan",
+              "iwanan sa damit nang nakasaksak",
+              "ilagay sa kama",
+              "wala"
+            ],
+            "correct_answer": "hugutin sa saksakan"
+          },
+          {
+            "question": "Sino ang dapat gumamit ng kalan?",
+            "options": [
+              "nakatatanda o batang may gabay",
+              "sanggol na mag-isa sa kusina nang walang bantay",
+              "alagang pusa",
+              "walang dapat"
+            ],
+            "correct_answer": "nakatatanda o batang may gabay"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Pagmamahal sa bayan araw-araw: Lupang Hinirang, watawat, wikang Filipino\n- Tangkilikin ang produktong Pilipino · sumunod sa batas · panatilihing malinis · mag-aral\n- Ang batang mabait at masipag ay bayani sa sariling paraan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang inaawit tuwing flag ceremony?",
+            "options": [
+              "Lupang Hinirang",
+              "Bahay Kubo",
+              "Happy Birthday",
+              "Sitsiritsit"
+            ],
+            "correct_answer": "Lupang Hinirang"
+          },
+          {
+            "question": "Paano mo igagalang ang watawat?",
+            "options": [
+              "ingatan at huwag dumihan",
+              "gamitin bilang pamunas ng sapatos at sahig",
+              "iwanan sa putikan",
+              "itapon"
+            ],
+            "correct_answer": "ingatan at huwag dumihan"
+          },
+          {
+            "question": "Alin ang pagmamahal sa bayan araw-araw?",
+            "options": [
+              "pagsunod sa batas trapiko",
+              "pagtawid kahit pula ang ilaw",
+              "pagsira ng mga karatula",
+              "pagkakalat"
+            ],
+            "correct_answer": "pagsunod sa batas trapiko"
+          },
+          {
+            "question": "Paano mo matatangkilik ang produktong Pilipino?",
+            "options": [
+              "bumili ng mangga at saging na tanim dito",
+              "bumili lang ng imported na prutas na mamahalin sa mall",
+              "huwag kumain ng prutas",
+              "itapon ang prutas"
+            ],
+            "correct_answer": "bumili ng mangga at saging na tanim dito"
+          },
+          {
+            "question": "Paano ka makatutulong sa bayan bilang mag-aaral?",
+            "options": [
+              "mag-aral nang mabuti",
+              "matulog sa klase araw-araw",
+              "huwag gumawa ng takdang-aralin",
+              "mag-ingay"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Ano ang dapat gawin sa wikang Filipino?",
+            "options": [
+              "gamitin nang may pagmamalaki",
+              "ikahiya at iwasan",
+              "pagtawanan ang gumagamit nito",
+              "kalimutan"
+            ],
+            "correct_answer": "gamitin nang may pagmamalaki"
+          },
+          {
+            "question": "Alin ang HINDI pagmamahal sa bayan?",
+            "options": [
+              "pagsusulat sa pader ng paaralan",
+              "pag-awit ng Lupang Hinirang tuwing Lunes",
+              "pagtatanim ng puno",
+              "pagsunod sa batas"
+            ],
+            "correct_answer": "pagsusulat sa pader ng paaralan"
+          },
+          {
+            "question": "Bakit mahalagang panatilihing malinis ang paligid?",
+            "options": [
+              "para malusog at maganda ang bayan",
+              "para dumami ang lamok at sakit",
+              "para bumaho ang paligid",
+              "wala"
+            ],
+            "correct_answer": "para malusog at maganda ang bayan"
+          },
+          {
+            "question": "Paano maipapakita ang pagmamahal sa bayan sa bahay?",
+            "options": [
+              "magtipid ng tubig at kuryente",
+              "iwanang bukas ang ilaw buong araw",
+              "mag-aksaya ng pagkain",
+              "wala"
+            ],
+            "correct_answer": "magtipid ng tubig at kuryente"
+          },
+          {
+            "question": "Sino ang maaaring maging bayani sa sariling paraan?",
+            "options": [
+              "kahit sinong mabait at masipag",
+              "ang mga nasa aklat lamang",
+              "ang mga artista lamang",
+              "walang maaari"
+            ],
+            "correct_answer": "kahit sinong mabait at masipag"
+          },
+          {
+            "question": "Nakita mong itinapon ng kaklase ang balat ng kendi sa sahig. Ano ang gagawin mo?",
+            "options": [
+              "paalalahanan siyang itapon sa basurahan",
+              "gayahin siya at magtapon din sa sahig ng silid",
+              "tumawa at hayaan",
+              "wala"
+            ],
+            "correct_answer": "paalalahanan siyang itapon sa basurahan"
+          },
+          {
+            "question": "Ano ang mararamdaman mo kapag malinis at maayos ang bayan?",
+            "options": [
+              "proud at masaya",
+              "malungkot at galit",
+              "takot at inis",
+              "wala"
+            ],
+            "correct_answer": "proud at masaya"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- **Showcase:** perform and display what we learned\n- Music: pitch, rhythm, instruments · Art: display with labels · Dance: steps, counts, formations\n- Plan: choose → practice (rehearsal) → costumes and props → perform → be a good audience\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we do at a year-end showcase?",
+            "options": [
+              "show what we learned",
+              "take a long written exam",
+              "clean the whole school",
+              "go home early"
+            ],
+            "correct_answer": "show what we learned"
+          },
+          {
+            "question": "What should an art label include?",
+            "options": [
+              "title, name and materials",
+              "your password",
+              "your home address",
+              "nothing"
+            ],
+            "correct_answer": "title, name and materials"
+          },
+          {
+            "question": "Which is a folk dance with bamboo poles?",
+            "options": [
+              "Tinikling",
+              "Itik-Itik",
+              "ballet",
+              "hip-hop"
+            ],
+            "correct_answer": "Tinikling"
+          },
+          {
+            "question": "What is a rehearsal?",
+            "options": [
+              "a practice before the show",
+              "the final bow after the show",
+              "the snack break",
+              "the audience"
+            ],
+            "correct_answer": "a practice before the show"
+          },
+          {
+            "question": "What keeps a song in time?",
+            "options": [
+              "a steady beat",
+              "singing as loud as possible",
+              "stopping often",
+              "talking"
+            ],
+            "correct_answer": "a steady beat"
+          },
+          {
+            "question": "What are formations in dance?",
+            "options": [
+              "where dancers stand and move",
+              "the color of costumes",
+              "the song's lyrics",
+              "the stage lights"
+            ],
+            "correct_answer": "where dancers stand and move"
+          },
+          {
+            "question": "What should you do if you forget a step on stage?",
+            "options": [
+              "keep going with a smile",
+              "stop and walk away without telling anyone",
+              "cry loudly",
+              "blame a classmate"
+            ],
+            "correct_answer": "keep going with a smile"
+          },
+          {
+            "question": "How should the audience show they enjoyed a number?",
+            "options": [
+              "clap",
+              "boo",
+              "leave",
+              "talk loudly"
+            ],
+            "correct_answer": "clap"
+          },
+          {
+            "question": "Which is a prop for a dance?",
+            "options": [
+              "a fan or a hat",
+              "the school bell",
+              "a chalkboard",
+              "a lunchbox"
+            ],
+            "correct_answer": "a fan or a hat"
+          },
+          {
+            "question": "Why prepare costumes early?",
+            "options": [
+              "so they are ready on show day",
+              "so they get lost",
+              "so they get dirty",
+              "no reason"
+            ],
+            "correct_answer": "so they are ready on show day"
+          },
+          {
+            "question": "Which shows good teamwork in a group number?",
+            "options": [
+              "practicing together and helping others",
+              "doing your own steps only and ignoring the group",
+              "skipping practice",
+              "laughing at mistakes"
+            ],
+            "correct_answer": "practicing together and helping others"
+          },
+          {
+            "question": "How should you feel after performing your best?",
+            "options": [
+              "proud",
+              "ashamed",
+              "angry",
+              "bored"
+            ],
+            "correct_answer": "proud"
+          }
+        ]
+      }
+    }
+  }
+}
