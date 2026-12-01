@@ -1,0 +1,1766 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-03-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🙋 English — Polite Expressions and Greetings\n\nPolite words make people **feel respected** and **happy**! 😊\n\n## 👋 Greetings\n- **Good morning / Good afternoon / Good evening**\n- **Hello! How are you?** → **I'm fine, thank you. And you?**\n- **Nice to meet you!**\n\n## 🙏 Polite Expressions\n- **Please** — when asking for something\n- **Thank you** — when someone helps or gives you something\n- **You're welcome** — when someone thanks you\n- **Excuse me** — to get attention or pass by\n- **I'm sorry** — when you make a mistake\n- **May I…?** — to ask permission\n\n## 👋 Goodbyes\n- **Goodbye! See you tomorrow! Take care!**\n\n**Key words:** greeting, polite, please, thank you, excuse me",
+        "quiz": [
+          {
+            "question": "What do you say to your teacher at 8 in the morning?",
+            "options": [
+              "Good morning!",
+              "Good evening!",
+              "Good night!",
+              "Goodbye!"
+            ],
+            "correct_answer": "Good morning!"
+          },
+          {
+            "question": "Someone gives you a gift. What do you say?",
+            "options": [
+              "Thank you!",
+              "Excuse me!",
+              "I'm sorry!",
+              "Good night!"
+            ],
+            "correct_answer": "Thank you!"
+          },
+          {
+            "question": "Someone says \"Thank you.\" What do you answer?",
+            "options": [
+              "You're welcome.",
+              "Excuse me, what did you say.",
+              "Please.",
+              "Goodbye."
+            ],
+            "correct_answer": "You're welcome."
+          },
+          {
+            "question": "Which word do you use when asking for something?",
+            "options": [
+              "please",
+              "sorry",
+              "goodbye",
+              "welcome"
+            ],
+            "correct_answer": "please"
+          },
+          {
+            "question": "You need to pass between two people talking. What do you say?",
+            "options": [
+              "Excuse me.",
+              "Thank you.",
+              "Good morning.",
+              "You're welcome."
+            ],
+            "correct_answer": "Excuse me."
+          },
+          {
+            "question": "You bumped into a classmate by accident. What do you say?",
+            "options": [
+              "I'm sorry.",
+              "You're welcome.",
+              "Good evening.",
+              "Please."
+            ],
+            "correct_answer": "I'm sorry."
+          },
+          {
+            "question": "Which is a polite way to ask permission?",
+            "options": [
+              "May I borrow your pencil?",
+              "Give me your pencil now!",
+              "Pencil, quick!",
+              "I'm taking this."
+            ],
+            "correct_answer": "May I borrow your pencil?"
+          },
+          {
+            "question": "Someone asks, \"How are you?\" What is a polite answer?",
+            "options": [
+              "I'm fine, thank you. And you?",
+              "What do you want from me?",
+              "None of your business.",
+              "Go away."
+            ],
+            "correct_answer": "I'm fine, thank you. And you?"
+          },
+          {
+            "question": "What do you say when you meet someone new?",
+            "options": [
+              "Nice to meet you!",
+              "I'm sorry!",
+              "Excuse me!",
+              "Goodbye, I have to go home now!"
+            ],
+            "correct_answer": "Nice to meet you!"
+          },
+          {
+            "question": "What do you say when leaving school at the end of the day?",
+            "options": [
+              "Goodbye! See you tomorrow!",
+              "Good morning!",
+              "Nice to meet you!",
+              "Please!"
+            ],
+            "correct_answer": "Goodbye! See you tomorrow!"
+          },
+          {
+            "question": "Which greeting fits 3 o'clock in the afternoon?",
+            "options": [
+              "Good afternoon!",
+              "Good morning and have a nice day!",
+              "Good night!",
+              "Good evening!"
+            ],
+            "correct_answer": "Good afternoon!"
+          },
+          {
+            "question": "Why do we use polite words?",
+            "options": [
+              "to show respect",
+              "to make people angry",
+              "to sound rude",
+              "no reason"
+            ],
+            "correct_answer": "to show respect"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📊 Mathematics — Reading Bar Graphs\n\nA **bar graph** uses **bars** to show and **compare** data. 📊\n\n## 🔍 Parts of a Bar Graph\n- **Title** — what the graph is about\n- **Labels** — names of the groups (bottom) and the numbers (side)\n- **Scale** — the numbers on the side (count by 1s, 2s, 5s…)\n- **Bars** — taller bar = **more**\n\n## 📖 Example: Favorite Snacks\n| Snack | Pupils |\n|---|---|\n| Banana cue | 8 |\n| Turon | 6 |\n| Puto | 4 |\n| Kakanin | 2 |\n\n## 🧮 Questions to Ask\n- Which is the **most**? the **least**?\n- **How many more**? → subtract\n- **How many in all**? → add\n\n**Key words:** bar graph, title, scale, label, compare",
+        "quiz": [
+          {
+            "question": "What does a bar graph use to show data?",
+            "options": [
+              "bars",
+              "only pictures of animals",
+              "only words in sentences",
+              "sounds"
+            ],
+            "correct_answer": "bars"
+          },
+          {
+            "question": "A taller bar means ___.",
+            "options": [
+              "more",
+              "less",
+              "the same",
+              "nothing"
+            ],
+            "correct_answer": "more"
+          },
+          {
+            "question": "What tells what the graph is about?",
+            "options": [
+              "the title",
+              "the shortest bar",
+              "the bottom number",
+              "the color"
+            ],
+            "correct_answer": "the title"
+          },
+          {
+            "question": "What are the numbers along the side called?",
+            "options": [
+              "the scale",
+              "the title",
+              "the bars",
+              "the key"
+            ],
+            "correct_answer": "the scale"
+          },
+          {
+            "question": "In the snack graph, which snack is the favorite?",
+            "options": [
+              "banana cue",
+              "turon",
+              "puto",
+              "kakanin"
+            ],
+            "correct_answer": "banana cue"
+          },
+          {
+            "question": "Which snack is the least favorite?",
+            "options": [
+              "kakanin",
+              "banana cue",
+              "turon",
+              "puto"
+            ],
+            "correct_answer": "kakanin"
+          },
+          {
+            "question": "How many pupils chose turon?",
+            "options": [
+              "6",
+              "8",
+              "4",
+              "2"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "How many more chose banana cue than puto?",
+            "options": [
+              "4",
+              "8",
+              "12",
+              "2"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "How many pupils in all?",
+            "options": [
+              "20",
+              "18",
+              "14",
+              "8"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "How many chose puto and kakanin together?",
+            "options": [
+              "6",
+              "4",
+              "2",
+              "8"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "If the scale counts by 2s, what comes after 4?",
+            "options": [
+              "6",
+              "5",
+              "8",
+              "10"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "To find \"how many more,\" you should ___.",
+            "options": [
+              "subtract",
+              "add",
+              "multiply",
+              "guess"
+            ],
+            "correct_answer": "subtract"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📝 Filipino — Pagbubuod ng Kuwento\n\nAng **buod** ay **maikling bersiyon** ng kuwento na naglalaman ng **pinakamahahalagang pangyayari**. ✂️\n\n## 🧩 Paano Magbuod?\n1. **Basahin** nang mabuti ang kuwento\n2. **Tukuyin** ang **tauhan**, **tagpuan**, **suliranin**, at **wakas**\n3. **Isulat** sa **sariling salita**\n4. **Gawing maikli** — iwasan ang maliliit na detalye\n\n## 📖 Halimbawa\n*Kuwento:* Si Pagong at si Matsing ay nakakita ng puno ng saging. Hinati nila ito. Ang kay Matsing ay itaas, ang kay Pagong ay ugat. Namatay ang kay Matsing pero namunga ang kay Pagong.\n- **Buod:** *Hinati nina Pagong at Matsing ang puno ng saging. Dahil itinanim ni Pagong ang ugat, namunga ang kaniya.* 🍌\n\n**Mahahalagang salita:** buod, tauhan, tagpuan, suliranin, wakas",
+        "quiz": [
+          {
+            "question": "Ano ang buod?",
+            "options": [
+              "maikling bersiyon ng kuwento",
+              "mahabang kopya ng buong kuwento",
+              "isang tula na may tugma",
+              "isang awit"
+            ],
+            "correct_answer": "maikling bersiyon ng kuwento"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagbubuod?",
+            "options": [
+              "basahin nang mabuti ang kuwento",
+              "isulat agad ang wakas kahit hindi pa nabasa",
+              "iguhit ang pabalat ng aklat",
+              "hulaan"
+            ],
+            "correct_answer": "basahin nang mabuti ang kuwento"
+          },
+          {
+            "question": "Ano ang tagpuan?",
+            "options": [
+              "lugar at panahon ng kuwento",
+              "pangalan ng sumulat ng aklat",
+              "presyo ng aklat sa tindahan",
+              "pamagat"
+            ],
+            "correct_answer": "lugar at panahon ng kuwento"
+          },
+          {
+            "question": "Ano ang suliranin?",
+            "options": [
+              "problema sa kuwento",
+              "ang masayang wakas ng kuwento",
+              "ang pangalan ng tauhan",
+              "ang pabalat"
+            ],
+            "correct_answer": "problema sa kuwento"
+          },
+          {
+            "question": "Paano isinusulat ang buod?",
+            "options": [
+              "sa sariling salita",
+              "kinokopya ang bawat salita ng kuwento",
+              "sa ibang wika na hindi mo alam",
+              "sa larawan lang"
+            ],
+            "correct_answer": "sa sariling salita"
+          },
+          {
+            "question": "Dapat bang isama ang maliliit na detalye sa buod?",
+            "options": [
+              "hindi, ang mahahalaga lang",
+              "oo, lahat ng detalye pati kulay ng damit",
+              "oo, kahit hindi mahalaga",
+              "walang tamang sagot"
+            ],
+            "correct_answer": "hindi, ang mahahalaga lang"
+          },
+          {
+            "question": "Sino ang mga tauhan sa kuwento ng saging?",
+            "options": [
+              "Pagong at Matsing",
+              "Kuneho at Pagong",
+              "Aso at Pusa",
+              "Langgam at Tipaklong"
+            ],
+            "correct_answer": "Pagong at Matsing"
+          },
+          {
+            "question": "Anong bahagi ng puno ang napunta kay Pagong?",
+            "options": [
+              "ugat",
+              "itaas",
+              "dahon lang",
+              "bunga"
+            ],
+            "correct_answer": "ugat"
+          },
+          {
+            "question": "Ano ang nangyari sa itinanim ni Pagong?",
+            "options": [
+              "namunga",
+              "namatay agad",
+              "ninakaw ng ibon",
+              "nasunog"
+            ],
+            "correct_answer": "namunga"
+          },
+          {
+            "question": "Ano ang wakas?",
+            "options": [
+              "kung paano natapos ang kuwento",
+              "ang unang pangungusap ng kuwento",
+              "ang pangalan ng tagpuan",
+              "ang pamagat ng aklat"
+            ],
+            "correct_answer": "kung paano natapos ang kuwento"
+          },
+          {
+            "question": "Bakit tayo nagbubuod?",
+            "options": [
+              "para maikling maikuwento ang mahahalagang bahagi",
+              "para humaba ang kuwento nang walang saysay",
+              "para makalimutan ang kuwento",
+              "walang dahilan"
+            ],
+            "correct_answer": "para maikling maikuwento ang mahahalagang bahagi"
+          },
+          {
+            "question": "Alin ang mas maikli?",
+            "options": [
+              "buod",
+              "ang buong kuwento",
+              "ang buong aklat",
+              "ang lahat ng kabanata"
+            ],
+            "correct_answer": "buod"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌞 Science — Shadows and the Sun\n\nA **shadow** forms when an **object blocks light**. 🌑\n\n## 🔦 What Makes a Shadow?\n- A **light source** (the Sun, a flashlight) ☀️\n- An **object** that blocks the light\n- A **surface** where the shadow falls\n\n## ⏰ Shadows Change During the Day\n- **Morning:** Sun is **low in the east** → shadow is **long** and points **west**\n- **Noon:** Sun is **high overhead** → shadow is **shortest** 🕛\n- **Afternoon:** Sun is **low in the west** → shadow is **long** and points **east**\n\n## 💡 Remember\n- Shadows are on the **opposite side** of the light\n- **Opaque** objects (wood, your body) make **dark** shadows\n- **Transparent** objects (clear glass) make **almost no** shadow\n\n**Key words:** shadow, light source, opaque, transparent",
+        "quiz": [
+          {
+            "question": "What makes a shadow?",
+            "options": [
+              "an object blocking light",
+              "water falling from the sky",
+              "wind blowing the leaves",
+              "a loud sound"
+            ],
+            "correct_answer": "an object blocking light"
+          },
+          {
+            "question": "Which is a light source?",
+            "options": [
+              "the Sun",
+              "a rock",
+              "a chair",
+              "a tree"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "When is your shadow shortest?",
+            "options": [
+              "at noon",
+              "in the early morning",
+              "in the late afternoon",
+              "at night"
+            ],
+            "correct_answer": "at noon"
+          },
+          {
+            "question": "When is your shadow long?",
+            "options": [
+              "in the morning and late afternoon",
+              "only at noon",
+              "never",
+              "all day the same from morning to night"
+            ],
+            "correct_answer": "in the morning and late afternoon"
+          },
+          {
+            "question": "In the morning, the Sun is in the east. Where does your shadow point?",
+            "options": [
+              "west",
+              "east",
+              "up",
+              "straight down"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "Shadows are always on the ___ side of the light.",
+            "options": [
+              "opposite",
+              "same",
+              "top",
+              "inside"
+            ],
+            "correct_answer": "opposite"
+          },
+          {
+            "question": "Which makes a dark shadow?",
+            "options": [
+              "a wooden block",
+              "clear glass",
+              "clean water in a glass",
+              "air"
+            ],
+            "correct_answer": "a wooden block"
+          },
+          {
+            "question": "What is an opaque object?",
+            "options": [
+              "one that blocks light",
+              "one that light passes through easily",
+              "one that makes light",
+              "one that is invisible"
+            ],
+            "correct_answer": "one that blocks light"
+          },
+          {
+            "question": "Which makes almost no shadow?",
+            "options": [
+              "clear glass",
+              "a book",
+              "a wall",
+              "your hand"
+            ],
+            "correct_answer": "clear glass"
+          },
+          {
+            "question": "Where is the Sun at noon?",
+            "options": [
+              "high overhead",
+              "low in the east",
+              "low in the west",
+              "under the ground"
+            ],
+            "correct_answer": "high overhead"
+          },
+          {
+            "question": "Why do shadows change during the day?",
+            "options": [
+              "the Sun's position in the sky changes",
+              "the objects grow bigger and smaller",
+              "the ground moves around",
+              "no reason"
+            ],
+            "correct_answer": "the Sun's position in the sky changes"
+          },
+          {
+            "question": "What three things do you need for a shadow?",
+            "options": [
+              "light, object and surface",
+              "water, soil and seeds in a garden pot",
+              "wind, rain and clouds",
+              "sound, music and dance"
+            ],
+            "correct_answer": "light, object and surface"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🌈 Makabansa — Pangarap Ko para sa Bayan\n\nBawat batang Pilipino ay may **pangarap** para sa **sarili** at sa **bayan**! 🇵🇭\n\n## 💭 Mga Pangarap para sa Bayan\n- **Malinis** na kapaligiran 🌳\n- **Ligtas** at **mapayapang** komunidad\n- **Lahat ng bata ay nakapag-aaral** 📚\n- **Walang nagugutom** 🍚\n- **Malusog** ang lahat\n\n## 🌟 Paano Ito Matutupad?\n- **Mag-aral nang mabuti** — para makatulong paglaki\n- **Maging mabuting mamamayan** — sumunod sa batas\n- **Tumulong** sa kapuwa\n- **Alagaan** ang kalikasan\n- **Mahalin** ang bayan\n\n## 👩‍⚕️ Paglaki, Puwede Akong...\n**Guro, doktor, magsasaka, inhinyero, pulis, siyentipiko** — lahat ay **nakatutulong** sa bayan!\n\n**Mahahalagang salita:** pangarap, bayan, mamamayan, matupad",
+        "quiz": [
+          {
+            "question": "Ano ang pangarap?",
+            "options": [
+              "isang bagay na gusto mong mangyari",
+              "isang uri ng pagkain na matamis",
+              "isang laro na nilalaro sa gabi",
+              "isang hayop"
+            ],
+            "correct_answer": "isang bagay na gusto mong mangyari"
+          },
+          {
+            "question": "Alin ang mabuting pangarap para sa bayan?",
+            "options": [
+              "malinis na kapaligiran",
+              "maraming basura sa kalsada",
+              "maraming batang hindi nag-aaral",
+              "away"
+            ],
+            "correct_answer": "malinis na kapaligiran"
+          },
+          {
+            "question": "Paano matutupad ang pangarap?",
+            "options": [
+              "mag-aral nang mabuti",
+              "matulog buong araw at maglaro lamang",
+              "huwag pumasok sa paaralan",
+              "maghintay lang"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Paano makatutulong ang guro sa bayan?",
+            "options": [
+              "nagtuturo sa mga bata",
+              "nagtatanim ng palay sa bukid",
+              "nag-aalaga ng maysakit sa ospital",
+              "nagbabantay sa kalsada"
+            ],
+            "correct_answer": "nagtuturo sa mga bata"
+          },
+          {
+            "question": "Paano makatutulong ang magsasaka sa bayan?",
+            "options": [
+              "nagtatanim ng pagkain",
+              "nagtuturo ng Math sa paaralan",
+              "nagpapagawa ng mga tulay",
+              "naggagamot"
+            ],
+            "correct_answer": "nagtatanim ng pagkain"
+          },
+          {
+            "question": "Ano ang ginagawa ng mabuting mamamayan?",
+            "options": [
+              "sumusunod sa batas",
+              "nagkakalat sa parke at plaza",
+              "sumisira sa mga pampublikong gamit",
+              "nag-aaway"
+            ],
+            "correct_answer": "sumusunod sa batas"
+          },
+          {
+            "question": "Bakit mahalaga ang pag-aaral para sa pangarap?",
+            "options": [
+              "natututo tayo ng kaalaman para makatulong",
+              "para lang may baon araw-araw",
+              "para makapaglaro sa recess",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "natututo tayo ng kaalaman para makatulong"
+          },
+          {
+            "question": "Alin ang pangarap na walang nagugutom?",
+            "options": [
+              "lahat ay may sapat na pagkain",
+              "maraming pagkain ang nasasayang",
+              "ilan lang ang kumakain",
+              "wala"
+            ],
+            "correct_answer": "lahat ay may sapat na pagkain"
+          },
+          {
+            "question": "Paano mo maaalagaan ang kalikasan ngayon pa lang?",
+            "options": [
+              "magtanim at huwag magkalat",
+              "pumutol ng mga puno sa bakuran",
+              "magtapon ng plastik sa ilog",
+              "magsunog ng basura"
+            ],
+            "correct_answer": "magtanim at huwag magkalat"
+          },
+          {
+            "question": "Sino ang makatutulong sa pagtupad ng pangarap para sa bayan?",
+            "options": [
+              "lahat ng Pilipino",
+              "ang mga turista lamang",
+              "ang mga dayuhan lamang",
+              "walang makatutulong"
+            ],
+            "correct_answer": "lahat ng Pilipino"
+          },
+          {
+            "question": "Gusto mong maging doktor paglaki. Paano ka makatutulong sa bayan?",
+            "options": [
+              "gagamutin ko ang maysakit",
+              "magtatayo ako ng mga gusali",
+              "magtatanim ako ng palay",
+              "magtuturo ako ng Filipino"
+            ],
+            "correct_answer": "gagamutin ko ang maysakit"
+          },
+          {
+            "question": "Ano ang dapat gawin para sa ligtas na komunidad?",
+            "options": [
+              "sumunod sa mga patakaran",
+              "mag-away sa kalsada tuwing gabi",
+              "huwag igalang ang mga tanod",
+              "wala"
+            ],
+            "correct_answer": "sumunod sa mga patakaran"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🏆 Computer — Year-End Computer Skills\n\nLook how much you learned this year! Let's **review** our computer skills. 💻\n\n## 🖱️ Basic Skills\n- **Turn on/off** the computer properly\n- Use the **mouse**: click, double-click, drag\n- Use the **keyboard**: Shift (big letters), Enter (new line), Backspace (erase) ⌨️\n\n## 📁 Files\n- **Save** your work with a clear **file name**\n- Put files in **folders**\n\n## ✍️ Making Things\n- **Type** a story in a word processor\n- **Draw** in a paint app 🎨\n\n## 🔐 Staying Safe\n- Use **strong passwords** and **keep them secret**\n- **Tell an adult** if something online makes you uncomfortable\n- Take **eye breaks** 👀\n\n**Key words:** mouse, keyboard, save, folder, password",
+        "quiz": [
+          {
+            "question": "Which key makes a capital letter when held?",
+            "options": [
+              "Shift",
+              "Enter",
+              "Backspace",
+              "Space bar"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "Which key starts a new line?",
+            "options": [
+              "Enter",
+              "Shift",
+              "Backspace",
+              "Caps"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Which key erases the letter before the cursor?",
+            "options": [
+              "Backspace",
+              "Enter",
+              "Shift",
+              "Tab"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "What does double-clicking usually do?",
+            "options": [
+              "opens a file or app",
+              "turns off the computer",
+              "deletes the mouse",
+              "prints a page"
+            ],
+            "correct_answer": "opens a file or app"
+          },
+          {
+            "question": "What does dragging do?",
+            "options": [
+              "moves an item with the mouse",
+              "types a letter",
+              "plays music",
+              "charges the laptop"
+            ],
+            "correct_answer": "moves an item with the mouse"
+          },
+          {
+            "question": "Why do we save our work?",
+            "options": [
+              "so we don't lose it",
+              "so it disappears forever",
+              "so the computer gets slower",
+              "no reason"
+            ],
+            "correct_answer": "so we don't lose it"
+          },
+          {
+            "question": "What is a folder for?",
+            "options": [
+              "keeping files organized",
+              "drawing pictures",
+              "playing sounds",
+              "typing"
+            ],
+            "correct_answer": "keeping files organized"
+          },
+          {
+            "question": "Which is a good file name for a story about a dog?",
+            "options": [
+              "DogStory",
+              "asdfgh",
+              "file1111",
+              "untitled"
+            ],
+            "correct_answer": "DogStory"
+          },
+          {
+            "question": "Which app is used to type a story?",
+            "options": [
+              "word processor",
+              "calculator",
+              "paint app only",
+              "music player"
+            ],
+            "correct_answer": "word processor"
+          },
+          {
+            "question": "Something online makes you scared. What should you do?",
+            "options": [
+              "tell an adult",
+              "keep it a secret forever",
+              "click on more of it",
+              "share it with friends"
+            ],
+            "correct_answer": "tell an adult"
+          },
+          {
+            "question": "How should you turn off a computer?",
+            "options": [
+              "use Shut Down",
+              "pull the plug while working",
+              "hit the screen",
+              "pour water on it"
+            ],
+            "correct_answer": "use Shut Down"
+          },
+          {
+            "question": "What should you do every 20 minutes of screen time?",
+            "options": [
+              "take an eye break",
+              "stare closer at the screen",
+              "turn up the brightness",
+              "stop blinking"
+            ],
+            "correct_answer": "take an eye break"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 💗 GMRC — Pagmamalasakit sa Kapuwa\n\nAng **pagmamalasakit** ay ang **pag-aalala at pagtulong** sa iba **nang bukal sa loob**. 🤲\n\n## 🤝 Paano Magmalasakit?\n- **Tumulong** sa kaklaseng nahihirapan\n- **Dalawin** o **kumustahin** ang maysakit 🤒\n- **Magbahagi** ng pagkain sa walang baon 🍱\n- **Aliwin** ang malungkot\n- **Tulungan** ang matanda sa pagtawid o pagbuhat\n\n## 💡 Mga Katangian ng Mapagmalasakit\n- **Mapagmasid** — napapansin ang may kailangan 👀\n- **Mabait** at **maunawain**\n- **Hindi naghihintay ng kapalit**\n\n## 🌟 Bunga\nNagiging **masaya**, **magkakaibigan**, at **nagkakaisa** ang lahat!\n\n**Mahahalagang salita:** pagmamalasakit, kapuwa, bukal sa loob, pagtulong",
+        "quiz": [
+          {
+            "question": "Ano ang pagmamalasakit?",
+            "options": [
+              "pag-aalala at pagtulong sa iba",
+              "pag-iwas sa mga taong may problema",
+              "pagtatawa sa kaklaseng nadapa",
+              "pagdamot"
+            ],
+            "correct_answer": "pag-aalala at pagtulong sa iba"
+          },
+          {
+            "question": "Walang baon ang kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "magbahagi ng pagkain",
+              "kumain sa harap niya nang hindi nag-aalok",
+              "pagtawanan siya dahil wala siyang baon",
+              "lumayo"
+            ],
+            "correct_answer": "magbahagi ng pagkain"
+          },
+          {
+            "question": "May sakit ang kaibigan mo. Paano ka magmamalasakit?",
+            "options": [
+              "kumustahin siya",
+              "huwag na siyang kausapin kahit kailan",
+              "sabihing kasalanan niya kung bakit siya nagkasakit",
+              "kalimutan siya"
+            ],
+            "correct_answer": "kumustahin siya"
+          },
+          {
+            "question": "Malungkot ang kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "aliwin siya",
+              "pagtawanan siya kasama ng iba",
+              "iwanan siya nang mag-isa sa sulok",
+              "wala"
+            ],
+            "correct_answer": "aliwin siya"
+          },
+          {
+            "question": "Nakita mong nahihirapang tumawid ang matanda. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siya kasama ang nakatatanda",
+              "dumaan lang nang mabilis at huwag tumingin",
+              "tawanan siya habang tumatawid",
+              "wala"
+            ],
+            "correct_answer": "tulungan siya kasama ang nakatatanda"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng bukal sa loob?",
+            "options": [
+              "kusang-loob at walang hinihintay na kapalit",
+              "dahil may bayad ang pagtulong",
+              "dahil inutusan lang at napilitan",
+              "wala"
+            ],
+            "correct_answer": "kusang-loob at walang hinihintay na kapalit"
+          },
+          {
+            "question": "Ano ang mapagmasid?",
+            "options": [
+              "napapansin ang may kailangan",
+              "laging nakatingin sa cellphone",
+              "walang pakialam sa paligid",
+              "natutulog"
+            ],
+            "correct_answer": "napapansin ang may kailangan"
+          },
+          {
+            "question": "Alin ang HINDI pagmamalasakit?",
+            "options": [
+              "pagtawa sa nadapa",
+              "pagtulong sa kaklase",
+              "pagbabahagi ng pagkain",
+              "pagdalaw sa maysakit"
+            ],
+            "correct_answer": "pagtawa sa nadapa"
+          },
+          {
+            "question": "Nahulog ang mga aklat ng kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang pulutin",
+              "tumawa at tumakbo palayo",
+              "tapakan ang mga aklat",
+              "wala"
+            ],
+            "correct_answer": "tulungan siyang pulutin"
+          },
+          {
+            "question": "Ano ang bunga ng pagmamalasakit?",
+            "options": [
+              "pagkakaibigan at pagkakaisa",
+              "away at gulo sa paaralan",
+              "lungkot ng lahat ng tao",
+              "wala"
+            ],
+            "correct_answer": "pagkakaibigan at pagkakaisa"
+          },
+          {
+            "question": "Hindi maintindihan ng kaklase mo ang aralin. Ano ang gagawin mo?",
+            "options": [
+              "ipaliwanag sa kaniya nang mabait",
+              "sabihing mahina siya",
+              "huwag siyang pansinin buong araw",
+              "pagtawanan"
+            ],
+            "correct_answer": "ipaliwanag sa kaniya nang mabait"
+          },
+          {
+            "question": "Dapat bang humingi ng kapalit kapag tumulong?",
+            "options": [
+              "hindi",
+              "oo, palagi",
+              "oo, pera",
+              "oo, laruan"
+            ],
+            "correct_answer": "hindi"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- Greetings: Good morning/afternoon/evening, Nice to meet you\n- Polite words: please, thank you, you're welcome, excuse me, I'm sorry, May I…?\n- Goodbyes: Goodbye, See you tomorrow, Take care\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "It is 7 PM. Which greeting fits?",
+            "options": [
+              "Good evening!",
+              "Good morning!",
+              "Good afternoon!",
+              "Good noon!"
+            ],
+            "correct_answer": "Good evening!"
+          },
+          {
+            "question": "Your classmate helped you carry books. What do you say?",
+            "options": [
+              "Thank you!",
+              "Excuse me!",
+              "Good morning!",
+              "Please!"
+            ],
+            "correct_answer": "Thank you!"
+          },
+          {
+            "question": "You want to ask the teacher a question while she is talking with another teacher. What do you say first?",
+            "options": [
+              "Excuse me, Ma'am.",
+              "Hey, listen to me!",
+              "Answer me now!",
+              "Move!"
+            ],
+            "correct_answer": "Excuse me, Ma'am."
+          },
+          {
+            "question": "You stepped on your friend's foot. What do you say?",
+            "options": [
+              "I'm sorry.",
+              "You're welcome.",
+              "Good night.",
+              "Thank you."
+            ],
+            "correct_answer": "I'm sorry."
+          },
+          {
+            "question": "Which is the polite request?",
+            "options": [
+              "Please pass the salt.",
+              "Pass the salt now right this minute!",
+              "Salt!",
+              "Give it."
+            ],
+            "correct_answer": "Please pass the salt."
+          },
+          {
+            "question": "Your friend says, \"Thanks for the snack!\" What do you reply?",
+            "options": [
+              "You're welcome!",
+              "Excuse me!",
+              "I'm sorry!",
+              "Good morning and good night!"
+            ],
+            "correct_answer": "You're welcome!"
+          },
+          {
+            "question": "You want to go to the restroom during class. What do you say?",
+            "options": [
+              "May I go to the restroom, please?",
+              "I'm going out now.",
+              "Bye!",
+              "Move away."
+            ],
+            "correct_answer": "May I go to the restroom, please?"
+          },
+          {
+            "question": "What do you say when you leave a friend's house?",
+            "options": [
+              "Thank you, goodbye!",
+              "Good morning!",
+              "Excuse me!",
+              "Nice to meet you and welcome to my house!"
+            ],
+            "correct_answer": "Thank you, goodbye!"
+          },
+          {
+            "question": "A visitor comes to your class. What do you say?",
+            "options": [
+              "Good morning, welcome!",
+              "Who are you? Leave Leave my classroom.",
+              "Go away.",
+              "Nothing."
+            ],
+            "correct_answer": "Good morning, welcome!"
+          },
+          {
+            "question": "Which word shows you are asking nicely?",
+            "options": [
+              "please",
+              "now",
+              "quick",
+              "hurry"
+            ],
+            "correct_answer": "please"
+          },
+          {
+            "question": "Which shows good manners on the phone?",
+            "options": [
+              "Hello, good afternoon! May I speak with Lola?",
+              "What? Who is this?",
+              "Give the phone to Lola.",
+              "Hmm."
+            ],
+            "correct_answer": "Hello, good afternoon! May I speak with Lola?"
+          },
+          {
+            "question": "How do polite words make others feel?",
+            "options": [
+              "respected and happy",
+              "angry and sad",
+              "scared and lonely at the same time",
+              "nothing"
+            ],
+            "correct_answer": "respected and happy"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- Bar graph: title, labels, scale, bars\n- Taller bar = more\n- How many more? subtract · How many in all? add\n\nBooks Read This Month: Ana 9 · Ben 5 · Carla 7 · Dan 3\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Who read the most books?",
+            "options": [
+              "Ana",
+              "Ben",
+              "Carla",
+              "Dan"
+            ],
+            "correct_answer": "Ana"
+          },
+          {
+            "question": "Who read the fewest books?",
+            "options": [
+              "Dan",
+              "Ana",
+              "Ben",
+              "Carla"
+            ],
+            "correct_answer": "Dan"
+          },
+          {
+            "question": "How many books did Carla read?",
+            "options": [
+              "7",
+              "9",
+              "5",
+              "3"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "How many more books did Ana read than Ben?",
+            "options": [
+              "4",
+              "14",
+              "9",
+              "5"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "How many books did they read in all?",
+            "options": [
+              "24",
+              "20",
+              "22",
+              "17"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "How many books did Ben and Dan read together?",
+            "options": [
+              "8",
+              "5",
+              "3",
+              "2"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Who read 2 more books than Ben?",
+            "options": [
+              "Carla",
+              "Ana",
+              "Dan",
+              "nobody"
+            ],
+            "correct_answer": "Carla"
+          },
+          {
+            "question": "Which bar would be the shortest?",
+            "options": [
+              "Dan's",
+              "Ana's",
+              "Carla's",
+              "Ben's"
+            ],
+            "correct_answer": "Dan's"
+          },
+          {
+            "question": "How many fewer books did Dan read than Carla?",
+            "options": [
+              "4",
+              "10",
+              "3",
+              "7"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "If Ben reads 3 more books, how many will he have?",
+            "options": [
+              "8",
+              "5",
+              "2",
+              "3"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "If the scale counts by 1s, how many marks up does Ana's bar reach?",
+            "options": [
+              "9",
+              "5",
+              "7",
+              "3"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What should the graph's title be?",
+            "options": [
+              "Books Read This Month",
+              "Ana",
+              "Bars",
+              "Numbers"
+            ],
+            "correct_answer": "Books Read This Month"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Buod:** maikling bersiyon ng kuwento\n- Tukuyin: tauhan, tagpuan, suliranin, wakas\n- Sariling salita · mahahalagang pangyayari lang\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dapat laman ng buod?",
+            "options": [
+              "mahahalagang pangyayari",
+              "lahat ng maliliit na detalye pati kulay ng sapatos",
+              "pangalan lang ng sumulat",
+              "larawan lang"
+            ],
+            "correct_answer": "mahahalagang pangyayari"
+          },
+          {
+            "question": "Saan at kailan nangyari ang kuwento — anong bahagi ito?",
+            "options": [
+              "tagpuan",
+              "suliranin",
+              "wakas",
+              "pamagat"
+            ],
+            "correct_answer": "tagpuan"
+          },
+          {
+            "question": "Ang problema ng tauhan ay tinatawag na ___.",
+            "options": [
+              "suliranin",
+              "tagpuan",
+              "pamagat",
+              "pabalat"
+            ],
+            "correct_answer": "suliranin"
+          },
+          {
+            "question": "Paano natapos ang kuwento — anong bahagi ito?",
+            "options": [
+              "wakas",
+              "simula",
+              "tagpuan",
+              "tauhan"
+            ],
+            "correct_answer": "wakas"
+          },
+          {
+            "question": "Sino-sino ang nasa kuwento — anong bahagi ito?",
+            "options": [
+              "tauhan",
+              "tagpuan",
+              "wakas",
+              "suliranin"
+            ],
+            "correct_answer": "tauhan"
+          },
+          {
+            "question": "Dapat bang kopyahin ang mga pangungusap sa buod?",
+            "options": [
+              "hindi, gumamit ng sariling salita",
+              "oo, kopyahin lahat",
+              "oo, pero mahahaba lang at pinakamahahaba",
+              "oo, palagi"
+            ],
+            "correct_answer": "hindi, gumamit ng sariling salita"
+          },
+          {
+            "question": "Nawala ang aso ni Lito. Hinanap niya ito at nakita sa parke. Ano ang suliranin?",
+            "options": [
+              "nawala ang aso",
+              "nakita ang aso sa parke",
+              "masaya si Lito",
+              "pumunta sa parke"
+            ],
+            "correct_answer": "nawala ang aso"
+          },
+          {
+            "question": "Sa parehong kuwento, ano ang wakas?",
+            "options": [
+              "nakita ang aso sa parke",
+              "nawala ang aso ni Lito",
+              "hinanap ni Lito ang aso",
+              "may aso si Lito"
+            ],
+            "correct_answer": "nakita ang aso sa parke"
+          },
+          {
+            "question": "Alin ang pinakamahusay na buod ng kuwento ni Lito?",
+            "options": [
+              "Nawala ang aso ni Lito at nakita niya ito sa parke.",
+              "Si Lito ay may pulang damit at itim na sapatos.",
+              "Malaki ang parke.",
+              "Masarap ang almusal ni Lito."
+            ],
+            "correct_answer": "Nawala ang aso ni Lito at nakita niya ito sa parke."
+          },
+          {
+            "question": "Alin ang detalyeng hindi kailangan sa buod?",
+            "options": [
+              "kulay ng tali ng aso",
+              "nawala ang aso",
+              "hinanap ito ni Lito sa buong bayan",
+              "nakita ito sa parke"
+            ],
+            "correct_answer": "kulay ng tali ng aso"
+          },
+          {
+            "question": "Bakit mahalaga ang pagbubuod?",
+            "options": [
+              "naiikli ang kuwento pero buo ang ideya",
+              "dahil humahaba ang kuwento",
+              "dahil nawawala ang mahahalagang bahagi",
+              "wala"
+            ],
+            "correct_answer": "naiikli ang kuwento pero buo ang ideya"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago magbuod?",
+            "options": [
+              "basahin at unawain ang kuwento",
+              "isulat agad ang buod",
+              "gumuhit ng larawan",
+              "isara ang aklat"
+            ],
+            "correct_answer": "basahin at unawain ang kuwento"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Shadow = object blocks light\n- Morning and afternoon: long shadows · noon: shortest\n- Shadow is opposite the light\n- Opaque → dark shadow · transparent → almost none\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What blocks light to make a shadow?",
+            "options": [
+              "an object",
+              "the air",
+              "clear water",
+              "sound"
+            ],
+            "correct_answer": "an object"
+          },
+          {
+            "question": "At what time is the Sun highest in the sky?",
+            "options": [
+              "noon",
+              "sunrise",
+              "sunset",
+              "midnight"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "At 4 PM the Sun is low in the west. Which way does a tree's shadow point?",
+            "options": [
+              "east",
+              "west",
+              "straight up",
+              "nowhere"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Your shadow is very long. What time could it be?",
+            "options": [
+              "early morning",
+              "exactly noon",
+              "midnight",
+              "no time"
+            ],
+            "correct_answer": "early morning"
+          },
+          {
+            "question": "A flashlight shines on your left. Where is your shadow?",
+            "options": [
+              "on your right",
+              "on your left",
+              "above you",
+              "in front of the light"
+            ],
+            "correct_answer": "on your right"
+          },
+          {
+            "question": "Which object is opaque?",
+            "options": [
+              "a book",
+              "clear plastic wrap",
+              "window glass",
+              "clean water"
+            ],
+            "correct_answer": "a book"
+          },
+          {
+            "question": "Which object is transparent?",
+            "options": [
+              "clear glass",
+              "a wooden door",
+              "a cardboard box",
+              "a brick"
+            ],
+            "correct_answer": "clear glass"
+          },
+          {
+            "question": "What happens to a shadow when the light moves closer to the object?",
+            "options": [
+              "the shadow gets bigger",
+              "the shadow disappears forever",
+              "the shadow turns blue",
+              "nothing happens"
+            ],
+            "correct_answer": "the shadow gets bigger"
+          },
+          {
+            "question": "Can you see your shadow at night with no lights?",
+            "options": [
+              "no",
+              "yes, very clearly",
+              "yes, but it is red",
+              "only on Sundays"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Which is NOT a light source?",
+            "options": [
+              "the Moon reflecting sunlight",
+              "the Sun",
+              "a flashlight",
+              "a candle flame"
+            ],
+            "correct_answer": "the Moon reflecting sunlight"
+          },
+          {
+            "question": "Why is your shadow short at noon?",
+            "options": [
+              "the Sun is right above you",
+              "the Sun is very low",
+              "the Sun is behind the Moon",
+              "you are shorter at noon"
+            ],
+            "correct_answer": "the Sun is right above you"
+          },
+          {
+            "question": "Long ago, people used shadows to tell ___.",
+            "options": [
+              "the time",
+              "the weather tomorrow",
+              "their age",
+              "the price of rice"
+            ],
+            "correct_answer": "the time"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Pangarap: malinis, ligtas, lahat nag-aaral, walang nagugutom, malusog\n- Paano: mag-aral, maging mabuting mamamayan, tumulong, alagaan ang kalikasan, mahalin ang bayan\n- Bawat trabaho ay nakatutulong sa bayan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pangarap para sa bayan?",
+            "options": [
+              "lahat ng bata ay nakapag-aaral",
+              "maraming basura sa ilog",
+              "maraming nag-aaway sa kalye tuwing gabi sa kanto",
+              "walang tumutulong"
+            ],
+            "correct_answer": "lahat ng bata ay nakapag-aaral"
+          },
+          {
+            "question": "Ano ang pinakamabuting gawin ngayon para matupad ang pangarap?",
+            "options": [
+              "mag-aral nang mabuti",
+              "maglaro buong araw at huwag mag-aral",
+              "matulog sa klase",
+              "umiwas sa takdang-aralin"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Paano nakatutulong ang inhinyero sa bayan?",
+            "options": [
+              "nagpapagawa ng tulay at gusali",
+              "nagtuturo ng pagbasa at pagsulat sa paaralan",
+              "nagluluto sa kantina",
+              "nagtatanim ng gulay"
+            ],
+            "correct_answer": "nagpapagawa ng tulay at gusali"
+          },
+          {
+            "question": "Paano nakatutulong ang siyentipiko sa bayan?",
+            "options": [
+              "tumutuklas ng bagong kaalaman at gamot",
+              "nagbebenta ng isda sa palengke",
+              "naglilinis ng kalsada",
+              "nagmamaneho ng dyip"
+            ],
+            "correct_answer": "tumutuklas ng bagong kaalaman at gamot"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng mahalin ang bayan?",
+            "options": [
+              "alagaan at ipagmalaki ang Pilipinas",
+              "iwanan at kalimutan ang bansa",
+              "sirain ang mga pampublikong lugar at sa bayan",
+              "wala"
+            ],
+            "correct_answer": "alagaan at ipagmalaki ang Pilipinas"
+          },
+          {
+            "question": "Alin ang nagpapakita ng mabuting mamamayan?",
+            "options": [
+              "pagsunod sa batas trapiko",
+              "pagtawid kahit pula ang ilaw",
+              "pagkakalat sa plaza",
+              "pagsira ng karatula"
+            ],
+            "correct_answer": "pagsunod sa batas trapiko"
+          },
+          {
+            "question": "Bakit dapat alagaan ang kalikasan?",
+            "options": [
+              "para sa malinis at ligtas na kinabukasan",
+              "para mas maraming basura bukas",
+              "para uminit ang mundo",
+              "wala"
+            ],
+            "correct_answer": "para sa malinis at ligtas na kinabukasan"
+          },
+          {
+            "question": "Ano ang maitutulong ng bata sa pangarap na walang nagugutom?",
+            "options": [
+              "huwag mag-aksaya ng pagkain",
+              "itapon ang pagkaing hindi naubos",
+              "bumili ng sobra-sobra",
+              "wala"
+            ],
+            "correct_answer": "huwag mag-aksaya ng pagkain"
+          },
+          {
+            "question": "Sino ang may pangarap para sa bayan?",
+            "options": [
+              "bawat Pilipino",
+              "ang mga matatanda lamang",
+              "ang mga turista lamang",
+              "walang may pangarap"
+            ],
+            "correct_answer": "bawat Pilipino"
+          },
+          {
+            "question": "Ano ang pangarap mo kung gusto mong maging guro?",
+            "options": [
+              "makapagturo sa maraming bata",
+              "magtanim ng palay sa bukid kasama ang kalabaw",
+              "magpalipad ng eroplano",
+              "magbenta ng isda"
+            ],
+            "correct_answer": "makapagturo sa maraming bata"
+          },
+          {
+            "question": "Paano makatutulong ang pagtulong sa kapuwa sa bayan?",
+            "options": [
+              "nagkakaisa at umuunlad ang lahat",
+              "nagkakagulo ang lahat",
+              "naghihirap ang lahat",
+              "wala"
+            ],
+            "correct_answer": "nagkakaisa at umuunlad ang lahat"
+          },
+          {
+            "question": "Ano ang mararamdaman mo kapag natupad ang pangarap para sa bayan?",
+            "options": [
+              "masaya at proud",
+              "malungkot at galit",
+              "takot",
+              "wala"
+            ],
+            "correct_answer": "masaya at proud"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Keys: Shift (capitals), Enter (new line), Backspace (erase)\n- Mouse: click, double-click, drag\n- Save with a clear name, use folders\n- Strong secret passwords · tell an adult · eye breaks\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which key do you hold to type a capital A?",
+            "options": [
+              "Shift",
+              "Enter",
+              "Backspace",
+              "Delete"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "You typed \"catt.\" Which key removes the extra t?",
+            "options": [
+              "Backspace",
+              "Enter",
+              "Shift",
+              "Space bar"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "Which key moves the cursor to a new line?",
+            "options": [
+              "Enter",
+              "Shift",
+              "Backspace",
+              "Esc"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "To open an app on the desktop, you usually ___.",
+            "options": [
+              "double-click it",
+              "drag it to the trash",
+              "press Shift once",
+              "turn off the screen"
+            ],
+            "correct_answer": "double-click it"
+          },
+          {
+            "question": "To move a picture to a new spot, you ___.",
+            "options": [
+              "drag it",
+              "double-click it ten times",
+              "press Enter",
+              "type its name"
+            ],
+            "correct_answer": "drag it"
+          },
+          {
+            "question": "Where should you keep your saved drawings?",
+            "options": [
+              "in a folder",
+              "on the floor",
+              "nowhere",
+              "in the trash"
+            ],
+            "correct_answer": "in a folder"
+          },
+          {
+            "question": "Which file name tells what the file is?",
+            "options": [
+              "MyFamilyDrawing",
+              "zzzz",
+              "aaaa1",
+              "untitled"
+            ],
+            "correct_answer": "MyFamilyDrawing"
+          },
+          {
+            "question": "What happens if you don't save before closing?",
+            "options": [
+              "you may lose your work",
+              "your work gets better",
+              "the computer saves a new game",
+              "nothing ever"
+            ],
+            "correct_answer": "you may lose your work"
+          },
+          {
+            "question": "Which app do you use to draw a picture?",
+            "options": [
+              "a paint app",
+              "a calculator",
+              "a clock",
+              "a music player"
+            ],
+            "correct_answer": "a paint app"
+          },
+          {
+            "question": "Who may know your password?",
+            "options": [
+              "your parent or guardian",
+              "everyone in class",
+              "online strangers",
+              "your game friends"
+            ],
+            "correct_answer": "your parent or guardian"
+          },
+          {
+            "question": "You see a pop-up that says \"You won a prize! Click here!\" What do you do?",
+            "options": [
+              "tell an adult and don't click",
+              "click it right away",
+              "type your password",
+              "share it"
+            ],
+            "correct_answer": "tell an adult and don't click"
+          },
+          {
+            "question": "What does Shut Down do?",
+            "options": [
+              "turns the computer off safely",
+              "deletes all files",
+              "opens a new game",
+              "prints a page"
+            ],
+            "correct_answer": "turns the computer off safely"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- **Pagmamalasakit:** pag-aalala at pagtulong sa iba nang bukal sa loob\n- Tumulong · kumustahin ang maysakit · magbahagi · aliwin ang malungkot\n- Mapagmasid, mabait, hindi naghihintay ng kapalit\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng mapagmalasakit na bata?",
+            "options": [
+              "tumutulong sa may kailangan",
+              "iniiwasan ang mga may problema",
+              "pinagtatawanan ang nadapa",
+              "nagdadamot"
+            ],
+            "correct_answer": "tumutulong sa may kailangan"
+          },
+          {
+            "question": "Nadapa ang kaklase mo sa palaruan. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang tumayo",
+              "tumawa nang malakas",
+              "kunan siya ng litrato para ipakita",
+              "umalis"
+            ],
+            "correct_answer": "tulungan siyang tumayo"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag may bagong kaklase na walang kaibigan?",
+            "options": [
+              "kausapin at isali siya",
+              "huwag siyang pansinin",
+              "pagtawanan ang kaniyang suot",
+              "lumayo"
+            ],
+            "correct_answer": "kausapin at isali siya"
+          },
+          {
+            "question": "Nakalimutan ng katabi mo ang lapis. Ano ang gagawin mo?",
+            "options": [
+              "ipahiram ang sobra mong lapis",
+              "itago ang lahat ng lapis mo sa loob ng bag",
+              "sabihing problema niya iyon",
+              "tumawa"
+            ],
+            "correct_answer": "ipahiram ang sobra mong lapis"
+          },
+          {
+            "question": "Ano ang mapagmasid?",
+            "options": [
+              "napapansin ang nangangailangan",
+              "laging nakapikit",
+              "walang pakialam sa mga nangyayari sa paligid",
+              "natutulog sa klase"
+            ],
+            "correct_answer": "napapansin ang nangangailangan"
+          },
+          {
+            "question": "Bakit hindi dapat humingi ng kapalit sa pagtulong?",
+            "options": [
+              "bukal sa loob ang tunay na pagtulong",
+              "para may makuha kang regalo",
+              "para mabayaran ka agad",
+              "wala"
+            ],
+            "correct_answer": "bukal sa loob ang tunay na pagtulong"
+          },
+          {
+            "question": "May sakit si Lola. Paano mo siya maaalagaan?",
+            "options": [
+              "dalhan siya ng tubig at samahan",
+              "mag-ingay sa tabi niya",
+              "iwanan siyang mag-isa buong araw sa kuwarto",
+              "wala"
+            ],
+            "correct_answer": "dalhan siya ng tubig at samahan"
+          },
+          {
+            "question": "Alin ang pagmamalasakit sa hayop?",
+            "options": [
+              "pakainin ang alagang aso",
+              "saktan ang pusa sa kalye",
+              "kalimutang painumin ang aso",
+              "wala"
+            ],
+            "correct_answer": "pakainin ang alagang aso"
+          },
+          {
+            "question": "Ano ang nararamdaman ng tinulungan?",
+            "options": [
+              "masaya at nagpapasalamat",
+              "galit at malungkot",
+              "takot",
+              "wala"
+            ],
+            "correct_answer": "masaya at nagpapasalamat"
+          },
+          {
+            "question": "Paano ka makatutulong sa nasalanta ng bagyo?",
+            "options": [
+              "magbigay ng damit at pagkain",
+              "pagtawanan sila",
+              "itago ang sobrang damit para sa sarili mo",
+              "wala"
+            ],
+            "correct_answer": "magbigay ng damit at pagkain"
+          },
+          {
+            "question": "Alin ang tamang sabihin sa malungkot na kaibigan?",
+            "options": [
+              "\"Nandito lang ako para sa iyo.\"",
+              "\"Bahala ka diyan.\"",
+              "\"Ang arte mo.\"",
+              "\"Umalis ka.\""
+            ],
+            "correct_answer": "\"Nandito lang ako para sa iyo.\""
+          },
+          {
+            "question": "Ano ang bunga ng pagmamalasakit sa paaralan?",
+            "options": [
+              "magkakaibigan ang lahat",
+              "away at gulo sa klase tuwing recess",
+              "lungkot ng guro",
+              "wala"
+            ],
+            "correct_answer": "magkakaibigan ang lahat"
+          }
+        ]
+      }
+    }
+  }
+}

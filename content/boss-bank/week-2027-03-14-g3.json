@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-03-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Polite Expressions and Greetings",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word do you add to make a request polite?",
+          "options": [
+            "please",
+            "now and fast",
+            "hurry up quickly",
+            "give it to me"
+          ],
+          "correct_answer": "please"
+        },
+        {
+          "tier": 1,
+          "question": "What do you say when someone helps you?",
+          "options": [
+            "Thank you!",
+            "Excuse me, who are you?",
+            "Good night and sleep well!",
+            "Move away from me!"
+          ],
+          "correct_answer": "Thank you!"
+        },
+        {
+          "tier": 2,
+          "question": "Which greeting fits 9 in the morning?",
+          "options": [
+            "Good morning!",
+            "Good evening, everyone!",
+            "Good night, see you!",
+            "Good afternoon, class!"
+          ],
+          "correct_answer": "Good morning!"
+        },
+        {
+          "tier": 2,
+          "question": "You need to walk past your teacher who is talking. What do you say?",
+          "options": [
+            "Excuse me, Ma'am.",
+            "Move, I'm passing here now!",
+            "You're welcome, Ma'am.",
+            "Good night, Ma'am."
+          ],
+          "correct_answer": "Excuse me, Ma'am."
+        },
+        {
+          "tier": 3,
+          "question": "You broke your friend's crayon by accident. What is the best thing to say?",
+          "options": [
+            "I'm sorry. I'll share mine.",
+            "It's your fault it broke.",
+            "You're welcome, it's fine.",
+            "Thank you for the crayon."
+          ],
+          "correct_answer": "I'm sorry. I'll share mine."
+        },
+        {
+          "tier": 3,
+          "question": "A new pupil says, \"Hi, I'm Mia.\" What is the most polite answer?",
+          "options": [
+            "Hi Mia, I'm Ben. Nice to meet you!",
+            "What do you want from me?",
+            "Go sit somewhere else, please.",
+            "Okay, bye and see you never."
+          ],
+          "correct_answer": "Hi Mia, I'm Ben. Nice to meet you!"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Reading Bar Graphs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a taller bar show?",
+          "options": [
+            "more",
+            "less",
+            "the same amount",
+            "nothing at all"
+          ],
+          "correct_answer": "more"
+        },
+        {
+          "tier": 1,
+          "question": "What are the numbers on the side of a bar graph called?",
+          "options": [
+            "the scale",
+            "the title of the graph",
+            "the key for pictures",
+            "the labels for colors"
+          ],
+          "correct_answer": "the scale"
+        },
+        {
+          "tier": 2,
+          "question": "Votes: Red 5, Blue 8, Green 3. Which color won?",
+          "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "a tie"
+          ],
+          "correct_answer": "Blue"
+        },
+        {
+          "tier": 2,
+          "question": "Votes: Red 5, Blue 8, Green 3. How many more votes did Blue get than Green?",
+          "options": [
+            "5",
+            "3",
+            "8",
+            "11"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 3,
+          "question": "Votes: Red 5, Blue 8, Green 3. How many votes in all?",
+          "options": [
+            "16",
+            "13",
+            "11",
+            "8"
+          ],
+          "correct_answer": "16"
+        },
+        {
+          "tier": 3,
+          "question": "A bar for Monday reaches 12 and Tuesday reaches 7. If Wednesday has 3 more than Tuesday, how tall is Wednesday's bar?",
+          "options": [
+            "10",
+            "15",
+            "4",
+            "9"
+          ],
+          "correct_answer": "10"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagbubuod ng Kuwento",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang buod?",
+          "options": [
+            "maikling bersiyon ng kuwento",
+            "mahabang kopya ng buong kuwento",
+            "listahan ng mga tauhan lamang",
+            "pamagat ng kuwento"
+          ],
+          "correct_answer": "maikling bersiyon ng kuwento"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tagpuan?",
+          "options": [
+            "lugar at panahon ng kuwento",
+            "pangalan ng pangunahing tauhan",
+            "ang problema ng tauhan",
+            "ang wakas ng kuwento"
+          ],
+          "correct_answer": "lugar at panahon ng kuwento"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang suliranin ng kuwento?",
+          "options": [
+            "ang problema",
+            "ang lugar ng kuwento",
+            "ang pamagat ng aklat",
+            "ang pangalan ng sumulat"
+          ],
+          "correct_answer": "ang problema"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit gumagamit ng sariling salita sa buod?",
+          "options": [
+            "para ipakitang naunawaan mo ang kuwento",
+            "para humaba ang buod nang walang saysay",
+            "para malito ang mambabasa",
+            "walang dahilan"
+          ],
+          "correct_answer": "para ipakitang naunawaan mo ang kuwento"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI dapat isama sa buod?",
+          "options": [
+            "kulay ng damit ng tauhan",
+            "ang suliranin ng tauhan",
+            "kung paano ito nalutas",
+            "ang mga pangunahing tauhan"
+          ],
+          "correct_answer": "kulay ng damit ng tauhan"
+        },
+        {
+          "tier": 3,
+          "question": "Kuwento: Tamad si Juan. Hindi siya nag-ipon ng pagkain. Nang dumating ang tag-ulan, nagutom siya. Alin ang pinakamahusay na buod?",
+          "options": [
+            "Hindi nag-ipon si Juan kaya nagutom siya sa tag-ulan.",
+            "Si Juan ay may kulay-asul na sombrero at bahay.",
+            "Umuulan at malamig ang panahon sa bayan.",
+            "Masarap kumain kapag umuulan."
+          ],
+          "correct_answer": "Hindi nag-ipon si Juan kaya nagutom siya sa tag-ulan."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Shadows and the Sun",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What makes a shadow?",
+          "options": [
+            "an object blocking light",
+            "light passing through glass",
+            "wind moving the leaves",
+            "water in a puddle"
+          ],
+          "correct_answer": "an object blocking light"
+        },
+        {
+          "tier": 1,
+          "question": "When is your shadow the shortest?",
+          "options": [
+            "at noon",
+            "at sunrise in the east",
+            "at sunset in the west",
+            "at midnight"
+          ],
+          "correct_answer": "at noon"
+        },
+        {
+          "tier": 2,
+          "question": "Which object makes a dark shadow?",
+          "options": [
+            "a wooden chair",
+            "a clear glass window",
+            "clean water in a cup",
+            "thin clear plastic"
+          ],
+          "correct_answer": "a wooden chair"
+        },
+        {
+          "tier": 2,
+          "question": "The Sun is in the east. Where will your shadow be?",
+          "options": [
+            "west",
+            "east",
+            "above you",
+            "under the Sun"
+          ],
+          "correct_answer": "west"
+        },
+        {
+          "tier": 3,
+          "question": "Why are shadows long in the morning?",
+          "options": [
+            "the Sun is low in the sky",
+            "the Sun is right above you",
+            "the Sun is very far away at noon",
+            "objects grow in the morning"
+          ],
+          "correct_answer": "the Sun is low in the sky"
+        },
+        {
+          "tier": 3,
+          "question": "A flagpole's shadow is long and points east. What time of day is it most likely?",
+          "options": [
+            "late afternoon",
+            "exactly noon",
+            "early morning",
+            "midnight"
+          ],
+          "correct_answer": "late afternoon"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pangarap Ko para sa Bayan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pangarap?",
+          "options": [
+            "isang bagay na gusto mong mangyari",
+            "isang pagkain na matamis at malamig",
+            "isang laro sa labas tuwing hapon",
+            "isang hayop sa gubat"
+          ],
+          "correct_answer": "isang bagay na gusto mong mangyari"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang mabuting pangarap para sa bayan?",
+          "options": [
+            "walang nagugutom",
+            "maraming basura sa ilog",
+            "maraming batang hindi nag-aaral",
+            "maingay at magulong kalye"
+          ],
+          "correct_answer": "walang nagugutom"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong ang doktor sa bayan?",
+          "options": [
+            "gumagamot ng maysakit",
+            "nagtatayo ng mga tulay",
+            "nagtatanim ng palay",
+            "nagbabantay ng trapiko"
+          ],
+          "correct_answer": "gumagamot ng maysakit"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalaga ang pag-aaral sa pagtupad ng pangarap?",
+          "options": [
+            "nagbibigay ito ng kaalaman para makatulong",
+            "para lang may baon ka araw-araw at bagong laruan",
+            "para makapaglaro tuwing recess",
+            "hindi ito mahalaga"
+          ],
+          "correct_answer": "nagbibigay ito ng kaalaman para makatulong"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo maipapakita ang pagmamahal sa bayan ngayon?",
+          "options": [
+            "sumunod sa batas at alagaan ang kalikasan",
+            "magkalat sa parke at plaza ng bayan",
+            "sirain ang mga karatula sa daan",
+            "huwag pansinin ang bansa"
+          ],
+          "correct_answer": "sumunod sa batas at alagaan ang kalikasan"
+        },
+        {
+          "tier": 3,
+          "question": "Pangarap mong maging malinis ang inyong barangay. Ano ang pinakamabuting unang hakbang?",
+          "options": [
+            "magsimula sa sariling bahay at itapon nang tama ang basura",
+            "maghintay na lang na may maglinis",
+            "magreklamo sa lahat ng kapitbahay",
+            "itapon ang basura sa bakanteng lote"
+          ],
+          "correct_answer": "magsimula sa sariling bahay at itapon nang tama ang basura"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Year-End Computer Skills",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which key makes capital letters when held?",
+          "options": [
+            "Shift",
+            "Enter for a new line",
+            "Backspace to erase",
+            "Space bar for spaces"
+          ],
+          "correct_answer": "Shift"
+        },
+        {
+          "tier": 1,
+          "question": "What does Backspace do?",
+          "options": [
+            "erases the letter before the cursor",
+            "starts a new line on the page",
+            "makes all letters capital",
+            "turns off the computer"
+          ],
+          "correct_answer": "erases the letter before the cursor"
+        },
+        {
+          "tier": 2,
+          "question": "Why should you save your work often?",
+          "options": [
+            "so you don't lose it",
+            "so the file gets deleted",
+            "so the computer slows down",
+            "so the mouse works"
+          ],
+          "correct_answer": "so you don't lose it"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the best file name for a poem about rain?",
+          "options": [
+            "RainPoem",
+            "qwerty123",
+            "file",
+            "aaaaaaa"
+          ],
+          "correct_answer": "RainPoem"
+        },
+        {
+          "tier": 3,
+          "question": "What should you do if a message online asks for your password?",
+          "options": [
+            "don't answer and tell an adult",
+            "type your password right away",
+            "share it with your friends too",
+            "post it in a group chat"
+          ],
+          "correct_answer": "don't answer and tell an adult"
+        },
+        {
+          "tier": 3,
+          "question": "You finished your drawing and want to find it next week. What should you do?",
+          "options": [
+            "save it with a clear name in a folder",
+            "close the app without saving",
+            "save it as untitled on the desktop with 50 other files",
+            "print it and delete the file"
+          ],
+          "correct_answer": "save it with a clear name in a folder"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagmamalasakit sa Kapuwa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pagmamalasakit?",
+          "options": [
+            "pag-aalala at pagtulong sa iba",
+            "pag-iwas sa may problema sa paaralan at sa bahay",
+            "pagtawa sa nadapa",
+            "pagdamot ng gamit"
+          ],
+          "correct_answer": "pag-aalala at pagtulong sa iba"
+        },
+        {
+          "tier": 1,
+          "question": "Walang payong ang kaklase mo at umuulan. Ano ang gagawin mo?",
+          "options": [
+            "isukob siya sa iyong payong",
+            "iwanan siyang mabasa sa ulan",
+            "tawanan siya habang nababasa",
+            "tumakbo palayo"
+          ],
+          "correct_answer": "isukob siya sa iyong payong"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ibig sabihin ng bukal sa loob na pagtulong?",
+          "options": [
+            "kusang-loob at walang hinihintay na kapalit",
+            "tumutulong dahil may bayad mula sa tinulungan",
+            "tumutulong dahil napilitan",
+            "tumutulong para mapuri lang"
+          ],
+          "correct_answer": "kusang-loob at walang hinihintay na kapalit"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalagang maging mapagmasid?",
+          "options": [
+            "para mapansin ang nangangailangan ng tulong",
+            "para makita ang mali ng iba at pagtawanan",
+            "para makakuha ng regalo",
+            "walang dahilan"
+          ],
+          "correct_answer": "para mapansin ang nangangailangan ng tulong"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklase kang laging nag-iisa sa recess. Ano ang pinakamabuting gawin?",
+          "options": [
+            "imbitahan siyang sumali sa inyo",
+            "pagtawanan siya kasama ng iba sa harap ng buong klase",
+            "huwag siyang pansinin",
+            "sabihan siyang umalis"
+          ],
+          "correct_answer": "imbitahan siyang sumali sa inyo"
+        },
+        {
+          "tier": 3,
+          "question": "Nasunugan ang pamilya ng kaklase mo. Ano ang pinakamabuting magagawa ng klase?",
+          "options": [
+            "mag-ipon ng damit, gamit at pagkain para sa kanila",
+            "pag-usapan sila nang palihim",
+            "sabihing kasalanan nila ang sunog",
+            "huwag nang makialam"
+          ],
+          "correct_answer": "mag-ipon ng damit, gamit at pagkain para sa kanila"
+        }
+      ]
+    }
+  }
+}
