@@ -1,0 +1,1789 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔗 English — Discourse Markers: Description and Explanation\n\n**Discourse markers** are words that **connect ideas** and help the reader follow along. 🧭\n\n## 🎨 For Describing\nThey add more details.\n- **also**, **in addition**, **besides**, **for example**\n- *The parrot is green. **Also**, it can talk.*\n- *Fruits are healthy. **For example**, bananas give us energy.*\n\n## 💡 For Explaining\nThey tell **why** or **what happens because of** something.\n- **because**, **so**, **that is why**, **as a result**\n- *It rained hard, **so** the game was canceled.*\n- *I wore a jacket **because** it was cold.*\n\n## 💡 Tip\n- **because** → gives the **reason**\n- **so / as a result** → gives the **result**\n\n**Key words:** discourse marker, describe, explain, reason, result",
+        "quiz": [
+          {
+            "question": "What do discourse markers do?",
+            "options": [
+              "connect ideas",
+              "name animals",
+              "show action",
+              "tell the color of something in a picture"
+            ],
+            "correct_answer": "connect ideas"
+          },
+          {
+            "question": "Which marker adds more details?",
+            "options": [
+              "also",
+              "because",
+              "so",
+              "as a result"
+            ],
+            "correct_answer": "also"
+          },
+          {
+            "question": "Which marker gives a reason?",
+            "options": [
+              "because",
+              "also",
+              "for example",
+              "in addition"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "Which marker gives a result?",
+            "options": [
+              "so",
+              "also",
+              "for example",
+              "besides"
+            ],
+            "correct_answer": "so"
+          },
+          {
+            "question": "\"I was hungry, ___ I ate a sandwich.\"",
+            "options": [
+              "so",
+              "also",
+              "for example",
+              "in addition"
+            ],
+            "correct_answer": "so"
+          },
+          {
+            "question": "\"I stayed home ___ I was sick.\"",
+            "options": [
+              "because",
+              "for example",
+              "also",
+              "besides"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "\"Dogs are loyal. ___, they are playful.\"",
+            "options": [
+              "Also",
+              "Because",
+              "So",
+              "As a result"
+            ],
+            "correct_answer": "Also"
+          },
+          {
+            "question": "\"Some birds cannot fly. ___, penguins only swim and walk.\"",
+            "options": [
+              "For example",
+              "Because",
+              "So",
+              "As a result"
+            ],
+            "correct_answer": "For example"
+          },
+          {
+            "question": "\"The road was flooded. As a result, ___.\"",
+            "options": [
+              "classes were canceled",
+              "the sun was shining",
+              "I like mangoes",
+              "the cat is very fluffy and white"
+            ],
+            "correct_answer": "classes were canceled"
+          },
+          {
+            "question": "In \"We watered the plants, so they grew tall,\" what is the result?",
+            "options": [
+              "they grew tall",
+              "we watered the plants",
+              "so",
+              "the plants were thirsty for many days"
+            ],
+            "correct_answer": "they grew tall"
+          },
+          {
+            "question": "Which sentence explains a reason?",
+            "options": [
+              "I smiled because I got a gift.",
+              "I have a red bag.",
+              "Also, I like art.",
+              "For example, apples are sweet."
+            ],
+            "correct_answer": "I smiled because I got a gift."
+          },
+          {
+            "question": "Which marker means the same as \"also\"?",
+            "options": [
+              "in addition",
+              "because",
+              "so",
+              "that is why"
+            ],
+            "correct_answer": "in addition"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➖ Mathematics — Subtracting Similar Fractions\n\n**Similar fractions** have the **same denominator** (bottom number). 🍕\n\n## ✏️ How to Subtract\n1. Check that the **denominators are the same**\n2. **Subtract the numerators** (top numbers)\n3. **Keep the denominator**\n4. **Simplify** if you can\n\n## 🍕 Example\n**5/8 − 2/8**\n- 5 − 2 = **3**\n- Keep the 8\n- Answer: **3/8**\n\n## 🔄 When the answer can be simplified\n**6/10 − 2/10 = 4/10 = 2/5**\n\n**Key words:** similar fractions, numerator, denominator, subtract",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Subtracting Similar Fractions",
+          "expression": "5/8 − 2/8",
+          "steps": [
+            {
+              "label": "Same denominator?",
+              "detail": "Yes, both are eighths"
+            },
+            {
+              "label": "Subtract the tops",
+              "detail": "5 − 2 = 3"
+            },
+            {
+              "label": "Keep the bottom",
+              "detail": "Still 8"
+            },
+            {
+              "label": "Answer",
+              "detail": "3/8"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What do similar fractions have?",
+            "options": [
+              "the same denominator",
+              "the same numerator",
+              "no denominator",
+              "different bottom numbers each time"
+            ],
+            "correct_answer": "the same denominator"
+          },
+          {
+            "question": "When subtracting similar fractions, what do you subtract?",
+            "options": [
+              "the numerators",
+              "the denominators",
+              "both numbers",
+              "nothing, you add them together"
+            ],
+            "correct_answer": "the numerators"
+          },
+          {
+            "question": "What happens to the denominator?",
+            "options": [
+              "it stays the same",
+              "you subtract it",
+              "you double it",
+              "it becomes zero"
+            ],
+            "correct_answer": "it stays the same"
+          },
+          {
+            "question": "What is 5/8 take away 2/8?",
+            "options": [
+              "3/8",
+              "3/0",
+              "7/8",
+              "3/16"
+            ],
+            "correct_answer": "3/8"
+          },
+          {
+            "question": "What is 4/5 take away 1/5?",
+            "options": [
+              "3/5",
+              "3/0",
+              "5/5",
+              "3/10"
+            ],
+            "correct_answer": "3/5"
+          },
+          {
+            "question": "What is 7/9 take away 3/9?",
+            "options": [
+              "4/9",
+              "4/0",
+              "10/9",
+              "4/18"
+            ],
+            "correct_answer": "4/9"
+          },
+          {
+            "question": "A pizza has 6/6 left. You eat 2/6. How much is left?",
+            "options": [
+              "4/6",
+              "8/6",
+              "2/6",
+              "4/12"
+            ],
+            "correct_answer": "4/6"
+          },
+          {
+            "question": "Mia has 5/7 of a ribbon. She uses 3/7. How much is left?",
+            "options": [
+              "2/7",
+              "8/7",
+              "2/14",
+              "3/7"
+            ],
+            "correct_answer": "2/7"
+          },
+          {
+            "question": "6/10 minus 2/10 is 4/10. What is 4/10 in simplest form?",
+            "options": [
+              "2/5",
+              "4/5",
+              "1/5",
+              "2/10"
+            ],
+            "correct_answer": "2/5"
+          },
+          {
+            "question": "Ben drank 3/4 of a glass of milk. Ana drank 1/4. How much more did Ben drink?",
+            "options": [
+              "2/4",
+              "4/4",
+              "2/8",
+              "1/4"
+            ],
+            "correct_answer": "2/4"
+          },
+          {
+            "question": "Which subtraction gives 1/3?",
+            "options": [
+              "2/3 take away 1/3",
+              "3/3 take away 1/3",
+              "2/3 take away 2/3",
+              "1/3 take away 1/3"
+            ],
+            "correct_answer": "2/3 take away 1/3"
+          },
+          {
+            "question": "A cake was cut into 8 equal slices. 7 slices were left, then 4 were eaten. What fraction of the cake is left?",
+            "options": [
+              "3/8",
+              "4/8",
+              "7/8",
+              "11/8"
+            ],
+            "correct_answer": "3/8"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🐢 Filipino — Pabula at Aral Nito\n\nAng **pabula** ay maikling kuwento na ang mga **tauhan ay hayop** na **nagsasalita at kumikilos na parang tao**. 🦊🐇\n\n## 📚 Mga Katangian\n- Mga **hayop** ang tauhan\n- May **aral** (lesson) sa wakas\n- Maikli at madaling tandaan\n\n## 🐢🐇 Halimbawa: Ang Pagong at ang Matsing\nNagtanim ang Pagong at ang Matsing ng saging. Kinuha ng **tusong** Matsing ang bunga at kinain lahat. Ngunit naisahan siya ng **matalinong** Pagong.\n- **Aral:** Huwag maging **madaya** o **sakim**; may kapalit ang masamang gawain.\n\n## 🐜 Iba pang Aral sa Pabula\n- **Ang Langgam at ang Tipaklong** → Maging **masipag** at **mag-impok**\n- **Ang Kuneho at ang Pagong** → Ang **tiyaga** ay nagdadala ng tagumpay\n\n**Mahahalagang salita:** pabula, tauhan, aral",
+        "quiz": [
+          {
+            "question": "Ano ang pabula?",
+            "options": [
+              "kuwento na hayop ang mga tauhan",
+              "kuwento tungkol sa bayani",
+              "tula tungkol sa bulaklak",
+              "awit na kinakanta tuwing pasko"
+            ],
+            "correct_answer": "kuwento na hayop ang mga tauhan"
+          },
+          {
+            "question": "Ano ang laging mayroon sa wakas ng pabula?",
+            "options": [
+              "aral",
+              "kanta",
+              "larawan",
+              "listahan ng mga pangalan ng hayop"
+            ],
+            "correct_answer": "aral"
+          },
+          {
+            "question": "Sino ang mga tauhan sa \"Ang Pagong at ang Matsing\"?",
+            "options": [
+              "Pagong at Matsing",
+              "Kuneho at Aso",
+              "Langgam at Tipaklong",
+              "Pusa at Daga"
+            ],
+            "correct_answer": "Pagong at Matsing"
+          },
+          {
+            "question": "Anong ugali ang ipinakita ng Matsing?",
+            "options": [
+              "madaya at sakim",
+              "mabait",
+              "masipag",
+              "matulungin sa kapuwa"
+            ],
+            "correct_answer": "madaya at sakim"
+          },
+          {
+            "question": "Ano ang aral ng \"Ang Pagong at ang Matsing\"?",
+            "options": [
+              "Huwag maging madaya at sakim",
+              "Laging matulog",
+              "Kumain ng maraming saging",
+              "Huwag magtanim ng kahit anong halaman"
+            ],
+            "correct_answer": "Huwag maging madaya at sakim"
+          },
+          {
+            "question": "Ano ang aral ng \"Ang Langgam at ang Tipaklong\"?",
+            "options": [
+              "Maging masipag at mag-impok",
+              "Maglaro buong araw",
+              "Huwag magtrabaho",
+              "Kumanta lang tuwing tag-araw"
+            ],
+            "correct_answer": "Maging masipag at mag-impok"
+          },
+          {
+            "question": "Sino ang nanalo sa karera sa \"Ang Kuneho at ang Pagong\"?",
+            "options": [
+              "ang Pagong",
+              "ang Kuneho",
+              "walang nanalo",
+              "ang Matsing na nanonood"
+            ],
+            "correct_answer": "ang Pagong"
+          },
+          {
+            "question": "Ano ang aral ng \"Ang Kuneho at ang Pagong\"?",
+            "options": [
+              "Ang tiyaga ay nagdadala ng tagumpay",
+              "Laging magmadali",
+              "Matulog sa gitna ng karera",
+              "Huwag nang sumali sa anumang paligsahan"
+            ],
+            "correct_answer": "Ang tiyaga ay nagdadala ng tagumpay"
+          },
+          {
+            "question": "Paano kumikilos ang hayop sa pabula?",
+            "options": [
+              "parang tao",
+              "parang bato",
+              "parang halaman",
+              "hindi sila gumagalaw kailanman"
+            ],
+            "correct_answer": "parang tao"
+          },
+          {
+            "question": "Bakit binabasa ang pabula?",
+            "options": [
+              "para matuto ng aral",
+              "para matakot",
+              "para matulog",
+              "para malaman ang presyo ng saging"
+            ],
+            "correct_answer": "para matuto ng aral"
+          },
+          {
+            "question": "Alin ang HINDI katangian ng pabula?",
+            "options": [
+              "mga makina ang tauhan",
+              "may aral",
+              "maikli",
+              "hayop ang tauhan"
+            ],
+            "correct_answer": "mga makina ang tauhan"
+          },
+          {
+            "question": "Kung ikaw ang Tipaklong, ano ang dapat mong gawin sa tag-araw?",
+            "options": [
+              "mag-ipon ng pagkain para sa tag-ulan",
+              "kumanta at maglaro lang",
+              "matulog buong araw",
+              "kainin ang pagkain ng langgam"
+            ],
+            "correct_answer": "mag-ipon ng pagkain para sa tag-ulan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌙 Science — The Moon and Its Changing Shape\n\nThe **Moon** goes **around the Earth**. It takes about **one month** (about 29 days). 🌍🌙\n\n## 💡 Does the Moon Make Light?\n**No!** The Moon **reflects** (bounces) **light from the Sun**.\n\n## 🌗 Phases of the Moon\nThe Moon seems to **change shape** because we see **different amounts** of its lit side.\n- 🌑 **New Moon** — we can't see it\n- 🌒 **Crescent** — a thin curve\n- 🌓 **Half Moon (Quarter)** — half is lit\n- 🌔 **Gibbous** — more than half\n- 🌕 **Full Moon** — the whole round face is bright\n\nThen it goes back to New Moon again!\n\n**Key words:** Moon, phases, reflect, crescent, full moon",
+        "quiz": [
+          {
+            "question": "What does the Moon go around?",
+            "options": [
+              "the Earth",
+              "the Sun only",
+              "the stars",
+              "Mars"
+            ],
+            "correct_answer": "the Earth"
+          },
+          {
+            "question": "Does the Moon make its own light?",
+            "options": [
+              "No, it reflects sunlight",
+              "Yes, it glows by itself",
+              "Yes, it has lamps",
+              "No, it has no light at all ever"
+            ],
+            "correct_answer": "No, it reflects sunlight"
+          },
+          {
+            "question": "About how long does the Moon take to go around the Earth?",
+            "options": [
+              "about one month",
+              "one day",
+              "one year",
+              "one hour"
+            ],
+            "correct_answer": "about one month"
+          },
+          {
+            "question": "What do we call the different shapes of the Moon?",
+            "options": [
+              "phases",
+              "seasons",
+              "planets",
+              "craters"
+            ],
+            "correct_answer": "phases"
+          },
+          {
+            "question": "In which phase can we NOT see the Moon?",
+            "options": [
+              "New Moon",
+              "Full Moon",
+              "Half Moon",
+              "Gibbous"
+            ],
+            "correct_answer": "New Moon"
+          },
+          {
+            "question": "Which phase shows the whole round face bright?",
+            "options": [
+              "Full Moon",
+              "New Moon",
+              "Crescent",
+              "Half Moon"
+            ],
+            "correct_answer": "Full Moon"
+          },
+          {
+            "question": "What is a thin, curved Moon called?",
+            "options": [
+              "crescent",
+              "full moon",
+              "gibbous",
+              "new moon"
+            ],
+            "correct_answer": "crescent"
+          },
+          {
+            "question": "Why does the Moon seem to change shape?",
+            "options": [
+              "we see different amounts of its lit side",
+              "it breaks into pieces",
+              "clouds eat it",
+              "it shrinks and grows like a balloon"
+            ],
+            "correct_answer": "we see different amounts of its lit side"
+          },
+          {
+            "question": "Which phase comes after the Full Moon cycle ends?",
+            "options": [
+              "New Moon",
+              "Sun",
+              "Star",
+              "Comet"
+            ],
+            "correct_answer": "New Moon"
+          },
+          {
+            "question": "What does \"reflect\" mean?",
+            "options": [
+              "bounce light back",
+              "make light",
+              "eat light",
+              "hide from light"
+            ],
+            "correct_answer": "bounce light back"
+          },
+          {
+            "question": "A Moon that is more than half lit but not full is called ___.",
+            "options": [
+              "gibbous",
+              "crescent",
+              "new moon",
+              "sunset"
+            ],
+            "correct_answer": "gibbous"
+          },
+          {
+            "question": "Where does moonlight really come from?",
+            "options": [
+              "the Sun",
+              "the Moon's fire",
+              "the stars",
+              "street lamps"
+            ],
+            "correct_answer": "the Sun"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🎉 Makabansa — Pagmamalaki sa Kultura ng Rehiyon\n\nAng **kultura** ay ang **paraan ng pamumuhay** ng mga tao: **pagkain**, **sayaw**, **awit**, **pista**, **kasuotan** at **wika**. 🇵🇭\n\n## 🌏 Iba-iba ang Kultura sa Bawat Rehiyon\n- **Ilocos** — pinakbet, Vigan na may lumang bahay\n- **Pampanga** — magagaling na kusinero, Giant Lantern Festival\n- **Bicol** — Bicol Express, Bulkang Mayon\n- **Cebu** — Sinulog Festival, lechon\n- **Davao** — Kadayawan Festival, durian\n\n## 💪 Paano Ipagmalaki ang Kultura?\n- **Alamin** ang kasaysayan at tradisyon\n- **Gamitin** ang sariling wika\n- **Makilahok** sa pista at pagdiriwang\n- **Igalang** ang kultura ng ibang rehiyon\n\n**Mahahalagang salita:** kultura, rehiyon, tradisyon, pagmamalaki",
+        "quiz": [
+          {
+            "question": "Ano ang kultura?",
+            "options": [
+              "paraan ng pamumuhay ng mga tao",
+              "pangalan ng bundok",
+              "uri ng hayop",
+              "isang malaking gusali sa lungsod"
+            ],
+            "correct_answer": "paraan ng pamumuhay ng mga tao"
+          },
+          {
+            "question": "Alin ang bahagi ng kultura?",
+            "options": [
+              "pagkain at sayaw",
+              "bato",
+              "ulap",
+              "hangin na umiihip tuwing hapon"
+            ],
+            "correct_answer": "pagkain at sayaw"
+          },
+          {
+            "question": "Saang rehiyon ang Sinulog Festival?",
+            "options": [
+              "Cebu",
+              "Ilocos",
+              "Bicol",
+              "Pampanga"
+            ],
+            "correct_answer": "Cebu"
+          },
+          {
+            "question": "Saan kilala ang Kadayawan Festival?",
+            "options": [
+              "Davao",
+              "Vigan",
+              "Batangas",
+              "Baguio"
+            ],
+            "correct_answer": "Davao"
+          },
+          {
+            "question": "Anong pagkain ang kilala sa Bicol?",
+            "options": [
+              "Bicol Express",
+              "pinakbet",
+              "halo-halo lang",
+              "bibingka mula sa Davao"
+            ],
+            "correct_answer": "Bicol Express"
+          },
+          {
+            "question": "Anong pagkain ang kilala sa Ilocos?",
+            "options": [
+              "pinakbet",
+              "durian",
+              "Bicol Express",
+              "pastillas mula sa Davao"
+            ],
+            "correct_answer": "pinakbet"
+          },
+          {
+            "question": "Paano ipagmamalaki ang sariling kultura?",
+            "options": [
+              "makilahok sa pista at tradisyon",
+              "kalimutan ang sariling wika",
+              "pagtawanan ang ibang kultura",
+              "itago ang mga lumang larawan ng lolo at lola"
+            ],
+            "correct_answer": "makilahok sa pista at tradisyon"
+          },
+          {
+            "question": "Bakit dapat igalang ang kultura ng ibang rehiyon?",
+            "options": [
+              "dahil mahalaga rin ito sa kanila",
+              "dahil pangit ito",
+              "dahil wala itong halaga",
+              "para may pag-awayan ang mga tao sa ibang lugar"
+            ],
+            "correct_answer": "dahil mahalaga rin ito sa kanila"
+          },
+          {
+            "question": "Saang lalawigan kilala ang Giant Lantern Festival?",
+            "options": [
+              "Pampanga",
+              "Cebu",
+              "Davao",
+              "Ilocos Norte"
+            ],
+            "correct_answer": "Pampanga"
+          },
+          {
+            "question": "Ano ang dapat gawin para malaman ang kultura ng rehiyon?",
+            "options": [
+              "alamin ang kasaysayan at tradisyon",
+              "huwag makinig sa matatanda",
+              "matulog",
+              "maglaro lang ng gadget"
+            ],
+            "correct_answer": "alamin ang kasaysayan at tradisyon"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagmamalaki sa kultura?",
+            "options": [
+              "pagsayaw ng katutubong sayaw sa programa",
+              "pagtapon ng lumang kasuotan",
+              "pagtawa sa sariling wika",
+              "pag-iwas sa pista"
+            ],
+            "correct_answer": "pagsayaw ng katutubong sayaw sa programa"
+          },
+          {
+            "question": "Anong bulkan ang makikita sa Bicol?",
+            "options": [
+              "Bulkang Mayon",
+              "Bulkang Taal",
+              "Bundok Apo",
+              "Bundok Pulag sa Benguet"
+            ],
+            "correct_answer": "Bulkang Mayon"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🙋 Computer — Asking for Help Online the Safe Way\n\nSometimes you get **stuck** or **scared** online. It's okay to **ask for help**! 🛟\n\n## 👨‍👩‍👧 Who to Ask\n- **Parents**, **guardians** or **teachers** — always first!\n- **Never** ask strangers online for help with personal things\n\n## 🚩 When to Ask a Grown-Up\n- Someone sends **mean** or **scary** messages\n- A stranger asks for your **name, address, school or photos**\n- A pop-up says you **won a prize** or asks you to **click**\n- You see something that makes you **uncomfortable**\n\n## ✅ Safe Steps\n1. **Stop** — don't reply or click\n2. **Tell** a trusted grown-up\n3. **Show** them the screen\n4. Let them help you **block** or **report**\n\n**Key words:** trusted adult, stranger, block, report",
+        "quiz": [
+          {
+            "question": "Who should you ask first for help online?",
+            "options": [
+              "a parent or teacher",
+              "a stranger in a game",
+              "anyone in a chat room",
+              "a person who sends you prizes"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "A stranger asks for your address. What do you do?",
+            "options": [
+              "don't reply and tell a grown-up",
+              "give your address",
+              "send a photo of your house",
+              "ask for their address and phone number too"
+            ],
+            "correct_answer": "don't reply and tell a grown-up"
+          },
+          {
+            "question": "A pop-up says \"You won a prize! Click here!\" What should you do?",
+            "options": [
+              "don't click and tell a grown-up",
+              "click it fast",
+              "type your name",
+              "share it with friends"
+            ],
+            "correct_answer": "don't click and tell a grown-up"
+          },
+          {
+            "question": "Someone sends you a mean message. What is the first step?",
+            "options": [
+              "stop and don't reply",
+              "reply with a mean message",
+              "send it to everyone",
+              "keep it a secret forever"
+            ],
+            "correct_answer": "stop and don't reply"
+          },
+          {
+            "question": "What does \"block\" mean online?",
+            "options": [
+              "stop someone from contacting you",
+              "make someone your best friend in every game",
+              "send them a gift",
+              "play a game with them"
+            ],
+            "correct_answer": "stop someone from contacting you"
+          },
+          {
+            "question": "Why should you show the screen to a grown-up?",
+            "options": [
+              "so they can see and help",
+              "so they get angry at you",
+              "so they take your gadget forever",
+              "so they can laugh at it"
+            ],
+            "correct_answer": "so they can see and help"
+          },
+          {
+            "question": "Which is personal information you should keep private?",
+            "options": [
+              "your home address",
+              "your favorite color",
+              "your favorite fruit",
+              "the name of your favorite cartoon"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "You see a scary video. What do you do?",
+            "options": [
+              "close it and tell a grown-up",
+              "keep watching",
+              "share it",
+              "watch it again at night"
+            ],
+            "correct_answer": "close it and tell a grown-up"
+          },
+          {
+            "question": "What does \"report\" mean online?",
+            "options": [
+              "tell the app or site about bad behavior",
+              "say hello",
+              "download a game",
+              "change your background"
+            ],
+            "correct_answer": "tell the app or site about bad behavior"
+          },
+          {
+            "question": "Is it okay to ask for help when you're stuck online?",
+            "options": [
+              "Yes, always",
+              "No, never",
+              "Only if it's a game",
+              "Only on your birthday"
+            ],
+            "correct_answer": "Yes, always"
+          },
+          {
+            "question": "Who is a trusted adult?",
+            "options": [
+              "a parent, guardian or teacher",
+              "a stranger online",
+              "someone you just met in a game",
+              "anyone who says they are nice"
+            ],
+            "correct_answer": "a parent, guardian or teacher"
+          },
+          {
+            "question": "Your friend's account sends you a weird link. What should you do?",
+            "options": [
+              "ask a grown-up before clicking",
+              "click it right away",
+              "send it to everyone",
+              "type your password so the link opens faster"
+            ],
+            "correct_answer": "ask a grown-up before clicking"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏫 GMRC — Paggalang sa Kapuwa sa Paaralan\n\nSa paaralan, marami tayong kasama: **guro**, **kaklase**, **guwardiya**, **dyanitor**, **tindera sa kantina**. Lahat sila ay dapat **igalang**! 🙏\n\n## 💬 Magalang na Salita\n- **\"Po\"** at **\"opo\"** sa nakatatanda\n- **\"Salamat\"**, **\"Paumanhin\"**, **\"Pakiusap\"**\n\n## 🤝 Magalang na Kilos\n- **Bumati** sa guro at kawani\n- **Makinig** kapag may nagsasalita\n- **Pumila** nang maayos\n- **Huwag manukso** o mang-api\n- **Igalang** ang gamit ng iba (humingi ng pahintulot bago gumamit)\n\n## 💡 Tandaan\nAng paggalang ay para sa **lahat**, anuman ang **edad**, **itsura** o **pinagmulan**.\n\n**Mahahalagang salita:** paggalang, kapuwa, kawani, pahintulot",
+        "quiz": [
+          {
+            "question": "Sino ang dapat igalang sa paaralan?",
+            "options": [
+              "lahat ng tao sa paaralan",
+              "guro lang",
+              "kaibigan lang",
+              "ang mga mayayaman lang na kaklase"
+            ],
+            "correct_answer": "lahat ng tao sa paaralan"
+          },
+          {
+            "question": "Ano ang sasabihin mo sa guro kapag tinanong ka?",
+            "options": [
+              "Opo, Ma'am.",
+              "Ano?",
+              "Ewan ko sa iyo.",
+              "Ayaw ko, huwag mo akong kausapin."
+            ],
+            "correct_answer": "Opo, Ma'am."
+          },
+          {
+            "question": "Gusto mong hiramin ang krayola ng kaklase. Ano ang gagawin mo?",
+            "options": [
+              "magpaalam muna",
+              "kunin na lang",
+              "itago ito",
+              "kunin habang hindi siya nakatingin"
+            ],
+            "correct_answer": "magpaalam muna"
+          },
+          {
+            "question": "Ano ang gagawin mo sa pila sa kantina?",
+            "options": [
+              "pumila nang maayos",
+              "sumingit sa unahan",
+              "itulak ang nasa harap",
+              "sumigaw para mauna"
+            ],
+            "correct_answer": "pumila nang maayos"
+          },
+          {
+            "question": "May nagsasalita ang guro. Ano ang gagawin mo?",
+            "options": [
+              "makinig nang tahimik",
+              "makipagkuwentuhan",
+              "maglaro sa upuan",
+              "matulog sa mesa habang nagsasalita siya"
+            ],
+            "correct_answer": "makinig nang tahimik"
+          },
+          {
+            "question": "Nakita mo ang dyanitor na naglilinis. Ano ang magalang na gawin?",
+            "options": [
+              "bumati at huwag magkalat",
+              "magkalat pa",
+              "tawanan siya",
+              "dumaan sa basang sahig na tumatakbo"
+            ],
+            "correct_answer": "bumati at huwag magkalat"
+          },
+          {
+            "question": "May kaklase kang iba ang itsura. Paano mo siya tratuhin?",
+            "options": [
+              "igalang at kaibiganin",
+              "tuksuhin",
+              "iwasan",
+              "pagtawanan kasama ang ibang kaklase"
+            ],
+            "correct_answer": "igalang at kaibiganin"
+          },
+          {
+            "question": "Ano ang sasabihin mo kapag nabangga mo ang kaklase?",
+            "options": [
+              "Paumanhin",
+              "Bahala ka",
+              "Ikaw kasi",
+              "Wala akong pakialam sa iyo"
+            ],
+            "correct_answer": "Paumanhin"
+          },
+          {
+            "question": "Bakit mahalaga ang paggalang sa paaralan?",
+            "options": [
+              "para maging masaya at payapa ang lahat",
+              "para mag-away",
+              "para mapagalitan",
+              "para walang makipagkaibigan sa iyo"
+            ],
+            "correct_answer": "para maging masaya at payapa ang lahat"
+          },
+          {
+            "question": "Binigyan ka ng tindera ng sukli. Ano ang sasabihin mo?",
+            "options": [
+              "Salamat po",
+              "Wala",
+              "Ang tagal mo",
+              "Bilisan mo sa susunod"
+            ],
+            "correct_answer": "Salamat po"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "panunukso sa kaklase",
+              "pagbati sa guro",
+              "pagsabi ng salamat",
+              "pakikinig sa nagsasalita"
+            ],
+            "correct_answer": "panunukso sa kaklase"
+          },
+          {
+            "question": "Para kanino ang paggalang?",
+            "options": [
+              "para sa lahat, anuman ang edad o itsura",
+              "para sa matatanda lang",
+              "para sa guro lang",
+              "para sa mga kaibigan lang"
+            ],
+            "correct_answer": "para sa lahat, anuman ang edad o itsura"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Describing**: also, in addition, besides, for example\n- **Explaining**: because (reason), so / as a result / that is why (result)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which marker gives an example?",
+            "options": [
+              "for example",
+              "because",
+              "so",
+              "as a result"
+            ],
+            "correct_answer": "for example"
+          },
+          {
+            "question": "\"It was very hot, ___ we went swimming.\"",
+            "options": [
+              "so",
+              "also",
+              "for example",
+              "besides"
+            ],
+            "correct_answer": "so"
+          },
+          {
+            "question": "\"She is happy ___ she passed the test.\"",
+            "options": [
+              "because",
+              "for example",
+              "also",
+              "in addition"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "\"Cats are clean. ___, they are quiet.\"",
+            "options": [
+              "In addition",
+              "Because",
+              "So",
+              "As a result"
+            ],
+            "correct_answer": "In addition"
+          },
+          {
+            "question": "Which marker shows a result?",
+            "options": [
+              "as a result",
+              "because",
+              "for example",
+              "also"
+            ],
+            "correct_answer": "as a result"
+          },
+          {
+            "question": "\"I forgot my umbrella, so ___.\"",
+            "options": [
+              "I got wet",
+              "it is Monday",
+              "I like dogs",
+              "my shoes are blue"
+            ],
+            "correct_answer": "I got wet"
+          },
+          {
+            "question": "In \"I was late because the bus broke down,\" what is the reason?",
+            "options": [
+              "the bus broke down",
+              "I was late",
+              "because",
+              "the bus was blue"
+            ],
+            "correct_answer": "the bus broke down"
+          },
+          {
+            "question": "Which word means about the same as \"so\"?",
+            "options": [
+              "that is why",
+              "for example",
+              "also",
+              "besides"
+            ],
+            "correct_answer": "that is why"
+          },
+          {
+            "question": "\"Some fruits are sour. ___, calamansi is very sour.\"",
+            "options": [
+              "For example",
+              "Because",
+              "So",
+              "As a result"
+            ],
+            "correct_answer": "For example"
+          },
+          {
+            "question": "Which sentence uses a marker to describe?",
+            "options": [
+              "My cat is fat. Also, it is lazy.",
+              "I ran because I was late.",
+              "It rained, so we stayed in.",
+              "I slept early, so I woke up early."
+            ],
+            "correct_answer": "My cat is fat. Also, it is lazy."
+          },
+          {
+            "question": "Which sentence uses a marker to explain?",
+            "options": [
+              "The plant died because it had no water.",
+              "The plant is green.",
+              "Also, it is tall.",
+              "For example, roses are red."
+            ],
+            "correct_answer": "The plant died because it had no water."
+          },
+          {
+            "question": "What does \"because\" tell us?",
+            "options": [
+              "the reason",
+              "the result",
+              "an example",
+              "more details"
+            ],
+            "correct_answer": "the reason"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- Same denominator → **subtract the numerators**, **keep the denominator**\n- Simplify if you can\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is 6/7 take away 2/7?",
+            "options": [
+              "4/7",
+              "4/0",
+              "8/7",
+              "4/14"
+            ],
+            "correct_answer": "4/7"
+          },
+          {
+            "question": "What is 9/10 take away 4/10?",
+            "options": [
+              "5/10",
+              "5/0",
+              "13/10",
+              "5/20"
+            ],
+            "correct_answer": "5/10"
+          },
+          {
+            "question": "What is 5/10 in simplest form?",
+            "options": [
+              "1/2",
+              "5/1",
+              "1/5",
+              "2/5"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "When subtracting similar fractions, the denominator ___.",
+            "options": [
+              "stays the same",
+              "is subtracted",
+              "is added",
+              "becomes 1"
+            ],
+            "correct_answer": "stays the same"
+          },
+          {
+            "question": "Lea has 7/8 of a cake. She gives away 3/8. How much is left?",
+            "options": [
+              "4/8",
+              "10/8",
+              "4/16",
+              "3/8"
+            ],
+            "correct_answer": "4/8"
+          },
+          {
+            "question": "4/8 can be simplified to ___.",
+            "options": [
+              "1/2",
+              "4/1",
+              "2/8",
+              "1/4"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "A jug has 5/6 L of water. Mia pours out 4/6 L. How much is left?",
+            "options": [
+              "1/6 L",
+              "9/6 L",
+              "1/12 L",
+              "4/6 L"
+            ],
+            "correct_answer": "1/6 L"
+          },
+          {
+            "question": "Which subtraction gives 2/5?",
+            "options": [
+              "4/5 take away 2/5",
+              "5/5 take away 2/5",
+              "3/5 take away 2/5",
+              "2/5 take away 2/5"
+            ],
+            "correct_answer": "4/5 take away 2/5"
+          },
+          {
+            "question": "What is 3/3 take away 1/3?",
+            "options": [
+              "2/3",
+              "2/0",
+              "4/3",
+              "1/3"
+            ],
+            "correct_answer": "2/3"
+          },
+          {
+            "question": "Ben ran 8/9 km. Leo ran 5/9 km. How much farther did Ben run?",
+            "options": [
+              "3/9 km",
+              "13/9 km",
+              "3/18 km",
+              "5/9 km"
+            ],
+            "correct_answer": "3/9 km"
+          },
+          {
+            "question": "What are similar fractions?",
+            "options": [
+              "fractions with the same denominator",
+              "fractions with the same numerator",
+              "whole numbers",
+              "fractions that are equal"
+            ],
+            "correct_answer": "fractions with the same denominator"
+          },
+          {
+            "question": "A pie had 6 equal slices. 5 were left, then 2 were eaten. What fraction is left?",
+            "options": [
+              "3/6",
+              "2/6",
+              "5/6",
+              "7/6"
+            ],
+            "correct_answer": "3/6"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Pabula**: hayop ang tauhan, kumikilos parang tao, may **aral**\n- Pagong at Matsing · Langgam at Tipaklong · Kuneho at Pagong\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tauhan sa pabula?",
+            "options": [
+              "mga hayop",
+              "mga makina",
+              "mga bayani lang",
+              "mga bundok"
+            ],
+            "correct_answer": "mga hayop"
+          },
+          {
+            "question": "Ano ang mayroon sa wakas ng pabula?",
+            "options": [
+              "aral",
+              "kanta",
+              "sayaw",
+              "presyo"
+            ],
+            "correct_answer": "aral"
+          },
+          {
+            "question": "Sino ang madaya sa \"Ang Pagong at ang Matsing\"?",
+            "options": [
+              "ang Matsing",
+              "ang Pagong",
+              "ang Langgam",
+              "ang Kuneho"
+            ],
+            "correct_answer": "ang Matsing"
+          },
+          {
+            "question": "Sino ang masipag sa \"Ang Langgam at ang Tipaklong\"?",
+            "options": [
+              "ang Langgam",
+              "ang Tipaklong",
+              "ang Matsing",
+              "ang Pusa"
+            ],
+            "correct_answer": "ang Langgam"
+          },
+          {
+            "question": "Bakit natalo ang Kuneho sa karera?",
+            "options": [
+              "natulog siya dahil mayabang",
+              "mabagal siya",
+              "nawala siya",
+              "umuwi siya para kumain ng tanghalian"
+            ],
+            "correct_answer": "natulog siya dahil mayabang"
+          },
+          {
+            "question": "Ano ang aral ng \"Ang Kuneho at ang Pagong\"?",
+            "options": [
+              "Ang tiyaga ay nagdadala ng tagumpay",
+              "Laging matulog",
+              "Magmadali palagi",
+              "Huwag nang sumali sa anumang karera kailanman"
+            ],
+            "correct_answer": "Ang tiyaga ay nagdadala ng tagumpay"
+          },
+          {
+            "question": "Ano ang aral ng \"Ang Langgam at ang Tipaklong\"?",
+            "options": [
+              "Mag-impok para sa kinabukasan",
+              "Maglaro buong taon",
+              "Huwag magtrabaho",
+              "Kumain nang marami"
+            ],
+            "correct_answer": "Mag-impok para sa kinabukasan"
+          },
+          {
+            "question": "Paano nagsasalita ang hayop sa pabula?",
+            "options": [
+              "parang tao",
+              "parang radyo",
+              "hindi sila nagsasalita",
+              "parang makina"
+            ],
+            "correct_answer": "parang tao"
+          },
+          {
+            "question": "Bakit mahalaga ang pabula?",
+            "options": [
+              "nagtuturo ito ng aral",
+              "pinapatulog tayo",
+              "walang dahilan",
+              "para matakot tayo"
+            ],
+            "correct_answer": "nagtuturo ito ng aral"
+          },
+          {
+            "question": "Alin ang pabula?",
+            "options": [
+              "kuwento ng matalinong pagong at tusong matsing",
+              "talambuhay ni Rizal",
+              "balita sa radyo",
+              "resipe ng adobong manok na niluto ni Lola"
+            ],
+            "correct_answer": "kuwento ng matalinong pagong at tusong matsing"
+          },
+          {
+            "question": "Anong ugali ang dapat tularan sa Pagong?",
+            "options": [
+              "matiyaga at matalino",
+              "mayabang",
+              "tamad",
+              "madaya"
+            ],
+            "correct_answer": "matiyaga at matalino"
+          },
+          {
+            "question": "Anong ugali ang HINDI dapat tularan?",
+            "options": [
+              "pagiging sakim",
+              "pagiging masipag",
+              "pagiging matiyaga",
+              "pagiging matulungin"
+            ],
+            "correct_answer": "pagiging sakim"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- The Moon goes around Earth in about **one month**\n- It **reflects** sunlight\n- Phases: New → Crescent → Half → Gibbous → Full → back again\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Where does the Moon get its light?",
+            "options": [
+              "from the Sun",
+              "from inside itself",
+              "from the Earth's lamps",
+              "from the stars only"
+            ],
+            "correct_answer": "from the Sun"
+          },
+          {
+            "question": "What is the Moon's path around?",
+            "options": [
+              "the Earth",
+              "Jupiter",
+              "the Sun only",
+              "a star"
+            ],
+            "correct_answer": "the Earth"
+          },
+          {
+            "question": "Which phase is fully bright and round?",
+            "options": [
+              "Full Moon",
+              "New Moon",
+              "Crescent",
+              "Half Moon"
+            ],
+            "correct_answer": "Full Moon"
+          },
+          {
+            "question": "You cannot see the Moon at all tonight. What phase is it?",
+            "options": [
+              "New Moon",
+              "Full Moon",
+              "Half Moon",
+              "Gibbous"
+            ],
+            "correct_answer": "New Moon"
+          },
+          {
+            "question": "Tonight the Moon looks like a thin curve. What phase is it?",
+            "options": [
+              "Crescent",
+              "Full Moon",
+              "New Moon",
+              "Gibbous"
+            ],
+            "correct_answer": "Crescent"
+          },
+          {
+            "question": "How long is the Moon's trip around Earth?",
+            "options": [
+              "about a month",
+              "about a day",
+              "about a week",
+              "about a year"
+            ],
+            "correct_answer": "about a month"
+          },
+          {
+            "question": "Why do we see different Moon shapes?",
+            "options": [
+              "we see different parts of the lit side",
+              "the Moon breaks",
+              "the Moon melts",
+              "the Moon is painted"
+            ],
+            "correct_answer": "we see different parts of the lit side"
+          },
+          {
+            "question": "What is a Moon more than half lit called?",
+            "options": [
+              "gibbous",
+              "crescent",
+              "new",
+              "eclipse"
+            ],
+            "correct_answer": "gibbous"
+          },
+          {
+            "question": "What is a Moon exactly half lit called?",
+            "options": [
+              "half moon (quarter)",
+              "new moon",
+              "full moon",
+              "crescent"
+            ],
+            "correct_answer": "half moon (quarter)"
+          },
+          {
+            "question": "Does the Moon shine by itself?",
+            "options": [
+              "No",
+              "Yes",
+              "Only on Sundays",
+              "Only in the rain"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "What do we call the changing shapes of the Moon?",
+            "options": [
+              "phases",
+              "seasons",
+              "months",
+              "weather"
+            ],
+            "correct_answer": "phases"
+          },
+          {
+            "question": "After a Full Moon, the lit part gets ___.",
+            "options": [
+              "smaller",
+              "bigger",
+              "red",
+              "square"
+            ],
+            "correct_answer": "smaller"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- **Kultura**: pagkain, sayaw, awit, pista, kasuotan, wika\n- Sinulog (Cebu) · Kadayawan (Davao) · Giant Lantern (Pampanga) · pinakbet (Ilocos) · Bicol Express\n- Ipagmalaki ang sarili, igalang ang iba\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang bahagi ng kultura?",
+            "options": [
+              "sayaw",
+              "bato",
+              "ulap",
+              "ilog"
+            ],
+            "correct_answer": "sayaw"
+          },
+          {
+            "question": "Saan ang Sinulog Festival?",
+            "options": [
+              "Cebu",
+              "Davao",
+              "Ilocos",
+              "Bicol"
+            ],
+            "correct_answer": "Cebu"
+          },
+          {
+            "question": "Saan ang Kadayawan Festival?",
+            "options": [
+              "Davao",
+              "Cebu",
+              "Pampanga",
+              "Vigan"
+            ],
+            "correct_answer": "Davao"
+          },
+          {
+            "question": "Saan kilala ang Bicol Express?",
+            "options": [
+              "Bicol",
+              "Ilocos",
+              "Cebu",
+              "Davao"
+            ],
+            "correct_answer": "Bicol"
+          },
+          {
+            "question": "Anong pagkain ang kilala sa Ilocos?",
+            "options": [
+              "pinakbet",
+              "durian",
+              "lechon ng Cebu",
+              "Bicol Express"
+            ],
+            "correct_answer": "pinakbet"
+          },
+          {
+            "question": "Saan ang Giant Lantern Festival?",
+            "options": [
+              "Pampanga",
+              "Davao",
+              "Bicol",
+              "Cebu"
+            ],
+            "correct_answer": "Pampanga"
+          },
+          {
+            "question": "Paano ipagmalaki ang kultura?",
+            "options": [
+              "gamitin ang sariling wika",
+              "kalimutan ang tradisyon",
+              "pagtawanan ang pista",
+              "itapon ang lumang kasuotan"
+            ],
+            "correct_answer": "gamitin ang sariling wika"
+          },
+          {
+            "question": "Paano tratuhin ang kultura ng ibang rehiyon?",
+            "options": [
+              "igalang ito",
+              "pagtawanan",
+              "kutyain",
+              "huwag pansinin"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "Anong prutas ang kilala sa Davao?",
+            "options": [
+              "durian",
+              "mansanas",
+              "ubas",
+              "peras"
+            ],
+            "correct_answer": "durian"
+          },
+          {
+            "question": "Ano ang kultura?",
+            "options": [
+              "paraan ng pamumuhay",
+              "uri ng bato",
+              "pangalan ng ilog",
+              "uri ng ulap"
+            ],
+            "correct_answer": "paraan ng pamumuhay"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagmamalaki?",
+            "options": [
+              "pakikilahok sa pista ng bayan",
+              "pagtawa sa sariling wika",
+              "pag-iwas sa tradisyon",
+              "pagsira ng lumang bahay"
+            ],
+            "correct_answer": "pakikilahok sa pista ng bayan"
+          },
+          {
+            "question": "Anong bulkan ang nasa Bicol?",
+            "options": [
+              "Mayon",
+              "Taal",
+              "Pinatubo",
+              "Apo"
+            ],
+            "correct_answer": "Mayon"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Ask a **trusted adult** first\n- **Stop**, **tell**, **show**, then **block/report**\n- Never share address, school or photos with strangers\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Who is the best person to ask for help online?",
+            "options": [
+              "a trusted adult",
+              "a stranger",
+              "a pop-up ad",
+              "a person in a game chat"
+            ],
+            "correct_answer": "a trusted adult"
+          },
+          {
+            "question": "A stranger asks for your photo. What do you do?",
+            "options": [
+              "don't send it and tell a grown-up",
+              "send it",
+              "send many photos",
+              "ask for their photo"
+            ],
+            "correct_answer": "don't send it and tell a grown-up"
+          },
+          {
+            "question": "What should you NOT click?",
+            "options": [
+              "a pop-up saying you won a prize",
+              "your school's learning page",
+              "the app your teacher showed you",
+              "a book your parent opened"
+            ],
+            "correct_answer": "a pop-up saying you won a prize"
+          },
+          {
+            "question": "What is the first safe step when something feels wrong?",
+            "options": [
+              "stop",
+              "reply",
+              "click",
+              "share"
+            ],
+            "correct_answer": "stop"
+          },
+          {
+            "question": "Which is private information?",
+            "options": [
+              "your school's name",
+              "your favorite food",
+              "your favorite color",
+              "your favorite song"
+            ],
+            "correct_answer": "your school's name"
+          },
+          {
+            "question": "What does blocking do?",
+            "options": [
+              "stops someone from messaging you",
+              "adds them as a friend in all your games",
+              "sends them a gift",
+              "makes you famous"
+            ],
+            "correct_answer": "stops someone from messaging you"
+          },
+          {
+            "question": "Someone online is being mean. What do you do?",
+            "options": [
+              "tell a grown-up",
+              "be mean back",
+              "keep it secret",
+              "give them your password"
+            ],
+            "correct_answer": "tell a grown-up"
+          },
+          {
+            "question": "Why show the screen to a grown-up?",
+            "options": [
+              "so they can understand and help",
+              "so they get mad",
+              "so they laugh",
+              "so they post it online for everyone to see"
+            ],
+            "correct_answer": "so they can understand and help"
+          },
+          {
+            "question": "What does reporting do?",
+            "options": [
+              "tells the site about bad behavior",
+              "deletes your account",
+              "downloads a game",
+              "turns off the internet"
+            ],
+            "correct_answer": "tells the site about bad behavior"
+          },
+          {
+            "question": "You see a scary picture. What should you do?",
+            "options": [
+              "close it and tell a grown-up",
+              "keep looking",
+              "share it",
+              "save it"
+            ],
+            "correct_answer": "close it and tell a grown-up"
+          },
+          {
+            "question": "A game player asks where you live. What should you do?",
+            "options": [
+              "don't answer and tell a grown-up",
+              "answer right away",
+              "give your street name and your house color",
+              "send a map"
+            ],
+            "correct_answer": "don't answer and tell a grown-up"
+          },
+          {
+            "question": "Is asking for help a good thing?",
+            "options": [
+              "Yes",
+              "No",
+              "Only for adults",
+              "Only on weekends"
+            ],
+            "correct_answer": "Yes"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Igalang ang **lahat**: guro, kaklase, kawani\n- \"Po\", \"opo\", \"salamat\", \"paumanhin\", \"pakiusap\"\n- Pumila, makinig, magpaalam bago gumamit ng gamit ng iba, huwag manukso\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang sasabihin mo sa guwardiya sa umaga?",
+            "options": [
+              "Magandang umaga po!",
+              "Tabi ka!",
+              "Wala.",
+              "Bakit ka nandiyan sa gate?"
+            ],
+            "correct_answer": "Magandang umaga po!"
+          },
+          {
+            "question": "Gusto mong hiramin ang aklat ng kaklase. Ano ang gagawin mo?",
+            "options": [
+              "magpaalam muna",
+              "kunin agad",
+              "itago",
+              "punitin"
+            ],
+            "correct_answer": "magpaalam muna"
+          },
+          {
+            "question": "Ano ang gagawin habang nagsasalita ang kaklase sa harap?",
+            "options": [
+              "makinig",
+              "makipagkuwentuhan",
+              "sumigaw",
+              "matulog"
+            ],
+            "correct_answer": "makinig"
+          },
+          {
+            "question": "Nabangga mo ang kaklase. Ano ang sasabihin mo?",
+            "options": [
+              "Paumanhin",
+              "Ikaw kasi",
+              "Bahala ka",
+              "Wala"
+            ],
+            "correct_answer": "Paumanhin"
+          },
+          {
+            "question": "Alin ang magalang?",
+            "options": [
+              "pumila nang maayos",
+              "sumingit sa pila",
+              "itulak ang iba",
+              "sumigaw sa pila"
+            ],
+            "correct_answer": "pumila nang maayos"
+          },
+          {
+            "question": "May bagong kaklase kang galing sa ibang lugar. Ano ang gagawin mo?",
+            "options": [
+              "batiin at kaibiganin siya",
+              "tuksuhin siya",
+              "iwasan siya",
+              "pagtawanan ang punto niya"
+            ],
+            "correct_answer": "batiin at kaibiganin siya"
+          },
+          {
+            "question": "Ano ang sasabihin kapag may tumulong sa iyo?",
+            "options": [
+              "Salamat po",
+              "Wala",
+              "Ang tagal mo",
+              "Sige na"
+            ],
+            "correct_answer": "Salamat po"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "pang-aapi sa kaklase",
+              "pagbati sa guro",
+              "pakikinig",
+              "pagpapasalamat sa tindera ng kantina"
+            ],
+            "correct_answer": "pang-aapi sa kaklase"
+          },
+          {
+            "question": "Para kanino ang paggalang?",
+            "options": [
+              "para sa lahat",
+              "guro lang",
+              "kaibigan lang",
+              "matatanda lang"
+            ],
+            "correct_answer": "para sa lahat"
+          },
+          {
+            "question": "Ano ang dapat gawin sa basurahan ng silid?",
+            "options": [
+              "itapon ang basura nang maayos",
+              "itapon sa sahig",
+              "sipain",
+              "itago sa ilalim ng mesa ng kaklase"
+            ],
+            "correct_answer": "itapon ang basura nang maayos"
+          },
+          {
+            "question": "Paano igalang ang dyanitor?",
+            "options": [
+              "huwag magkalat at magpasalamat",
+              "magkalat pa",
+              "tawanan siya",
+              "huwag pansinin"
+            ],
+            "correct_answer": "huwag magkalat at magpasalamat"
+          },
+          {
+            "question": "Bakit tayo gumagalang?",
+            "options": [
+              "para maging payapa at masaya ang paaralan",
+              "para mapagalitan",
+              "para mag-away",
+              "walang dahilan, ginagawa lang dahil sinabi ng guro"
+            ],
+            "correct_answer": "para maging payapa at masaya ang paaralan"
+          }
+        ]
+      }
+    }
+  }
+}

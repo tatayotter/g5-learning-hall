@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Discourse Markers: Description and Explanation",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which marker gives a reason?",
+          "options": [
+            "because",
+            "also",
+            "for example",
+            "in addition to that"
+          ],
+          "correct_answer": "because"
+        },
+        {
+          "tier": 1,
+          "question": "Which marker adds more details?",
+          "options": [
+            "besides",
+            "because",
+            "so",
+            "as a result"
+          ],
+          "correct_answer": "besides"
+        },
+        {
+          "tier": 2,
+          "question": "\"The floor was wet, ___ I slipped.\"",
+          "options": [
+            "so",
+            "also",
+            "for example",
+            "in addition"
+          ],
+          "correct_answer": "so"
+        },
+        {
+          "tier": 2,
+          "question": "\"Vegetables are good for us. ___, carrots help our eyes.\"",
+          "options": [
+            "For example",
+            "Because",
+            "So",
+            "As a result"
+          ],
+          "correct_answer": "For example"
+        },
+        {
+          "tier": 3,
+          "question": "In \"The store was closed, so we went home,\" what is the result?",
+          "options": [
+            "we went home",
+            "the store was closed",
+            "so",
+            "the store sells food and toys"
+          ],
+          "correct_answer": "we went home"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses \"as a result\" correctly?",
+          "options": [
+            "He studied hard. As a result, he passed.",
+            "He is tall. As a result, he likes blue.",
+            "As a result, the dog.",
+            "I like rice as a result."
+          ],
+          "correct_answer": "He studied hard. As a result, he passed."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Subtracting Similar Fractions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "When subtracting similar fractions, what stays the same?",
+          "options": [
+            "the denominator",
+            "the numerator",
+            "both numbers",
+            "nothing stays the same"
+          ],
+          "correct_answer": "the denominator"
+        },
+        {
+          "tier": 1,
+          "question": "What is 3/4 take away 1/4?",
+          "options": [
+            "2/4",
+            "2/0",
+            "4/4",
+            "2/8"
+          ],
+          "correct_answer": "2/4"
+        },
+        {
+          "tier": 2,
+          "question": "What is 8/9 take away 5/9?",
+          "options": [
+            "3/9",
+            "3/0",
+            "13/9",
+            "3/18"
+          ],
+          "correct_answer": "3/9"
+        },
+        {
+          "tier": 2,
+          "question": "What is 6/8 in simplest form?",
+          "options": [
+            "3/4",
+            "6/4",
+            "2/8",
+            "1/4"
+          ],
+          "correct_answer": "3/4"
+        },
+        {
+          "tier": 3,
+          "question": "Ana had 9/10 of a melon. She shared 6/10. How much is left?",
+          "options": [
+            "3/10",
+            "15/10",
+            "3/20",
+            "6/10"
+          ],
+          "correct_answer": "3/10"
+        },
+        {
+          "tier": 3,
+          "question": "A rope is 7/8 m long. Ben cuts off 3/8 m. How long is the rope now, in simplest form?",
+          "options": [
+            "1/2 m",
+            "4/16 m",
+            "10/8 m",
+            "3/8 m"
+          ],
+          "correct_answer": "1/2 m"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pabula at Aral Nito",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang mga tauhan sa pabula?",
+          "options": [
+            "mga hayop",
+            "mga bayani",
+            "mga makina",
+            "mga bundok at ilog"
+          ],
+          "correct_answer": "mga hayop"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang laging mayroon sa pabula?",
+          "options": [
+            "aral",
+            "kanta",
+            "presyo",
+            "listahan ng mga pagkain"
+          ],
+          "correct_answer": "aral"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang tuso sa \"Ang Pagong at ang Matsing\"?",
+          "options": [
+            "ang Matsing",
+            "ang Pagong",
+            "ang Langgam",
+            "ang Kuneho"
+          ],
+          "correct_answer": "ang Matsing"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang aral ng \"Ang Langgam at ang Tipaklong\"?",
+          "options": [
+            "Maging masipag at mag-impok",
+            "Maglaro buong araw",
+            "Matulog nang maaga",
+            "Kumanta tuwing umaga lang"
+          ],
+          "correct_answer": "Maging masipag at mag-impok"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit natalo ang mayabang na Kuneho sa karera?",
+          "options": [
+            "natulog siya sa gitna ng karera",
+            "mabagal siyang tumakbo",
+            "nawala ang daan",
+            "pinigilan siya ng Pagong"
+          ],
+          "correct_answer": "natulog siya sa gitna ng karera"
+        },
+        {
+          "tier": 3,
+          "question": "Anong ugali ng Pagong ang dapat tularan?",
+          "options": [
+            "matiyaga",
+            "mayabang",
+            "madaya",
+            "tamad tuwing umaga at hapon"
+          ],
+          "correct_answer": "matiyaga"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Moon and Its Changing Shape",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does the Moon move around?",
+          "options": [
+            "the Earth",
+            "Mars",
+            "a star",
+            "the clouds in the sky"
+          ],
+          "correct_answer": "the Earth"
+        },
+        {
+          "tier": 1,
+          "question": "Where does moonlight come from?",
+          "options": [
+            "the Sun",
+            "the Moon's fire",
+            "street lights",
+            "the Earth's lamps at night"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 2,
+          "question": "Which phase looks like a bright, round circle?",
+          "options": [
+            "Full Moon",
+            "New Moon",
+            "Crescent",
+            "Half Moon"
+          ],
+          "correct_answer": "Full Moon"
+        },
+        {
+          "tier": 2,
+          "question": "Which phase can we not see at all?",
+          "options": [
+            "New Moon",
+            "Full Moon",
+            "Gibbous",
+            "Crescent"
+          ],
+          "correct_answer": "New Moon"
+        },
+        {
+          "tier": 3,
+          "question": "Why does the Moon seem to change shape?",
+          "options": [
+            "we see different parts of its lit side",
+            "it shrinks",
+            "it breaks apart",
+            "clouds cut it into pieces every night"
+          ],
+          "correct_answer": "we see different parts of its lit side"
+        },
+        {
+          "tier": 3,
+          "question": "About how many days does the Moon take to go through all its phases?",
+          "options": [
+            "about 29",
+            "about 7",
+            "about 365",
+            "about 2"
+          ],
+          "correct_answer": "about 29"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagmamalaki sa Kultura ng Rehiyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kultura?",
+          "options": [
+            "paraan ng pamumuhay ng mga tao",
+            "uri ng bato",
+            "pangalan ng ilog",
+            "uri ng ulap sa langit"
+          ],
+          "correct_answer": "paraan ng pamumuhay ng mga tao"
+        },
+        {
+          "tier": 1,
+          "question": "Saang rehiyon ang Sinulog Festival?",
+          "options": [
+            "Cebu",
+            "Davao",
+            "Ilocos",
+            "Pampanga"
+          ],
+          "correct_answer": "Cebu"
+        },
+        {
+          "tier": 2,
+          "question": "Saang lugar kilala ang Kadayawan Festival?",
+          "options": [
+            "Davao",
+            "Cebu",
+            "Vigan",
+            "Bicol"
+          ],
+          "correct_answer": "Davao"
+        },
+        {
+          "tier": 2,
+          "question": "Anong pagkain ang kilala sa Bicol?",
+          "options": [
+            "Bicol Express",
+            "pinakbet",
+            "durian",
+            "lechon ng Cebu"
+          ],
+          "correct_answer": "Bicol Express"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ipagmamalaki ang sariling kultura?",
+          "options": [
+            "makilahok sa pista at gamitin ang sariling wika",
+            "kalimutan ang tradisyon",
+            "pagtawanan ang sariling sayaw",
+            "itapon ang lumang kasuotan"
+          ],
+          "correct_answer": "makilahok sa pista at gamitin ang sariling wika"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat igalang ang kultura ng ibang rehiyon?",
+          "options": [
+            "mahalaga rin ito sa kanila",
+            "pangit ito",
+            "wala itong halaga",
+            "para may pag-awayan ang mga tao sa bayan"
+          ],
+          "correct_answer": "mahalaga rin ito sa kanila"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Asking for Help Online the Safe Way",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Who should you ask first when something online feels wrong?",
+          "options": [
+            "a trusted adult",
+            "a stranger",
+            "a pop-up ad",
+            "a player you just met"
+          ],
+          "correct_answer": "a trusted adult"
+        },
+        {
+          "tier": 1,
+          "question": "A stranger asks for your school name. What do you do?",
+          "options": [
+            "don't answer and tell a grown-up",
+            "tell them",
+            "send a photo of your school",
+            "ask for their school too"
+          ],
+          "correct_answer": "don't answer and tell a grown-up"
+        },
+        {
+          "tier": 2,
+          "question": "What does \"block\" do?",
+          "options": [
+            "stops someone from contacting you",
+            "adds a friend",
+            "sends a gift",
+            "makes the screen brighter for you"
+          ],
+          "correct_answer": "stops someone from contacting you"
+        },
+        {
+          "tier": 2,
+          "question": "What does \"report\" do?",
+          "options": [
+            "tells the site about bad behavior",
+            "deletes your games",
+            "sends a message to your teacher",
+            "turns off the computer right away"
+          ],
+          "correct_answer": "tells the site about bad behavior"
+        },
+        {
+          "tier": 3,
+          "question": "A pop-up says you won a free tablet. What should you do?",
+          "options": [
+            "don't click and tell a grown-up",
+            "click it fast",
+            "type your address",
+            "share it with all your classmates"
+          ],
+          "correct_answer": "don't click and tell a grown-up"
+        },
+        {
+          "tier": 3,
+          "question": "What are the safe steps in order?",
+          "options": [
+            "stop, tell, show, block or report",
+            "click, reply, share",
+            "reply, laugh, forget",
+            "share, click, keep it secret"
+          ],
+          "correct_answer": "stop, tell, show, block or report"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paggalang sa Kapuwa sa Paaralan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang dapat igalang sa paaralan?",
+          "options": [
+            "lahat ng tao sa paaralan",
+            "guro lang",
+            "kaibigan lang",
+            "ang mga mayayaman lang"
+          ],
+          "correct_answer": "lahat ng tao sa paaralan"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang sasabihin kapag may tumulong sa iyo?",
+          "options": [
+            "Salamat po",
+            "Wala",
+            "Bilisan mo",
+            "Ang tagal mo naman sa susunod"
+          ],
+          "correct_answer": "Salamat po"
+        },
+        {
+          "tier": 2,
+          "question": "Gusto mong gamitin ang gunting ng kaklase. Ano ang gagawin mo?",
+          "options": [
+            "magpaalam muna",
+            "kunin agad",
+            "itago",
+            "kunin habang wala siya sa upuan"
+          ],
+          "correct_answer": "magpaalam muna"
+        },
+        {
+          "tier": 2,
+          "question": "Nabangga mo ang kaklase sa pila. Ano ang sasabihin mo?",
+          "options": [
+            "Paumanhin",
+            "Ikaw kasi",
+            "Bahala ka",
+            "Wala akong pakialam sa iyo"
+          ],
+          "correct_answer": "Paumanhin"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklaseng tinutukso ng iba. Ano ang magalang na gawin?",
+          "options": [
+            "huwag sumali at sabihan ang guro",
+            "sumali sa panunukso",
+            "tumawa nang malakas",
+            "i-video at ipakita sa iba"
+          ],
+          "correct_answer": "huwag sumali at sabihan ang guro"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang paggalang sa lahat, anuman ang itsura?",
+          "options": [
+            "pare-pareho tayong may halaga",
+            "para mapagalitan",
+            "para may kaaway",
+            "para sumikat sa buong paaralan"
+          ],
+          "correct_answer": "pare-pareho tayong may halaga"
+        }
+      ]
+    }
+  }
+}
