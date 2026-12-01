@@ -1,0 +1,79 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-17",
+  "term": 3,
+  "subjects": {
+    "English": { "topic": "Adverbs of Manner, Place and Time", "questions": [
+      { "tier": 1, "question": "\"The bird sang sweetly.\" What kind of adverb is \"sweetly\"?", "options": ["manner", "place", "time", "number of times"], "correct_answer": "manner" },
+      { "tier": 1, "question": "Which word is an adverb of time?", "options": ["later", "inside", "gently", "far away from here"], "correct_answer": "later" },
+      { "tier": 2, "question": "\"Mila waited downstairs.\" What does \"downstairs\" tell?", "options": ["where", "how", "when", "how many times she waited"], "correct_answer": "where" },
+      { "tier": 2, "question": "Complete with an adverb of manner: \"Speak ___ in the library.\"", "options": ["softly", "today", "there", "every single afternoon"], "correct_answer": "softly" },
+      { "tier": 3, "question": "Which sentence has adverbs of manner, place AND time?", "options": ["He read quietly at home tonight.", "He read a book.", "He read tonight.", "He read the long book that his teacher gave him."], "correct_answer": "He read quietly at home tonight." },
+      { "tier": 3, "question": "Which order sounds BEST?", "options": ["They played happily outside yesterday.", "They played yesterday outside happily.", "Outside they yesterday played happily.", "They happily yesterday outside played a game of tag."], "correct_answer": "They played happily outside yesterday." }
+    ] },
+    "Mathematics": { "topic": "Ratio", "questions": [
+      { "tier": 1, "question": "There are 3 mangoes and 8 bananas. What is the ratio of mangoes to bananas?", "options": ["3 : 8", "8 : 3", "3 : 11", "11 : 8 mangoes to all"], "correct_answer": "3 : 8" },
+      { "tier": 1, "question": "What is 5 : 10 in simplest form?", "options": ["1 : 2", "2 : 1", "5 : 10", "10 : 5 in simplest form"], "correct_answer": "1 : 2" },
+      { "tier": 2, "question": "Which ratio is equivalent to 3 : 4?", "options": ["9 : 12", "4 : 3", "6 : 9", "12 : 9 because it uses the same numbers"], "correct_answer": "9 : 12" },
+      { "tier": 2, "question": "Simplify 18 : 24.", "options": ["3 : 4", "4 : 3", "6 : 8", "9 : 12 after dividing by 2"], "correct_answer": "3 : 4" },
+      { "tier": 3, "question": "Juice: 2 parts syrup to 7 parts water. How much water for 6 parts syrup?", "options": ["21 parts", "11 parts", "14 parts", "13 parts, adding 4 to each"], "correct_answer": "21 parts" },
+      { "tier": 3, "question": "A class has 12 boys and 18 girls. What is the ratio of boys to ALL pupils in simplest form?", "options": ["2 : 5", "2 : 3", "3 : 5", "12 : 18 boys to girls"], "correct_answer": "2 : 5" }
+    ] },
+    "Filipino": { "topic": "Paghahambing ng Dalawang Teksto", "questions": [
+      { "tier": 1, "question": "Ano ang isinusulat sa gitna ng Venn diagram?", "options": ["pagkakatulad", "pagkakaiba", "pamagat", "pangalan ng dalawang may-akda"], "correct_answer": "pagkakatulad" },
+      { "tier": 1, "question": "Aling salita ang hudyat ng pagkakatulad?", "options": ["pareho", "ngunit", "samantalang", "sa kabilang dako naman"], "correct_answer": "pareho" },
+      { "tier": 2, "question": "\"Masaya ang una, ___ malungkot ang ikalawa.\" Ano ang angkop?", "options": ["samantalang", "kapwa", "pareho", "gayundin naman ang"], "correct_answer": "samantalang" },
+      { "tier": 2, "question": "Isang tula at isang balita ang binasa. Ano ang pagkakaiba nila?", "options": ["anyo ng teksto", "kulay ng papel", "bilang ng mambabasa", "pangalan ng tindahang nagbenta"], "correct_answer": "anyo ng teksto" },
+      { "tier": 3, "question": "Parehong tungkol sa basura ang dalawang teksto. Nanghihikayat ang una, nagbibigay-impormasyon ang ikalawa. Saan sila nagkakaiba?", "options": ["layunin", "paksa", "pamagat", "bilang ng salita sa bawat talata"], "correct_answer": "layunin" },
+      { "tier": 3, "question": "Alin ang pinakamahusay na pangungusap na naghahambing?", "options": ["Kapwa tungkol sa ulan, ngunit tula ang una.", "Maganda ang dalawa.", "Binasa ko sila.", "Mahaba ang una at maikli ang ikalawa, at pareho kong nagustuhan ang mga ito nang sobra."], "correct_answer": "Kapwa tungkol sa ulan, ngunit tula ang una." }
+    ] },
+    "Science": { "topic": "Evaporation and Condensation", "questions": [
+      { "tier": 1, "question": "What do we call liquid turning into gas?", "options": ["evaporation", "condensation", "freezing", "melting into a solid"], "correct_answer": "evaporation" },
+      { "tier": 1, "question": "Dew on leaves in the morning is an example of ___.", "options": ["condensation", "evaporation", "melting", "boiling of water in a pot"], "correct_answer": "condensation" },
+      { "tier": 2, "question": "Which makes water evaporate FASTER?", "options": ["wind", "a lid", "shade", "putting the water in a cold, closed jar"], "correct_answer": "wind" },
+      { "tier": 2, "question": "Why do salt farmers use wide, shallow beds?", "options": ["more surface area", "less sunlight", "colder water", "so the salt can grow from the sand at the bottom"], "correct_answer": "more surface area" },
+      { "tier": 3, "question": "Drops form outside a glass of ice water. What happened?", "options": ["Air's vapor condensed", "Water leaked out", "The glass melted", "The ice evaporated through the glass walls"], "correct_answer": "Air's vapor condensed" },
+      { "tier": 3, "question": "How does distillation make pure water?", "options": ["evaporate, then condense", "freeze, then melt", "add salt", "pour the water through a cloth many times"], "correct_answer": "evaporate, then condense" }
+    ] },
+    "Araling Panlipunan": { "topic": "Marcelo H. del Pilar at Graciano López Jaena", "questions": [
+      { "tier": 1, "question": "Ano ang sagisag-panulat ni Marcelo H. del Pilar?", "options": ["Plaridel", "Laong Laan", "Dimasalang", "Agap-ito Bagumbayan"], "correct_answer": "Plaridel" },
+      { "tier": 1, "question": "Sino ang unang patnugot ng La Solidaridad?", "options": ["López Jaena", "del Pilar", "Bonifacio", "Emilio Aguinaldo y Famy"], "correct_answer": "López Jaena" },
+      { "tier": 2, "question": "Anong pahayagan ang itinatag ni del Pilar noong 1882?", "options": ["Diariong Tagalog", "Kalayaan", "La Liga", "Noli Me Tangere ni José Rizal"], "correct_answer": "Diariong Tagalog" },
+      { "tier": 2, "question": "Saan namatay sina del Pilar at López Jaena noong 1896?", "options": ["Barcelona", "Maynila", "Dapitan", "Hong Kong at Tokyo"], "correct_answer": "Barcelona" },
+      { "tier": 3, "question": "Bakit tinawag na mananalumpati si López Jaena?", "options": ["Mahusay siyang magtalumpati", "Mahusay siyang magpinta", "Mahusay siyang kumanta", "Siya ang may pinakamaraming aklat sa buong Barcelona"], "correct_answer": "Mahusay siyang magtalumpati" },
+      { "tier": 3, "question": "Ano ang pangunahing layunin ng La Solidaridad?", "options": ["Humingi ng reporma", "Magbenta ng laruan", "Magturo ng sayaw", "Ipagdiwang ang pamamahala ng mga prayle sa Pilipinas"], "correct_answer": "Humingi ng reporma" }
+    ] },
+    "EPP (ICT)": { "topic": "Intro to Block Coding", "questions": [
+      { "tier": 1, "question": "What is a sprite in Scratch?", "options": ["a character", "a sound", "a keyboard", "the computer's power cable"], "correct_answer": "a character" },
+      { "tier": 1, "question": "In what order do blocks run?", "options": ["top to bottom", "bottom to top", "randomly", "all at the very same time"], "correct_answer": "top to bottom" },
+      { "tier": 2, "question": "Which block repeats actions without stopping?", "options": ["forever", "repeat 3", "say Hi", "when green flag clicked"], "correct_answer": "forever" },
+      { "tier": 2, "question": "What is debugging?", "options": ["fixing mistakes", "adding sprites", "saving files", "drawing a brand-new background picture"], "correct_answer": "fixing mistakes" },
+      { "tier": 3, "question": "To draw a square, how many times should you repeat \"move 50, turn 90\"?", "options": ["4", "2", "3", "90, the same as the turn"], "correct_answer": "4" },
+      { "tier": 3, "question": "Your sprite says \"Bye\" before \"Hello\". What should you do?", "options": ["Swap the blocks", "Add a sprite", "Add forever", "Change the background color to blue"], "correct_answer": "Swap the blocks" }
+    ] },
+    "EPP (AFA/FCS/IA)": { "topic": "Pangangalaga at Pagsisinop ng Kasangkapan", "questions": [
+      { "tier": 1, "question": "Bakit nilalangisan ang metal na kasangkapan?", "options": ["para di kalawangin", "para bumigat", "para kumulay", "para lumambot at kuminang ang metal"], "correct_answer": "para di kalawangin" },
+      { "tier": 1, "question": "Saan dapat itago ang mga kasangkapan?", "options": ["toolbox", "sahig", "kama", "sa labas, sa ilalim ng ulan"], "correct_answer": "toolbox" },
+      { "tier": 2, "question": "Ano ang imbentaryo?", "options": ["listahan", "martilyo", "pintura", "pangalan ng tindahan ng kasangkapan"], "correct_answer": "listahan" },
+      { "tier": 2, "question": "Ano ang gagawin sa mapurol na pait?", "options": ["ihasa", "itapon", "basain", "ibaon sa lupa sa likod ng bahay"], "correct_answer": "ihasa" },
+      { "tier": 3, "question": "Alin ang MALING paggamit ng kasangkapan?", "options": ["Distornilyador bilang pait", "Martilyo sa pako", "Lagari sa kahoy", "Metro sa pagsukat ng haba ng tabla"], "correct_answer": "Distornilyador bilang pait" },
+      { "tier": 3, "question": "Ano ang tamang pagkakasunod pagkatapos gumamit ng lagari?", "options": ["linisin, langisan, itago", "itago, linisin", "langisan, itapon", "iwan sa mesa hanggang sa susunod na linggo"], "correct_answer": "linisin, langisan, itago" }
+    ] },
+    "GMRC": { "topic": "Paggalang sa Oras ng Iba", "questions": [
+      { "tier": 1, "question": "May nagsasalita sa pulong. Ano ang gagawin mo?", "options": ["Makinig", "Sumabat", "Matulog", "Makipagkuwentuhan nang malakas sa katabi"], "correct_answer": "Makinig" },
+      { "tier": 1, "question": "Hindi ka makararating sa usapan. Ano ang gagawin?", "options": ["Ipaalam agad", "Manahimik", "Magtago", "Magdahilan na lang kinabukasan pagkatapos"], "correct_answer": "Ipaalam agad" },
+      { "tier": 2, "question": "Mahaba ang pila. Ano ang tama?", "options": ["Pumila", "Sumingit", "Magtulak", "Ipabili sa kaibigang nasa unahan ng pila"], "correct_answer": "Pumila" },
+      { "tier": 2, "question": "Nagpapahinga si Lolo. Paano kayo maglalaro?", "options": ["nang tahimik", "nang pasigaw", "sa tabi niya", "na may malakas na tugtog sa sala"], "correct_answer": "nang tahimik" },
+      { "tier": 3, "question": "Bakit dapat maghanda bago ang pangkatang ulat?", "options": ["Para di masayang ang oras ng iba", "Para magyabang", "Para mapagod", "Para ikaw lang ang mapuri ng guro sa harap ng lahat"], "correct_answer": "Para di masayang ang oras ng iba" },
+      { "tier": 3, "question": "Anong pagpapahalaga ang paggalang sa oras ng iba?", "options": ["pagmamalasakit", "katamaran", "pagmamadali", "pagkamakasarili at pagmamataas"], "correct_answer": "pagmamalasakit" }
+    ] },
+    "MAPEH": { "topic": "Dance Movement Combinations", "questions": [
+      { "tier": 1, "question": "Which is a locomotor movement?", "options": ["gallop", "bend", "twist", "stretch both arms up high"], "correct_answer": "gallop" },
+      { "tier": 1, "question": "Dance steps are often grouped in counts of ___.", "options": ["8", "3", "5", "11, like a basketball team"], "correct_answer": "8" },
+      { "tier": 2, "question": "Which is a non-locomotor movement?", "options": ["sway", "skip", "hop", "slide across the stage"], "correct_answer": "sway" },
+      { "tier": 2, "question": "What is tempo?", "options": ["speed", "height", "direction", "the color of the dancers' costumes"], "correct_answer": "speed" },
+      { "tier": 3, "question": "Slide right 4 + slide left 4 + turn 8. How many counts?", "options": ["16", "8", "12", "20, counting the turn twice"], "correct_answer": "16" },
+      { "tier": 3, "question": "How can a group make its dance less boring?", "options": ["Change levels", "Stand still", "Stop the music", "Do one step the whole time without changing"], "correct_answer": "Change levels" }
+    ] }
+  }
+}

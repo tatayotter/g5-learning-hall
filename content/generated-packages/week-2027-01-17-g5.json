@@ -1,0 +1,2285 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-17",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧭 English — Adverbs of Manner, Place and Time\n\nLast week you compared actions with adverbs. Now let's sort adverbs by the **question** they answer! ❓\n\n## 🎭 Manner — **How?**\n- She sang **sweetly**. · He worked **carefully**. · They ran **fast**.\n\n## 📍 Place — **Where?**\n- The kids played **outside**. · Put the box **here**. · The cat went **upstairs**.\n\n## ⏰ Time — **When?**\n- We arrived **early**. · I will call you **later**. · She left **yesterday**.\n\n## 🔍 How to Find Them\n1. Find the **verb**\n2. Ask **How? Where? When?**\n3. The answer word is the **adverb**\n\n## ✏️ Order Tip\nUsually: **verb + manner + place + time**\n- *She danced **gracefully** **on stage** **last night**.*\n\n**Key words:** adverb, manner, place, time",
+        "quiz": [
+          {
+            "question": "Which question does an adverb of manner answer?",
+            "options": [
+              "How?",
+              "Where?",
+              "When?",
+              "Who?"
+            ],
+            "correct_answer": "How?"
+          },
+          {
+            "question": "Which question does an adverb of place answer?",
+            "options": [
+              "Where?",
+              "How?",
+              "When?",
+              "Why?"
+            ],
+            "correct_answer": "Where?"
+          },
+          {
+            "question": "\"We will leave soon.\" What kind of adverb is \"soon\"?",
+            "options": [
+              "time",
+              "manner",
+              "place",
+              "number"
+            ],
+            "correct_answer": "time"
+          },
+          {
+            "question": "\"The baby slept peacefully.\" What kind of adverb is \"peacefully\"?",
+            "options": [
+              "manner",
+              "time",
+              "place",
+              "frequency"
+            ],
+            "correct_answer": "manner"
+          },
+          {
+            "question": "\"The dog waited outside.\" Which word is the adverb?",
+            "options": [
+              "outside",
+              "dog",
+              "waited",
+              "the"
+            ],
+            "correct_answer": "outside"
+          },
+          {
+            "question": "Which is an adverb of time?",
+            "options": [
+              "yesterday",
+              "very quickly",
+              "upstairs",
+              "loudly"
+            ],
+            "correct_answer": "yesterday"
+          },
+          {
+            "question": "Which is an adverb of place?",
+            "options": [
+              "nearby",
+              "gently",
+              "today",
+              "softly"
+            ],
+            "correct_answer": "nearby"
+          },
+          {
+            "question": "Complete with an adverb of manner: \"Carry the eggs ___.\"",
+            "options": [
+              "carefully",
+              "tomorrow",
+              "inside the house",
+              "there"
+            ],
+            "correct_answer": "carefully"
+          },
+          {
+            "question": "\"Lito finished his project early.\" What does \"early\" tell?",
+            "options": [
+              "when",
+              "how",
+              "where",
+              "how many"
+            ],
+            "correct_answer": "when"
+          },
+          {
+            "question": "Which sentence has an adverb of place?",
+            "options": [
+              "The children played upstairs.",
+              "The children played happily.",
+              "The children played yesterday.",
+              "The children played a game."
+            ],
+            "correct_answer": "The children played upstairs."
+          },
+          {
+            "question": "Which order sounds BEST?",
+            "options": [
+              "She sang beautifully at church yesterday.",
+              "She sang yesterday at church beautifully.",
+              "She sang at church beautifully yesterday at.",
+              "Yesterday beautifully she at church sang."
+            ],
+            "correct_answer": "She sang beautifully at church yesterday."
+          },
+          {
+            "question": "\"The jeepney stopped suddenly here last night.\" How many adverbs are in the sentence?",
+            "options": [
+              "three",
+              "one",
+              "two",
+              "four"
+            ],
+            "correct_answer": "three"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⚖️ Mathematics — Ratio\n\nA **ratio** compares **two quantities**. 🍊🍎\n\n## ✏️ Three Ways to Write a Ratio\nThere are 3 oranges and 5 apples.\n- **3 : 5**\n- **3 to 5**\n- **3/5**\n\n## ⚠️ Order Matters!\n- Oranges to apples = **3 : 5**\n- Apples to oranges = **5 : 3**\n\n## 🔽 Simplest Form\nDivide both numbers by their **greatest common factor**.\n- 6 : 8 → divide by 2 → **3 : 4**\n\n## 🔁 Equivalent Ratios\nMultiply or divide **both** numbers by the same number.\n- **1 : 2 = 2 : 4 = 5 : 10**\n\n## 🍳 Real Life\nA recipe uses **2 cups rice : 3 cups water**. For double, use **4 : 6**.\n\n**Key words:** ratio, compare, simplest form, equivalent ratios",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Simplify 12 : 18",
+          "expression": "12 : 18",
+          "steps": [
+            {
+              "label": "Find the greatest common factor",
+              "detail": "GCF of 12 and 18 is 6"
+            },
+            {
+              "label": "Divide both numbers",
+              "detail": "12 ÷ 6 = 2 and 18 ÷ 6 = 3"
+            },
+            {
+              "label": "Write the simplest form",
+              "detail": "2 : 3"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does a ratio do?",
+            "options": [
+              "compares two quantities",
+              "adds two numbers",
+              "finds the area",
+              "measures time"
+            ],
+            "correct_answer": "compares two quantities"
+          },
+          {
+            "question": "There are 4 boys and 7 girls. What is the ratio of boys to girls?",
+            "options": [
+              "4 : 7",
+              "7 : 4",
+              "4 : 11",
+              "11 : 4"
+            ],
+            "correct_answer": "4 : 7"
+          },
+          {
+            "question": "Same group. What is the ratio of girls to all pupils?",
+            "options": [
+              "7 : 11",
+              "7 : 4",
+              "4 : 11",
+              "11 : 7"
+            ],
+            "correct_answer": "7 : 11"
+          },
+          {
+            "question": "Which is the same as 3 : 5?",
+            "options": [
+              "3 to 5",
+              "5 to 3",
+              "3 + 5",
+              "35"
+            ],
+            "correct_answer": "3 to 5"
+          },
+          {
+            "question": "What is 6 : 9 in simplest form?",
+            "options": [
+              "2 : 3",
+              "3 : 2",
+              "6 : 9",
+              "1 : 3"
+            ],
+            "correct_answer": "2 : 3"
+          },
+          {
+            "question": "What is 10 : 15 in simplest form?",
+            "options": [
+              "2 : 3",
+              "1 : 5",
+              "5 : 10",
+              "3 : 2"
+            ],
+            "correct_answer": "2 : 3"
+          },
+          {
+            "question": "Which ratio is equivalent to 1 : 4?",
+            "options": [
+              "3 : 12",
+              "4 : 1",
+              "2 : 6",
+              "1 : 5"
+            ],
+            "correct_answer": "3 : 12"
+          },
+          {
+            "question": "A recipe uses 2 cups flour to 1 cup sugar. How much flour for 3 cups sugar?",
+            "options": [
+              "6 cups",
+              "3 cups",
+              "5 cups",
+              "2 cups"
+            ],
+            "correct_answer": "6 cups"
+          },
+          {
+            "question": "Why does order matter in a ratio?",
+            "options": [
+              "3 : 5 and 5 : 3 mean different things",
+              "It doesn't matter at all",
+              "Ratios are always the same",
+              "Only the first number counts"
+            ],
+            "correct_answer": "3 : 5 and 5 : 3 mean different things"
+          },
+          {
+            "question": "A garden has 8 roses and 12 tulips. What is the ratio of roses to tulips in simplest form?",
+            "options": [
+              "2 : 3",
+              "3 : 2",
+              "8 : 20",
+              "4 : 6"
+            ],
+            "correct_answer": "2 : 3"
+          },
+          {
+            "question": "Mix juice: 1 part syrup to 5 parts water. How much water for 4 parts syrup?",
+            "options": [
+              "20 parts",
+              "9 parts",
+              "5 parts",
+              "4 parts"
+            ],
+            "correct_answer": "20 parts"
+          },
+          {
+            "question": "A class has 15 boys and 20 girls. Which statement is TRUE?",
+            "options": [
+              "The ratio of boys to girls is 3 : 4",
+              "The ratio of boys to girls is 4 : 3",
+              "There are more boys than girls",
+              "The ratio is 15 : 35 boys to girls"
+            ],
+            "correct_answer": "The ratio of boys to girls is 3 : 4"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📚 Filipino — Paghahambing ng Dalawang Teksto\n\nKapag **dalawang teksto** ang binasa mo, maaari mong tingnan kung paano sila **nagkakatulad** at **nagkakaiba**. 🔍\n\n## 🧩 Ano ang Maihahambing?\n- **Paksa** — tungkol saan?\n- **Layunin** — magbigay-impormasyon, manghikayat o manlibang?\n- **Tauhan** at **tagpuan** (kung kuwento)\n- **Estilo** — pormal o di-pormal?\n\n## ⭕ Venn Diagram\n- **Gitna** — pagkakatulad\n- **Magkabilang gilid** — pagkakaiba\n\n## 🗣️ Mga Salitang Hudyat\n- **Pagkakatulad**: *pareho*, *kapwa*, *magkatulad*, *gayundin*\n- **Pagkakaiba**: *samantalang*, *ngunit*, *sa kabilang dako*, *di-tulad ng*\n\n## ✏️ Halimbawa\n*Kapwa tungkol sa baha ang dalawang teksto, **samantalang** balita ang una at tula ang ikalawa.*\n\n**Mahahalagang salita:** paghahambing, pagkakatulad, pagkakaiba, Venn diagram",
+        "quiz": [
+          {
+            "question": "Ano ang ipinapakita sa gitna ng Venn diagram?",
+            "options": [
+              "pagkakatulad",
+              "pagkakaiba",
+              "pamagat",
+              "pangalan ng may-akda"
+            ],
+            "correct_answer": "pagkakatulad"
+          },
+          {
+            "question": "Aling salita ang hudyat ng pagkakaiba?",
+            "options": [
+              "samantalang",
+              "pareho",
+              "kapwa",
+              "gayundin naman"
+            ],
+            "correct_answer": "samantalang"
+          },
+          {
+            "question": "Aling salita ang hudyat ng pagkakatulad?",
+            "options": [
+              "kapwa",
+              "ngunit",
+              "samantalang",
+              "di-tulad ng"
+            ],
+            "correct_answer": "kapwa"
+          },
+          {
+            "question": "Alin ang maaaring ihambing sa dalawang teksto?",
+            "options": [
+              "paksa at layunin",
+              "kulay ng papel",
+              "bigat ng aklat",
+              "presyo ng bawat aklat"
+            ],
+            "correct_answer": "paksa at layunin"
+          },
+          {
+            "question": "Ang isang teksto ay balita, ang isa ay tula. Saan sila nagkakaiba?",
+            "options": [
+              "anyo o uri ng teksto",
+              "bilang ng titik sa bawat pahina",
+              "kulay ng tinta",
+              "laki ng papel"
+            ],
+            "correct_answer": "anyo o uri ng teksto"
+          },
+          {
+            "question": "Kapwa tungkol sa bayani ang dalawang kuwento. Ano ito?",
+            "options": [
+              "pagkakatulad",
+              "pagkakaiba",
+              "pamagat",
+              "tagpuan ng kuwento"
+            ],
+            "correct_answer": "pagkakatulad"
+          },
+          {
+            "question": "\"Sa lungsod ang tagpuan ng unang kuwento, ___ sa bukid ang ikalawa.\" Ano ang angkop?",
+            "options": [
+              "samantalang",
+              "kapwa",
+              "pareho",
+              "gayundin naman"
+            ],
+            "correct_answer": "samantalang"
+          },
+          {
+            "question": "Ang Teksto A ay nanghihikayat, ang Teksto B ay nagbibigay-impormasyon. Ano ang pinaghahambing?",
+            "options": [
+              "layunin",
+              "tagpuan",
+              "pamagat",
+              "haba"
+            ],
+            "correct_answer": "layunin"
+          },
+          {
+            "question": "Ano ang gamit ng Venn diagram?",
+            "options": [
+              "ipakita ang pagkakatulad at pagkakaiba",
+              "magbilang ng salita",
+              "gumuhit ng mapa",
+              "isulat ang pamagat"
+            ],
+            "correct_answer": "ipakita ang pagkakatulad at pagkakaiba"
+          },
+          {
+            "question": "Alin ang pangungusap na naghahambing?",
+            "options": [
+              "Pareho silang tungkol sa kalikasan, ngunit pormal ang una.",
+              "Maganda ang unang teksto.",
+              "Binasa ko ang dalawang teksto.",
+              "Mahaba ang ikalawang teksto."
+            ],
+            "correct_answer": "Pareho silang tungkol sa kalikasan, ngunit pormal ang una."
+          },
+          {
+            "question": "Bakit nakatutulong ang paghahambing ng dalawang teksto?",
+            "options": [
+              "Mas lumalalim ang pag-unawa",
+              "Mas bumibilis ang pagbasa lang",
+              "Nawawala ang kahulugan",
+              "Hindi na kailangang magbasa"
+            ],
+            "correct_answer": "Mas lumalalim ang pag-unawa"
+          },
+          {
+            "question": "Saan isusulat ang katangiang ang Teksto A LAMANG ang mayroon?",
+            "options": [
+              "sa gilid ng Teksto A",
+              "sa gitna",
+              "sa gilid ng Teksto B",
+              "sa labas ng diagram"
+            ],
+            "correct_answer": "sa gilid ng Teksto A"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ☁️ Science — Evaporation and Condensation\n\nLast week you learned the **water cycle**. Let's zoom in on two key changes! 🔍\n\n## ☀️ Evaporation (liquid → gas)\nWater turns into **water vapor** when it gets **heat**.\n**What makes it faster?**\n- **More heat** 🔥\n- **Wind** 💨\n- **Bigger surface area** (water spread out wide)\n- **Dry air** (less moisture already in the air)\n\n## ❄️ Condensation (gas → liquid)\nWater vapor turns back into **tiny drops** when it **cools**.\n- **Dew** on grass in the morning\n- **Fog** on a cold mirror\n- Drops on a **cold glass**\n- **Clouds** in the sky\n\n## 🧂 Real-Life Uses\n- **Salt making**: seawater evaporates, salt is left behind\n- **Drying** clothes, fish and rice\n- **Distillation**: making pure water by evaporating and condensing\n\n**Key words:** evaporation, condensation, water vapor, surface area, dew",
+        "quiz": [
+          {
+            "question": "What is evaporation?",
+            "options": [
+              "liquid turning into gas",
+              "gas turning into liquid",
+              "liquid turning into solid",
+              "solid turning into liquid"
+            ],
+            "correct_answer": "liquid turning into gas"
+          },
+          {
+            "question": "What is condensation?",
+            "options": [
+              "gas turning into liquid",
+              "liquid turning into gas",
+              "solid turning into gas",
+              "liquid turning into solid"
+            ],
+            "correct_answer": "gas turning into liquid"
+          },
+          {
+            "question": "Which makes evaporation FASTER?",
+            "options": [
+              "more heat",
+              "cold air",
+              "a covered pot",
+              "less sunlight"
+            ],
+            "correct_answer": "more heat"
+          },
+          {
+            "question": "What causes water vapor to condense?",
+            "options": [
+              "cooling",
+              "heating",
+              "stirring",
+              "shaking"
+            ],
+            "correct_answer": "cooling"
+          },
+          {
+            "question": "Dew on grass in the morning is an example of ___.",
+            "options": [
+              "condensation",
+              "evaporation",
+              "melting",
+              "freezing"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "Why do clothes dry faster on a windy day?",
+            "options": [
+              "Wind speeds up evaporation",
+              "Wind adds more water",
+              "Wind cools the water",
+              "Wind stops all water from drying"
+            ],
+            "correct_answer": "Wind speeds up evaporation"
+          },
+          {
+            "question": "Water in a wide plate dries faster than in a narrow glass. Why?",
+            "options": [
+              "bigger surface area",
+              "smaller surface area",
+              "colder water",
+              "more salt"
+            ],
+            "correct_answer": "bigger surface area"
+          },
+          {
+            "question": "How is salt made from seawater?",
+            "options": [
+              "The water evaporates and salt is left",
+              "The salt condenses out of the rain clouds",
+              "The water freezes into salt",
+              "Salt is poured into the sea"
+            ],
+            "correct_answer": "The water evaporates and salt is left"
+          },
+          {
+            "question": "Your glasses fog up when you open a hot pot. What happened?",
+            "options": [
+              "Steam condensed on the cool glasses",
+              "The glasses evaporated",
+              "The glasses melted",
+              "The steam froze into ice"
+            ],
+            "correct_answer": "Steam condensed on the cool glasses"
+          },
+          {
+            "question": "Which dries LAST?",
+            "options": [
+              "a puddle on a cold, cloudy day",
+              "a puddle on a hot, sunny day",
+              "a puddle on a hot, windy day",
+              "a spill spread thin in the sun"
+            ],
+            "correct_answer": "a puddle on a cold, cloudy day"
+          },
+          {
+            "question": "What is distillation?",
+            "options": [
+              "making pure water by evaporating and condensing",
+              "mixing salt and water",
+              "freezing water into ice",
+              "filtering sand with paper"
+            ],
+            "correct_answer": "making pure water by evaporating and condensing"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "drying fish — evaporation",
+              "cloud forming — evaporation",
+              "drying rice — condensation",
+              "dew forming — evaporation"
+            ],
+            "correct_answer": "drying fish — evaporation"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📰 Araling Panlipunan — Marcelo H. del Pilar at Graciano López Jaena\n\nNoong nakaraang linggo, nakilala natin si **Rizal**. Kilalanin naman natin ang dalawa pang haligi ng **Kilusang Propaganda**! ✒️\n\n## 🗣️ Graciano López Jaena\n- Isinilang sa **Jaro, Iloilo**\n- Tinaguriang **pinakamahusay na mananalumpati** (orator) ng Propaganda\n- **Unang patnugot** ng **La Solidaridad** (unang labas: **Pebrero 15, 1889**, Barcelona)\n- Isinulat ang **\"Fray Botod\"**, na tumuligsa sa mapang-abusong prayle\n\n## ✍️ Marcelo H. del Pilar\n- Isinilang sa **Bulakan, Bulacan**; sagisag-panulat: **Plaridel**\n- Itinatag ang **Diariong Tagalog** (1882)\n- **Pumalit** kay López Jaena bilang patnugot ng **La Solidaridad**\n- Sumulat ng **\"Dasalan at Tocsohan\"** (pang-uuyam sa abusadong prayle)\n\n## 🕯️ Wakas\nKapwa sila **namatay sa Barcelona** noong **1896**, malayo sa bayan, ngunit buhay ang kanilang **ambag**.\n\n**Mahahalagang salita:** La Solidaridad, Plaridel, mananalumpati, Diariong Tagalog",
+        "quiz": [
+          {
+            "question": "Sino ang tinaguriang pinakamahusay na mananalumpati ng Propaganda?",
+            "options": [
+              "Graciano López Jaena",
+              "Marcelo H. del Pilar",
+              "José Rizal",
+              "Andres Bonifacio"
+            ],
+            "correct_answer": "Graciano López Jaena"
+          },
+          {
+            "question": "Ano ang sagisag-panulat ni Marcelo H. del Pilar?",
+            "options": [
+              "Plaridel",
+              "Laong Laan",
+              "Dimasalang",
+              "Agap-ito"
+            ],
+            "correct_answer": "Plaridel"
+          },
+          {
+            "question": "Sino ang unang patnugot ng La Solidaridad?",
+            "options": [
+              "Graciano López Jaena",
+              "Marcelo H. del Pilar",
+              "Apolinario Mabini",
+              "Emilio Jacinto"
+            ],
+            "correct_answer": "Graciano López Jaena"
+          },
+          {
+            "question": "Saan isinilang si López Jaena?",
+            "options": [
+              "Jaro, Iloilo",
+              "Bulakan, Bulacan",
+              "Calamba, Laguna",
+              "Tondo, Maynila"
+            ],
+            "correct_answer": "Jaro, Iloilo"
+          },
+          {
+            "question": "Anong pahayagan ang itinatag ni del Pilar noong 1882?",
+            "options": [
+              "Diariong Tagalog",
+              "La Solidaridad",
+              "Kalayaan",
+              "Noli Me Tangere ni Rizal"
+            ],
+            "correct_answer": "Diariong Tagalog"
+          },
+          {
+            "question": "Saan unang inilathala ang La Solidaridad?",
+            "options": [
+              "Barcelona",
+              "Maynila",
+              "Hong Kong",
+              "Tokyo"
+            ],
+            "correct_answer": "Barcelona"
+          },
+          {
+            "question": "Anong akda ni López Jaena ang tumuligsa sa prayle?",
+            "options": [
+              "Fray Botod",
+              "Dasalan at Tocsohan",
+              "El Filibusterismo",
+              "Mi Último Adiós"
+            ],
+            "correct_answer": "Fray Botod"
+          },
+          {
+            "question": "Sino ang pumalit bilang patnugot ng La Solidaridad?",
+            "options": [
+              "Marcelo H. del Pilar",
+              "José Rizal",
+              "Emilio Aguinaldo y Famy",
+              "Juan Luna"
+            ],
+            "correct_answer": "Marcelo H. del Pilar"
+          },
+          {
+            "question": "Saan namatay sina del Pilar at López Jaena?",
+            "options": [
+              "Barcelona",
+              "Maynila",
+              "Dapitan",
+              "Madrid"
+            ],
+            "correct_answer": "Barcelona"
+          },
+          {
+            "question": "Anong akda ni del Pilar ang pang-uuyam sa abusadong prayle?",
+            "options": [
+              "Dasalan at Tocsohan",
+              "Fray Botod",
+              "Noli Me Tangere",
+              "Florante at Laura"
+            ],
+            "correct_answer": "Dasalan at Tocsohan"
+          },
+          {
+            "question": "Ano ang pangunahing sandata ng mga propagandista?",
+            "options": [
+              "panulat at talumpati",
+              "baril at itak",
+              "mga barko at malalaking kanyon",
+              "pera at ginto"
+            ],
+            "correct_answer": "panulat at talumpati"
+          },
+          {
+            "question": "Bakit mahalaga ang La Solidaridad?",
+            "options": [
+              "Ipinarating nito ang hinaing ng Pilipino",
+              "Nagbenta ito ng laruan",
+              "Nagturo ito ng pagluluto",
+              "Itinago nito ang mga problema"
+            ],
+            "correct_answer": "Ipinarating nito ang hinaing ng Pilipino"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🧩 EPP (ICT) — Intro to Block Coding\n\nYou've mastered spreadsheets. Now let's **give instructions** to a computer with **block coding**! 🤖\n\n## 🧱 What Is Block Coding?\nYou snap **blocks** together like puzzle pieces to make a **program**. A popular tool is **Scratch**.\n\n## 🐱 Sprite\nA **sprite** is the character or object you control.\n\n## 🎨 Kinds of Blocks\n- **Events** — start the program: *when green flag clicked*\n- **Motion** — move: *move 10 steps*, *turn 15 degrees*\n- **Looks** — show things: *say Hello!*\n- **Control** — repeat: *repeat 10*, *forever*, *wait 1 second*\n\n## 🔢 Sequence Matters\nBlocks run **from top to bottom**, in **order**.\n\n## 🐞 Debugging\nIf the sprite doesn't do what you want, **find and fix** the wrong block. That's **debugging**!\n\n**Key words:** block coding, Scratch, sprite, event, loop, sequence, debugging",
+        "quiz": [
+          {
+            "question": "What is a sprite?",
+            "options": [
+              "the character you control",
+              "the background music and sounds",
+              "the computer screen",
+              "the keyboard"
+            ],
+            "correct_answer": "the character you control"
+          },
+          {
+            "question": "Which block usually STARTS a Scratch program?",
+            "options": [
+              "when green flag clicked",
+              "move 10 steps",
+              "say Hello!",
+              "turn 15 degrees"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "In what order do blocks run?",
+            "options": [
+              "top to bottom",
+              "bottom to top",
+              "randomly",
+              "all at once"
+            ],
+            "correct_answer": "top to bottom"
+          },
+          {
+            "question": "Which block repeats actions without stopping?",
+            "options": [
+              "forever",
+              "move 10 steps",
+              "say Hi",
+              "when clicked"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "What kind of block is \"move 10 steps\"?",
+            "options": [
+              "Motion",
+              "Looks",
+              "Events",
+              "Sound"
+            ],
+            "correct_answer": "Motion"
+          },
+          {
+            "question": "What kind of block is \"say Hello!\"?",
+            "options": [
+              "Looks",
+              "Motion",
+              "Control",
+              "Events"
+            ],
+            "correct_answer": "Looks"
+          },
+          {
+            "question": "What is debugging?",
+            "options": [
+              "finding and fixing mistakes",
+              "adding more sprites",
+              "deleting the program",
+              "drawing a new background picture"
+            ],
+            "correct_answer": "finding and fixing mistakes"
+          },
+          {
+            "question": "You want the cat to move 10 steps 5 times. Which block helps?",
+            "options": [
+              "repeat 5",
+              "forever",
+              "say 5",
+              "turn 5"
+            ],
+            "correct_answer": "repeat 5"
+          },
+          {
+            "question": "What is a popular block coding tool for kids?",
+            "options": [
+              "Scratch",
+              "Calculator",
+              "Paint only",
+              "Notepad"
+            ],
+            "correct_answer": "Scratch"
+          },
+          {
+            "question": "A program says \"move 10 steps\" then \"say Hi\". What happens FIRST?",
+            "options": [
+              "the sprite moves",
+              "the sprite says Hi",
+              "both at the same time",
+              "nothing"
+            ],
+            "correct_answer": "the sprite moves"
+          },
+          {
+            "question": "Your sprite says \"Bye\" before \"Hello\". How do you fix it?",
+            "options": [
+              "Swap the order of the blocks",
+              "Delete the sprite",
+              "Add a forever block",
+              "Change the background color to blue"
+            ],
+            "correct_answer": "Swap the order of the blocks"
+          },
+          {
+            "question": "Why do coders use loops?",
+            "options": [
+              "To repeat steps without copying blocks",
+              "To make the program longer",
+              "To stop the program forever",
+              "To change the sprite's name"
+            ],
+            "correct_answer": "To repeat steps without copying blocks"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🧰 EPP (IA) — Pangangalaga at Pagsisinop ng Kasangkapan\n\nNatutuhan natin ang mga **kasangkapan** at **materyales** sa pagkukumpuni. Ngayon, alamin natin kung paano sila **alagaan** para **tumagal**! 🛠️\n\n## 🧽 Pangangalaga\n- **Linisin** pagkatapos gamitin\n- **Langisan** ang bahaging metal para hindi **kalawangin**\n- **Ihasa** ang mapurol na talim (lagari, pait)\n- **Ayusin** agad ang maluwag na hawakan\n\n## 📦 Pagsisinop (Pag-iimbak)\n- Itago sa **toolbox** o **pegboard**\n- **May sariling puwesto** ang bawat kasangkapan\n- Ilayo sa **ulan** at **halumigmig**\n- Gumawa ng **imbentaryo** (listahan)\n\n## ⚠️ Wastong Paggamit\n- Gamitin ang kasangkapan sa **tamang gamit** lamang (hal. huwag gawing pait ang distornilyador)\n- Huwag iwang **nakakalat** ang matatalim na kasangkapan\n\n**Mahahalagang salita:** pangangalaga, pagsisinop, toolbox, imbentaryo, kalawang",
+        "quiz": [
+          {
+            "question": "Ano ang dapat gawin sa kasangkapan pagkatapos gamitin?",
+            "options": [
+              "linisin",
+              "itapon",
+              "ibaon",
+              "iwan sa labas"
+            ],
+            "correct_answer": "linisin"
+          },
+          {
+            "question": "Bakit nilalangisan ang metal na kasangkapan?",
+            "options": [
+              "para hindi kalawangin",
+              "para bumigat",
+              "para kumulay",
+              "para lumambot at kuminang ang metal"
+            ],
+            "correct_answer": "para hindi kalawangin"
+          },
+          {
+            "question": "Ano ang gagawin sa mapurol na lagari?",
+            "options": [
+              "ihasa",
+              "itapon agad",
+              "ibaon sa lupa",
+              "basain"
+            ],
+            "correct_answer": "ihasa"
+          },
+          {
+            "question": "Saan dapat itago ang mga kasangkapan?",
+            "options": [
+              "sa toolbox o pegboard",
+              "sa sahig",
+              "sa labas, sa ilalim ng ulan",
+              "sa kama"
+            ],
+            "correct_answer": "sa toolbox o pegboard"
+          },
+          {
+            "question": "Ano ang imbentaryo?",
+            "options": [
+              "listahan ng mga kasangkapan",
+              "uri ng martilyo",
+              "pangalan ng tindahan ng kasangkapan",
+              "uri ng pako"
+            ],
+            "correct_answer": "listahan ng mga kasangkapan"
+          },
+          {
+            "question": "Alin ang MALING paggamit ng kasangkapan?",
+            "options": [
+              "Gawing pait ang distornilyador",
+              "Gamitin ang martilyo sa pako",
+              "Gamitin ang lagari sa kahoy",
+              "Gamitin ang metro sa pagsukat ng kahoy"
+            ],
+            "correct_answer": "Gawing pait ang distornilyador"
+          },
+          {
+            "question": "Bakit inilalayo sa ulan ang mga kasangkapan?",
+            "options": [
+              "Para hindi kalawangin o mabulok",
+              "Para lumaki",
+              "Para gumaan",
+              "Para kumintab"
+            ],
+            "correct_answer": "Para hindi kalawangin o mabulok"
+          },
+          {
+            "question": "Maluwag ang hawakan ng martilyo. Ano ang dapat gawin?",
+            "options": [
+              "Ayusin muna bago gamitin",
+              "Gamitin pa rin nang malakas",
+              "Ipahiram sa kaibigan",
+              "Itapon sa kanal"
+            ],
+            "correct_answer": "Ayusin muna bago gamitin"
+          },
+          {
+            "question": "Bakit may sariling puwesto ang bawat kasangkapan?",
+            "options": [
+              "Madaling hanapin at malaman kung may nawawala",
+              "Para magmukhang marami",
+              "Para mahirap kunin",
+              "Walang dahilan"
+            ],
+            "correct_answer": "Madaling hanapin at malaman kung may nawawala"
+          },
+          {
+            "question": "Alin ang mapanganib na gawi?",
+            "options": [
+              "Iwang nakakalat ang pait sa mesa",
+              "Itago ang pait sa toolbox pagkatapos gamitin",
+              "Linisin ang pait",
+              "Ihasa ang pait"
+            ],
+            "correct_answer": "Iwang nakakalat ang pait sa mesa"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng pangangalaga sa kasangkapan?",
+            "options": [
+              "Tumatagal at nakatitipid",
+              "Mabilis masira",
+              "Mas mahal ang gastos sa bawat buwan",
+              "Nawawala agad"
+            ],
+            "correct_answer": "Tumatagal at nakatitipid"
+          },
+          {
+            "question": "Ano ang tamang pagkakasunod pagkatapos gumamit ng lagari?",
+            "options": [
+              "linisin, langisan, itago",
+              "itago, linisin, langisan",
+              "langisan, itago, linisin",
+              "itapon, bumili ng bago"
+            ],
+            "correct_answer": "linisin, langisan, itago"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ⏳ GMRC — Paggalang sa Oras ng Iba\n\nNoong nakaraang linggo, natutuhan natin ang **pagiging maagap**. Ngayon, isipin naman natin ang **oras ng ibang tao**. Ang oras ay **hindi na maibabalik**! ⌛\n\n## 🤝 Paano Igalang ang Oras ng Iba?\n- **Maghanda** bago ang pulong o pangkatang gawain\n- **Huwag sumabat** habang may nagsasalita\n- **Maging maikli at malinaw** kapag nagtatanong o nagpapaliwanag\n- **Ipaalam agad** kung hindi makararating\n- **Igalang** ang oras ng **pahinga** ng iba (huwag tumawag o mag-ingay sa gabi)\n- **Pumila** at maghintay ng pagkakataon\n\n## 💡 Bakit Mahalaga?\nKapag iginagalang mo ang oras ng iba, ipinapakita mong **mahalaga sila** sa iyo.\n\n**Mahahalagang salita:** paggalang, oras, pagsabat, paghahanda, pahinga",
+        "quiz": [
+          {
+            "question": "Ano ang ipinapakita ng paggalang sa oras ng iba?",
+            "options": [
+              "mahalaga sila sa iyo",
+              "wala kang pakialam",
+              "ikaw lang ang mahalaga",
+              "gusto mong magpahuli"
+            ],
+            "correct_answer": "mahalaga sila sa iyo"
+          },
+          {
+            "question": "Alin ang paggalang sa oras sa pangkatang gawain?",
+            "options": [
+              "Maghanda bago ang pulong",
+              "Dumating nang walang dala",
+              "Maglaro habang nagpupulong",
+              "Matulog sa pulong"
+            ],
+            "correct_answer": "Maghanda bago ang pulong"
+          },
+          {
+            "question": "May nagsasalita sa pulong. Ano ang dapat gawin?",
+            "options": [
+              "Makinig at huwag sumabat",
+              "Sumabat agad",
+              "Magsalita nang malakas",
+              "Lumabas ng silid"
+            ],
+            "correct_answer": "Makinig at huwag sumabat"
+          },
+          {
+            "question": "Hindi ka makararating sa usapan. Ano ang gagawin mo?",
+            "options": [
+              "Ipaalam agad",
+              "Huwag nang sabihin",
+              "Magdahilan pagkatapos",
+              "Patayin ang telepono"
+            ],
+            "correct_answer": "Ipaalam agad"
+          },
+          {
+            "question": "Bakit hindi dapat tumawag sa kaibigan nang hatinggabi kung hindi mahalaga?",
+            "options": [
+              "Iginagalang ang oras ng pahinga",
+              "Mas mura ang tawag kapag hatinggabi na",
+              "Gising pa ang lahat",
+              "Walang dahilan"
+            ],
+            "correct_answer": "Iginagalang ang oras ng pahinga"
+          },
+          {
+            "question": "Paano magtanong sa guro nang may paggalang sa oras?",
+            "options": [
+              "maikli at malinaw",
+              "mahaba at paulit-ulit",
+              "pasigaw",
+              "habang may nagsasalita"
+            ],
+            "correct_answer": "maikli at malinaw"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa oras ng iba?",
+            "options": [
+              "Pagsingit sa pila",
+              "Paghihintay ng pagkakataon",
+              "Pagdating sa oras",
+              "Paghahanda ng gamit"
+            ],
+            "correct_answer": "Pagsingit sa pila"
+          },
+          {
+            "question": "Hinintay ka ng pangkat mo nang 30 minuto. Ano ang epekto?",
+            "options": [
+              "Nasayang ang oras nila",
+              "Mas natuwa sila",
+              "Mas mabilis natapos",
+              "Wala itong epekto"
+            ],
+            "correct_answer": "Nasayang ang oras nila"
+          },
+          {
+            "question": "Bakit sinasabing hindi na maibabalik ang oras?",
+            "options": [
+              "Kapag lumipas, wala na ito",
+              "Mabibili ito sa tindahan",
+              "Bumabalik ito tuwing Lunes",
+              "Walang hanggan ang oras"
+            ],
+            "correct_answer": "Kapag lumipas, wala na ito"
+          },
+          {
+            "question": "Alin ang paghahanda bago ang pangkatang ulat?",
+            "options": [
+              "Basahin ang bahagi mo bago ang pulong",
+              "Basahin lang ito habang nag-uulat",
+              "Huwag na itong basahin",
+              "Ipabasa sa iba ang bahagi mo"
+            ],
+            "correct_answer": "Basahin ang bahagi mo bago ang pulong"
+          },
+          {
+            "question": "Nagpapahinga si Lola. Ano ang dapat gawin ng mga apo?",
+            "options": [
+              "Maglaro nang tahimik",
+              "Magpatugtog nang malakas",
+              "Gisingin siya para maglaro",
+              "Mag-away sa sala"
+            ],
+            "correct_answer": "Maglaro nang tahimik"
+          },
+          {
+            "question": "Anong pagpapahalaga ang paggalang sa oras ng iba?",
+            "options": [
+              "pagmamalasakit sa kapuwa",
+              "pagkamakasarili at pagmamataas",
+              "katamaran",
+              "pagmamayabang"
+            ],
+            "correct_answer": "pagmamalasakit sa kapuwa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 💃 MAPEH (PE) — Dance Movement Combinations\n\nDances are made by **combining** simple movements into **sequences**! 🕺\n\n## 🚶 Locomotor Movements (move from place to place)\n**walk**, **run**, **hop**, **skip**, **jump**, **slide**, **gallop**, **leap**\n\n## 🧍 Non-Locomotor Movements (stay in one place)\n**bend**, **stretch**, **twist**, **swing**, **sway**, **turn**\n\n## 🔢 Counting\nDance steps are often done in **counts of 8**.\n- *Walk forward 4 counts + clap 4 counts = 8 counts*\n\n## 🧭 Add Variety\n- **Direction**: forward, backward, sideward\n- **Level**: high, middle, low\n- **Tempo**: fast or slow\n\n## ✏️ Example Combination\n*Slide right (4) → slide left (4) → sway arms (8) → turn and jump (8)*\n\n## 💪 Benefits\nBuilds **coordination**, **balance**, **stamina** and **teamwork**.\n\n**Key words:** locomotor, non-locomotor, counts, direction, level, tempo",
+        "quiz": [
+          {
+            "question": "Which is a locomotor movement?",
+            "options": [
+              "skip",
+              "bend",
+              "twist",
+              "stretch"
+            ],
+            "correct_answer": "skip"
+          },
+          {
+            "question": "Which is a non-locomotor movement?",
+            "options": [
+              "sway",
+              "run",
+              "gallop",
+              "slide"
+            ],
+            "correct_answer": "sway"
+          },
+          {
+            "question": "In what count are dance steps often grouped?",
+            "options": [
+              "8",
+              "3",
+              "5",
+              "11"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "What does a locomotor movement do?",
+            "options": [
+              "moves you from place to place",
+              "keeps you in one place",
+              "makes you sit",
+              "makes you sleep"
+            ],
+            "correct_answer": "moves you from place to place"
+          },
+          {
+            "question": "Which is a LOW level movement?",
+            "options": [
+              "crouching",
+              "jumping",
+              "reaching up",
+              "standing on tiptoes"
+            ],
+            "correct_answer": "crouching"
+          },
+          {
+            "question": "What is tempo in dance?",
+            "options": [
+              "how fast or slow",
+              "how high or low",
+              "which direction you face",
+              "what color"
+            ],
+            "correct_answer": "how fast or slow"
+          },
+          {
+            "question": "Walk forward 4 counts + clap 4 counts. How many counts in all?",
+            "options": [
+              "8",
+              "4",
+              "12",
+              "16"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which shows a combination of locomotor and non-locomotor?",
+            "options": [
+              "slide, then twist",
+              "bend, then stretch",
+              "hop, then skip",
+              "run, then jump"
+            ],
+            "correct_answer": "slide, then twist"
+          },
+          {
+            "question": "Which direction is sideward?",
+            "options": [
+              "to the left or right",
+              "to the front",
+              "to the back",
+              "up and down"
+            ],
+            "correct_answer": "to the left or right"
+          },
+          {
+            "question": "What is a benefit of dancing combinations?",
+            "options": [
+              "better coordination",
+              "weaker muscles and bones",
+              "less balance",
+              "less energy"
+            ],
+            "correct_answer": "better coordination"
+          },
+          {
+            "question": "A gallop is like a ___.",
+            "options": [
+              "horse's step",
+              "frog's jump",
+              "snake's crawl",
+              "bird's flight"
+            ],
+            "correct_answer": "horse's step"
+          },
+          {
+            "question": "Your group's dance looks boring. How can you add variety?",
+            "options": [
+              "Change levels and directions",
+              "Do one step the whole time",
+              "Stand still",
+              "Stop the music"
+            ],
+            "correct_answer": "Change levels and directions"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- **Manner** answers **How?** (carefully)\n- **Place** answers **Where?** (outside)\n- **Time** answers **When?** (yesterday)\n- Order: verb + manner + place + time\n\nGreat work! 🌟",
+        "quiz": [
+          {
+            "question": "\"She spoke softly.\" What kind of adverb is \"softly\"?",
+            "options": [
+              "manner",
+              "time",
+              "place",
+              "number"
+            ],
+            "correct_answer": "manner"
+          },
+          {
+            "question": "\"We ate dinner outside.\" What kind of adverb is \"outside\"?",
+            "options": [
+              "place",
+              "manner",
+              "time",
+              "frequency"
+            ],
+            "correct_answer": "place"
+          },
+          {
+            "question": "\"I will finish it tomorrow.\" What kind of adverb is \"tomorrow\"?",
+            "options": [
+              "time",
+              "place",
+              "manner",
+              "degree"
+            ],
+            "correct_answer": "time"
+          },
+          {
+            "question": "Which question does \"yesterday\" answer?",
+            "options": [
+              "When?",
+              "Where?",
+              "How?",
+              "Who?"
+            ],
+            "correct_answer": "When?"
+          },
+          {
+            "question": "Which word is an adverb of manner?",
+            "options": [
+              "bravely",
+              "here",
+              "now",
+              "later"
+            ],
+            "correct_answer": "bravely"
+          },
+          {
+            "question": "Which word is an adverb of place?",
+            "options": [
+              "everywhere",
+              "quietly",
+              "today",
+              "slowly"
+            ],
+            "correct_answer": "everywhere"
+          },
+          {
+            "question": "Complete with an adverb of place: \"Please sit ___.\"",
+            "options": [
+              "here",
+              "quickly",
+              "soon",
+              "loudly"
+            ],
+            "correct_answer": "here"
+          },
+          {
+            "question": "Complete with an adverb of time: \"The bus will arrive ___.\"",
+            "options": [
+              "soon",
+              "there",
+              "neatly",
+              "loudly"
+            ],
+            "correct_answer": "soon"
+          },
+          {
+            "question": "\"The children waited patiently.\" What does \"patiently\" tell?",
+            "options": [
+              "how they waited",
+              "where they waited",
+              "when they waited",
+              "who waited"
+            ],
+            "correct_answer": "how they waited"
+          },
+          {
+            "question": "Find the adverb of time: \"Mila danced gracefully on stage last night.\"",
+            "options": [
+              "last night",
+              "gracefully",
+              "on stage",
+              "danced"
+            ],
+            "correct_answer": "last night"
+          },
+          {
+            "question": "Which sentence has an adverb of manner?",
+            "options": [
+              "The boy ran quickly.",
+              "The boy ran there.",
+              "The boy ran today.",
+              "The boy ran a race."
+            ],
+            "correct_answer": "The boy ran quickly."
+          },
+          {
+            "question": "Which order sounds BEST?",
+            "options": [
+              "He worked hard at home yesterday.",
+              "He worked yesterday hard at home.",
+              "He at home worked yesterday hard.",
+              "Yesterday hard he at home worked."
+            ],
+            "correct_answer": "He worked hard at home yesterday."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- Ratio compares two quantities: **3 : 5**, **3 to 5**, **3/5**\n- **Order matters**\n- Simplify by dividing by the **GCF**\n- Equivalent ratios: multiply/divide **both** numbers\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "There are 5 cats and 2 dogs. What is the ratio of dogs to cats?",
+            "options": [
+              "2 : 5",
+              "5 : 2",
+              "2 : 7",
+              "7 : 2"
+            ],
+            "correct_answer": "2 : 5"
+          },
+          {
+            "question": "What is 4 : 8 in simplest form?",
+            "options": [
+              "1 : 2",
+              "2 : 1",
+              "4 : 8",
+              "2 : 4"
+            ],
+            "correct_answer": "1 : 2"
+          },
+          {
+            "question": "What is 12 : 16 in simplest form?",
+            "options": [
+              "3 : 4",
+              "4 : 3",
+              "6 : 8",
+              "2 : 3"
+            ],
+            "correct_answer": "3 : 4"
+          },
+          {
+            "question": "Which ratio is equivalent to 2 : 3?",
+            "options": [
+              "4 : 6",
+              "3 : 2",
+              "2 : 5",
+              "6 : 4"
+            ],
+            "correct_answer": "4 : 6"
+          },
+          {
+            "question": "Which is NOT a way to write a ratio?",
+            "options": [
+              "3 × 5",
+              "3 : 5",
+              "3 to 5",
+              "3/5"
+            ],
+            "correct_answer": "3 × 5"
+          },
+          {
+            "question": "A bag has 6 red and 9 blue marbles. What is the ratio of red to all marbles?",
+            "options": [
+              "6 : 15",
+              "6 : 9",
+              "9 : 15",
+              "15 : 6"
+            ],
+            "correct_answer": "6 : 15"
+          },
+          {
+            "question": "Simplify 6 : 15.",
+            "options": [
+              "2 : 5",
+              "3 : 5",
+              "2 : 3",
+              "1 : 3"
+            ],
+            "correct_answer": "2 : 5"
+          },
+          {
+            "question": "Rice to water is 1 : 2. How much water for 3 cups of rice?",
+            "options": [
+              "6 cups",
+              "3 cups",
+              "5 cups",
+              "2 cups"
+            ],
+            "correct_answer": "6 cups"
+          },
+          {
+            "question": "Paint: 3 parts blue to 1 part white. How much blue for 4 parts white?",
+            "options": [
+              "12 parts",
+              "7 parts",
+              "4 parts",
+              "3 parts"
+            ],
+            "correct_answer": "12 parts"
+          },
+          {
+            "question": "A team won 8 games and lost 4. What is the ratio of wins to losses in simplest form?",
+            "options": [
+              "2 : 1",
+              "1 : 2",
+              "8 : 12",
+              "4 : 8"
+            ],
+            "correct_answer": "2 : 1"
+          },
+          {
+            "question": "Is 5 : 10 equivalent to 1 : 2?",
+            "options": [
+              "yes",
+              "no",
+              "only on Mondays",
+              "only if you add 5"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "What do you divide by to simplify a ratio?",
+            "options": [
+              "the greatest common factor",
+              "the smaller number only",
+              "any number you like",
+              "the sum of the numbers"
+            ],
+            "correct_answer": "the greatest common factor"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Ihambing ang **paksa**, **layunin**, **tauhan**, **tagpuan**, **estilo**\n- **Venn diagram**: gitna = pagkakatulad, gilid = pagkakaiba\n- Hudyat: *kapwa, pareho* · *samantalang, ngunit, di-tulad ng*\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang nasa gilid ng Venn diagram?",
+            "options": [
+              "pagkakaiba",
+              "pagkakatulad",
+              "pamagat",
+              "paksa ng dalawa"
+            ],
+            "correct_answer": "pagkakaiba"
+          },
+          {
+            "question": "Aling hudyat ang nagpapakita ng pagkakaiba?",
+            "options": [
+              "di-tulad ng",
+              "kapwa",
+              "pareho",
+              "gayundin naman"
+            ],
+            "correct_answer": "di-tulad ng"
+          },
+          {
+            "question": "\"___ tungkol sa pamilya ang dalawang kuwento.\" Ano ang angkop?",
+            "options": [
+              "Kapwa",
+              "Samantalang",
+              "Ngunit",
+              "Di-tulad"
+            ],
+            "correct_answer": "Kapwa"
+          },
+          {
+            "question": "Ang unang teksto ay pormal, ang ikalawa ay di-pormal. Ano ang pinaghahambing?",
+            "options": [
+              "estilo",
+              "paksa",
+              "tagpuan",
+              "pamagat"
+            ],
+            "correct_answer": "estilo"
+          },
+          {
+            "question": "Parehong nanghihikayat ang dalawang patalastas. Ano ito?",
+            "options": [
+              "pagkakatulad sa layunin",
+              "pagkakaiba sa layunin",
+              "pagkakaiba sa tagpuan",
+              "pagkakatulad sa kulay"
+            ],
+            "correct_answer": "pagkakatulad sa layunin"
+          },
+          {
+            "question": "Ano ang hudyat sa \"Masaya ang wakas ng una, ngunit malungkot ang ikalawa\"?",
+            "options": [
+              "ngunit",
+              "masaya",
+              "wakas",
+              "una"
+            ],
+            "correct_answer": "ngunit"
+          },
+          {
+            "question": "Aling bahagi ng kuwento ang tumutukoy sa lugar at panahon?",
+            "options": [
+              "tagpuan",
+              "tauhan",
+              "banghay",
+              "pamagat"
+            ],
+            "correct_answer": "tagpuan"
+          },
+          {
+            "question": "Alin ang pangungusap na nagpapakita ng pagkakatulad?",
+            "options": [
+              "Pareho silang may bayaning tauhan.",
+              "Sa lungsod ang una, samantalang sa bukid ang ikalawa.",
+              "Mahaba ang una ngunit maikli ang ikalawa.",
+              "Di-tulad ng una, tula ang ikalawa."
+            ],
+            "correct_answer": "Pareho silang may bayaning tauhan."
+          },
+          {
+            "question": "Ilang teksto ang karaniwang inihahambing sa Venn diagram na may dalawang bilog?",
+            "options": [
+              "dalawa",
+              "isa",
+              "tatlo",
+              "lima"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Bakit mahalagang malaman ang layunin ng teksto?",
+            "options": [
+              "Para maunawaan kung bakit ito isinulat",
+              "Para malaman ang presyo nito",
+              "Para mabilang ang pahina",
+              "Para malaman ang kulay nito"
+            ],
+            "correct_answer": "Para maunawaan kung bakit ito isinulat"
+          },
+          {
+            "question": "Ang isang teksto ay tungkol sa baha sa Maynila, ang isa ay sa tagtuyot sa Mindanao. Ano ang PAGKAKATULAD nila?",
+            "options": [
+              "kapwa tungkol sa kalamidad",
+              "pareho ang lugar",
+              "pareho ang panahon at lugar ng kuwento",
+              "pareho ang tauhan"
+            ],
+            "correct_answer": "kapwa tungkol sa kalamidad"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago maghambing ng dalawang teksto?",
+            "options": [
+              "Basahin at unawain ang dalawa",
+              "Iguhit agad ang Venn diagram",
+              "Isulat ang sagot nang hindi nagbabasa",
+              "Bilangin ang mga salita"
+            ],
+            "correct_answer": "Basahin at unawain ang dalawa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Evaporation**: liquid → gas; faster with heat, wind, wide surface, dry air\n- **Condensation**: gas → liquid when cooled (dew, fog, clouds)\n- Uses: salt making, drying, distillation\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which change happens when water vapor cools?",
+            "options": [
+              "condensation",
+              "evaporation only",
+              "melting",
+              "boiling"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "Which change happens when wet clothes dry?",
+            "options": [
+              "evaporation",
+              "condensation",
+              "freezing",
+              "melting"
+            ],
+            "correct_answer": "evaporation"
+          },
+          {
+            "question": "Which would slow down evaporation?",
+            "options": [
+              "covering the container",
+              "more sunlight",
+              "more wind",
+              "spreading the water out wide"
+            ],
+            "correct_answer": "covering the container"
+          },
+          {
+            "question": "Drops form on the outside of a cold soda can. Where did the water come from?",
+            "options": [
+              "water vapor in the air",
+              "inside the can",
+              "the soda leaking through the metal",
+              "the table"
+            ],
+            "correct_answer": "water vapor in the air"
+          },
+          {
+            "question": "Which is an example of condensation?",
+            "options": [
+              "fog on a bathroom mirror",
+              "a puddle drying",
+              "salt drying in wide salt beds",
+              "wet hair drying"
+            ],
+            "correct_answer": "fog on a bathroom mirror"
+          },
+          {
+            "question": "Why do salt farmers use wide, shallow beds?",
+            "options": [
+              "Bigger surface area speeds up evaporation",
+              "Deep water dries faster",
+              "Salt grows from the bottom",
+              "It keeps the salt cold"
+            ],
+            "correct_answer": "Bigger surface area speeds up evaporation"
+          },
+          {
+            "question": "Which day is BEST for drying rice outside?",
+            "options": [
+              "hot, sunny and windy",
+              "cold and rainy",
+              "cloudy with no wind at all",
+              "foggy and cool"
+            ],
+            "correct_answer": "hot, sunny and windy"
+          },
+          {
+            "question": "Clouds form because of ___.",
+            "options": [
+              "condensation",
+              "evaporation only",
+              "melting",
+              "freezing"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "In distillation, what happens after the water evaporates?",
+            "options": [
+              "The vapor is cooled and condenses",
+              "The vapor is burned",
+              "The vapor turns into salt",
+              "The vapor disappears forever"
+            ],
+            "correct_answer": "The vapor is cooled and condenses"
+          },
+          {
+            "question": "Why does sweat cool our body?",
+            "options": [
+              "Evaporation takes away heat",
+              "Sweat is very cold water",
+              "Sweat condenses on the skin and cools it",
+              "Sweat makes wind"
+            ],
+            "correct_answer": "Evaporation takes away heat"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "dew — condensation",
+              "dew — evaporation",
+              "drying clothes — condensation",
+              "salt making — condensation"
+            ],
+            "correct_answer": "dew — condensation"
+          },
+          {
+            "question": "What does water need to evaporate faster?",
+            "options": [
+              "more heat",
+              "more ice",
+              "more shade",
+              "a lid on top"
+            ],
+            "correct_answer": "more heat"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **López Jaena**: Jaro, Iloilo; mananalumpati; unang patnugot ng **La Solidaridad** (1889); *Fray Botod*\n- **del Pilar (Plaridel)**: Bulakan, Bulacan; *Diariong Tagalog* (1882); pumalit na patnugot; *Dasalan at Tocsohan*\n- Kapwa namatay sa **Barcelona**, 1896\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan isinilang si Marcelo H. del Pilar?",
+            "options": [
+              "Bulakan, Bulacan",
+              "Jaro, Iloilo",
+              "Calamba, Laguna",
+              "Kawit, Cavite"
+            ],
+            "correct_answer": "Bulakan, Bulacan"
+          },
+          {
+            "question": "Kailan unang lumabas ang La Solidaridad?",
+            "options": [
+              "Pebrero 15, 1889",
+              "Hunyo 12, 1898",
+              "Disyembre 30, 1896",
+              "Hunyo 19, 1861"
+            ],
+            "correct_answer": "Pebrero 15, 1889"
+          },
+          {
+            "question": "Sino ang may-akda ng \"Fray Botod\"?",
+            "options": [
+              "Graciano López Jaena",
+              "Marcelo H. del Pilar",
+              "José Rizal",
+              "Andres Bonifacio"
+            ],
+            "correct_answer": "Graciano López Jaena"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"mananalumpati\"?",
+            "options": [
+              "mahusay magtalumpati",
+              "mahusay magpinta",
+              "mahusay kumanta",
+              "mahusay sumayaw"
+            ],
+            "correct_answer": "mahusay magtalumpati"
+          },
+          {
+            "question": "Sino si Plaridel?",
+            "options": [
+              "Marcelo H. del Pilar",
+              "Graciano López Jaena",
+              "José Rizal",
+              "Mariano Ponce"
+            ],
+            "correct_answer": "Marcelo H. del Pilar"
+          },
+          {
+            "question": "Anong taon namatay sina del Pilar at López Jaena?",
+            "options": [
+              "1896",
+              "1872",
+              "1889",
+              "1898"
+            ],
+            "correct_answer": "1896"
+          },
+          {
+            "question": "Anong wika ang ginamit sa Diariong Tagalog bukod sa Espanyol?",
+            "options": [
+              "Tagalog",
+              "Ingles",
+              "Hapon",
+              "Pranses"
+            ],
+            "correct_answer": "Tagalog"
+          },
+          {
+            "question": "Bakit sa Espanya inilathala ang La Solidaridad?",
+            "options": [
+              "Mas malaya silang sumulat doon",
+              "Mas mura ang papel doon",
+              "Doon sila ipinanganak",
+              "Bawal ang Espanyol sa Pilipinas"
+            ],
+            "correct_answer": "Mas malaya silang sumulat doon"
+          },
+          {
+            "question": "Ano ang layunin ng Kilusang Propaganda?",
+            "options": [
+              "reporma sa pamamahala ng Espanya",
+              "agad na digmaan",
+              "pagbebenta ng aklat",
+              "pagpapatayo ng simbahan"
+            ],
+            "correct_answer": "reporma sa pamamahala ng Espanya"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "López Jaena — Fray Botod",
+              "del Pilar — Fray Botod",
+              "López Jaena — Dasalan at Tocsohan",
+              "del Pilar — Noli Me Tangere"
+            ],
+            "correct_answer": "López Jaena — Fray Botod"
+          },
+          {
+            "question": "Paano natin maipapakita ang paggalang sa mga propagandista ngayon?",
+            "options": [
+              "Gamitin nang tama ang malayang pananalita",
+              "Huwag nang magbasa",
+              "Magpakalat ng maling balita",
+              "Kalimutan ang kasaysayan"
+            ],
+            "correct_answer": "Gamitin nang tama ang malayang pananalita"
+          },
+          {
+            "question": "Sino ang tatlong pangunahing propagandista?",
+            "options": [
+              "Rizal, del Pilar at López Jaena",
+              "Bonifacio, Jacinto at Aguinaldo",
+              "Mabini, Luna at Del Pilar",
+              "Silang, Dagohoy at Sumuroy"
+            ],
+            "correct_answer": "Rizal, del Pilar at López Jaena"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **Sprite** = character · **Events** start · **Motion** move · **Looks** say · **Control** repeat\n- Blocks run **top to bottom**\n- **Loops**: repeat, forever · **Debugging** = find and fix\n\nHappy coding! 🌟",
+        "quiz": [
+          {
+            "question": "Which block category has \"when green flag clicked\"?",
+            "options": [
+              "Events",
+              "Motion",
+              "Looks",
+              "Sound"
+            ],
+            "correct_answer": "Events"
+          },
+          {
+            "question": "Which block category has \"turn 15 degrees\"?",
+            "options": [
+              "Motion",
+              "Looks",
+              "Events",
+              "Control"
+            ],
+            "correct_answer": "Motion"
+          },
+          {
+            "question": "What do you call a mistake in a program?",
+            "options": [
+              "a bug",
+              "a sprite",
+              "a loop",
+              "a block"
+            ],
+            "correct_answer": "a bug"
+          },
+          {
+            "question": "Which block repeats a set number of times?",
+            "options": [
+              "repeat 10",
+              "forever",
+              "say Hi",
+              "move 10 steps"
+            ],
+            "correct_answer": "repeat 10"
+          },
+          {
+            "question": "What do coding blocks do when snapped together?",
+            "options": [
+              "make a program",
+              "make a drawing only",
+              "turn off the computer",
+              "print a page"
+            ],
+            "correct_answer": "make a program"
+          },
+          {
+            "question": "A sprite moves but never stops. Which block is probably used?",
+            "options": [
+              "forever",
+              "repeat 3",
+              "say Hi",
+              "wait 1 second"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Which block makes the sprite pause?",
+            "options": [
+              "wait 1 second",
+              "move 10 steps",
+              "say Hello",
+              "turn 15 degrees"
+            ],
+            "correct_answer": "wait 1 second"
+          },
+          {
+            "question": "Your sprite moves the wrong way. What should you do?",
+            "options": [
+              "Check and fix the motion block",
+              "Delete the computer",
+              "Add more sprites",
+              "Change the music"
+            ],
+            "correct_answer": "Check and fix the motion block"
+          },
+          {
+            "question": "Which is a sequence?",
+            "options": [
+              "steps in a certain order",
+              "a random picture",
+              "a type of sprite",
+              "a sound effect"
+            ],
+            "correct_answer": "steps in a certain order"
+          },
+          {
+            "question": "To make a cat walk in a square, how many times should you repeat \"move 50, turn 90\"?",
+            "options": [
+              "4",
+              "2",
+              "3",
+              "8"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Why is block coding good for beginners?",
+            "options": [
+              "No typing errors; blocks snap together",
+              "It needs no thinking",
+              "It has no rules",
+              "It only plays music"
+            ],
+            "correct_answer": "No typing errors; blocks snap together"
+          },
+          {
+            "question": "What does \"say Hello! for 2 seconds\" do?",
+            "options": [
+              "shows a speech bubble for 2 seconds",
+              "moves 2 steps",
+              "turns 2 degrees",
+              "stops the program for 2 hours"
+            ],
+            "correct_answer": "shows a speech bubble for 2 seconds"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- **Pangangalaga**: linisin, langisan, ihasa, ayusin\n- **Pagsisinop**: toolbox o pegboard, may sariling puwesto, ilayo sa ulan, imbentaryo\n- Gamitin sa **tamang gamit**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang pegboard?",
+            "options": [
+              "pisarang may butas na sabitan ng kasangkapan",
+              "uri ng martilyo",
+              "pandikit ng kahoy",
+              "uri ng pintura"
+            ],
+            "correct_answer": "pisarang may butas na sabitan ng kasangkapan"
+          },
+          {
+            "question": "Ano ang ipinapahid sa lagari para hindi kalawangin?",
+            "options": [
+              "langis",
+              "tubig",
+              "putik",
+              "asukal"
+            ],
+            "correct_answer": "langis"
+          },
+          {
+            "question": "Ano ang gamit ng imbentaryo?",
+            "options": [
+              "malaman kung kumpleto ang kasangkapan",
+              "magpinta ng kahoy",
+              "magpako ng tabla",
+              "maghasa ng pait"
+            ],
+            "correct_answer": "malaman kung kumpleto ang kasangkapan"
+          },
+          {
+            "question": "Bakit hindi dapat gamiting pambukas ng lata ang distornilyador?",
+            "options": [
+              "Masisira ito at maaaring makasugat",
+              "Mas bibilis ang trabaho",
+              "Mas tatagal ito",
+              "Walang masama rito, mas mabilis pa nga"
+            ],
+            "correct_answer": "Masisira ito at maaaring makasugat"
+          },
+          {
+            "question": "Ano ang gagawin sa basang kasangkapan bago itago?",
+            "options": [
+              "patuyuin muna",
+              "itago agad",
+              "ibabad pa sa tubig",
+              "ibaon sa lupa"
+            ],
+            "correct_answer": "patuyuin muna"
+          },
+          {
+            "question": "Alin ang tamang lugar ng kasangkapan?",
+            "options": [
+              "toolbox",
+              "kama",
+              "kusina",
+              "ilalim ng ulan"
+            ],
+            "correct_answer": "toolbox"
+          },
+          {
+            "question": "Bakit hinahasa ang pait?",
+            "options": [
+              "Para matalim at madaling gamitin",
+              "Para kuminang lang at magmukhang bago",
+              "Para bumigat",
+              "Para lumambot"
+            ],
+            "correct_answer": "Para matalim at madaling gamitin"
+          },
+          {
+            "question": "Nakita mong may kalawang ang martilyo. Ano ang gagawin?",
+            "options": [
+              "Liha-in at langisan",
+              "Itapon agad",
+              "Ibabad sa tubig",
+              "Pinturahan nang makapal nang hindi nililinis"
+            ],
+            "correct_answer": "Liha-in at langisan"
+          },
+          {
+            "question": "Ano ang panganib ng nakakalat na matatalim na kasangkapan?",
+            "options": [
+              "Maaaring makasugat",
+              "Mas madaling hanapin",
+              "Mas tatagal ang kasangkapan",
+              "Walang panganib"
+            ],
+            "correct_answer": "Maaaring makasugat"
+          },
+          {
+            "question": "Ano ang tawag sa pag-aayos at pag-iimbak ng kasangkapan?",
+            "options": [
+              "pagsisinop",
+              "pagpipinta",
+              "pagliliha",
+              "pagsukat"
+            ],
+            "correct_answer": "pagsisinop"
+          },
+          {
+            "question": "Bakit nakatitipid ang pangangalaga sa kasangkapan?",
+            "options": [
+              "Hindi na kailangang bumili agad ng bago",
+              "Mas mahal ang langis",
+              "Mas mabilis masira",
+              "Hindi ito nakatitipid dahil mahal ang langis"
+            ],
+            "correct_answer": "Hindi na kailangang bumili agad ng bago"
+          },
+          {
+            "question": "Alin ang tamang gawi pagkatapos ng proyekto?",
+            "options": [
+              "Ibalik ang bawat kasangkapan sa puwesto nito",
+              "Iwan sa mesa ang lahat",
+              "Ipahiram nang walang listahan",
+              "Itapon ang maliliit na kasangkapan pagkatapos gamitin"
+            ],
+            "correct_answer": "Ibalik ang bawat kasangkapan sa puwesto nito"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Igalang ang oras ng iba: maghanda, huwag sumabat, maging maikli at malinaw, ipaalam kung hindi makararating, igalang ang pahinga, pumila\n- Ang oras ay **hindi na maibabalik**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang gagawin kung hindi ka makadadalo sa pulong?",
+            "options": [
+              "Ipaalam agad sa pinuno",
+              "Huwag nang magsabi",
+              "Magdahilan pagkatapos",
+              "Magpanggap na may sakit"
+            ],
+            "correct_answer": "Ipaalam agad sa pinuno"
+          },
+          {
+            "question": "Alin ang paggalang sa oras ng nagsasalita?",
+            "options": [
+              "Hintaying matapos bago magtanong",
+              "Sumabat habang nagsasalita",
+              "Makipagkuwentuhan nang malakas sa katabi",
+              "Maglaro ng cellphone"
+            ],
+            "correct_answer": "Hintaying matapos bago magtanong"
+          },
+          {
+            "question": "Bakit dapat maghanda bago ang pangkatang gawain?",
+            "options": [
+              "Hindi masasayang ang oras ng pangkat",
+              "Para may maipagmalaki",
+              "Para mapagod ka",
+              "Walang dahilan"
+            ],
+            "correct_answer": "Hindi masasayang ang oras ng pangkat"
+          },
+          {
+            "question": "Ano ang tawag sa pagsasalita habang may nagsasalita pa?",
+            "options": [
+              "pagsabat",
+              "pakikinig",
+              "paghihintay",
+              "pagsang-ayon"
+            ],
+            "correct_answer": "pagsabat"
+          },
+          {
+            "question": "Mahaba ang pila sa kantina. Ano ang tamang gawin?",
+            "options": [
+              "Pumila at maghintay",
+              "Sumingit sa unahan",
+              "Ipabili sa iba sa unahan",
+              "Itulak ang nasa harap"
+            ],
+            "correct_answer": "Pumila at maghintay"
+          },
+          {
+            "question": "Alin ang paggalang sa oras ng pahinga ng kapitbahay?",
+            "options": [
+              "Hinaan ang tugtog sa gabi",
+              "Lakasan ang karaoke sa hatinggabi",
+              "Mag-ingay sa labas ng bahay nila",
+              "Kumatok sa pinto nila nang madaling-araw"
+            ],
+            "correct_answer": "Hinaan ang tugtog sa gabi"
+          },
+          {
+            "question": "Nagtatanong ka sa guro pagkatapos ng klase. Paano mo igagalang ang oras niya?",
+            "options": [
+              "Itanong nang maikli at malinaw",
+              "Magkuwento ng mahabang istorya",
+              "Ulit-ulitin ang tanong",
+              "Hintayin siyang magtanong sa iyo"
+            ],
+            "correct_answer": "Itanong nang maikli at malinaw"
+          },
+          {
+            "question": "Ano ang epekto ng hindi paggalang sa oras ng iba?",
+            "options": [
+              "Nasasayang ang oras at nawawala ang tiwala",
+              "Mas masaya ang lahat",
+              "Mas mabilis ang gawain",
+              "Walang epekto"
+            ],
+            "correct_answer": "Nasasayang ang oras at nawawala ang tiwala"
+          },
+          {
+            "question": "Bakit mahalaga ang oras?",
+            "options": [
+              "Hindi na ito maibabalik",
+              "Mabibili ito kahit kailan",
+              "Walang hanggan ito",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Hindi na ito maibabalik"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa oras ng iba?",
+            "options": [
+              "Pagdating nang huli nang walang paalam",
+              "Pagdating sa oras",
+              "Paghahanda ng gamit",
+              "Pagpapaalam agad kung mahuhuli ka sa usapan"
+            ],
+            "correct_answer": "Pagdating nang huli nang walang paalam"
+          },
+          {
+            "question": "May mahalagang tanong ka sa kaklase sa gabi. Ano ang mas magalang?",
+            "options": [
+              "Mag-text at hintayin ang sagot kinabukasan",
+              "Tumawag nang paulit-ulit nang hatinggabi",
+              "Pumunta sa bahay nila nang madaling-araw",
+              "Sumigaw sa labas ng bahay nila"
+            ],
+            "correct_answer": "Mag-text at hintayin ang sagot kinabukasan"
+          },
+          {
+            "question": "Anong pagpapahalaga ang ipinapakita kapag iginagalang ang oras ng iba?",
+            "options": [
+              "pagmamalasakit",
+              "pagkamakasarili",
+              "pagmamadali",
+              "katamaran"
+            ],
+            "correct_answer": "pagmamalasakit"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- **Locomotor**: walk, run, hop, skip, jump, slide, gallop, leap\n- **Non-locomotor**: bend, stretch, twist, swing, sway, turn\n- Counts of **8** · vary **direction**, **level**, **tempo**\n\nKeep moving! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a locomotor movement?",
+            "options": [
+              "leap",
+              "twist",
+              "bend",
+              "sway"
+            ],
+            "correct_answer": "leap"
+          },
+          {
+            "question": "Which is a non-locomotor movement?",
+            "options": [
+              "stretch",
+              "hop",
+              "gallop",
+              "run"
+            ],
+            "correct_answer": "stretch"
+          },
+          {
+            "question": "Which is a HIGH level movement?",
+            "options": [
+              "jumping up",
+              "crawling",
+              "kneeling",
+              "rolling on the floor"
+            ],
+            "correct_answer": "jumping up"
+          },
+          {
+            "question": "Slide right 4 counts + slide left 4 counts + clap 8 counts. Total counts?",
+            "options": [
+              "16",
+              "8",
+              "12",
+              "20"
+            ],
+            "correct_answer": "16"
+          },
+          {
+            "question": "What does hopping use?",
+            "options": [
+              "one foot",
+              "two hands",
+              "the knees",
+              "the back"
+            ],
+            "correct_answer": "one foot"
+          },
+          {
+            "question": "Which movement is a step-hop?",
+            "options": [
+              "skip",
+              "walk",
+              "bend",
+              "sway"
+            ],
+            "correct_answer": "skip"
+          },
+          {
+            "question": "What does \"tempo\" describe?",
+            "options": [
+              "speed of the music or movement",
+              "height of the dancer",
+              "color of the costume",
+              "size of the stage"
+            ],
+            "correct_answer": "speed of the music or movement"
+          },
+          {
+            "question": "Which combination stays in ONE place?",
+            "options": [
+              "bend, twist, sway",
+              "walk, run, skip",
+              "slide, gallop, leap",
+              "hop, jump, run"
+            ],
+            "correct_answer": "bend, twist, sway"
+          },
+          {
+            "question": "Which helps dancers move together as a group?",
+            "options": [
+              "counting the beats together",
+              "everyone doing their own steps",
+              "ignoring the music",
+              "dancing with eyes closed"
+            ],
+            "correct_answer": "counting the beats together"
+          },
+          {
+            "question": "Moving backward is a change in ___.",
+            "options": [
+              "direction",
+              "level",
+              "tempo",
+              "costume"
+            ],
+            "correct_answer": "direction"
+          },
+          {
+            "question": "Which body skill improves when you combine many dance steps?",
+            "options": [
+              "coordination",
+              "sleepiness",
+              "hunger",
+              "eyesight"
+            ],
+            "correct_answer": "coordination"
+          },
+          {
+            "question": "Why should you warm up before dancing?",
+            "options": [
+              "To prevent injury",
+              "To get tired early",
+              "To skip the dance",
+              "To make muscles stiff"
+            ],
+            "correct_answer": "To prevent injury"
+          }
+        ]
+      }
+    }
+  }
+}
