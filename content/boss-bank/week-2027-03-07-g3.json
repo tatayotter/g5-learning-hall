@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-03-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Drawing Conclusions from Informational Texts",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A conclusion is based on ___.",
+          "options": [
+            "facts and what you know",
+            "only your feelings and nothing else",
+            "the book's price",
+            "a wild guess"
+          ],
+          "correct_answer": "facts and what you know"
+        },
+        {
+          "tier": 1,
+          "question": "Which text gives true facts?",
+          "options": [
+            "informational text",
+            "a fairy tale about a magic dragon",
+            "a nonsense poem",
+            "a cartoon joke"
+          ],
+          "correct_answer": "informational text"
+        },
+        {
+          "tier": 2,
+          "question": "Polar bears have thick white fur. What can you conclude?",
+          "options": [
+            "They can stay warm in the snow.",
+            "They live in hot deserts.",
+            "They swim only in warm rivers.",
+            "They have no fur."
+          ],
+          "correct_answer": "They can stay warm in the snow."
+        },
+        {
+          "tier": 2,
+          "question": "Turtles carry hard shells and hide inside when scared. What can you conclude?",
+          "options": [
+            "Shells help turtles stay safe.",
+            "Shells make turtles run faster.",
+            "Turtles have no shells.",
+            "Turtles are never scared."
+          ],
+          "correct_answer": "Shells help turtles stay safe."
+        },
+        {
+          "tier": 3,
+          "question": "Which conclusion is NOT supported by the text \"Rice grows in wet, flooded fields\"?",
+          "options": [
+            "Rice grows best in the desert.",
+            "Rice needs a lot of water.",
+            "Rice fields are often wet.",
+            "Farmers flood rice fields."
+          ],
+          "correct_answer": "Rice grows best in the desert."
+        },
+        {
+          "tier": 3,
+          "question": "A text says a plant's leaves turned yellow after no watering for weeks. What is the best conclusion?",
+          "options": [
+            "The plant needed water.",
+            "The plant wanted more shade from the sun.",
+            "Yellow is the plant's favorite color.",
+            "The plant got too much water."
+          ],
+          "correct_answer": "The plant needed water."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Measuring Time: Elapsed Time",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many minutes make 1 hour?",
+          "options": [
+            "60",
+            "100",
+            "24",
+            "30"
+          ],
+          "correct_answer": "60"
+        },
+        {
+          "tier": 1,
+          "question": "Start: 1:00 PM. End: 4:00 PM. Elapsed time?",
+          "options": [
+            "3 hours",
+            "4 hours",
+            "5 hours",
+            "1 hour"
+          ],
+          "correct_answer": "3 hours"
+        },
+        {
+          "tier": 2,
+          "question": "Start: 11:00 AM. End: 11:45 AM. Elapsed time?",
+          "options": [
+            "45 minutes",
+            "11 minutes",
+            "1 hour",
+            "15 minutes"
+          ],
+          "correct_answer": "45 minutes"
+        },
+        {
+          "tier": 2,
+          "question": "A show starts at 6:30 PM and lasts 1 hour. When does it end?",
+          "options": [
+            "7:30 PM",
+            "6:31 PM",
+            "5:30 PM",
+            "8:30 PM"
+          ],
+          "correct_answer": "7:30 PM"
+        },
+        {
+          "tier": 3,
+          "question": "Start: 8:15 AM. End: 10:45 AM. Elapsed time?",
+          "options": [
+            "2 hours 30 minutes",
+            "2 hours 15 minutes",
+            "3 hours",
+            "10 hours"
+          ],
+          "correct_answer": "2 hours 30 minutes"
+        },
+        {
+          "tier": 3,
+          "question": "Leo played from 2:40 PM to 3:20 PM. How long did he play?",
+          "options": [
+            "40 minutes",
+            "1 hour 20 minutes",
+            "20 minutes",
+            "60 minutes"
+          ],
+          "correct_answer": "40 minutes"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Ulat-panahon at Balita",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang nagsasabi ng lagay ng panahon?",
+          "options": [
+            "ulat-panahon",
+            "bugtong",
+            "tula",
+            "awit"
+          ],
+          "correct_answer": "ulat-panahon"
+        },
+        {
+          "tier": 1,
+          "question": "Saan maaaring manood ng balita?",
+          "options": [
+            "sa TV",
+            "sa kaldero",
+            "sa unan",
+            "sa kama"
+          ],
+          "correct_answer": "sa TV"
+        },
+        {
+          "tier": 2,
+          "question": "Uulan daw buong araw. Ano ang dapat dalhin sa paaralan?",
+          "options": [
+            "payong o kapote",
+            "bola at saranggola",
+            "salaming pang-araw lamang",
+            "wala"
+          ],
+          "correct_answer": "payong o kapote"
+        },
+        {
+          "tier": 2,
+          "question": "Aling tanong ang sumasagot sa dahilan ng pangyayari?",
+          "options": [
+            "Bakit?",
+            "Saan?",
+            "Kailan?",
+            "Sino?"
+          ],
+          "correct_answer": "Bakit?"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat makinig sa ulat-panahon bago maglakbay?",
+          "options": [
+            "para handa sa lagay ng panahon",
+            "para hindi na umalis kahit kailan",
+            "para malaman ang presyo ng bigas",
+            "walang dahilan"
+          ],
+          "correct_answer": "para handa sa lagay ng panahon"
+        },
+        {
+          "tier": 3,
+          "question": "Narinig mong may Signal No. 3 sa inyong lugar. Ano ang pinakamabuting gawin?",
+          "options": [
+            "manatili sa ligtas na lugar at sundin ang matatanda",
+            "pumunta sa ilog para tingnan ang tubig",
+            "lumabas para maglaro sa hangin",
+            "ipagwalang-bahala ito"
+          ],
+          "correct_answer": "manatili sa ligtas na lugar at sundin ang matatanda"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Day and Night",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What causes day and night?",
+          "options": [
+            "Earth's rotation",
+            "the Moon passing over the Sun",
+            "the clouds",
+            "the wind"
+          ],
+          "correct_answer": "Earth's rotation"
+        },
+        {
+          "tier": 1,
+          "question": "How long is one rotation of the Earth?",
+          "options": [
+            "about 24 hours",
+            "about 1 hour",
+            "about 1 month",
+            "about 1 year"
+          ],
+          "correct_answer": "about 24 hours"
+        },
+        {
+          "tier": 2,
+          "question": "Where does the Sun seem to rise?",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "south"
+          ],
+          "correct_answer": "east"
+        },
+        {
+          "tier": 2,
+          "question": "Why is it night on one side of the Earth?",
+          "options": [
+            "that side faces away from the Sun",
+            "the Sun goes to sleep every single night",
+            "the Moon blocks all light",
+            "clouds cover the whole Earth"
+          ],
+          "correct_answer": "that side faces away from the Sun"
+        },
+        {
+          "tier": 3,
+          "question": "Which animal is nocturnal (active at night)?",
+          "options": [
+            "owl",
+            "chicken",
+            "butterfly",
+            "carabao"
+          ],
+          "correct_answer": "owl"
+        },
+        {
+          "tier": 3,
+          "question": "If the Earth stopped spinning, what would happen?",
+          "options": [
+            "one side would have day all the time",
+            "there would be day and night every hour",
+            "the Sun would spin instead",
+            "nothing would change"
+          ],
+          "correct_answer": "one side would have day all the time"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagtutulungan Bilang Pilipino",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang bayanihan?",
+          "options": [
+            "pagtutulungan",
+            "pag-aaway ng magkakapitbahay sa barangay",
+            "paglalaro",
+            "pagtulog"
+          ],
+          "correct_answer": "pagtutulungan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang halimbawa ng bayanihan?",
+          "options": [
+            "pagtulong sa paglilinis ng barangay",
+            "pag-iwas sa mga kapitbahay na may problema",
+            "pagtatapon ng basura sa ilog",
+            "pagdamot"
+          ],
+          "correct_answer": "pagtulong sa paglilinis ng barangay"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang community pantry?",
+          "options": [
+            "lugar ng libreng pagkain para sa nangangailangan",
+            "tindahan ng laruan na nagbebenta nang mahal",
+            "palaruan sa parke",
+            "paaralan"
+          ],
+          "correct_answer": "lugar ng libreng pagkain para sa nangangailangan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit gumagaan ang trabaho kapag nagtutulungan?",
+          "options": [
+            "maraming kamay ang tumutulong",
+            "dahil walang gumagawa",
+            "dahil lumiliit ang trabaho mag-isa",
+            "hindi gumagaan"
+          ],
+          "correct_answer": "maraming kamay ang tumutulong"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatutulong ang bata sa nasalanta ng bagyo?",
+          "options": [
+            "magbigay ng lumang damit na maayos pa",
+            "pagtawanan ang mga nasalanta at huwag tulungan",
+            "itago ang mga sobrang gamit",
+            "huwag pansinin"
+          ],
+          "correct_answer": "magbigay ng lumang damit na maayos pa"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong may kumukuha ng sobra sa community pantry. Ano ang mabuting sabihin?",
+          "options": [
+            "\"Kumuha lang po tayo ng kailangan para may matira sa iba.\"",
+            "\"Kunin mo na lahat!\"",
+            "\"Bahala ka.\"",
+            "\"Ako rin, kukuha ako ng marami.\""
+          ],
+          "correct_answer": "\"Kumuha lang po tayo ng kailangan para may matira sa iba.\""
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Strong Passwords",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What keeps an account safe?",
+          "options": [
+            "a strong password",
+            "a short name that everyone can see",
+            "a bright screen",
+            "a big mouse"
+          ],
+          "correct_answer": "a strong password"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a weak password?",
+          "options": [
+            "password",
+            "Moon#Cat42!",
+            "Rice@Field9",
+            "Blue!Kite77"
+          ],
+          "correct_answer": "password"
+        },
+        {
+          "tier": 2,
+          "question": "How many characters should a strong password have at least?",
+          "options": [
+            "8",
+            "2",
+            "3",
+            "1"
+          ],
+          "correct_answer": "8"
+        },
+        {
+          "tier": 2,
+          "question": "Why add symbols like ! and # to a password?",
+          "options": [
+            "to make it harder to guess",
+            "to make it easier for strangers",
+            "to make it shorter",
+            "to change its color"
+          ],
+          "correct_answer": "to make it harder to guess"
+        },
+        {
+          "tier": 3,
+          "question": "Who should know your password?",
+          "options": [
+            "you and your parent or guardian",
+            "your whole class",
+            "your online game friends that you met only once",
+            "anyone who asks"
+          ],
+          "correct_answer": "you and your parent or guardian"
+        },
+        {
+          "tier": 3,
+          "question": "You think someone saw you type your password. What should you do?",
+          "options": [
+            "tell a parent and change it",
+            "keep it the same forever",
+            "tell more friends",
+            "post it online"
+          ],
+          "correct_answer": "tell a parent and change it"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagtitiyaga sa Pag-aaral",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pagtitiyaga?",
+          "options": [
+            "hindi pagsuko",
+            "pagsuko agad",
+            "pag-iyak",
+            "pagtulog"
+          ],
+          "correct_answer": "hindi pagsuko"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat gawin kapag hindi naintindihan ang aralin?",
+          "options": [
+            "magtanong at ulitin",
+            "itapon ang aklat",
+            "matulog",
+            "umuwi"
+          ],
+          "correct_answer": "magtanong at ulitin"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang sinasabi ng batang matiyaga?",
+          "options": [
+            "\"Kaya ko ito!\"",
+            "\"Ayoko na!\"",
+            "\"Bahala na!\"",
+            "\"Hindi ko kaya!\""
+          ],
+          "correct_answer": "\"Kaya ko ito!\""
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat sumuko agad kapag nagkamali?",
+          "options": [
+            "natututo tayo sa pagkakamali",
+            "dahil nakakahiya ang pagkakamali",
+            "dahil hindi na tayo matututo",
+            "walang dahilan"
+          ],
+          "correct_answer": "natututo tayo sa pagkakamali"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo maipapakita ang pagtitiyaga sa pagsulat?",
+          "options": [
+            "magpraktis araw-araw",
+            "isang beses lang sumulat",
+            "huwag nang sumulat",
+            "ipasulat sa iba"
+          ],
+          "correct_answer": "magpraktis araw-araw"
+        },
+        {
+          "tier": 3,
+          "question": "Tatlong beses nang mali ang sagot ni Ben sa isang problema. Ano ang pinakamabuting gawin niya?",
+          "options": [
+            "humingi ng tulong at subukan ulit",
+            "kopyahin na lang ang sagot ng katabi",
+            "itigil na at maglaro",
+            "punitin ang papel"
+          ],
+          "correct_answer": "humingi ng tulong at subukan ulit"
+        }
+      ]
+    }
+  }
+}

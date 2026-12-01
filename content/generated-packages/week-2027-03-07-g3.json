@@ -1,0 +1,1766 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-03-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔎 English — Drawing Conclusions from Informational Texts\n\nA **conclusion** is an **idea you figure out** using **facts from the text** + **what you already know**. 🧠\n\n## 🧩 How to Draw a Conclusion\n1. **Read** the facts carefully\n2. **Think** about what you already know\n3. **Decide** what the facts **show**\n\n## 📖 Example\n*Bats sleep in the day. They hunt insects at night. They use sound to find their way in the dark.*\n- **Conclusion:** Bats are **active at night** (nocturnal). 🦇\n\n## ✅ Check Your Conclusion\n- Is it **supported by facts** in the text?\n- Does it **make sense**?\n\n**Key words:** conclusion, facts, clues, informational text",
+        "quiz": [
+          {
+            "question": "What is a conclusion?",
+            "options": [
+              "an idea you figure out from facts",
+              "the very first word in a book",
+              "a list of new words at the back of the book",
+              "a picture"
+            ],
+            "correct_answer": "an idea you figure out from facts"
+          },
+          {
+            "question": "What do you use to draw a conclusion?",
+            "options": [
+              "facts in the text and what you know",
+              "only guesses with no clues at all",
+              "the color of the book cover",
+              "the page numbers"
+            ],
+            "correct_answer": "facts in the text and what you know"
+          },
+          {
+            "question": "What is an informational text?",
+            "options": [
+              "a text that gives facts",
+              "a fairy tale with a dragon and a princess",
+              "a funny poem about a silly cat",
+              "a song"
+            ],
+            "correct_answer": "a text that gives facts"
+          },
+          {
+            "question": "Bats sleep in the day and hunt at night. What can you conclude?",
+            "options": [
+              "Bats are active at night.",
+              "Bats love to play in the sun at noon.",
+              "Bats eat rice and fish every day.",
+              "Bats are birds."
+            ],
+            "correct_answer": "Bats are active at night."
+          },
+          {
+            "question": "Camels can go many days without water. They live in deserts. What can you conclude?",
+            "options": [
+              "Camels can live in dry places.",
+              "Camels need to drink water every hour.",
+              "Camels live in the deep ocean.",
+              "Camels can fly."
+            ],
+            "correct_answer": "Camels can live in dry places."
+          },
+          {
+            "question": "A good conclusion must be ___.",
+            "options": [
+              "supported by facts",
+              "as long as the whole text",
+              "about something not in the text at all",
+              "silly"
+            ],
+            "correct_answer": "supported by facts"
+          },
+          {
+            "question": "Penguins have thick fat and lots of feathers. What can you conclude?",
+            "options": [
+              "Penguins can stay warm in the cold.",
+              "Penguins like very hot weather near volcanoes.",
+              "Penguins can fly very high.",
+              "Penguins are fish."
+            ],
+            "correct_answer": "Penguins can stay warm in the cold."
+          },
+          {
+            "question": "What is the first step in drawing a conclusion?",
+            "options": [
+              "read the facts carefully",
+              "write your answer before reading anything",
+              "close the book and guess",
+              "draw a picture"
+            ],
+            "correct_answer": "read the facts carefully"
+          },
+          {
+            "question": "Plants near the window grew tall. Plants in the dark closet did not. What can you conclude?",
+            "options": [
+              "Plants need light to grow.",
+              "Plants grow best inside closets with no light.",
+              "Windows make plants sad.",
+              "Plants don't need water."
+            ],
+            "correct_answer": "Plants need light to grow."
+          },
+          {
+            "question": "Which question helps you check a conclusion?",
+            "options": [
+              "Is it supported by the facts?",
+              "How many pages does the book have in all?",
+              "What color is the author's house?",
+              "Who printed it?"
+            ],
+            "correct_answer": "Is it supported by the facts?"
+          },
+          {
+            "question": "Ants work together to carry big food. What can you conclude?",
+            "options": [
+              "Ants are good at teamwork.",
+              "Ants always work alone and never help each other.",
+              "Ants are bigger than elephants.",
+              "Ants hate food."
+            ],
+            "correct_answer": "Ants are good at teamwork."
+          },
+          {
+            "question": "Clues in a text are ___.",
+            "options": [
+              "facts that help you figure things out",
+              "pictures you color after reading the book",
+              "words you skip because they are hard",
+              "jokes"
+            ],
+            "correct_answer": "facts that help you figure things out"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⏰ Mathematics — Measuring Time: Elapsed Time\n\n**Elapsed time** is **how much time passes** from the **start** to the **end**. ⏳\n\n## 🧮 How to Find It\n**Start:** 8:00 AM → **End:** 10:30 AM\n- 8:00 → 10:00 = **2 hours**\n- 10:00 → 10:30 = **30 minutes**\n- **Elapsed time = 2 hours 30 minutes**\n\n## 🔁 Remember\n- **60 minutes = 1 hour**\n- **30 minutes = half an hour**\n- **15 minutes = a quarter hour**\n\n## ➕ Finding the End Time\nStart 2:00 PM + 45 minutes → **2:45 PM**\n\n**Key words:** elapsed time, start time, end time, hour, minute",
+        "quiz": [
+          {
+            "question": "What is elapsed time?",
+            "options": [
+              "how much time passes",
+              "the time on the clock right now",
+              "the name of the day today",
+              "the date"
+            ],
+            "correct_answer": "how much time passes"
+          },
+          {
+            "question": "How many minutes are in 1 hour?",
+            "options": [
+              "60",
+              "100",
+              "30",
+              "24"
+            ],
+            "correct_answer": "60"
+          },
+          {
+            "question": "Start: 8:00 AM. End: 10:00 AM. What is the elapsed time?",
+            "options": [
+              "2 hours",
+              "10 hours",
+              "8 hours",
+              "1 hour"
+            ],
+            "correct_answer": "2 hours"
+          },
+          {
+            "question": "Start: 1:00 PM. End: 1:30 PM. What is the elapsed time?",
+            "options": [
+              "30 minutes",
+              "1 hour",
+              "13 minutes",
+              "3 hours"
+            ],
+            "correct_answer": "30 minutes"
+          },
+          {
+            "question": "Start: 9:00 AM. End: 11:30 AM. What is the elapsed time?",
+            "options": [
+              "2 hours 30 minutes",
+              "11 hours 30 minutes",
+              "2 hours",
+              "30 minutes"
+            ],
+            "correct_answer": "2 hours 30 minutes"
+          },
+          {
+            "question": "Half an hour is ___ minutes.",
+            "options": [
+              "30",
+              "50",
+              "15",
+              "60"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "A quarter hour is ___ minutes.",
+            "options": [
+              "15",
+              "25",
+              "45",
+              "4"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Class starts at 7:00 AM and lasts 1 hour. When does it end?",
+            "options": [
+              "8:00 AM",
+              "7:01 AM",
+              "6:00 AM",
+              "9:00 AM"
+            ],
+            "correct_answer": "8:00 AM"
+          },
+          {
+            "question": "A movie starts at 3:00 PM and lasts 2 hours. When does it end?",
+            "options": [
+              "5:00 PM",
+              "2:00 PM",
+              "3:02 PM",
+              "1:00 PM"
+            ],
+            "correct_answer": "5:00 PM"
+          },
+          {
+            "question": "Start: 2:00 PM. Add 45 minutes. What is the end time?",
+            "options": [
+              "2:45 PM",
+              "2:15 PM",
+              "3:45 PM",
+              "4:05 PM"
+            ],
+            "correct_answer": "2:45 PM"
+          },
+          {
+            "question": "Lunch is 12:00 to 12:15. How long is lunch?",
+            "options": [
+              "15 minutes",
+              "12 minutes",
+              "1 hour",
+              "30 minutes"
+            ],
+            "correct_answer": "15 minutes"
+          },
+          {
+            "question": "Ana slept at 9:00 PM and woke up at 6:00 AM. How long did she sleep?",
+            "options": [
+              "9 hours",
+              "3 hours",
+              "15 hours",
+              "6 hours"
+            ],
+            "correct_answer": "9 hours"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📰 Filipino — Ulat-panahon at Balita\n\n## 🌦️ Ulat-panahon\nNagsasabi ng **lagay ng panahon** — maaraw, maulan, mahangin, may bagyo.\n- Galing sa **PAGASA** 🛰️\n- Halimbawa: *\"Uulan sa hapon sa Metro Manila.\"*\n- Sinasabi rin ang **signal ng bagyo** 🌀\n\n## 📰 Balita\nNagbibigay ng **bagong impormasyon** tungkol sa **mahahalagang pangyayari**.\n- Sinasagot ang **Sino? Ano? Saan? Kailan? Bakit? Paano?**\n- Makikita sa **diyaryo, radyo, TV, internet** 📻📺\n\n## ✅ Bakit Mahalaga?\nPara tayo ay **handa** at **may alam** sa nangyayari.\n\n**Mahahalagang salita:** ulat-panahon, balita, PAGASA, impormasyon",
+        "quiz": [
+          {
+            "question": "Ano ang ulat-panahon?",
+            "options": [
+              "nagsasabi ng lagay ng panahon",
+              "isang kuwento tungkol sa isang hari at reyna",
+              "isang laro na nilalaro sa labas",
+              "isang awit"
+            ],
+            "correct_answer": "nagsasabi ng lagay ng panahon"
+          },
+          {
+            "question": "Anong ahensiya ang nagbibigay ng ulat-panahon?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "DOH",
+              "LTO"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Ano ang balita?",
+            "options": [
+              "bagong impormasyon tungkol sa pangyayari",
+              "isang tula tungkol sa pag-ibig at kalikasan",
+              "isang bugtong na may nakatagong sagot",
+              "isang laro"
+            ],
+            "correct_answer": "bagong impormasyon tungkol sa pangyayari"
+          },
+          {
+            "question": "Saan maririnig ang balita?",
+            "options": [
+              "sa radyo",
+              "sa loob ng lumang aparador sa bahay",
+              "sa ilalim ng mesa sa kusina",
+              "sa puno"
+            ],
+            "correct_answer": "sa radyo"
+          },
+          {
+            "question": "\"Uulan nang malakas mamayang hapon.\" Ano ito?",
+            "options": [
+              "ulat-panahon",
+              "balita tungkol sa isang laro",
+              "tula",
+              "bugtong"
+            ],
+            "correct_answer": "ulat-panahon"
+          },
+          {
+            "question": "Uulan daw mamaya. Ano ang dapat mong dalhin?",
+            "options": [
+              "payong",
+              "salaming pang-araw at sombrero lamang",
+              "bola at saranggola para maglaro",
+              "wala"
+            ],
+            "correct_answer": "payong"
+          },
+          {
+            "question": "Anong mga tanong ang sinasagot ng balita?",
+            "options": [
+              "Sino, Ano, Saan, Kailan, Bakit, Paano",
+              "Ilan ang paa ng manok at ng pato sa bukid",
+              "Anong kulay ang paborito mo at ng iyong pamilya",
+              "Wala"
+            ],
+            "correct_answer": "Sino, Ano, Saan, Kailan, Bakit, Paano"
+          },
+          {
+            "question": "Bakit mahalaga ang ulat-panahon?",
+            "options": [
+              "para tayo ay handa",
+              "para tayo ay mapahamak sa bagyo",
+              "para may mapanood lang sa TV",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "para tayo ay handa"
+          },
+          {
+            "question": "May Signal No. 2 sa inyong lugar. Ano ang dapat gawin?",
+            "options": [
+              "manatili sa bahay at makinig ng balita",
+              "lumabas at maglaro sa ulan at hangin",
+              "pumunta sa dagat para manood ng alon",
+              "matulog"
+            ],
+            "correct_answer": "manatili sa bahay at makinig ng balita"
+          },
+          {
+            "question": "Alin ang balita?",
+            "options": [
+              "Nagbukas ang bagong paaralan sa bayan kahapon.",
+              "Sa malayong kaharian, may isang dragon.",
+              "Bugtong-bugtong, may ulo walang buhok.",
+              "Tayo nang maglaro."
+            ],
+            "correct_answer": "Nagbukas ang bagong paaralan sa bayan kahapon."
+          },
+          {
+            "question": "Saan pa makikita ang balita?",
+            "options": [
+              "sa diyaryo",
+              "sa loob ng sapatos",
+              "sa ilalim ng unan",
+              "sa ulap"
+            ],
+            "correct_answer": "sa diyaryo"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"maaraw\"?",
+            "options": [
+              "may sikat ng araw",
+              "malakas ang ulan at may baha",
+              "may bagyo at malakas ang hangin",
+              "madilim"
+            ],
+            "correct_answer": "may sikat ng araw"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌞🌙 Science — Day and Night\n\n## 🌍 Why Do We Have Day and Night?\nThe **Earth spins** (rotates) like a top. 🌀\n- The side **facing the Sun** has **day** ☀️\n- The side **away from the Sun** has **night** 🌙\n\n## ⏰ How Long?\nOne full spin takes about **24 hours** = **1 day**.\n\n## 🌅 Sunrise and Sunset\n- The Sun **seems** to **rise in the east** 🌄\n- And **set in the west** 🌇\n- (It's really the **Earth** that moves!)\n\n## 🦉 Day and Night Animals\n- **Day:** chickens, butterflies 🐓\n- **Night:** owls, bats 🦉\n\n**Key words:** rotate, day, night, sunrise, sunset",
+        "quiz": [
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "the Earth spinning",
+              "the Sun turning off at night",
+              "clouds covering the Sun every evening",
+              "the Moon"
+            ],
+            "correct_answer": "the Earth spinning"
+          },
+          {
+            "question": "Which side of the Earth has day?",
+            "options": [
+              "the side facing the Sun",
+              "the side away from the Sun",
+              "the side near the Moon",
+              "the bottom side only"
+            ],
+            "correct_answer": "the side facing the Sun"
+          },
+          {
+            "question": "Which side of the Earth has night?",
+            "options": [
+              "the side away from the Sun",
+              "the side facing the Sun",
+              "the side with the most clouds",
+              "the top"
+            ],
+            "correct_answer": "the side away from the Sun"
+          },
+          {
+            "question": "How long does one full spin of the Earth take?",
+            "options": [
+              "about 24 hours",
+              "about 1 hour",
+              "about 1 week",
+              "about 1 year"
+            ],
+            "correct_answer": "about 24 hours"
+          },
+          {
+            "question": "Another word for spinning is ___.",
+            "options": [
+              "rotating",
+              "jumping",
+              "melting",
+              "sleeping"
+            ],
+            "correct_answer": "rotating"
+          },
+          {
+            "question": "Where does the Sun seem to rise?",
+            "options": [
+              "in the east",
+              "in the west",
+              "in the south",
+              "under the sea"
+            ],
+            "correct_answer": "in the east"
+          },
+          {
+            "question": "Where does the Sun seem to set?",
+            "options": [
+              "in the west",
+              "in the east",
+              "in the north",
+              "on the Moon"
+            ],
+            "correct_answer": "in the west"
+          },
+          {
+            "question": "Does the Sun really move around the Earth each day?",
+            "options": [
+              "no, the Earth spins",
+              "yes, it runs around us every day",
+              "yes, but only on Sundays",
+              "nobody knows"
+            ],
+            "correct_answer": "no, the Earth spins"
+          },
+          {
+            "question": "Which animal is awake at night?",
+            "options": [
+              "owl",
+              "chicken",
+              "butterfly",
+              "carabao"
+            ],
+            "correct_answer": "owl"
+          },
+          {
+            "question": "Which animal is awake during the day?",
+            "options": [
+              "chicken",
+              "owl",
+              "bat",
+              "firefly"
+            ],
+            "correct_answer": "chicken"
+          },
+          {
+            "question": "When it is day in the Philippines, it is night in some other countries. Why?",
+            "options": [
+              "they are on the other side of the Earth",
+              "the Sun shines on every country at once",
+              "those countries have no Sun at all",
+              "they sleep early"
+            ],
+            "correct_answer": "they are on the other side of the Earth"
+          },
+          {
+            "question": "What do we call the time the Sun appears in the morning?",
+            "options": [
+              "sunrise",
+              "sunset",
+              "midnight",
+              "noon"
+            ],
+            "correct_answer": "sunrise"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🤝 Makabansa — Pagtutulungan Bilang Pilipino\n\nAng **bayanihan** ay ang **pagtutulungan** ng mga Pilipino. 🏠🙌\n\n## 🏠 Halimbawa ng Bayanihan\n- Noon, **binubuhat ng mga kapitbahay ang bahay kubo** para ilipat\n- Ngayon: **pagtulong sa nasalanta ng bagyo**, **paglilinis ng barangay**, **pagbibigay ng donasyon** 📦\n\n## 🙌 Paano Tayo Makatutulong?\n- **Magbahagi** ng pagkain o damit\n- **Tumulong** sa gawaing pampamayanan\n- **Makiisa** sa **community pantry** 🥫\n- **Sumunod** sa mga patakaran\n\n## 💪 Bakit Mahalaga?\n**Nagiging magaan** ang mabigat na gawain. Nagiging **matatag** ang komunidad.\n\n**Mahahalagang salita:** bayanihan, pagtutulungan, donasyon, komunidad",
+        "quiz": [
+          {
+            "question": "Ano ang bayanihan?",
+            "options": [
+              "pagtutulungan ng mga Pilipino",
+              "isang pagkain na niluluto tuwing Pasko",
+              "isang laro na nilalaro tuwing pista",
+              "isang awit"
+            ],
+            "correct_answer": "pagtutulungan ng mga Pilipino"
+          },
+          {
+            "question": "Ano ang binubuhat noon sa bayanihan?",
+            "options": [
+              "bahay kubo",
+              "malaking bato sa ilog",
+              "kotse sa kalsada",
+              "kalabaw"
+            ],
+            "correct_answer": "bahay kubo"
+          },
+          {
+            "question": "Alin ang halimbawa ng bayanihan ngayon?",
+            "options": [
+              "pagtulong sa nasalanta ng bagyo",
+              "pag-iwas sa kapitbahay na may problema",
+              "pagtatapon ng basura sa kalye",
+              "pag-aaway"
+            ],
+            "correct_answer": "pagtulong sa nasalanta ng bagyo"
+          },
+          {
+            "question": "Ano ang community pantry?",
+            "options": [
+              "lugar kung saan nagbabahagi ng pagkain",
+              "isang tindahan na nagbebenta ng mamahaling laruan",
+              "isang paaralan para sa mga hayop",
+              "isang ospital"
+            ],
+            "correct_answer": "lugar kung saan nagbabahagi ng pagkain"
+          },
+          {
+            "question": "Paano ka makatutulong sa nasalanta ng baha?",
+            "options": [
+              "magbigay ng damit o pagkain",
+              "pagtawanan sila dahil basa ang kanilang bahay",
+              "huwag silang pansinin at maglaro ka na lang",
+              "magtago"
+            ],
+            "correct_answer": "magbigay ng damit o pagkain"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtutulungan?",
+            "options": [
+              "gumagaan ang mabigat na gawain",
+              "bumibigat ang trabaho ng bawat isa",
+              "nag-aaway ang mga tao",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "gumagaan ang mabigat na gawain"
+          },
+          {
+            "question": "May paglilinis sa barangay. Ano ang gagawin mo?",
+            "options": [
+              "sumali at tumulong",
+              "manood lang habang kumakain ng meryenda",
+              "magkalat pa para may linisin sila",
+              "matulog"
+            ],
+            "correct_answer": "sumali at tumulong"
+          },
+          {
+            "question": "Ano ang donasyon?",
+            "options": [
+              "bagay na ibinibigay para tumulong",
+              "bagay na ninanakaw sa kapitbahay",
+              "bagay na ibinebenta nang mahal",
+              "utang"
+            ],
+            "correct_answer": "bagay na ibinibigay para tumulong"
+          },
+          {
+            "question": "Alin ang HINDI pagtutulungan?",
+            "options": [
+              "pagdamot sa nangangailangan",
+              "pagbabahagi ng pagkain",
+              "pagtulong sa kapitbahay",
+              "pagsali sa paglilinis"
+            ],
+            "correct_answer": "pagdamot sa nangangailangan"
+          },
+          {
+            "question": "Paano nagiging matatag ang komunidad?",
+            "options": [
+              "sa pagtutulungan",
+              "sa pag-aaway ng mga kapitbahay araw-araw",
+              "sa pagiging makasarili ng bawat isa",
+              "sa pag-iwas"
+            ],
+            "correct_answer": "sa pagtutulungan"
+          },
+          {
+            "question": "Nahulog ang mga gamit ng matanda sa daan. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang pulutin",
+              "dumaan lang at huwag tumingin sa kaniya",
+              "pagtawanan siya kasama ng mga kaibigan",
+              "kunin ang gamit"
+            ],
+            "correct_answer": "tulungan siyang pulutin"
+          },
+          {
+            "question": "Sino ang dapat magtulungan?",
+            "options": [
+              "lahat tayo",
+              "ang mga mayayaman lamang sa bayan",
+              "ang mga guro lamang sa paaralan",
+              "walang dapat"
+            ],
+            "correct_answer": "lahat tayo"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🔐 Computer — Strong Passwords\n\nA **password** is a **secret word** that keeps your accounts **safe**. 🗝️\n\n## 💪 A Strong Password\n- Is **long** (at least **8 characters**)\n- Mixes **BIG and small letters**, **numbers**, and **symbols** (!, #, @)\n- Example: **Mango#Tree27!** 🥭🌳\n\n## 🚫 A Weak Password\n- **123456**, **password**, your **name**, your **birthday**\n\n## 🤫 Keep It Secret\n- **Don't share** it with friends\n- Only tell your **parents or guardian**\n- **Don't write** it where others can see\n\n**Key words:** password, strong, weak, symbol, secret",
+        "quiz": [
+          {
+            "question": "What is a password?",
+            "options": [
+              "a secret word that keeps accounts safe",
+              "the name of your favorite game character",
+              "a picture you draw on the computer",
+              "a song"
+            ],
+            "correct_answer": "a secret word that keeps accounts safe"
+          },
+          {
+            "question": "Which password is the strongest?",
+            "options": [
+              "Mango#Tree27!",
+              "123456",
+              "password",
+              "abc"
+            ],
+            "correct_answer": "Mango#Tree27!"
+          },
+          {
+            "question": "Which password is weak?",
+            "options": [
+              "123456",
+              "Sun!Rise8Ok",
+              "Blue#Fish42",
+              "Tala@Sky99"
+            ],
+            "correct_answer": "123456"
+          },
+          {
+            "question": "How long should a strong password be?",
+            "options": [
+              "at least 8 characters",
+              "only 1 or 2 letters",
+              "exactly 3 numbers",
+              "no letters"
+            ],
+            "correct_answer": "at least 8 characters"
+          },
+          {
+            "question": "Which of these is a symbol?",
+            "options": [
+              "#",
+              "A",
+              "7",
+              "b"
+            ],
+            "correct_answer": "#"
+          },
+          {
+            "question": "Who can you tell your password to?",
+            "options": [
+              "your parents or guardian",
+              "all your classmates at school",
+              "a stranger you met in an online game",
+              "anyone"
+            ],
+            "correct_answer": "your parents or guardian"
+          },
+          {
+            "question": "Why is your birthday a bad password?",
+            "options": [
+              "others can guess it easily",
+              "it is too long to type every time",
+              "it has too many symbols in it",
+              "it is fine"
+            ],
+            "correct_answer": "others can guess it easily"
+          },
+          {
+            "question": "Your friend asks for your password. What should you say?",
+            "options": [
+              "\"Sorry, it's a secret.\"",
+              "\"Sure, here it is!\" and tell them right away",
+              "Write it on the board for the whole class",
+              "Shout it"
+            ],
+            "correct_answer": "\"Sorry, it's a secret.\""
+          },
+          {
+            "question": "Where should you NOT write your password?",
+            "options": [
+              "on a sticky note on the screen",
+              "nowhere, keep it in your memory or with a parent",
+              "in a safe place only your parents know",
+              "in your mind"
+            ],
+            "correct_answer": "on a sticky note on the screen"
+          },
+          {
+            "question": "A strong password mixes ___.",
+            "options": [
+              "letters, numbers and symbols",
+              "only the same letter again and again",
+              "only your first name in small letters",
+              "only zeros"
+            ],
+            "correct_answer": "letters, numbers and symbols"
+          },
+          {
+            "question": "Which is a good tip for passwords?",
+            "options": [
+              "keep it secret",
+              "use \"password\" as your password",
+              "share it with your best friend",
+              "use 1111"
+            ],
+            "correct_answer": "keep it secret"
+          },
+          {
+            "question": "Why do we need strong passwords?",
+            "options": [
+              "to keep our accounts safe",
+              "to make the computer faster and louder",
+              "to change the color of the screen",
+              "no reason"
+            ],
+            "correct_answer": "to keep our accounts safe"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 📚 GMRC — Pagtitiyaga sa Pag-aaral\n\nAng **pagtitiyaga** ay ang **hindi pagsuko** kahit **mahirap**. 💪\n\n## 🐢 Ano ang Ginagawa ng Matiyaga?\n- **Inuulit** ang aralin hanggang maintindihan\n- **Nagtatanong** kapag hindi alam ✋\n- **Tinatapos** ang takdang-aralin\n- **Nagpapraktis** araw-araw\n- **Hindi agad sumusuko** kapag nagkamali\n\n## 💬 Sabihin sa Sarili\n- *\"Kaya ko ito!\"*\n- *\"Susubukan ko ulit.\"*\n- *\"Natututo ako sa pagkakamali.\"*\n\n## 🌟 Bunga ng Pagtitiyaga\n**Pagkatuto**, **mataas na marka**, at **tiwala sa sarili**!\n\n**Mahahalagang salita:** pagtitiyaga, pagsisikap, hindi pagsuko",
+        "quiz": [
+          {
+            "question": "Ano ang pagtitiyaga?",
+            "options": [
+              "hindi pagsuko kahit mahirap",
+              "pagtigil agad kapag nahirapan sa aralin",
+              "pag-iyak at pagsigaw kapag mali",
+              "pagtulog"
+            ],
+            "correct_answer": "hindi pagsuko kahit mahirap"
+          },
+          {
+            "question": "Hindi mo naintindihan ang aralin. Ano ang gagawin mo?",
+            "options": [
+              "magtanong sa guro",
+              "umuwi na lang at huwag nang pumasok kailanman",
+              "itapon ang aklat sa basurahan",
+              "umiyak"
+            ],
+            "correct_answer": "magtanong sa guro"
+          },
+          {
+            "question": "Ano ang sasabihin mo sa sarili kapag nahihirapan?",
+            "options": [
+              "\"Kaya ko ito!\"",
+              "\"Ayoko na, susuko na ako agad.\"",
+              "\"Hindi ako matututo kahit kailan.\"",
+              "\"Bahala na\""
+            ],
+            "correct_answer": "\"Kaya ko ito!\""
+          },
+          {
+            "question": "Nagkamali ka sa pagsusulit. Ano ang gagawin mo?",
+            "options": [
+              "pag-aralan ang mali at subukan ulit",
+              "itago ang papel at huwag nang mag-aral",
+              "sisihin ang katabi mo sa pagkakamali",
+              "sumuko"
+            ],
+            "correct_answer": "pag-aralan ang mali at subukan ulit"
+          },
+          {
+            "question": "Paano mo maipapakita ang pagtitiyaga sa pagbasa?",
+            "options": [
+              "magpraktis araw-araw",
+              "magbasa lang isang beses sa isang taon",
+              "huwag nang magbasa dahil mahirap",
+              "magpabasa sa iba"
+            ],
+            "correct_answer": "magpraktis araw-araw"
+          },
+          {
+            "question": "Ano ang bunga ng pagtitiyaga?",
+            "options": [
+              "pagkatuto",
+              "pagkalimot sa lahat ng aralin",
+              "mababang marka palagi",
+              "wala"
+            ],
+            "correct_answer": "pagkatuto"
+          },
+          {
+            "question": "Mahirap ang takdang-aralin mo sa Math. Ano ang gagawin mo?",
+            "options": [
+              "subukan nang paulit-ulit",
+              "kopyahin ang sagot ng kaklase mo",
+              "huwag na lang gawin at maglaro",
+              "punitin"
+            ],
+            "correct_answer": "subukan nang paulit-ulit"
+          },
+          {
+            "question": "Alin ang HINDI pagtitiyaga?",
+            "options": [
+              "pagsuko agad",
+              "pag-uulit ng aralin",
+              "pagtatanong sa guro",
+              "pagpapraktis"
+            ],
+            "correct_answer": "pagsuko agad"
+          },
+          {
+            "question": "Bakit mahalaga ang pagkakamali?",
+            "options": [
+              "natututo tayo rito",
+              "dahil nakakahiya ito at dapat itago",
+              "dahil hindi na tayo dapat sumubok ulit",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "natututo tayo rito"
+          },
+          {
+            "question": "Nahihirapan ang kaibigan mo sa pagsulat. Ano ang sasabihin mo?",
+            "options": [
+              "\"Kaya mo iyan, subukan mo ulit!\"",
+              "\"Ang pangit ng sulat mo, tigil na.\"",
+              "\"Huwag ka nang sumubok kahit kailan.\"",
+              "Wala"
+            ],
+            "correct_answer": "\"Kaya mo iyan, subukan mo ulit!\""
+          },
+          {
+            "question": "Sino ang matiyaga?",
+            "options": [
+              "si Ben na nagpapraktis araw-araw",
+              "si Leo na tumigil agad nang nahirapan",
+              "si Ana na nagkopya ng sagot ng iba",
+              "walang matiyaga"
+            ],
+            "correct_answer": "si Ben na nagpapraktis araw-araw"
+          },
+          {
+            "question": "Ano ang naidudulot ng pagtitiyaga sa sarili?",
+            "options": [
+              "tiwala sa sarili",
+              "takot at hiya sa lahat ng bagay",
+              "katamaran sa bawat gawain",
+              "wala"
+            ],
+            "correct_answer": "tiwala sa sarili"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Conclusion** = facts from the text + what you know\n- Read the facts → think → decide what they show\n- Check: is it supported by facts? does it make sense?\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "To draw a conclusion, you use facts and ___.",
+            "options": [
+              "what you already know",
+              "the title of the next book",
+              "the number of pages",
+              "a random guess"
+            ],
+            "correct_answer": "what you already know"
+          },
+          {
+            "question": "Owls have big eyes and hunt in the dark. What can you conclude?",
+            "options": [
+              "Owls can see well at night.",
+              "Owls cannot see anything at all.",
+              "Owls sleep all night long.",
+              "Owls eat grass."
+            ],
+            "correct_answer": "Owls can see well at night."
+          },
+          {
+            "question": "Frogs lay eggs in water. Tadpoles live in water. What can you conclude?",
+            "options": [
+              "Frogs need water to grow.",
+              "Frogs live only in deserts with no water.",
+              "Tadpoles can fly in the sky.",
+              "Frogs are birds."
+            ],
+            "correct_answer": "Frogs need water to grow."
+          },
+          {
+            "question": "Which kind of text gives facts?",
+            "options": [
+              "informational text",
+              "a fairy tale with talking animals and magic",
+              "a rhyming poem about the moon",
+              "a joke"
+            ],
+            "correct_answer": "informational text"
+          },
+          {
+            "question": "A conclusion that has no facts to support it is ___.",
+            "options": [
+              "not a good conclusion",
+              "the best kind of conclusion to write",
+              "always correct no matter what",
+              "funny"
+            ],
+            "correct_answer": "not a good conclusion"
+          },
+          {
+            "question": "Cactus plants store water in their stems. What can you conclude?",
+            "options": [
+              "Cactus plants can live where it is dry.",
+              "Cactus plants need rain every hour.",
+              "Cactus plants live underwater.",
+              "Cactus plants have no stems."
+            ],
+            "correct_answer": "Cactus plants can live where it is dry."
+          },
+          {
+            "question": "The ground is wet and people carry umbrellas. What can you conclude?",
+            "options": [
+              "It rained.",
+              "It is a hot, dry day with no clouds.",
+              "It snowed in Manila.",
+              "Nobody is outside."
+            ],
+            "correct_answer": "It rained."
+          },
+          {
+            "question": "What should you do after reading the facts?",
+            "options": [
+              "think about what they show",
+              "forget them right away",
+              "skip to the end without thinking",
+              "close the book"
+            ],
+            "correct_answer": "think about what they show"
+          },
+          {
+            "question": "Dogs can smell things far away. Police use dogs to find lost people. What can you conclude?",
+            "options": [
+              "Dogs' noses help them find people.",
+              "Dogs cannot smell anything at all.",
+              "Police dogs are cats.",
+              "Dogs hate people."
+            ],
+            "correct_answer": "Dogs' noses help them find people."
+          },
+          {
+            "question": "Facts that help you figure something out are called ___.",
+            "options": [
+              "clues",
+              "titles",
+              "pictures",
+              "covers"
+            ],
+            "correct_answer": "clues"
+          },
+          {
+            "question": "Whales breathe air through a hole on top of their heads. What can you conclude?",
+            "options": [
+              "Whales must come up to breathe.",
+              "Whales breathe water like fish all day.",
+              "Whales never swim to the top.",
+              "Whales live on land."
+            ],
+            "correct_answer": "Whales must come up to breathe."
+          },
+          {
+            "question": "Which is a fact, not a conclusion?",
+            "options": [
+              "Bees make honey.",
+              "Bees must be very hardworking because they make honey.",
+              "Bees probably like flowers best.",
+              "Bees seem busy."
+            ],
+            "correct_answer": "Bees make honey."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- **Elapsed time** = time from start to end\n- 60 minutes = 1 hour · 30 minutes = half hour · 15 minutes = quarter hour\n- Count hours first, then minutes\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Start: 6:00 AM. End: 9:00 AM. How much time passed?",
+            "options": [
+              "3 hours",
+              "9 hours",
+              "6 hours",
+              "15 hours"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "Start: 4:00 PM. End: 4:45 PM. How much time passed?",
+            "options": [
+              "45 minutes",
+              "4 hours",
+              "1 hour",
+              "15 minutes"
+            ],
+            "correct_answer": "45 minutes"
+          },
+          {
+            "question": "Start: 10:00 AM. End: 12:30 PM. How much time passed?",
+            "options": [
+              "2 hours 30 minutes",
+              "12 hours",
+              "1 hour 30 minutes",
+              "3 hours"
+            ],
+            "correct_answer": "2 hours 30 minutes"
+          },
+          {
+            "question": "How many minutes are in 2 hours?",
+            "options": [
+              "120",
+              "60",
+              "200",
+              "20"
+            ],
+            "correct_answer": "120"
+          },
+          {
+            "question": "A game starts at 5:00 PM and lasts 30 minutes. When does it end?",
+            "options": [
+              "5:30 PM",
+              "5:03 PM",
+              "6:30 PM",
+              "4:30 PM"
+            ],
+            "correct_answer": "5:30 PM"
+          },
+          {
+            "question": "A trip starts at 7:00 AM and takes 3 hours. When does it end?",
+            "options": [
+              "10:00 AM",
+              "4:00 AM",
+              "7:03 AM",
+              "9:00 AM"
+            ],
+            "correct_answer": "10:00 AM"
+          },
+          {
+            "question": "Recess is from 9:30 to 9:45. How long is recess?",
+            "options": [
+              "15 minutes",
+              "30 minutes",
+              "45 minutes",
+              "9 minutes"
+            ],
+            "correct_answer": "15 minutes"
+          },
+          {
+            "question": "Which is longer?",
+            "options": [
+              "1 hour",
+              "45 minutes",
+              "30 minutes",
+              "15 minutes"
+            ],
+            "correct_answer": "1 hour"
+          },
+          {
+            "question": "You started homework at 3:15 PM and finished at 4:00 PM. How long did it take?",
+            "options": [
+              "45 minutes",
+              "15 minutes",
+              "1 hour",
+              "4 hours"
+            ],
+            "correct_answer": "45 minutes"
+          },
+          {
+            "question": "Start: 8:00 PM. Sleep for 10 hours. Wake-up time?",
+            "options": [
+              "6:00 AM",
+              "10:00 AM",
+              "8:10 PM",
+              "4:00 AM"
+            ],
+            "correct_answer": "6:00 AM"
+          },
+          {
+            "question": "A cake bakes for 40 minutes. It went in at 1:10 PM. When is it done?",
+            "options": [
+              "1:50 PM",
+              "1:40 PM",
+              "2:10 PM",
+              "1:30 PM"
+            ],
+            "correct_answer": "1:50 PM"
+          },
+          {
+            "question": "Three quarter hours is ___ minutes.",
+            "options": [
+              "45",
+              "30",
+              "15",
+              "75"
+            ],
+            "correct_answer": "45"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Ulat-panahon:** lagay ng panahon mula sa PAGASA (maaraw, maulan, bagyo)\n- **Balita:** bagong impormasyon — Sino, Ano, Saan, Kailan, Bakit, Paano\n- Makikita sa diyaryo, radyo, TV at internet\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan nanggagaling ang ulat-panahon sa Pilipinas?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "LTO",
+              "DSWD"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "\"Maaraw bukas sa buong Visayas.\" Ano ito?",
+            "options": [
+              "ulat-panahon",
+              "balita tungkol sa isang paligsahan",
+              "bugtong",
+              "tula"
+            ],
+            "correct_answer": "ulat-panahon"
+          },
+          {
+            "question": "\"Nanalo ang ating koponan sa paligsahan kahapon.\" Ano ito?",
+            "options": [
+              "balita",
+              "ulat-panahon",
+              "bugtong",
+              "awit"
+            ],
+            "correct_answer": "balita"
+          },
+          {
+            "question": "Maaraw at mainit daw bukas. Ano ang dapat dalhin?",
+            "options": [
+              "tubig at sombrero",
+              "makapal na jacket at bota",
+              "kumot at unan",
+              "wala"
+            ],
+            "correct_answer": "tubig at sombrero"
+          },
+          {
+            "question": "May bagyo raw na darating. Ano ang dapat gawin ng pamilya?",
+            "options": [
+              "maghanda ng pagkain, tubig at flashlight",
+              "pumunta sa tabing-dagat para manood",
+              "maglaro sa labas buong araw",
+              "huwag pansinin"
+            ],
+            "correct_answer": "maghanda ng pagkain, tubig at flashlight"
+          },
+          {
+            "question": "Ano ang sinasagot ng tanong na \"Saan?\"",
+            "options": [
+              "lugar ng pangyayari",
+              "oras ng pangyayari",
+              "dahilan ng pangyayari",
+              "pangalan ng tao"
+            ],
+            "correct_answer": "lugar ng pangyayari"
+          },
+          {
+            "question": "Ano ang sinasagot ng tanong na \"Kailan?\"",
+            "options": [
+              "oras o araw ng pangyayari",
+              "lugar ng pangyayari sa mapa",
+              "pangalan ng mga tao sa balita",
+              "wala"
+            ],
+            "correct_answer": "oras o araw ng pangyayari"
+          },
+          {
+            "question": "Bakit tayo nakikinig ng balita?",
+            "options": [
+              "para malaman ang nangyayari",
+              "para makatulog agad sa gabi",
+              "para lang may ingay sa bahay",
+              "hindi kailangan"
+            ],
+            "correct_answer": "para malaman ang nangyayari"
+          },
+          {
+            "question": "Saan mo mababasa ang balita sa umaga?",
+            "options": [
+              "sa diyaryo",
+              "sa loob ng kaldero sa kusina",
+              "sa ilalim ng kama",
+              "sa ulap"
+            ],
+            "correct_answer": "sa diyaryo"
+          },
+          {
+            "question": "\"Mahangin at maulap sa hapon.\" Ano ang ibig sabihin?",
+            "options": [
+              "malakas ang hangin at maraming ulap",
+              "mainit at walang ulap sa buong langit",
+              "may niyebe sa buong bansa",
+              "madilim buong araw"
+            ],
+            "correct_answer": "malakas ang hangin at maraming ulap"
+          },
+          {
+            "question": "Ano ang tawag sa signal na sinasabi ng PAGASA kapag may bagyo?",
+            "options": [
+              "signal ng bagyo",
+              "signal ng cellphone",
+              "signal ng trapiko",
+              "signal ng radyo"
+            ],
+            "correct_answer": "signal ng bagyo"
+          },
+          {
+            "question": "Ano ang mabuting gawin pagkatapos marinig ang balita tungkol sa bagyo?",
+            "options": [
+              "sabihan ang pamilya at maghanda",
+              "itago ito sa lahat ng tao sa bahay",
+              "matulog at kalimutan na lang",
+              "maglaro"
+            ],
+            "correct_answer": "sabihan ang pamilya at maghanda"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Earth **rotates** (spins) → day and night\n- Facing the Sun = **day** · away from the Sun = **night**\n- One spin ≈ **24 hours**\n- Sun seems to rise in the **east**, set in the **west**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What does the Earth do to make day and night?",
+            "options": [
+              "it spins",
+              "it stops moving every evening",
+              "it hides behind the Moon",
+              "it melts"
+            ],
+            "correct_answer": "it spins"
+          },
+          {
+            "question": "When your side of the Earth faces the Sun, it is ___.",
+            "options": [
+              "day",
+              "night",
+              "midnight with no light at all",
+              "winter"
+            ],
+            "correct_answer": "day"
+          },
+          {
+            "question": "When your side of the Earth faces away from the Sun, it is ___.",
+            "options": [
+              "night",
+              "day",
+              "noon",
+              "sunrise"
+            ],
+            "correct_answer": "night"
+          },
+          {
+            "question": "About how many hours are in one day?",
+            "options": [
+              "24",
+              "12",
+              "60",
+              "7"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "In which direction does the Sun set?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "up"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "In which direction does the Sun rise?",
+            "options": [
+              "east",
+              "west",
+              "south",
+              "down"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "What do we call it when the Sun goes down in the evening?",
+            "options": [
+              "sunset",
+              "sunrise",
+              "noon",
+              "breakfast"
+            ],
+            "correct_answer": "sunset"
+          },
+          {
+            "question": "Which animal sleeps in the day and flies at night?",
+            "options": [
+              "bat",
+              "chicken",
+              "dog",
+              "cow"
+            ],
+            "correct_answer": "bat"
+          },
+          {
+            "question": "Which object really moves to cause sunrise?",
+            "options": [
+              "the Earth",
+              "the Sun",
+              "the clouds",
+              "the stars"
+            ],
+            "correct_answer": "the Earth"
+          },
+          {
+            "question": "A flashlight shines on a spinning ball. Which part is lit?",
+            "options": [
+              "the side facing the light",
+              "the side away from the light",
+              "the whole ball at the same time",
+              "no part"
+            ],
+            "correct_answer": "the side facing the light"
+          },
+          {
+            "question": "When it is noon in Manila, what might it be on the opposite side of the Earth?",
+            "options": [
+              "night",
+              "noon too",
+              "sunrise on the same street",
+              "lunch time everywhere"
+            ],
+            "correct_answer": "night"
+          },
+          {
+            "question": "Another word for the Earth's spinning is ___.",
+            "options": [
+              "rotation",
+              "vacation",
+              "decoration",
+              "station"
+            ],
+            "correct_answer": "rotation"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- **Bayanihan** = pagtutulungan ng mga Pilipino\n- Noon: pagbuhat ng bahay kubo · Ngayon: tulong sa nasalanta, paglilinis, community pantry\n- Gumagaan ang gawain, tumatatag ang komunidad\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa pagtutulungan ng mga Pilipino?",
+            "options": [
+              "bayanihan",
+              "pista",
+              "sabong",
+              "palengke"
+            ],
+            "correct_answer": "bayanihan"
+          },
+          {
+            "question": "Ano ang ginagawa ng mga kapitbahay noon sa bayanihan?",
+            "options": [
+              "binubuhat ang bahay kubo",
+              "nag-aaway tungkol sa lupa",
+              "nagtatago sa isa't isa",
+              "natutulog"
+            ],
+            "correct_answer": "binubuhat ang bahay kubo"
+          },
+          {
+            "question": "Ano ang makikita sa community pantry?",
+            "options": [
+              "pagkain na libreng kunin",
+              "mamahaling alahas na ibinebenta",
+              "mga laruan na bawal hawakan",
+              "basura"
+            ],
+            "correct_answer": "pagkain na libreng kunin"
+          },
+          {
+            "question": "Nasunugan ang isang pamilya sa barangay. Paano makatutulong?",
+            "options": [
+              "magbigay ng damit at pagkain",
+              "pagtawanan sila at huwag lapitan",
+              "sabihing kasalanan nila ang nangyari",
+              "wala"
+            ],
+            "correct_answer": "magbigay ng damit at pagkain"
+          },
+          {
+            "question": "Ano ang nangyayari sa mabigat na gawain kapag nagtulungan?",
+            "options": [
+              "gumagaan",
+              "bumibigat lalo",
+              "hindi natatapos kahit kailan",
+              "nasisira"
+            ],
+            "correct_answer": "gumagaan"
+          },
+          {
+            "question": "Alin ang nagpapakita ng bayanihan?",
+            "options": [
+              "sama-samang paglilinis ng kanal",
+              "pagtatapon ng basura sa kanal ng kapitbahay",
+              "pagdamot ng pagkain sa nagugutom",
+              "pag-iwas"
+            ],
+            "correct_answer": "sama-samang paglilinis ng kanal"
+          },
+          {
+            "question": "Ano ang dapat gawin sa community pantry?",
+            "options": [
+              "kumuha lang ng kailangan",
+              "kunin ang lahat para sa sarili mo",
+              "sirain ang mga lalagyan",
+              "magtapon ng basura"
+            ],
+            "correct_answer": "kumuha lang ng kailangan"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa bayanihan?",
+            "options": [
+              "tumulong sa abot ng kaya",
+              "manood lang at magreklamo sa matatanda",
+              "magtago kapag may gawain",
+              "matulog"
+            ],
+            "correct_answer": "tumulong sa abot ng kaya"
+          },
+          {
+            "question": "Ano ang naidudulot ng bayanihan sa komunidad?",
+            "options": [
+              "pagkakaisa",
+              "away at gulo sa bawat kalye",
+              "lungkot at takot sa lahat",
+              "wala"
+            ],
+            "correct_answer": "pagkakaisa"
+          },
+          {
+            "question": "Bakit nagbibigay tayo ng donasyon?",
+            "options": [
+              "para makatulong sa nangangailangan",
+              "para magmukhang mayaman sa lahat",
+              "para ibenta ulit ang mga gamit",
+              "walang dahilan"
+            ],
+            "correct_answer": "para makatulong sa nangangailangan"
+          },
+          {
+            "question": "Sino ang maaaring makiisa sa bayanihan?",
+            "options": [
+              "lahat ng tao",
+              "ang mga kapitan lamang ng barangay",
+              "ang mga matatanda lamang",
+              "walang maaari"
+            ],
+            "correct_answer": "lahat ng tao"
+          },
+          {
+            "question": "Anong ugali ang kabaligtaran ng bayanihan?",
+            "options": [
+              "pagiging makasarili",
+              "pagiging matulungin",
+              "pagiging mabait",
+              "pagiging masipag"
+            ],
+            "correct_answer": "pagiging makasarili"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Strong password: at least 8 characters, BIG + small letters, numbers, symbols\n- Weak: 123456, password, your name, your birthday\n- Keep it secret; only share with your parents or guardian\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What keeps your online account safe?",
+            "options": [
+              "a strong password",
+              "a funny profile picture",
+              "a long username with your full name",
+              "a bright screen"
+            ],
+            "correct_answer": "a strong password"
+          },
+          {
+            "question": "Which is a strong password?",
+            "options": [
+              "Rain#Boot5Go!",
+              "111111",
+              "qwerty",
+              "tala"
+            ],
+            "correct_answer": "Rain#Boot5Go!"
+          },
+          {
+            "question": "Which should NOT be in your password?",
+            "options": [
+              "your name",
+              "a symbol like @",
+              "a number like 7",
+              "a big letter"
+            ],
+            "correct_answer": "your name"
+          },
+          {
+            "question": "What is the smallest number of characters for a strong password?",
+            "options": [
+              "8",
+              "1",
+              "3",
+              "2"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which is a big (capital) letter?",
+            "options": [
+              "M",
+              "m",
+              "5",
+              "!"
+            ],
+            "correct_answer": "M"
+          },
+          {
+            "question": "A classmate wants to log in using your password. What do you do?",
+            "options": [
+              "say no and keep it secret",
+              "give it so they will like you more",
+              "post it in the class group chat",
+              "write it on their hand"
+            ],
+            "correct_answer": "say no and keep it secret"
+          },
+          {
+            "question": "Who may know your password?",
+            "options": [
+              "your parent or guardian",
+              "everyone in your online game",
+              "a stranger who says he is your friend",
+              "your whole class"
+            ],
+            "correct_answer": "your parent or guardian"
+          },
+          {
+            "question": "Why is \"123456\" a bad password?",
+            "options": [
+              "it is easy to guess",
+              "it is too long and hard to remember",
+              "it has too many letters in it",
+              "it is perfect"
+            ],
+            "correct_answer": "it is easy to guess"
+          },
+          {
+            "question": "If someone learns your password, what should you do?",
+            "options": [
+              "tell a parent and change it",
+              "keep using it and say nothing",
+              "share it with more friends too",
+              "delete the computer"
+            ],
+            "correct_answer": "tell a parent and change it"
+          },
+          {
+            "question": "Which password mixes letters, numbers and symbols?",
+            "options": [
+              "Star@Fish88",
+              "starfish",
+              "88888888",
+              "STARFISH"
+            ],
+            "correct_answer": "Star@Fish88"
+          },
+          {
+            "question": "Where is the best place to keep your password?",
+            "options": [
+              "in your memory or with a parent",
+              "on a paper taped to the screen",
+              "written on your school bag",
+              "on the classroom wall"
+            ],
+            "correct_answer": "in your memory or with a parent"
+          },
+          {
+            "question": "A strong password is like a ___.",
+            "options": [
+              "strong lock on a door",
+              "door with no lock at all",
+              "window left wide open all night",
+              "open gate"
+            ],
+            "correct_answer": "strong lock on a door"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- **Pagtitiyaga:** hindi pagsuko kahit mahirap\n- Ulitin ang aralin · magtanong · magpraktis · tapusin ang takdang-aralin\n- \"Kaya ko ito!\" · \"Susubukan ko ulit.\"\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng batang matiyaga kapag mahirap ang aralin?",
+            "options": [
+              "inuulit ito hanggang maintindihan",
+              "iniiwan ito at naglalaro buong araw",
+              "umiiyak at sumusuko agad",
+              "natutulog"
+            ],
+            "correct_answer": "inuulit ito hanggang maintindihan"
+          },
+          {
+            "question": "Anong salita ang kabaligtaran ng pagtitiyaga?",
+            "options": [
+              "pagsuko",
+              "pagsisikap",
+              "pagpapraktis",
+              "pagtatanong"
+            ],
+            "correct_answer": "pagsuko"
+          },
+          {
+            "question": "Ano ang mabuting gawin kapag hindi alam ang sagot?",
+            "options": [
+              "magtanong",
+              "manghula na lang palagi kahit kailan",
+              "kopyahin ang katabi mo",
+              "umalis"
+            ],
+            "correct_answer": "magtanong"
+          },
+          {
+            "question": "Mababa ang marka mo sa pagsusulit. Ano ang gagawin mo?",
+            "options": [
+              "mag-aral nang mas mabuti",
+              "huwag nang mag-aral kahit kailan",
+              "punitin ang papel at itapon",
+              "magalit sa guro"
+            ],
+            "correct_answer": "mag-aral nang mas mabuti"
+          },
+          {
+            "question": "Ano ang matututunan natin sa pagkakamali?",
+            "options": [
+              "kung paano gumaling",
+              "na dapat na tayong tumigil sa pag-aaral",
+              "na hindi tayo matalino kahit kailan",
+              "wala"
+            ],
+            "correct_answer": "kung paano gumaling"
+          },
+          {
+            "question": "Nahihirapan si Ana sa pagbasa pero nagbabasa siya araw-araw. Ano siya?",
+            "options": [
+              "matiyaga",
+              "tamad",
+              "mainipin",
+              "madaya"
+            ],
+            "correct_answer": "matiyaga"
+          },
+          {
+            "question": "Alin ang tamang sabihin sa sarili?",
+            "options": [
+              "\"Susubukan ko ulit.\"",
+              "\"Hindi ko kaya, ayoko na.\"",
+              "\"Bahala na ang iba.\"",
+              "\"Tamad ako.\""
+            ],
+            "correct_answer": "\"Susubukan ko ulit.\""
+          },
+          {
+            "question": "Ano ang nangyayari sa batang laging nagpapraktis?",
+            "options": [
+              "humuhusay",
+              "lalong nahihirapan sa lahat ng bagay",
+              "nakalilimot sa lahat ng aralin",
+              "wala"
+            ],
+            "correct_answer": "humuhusay"
+          },
+          {
+            "question": "Paano mo matutulungan ang kaklaseng gusto nang sumuko?",
+            "options": [
+              "palakasin ang loob niya",
+              "sabihing tama siya at sumuko na",
+              "pagtawanan siya sa harap ng klase",
+              "iwasan siya"
+            ],
+            "correct_answer": "palakasin ang loob niya"
+          },
+          {
+            "question": "Ano ang dapat gawin sa takdang-aralin?",
+            "options": [
+              "tapusin ito",
+              "kalimutan at huwag nang gawin",
+              "ipagawa sa magulang ang lahat",
+              "itapon"
+            ],
+            "correct_answer": "tapusin ito"
+          },
+          {
+            "question": "Bakit gumaganda ang marka ng matiyaga?",
+            "options": [
+              "dahil nag-aaral siya nang mabuti",
+              "dahil swerte lang siya palagi",
+              "dahil nangongopya siya sa iba",
+              "walang dahilan"
+            ],
+            "correct_answer": "dahil nag-aaral siya nang mabuti"
+          },
+          {
+            "question": "Ang pagtitiyaga ay nagbibigay ng ___.",
+            "options": [
+              "tiwala sa sarili",
+              "takot sa lahat ng aralin",
+              "katamaran sa bawat araw",
+              "hiya"
+            ],
+            "correct_answer": "tiwala sa sarili"
+          }
+        ]
+      }
+    }
+  }
+}
