@@ -1,0 +1,2288 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-17",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔗 English — Cause and Effect: Past Events and Today's Celebrations\n\nMany of our **holidays** today happened **because** of events long ago! 🇵🇭\n\n## 🧩 Cause and Effect\n- **Cause** — **why** something happened\n- **Effect** — **what** happened as a result\n\n## 🚦 Signal Words\n**because**, **since**, **so**, **as a result**, **that is why**\n\n## 🗓️ Past Events → Today's Celebrations\n| Cause (past) | Effect (today) |\n|---|---|\n| Independence was declared on **June 12, 1898** | We celebrate **Independence Day** |\n| **Rizal** gave his life on **December 30, 1896** | We remember him on **Rizal Day** |\n| People gathered peacefully at **EDSA** in **1986** | We remember **EDSA People Power** every **February 25** |\n\n## ✏️ Example\n*Because our heroes fought for freedom, we raise the flag every June 12.*\n- Cause: **heroes fought for freedom**\n- Effect: **we raise the flag every June 12**\n\n**Key words:** cause, effect, signal words, because, as a result",
+        "quiz": [
+          {
+            "question": "What does the CAUSE tell?",
+            "options": [
+              "why something happened",
+              "what happened next",
+              "where the story is",
+              "who wrote the text and when it was printed"
+            ],
+            "correct_answer": "why something happened"
+          },
+          {
+            "question": "What does the EFFECT tell?",
+            "options": [
+              "what happened as a result",
+              "why it happened",
+              "the title",
+              "the author's name and the book's title"
+            ],
+            "correct_answer": "what happened as a result"
+          },
+          {
+            "question": "Which is a cause-and-effect signal word?",
+            "options": [
+              "because",
+              "and",
+              "the",
+              "very"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "\"Because it rained, the parade was moved.\" What is the cause?",
+            "options": [
+              "it rained",
+              "the parade was moved",
+              "the parade",
+              "because"
+            ],
+            "correct_answer": "it rained"
+          },
+          {
+            "question": "\"Because it rained, the parade was moved.\" What is the effect?",
+            "options": [
+              "the parade was moved",
+              "it rained",
+              "the sky",
+              "people were happy"
+            ],
+            "correct_answer": "the parade was moved"
+          },
+          {
+            "question": "Why do we celebrate Independence Day on June 12?",
+            "options": [
+              "Independence was declared on June 12, 1898",
+              "It is the first day of school",
+              "It is Rizal's birthday",
+              "It is the start of summer vacation for every school in the country"
+            ],
+            "correct_answer": "Independence was declared on June 12, 1898"
+          },
+          {
+            "question": "What do we remember every February 25?",
+            "options": [
+              "EDSA People Power",
+              "Rizal Day",
+              "Bonifacio Day",
+              "Labor Day"
+            ],
+            "correct_answer": "EDSA People Power"
+          },
+          {
+            "question": "Complete: \"Rizal gave his life for the country, ___ we honor him every December 30.\"",
+            "options": [
+              "so",
+              "but",
+              "or",
+              "because"
+            ],
+            "correct_answer": "so"
+          },
+          {
+            "question": "Which sentence shows cause and effect?",
+            "options": [
+              "Since the town has a fiesta, the streets are full of flags.",
+              "The town has a fiesta.",
+              "The streets have flags.",
+              "The fiesta is fun."
+            ],
+            "correct_answer": "Since the town has a fiesta, the streets are full of flags."
+          },
+          {
+            "question": "\"As a result of the heroes' bravery, we are free today.\" What is the effect?",
+            "options": [
+              "we are free today",
+              "the heroes' bravery",
+              "as a result",
+              "the heroes"
+            ],
+            "correct_answer": "we are free today"
+          },
+          {
+            "question": "Match: Cause — \"People gathered peacefully at EDSA in 1986.\" Effect?",
+            "options": [
+              "Democracy was brought back",
+              "The flag was changed",
+              "Rizal wrote a new novel about the city in Europe",
+              "School started early"
+            ],
+            "correct_answer": "Democracy was brought back"
+          },
+          {
+            "question": "Why is it helpful to know causes of holidays?",
+            "options": [
+              "We understand why we celebrate",
+              "We get more days off",
+              "We can skip school",
+              "We can forget history and all the heroes who fought for us"
+            ],
+            "correct_answer": "We understand why we celebrate"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📈 Mathematics — Reading Line Graphs\n\nLast week we read **tables**. A **line graph** shows how data **changes over time**! ⏱️\n\n## 🧱 Parts of a Line Graph\n- **Title** — what the graph is about\n- **Horizontal axis** (bottom) — usually **time** (days, months)\n- **Vertical axis** (side) — the **amounts**\n- **Points** joined by a **line**\n\n## 📊 Example: Mangoes Picked\n| Day | Mon | Tue | Wed | Thu |\n|---|---|---|---|---|\n| Mangoes | 20 | 35 | 30 | 50 |\n\n## 🔍 Reading the Line\n- Line goes **up** ↗️ → **increase**\n- Line goes **down** ↘️ → **decrease**\n- **Flat** line ➡️ → **no change**\n- **Biggest jump**: Wed to Thu (30 → 50, up **20**)\n\n**Key words:** line graph, axis, point, increase, decrease",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Reading a Line Graph",
+          "steps": [
+            {
+              "label": "Read the title and axes",
+              "detail": "Mangoes Picked · days at the bottom · amounts on the side"
+            },
+            {
+              "label": "Find the point",
+              "detail": "Thursday → 50"
+            },
+            {
+              "label": "Look at the line",
+              "detail": "up = increase, down = decrease"
+            },
+            {
+              "label": "Compare",
+              "detail": "Thu 50 − Wed 30 = 20 more"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does a line graph usually show?",
+            "options": [
+              "change over time",
+              "parts of a whole",
+              "a list of names",
+              "shapes and angles"
+            ],
+            "correct_answer": "change over time"
+          },
+          {
+            "question": "In the mango example, how many mangoes were picked on Tuesday?",
+            "options": [
+              "35",
+              "20",
+              "30",
+              "50"
+            ],
+            "correct_answer": "35"
+          },
+          {
+            "question": "On which day were the MOST mangoes picked?",
+            "options": [
+              "Thursday",
+              "Monday",
+              "Tuesday",
+              "Wednesday"
+            ],
+            "correct_answer": "Thursday"
+          },
+          {
+            "question": "What does a line going DOWN show?",
+            "options": [
+              "a decrease",
+              "an increase",
+              "no change",
+              "a mistake"
+            ],
+            "correct_answer": "a decrease"
+          },
+          {
+            "question": "Between which days did the mango count go DOWN?",
+            "options": [
+              "Tuesday to Wednesday",
+              "Monday to Tuesday",
+              "Wednesday to Thursday",
+              "It never went down"
+            ],
+            "correct_answer": "Tuesday to Wednesday"
+          },
+          {
+            "question": "How many more mangoes were picked on Thursday than Monday?",
+            "options": [
+              "30",
+              "70",
+              "20",
+              "15"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "What does a flat line show?",
+            "options": [
+              "no change",
+              "a big increase",
+              "a big decrease",
+              "the end of the graph"
+            ],
+            "correct_answer": "no change"
+          },
+          {
+            "question": "Where is time usually shown on a line graph?",
+            "options": [
+              "on the bottom axis",
+              "on the side axis",
+              "in the title",
+              "in the legend"
+            ],
+            "correct_answer": "on the bottom axis"
+          },
+          {
+            "question": "Temperatures: 8 AM 26°, 10 AM 29°, 12 NN 32°, 2 PM 31°. When was it hottest?",
+            "options": [
+              "12 NN",
+              "8 AM",
+              "10 AM",
+              "2 PM"
+            ],
+            "correct_answer": "12 NN"
+          },
+          {
+            "question": "Same temperatures. By how much did it rise from 8 AM to 12 NN?",
+            "options": [
+              "6°",
+              "3°",
+              "32°",
+              "58°"
+            ],
+            "correct_answer": "6°"
+          },
+          {
+            "question": "Savings: Week 1 ₱20, Week 2 ₱20, Week 3 ₱45. Between which weeks was there NO change?",
+            "options": [
+              "Week 1 to Week 2",
+              "Week 2 to Week 3",
+              "Week 1 to Week 3",
+              "There was always change"
+            ],
+            "correct_answer": "Week 1 to Week 2"
+          },
+          {
+            "question": "Why use a line graph instead of a table for daily rainfall?",
+            "options": [
+              "It shows the ups and downs easily",
+              "It hides the numbers",
+              "It is always more exact",
+              "It needs no title"
+            ],
+            "correct_answer": "It shows the ups and downs easily"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🌺 Filipino — Pang-uri: Kaantasang Lantay\n\nNoong nakaraang linggo, pinag-aralan natin ang **pang-uring pamilang**. Ngayon, simulan natin ang **kaantasan ng pang-uri**! 📶\n\n## 📖 Ano ang Kaantasang Lantay?\nAng **lantay** ay naglalarawan sa **iisang** pangngalan o panghalip **nang walang paghahambing**.\n\n## ✏️ Mga Halimbawa\n- **Maganda** ang bulaklak.\n- **Mataas** ang puno ng niyog.\n- **Masipag** si Aling Nena.\n- **Malamig** ang hangin sa Baguio.\n\n## 🔍 Paano Makikilala?\n- **Isa** lang ang inilalarawan\n- **Walang** salitang tulad ng *mas*, *kaysa*, *pinaka-*, *kasing-*\n\n## ⏭️ Susunod na Linggo\n**Pahambing** (mas, kasing-) at **pasukdol** (pinaka-)!\n\n**Mahahalagang salita:** pang-uri, kaantasan, lantay, paghahambing",
+        "quiz": [
+          {
+            "question": "Ano ang kaantasang lantay?",
+            "options": [
+              "naglalarawan nang walang paghahambing",
+              "naghahambing ng dalawa",
+              "nagsasabing pinakamahusay",
+              "nagbibilang ng bagay"
+            ],
+            "correct_answer": "naglalarawan nang walang paghahambing"
+          },
+          {
+            "question": "Alin ang nasa kaantasang lantay?",
+            "options": [
+              "Mabait si Lito.",
+              "Mas mabait si Lito kay Ben.",
+              "Pinakamabait si Lito.",
+              "Kasimbait ni Ben si Lito."
+            ],
+            "correct_answer": "Mabait si Lito."
+          },
+          {
+            "question": "\"Malinis ang silid-aralan.\" Ano ang pang-uri?",
+            "options": [
+              "malinis",
+              "silid-aralan",
+              "ang",
+              "silid"
+            ],
+            "correct_answer": "malinis"
+          },
+          {
+            "question": "Ilan ang inilalarawan sa kaantasang lantay?",
+            "options": [
+              "isa",
+              "dalawa",
+              "tatlo o higit pa",
+              "wala"
+            ],
+            "correct_answer": "isa"
+          },
+          {
+            "question": "Aling salita ang HINDI makikita sa lantay?",
+            "options": [
+              "pinaka-",
+              "maganda",
+              "masaya",
+              "matamis"
+            ],
+            "correct_answer": "pinaka-"
+          },
+          {
+            "question": "\"Matamis ang hinog na mangga.\" Anong kaantasan ito?",
+            "options": [
+              "lantay",
+              "pahambing",
+              "pasukdol",
+              "pamilang"
+            ],
+            "correct_answer": "lantay"
+          },
+          {
+            "question": "Alin ang HINDI lantay?",
+            "options": [
+              "Mas mabilis si Ana kay Lea.",
+              "Mabilis si Ana.",
+              "Matangkad si Lea.",
+              "Masipag si Ana."
+            ],
+            "correct_answer": "Mas mabilis si Ana kay Lea."
+          },
+          {
+            "question": "Kumpletuhin sa lantay: \"___ ang tubig sa ilog.\"",
+            "options": [
+              "Malinaw",
+              "Mas malinaw",
+              "Pinakamalinaw",
+              "Kasinlinaw"
+            ],
+            "correct_answer": "Malinaw"
+          },
+          {
+            "question": "\"Malawak ang palayan ni Lolo.\" Ano ang inilalarawan?",
+            "options": [
+              "palayan",
+              "Lolo",
+              "malawak",
+              "ni"
+            ],
+            "correct_answer": "palayan"
+          },
+          {
+            "question": "Alin ang pangungusap na may pang-uring lantay tungkol sa panahon?",
+            "options": [
+              "Mainit ngayong tanghali.",
+              "Mas mainit ngayon kaysa kahapon.",
+              "Pinakamainit ngayong taon.",
+              "Kasing-init ng apoy ang araw."
+            ],
+            "correct_answer": "Mainit ngayong tanghali."
+          },
+          {
+            "question": "Ano ang tawag sa antas ng pang-uri na may \"mas\" o \"kasing-\"?",
+            "options": [
+              "pahambing",
+              "lantay",
+              "pasukdol",
+              "pamilang"
+            ],
+            "correct_answer": "pahambing"
+          },
+          {
+            "question": "Bakit ginagamit ang lantay?",
+            "options": [
+              "Para ilarawan ang isang bagay lamang",
+              "Para ihambing ang dalawang tao",
+              "Para sabihing ito ang pinakamahusay",
+              "Para bilangin ang mga bagay"
+            ],
+            "correct_answer": "Para ilarawan ang isang bagay lamang"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 😎 Science — Staying Safe Around Bright Light and Loud Sound\n\nLight and sound are **useful**, but **too much** can **hurt** our eyes and ears! 👀👂\n\n## ☀️ Bright Light\n- **Never** look **directly** at the **Sun**\n- Don't stare at **welding sparks** or **laser pointers**\n- Wear **sunglasses** or a **hat** on very sunny days\n- Read in **good light** so your eyes don't get tired\n- Rest your eyes from screens: every **20 minutes**, look **far away** for **20 seconds**\n\n## 🔊 Loud Sound\n- Keep **earphone volume low**\n- Stay **away** from big **speakers** and **firecrackers**\n- Cover your ears or use **earplugs** in very loud places\n- **Ringing** in the ears is a warning sign\n\n## 🌱 Noise Pollution\nToo much noise in a community can cause **stress** and poor **sleep**.\n\n**Key words:** bright light, eye strain, loud sound, earplugs, noise pollution",
+        "quiz": [
+          {
+            "question": "What should you NEVER look at directly?",
+            "options": [
+              "the Sun",
+              "a book",
+              "a tree",
+              "your hands"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "What can protect your eyes on a very sunny day?",
+            "options": [
+              "sunglasses",
+              "earplugs",
+              "gloves",
+              "a long wool scarf"
+            ],
+            "correct_answer": "sunglasses"
+          },
+          {
+            "question": "What can protect your ears in a very loud place?",
+            "options": [
+              "earplugs",
+              "sunglasses",
+              "a cap",
+              "a jacket"
+            ],
+            "correct_answer": "earplugs"
+          },
+          {
+            "question": "What should you do with earphone volume?",
+            "options": [
+              "keep it low",
+              "turn it all the way up",
+              "share it loudly",
+              "play it all night"
+            ],
+            "correct_answer": "keep it low"
+          },
+          {
+            "question": "What is a warning sign that a sound was too loud?",
+            "options": [
+              "ringing in the ears",
+              "sleepy eyes",
+              "a happy mood",
+              "cold hands"
+            ],
+            "correct_answer": "ringing in the ears"
+          },
+          {
+            "question": "What is the 20-20 tip for screens?",
+            "options": [
+              "Every 20 minutes, look far for 20 seconds",
+              "Watch 20 videos in a row",
+              "Sit 20 cm from the screen",
+              "Use the screen for 20 hours without a single break"
+            ],
+            "correct_answer": "Every 20 minutes, look far for 20 seconds"
+          },
+          {
+            "question": "Why should you NOT point a laser at someone's eyes?",
+            "options": [
+              "It can hurt their eyes",
+              "It makes them taller",
+              "It is too quiet",
+              "It cools their eyes"
+            ],
+            "correct_answer": "It can hurt their eyes"
+          },
+          {
+            "question": "During New Year, firecrackers are very loud. What should you do?",
+            "options": [
+              "Stay far away and cover your ears",
+              "Stand right next to them",
+              "Light them yourself",
+              "Put them near your ears"
+            ],
+            "correct_answer": "Stay far away and cover your ears"
+          },
+          {
+            "question": "Why should you read in good light?",
+            "options": [
+              "So your eyes don't get tired",
+              "So the book gets brighter",
+              "So the words get bigger",
+              "So you read faster than everyone"
+            ],
+            "correct_answer": "So your eyes don't get tired"
+          },
+          {
+            "question": "What is noise pollution?",
+            "options": [
+              "too much noise in a place",
+              "dirty water flowing into a river from homes",
+              "smoke from cars",
+              "trash on the street"
+            ],
+            "correct_answer": "too much noise in a place"
+          },
+          {
+            "question": "Which is a SAFE habit?",
+            "options": [
+              "wearing a hat under the hot sun",
+              "staring at welding sparks",
+              "sitting beside a loud speaker",
+              "reading in the dark"
+            ],
+            "correct_answer": "wearing a hat under the hot sun"
+          },
+          {
+            "question": "How can noise pollution affect people?",
+            "options": [
+              "stress and poor sleep",
+              "better hearing",
+              "stronger eyes",
+              "faster growth of hair and nails"
+            ],
+            "correct_answer": "stress and poor sleep"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📜 Araling Panlipunan — Mga Karapatang Sibil at Pampulitika\n\nNoong nakaraang linggo, nakilala natin ang **tatlong sangay ng pamahalaan**. Ngayon, alamin natin ang mga **karapatan** ng bawat Pilipino na **pinoprotektahan** ng pamahalaan! 🛡️\n\n## 📖 Saan Nakasulat?\nSa **Katipunan ng mga Karapatan (Bill of Rights)**, **Artikulo III** ng **Saligang Batas 1987**.\n\n## 🗣️ Karapatang Sibil\nPara sa **kalayaan** at **kapayapaan** ng bawat tao sa araw-araw:\n- Malayang **pananalita** at **pamamahayag**\n- Malayang **pananampalataya** (relihiyon)\n- Malayang **pagtitipon** nang mapayapa\n- Malayang **paglalakbay**\n- **Pagkapribado** ng tahanan at sulat\n\n## 🗳️ Karapatang Pampulitika\nPara **makilahok** sa pamamahala:\n- **Bumoto** (edad **18** pataas)\n- **Mahalal** sa posisyon\n- **Magpetisyon** sa pamahalaan\n\n## ⚖️ Karapatan at Tungkulin\nKasama ng karapatan ang **tungkulin**: igalang ang karapatan ng **iba**.\n\n**Mahahalagang salita:** karapatang sibil, karapatang pampulitika, Bill of Rights, Saligang Batas",
+        "quiz": [
+          {
+            "question": "Saan nakasulat ang Bill of Rights?",
+            "options": [
+              "Artikulo III ng Saligang Batas",
+              "sa diyaryo",
+              "sa aklat ng kanta",
+              "sa mapa ng bansa na nasa silid-aralan"
+            ],
+            "correct_answer": "Artikulo III ng Saligang Batas"
+          },
+          {
+            "question": "Alin ang karapatang sibil?",
+            "options": [
+              "malayang pananalita",
+              "pagboto",
+              "pagkahalal",
+              "pagpetisyon"
+            ],
+            "correct_answer": "malayang pananalita"
+          },
+          {
+            "question": "Alin ang karapatang pampulitika?",
+            "options": [
+              "pagboto",
+              "malayang paglalakbay",
+              "malayang pananampalataya",
+              "pagkapribado ng sulat"
+            ],
+            "correct_answer": "pagboto"
+          },
+          {
+            "question": "Ilang taong gulang ang maaaring bumoto sa Pilipinas?",
+            "options": [
+              "18 pataas",
+              "10 pataas",
+              "15 pataas",
+              "30 pataas"
+            ],
+            "correct_answer": "18 pataas"
+          },
+          {
+            "question": "Malaya kang pumili ng relihiyon. Anong karapatan ito?",
+            "options": [
+              "malayang pananampalataya",
+              "pagboto",
+              "pagkahalal",
+              "malayang paglalakbay sa ibang lalawigan"
+            ],
+            "correct_answer": "malayang pananampalataya"
+          },
+          {
+            "question": "Anong taon ang kasalukuyang Saligang Batas?",
+            "options": [
+              "1987",
+              "1898",
+              "1935",
+              "1973"
+            ],
+            "correct_answer": "1987"
+          },
+          {
+            "question": "Mapayapang nagtipon ang mga magsasaka para humingi ng tulong. Anong karapatan ito?",
+            "options": [
+              "malayang pagtitipon",
+              "pagkahalal",
+              "pagkapribado",
+              "malayang paglalakbay"
+            ],
+            "correct_answer": "malayang pagtitipon"
+          },
+          {
+            "question": "Ano ang layunin ng karapatang pampulitika?",
+            "options": [
+              "makilahok sa pamamahala",
+              "maglaro sa parke",
+              "bumili ng pagkain",
+              "manood ng sine"
+            ],
+            "correct_answer": "makilahok sa pamamahala"
+          },
+          {
+            "question": "Ano ang kasama ng bawat karapatan?",
+            "options": [
+              "tungkulin",
+              "premyo",
+              "bayad",
+              "parusa agad"
+            ],
+            "correct_answer": "tungkulin"
+          },
+          {
+            "question": "Binasa ng iba ang sulat mo nang walang paalam. Anong karapatan ang nilabag?",
+            "options": [
+              "pagkapribado ng sulat",
+              "pagboto",
+              "malayang paglalakbay",
+              "pagkahalal"
+            ],
+            "correct_answer": "pagkapribado ng sulat"
+          },
+          {
+            "question": "Paano iginagalang ang malayang pananalita ng kaklase?",
+            "options": [
+              "Pakinggan siya kahit iba ang opinyon",
+              "Sigawan siya kapag iba ang opinyon",
+              "Pagtawanan ang sinabi niya",
+              "Huwag siyang pagsalitain"
+            ],
+            "correct_answer": "Pakinggan siya kahit iba ang opinyon"
+          },
+          {
+            "question": "Bakit pinoprotektahan ng pamahalaan ang mga karapatan?",
+            "options": [
+              "Para malaya at ligtas ang mamamayan",
+              "Para mapagalitan ang mga tao",
+              "Para walang makapagsalita",
+              "Para ang pinuno lang ang masunod sa lahat ng bagay"
+            ],
+            "correct_answer": "Para malaya at ligtas ang mamamayan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📊 EPP (ICT) — Making a Simple Chart\n\nYou can enter data and add it with formulas. Now let's turn data into a **picture**: a **chart**! 🖼️\n\n## 🪜 Steps\n1. **Type** your data in two columns (labels + numbers)\n2. **Select** (highlight) the data\n3. Click **Insert → Chart**\n4. Choose a **chart type**\n5. Add a **title**\n\n## 📊 Chart Types\n- **Column/Bar chart** — **compare** amounts (fruits sold)\n- **Pie chart** — show **parts of a whole** (how you spend a day)\n- **Line chart** — show **change over time** (height each month)\n\n## 🏷️ Parts of a Chart\n- **Title** — what it is about\n- **Axis labels** — what the numbers and names mean\n- **Legend** — what each color stands for\n\n**Key words:** chart, select, insert, column chart, pie chart, line chart, legend",
+        "quiz": [
+          {
+            "question": "What must you do before inserting a chart?",
+            "options": [
+              "select the data",
+              "delete the data",
+              "print the sheet",
+              "close the file"
+            ],
+            "correct_answer": "select the data"
+          },
+          {
+            "question": "Which menu do you click to add a chart?",
+            "options": [
+              "Insert",
+              "File",
+              "Help",
+              "Exit"
+            ],
+            "correct_answer": "Insert"
+          },
+          {
+            "question": "Which chart is BEST for comparing amounts?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "line chart",
+              "no chart"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "Which chart shows parts of a whole?",
+            "options": [
+              "pie chart",
+              "column chart",
+              "line chart",
+              "table"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "Which chart shows change over time?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "column chart",
+              "picture"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "What does the legend show?",
+            "options": [
+              "what each color means",
+              "the total of all numbers",
+              "the file name",
+              "the date today"
+            ],
+            "correct_answer": "what each color means"
+          },
+          {
+            "question": "Why add a title to a chart?",
+            "options": [
+              "So readers know what it shows",
+              "So it looks longer",
+              "So the colors change",
+              "So the data disappears from the spreadsheet"
+            ],
+            "correct_answer": "So readers know what it shows"
+          },
+          {
+            "question": "You want to compare votes for 4 class officers. Which chart?",
+            "options": [
+              "column chart",
+              "line chart",
+              "pie chart of the year",
+              "no chart needed"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "You want to show your height each month for a year. Which chart?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "column chart of colors",
+              "map"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "How should data be typed for a simple chart?",
+            "options": [
+              "labels in one column, numbers in the next",
+              "all in one cell",
+              "numbers only, no labels",
+              "words only, no numbers"
+            ],
+            "correct_answer": "labels in one column, numbers in the next"
+          },
+          {
+            "question": "A pie chart shows: Sleep 9 hours, School 7, Play 4, Others 4. Which is the BIGGEST slice?",
+            "options": [
+              "Sleep",
+              "School",
+              "Play",
+              "Others"
+            ],
+            "correct_answer": "Sleep"
+          },
+          {
+            "question": "Why is a chart helpful?",
+            "options": [
+              "It shows data as an easy picture",
+              "It hides the numbers",
+              "It makes data wrong",
+              "It deletes old data"
+            ],
+            "correct_answer": "It shows data as an easy picture"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 📏 EPP (IA) — Pagbasa ng Gradwasyon ng Ruler at Metro\n\nNatutuhan natin ang **sistema ng pagsukat** at **alphabet of lines**. Ngayon, basahin natin nang **tama** ang mga guhit sa ruler at metro! 🔍\n\n## 📐 Ruler (Metric)\n- May **sentimetro (cm)** na malalaking guhit at may numero\n- Bawat **1 cm** ay may **10 maliliit na guhit** = **milimetro (mm)**\n- Ang guhit sa **gitna** ng 1 cm ay **5 mm**\n\n## 📏 Ruler (English)\n- Bawat **pulgada (inch)** ay hinati sa **1/2, 1/4, 1/8** at **1/16**\n- Mas **mahaba** ang guhit, mas **malaki** ang bahagi\n\n## 📏 Metro (Meter Stick)\n- **1 metro = 100 cm = 1,000 mm**\n\n## ✅ Wastong Pagsukat\n- Magsimula sa **0**, hindi sa dulo ng ruler\n- Tingnan ang guhit nang **pantay sa mata**\n- Isulat ang sukat **kasama ang yunit** (hal. **12.5 cm**)\n\n**Mahahalagang salita:** gradwasyon, sentimetro, milimetro, pulgada, metro",
+        "quiz": [
+          {
+            "question": "Ilang milimetro ang nasa 1 sentimetro?",
+            "options": [
+              "10",
+              "100",
+              "12",
+              "5"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Ilang sentimetro ang nasa 1 metro?",
+            "options": [
+              "100",
+              "10",
+              "1,000",
+              "12"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "Saan dapat magsimula ang pagsukat?",
+            "options": [
+              "sa 0",
+              "sa 1",
+              "sa dulo ng ruler",
+              "kahit saan"
+            ],
+            "correct_answer": "sa 0"
+          },
+          {
+            "question": "Ang guhit sa gitna ng 1 cm ay ilang milimetro?",
+            "options": [
+              "5",
+              "1",
+              "10",
+              "2"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Paano dapat tingnan ang guhit ng ruler?",
+            "options": [
+              "pantay sa mata",
+              "mula sa itaas na malayo",
+              "nang nakapikit",
+              "mula sa gilid na pahilis"
+            ],
+            "correct_answer": "pantay sa mata"
+          },
+          {
+            "question": "Ang dulo ng lapis ay nasa ika-7 maliit na guhit pagkatapos ng 12 cm. Ano ang sukat?",
+            "options": [
+              "12.7 cm",
+              "7.12 cm",
+              "19 cm",
+              "12 cm"
+            ],
+            "correct_answer": "12.7 cm"
+          },
+          {
+            "question": "Sa English ruler, ano ang mas mahabang guhit sa pagitan ng dalawang pulgada?",
+            "options": [
+              "1/2 pulgada",
+              "1/16 pulgada",
+              "1/8 pulgada",
+              "1/4 pulgada"
+            ],
+            "correct_answer": "1/2 pulgada"
+          },
+          {
+            "question": "Ilang milimetro ang nasa 1 metro?",
+            "options": [
+              "1,000",
+              "100",
+              "10",
+              "10,000"
+            ],
+            "correct_answer": "1,000"
+          },
+          {
+            "question": "Bakit kailangang isulat ang yunit sa sukat?",
+            "options": [
+              "Para malinaw kung cm, mm o pulgada",
+              "Para humaba ang sagot",
+              "Para magmukhang maganda",
+              "Hindi ito kailangan"
+            ],
+            "correct_answer": "Para malinaw kung cm, mm o pulgada"
+          },
+          {
+            "question": "Sinukat ni Ben ang aklat simula sa dulo ng ruler, hindi sa 0. Ano ang mangyayari?",
+            "options": [
+              "Mali ang sukat",
+              "Tama pa rin ang sukat",
+              "Lalaki ang aklat",
+              "Liliit ang ruler"
+            ],
+            "correct_answer": "Mali ang sukat"
+          },
+          {
+            "question": "Ano ang tawag sa mga guhit at numero sa ruler?",
+            "options": [
+              "gradwasyon",
+              "alphabet of lines",
+              "sketch",
+              "disenyo"
+            ],
+            "correct_answer": "gradwasyon"
+          },
+          {
+            "question": "Alin ang pinakamahabang sukat?",
+            "options": [
+              "1 metro",
+              "50 cm",
+              "300 mm",
+              "12 pulgada"
+            ],
+            "correct_answer": "1 metro"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 GMRC — Katangian ng Mabuting Lider-Estudyante\n\nAng **lider** ay hindi lang ang may posisyon. Kahit sino ay maaaring **mamuno** sa pamamagitan ng **mabuting halimbawa**! 🏅\n\n## 🌟 Mga Katangian\n- **Responsable** — tinatapos ang gawain\n- **Matapat** — nagsasabi ng totoo\n- **Patas** — pantay ang pagtrato sa lahat\n- **Mahusay makinig** — iginagalang ang opinyon ng iba\n- **Matulungin** — tumutulong sa kapuwa\n- **Mapagpakumbaba** — hindi nagmamayabang\n\n## 🙅 Hindi Ugali ng Mabuting Lider\n- Pag-uutos nang **hindi tumutulong**\n- Pagpabor sa **kaibigan lang**\n- Pagmamataas\n\n## 💡 Pagpapahalaga: Paglilingkod\nAng tunay na lider ay **naglilingkod**, hindi nag-uutos lang.\n\n**Mahahalagang salita:** lider, responsable, patas, mapagpakumbaba, paglilingkod",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng responsableng lider?",
+            "options": [
+              "tinatapos ang gawain",
+              "iniiwan ang gawain",
+              "nag-uutos lang",
+              "nagtatago kapag may gawain sa silid"
+            ],
+            "correct_answer": "tinatapos ang gawain"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng patas na lider?",
+            "options": [
+              "pantay ang trato sa lahat",
+              "pinapaboran ang kaibigan",
+              "galit sa iba",
+              "laging nanalo sa lahat ng laro sa paaralan"
+            ],
+            "correct_answer": "pantay ang trato sa lahat"
+          },
+          {
+            "question": "Alin ang HINDI ugali ng mabuting lider?",
+            "options": [
+              "pagmamayabang",
+              "pakikinig",
+              "pagtulong",
+              "katapatan"
+            ],
+            "correct_answer": "pagmamayabang"
+          },
+          {
+            "question": "May mungkahi ang kaklase mong tahimik. Ano ang gagawin ng mabuting lider?",
+            "options": [
+              "Pakinggan ang mungkahi niya",
+              "Huwag siyang pansinin",
+              "Pagtawanan siya",
+              "Sabihing manahimik siya at huwag nang magsalita"
+            ],
+            "correct_answer": "Pakinggan ang mungkahi niya"
+          },
+          {
+            "question": "Ano ang tunay na gawain ng lider?",
+            "options": [
+              "maglingkod",
+              "mag-utos lang",
+              "magpahinga",
+              "magmayabang"
+            ],
+            "correct_answer": "maglingkod"
+          },
+          {
+            "question": "Ikaw ang lider ng pangkat. May bahaging mahirap. Ano ang gagawin mo?",
+            "options": [
+              "Tumulong sa paggawa nito",
+              "Iutos sa pinakamaliit",
+              "Iwan na lang ito",
+              "Sisihin ang pangkat kapag hindi natapos"
+            ],
+            "correct_answer": "Tumulong sa paggawa nito"
+          },
+          {
+            "question": "Nagkamali ang lider sa ulat. Ano ang dapat niyang gawin?",
+            "options": [
+              "Aminin at itama",
+              "Itago ang mali",
+              "Sisihin ang iba",
+              "Magalit sa guro"
+            ],
+            "correct_answer": "Aminin at itama"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng mapagpakumbaba?",
+            "options": [
+              "hindi nagmamayabang",
+              "laging nagyayabang",
+              "galit sa lahat",
+              "tamad sa gawain"
+            ],
+            "correct_answer": "hindi nagmamayabang"
+          },
+          {
+            "question": "Sino ang maaaring maging lider?",
+            "options": [
+              "sinumang nagpapakita ng mabuting halimbawa",
+              "may posisyon lang",
+              "pinakamatangkad lang",
+              "pinakamayaman lang"
+            ],
+            "correct_answer": "sinumang nagpapakita ng mabuting halimbawa"
+          },
+          {
+            "question": "Bumoto ang pangkat at natalo ang gusto mo. Ano ang gagawin ng mabuting lider?",
+            "options": [
+              "Igalang ang pasya ng nakararami",
+              "Ipilit ang gusto niya",
+              "Umalis sa pangkat",
+              "Magalit sa lahat ng bumoto laban sa kaniya"
+            ],
+            "correct_answer": "Igalang ang pasya ng nakararami"
+          },
+          {
+            "question": "Bakit mahalaga ang katapatan sa lider?",
+            "options": [
+              "Nagtitiwala sa kaniya ang iba",
+              "Mas nagiging sikat siya",
+              "Mas maraming premyo ang makukuha niya sa guro",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Nagtitiwala sa kaniya ang iba"
+          },
+          {
+            "question": "Alin ang ugali ng mabuting lider-estudyante?",
+            "options": [
+              "Unang dumarating sa paglilinis ng silid",
+              "Nag-uutos habang nakaupo lang",
+              "Pinapagawa sa iba ang lahat",
+              "Inaangkin ang gawa ng iba"
+            ],
+            "correct_answer": "Unang dumarating sa paglilinis ng silid"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎉 MAPEH (Arts) — Colors and Materials for Festivals\n\nPhilippine **festivals** are full of **color**! Artists use bright colors and local **materials** to make costumes, masks and decorations. 🎭\n\n## 🎊 Famous Festivals\n- **Pahiyas** (Lucban, Quezon) — houses decorated with colorful **kiping** (rice wafers), fruits and vegetables\n- **Panagbenga** (Baguio) — floats covered in **flowers**\n- **MassKara** (Bacolod) — smiling **masks**\n- **Ati-Atihan** (Kalibo, Aklan) and **Sinulog** (Cebu) — colorful costumes and street dancing\n\n## 🌈 Colors\n- **Warm colors** (red, orange, yellow) — feel **lively** and **exciting**\n- **Cool colors** (blue, green, violet) — feel **calm**\n- Festivals use **bright, contrasting** colors so they can be seen from far away\n\n## 🍃 Materials\n- **Natural**: abaca, bamboo, leaves, shells, flowers, kiping\n- **Recycled**: bottle caps, old paper, scraps\n\n**Key words:** festival, warm colors, cool colors, natural materials, recycled materials",
+        "quiz": [
+          {
+            "question": "Which festival decorates houses with kiping?",
+            "options": [
+              "Pahiyas",
+              "Panagbenga",
+              "MassKara",
+              "Sinulog"
+            ],
+            "correct_answer": "Pahiyas"
+          },
+          {
+            "question": "Which festival is known for flower floats in Baguio?",
+            "options": [
+              "Panagbenga",
+              "Pahiyas",
+              "Ati-Atihan",
+              "MassKara"
+            ],
+            "correct_answer": "Panagbenga"
+          },
+          {
+            "question": "Which festival is famous for smiling masks?",
+            "options": [
+              "MassKara",
+              "Pahiyas",
+              "Panagbenga",
+              "Kadayawan"
+            ],
+            "correct_answer": "MassKara"
+          },
+          {
+            "question": "Which are WARM colors?",
+            "options": [
+              "red, orange, yellow",
+              "blue, green, violet",
+              "black, white, gray",
+              "brown, tan, beige"
+            ],
+            "correct_answer": "red, orange, yellow"
+          },
+          {
+            "question": "How do warm colors usually feel?",
+            "options": [
+              "lively and exciting",
+              "calm and sleepy",
+              "sad and cold",
+              "dull and boring"
+            ],
+            "correct_answer": "lively and exciting"
+          },
+          {
+            "question": "Which is a NATURAL material for costumes?",
+            "options": [
+              "abaca",
+              "plastic bag",
+              "styrofoam",
+              "glitter"
+            ],
+            "correct_answer": "abaca"
+          },
+          {
+            "question": "What is kiping made of?",
+            "options": [
+              "rice",
+              "plastic",
+              "metal",
+              "glass"
+            ],
+            "correct_answer": "rice"
+          },
+          {
+            "question": "Why do festivals use bright, contrasting colors?",
+            "options": [
+              "So they can be seen from far away",
+              "So they look dull",
+              "So they save paint",
+              "So no one notices them during the parade"
+            ],
+            "correct_answer": "So they can be seen from far away"
+          },
+          {
+            "question": "Which is a RECYCLED material for decorations?",
+            "options": [
+              "bottle caps",
+              "fresh flowers",
+              "new cloth",
+              "live plants"
+            ],
+            "correct_answer": "bottle caps"
+          },
+          {
+            "question": "Where is the MassKara Festival held?",
+            "options": [
+              "Bacolod",
+              "Baguio",
+              "Lucban",
+              "Cebu"
+            ],
+            "correct_answer": "Bacolod"
+          },
+          {
+            "question": "You are making a festival mask. Which colors make it look happy and exciting?",
+            "options": [
+              "bright yellow and red",
+              "dark gray and black",
+              "only pale blue",
+              "only brown"
+            ],
+            "correct_answer": "bright yellow and red"
+          },
+          {
+            "question": "Why is using local materials good?",
+            "options": [
+              "It shows our culture and saves money",
+              "It makes costumes expensive",
+              "It hides our culture",
+              "It makes art boring"
+            ],
+            "correct_answer": "It shows our culture and saves money"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Cause** = why · **Effect** = what happened\n- Signal words: because, since, so, as a result\n- June 12, 1898 → Independence Day · Dec 30, 1896 → Rizal Day · EDSA 1986 → Feb 25\n\nGreat thinking! 🌟",
+        "quiz": [
+          {
+            "question": "Which word signals a cause?",
+            "options": [
+              "because",
+              "then",
+              "also",
+              "first"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "\"The road was flooded, so classes were cancelled.\" What is the effect?",
+            "options": [
+              "classes were cancelled",
+              "the road was flooded",
+              "so",
+              "the road"
+            ],
+            "correct_answer": "classes were cancelled"
+          },
+          {
+            "question": "\"Since Bonifacio led the Katipunan, we honor him on November 30.\" What is the cause?",
+            "options": [
+              "Bonifacio led the Katipunan",
+              "we honor him",
+              "November 30",
+              "since"
+            ],
+            "correct_answer": "Bonifacio led the Katipunan"
+          },
+          {
+            "question": "What event do we remember on February 25?",
+            "options": [
+              "EDSA People Power",
+              "Independence Day",
+              "Rizal Day",
+              "Christmas and New Year's Eve"
+            ],
+            "correct_answer": "EDSA People Power"
+          },
+          {
+            "question": "Which question finds the CAUSE?",
+            "options": [
+              "Why did it happen?",
+              "What happened next?",
+              "Who is the author?",
+              "Where is the title?"
+            ],
+            "correct_answer": "Why did it happen?"
+          },
+          {
+            "question": "Complete: \"Our heroes fought bravely; ___, we enjoy freedom today.\"",
+            "options": [
+              "as a result",
+              "however",
+              "for example",
+              "also"
+            ],
+            "correct_answer": "as a result"
+          },
+          {
+            "question": "Cause: \"Independence was declared in Kawit in 1898.\" Effect?",
+            "options": [
+              "We celebrate Independence Day",
+              "We celebrate Christmas",
+              "We have summer break",
+              "We plant trees on every street of the town"
+            ],
+            "correct_answer": "We celebrate Independence Day"
+          },
+          {
+            "question": "Which sentence does NOT show cause and effect?",
+            "options": [
+              "The flag is red, white and blue.",
+              "It rained, so the parade stopped.",
+              "Because I studied, I passed.",
+              "Since it was a holiday, we stayed home."
+            ],
+            "correct_answer": "The flag is red, white and blue."
+          },
+          {
+            "question": "\"We have no classes on Rizal Day because it is a national holiday.\" What is the effect?",
+            "options": [
+              "We have no classes",
+              "it is a national holiday",
+              "Rizal Day",
+              "because"
+            ],
+            "correct_answer": "We have no classes"
+          },
+          {
+            "question": "One cause can have ___ effects.",
+            "options": [
+              "many",
+              "no",
+              "only fake",
+              "zero"
+            ],
+            "correct_answer": "many"
+          },
+          {
+            "question": "Which pair matches cause and effect?",
+            "options": [
+              "heavy traffic → late for school",
+              "late for school → heavy traffic",
+              "sunny day → umbrella for rain",
+              "holiday → more homework"
+            ],
+            "correct_answer": "heavy traffic → late for school"
+          },
+          {
+            "question": "Why do we have flag-raising on June 12 in many towns?",
+            "options": [
+              "To remember our independence",
+              "To start the rainy season",
+              "To end the school year",
+              "To welcome tourists only"
+            ],
+            "correct_answer": "To remember our independence"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Line graph = **change over time**\n- Bottom axis = time · Side axis = amounts\n- Up = **increase** · Down = **decrease** · Flat = **no change**\n\nGreat graph reading! 🌟",
+        "quiz": [
+          {
+            "question": "What does a line going UP show?",
+            "options": [
+              "an increase",
+              "a decrease",
+              "no change",
+              "the end"
+            ],
+            "correct_answer": "an increase"
+          },
+          {
+            "question": "Plants grew: Week 1 2 cm, Week 2 5 cm, Week 3 9 cm. How tall in Week 3?",
+            "options": [
+              "9 cm",
+              "5 cm",
+              "2 cm",
+              "16 cm"
+            ],
+            "correct_answer": "9 cm"
+          },
+          {
+            "question": "Same plant. How much did it grow from Week 1 to Week 3?",
+            "options": [
+              "7 cm",
+              "9 cm",
+              "11 cm",
+              "3 cm"
+            ],
+            "correct_answer": "7 cm"
+          },
+          {
+            "question": "Visitors: Jan 40, Feb 60, Mar 60, Apr 30. When was there NO change?",
+            "options": [
+              "Feb to Mar",
+              "Jan to Feb",
+              "Mar to Apr",
+              "Jan to Apr"
+            ],
+            "correct_answer": "Feb to Mar"
+          },
+          {
+            "question": "Same visitors. When was the biggest drop?",
+            "options": [
+              "Mar to Apr",
+              "Jan to Feb",
+              "Feb to Mar",
+              "There was no drop"
+            ],
+            "correct_answer": "Mar to Apr"
+          },
+          {
+            "question": "Where are the amounts usually shown on a line graph?",
+            "options": [
+              "side (vertical) axis",
+              "bottom axis",
+              "title",
+              "corner"
+            ],
+            "correct_answer": "side (vertical) axis"
+          },
+          {
+            "question": "What connects the points on a line graph?",
+            "options": [
+              "a line",
+              "bars",
+              "pie slices",
+              "pictures"
+            ],
+            "correct_answer": "a line"
+          },
+          {
+            "question": "Rainfall: Mon 10 mm, Tue 25 mm, Wed 5 mm. Which day had the least rain?",
+            "options": [
+              "Wednesday",
+              "Monday",
+              "Tuesday",
+              "All the same"
+            ],
+            "correct_answer": "Wednesday"
+          },
+          {
+            "question": "Same rainfall. How much more rain fell on Tuesday than Monday?",
+            "options": [
+              "15 mm",
+              "35 mm",
+              "20 mm",
+              "5 mm"
+            ],
+            "correct_answer": "15 mm"
+          },
+          {
+            "question": "Which data fits a line graph BEST?",
+            "options": [
+              "a puppy's weight each month",
+              "favorite colors of a class",
+              "kinds of fruit in a basket",
+              "names of pupils"
+            ],
+            "correct_answer": "a puppy's weight each month"
+          },
+          {
+            "question": "What should you read FIRST on a line graph?",
+            "options": [
+              "the title and axes",
+              "the last point",
+              "the highest point",
+              "the color of the line"
+            ],
+            "correct_answer": "the title and axes"
+          },
+          {
+            "question": "Books read: Jan 3, Feb 5, Mar 8. What is the pattern?",
+            "options": [
+              "increasing",
+              "decreasing",
+              "no change",
+              "up and down"
+            ],
+            "correct_answer": "increasing"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Lantay** = naglalarawan sa **isa** nang **walang paghahambing**\n- Halimbawa: *Maganda ang bulaklak.*\n- Walang *mas*, *kaysa*, *pinaka-*, *kasing-*\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang nasa kaantasang lantay?",
+            "options": [
+              "Masarap ang adobo.",
+              "Mas masarap ang adobo.",
+              "Pinakamasarap ang adobo.",
+              "Kasinsarap ng adobo ang sinigang."
+            ],
+            "correct_answer": "Masarap ang adobo."
+          },
+          {
+            "question": "\"Mahaba ang buhok ni Lea.\" Ano ang pang-uri?",
+            "options": [
+              "mahaba",
+              "buhok",
+              "Lea",
+              "ni"
+            ],
+            "correct_answer": "mahaba"
+          },
+          {
+            "question": "Anong kaantasan ang \"Malakas ang hangin\"?",
+            "options": [
+              "lantay",
+              "pahambing",
+              "pasukdol",
+              "pamilang"
+            ],
+            "correct_answer": "lantay"
+          },
+          {
+            "question": "Aling salita ang palatandaan ng pasukdol?",
+            "options": [
+              "pinaka-",
+              "ma-",
+              "maganda",
+              "ang"
+            ],
+            "correct_answer": "pinaka-"
+          },
+          {
+            "question": "Kumpletuhin sa lantay: \"___ ang dagat sa Boracay.\"",
+            "options": [
+              "Asul",
+              "Mas asul",
+              "Pinakaasul",
+              "Kasing-asul"
+            ],
+            "correct_answer": "Asul"
+          },
+          {
+            "question": "Alin ang HINDI lantay?",
+            "options": [
+              "Pinakamatangkad si Ben.",
+              "Matangkad si Ben.",
+              "Mabait si Ben.",
+              "Masipag si Ben."
+            ],
+            "correct_answer": "Pinakamatangkad si Ben."
+          },
+          {
+            "question": "\"Mabango ang sampaguita.\" Ano ang inilalarawan?",
+            "options": [
+              "sampaguita",
+              "mabango",
+              "ang",
+              "bulaklak sa hardin"
+            ],
+            "correct_answer": "sampaguita"
+          },
+          {
+            "question": "Ilang pangngalan ang inilalarawan sa lantay?",
+            "options": [
+              "isa",
+              "dalawa",
+              "tatlo",
+              "lahat"
+            ],
+            "correct_answer": "isa"
+          },
+          {
+            "question": "Aling pang-uri ang naglalarawan ng panahon?",
+            "options": [
+              "maulan",
+              "masipag",
+              "mabait",
+              "matangkad"
+            ],
+            "correct_answer": "maulan"
+          },
+          {
+            "question": "Anong salita ang ginagamit sa pahambing?",
+            "options": [
+              "mas",
+              "pinaka-",
+              "ma-",
+              "na"
+            ],
+            "correct_answer": "mas"
+          },
+          {
+            "question": "Gawing lantay: \"Pinakamaliit ang kuting.\"",
+            "options": [
+              "Maliit ang kuting.",
+              "Mas maliit ang kuting.",
+              "Kasinliit ng kuting.",
+              "Lubhang pinakamaliit."
+            ],
+            "correct_answer": "Maliit ang kuting."
+          },
+          {
+            "question": "Alin ang tamang paglalarawan ng lantay?",
+            "options": [
+              "simpleng paglalarawan sa isa",
+              "paghahambing ng dalawa",
+              "pinakamataas na antas",
+              "pagbibilang ng bagay"
+            ],
+            "correct_answer": "simpleng paglalarawan sa isa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Eyes**: don't look at the Sun, lasers or welding; sunglasses and hats; good light; 20-20 screen rule\n- **Ears**: low volume, stay away from loud speakers and firecrackers, earplugs\n- **Noise pollution** → stress and poor sleep\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "Which protects your eyes from strong sunlight?",
+            "options": [
+              "sunglasses",
+              "earplugs",
+              "a mask",
+              "thick rubber gloves"
+            ],
+            "correct_answer": "sunglasses"
+          },
+          {
+            "question": "Which can damage your hearing?",
+            "options": [
+              "very loud music for a long time",
+              "soft music",
+              "birds singing",
+              "a whisper"
+            ],
+            "correct_answer": "very loud music for a long time"
+          },
+          {
+            "question": "What should you do after 20 minutes on a screen?",
+            "options": [
+              "look far away for 20 seconds",
+              "move closer to the screen",
+              "turn up the brightness",
+              "close your eyes for 20 hours"
+            ],
+            "correct_answer": "look far away for 20 seconds"
+          },
+          {
+            "question": "Why is staring at welding sparks dangerous?",
+            "options": [
+              "The light is very bright and can hurt eyes",
+              "It is too dark",
+              "It makes no light",
+              "It is too cold"
+            ],
+            "correct_answer": "The light is very bright and can hurt eyes"
+          },
+          {
+            "question": "Where is it UNSAFE to stand at a concert?",
+            "options": [
+              "right in front of the speakers",
+              "far from the speakers",
+              "in the back row",
+              "outside the hall near the parking lot"
+            ],
+            "correct_answer": "right in front of the speakers"
+          },
+          {
+            "question": "Your ears ring after a loud party. What does it mean?",
+            "options": [
+              "The sound was too loud",
+              "Your ears are very strong",
+              "You need more noise",
+              "Nothing at all"
+            ],
+            "correct_answer": "The sound was too loud"
+          },
+          {
+            "question": "What should you NOT do during New Year?",
+            "options": [
+              "hold firecrackers near your face",
+              "stay indoors",
+              "cover your ears",
+              "watch from far away"
+            ],
+            "correct_answer": "hold firecrackers near your face"
+          },
+          {
+            "question": "Which is noise pollution?",
+            "options": [
+              "loud karaoke every night",
+              "a quiet library",
+              "a calm park with birds singing in the morning",
+              "soft rain"
+            ],
+            "correct_answer": "loud karaoke every night"
+          },
+          {
+            "question": "Which helps your eyes when reading?",
+            "options": [
+              "good light",
+              "a dark room",
+              "a moving car",
+              "a tiny font"
+            ],
+            "correct_answer": "good light"
+          },
+          {
+            "question": "Why should you never shine a laser pointer at a friend?",
+            "options": [
+              "It can hurt their eyes",
+              "It tickles them",
+              "It makes them laugh",
+              "It cools their face"
+            ],
+            "correct_answer": "It can hurt their eyes"
+          },
+          {
+            "question": "Which BEST protects you on a sunny field trip?",
+            "options": [
+              "hat and sunglasses",
+              "earplugs only",
+              "a thick jacket and wool socks",
+              "nothing at all"
+            ],
+            "correct_answer": "hat and sunglasses"
+          },
+          {
+            "question": "How can families reduce noise pollution?",
+            "options": [
+              "Keep TV and music at a low volume",
+              "Play music loudly at midnight",
+              "Honk the car horn often",
+              "Shout from window to window to call friends at night"
+            ],
+            "correct_answer": "Keep TV and music at a low volume"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- **Bill of Rights** — Artikulo III, Saligang Batas 1987\n- **Sibil**: pananalita, pananampalataya, pagtitipon, paglalakbay, pagkapribado\n- **Pampulitika**: bumoto (18+), mahalal, magpetisyon\n- Karapatan + **tungkulin**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong artikulo ng Saligang Batas ang Bill of Rights?",
+            "options": [
+              "Artikulo III",
+              "Artikulo I",
+              "Artikulo X",
+              "Artikulo V"
+            ],
+            "correct_answer": "Artikulo III"
+          },
+          {
+            "question": "Alin ang karapatang pampulitika?",
+            "options": [
+              "mahalal sa posisyon",
+              "malayang pananampalataya",
+              "malayang paglalakbay",
+              "pagkapribado ng tahanan"
+            ],
+            "correct_answer": "mahalal sa posisyon"
+          },
+          {
+            "question": "Nagbakasyon ang pamilya mo sa ibang probinsiya. Anong karapatan ang ginamit?",
+            "options": [
+              "malayang paglalakbay",
+              "pagboto",
+              "pagpetisyon",
+              "pagkahalal"
+            ],
+            "correct_answer": "malayang paglalakbay"
+          },
+          {
+            "question": "Nagsulat ang mamamahayag ng balita tungkol sa baha. Anong karapatan ito?",
+            "options": [
+              "malayang pamamahayag",
+              "pagboto",
+              "pagkahalal",
+              "malayang paglalakbay"
+            ],
+            "correct_answer": "malayang pamamahayag"
+          },
+          {
+            "question": "Ano ang tawag sa karapatang makilahok sa pamamahala?",
+            "options": [
+              "pampulitika",
+              "sibil",
+              "pang-ekonomiya",
+              "panlipunan"
+            ],
+            "correct_answer": "pampulitika"
+          },
+          {
+            "question": "Ilang taon dapat ang botante?",
+            "options": [
+              "18 pataas",
+              "12 pataas",
+              "16 lamang",
+              "21 lamang"
+            ],
+            "correct_answer": "18 pataas"
+          },
+          {
+            "question": "Ano ang tungkulin kasama ng malayang pananalita?",
+            "options": [
+              "Huwag manira ng kapuwa",
+              "Magsalita ng kasinungalingan",
+              "Sigawan ang iba",
+              "Manakot ng tao"
+            ],
+            "correct_answer": "Huwag manira ng kapuwa"
+          },
+          {
+            "question": "Pumasok ang estranghero sa bahay nang walang pahintulot. Anong karapatan ang nilabag?",
+            "options": [
+              "pagkapribado ng tahanan",
+              "pagboto",
+              "pagpetisyon",
+              "malayang pananampalataya"
+            ],
+            "correct_answer": "pagkapribado ng tahanan"
+          },
+          {
+            "question": "Ano ang petisyon?",
+            "options": [
+              "pormal na kahilingan sa pamahalaan",
+              "isang uri ng laro",
+              "awit ng paaralan",
+              "listahan ng bilihin"
+            ],
+            "correct_answer": "pormal na kahilingan sa pamahalaan"
+          },
+          {
+            "question": "Alin ang karapatang sibil?",
+            "options": [
+              "malayang pagtitipon",
+              "pagboto",
+              "pagkahalal",
+              "pagtakbo sa halalan"
+            ],
+            "correct_answer": "malayang pagtitipon"
+          },
+          {
+            "question": "Paano igagalang ang pananampalataya ng iba?",
+            "options": [
+              "Huwag pagtawanan ang kanilang relihiyon",
+              "Pilitin silang lumipat",
+              "Pagbawalan silang magdasal",
+              "Pagtawanan ang kanilang dasal"
+            ],
+            "correct_answer": "Huwag pagtawanan ang kanilang relihiyon"
+          },
+          {
+            "question": "Anong taon pinagtibay ang kasalukuyang Saligang Batas?",
+            "options": [
+              "1987",
+              "1986",
+              "1935",
+              "1946"
+            ],
+            "correct_answer": "1987"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- Select data → **Insert → Chart** → choose type → add title\n- **Column** compare · **Pie** parts of a whole · **Line** change over time\n- **Legend** explains colors\n\nGreat charting! 🌟",
+        "quiz": [
+          {
+            "question": "Which chart type looks like a circle cut into slices?",
+            "options": [
+              "pie chart",
+              "column chart",
+              "line chart",
+              "bar code"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "What is the first step in making a chart?",
+            "options": [
+              "type and select the data",
+              "print the chart",
+              "add a legend",
+              "change the font"
+            ],
+            "correct_answer": "type and select the data"
+          },
+          {
+            "question": "Which chart uses tall rectangles to compare amounts?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "line chart",
+              "map"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "What explains what each color in a chart means?",
+            "options": [
+              "legend",
+              "title",
+              "cell",
+              "formula"
+            ],
+            "correct_answer": "legend"
+          },
+          {
+            "question": "You want to show how your savings changed each week. Which chart?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "picture",
+              "table only"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "You want to show how your ₱100 allowance is split into food, fare and savings. Which chart?",
+            "options": [
+              "pie chart",
+              "line chart",
+              "column chart of dates",
+              "no chart"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "Where is the Chart button usually found?",
+            "options": [
+              "Insert menu",
+              "File menu",
+              "Help menu",
+              "Exit menu"
+            ],
+            "correct_answer": "Insert menu"
+          },
+          {
+            "question": "A chart has no title. What is the problem?",
+            "options": [
+              "Readers may not know what it shows",
+              "The numbers will change",
+              "The chart will delete itself after one day",
+              "Nothing is wrong"
+            ],
+            "correct_answer": "Readers may not know what it shows"
+          },
+          {
+            "question": "Column chart: Red 5, Blue 9, Green 3. Which color has the tallest column?",
+            "options": [
+              "Blue",
+              "Red",
+              "Green",
+              "All equal"
+            ],
+            "correct_answer": "Blue"
+          },
+          {
+            "question": "What happens to the chart if you change a number in the data?",
+            "options": [
+              "The chart updates",
+              "The chart stays the same forever",
+              "The chart is deleted",
+              "The chart turns blank"
+            ],
+            "correct_answer": "The chart updates"
+          },
+          {
+            "question": "What do axis labels tell you?",
+            "options": [
+              "what the names and numbers mean",
+              "the file size",
+              "the password",
+              "the date the chart was made"
+            ],
+            "correct_answer": "what the names and numbers mean"
+          },
+          {
+            "question": "Why turn data into a chart?",
+            "options": [
+              "To see patterns quickly",
+              "To make data harder to read",
+              "To hide mistakes",
+              "To use more paper"
+            ],
+            "correct_answer": "To see patterns quickly"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 4)\n\n- **1 cm = 10 mm** · **1 m = 100 cm = 1,000 mm**\n- English ruler: 1/2, 1/4, 1/8, 1/16 pulgada\n- Magsimula sa **0**, tumingin nang **pantay sa mata**, isulat ang **yunit**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa maliliit na guhit sa pagitan ng mga sentimetro?",
+            "options": [
+              "milimetro",
+              "pulgada",
+              "metro",
+              "yarda"
+            ],
+            "correct_answer": "milimetro"
+          },
+          {
+            "question": "Ilang sentimetro ang 50 milimetro?",
+            "options": [
+              "5",
+              "50",
+              "500",
+              "0.5"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Ilang milimetro ang 3 sentimetro?",
+            "options": [
+              "30",
+              "3",
+              "300",
+              "13"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "Ang dulo ng pambura ay nasa 4 cm at 5 maliit na guhit. Ano ang sukat?",
+            "options": [
+              "4.5 cm",
+              "45 cm",
+              "5.4 cm",
+              "9 cm"
+            ],
+            "correct_answer": "4.5 cm"
+          },
+          {
+            "question": "Ilang sentimetro ang kalahating metro?",
+            "options": [
+              "50",
+              "100",
+              "5",
+              "500"
+            ],
+            "correct_answer": "50"
+          },
+          {
+            "question": "Bakit tumitingin nang pantay sa mata kapag sumusukat?",
+            "options": [
+              "Para tama ang basa ng guhit",
+              "Para mas mabilis matapos",
+              "Para hindi mapagod",
+              "Para lumaki ang ruler"
+            ],
+            "correct_answer": "Para tama ang basa ng guhit"
+          },
+          {
+            "question": "Sa English ruler, alin ang pinakamaikling guhit?",
+            "options": [
+              "1/16 pulgada",
+              "1/2 pulgada",
+              "1/4 pulgada",
+              "1 pulgada"
+            ],
+            "correct_answer": "1/16 pulgada"
+          },
+          {
+            "question": "Alin ang tamang pagsulat ng sukat?",
+            "options": [
+              "15.2 cm",
+              "15.2",
+              "cm 15.2",
+              "labinlima"
+            ],
+            "correct_answer": "15.2 cm"
+          },
+          {
+            "question": "Anong kasangkapan ang pinakamainam sa pagsukat ng haba ng pinto?",
+            "options": [
+              "metro o meter stick",
+              "maikling ruler",
+              "protraktor",
+              "kompas"
+            ],
+            "correct_answer": "metro o meter stick"
+          },
+          {
+            "question": "Ilang milimetro ang nasa kalahati ng 1 cm?",
+            "options": [
+              "5",
+              "10",
+              "2",
+              "1"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Saan dapat ilagay ang simula ng bagay na susukatin?",
+            "options": [
+              "sa guhit na 0",
+              "sa guhit na 1",
+              "sa gitna ng ruler",
+              "sa dulo ng kahoy ng ruler"
+            ],
+            "correct_answer": "sa guhit na 0"
+          },
+          {
+            "question": "Alin ang pinakamaikling sukat?",
+            "options": [
+              "9 mm",
+              "1 cm",
+              "2 cm",
+              "1 m"
+            ],
+            "correct_answer": "9 mm"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 GMRC — Friday Review (Grade 4)\n\n- Mabuting lider: responsable, matapat, patas, mahusay makinig, matulungin, mapagpakumbaba\n- Iwasan: utos lang, pagpabor, pagmamataas\n- Tunay na lider = **naglilingkod**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ugali ng matapat na lider?",
+            "options": [
+              "nagsasabi ng totoo",
+              "nagsisinungaling",
+              "nagtatago ng mali",
+              "naninisi ng iba"
+            ],
+            "correct_answer": "nagsasabi ng totoo"
+          },
+          {
+            "question": "Paano ipinapakita ng lider ang pagiging patas?",
+            "options": [
+              "Hinahati nang pantay ang gawain",
+              "Binibigyan ng madali ang kaibigan",
+              "Siya ang may pinakamadaling bahagi",
+              "Pinapagawa sa iisang tao lahat"
+            ],
+            "correct_answer": "Hinahati nang pantay ang gawain"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng paglilingkod?",
+            "options": [
+              "pagtulong sa kapuwa",
+              "pag-uutos sa iba",
+              "pagpapahinga",
+              "pagmamayabang sa harap ng buong klase"
+            ],
+            "correct_answer": "pagtulong sa kapuwa"
+          },
+          {
+            "question": "Nanalo ang inyong pangkat. Ano ang gagawin ng mapagpakumbabang lider?",
+            "options": [
+              "Pasalamatan ang buong pangkat",
+              "Sabihing siya lang ang magaling",
+              "Ipagyabang sa ibang pangkat",
+              "Kunin lahat ng premyo"
+            ],
+            "correct_answer": "Pasalamatan ang buong pangkat"
+          },
+          {
+            "question": "Alin ang HINDI dapat gawin ng lider?",
+            "options": [
+              "Mag-utos nang hindi tumutulong",
+              "Makinig sa kasapi",
+              "Tumulong sa gawain",
+              "Maging patas"
+            ],
+            "correct_answer": "Mag-utos nang hindi tumutulong"
+          },
+          {
+            "question": "Ano ang gagawin ng lider kapag may away sa pangkat?",
+            "options": [
+              "Pakinggan ang dalawang panig",
+              "Kampihan ang kaibigan",
+              "Sumali sa away",
+              "Umalis na lang at hayaan silang mag-away"
+            ],
+            "correct_answer": "Pakinggan ang dalawang panig"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikinig sa lider?",
+            "options": [
+              "Nakakakuha siya ng magagandang ideya",
+              "Nagiging maingay ang pangkat",
+              "Nauubos ang oras",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Nakakakuha siya ng magagandang ideya"
+          },
+          {
+            "question": "Nahuli ang ibang kasapi sa gawain. Ano ang gagawin ng responsableng lider?",
+            "options": [
+              "Tumulong para matapos sa oras",
+              "Pagalitan sila sa harap ng klase",
+              "Iwan ang gawain",
+              "Isumbong agad nang hindi tinutulungan"
+            ],
+            "correct_answer": "Tumulong para matapos sa oras"
+          },
+          {
+            "question": "Sino ang tunay na lider?",
+            "options": [
+              "ang naglilingkod sa iba",
+              "ang pinakamaingay",
+              "ang laging nag-uutos habang nakaupo",
+              "ang pinakamayaman"
+            ],
+            "correct_answer": "ang naglilingkod sa iba"
+          },
+          {
+            "question": "Alin ang ugali ng mabuting lider-estudyante sa paaralan?",
+            "options": [
+              "Sumusunod sa alituntunin bilang halimbawa",
+              "Lumalabag kapag walang guro",
+              "Nag-uutos sa mas bata",
+              "Nagtatapon ng basura kahit saan"
+            ],
+            "correct_answer": "Sumusunod sa alituntunin bilang halimbawa"
+          },
+          {
+            "question": "Ano ang mangyayari kung pabor lagi ang lider sa kaibigan?",
+            "options": [
+              "Mawawalan ng tiwala ang iba",
+              "Mas magtitiwala ang lahat",
+              "Mas magiging masaya ang lahat",
+              "Walang mangyayari"
+            ],
+            "correct_answer": "Mawawalan ng tiwala ang iba"
+          },
+          {
+            "question": "Anong pagpapahalaga ang pinakamahalaga sa lider?",
+            "options": [
+              "paglilingkod",
+              "pagmamataas",
+              "katamaran",
+              "pagkamakasarili"
+            ],
+            "correct_answer": "paglilingkod"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- **Pahiyas** kiping · **Panagbenga** flowers · **MassKara** masks · **Ati-Atihan**, **Sinulog** costumes\n- **Warm** colors lively · **Cool** colors calm\n- **Natural** and **recycled** materials\n\nKeep creating! 🌟",
+        "quiz": [
+          {
+            "question": "Which colors are COOL?",
+            "options": [
+              "blue, green, violet",
+              "red, orange, yellow",
+              "red and pink",
+              "orange and gold"
+            ],
+            "correct_answer": "blue, green, violet"
+          },
+          {
+            "question": "Where is the Pahiyas Festival held?",
+            "options": [
+              "Lucban, Quezon",
+              "Baguio",
+              "Bacolod",
+              "Kalibo"
+            ],
+            "correct_answer": "Lucban, Quezon"
+          },
+          {
+            "question": "What covers the floats in Panagbenga?",
+            "options": [
+              "flowers",
+              "masks",
+              "kiping",
+              "shells"
+            ],
+            "correct_answer": "flowers"
+          },
+          {
+            "question": "Which festival is held in Kalibo, Aklan?",
+            "options": [
+              "Ati-Atihan",
+              "Pahiyas",
+              "Panagbenga",
+              "MassKara"
+            ],
+            "correct_answer": "Ati-Atihan"
+          },
+          {
+            "question": "Which material is natural?",
+            "options": [
+              "bamboo",
+              "plastic straw",
+              "styrofoam",
+              "foil"
+            ],
+            "correct_answer": "bamboo"
+          },
+          {
+            "question": "Which is a recycled material?",
+            "options": [
+              "old newspaper",
+              "fresh leaves",
+              "new paint",
+              "live flowers"
+            ],
+            "correct_answer": "old newspaper"
+          },
+          {
+            "question": "What feeling do warm colors give?",
+            "options": [
+              "excitement",
+              "sleepiness",
+              "sadness",
+              "coldness"
+            ],
+            "correct_answer": "excitement"
+          },
+          {
+            "question": "Why are festival costumes very colorful?",
+            "options": [
+              "To show joy and be seen from far",
+              "To hide the dancers",
+              "To look plain",
+              "To save cloth"
+            ],
+            "correct_answer": "To show joy and be seen from far"
+          },
+          {
+            "question": "What are MassKara masks known for?",
+            "options": [
+              "big smiles",
+              "sad faces",
+              "no colors",
+              "animal shapes only"
+            ],
+            "correct_answer": "big smiles"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "Sinulog — Cebu",
+              "Panagbenga — Bacolod",
+              "Pahiyas — Baguio",
+              "MassKara — Lucban"
+            ],
+            "correct_answer": "Sinulog — Cebu"
+          },
+          {
+            "question": "You want a calm, peaceful background for your festival poster. Which colors?",
+            "options": [
+              "light blue and green",
+              "bright red and orange",
+              "neon yellow",
+              "hot pink"
+            ],
+            "correct_answer": "light blue and green"
+          },
+          {
+            "question": "Why is using bottle caps for decorations helpful?",
+            "options": [
+              "It reduces trash",
+              "It makes more trash",
+              "It costs more",
+              "It looks dull"
+            ],
+            "correct_answer": "It reduces trash"
+          }
+        ]
+      }
+    }
+  }
+}
