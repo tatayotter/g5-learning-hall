@@ -1,0 +1,84 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-10",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "VCV Words (open, tiger, music)",
+      "questions": [
+        { "tier": 1, "question": "Which word is cut into syllables the right way?", "options": ["pa | per", "pap | er", "p | aper", "pape | r"], "correct_answer": "pa | per" },
+        { "tier": 1, "question": "Which word has TWO syllables?", "options": ["pilot", "pin", "pig", "pit"], "correct_answer": "pilot" },
+        { "tier": 2, "question": "Which word fits? \"The ___ flew the airplane.\"", "options": ["pilot", "pillow", "pencil", "pig"], "correct_answer": "pilot" },
+        { "tier": 2, "question": "In \"ca-mel\", the first syllable is cut AFTER the m. Is the \"a\" long or short?", "options": ["short", "long", "silent", "it has no sound"], "correct_answer": "short" },
+        { "tier": 3, "question": "Which word has a LONG first vowel?", "options": ["tulip", "camel", "lemon", "wagon"], "correct_answer": "tulip" },
+        { "tier": 3, "question": "Kim reads \"sev-en\" as \"SEE-ven\". Which is the right way?", "options": ["sev | en, short e", "se | ven, long e", "s | even, no vowel", "seve | n, long e"], "correct_answer": "sev | en, short e" }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Unit Fractions: Naming and Ordering",
+      "questions": [
+        { "tier": 1, "question": "A melon is cut into 2 equal parts. What is one part?", "options": ["1/2", "1/3", "2/1"], "correct_answer": "1/2" },
+        { "tier": 1, "question": "How do you read 1/6?", "options": ["one sixth", "one six", "six ones"], "correct_answer": "one sixth" },
+        { "tier": 2, "question": "Which is the BIGGEST?", "options": ["1/3", "1/4", "1/5", "1/8"], "correct_answer": "1/3" },
+        { "tier": 2, "question": "Which sign makes it true? 1/5 ___ 1/2", "options": ["<", ">", "="], "correct_answer": "<" },
+        { "tier": 3, "question": "Order from smallest to biggest: 1/3, 1/8, 1/5", "options": ["1/8, 1/5, 1/3", "1/3, 1/5, 1/8", "1/5, 1/8, 1/3", "1/8, 1/3, 1/5"], "correct_answer": "1/8, 1/5, 1/3" },
+        { "tier": 3, "question": "Tita cuts one leche flan into 4 equal parts and a same-size one into 6. Which cut gives each person MORE?", "options": ["the flan cut into 4", "the flan cut into 6", "both give the same"], "correct_answer": "the flan cut into 4" }
+      ]
+    },
+    "Filipino": {
+      "topic": "Mga Salitang May Klaster (KKPK)",
+      "questions": [
+        { "tier": 1, "question": "Aling salita ang may klaster na \"kl\"?", "options": ["klase", "kama", "kalabaw", "kahon"], "correct_answer": "klase" },
+        { "tier": 1, "question": "Ano ang klaster sa \"trak\"?", "options": ["tr", "ra", "ak", "ta"], "correct_answer": "tr" },
+        { "tier": 2, "question": "Alin ang tamang pantig ng \"plantsa\"?", "options": ["plan-tsa", "pla-ntsa", "p-lan-tsa", "plant-s-a"], "correct_answer": "plan-tsa" },
+        { "tier": 2, "question": "Buuin: \"Sumakay kami ng ___ papunta sa probinsiya.\"", "options": ["tren", "ten", "tern", "teren na mabilis"], "correct_answer": "tren" },
+        { "tier": 3, "question": "Aling pangungusap ang may TATLONG salitang may klaster?", "options": ["May trak, tren at plantsa.", "May tasa at baso sa mesa.", "Ang bata ay may laruan.", "Kumain ako ng prutas kanina."], "correct_answer": "May trak, tren at plantsa." },
+        { "tier": 3, "question": "Aling pantig ang may anyong KKPK?", "options": ["plan", "pa", "lan", "pla"], "correct_answer": "plan" }
+      ]
+    },
+    "Science": {
+      "topic": "Solids, Liquids and Gases",
+      "questions": [
+        { "tier": 1, "question": "Which is a LIQUID?", "options": ["water", "a stone", "a shoe"], "correct_answer": "water" },
+        { "tier": 1, "question": "Which is a GAS?", "options": ["air", "a pencil", "a cup of milk"], "correct_answer": "air" },
+        { "tier": 2, "question": "Which keeps the SAME shape in any container?", "options": ["a marble", "orange juice", "vinegar", "soy sauce"], "correct_answer": "a marble" },
+        { "tier": 2, "question": "Why does a balloon get bigger when you blow into it?", "options": ["Air fills up the space", "Water fills the balloon", "The balloon turns into a solid"], "correct_answer": "Air fills up the space" },
+        { "tier": 3, "question": "Which list is sorted correctly as solid, liquid, gas?", "options": ["ice, water, steam", "water, ice, steam", "steam, ice, water", "ice, steam, water"], "correct_answer": "ice, water, steam" },
+        { "tier": 3, "question": "Soup is poured from a pot into a bowl. What stays the same?", "options": ["how much soup there is", "the shape of the soup", "the soup becomes a solid"], "correct_answer": "how much soup there is" }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagpapahalaga sa Pakikilahok",
+      "questions": [
+        { "tier": 1, "question": "Ano ang mabuting dulot ng pakikilahok sa komunidad?", "options": ["Gumaganda ang komunidad", "Dumarami ang basura sa paligid", "Nag-aaway ang mga kapitbahay"], "correct_answer": "Gumaganda ang komunidad" },
+        { "tier": 1, "question": "Sino ang maaaring makilahok sa komunidad?", "options": ["lahat", "matatanda lamang", "mga pulis lamang sa bayan"], "correct_answer": "lahat" },
+        { "tier": 2, "question": "Alin ang ambag ng bata sa komunidad?", "options": ["Pagtatapon ng kalat sa basurahan", "Pagsusulat sa pader ng plaza", "Pagpitas ng bulaklak sa parke"], "correct_answer": "Pagtatapon ng kalat sa basurahan" },
+        { "tier": 2, "question": "Bakit mas mabilis matapos ang gawain kapag sama-sama?", "options": ["Maraming tumutulong", "Walang gumagawa ng kahit ano", "Isa lang ang gumagawa ng lahat"], "correct_answer": "Maraming tumutulong" },
+        { "tier": 3, "question": "Nagdilig ng halaman sa plaza ang mga bata. Ano ang ipinakita nila?", "options": ["malasakit", "pagmamayabang sa iba", "katamaran sa gawain"], "correct_answer": "malasakit" },
+        { "tier": 3, "question": "Walang gustong maglinis ng kanal sa inyong kalye. Ano ang PINAKAMABUTING gawin?", "options": ["Hikayatin ang pamilya na magsimula", "Magreklamo lang sa kapitbahay araw-araw", "Hintaying bumaha bago kumilos"], "correct_answer": "Hikayatin ang pamilya na magsimula" }
+      ]
+    },
+    "Computer": {
+      "topic": "Ask a Grown-up Before Going Online",
+      "questions": [
+        { "tier": 1, "question": "Who should you ask before going online?", "options": ["a grown-up", "a stranger in a game", "a pop-up window"], "correct_answer": "a grown-up" },
+        { "tier": 1, "question": "Which needs a grown-up's OK first?", "options": ["buying in a game", "reading a storybook", "drawing with crayons"], "correct_answer": "buying in a game" },
+        { "tier": 2, "question": "A pop-up says you won a free phone. What should you do?", "options": ["Close it and tell an adult", "Click it to get your phone", "Type your address to claim it"], "correct_answer": "Close it and tell an adult" },
+        { "tier": 2, "question": "Why is asking first important?", "options": ["It keeps you safe", "It makes the game slower for you", "It lets strangers find you"], "correct_answer": "It keeps you safe" },
+        { "tier": 3, "question": "A friend sends a link and says \"Don't tell anyone.\" What is BEST?", "options": ["Don't open it; tell a grown-up", "Open it right away in secret", "Send it to more friends quickly"], "correct_answer": "Don't open it; tell a grown-up" },
+        { "tier": 3, "question": "You saw something scary online and you're afraid you'll be scolded. What should you do?", "options": ["Tell a grown-up anyway", "Keep it a secret forever", "Look for more scary things"], "correct_answer": "Tell a grown-up anyway" }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pananagutan ng Bawat Pamilya",
+      "questions": [
+        { "tier": 1, "question": "Ano ang kasingkahulugan ng pananagutan?", "options": ["responsibilidad", "laruan ng bata", "pagkain sa mesa"], "correct_answer": "responsibilidad" },
+        { "tier": 1, "question": "Alin ang tungkulin ng pamilya sa pamayanan?", "options": ["paglilinis ng paligid", "pagkakalat sa kalye", "pag-iingay tuwing gabi"], "correct_answer": "paglilinis ng paligid" },
+        { "tier": 2, "question": "Bakit dumadalo ang mga magulang sa pulong ng barangay?", "options": ["Para makibahagi sa mga plano", "Para makipag-away sa kapitbahay", "Para lang kumain ng meryenda doon"], "correct_answer": "Para makibahagi sa mga plano" },
+        { "tier": 2, "question": "Paano makatutulong ang bata sa tungkulin ng pamilya?", "options": ["Tumulong sa paglilinis", "Magtago tuwing may gawain", "Umiyak para hindi tumulong"], "correct_answer": "Tumulong sa paglilinis" },
+        { "tier": 3, "question": "Nakalimutan ng pamilya ang iskedyul ng basura. Ano ang mangyayari?", "options": ["Maiipon at babaho ang basura", "Lilinis ang buong kalye", "Wala namang mangyayari kahit kailan"], "correct_answer": "Maiipon at babaho ang basura" },
+        { "tier": 3, "question": "Paano mo maipapaalala sa pamilya ang pulong ng barangay?", "options": ["Sabihin nang magalang", "Sigawan sila nang malakas", "Itago ang abiso ng pulong"], "correct_answer": "Sabihin nang magalang" }
+      ]
+    }
+  }
+}

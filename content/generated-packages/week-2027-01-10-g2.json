@@ -1,0 +1,1680 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-10",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🐯 English — VCV Words (open, tiger, music)\n\nLet's read longer words by cutting them into **syllables**! ✂️\n\n## 🔤 What Is a VCV Word?\nA **VCV** word has a **V**owel, then **one C**onsonant, then a **V**owel.\n- **o-pen**, **ti-ger**, **mu-sic**, **ba-by**, **pa-per**\n\n## ✂️ Where Do We Cut?\nMost of the time, cut **before** the consonant: **ti | ger**.\nThe first vowel then says its **name** (long sound): **ti** sounds like \"tie.\"\n\n## 🔁 Sometimes We Cut After\nIf the first try doesn't sound like a word, cut **after** the consonant: **cab | in**, **lem | on**. Now the first vowel is **short**.\n\n## 💡 Try It\n- **ro-bot** → ro (long o) + bot\n- **wag-on** → wag (short a) + on\n\n**Key words:** vowel, consonant, syllable, long sound, short sound",
+        "quiz": [
+          {
+            "question": "How many syllables are in \"tiger\"?",
+            "options": [
+              "2",
+              "1",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which is the right way to cut \"open\"?",
+            "options": [
+              "o | pen",
+              "op | en",
+              "ope | n"
+            ],
+            "correct_answer": "o | pen"
+          },
+          {
+            "question": "Which word is a VCV word?",
+            "options": [
+              "paper",
+              "cat",
+              "stop",
+              "sunny"
+            ],
+            "correct_answer": "paper"
+          },
+          {
+            "question": "In \"ba-by\", the first vowel says its ___.",
+            "options": [
+              "name (long sound)",
+              "short sound",
+              "no sound at all",
+              "a very loud buzzing sound"
+            ],
+            "correct_answer": "name (long sound)"
+          },
+          {
+            "question": "Which picture word is a VCV word?",
+            "options": [
+              "robot",
+              "dog",
+              "fish",
+              "bed"
+            ],
+            "correct_answer": "robot"
+          },
+          {
+            "question": "How do you cut \"lemon\" so it sounds right?",
+            "options": [
+              "lem | on",
+              "le | mon",
+              "lemo | n"
+            ],
+            "correct_answer": "lem | on"
+          },
+          {
+            "question": "Which word fits? \"Lola plays ___ on the piano.\"",
+            "options": [
+              "music",
+              "mud",
+              "mug",
+              "magic"
+            ],
+            "correct_answer": "music"
+          },
+          {
+            "question": "Which word has the SHORT a sound in the first syllable?",
+            "options": [
+              "wagon",
+              "paper",
+              "baby"
+            ],
+            "correct_answer": "wagon"
+          },
+          {
+            "question": "Read the word: ze-ro. What is it?",
+            "options": [
+              "zero",
+              "zoo",
+              "zip"
+            ],
+            "correct_answer": "zero"
+          },
+          {
+            "question": "Which word is cut the right way?",
+            "options": [
+              "ti | ger",
+              "tig | er",
+              "t | iger"
+            ],
+            "correct_answer": "ti | ger"
+          },
+          {
+            "question": "Which TWO-syllable word means a small house in the woods?",
+            "options": [
+              "cabin",
+              "cab",
+              "can",
+              "candle"
+            ],
+            "correct_answer": "cabin"
+          },
+          {
+            "question": "Mia read \"cab-in\" as \"CAY-bin\" and it did not sound right. What should she try?",
+            "options": [
+              "Cut after the b: cab | in",
+              "Skip the word",
+              "Read only the last letter"
+            ],
+            "correct_answer": "Cut after the b: cab | in"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🍕 Mathematics — Unit Fractions: Naming and Ordering\n\nLet's share things **fairly** into **equal parts**! 🍕\n\n## 🧩 What Is a Unit Fraction?\nA **unit fraction** means **one** of the **equal parts**.\n- **1/2** = one half (1 of 2 equal parts)\n- **1/4** = one fourth (1 of 4 equal parts)\n- **1/8** = one eighth\n\nThe **top number (1)** tells how many parts we take. The **bottom number** tells how many **equal parts** in all.\n\n## ⚖️ Which Is Bigger?\nThe **more** parts you cut, the **smaller** each part!\n- **1/2 > 1/4 > 1/8**\n- Sharing a pizza with 2 people gives a **bigger** slice than sharing with 8 people.\n\n## ⚠️ Remember\nThe parts must be **equal** to be a fraction!\n\n**Key words:** fraction, unit fraction, equal parts, half, fourth",
+        "visual_aid": {
+          "type": "bar-compare",
+          "title": "Same cake, different cuts",
+          "bars": [
+            {
+              "label": "1/2",
+              "totalParts": 2,
+              "filledParts": 1
+            },
+            {
+              "label": "1/4",
+              "totalParts": 4,
+              "filledParts": 1
+            },
+            {
+              "label": "1/8",
+              "totalParts": 8,
+              "filledParts": 1
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "A pizza is cut into 4 equal parts. You eat 1 part. What fraction did you eat?",
+            "options": [
+              "1/4",
+              "1/2",
+              "4/1",
+              "1/3"
+            ],
+            "correct_answer": "1/4"
+          },
+          {
+            "question": "What does the BOTTOM number of 1/6 tell you?",
+            "options": [
+              "6 equal parts in all",
+              "6 parts were eaten",
+              "the parts are not equal"
+            ],
+            "correct_answer": "6 equal parts in all"
+          },
+          {
+            "question": "Which is a unit fraction?",
+            "options": [
+              "1/5",
+              "2/5",
+              "3/4"
+            ],
+            "correct_answer": "1/5"
+          },
+          {
+            "question": "How do you read 1/3?",
+            "options": [
+              "one third",
+              "one three",
+              "three ones"
+            ],
+            "correct_answer": "one third"
+          },
+          {
+            "question": "Which is BIGGER?",
+            "options": [
+              "1/2",
+              "1/8",
+              "1/6"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "Which is the SMALLEST?",
+            "options": [
+              "1/8",
+              "1/3",
+              "1/2"
+            ],
+            "correct_answer": "1/8"
+          },
+          {
+            "question": "A cake is cut into 2 parts, but one part is much bigger. Is each part 1/2?",
+            "options": [
+              "No, the parts are not equal",
+              "Yes, there are 2 parts",
+              "Yes, if it is chocolate"
+            ],
+            "correct_answer": "No, the parts are not equal"
+          },
+          {
+            "question": "Order from smallest to biggest: 1/4, 1/2, 1/8",
+            "options": [
+              "1/8, 1/4, 1/2",
+              "1/2, 1/4, 1/8",
+              "1/4, 1/8, 1/2"
+            ],
+            "correct_answer": "1/8, 1/4, 1/2"
+          },
+          {
+            "question": "One bibingka is shared equally by 5 kids. What part does each kid get?",
+            "options": [
+              "1/5",
+              "1/4",
+              "5/1"
+            ],
+            "correct_answer": "1/5"
+          },
+          {
+            "question": "Which sign makes it true? 1/3 ___ 1/6",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Ana shares a mango with 1 friend. Ben shares a same-size mango with 3 friends. Who gets the BIGGER piece?",
+            "options": [
+              "Ana",
+              "Ben",
+              "They get the same"
+            ],
+            "correct_answer": "Ana"
+          },
+          {
+            "question": "A rope is cut into 8 equal pieces. What fraction is ONE piece?",
+            "options": [
+              "1/8",
+              "8/8",
+              "1/2"
+            ],
+            "correct_answer": "1/8"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🧺 Filipino — Mga Salitang May Klaster (KKPK)\n\nNoong nakaraang linggo, nabasa natin ang klaster sa simula: **tren**, **bloke**. Ngayon, may dagdag pang **katinig sa dulo** ng pantig! 🧺\n\n## 🔤 Ano ang KKPK?\nAng pantig ay may **dalawang katinig** (klaster), isang **patinig**, at isa pang **katinig**.\n- **plan**-tsa → p-l-a-n\n- **tren**-to → t-r-e-n\n- **klas**-e → k-l-a-s\n- **dram** → d-r-a-m\n\n## 👂 Paano Basahin?\n1. Pagsamahin ang dalawang katinig: **pl**\n2. Idagdag ang patinig: **pla**\n3. Tapusin sa huling katinig: **plan**\n\n## 💡 Halimbawa sa Pangungusap\n*Ginamit ni Nanay ang **plantsa** sa damit ko.*\n*Nag-**drawing** ako ng **trak**.*\n\n**Mahahalagang salita:** klaster, katinig, patinig, pantig",
+        "quiz": [
+          {
+            "question": "Aling salita ang may klaster sa unang pantig?",
+            "options": [
+              "plantsa",
+              "lapis",
+              "mesa"
+            ],
+            "correct_answer": "plantsa"
+          },
+          {
+            "question": "Ano ang klaster sa salitang \"plantsa\"?",
+            "options": [
+              "pl",
+              "an",
+              "ts"
+            ],
+            "correct_answer": "pl"
+          },
+          {
+            "question": "Ilang pantig ang \"plan-tsa\"?",
+            "options": [
+              "dalawa",
+              "isa",
+              "tatlo",
+              "isa lamang"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Ano ang unang pantig ng \"trento\"?",
+            "options": [
+              "tren",
+              "tre",
+              "to",
+              "tren-to"
+            ],
+            "correct_answer": "tren"
+          },
+          {
+            "question": "Buuin: \"Ginamit ni Nanay ang ___ sa damit ko.\"",
+            "options": [
+              "plantsa",
+              "plato",
+              "bola"
+            ],
+            "correct_answer": "plantsa"
+          },
+          {
+            "question": "Alin ang tamang paghahati sa pantig ng \"klase\"?",
+            "options": [
+              "kla-se",
+              "k-lase",
+              "klas-e-e"
+            ],
+            "correct_answer": "kla-se"
+          },
+          {
+            "question": "Aling salita ang may klaster na \"dr\"?",
+            "options": [
+              "drama",
+              "daga",
+              "dahon"
+            ],
+            "correct_answer": "drama"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagbasa ng \"plan\"?",
+            "options": [
+              "Pagsamahin ang p at l",
+              "Basahin ang n muna",
+              "Laktawan ang l",
+              "Basahin ang salita nang pabaligtad"
+            ],
+            "correct_answer": "Pagsamahin ang p at l"
+          },
+          {
+            "question": "Aling salita ang WALANG klaster?",
+            "options": [
+              "bata",
+              "trak",
+              "prutas"
+            ],
+            "correct_answer": "bata"
+          },
+          {
+            "question": "Aling pantig ang may anyong KKPK?",
+            "options": [
+              "tren",
+              "ta",
+              "ama"
+            ],
+            "correct_answer": "tren"
+          },
+          {
+            "question": "Alin ang tamang baybay ng sasakyang may apat na gulong na nagdadala ng kargamento?",
+            "options": [
+              "trak",
+              "tarak",
+              "trk"
+            ],
+            "correct_answer": "trak"
+          },
+          {
+            "question": "Basahin: \"Nag-ensayo ng drama ang klase.\" Ilang salita ang may klaster?",
+            "options": [
+              "dalawa",
+              "isa",
+              "wala",
+              "tatlong salita"
+            ],
+            "correct_answer": "dalawa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🧊 Science — Solids, Liquids and Gases\n\n**Matter** is anything that takes up **space** and has **weight**. Matter comes in **three states**! 💧\n\n## 🧱 Solid\n- Has its **own shape**\n- Examples: **rock**, **pencil**, **ice cube**, **chair**\n\n## 💧 Liquid\n- **Flows** and takes the **shape of its container**\n- Examples: **water**, **milk**, **juice**, **cooking oil**\n\n## 💨 Gas\n- **Spreads out** to fill all the space\n- Often **cannot be seen**\n- Examples: **air** in a balloon, **steam** from a pot\n\n## 🔁 Same Matter, Different States\nWater can be a **solid** (ice), a **liquid** (water), or a **gas** (water vapor)!\n\n**Key words:** matter, solid, liquid, gas, container",
+        "visual_aid": {
+          "type": "cycle",
+          "title": "Water in three states",
+          "nodes": [
+            {
+              "label": "Ice (solid)",
+              "icon": "🧊"
+            },
+            {
+              "label": "Water (liquid)",
+              "icon": "💧"
+            },
+            {
+              "label": "Vapor (gas)",
+              "icon": "💨"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which is a SOLID?",
+            "options": [
+              "a rock",
+              "milk",
+              "air"
+            ],
+            "correct_answer": "a rock"
+          },
+          {
+            "question": "Which is a LIQUID?",
+            "options": [
+              "juice",
+              "a spoon",
+              "a book"
+            ],
+            "correct_answer": "juice"
+          },
+          {
+            "question": "What is inside a blown-up balloon?",
+            "options": [
+              "air, a gas",
+              "water, a liquid",
+              "sand, a solid"
+            ],
+            "correct_answer": "air, a gas"
+          },
+          {
+            "question": "Which state of matter keeps its OWN shape?",
+            "options": [
+              "solid",
+              "liquid",
+              "gas"
+            ],
+            "correct_answer": "solid"
+          },
+          {
+            "question": "You pour water into a cup. What shape does the water take?",
+            "options": [
+              "the shape of the cup",
+              "a square always",
+              "no shape, it floats"
+            ],
+            "correct_answer": "the shape of the cup"
+          },
+          {
+            "question": "Which spreads out to fill a whole room?",
+            "options": [
+              "the smell of cooking (a gas)",
+              "a wooden table",
+              "a glass of water"
+            ],
+            "correct_answer": "the smell of cooking (a gas)"
+          },
+          {
+            "question": "An ice cube is water in which state?",
+            "options": [
+              "solid",
+              "liquid",
+              "gas"
+            ],
+            "correct_answer": "solid"
+          },
+          {
+            "question": "What is matter?",
+            "options": [
+              "anything that takes up space",
+              "only things we can eat",
+              "only things that move"
+            ],
+            "correct_answer": "anything that takes up space"
+          },
+          {
+            "question": "Which group has ONLY liquids?",
+            "options": [
+              "water, oil, milk",
+              "water, rock, air",
+              "milk, chair, steam"
+            ],
+            "correct_answer": "water, oil, milk"
+          },
+          {
+            "question": "Steam comes out of a boiling pot. What state is the steam?",
+            "options": [
+              "gas",
+              "solid",
+              "liquid"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Ben moves his toy car from a box to a bag. Does its shape change?",
+            "options": [
+              "No, it is a solid",
+              "Yes, it is a liquid",
+              "Yes, it is a gas"
+            ],
+            "correct_answer": "No, it is a solid"
+          },
+          {
+            "question": "Which can be a solid, a liquid AND a gas?",
+            "options": [
+              "water",
+              "a pencil",
+              "a stone"
+            ],
+            "correct_answer": "water"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Makabansa — Pagpapahalaga sa Pakikilahok\n\nNoong nakaraang linggo, natutuhan natin ang mga **paraan ng pakikilahok**. Ngayon, aalamin natin **kung bakit ito mahalaga**! 🌟\n\n## 💡 Bakit Mahalaga ang Pakikilahok?\n- **Gumaganda** at **lumilinis** ang komunidad\n- **Mas mabilis** natatapos ang gawain kapag sama-sama\n- **Nagiging magkakaibigan** ang magkakapitbahay\n- Natututo tayong maging **responsable**\n\n## 🧒 Kahit Bata, Malaki ang Ambag!\n- Pagdampot ng **kalat** sa plaza\n- Pagdidilig ng **halaman** sa paaralan\n- Pagsunod sa **alituntunin** ng barangay\n\n## 🤝 Tandaan\nAng **maliit na tulong** ng marami ay nagiging **malaking pagbabago**!\n\n**Mahahalagang salita:** pakikilahok, komunidad, responsable, ambag",
+        "quiz": [
+          {
+            "question": "Ano ang nangyayari kapag sama-samang naglilinis ang komunidad?",
+            "options": [
+              "Lumilinis at gumaganda ito",
+              "Dumarami ang basura",
+              "Nag-aaway ang lahat",
+              "Nawawala ang lahat ng puno sa kalye"
+            ],
+            "correct_answer": "Lumilinis at gumaganda ito"
+          },
+          {
+            "question": "May ambag ba ang bata sa komunidad?",
+            "options": [
+              "Oo, kahit maliit na tulong",
+              "Wala, matatanda lang",
+              "Wala, bawal ang bata",
+              "Wala, para lang ito sa mga kapitan"
+            ],
+            "correct_answer": "Oo, kahit maliit na tulong"
+          },
+          {
+            "question": "Alin ang ambag ng bata sa komunidad?",
+            "options": [
+              "pagdampot ng kalat sa plaza",
+              "pagsira ng halaman",
+              "pag-iingay sa gabi",
+              "paglalaro sa gitna ng kalsada"
+            ],
+            "correct_answer": "pagdampot ng kalat sa plaza"
+          },
+          {
+            "question": "Bakit mas mabilis matapos ang gawain kapag sama-sama?",
+            "options": [
+              "Maraming kamay ang tumutulong",
+              "Mas kaunti ang gumagawa",
+              "Walang gumagawa",
+              "Walang gustong tumulong kahit isa"
+            ],
+            "correct_answer": "Maraming kamay ang tumutulong"
+          },
+          {
+            "question": "Ano ang natututuhan ng batang nakikilahok?",
+            "options": [
+              "maging responsable",
+              "maging tamad",
+              "maging madamot",
+              "maging mainipin at magagalitin"
+            ],
+            "correct_answer": "maging responsable"
+          },
+          {
+            "question": "Alin ang HINDI pakikilahok?",
+            "options": [
+              "Manood lang habang naglilinis ang iba",
+              "Tumulong magtanim",
+              "Magdilig ng halaman"
+            ],
+            "correct_answer": "Manood lang habang naglilinis ang iba"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"maliit na tulong ng marami, malaking pagbabago\"?",
+            "options": [
+              "Malaki ang nagagawa kapag sama-sama",
+              "Huwag nang tumulong",
+              "Isa lang ang dapat gumawa",
+              "Dapat ang kapitan lang ang kumilos"
+            ],
+            "correct_answer": "Malaki ang nagagawa kapag sama-sama"
+          },
+          {
+            "question": "Paano nagiging magkakaibigan ang magkakapitbahay sa pakikilahok?",
+            "options": [
+              "Nagkakakilala sila habang nagtutulungan",
+              "Nag-aaway sila sa gawain",
+              "Hindi sila nag-uusap",
+              "Nagtatago sila sa loob ng kani-kanilang bahay"
+            ],
+            "correct_answer": "Nagkakakilala sila habang nagtutulungan"
+          },
+          {
+            "question": "Nagdilig ka ng halaman sa paaralan kahit walang nag-utos. Ano ang ipinakita mo?",
+            "options": [
+              "malasakit sa paaralan",
+              "katamaran",
+              "pagmamayabang"
+            ],
+            "correct_answer": "malasakit sa paaralan"
+          },
+          {
+            "question": "May clean-up drive sa Sabado. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Sumama kasama ang pamilya",
+              "Matulog hanggang tanghali",
+              "Magkalat pa lalo"
+            ],
+            "correct_answer": "Sumama kasama ang pamilya"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang makikilahok sa komunidad?",
+            "options": [
+              "Hindi uunlad ang komunidad",
+              "Mas lilinis ang paligid",
+              "Mas sasaya ang lahat"
+            ],
+            "correct_answer": "Hindi uunlad ang komunidad"
+          },
+          {
+            "question": "Paano ka makatutulong sa barangay kahit nasa bahay ka lang?",
+            "options": [
+              "Ihiwalay ang basura nang tama",
+              "Itapon ang basura sa kalye",
+              "Buksan ang gripo nang matagal"
+            ],
+            "correct_answer": "Ihiwalay ang basura nang tama"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🙋 Computer — Ask a Grown-up Before Going Online\n\nThe **most important** online rule: **ASK FIRST!** 🙋\n\n## ✅ Always Ask a Grown-up Before You...\n- **Go online** or open the internet\n- **Download** or open a **new app** or game\n- **Click** a link or a pop-up\n- **Buy** anything, even in a game\n- **Chat** with someone new\n\n## 🛑 Why Ask First?\n- Some sites are **not made for kids**\n- Some pop-ups are **tricks** or **ads**\n- A grown-up can **keep you safe**\n\n## 😟 If Something Feels Wrong\n**Stop**, close it or turn the screen away, and **tell** a parent, guardian or teacher right away. You will **not** be in trouble for telling!\n\n**Key words:** online, grown-up, app, pop-up, download",
+        "quiz": [
+          {
+            "question": "What is the most important rule before going online?",
+            "options": [
+              "Ask a grown-up first",
+              "Go online alone",
+              "Click every link",
+              "Open any app you like by yourself"
+            ],
+            "correct_answer": "Ask a grown-up first"
+          },
+          {
+            "question": "A game asks you to buy gems. What should you do?",
+            "options": [
+              "Ask a grown-up first",
+              "Buy them right away",
+              "Type in a card number"
+            ],
+            "correct_answer": "Ask a grown-up first"
+          },
+          {
+            "question": "A pop-up says \"You won a prize! Click here!\" What should you do?",
+            "options": [
+              "Don't click and tell an adult",
+              "Click it fast",
+              "Share it with friends",
+              "Type your mom's phone number in it"
+            ],
+            "correct_answer": "Don't click and tell an adult"
+          },
+          {
+            "question": "Who can you ask before opening a new app?",
+            "options": [
+              "a parent or teacher",
+              "a stranger online",
+              "nobody",
+              "the first player who messages you"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "Why should you ask before going online?",
+            "options": [
+              "Some sites are not for kids",
+              "The internet is always closed",
+              "Grown-ups want to play"
+            ],
+            "correct_answer": "Some sites are not for kids"
+          },
+          {
+            "question": "You see something online that makes you scared. What do you do?",
+            "options": [
+              "Stop and tell a grown-up",
+              "Keep watching it",
+              "Keep it a secret",
+              "Send it to all of your classmates"
+            ],
+            "correct_answer": "Stop and tell a grown-up"
+          },
+          {
+            "question": "Will you be in trouble for telling a grown-up about something bad online?",
+            "options": [
+              "No, telling is the right thing",
+              "Yes, always",
+              "Only on weekdays",
+              "Yes, you will lose your tablet forever"
+            ],
+            "correct_answer": "No, telling is the right thing"
+          },
+          {
+            "question": "Someone new wants to chat with you in a game. What should you do?",
+            "options": [
+              "Ask a grown-up first",
+              "Tell them your address",
+              "Chat in secret"
+            ],
+            "correct_answer": "Ask a grown-up first"
+          },
+          {
+            "question": "Which needs a grown-up's OK?",
+            "options": [
+              "downloading a new game",
+              "brushing your teeth",
+              "drawing on paper"
+            ],
+            "correct_answer": "downloading a new game"
+          },
+          {
+            "question": "What is a pop-up?",
+            "options": [
+              "a small window that suddenly appears",
+              "a kind of popcorn",
+              "a computer mouse",
+              "a game where you pop many balloons"
+            ],
+            "correct_answer": "a small window that suddenly appears"
+          },
+          {
+            "question": "Your cousin says, \"Let's open this site, don't tell your mom.\" What is BEST?",
+            "options": [
+              "Say no and tell your mom",
+              "Open it quietly",
+              "Hide the tablet"
+            ],
+            "correct_answer": "Say no and tell your mom"
+          },
+          {
+            "question": "A video ends and a strange video starts playing by itself. What should you do?",
+            "options": [
+              "Stop it and call a grown-up",
+              "Turn the sound up",
+              "Watch until the end",
+              "Turn the sound up and keep watching"
+            ],
+            "correct_answer": "Stop it and call a grown-up"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏠 GMRC — Pananagutan ng Bawat Pamilya\n\nAng bawat **pamilya** ay bahagi ng **pamayanan**. Kaya may **pananagutan** (responsibilidad) ang bawat pamilya para sa ikabubuti ng lahat. 🤝\n\n## 📋 Mga Pananagutan ng Pamilya\n- **Pagboto** ng mga magulang sa halalan\n- **Pagdalo** sa pulong ng barangay\n- **Pagsunod** sa iskedyul ng basura\n- **Paglilinis** ng harap ng bahay\n- **Pakikiisa** sa \"Oplan Linis\" at iba pang proyekto\n\n## 🧒 Ano ang Bahagi ng Bata?\n- **Tumulong** sa gawaing-bahay na para sa pamayanan\n- **Sumunod** sa alituntunin\n- **Ipaalala** nang magalang sa pamilya ang mga tungkulin\n\n## 💡 Tandaan\nKapag **tinupad** ng bawat pamilya ang tungkulin, **maayos** at **ligtas** ang buong pamayanan.\n\n**Mahahalagang salita:** pananagutan, pamilya, pamayanan, tungkulin",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pananagutan?",
+            "options": [
+              "responsibilidad",
+              "laruan",
+              "pagkain",
+              "isang uri ng larong pambata"
+            ],
+            "correct_answer": "responsibilidad"
+          },
+          {
+            "question": "Alin ang pananagutan ng pamilya sa pamayanan?",
+            "options": [
+              "paglilinis ng harap ng bahay",
+              "pagtatapon ng basura sa kanal",
+              "pag-iingay sa gabi"
+            ],
+            "correct_answer": "paglilinis ng harap ng bahay"
+          },
+          {
+            "question": "Saan dumadalo ang mga magulang para pag-usapan ang problema ng barangay?",
+            "options": [
+              "sa pulong ng barangay",
+              "sa sinehan",
+              "sa palaruan",
+              "sa loob ng malaking mall sa bayan"
+            ],
+            "correct_answer": "sa pulong ng barangay"
+          },
+          {
+            "question": "Ano ang ginagawa ng mga magulang tuwing halalan?",
+            "options": [
+              "bumoboto",
+              "natutulog lang",
+              "nagbabakasyon lang"
+            ],
+            "correct_answer": "bumoboto"
+          },
+          {
+            "question": "Bakit sinusunod ng pamilya ang iskedyul ng pagkolekta ng basura?",
+            "options": [
+              "Para malinis ang kalye",
+              "Para dumami ang langaw",
+              "Para mapagod ang kolektor"
+            ],
+            "correct_answer": "Para malinis ang kalye"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa tungkulin ng pamilya?",
+            "options": [
+              "Tumulong sa gawaing-bahay",
+              "Magtago sa kuwarto",
+              "Magreklamo palagi",
+              "Matulog hanggang tanghali araw-araw"
+            ],
+            "correct_answer": "Tumulong sa gawaing-bahay"
+          },
+          {
+            "question": "Nakalimutan ni Tatay na Martes ang kuha ng basura. Ano ang magagawa mo?",
+            "options": [
+              "Ipaalala nang magalang",
+              "Itapon ang basura sa ilog",
+              "Huwag nang pansinin"
+            ],
+            "correct_answer": "Ipaalala nang magalang"
+          },
+          {
+            "question": "Ano ang mangyayari kung tutuparin ng bawat pamilya ang tungkulin?",
+            "options": [
+              "Magiging maayos ang pamayanan",
+              "Magiging magulo ang pamayanan",
+              "Walang magbabago"
+            ],
+            "correct_answer": "Magiging maayos ang pamayanan"
+          },
+          {
+            "question": "May \"Oplan Linis\" sa barangay. Ano ang gagawin ng mabuting pamilya?",
+            "options": [
+              "Makiisa sa paglilinis",
+              "Magbakasyon para makaiwas",
+              "Magkalat ng dahon"
+            ],
+            "correct_answer": "Makiisa sa paglilinis"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin ng pamilya sa pamayanan?",
+            "options": [
+              "Pagsunog ng plastik sa kalye",
+              "Pagsunod sa alituntunin",
+              "Paglilinis ng paligid"
+            ],
+            "correct_answer": "Pagsunog ng plastik sa kalye"
+          },
+          {
+            "question": "Bakit mahalaga ang bawat pamilya sa pamayanan?",
+            "options": [
+              "Bahagi ito ng pamayanan",
+              "Wala itong kinalaman",
+              "Para lang sa sarili",
+              "Para lang sa sariling kapakanan nila"
+            ],
+            "correct_answer": "Bahagi ito ng pamayanan"
+          },
+          {
+            "question": "Nakita mong may baradong kanal sa tapat ng bahay ninyo. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Sabihin sa magulang para maayos",
+              "Magtapon pa ng basura doon",
+              "Paglaruan ang tubig"
+            ],
+            "correct_answer": "Sabihin sa magulang para maayos"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **VCV** words: vowel, consonant, vowel\n- Cut **before** the consonant first: **ti | ger** (long vowel)\n- If it sounds wrong, cut **after**: **cab | in** (short vowel)\n\nGreat reading! 🌟",
+        "quiz": [
+          {
+            "question": "Which word has a long \"o\" in the first syllable?",
+            "options": [
+              "robot",
+              "rob",
+              "rock",
+              "rabbit"
+            ],
+            "correct_answer": "robot"
+          },
+          {
+            "question": "How do you cut \"paper\"?",
+            "options": [
+              "pa | per",
+              "pap | er",
+              "p | aper"
+            ],
+            "correct_answer": "pa | per"
+          },
+          {
+            "question": "How many syllables are in \"music\"?",
+            "options": [
+              "2",
+              "1",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which is NOT a two-syllable word?",
+            "options": [
+              "cat",
+              "baby",
+              "tiger"
+            ],
+            "correct_answer": "cat"
+          },
+          {
+            "question": "Which two-syllable word names the number 7?",
+            "options": [
+              "seven",
+              "sevn",
+              "sev",
+              "seventy"
+            ],
+            "correct_answer": "seven"
+          },
+          {
+            "question": "Read: \"The ba-by is a-sleep.\" Which word is a VCV word?",
+            "options": [
+              "baby",
+              "is",
+              "the"
+            ],
+            "correct_answer": "baby"
+          },
+          {
+            "question": "Which word is cut after the consonant (short vowel)?",
+            "options": [
+              "wag | on",
+              "o | pen",
+              "ze | ro"
+            ],
+            "correct_answer": "wag | on"
+          },
+          {
+            "question": "Which word fits? \"Please ___ the door.\"",
+            "options": [
+              "open",
+              "oven",
+              "over"
+            ],
+            "correct_answer": "open"
+          },
+          {
+            "question": "Which word fits? \"The orange ___ has black stripes.\"",
+            "options": [
+              "tiger",
+              "tiny",
+              "tidy",
+              "tickle"
+            ],
+            "correct_answer": "tiger"
+          },
+          {
+            "question": "In \"lem-on\", is the e long or short?",
+            "options": [
+              "short",
+              "long",
+              "silent"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "What is the first syllable of \"pilot\"?",
+            "options": [
+              "pi",
+              "pil",
+              "pilo"
+            ],
+            "correct_answer": "pi"
+          },
+          {
+            "question": "Leo cuts \"ro | bot\" and reads \"ROH-bot.\" Is that right?",
+            "options": [
+              "Yes, it sounds right",
+              "No, cut after b",
+              "No, it has 3 syllables"
+            ],
+            "correct_answer": "Yes, it sounds right"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- A **unit fraction** is **1** of the **equal parts**: 1/2, 1/3, 1/4...\n- More parts = **smaller** parts: **1/2 > 1/4 > 1/8**\n- Parts must be **equal**!\n\nGreat sharing! 🌟",
+        "quiz": [
+          {
+            "question": "A chocolate bar has 3 equal parts. What is 1 part?",
+            "options": [
+              "1/3",
+              "1/2",
+              "3/1"
+            ],
+            "correct_answer": "1/3"
+          },
+          {
+            "question": "Which is bigger: 1/5 or 1/10?",
+            "options": [
+              "1/5",
+              "1/10",
+              "They are equal"
+            ],
+            "correct_answer": "1/5"
+          },
+          {
+            "question": "How do you read 1/8?",
+            "options": [
+              "one eighth",
+              "one eight",
+              "eight ones"
+            ],
+            "correct_answer": "one eighth"
+          },
+          {
+            "question": "Which is NOT a unit fraction?",
+            "options": [
+              "3/4",
+              "1/4",
+              "1/2"
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "Order from biggest to smallest: 1/6, 1/2, 1/3",
+            "options": [
+              "1/2, 1/3, 1/6",
+              "1/6, 1/3, 1/2",
+              "1/3, 1/2, 1/6"
+            ],
+            "correct_answer": "1/2, 1/3, 1/6"
+          },
+          {
+            "question": "Which shape shows 1/4 shaded?",
+            "options": [
+              "a square cut in 4 equal parts, 1 shaded",
+              "a square cut in 4 unequal parts, 1 shaded",
+              "a square cut in 2 parts, 1 shaded"
+            ],
+            "correct_answer": "a square cut in 4 equal parts, 1 shaded"
+          },
+          {
+            "question": "Which sign makes it true? 1/8 ___ 1/4",
+            "options": [
+              "<",
+              ">",
+              "="
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "A pie is cut into 6 equal slices. Each slice is ___.",
+            "options": [
+              "1/6",
+              "1/3",
+              "6/1"
+            ],
+            "correct_answer": "1/6"
+          },
+          {
+            "question": "What does the top number 1 in 1/3 tell you?",
+            "options": [
+              "we take 1 part",
+              "there is 1 part in all",
+              "the parts are not equal"
+            ],
+            "correct_answer": "we take 1 part"
+          },
+          {
+            "question": "Two same-size cakes: one cut in 3, one cut in 5. Which has BIGGER slices?",
+            "options": [
+              "the cake cut in 3",
+              "the cake cut in 5",
+              "both the same"
+            ],
+            "correct_answer": "the cake cut in 3"
+          },
+          {
+            "question": "Mila ate 1/2 of a turon. Leo ate 1/4 of the same-size turon. Who ate MORE?",
+            "options": [
+              "Mila",
+              "Leo",
+              "They ate the same"
+            ],
+            "correct_answer": "Mila"
+          },
+          {
+            "question": "How many 1/4 pieces make a whole?",
+            "options": [
+              "4",
+              "2",
+              "1"
+            ],
+            "correct_answer": "4"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Klaster**: dalawang katinig na magkasama (pl, tr, dr, kl)\n- **KKPK**: plan-tsa, tren-to, klas\n- Basahin: pagsamahin ang klaster, idagdag ang patinig at huling katinig\n\nMagaling! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang klaster sa salitang \"klase\"?",
+            "options": [
+              "kl",
+              "la",
+              "se"
+            ],
+            "correct_answer": "kl"
+          },
+          {
+            "question": "Aling salita ang may klaster na \"tr\"?",
+            "options": [
+              "trak",
+              "tasa",
+              "tabo"
+            ],
+            "correct_answer": "trak"
+          },
+          {
+            "question": "Ilang pantig ang \"tren-to\"?",
+            "options": [
+              "dalawa",
+              "isa",
+              "apat",
+              "tatlong pantig"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Aling salita ang may anyong KKPK sa unang pantig?",
+            "options": [
+              "plantsa",
+              "pala",
+              "pito"
+            ],
+            "correct_answer": "plantsa"
+          },
+          {
+            "question": "Buuin: \"Ang ___ ay nanood ng dula sa entablado.\"",
+            "options": [
+              "klase",
+              "kalesa",
+              "kama"
+            ],
+            "correct_answer": "klase"
+          },
+          {
+            "question": "Alin ang tamang hati ng \"drama\"?",
+            "options": [
+              "dra-ma",
+              "d-rama",
+              "dram-a-a"
+            ],
+            "correct_answer": "dra-ma"
+          },
+          {
+            "question": "Ano ang dalawang katinig sa simula ng \"prutas\"?",
+            "options": [
+              "pr",
+              "ut",
+              "as"
+            ],
+            "correct_answer": "pr"
+          },
+          {
+            "question": "Aling salita ang may klaster?",
+            "options": [
+              "bloke",
+              "bola",
+              "baso"
+            ],
+            "correct_answer": "bloke"
+          },
+          {
+            "question": "Ano ang tawag sa dalawang magkatabing katinig sa isang pantig?",
+            "options": [
+              "klaster",
+              "patinig",
+              "tuldok"
+            ],
+            "correct_answer": "klaster"
+          },
+          {
+            "question": "Alin ang WALANG klaster?",
+            "options": [
+              "sapatos",
+              "tren",
+              "plato",
+              "prinsesa"
+            ],
+            "correct_answer": "sapatos"
+          },
+          {
+            "question": "Basahin: \"May trak at tren sa larawan.\" Ilang salitang may klaster ang nasa pangungusap?",
+            "options": [
+              "dalawa",
+              "isa",
+              "tatlo"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Alin ang wastong baybay ng gamit sa pagpapakinis ng damit?",
+            "options": [
+              "plantsa",
+              "palantsa",
+              "plnsa"
+            ],
+            "correct_answer": "plantsa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Solid**: own shape (rock, chair)\n- **Liquid**: takes the shape of its container (water, milk)\n- **Gas**: spreads out to fill space (air, steam)\n- Water can be all three!\n\nGreat science work! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a GAS?",
+            "options": [
+              "air",
+              "rice",
+              "coconut milk"
+            ],
+            "correct_answer": "air"
+          },
+          {
+            "question": "Which is a SOLID?",
+            "options": [
+              "a spoon",
+              "vinegar",
+              "steam"
+            ],
+            "correct_answer": "a spoon"
+          },
+          {
+            "question": "Cooking oil in a bottle is a ___.",
+            "options": [
+              "liquid",
+              "solid",
+              "gas"
+            ],
+            "correct_answer": "liquid"
+          },
+          {
+            "question": "Which state TAKES the shape of its container?",
+            "options": [
+              "liquid",
+              "solid",
+              "none"
+            ],
+            "correct_answer": "liquid"
+          },
+          {
+            "question": "Which state spreads out to fill all the space?",
+            "options": [
+              "gas",
+              "solid",
+              "liquid"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Milk is poured from a box into a glass. Which changes?",
+            "options": [
+              "its shape",
+              "its color",
+              "it becomes a solid"
+            ],
+            "correct_answer": "its shape"
+          },
+          {
+            "question": "Which group has ONLY solids?",
+            "options": [
+              "book, stone, cup",
+              "air, water, cup",
+              "milk, book, steam"
+            ],
+            "correct_answer": "book, stone, cup"
+          },
+          {
+            "question": "We cannot see it, but it fills the tires of a bike. What is it?",
+            "options": [
+              "air",
+              "water",
+              "sand"
+            ],
+            "correct_answer": "air"
+          },
+          {
+            "question": "Water vapor is water as a ___.",
+            "options": [
+              "gas",
+              "solid",
+              "liquid"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Does a block of wood change shape when you put it in a bowl?",
+            "options": [
+              "No",
+              "Yes",
+              "Only if it is wet"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "You spray perfume in one corner. Soon the whole room smells nice. Why?",
+            "options": [
+              "The gas spreads out",
+              "The perfume turned to ice",
+              "The room is a liquid"
+            ],
+            "correct_answer": "The gas spreads out"
+          },
+          {
+            "question": "Ice, water and water vapor are all ___.",
+            "options": [
+              "water in different states",
+              "different kinds of stones",
+              "kinds of air only"
+            ],
+            "correct_answer": "water in different states"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Ang pakikilahok ay nagpapaganda at nagpapalinis ng komunidad\n- Mas mabilis kapag sama-sama\n- Kahit **bata**, may **ambag**!\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pakikilahok?",
+            "options": [
+              "pagsali at pagtulong",
+              "pag-iwas sa gawain",
+              "panonood lang",
+              "pag-uwi agad kapag may gawain"
+            ],
+            "correct_answer": "pagsali at pagtulong"
+          },
+          {
+            "question": "Alin ang ambag na kaya ng bata?",
+            "options": [
+              "pagdidilig ng halaman",
+              "pagmamaneho ng trak",
+              "pamumuno sa barangay",
+              "pagpapatakbo ng pulong ng konseho"
+            ],
+            "correct_answer": "pagdidilig ng halaman"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng pakikilahok?",
+            "options": [
+              "gumaganda ang komunidad",
+              "dumarami ang away",
+              "dumarami ang kalat",
+              "nawawala ang mga kaibigan sa kalye"
+            ],
+            "correct_answer": "gumaganda ang komunidad"
+          },
+          {
+            "question": "Sino ang dapat makilahok sa komunidad?",
+            "options": [
+              "lahat, bata man o matanda",
+              "matatanda lang",
+              "walang dapat makilahok"
+            ],
+            "correct_answer": "lahat, bata man o matanda"
+          },
+          {
+            "question": "May tree planting sa paaralan. Ano ang gagawin mo?",
+            "options": [
+              "Tumulong magtanim",
+              "Magtago sa silid",
+              "Bunutin ang punla"
+            ],
+            "correct_answer": "Tumulong magtanim"
+          },
+          {
+            "question": "Bakit nagiging magkakaibigan ang magkakapitbahay na nagtutulungan?",
+            "options": [
+              "Nagkakakilala sila",
+              "Nag-aaway sila",
+              "Hindi sila nagkikita"
+            ],
+            "correct_answer": "Nagkakakilala sila"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagiging responsable?",
+            "options": [
+              "Pagtatapon ng balat ng kendi sa basurahan",
+              "Pag-iiwan ng kalat",
+              "Pagsira ng upuan sa plaza",
+              "Pag-iwan ng bote ng softdrinks sa upuan ng parke"
+            ],
+            "correct_answer": "Pagtatapon ng balat ng kendi sa basurahan"
+          },
+          {
+            "question": "Kung lahat ay tutulong nang kaunti, ano ang mangyayari?",
+            "options": [
+              "Malaking pagbabago",
+              "Walang mangyayari",
+              "Mas maraming kalat"
+            ],
+            "correct_answer": "Malaking pagbabago"
+          },
+          {
+            "question": "Alin ang HINDI nagpapakita ng pakikilahok?",
+            "options": [
+              "Pagtawa sa mga naglilinis",
+              "Pagdampot ng kalat",
+              "Pagtulong sa kapitbahay"
+            ],
+            "correct_answer": "Pagtawa sa mga naglilinis"
+          },
+          {
+            "question": "Ano ang mararamdaman mo matapos tumulong sa komunidad?",
+            "options": [
+              "masaya at may silbi",
+              "galit at inis",
+              "walang pakialam"
+            ],
+            "correct_answer": "masaya at may silbi"
+          },
+          {
+            "question": "Nakita mong may batang nag-iisang nagwawalis sa plaza. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Tulungan siya",
+              "Pagtawanan siya",
+              "Dagdagan ang kalat"
+            ],
+            "correct_answer": "Tulungan siya"
+          },
+          {
+            "question": "Ano ang maaaring mangyari sa komunidad na walang tumutulong?",
+            "options": [
+              "Magiging marumi at magulo",
+              "Magiging malinis",
+              "Magiging tahimik at maayos"
+            ],
+            "correct_answer": "Magiging marumi at magulo"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- **Ask a grown-up first** before going online, downloading, clicking pop-ups, buying or chatting\n- If something feels wrong: **stop** and **tell**\n- Telling is always the right thing!\n\nSafe surfing! 🌟",
+        "quiz": [
+          {
+            "question": "Before you download a game, what should you do?",
+            "options": [
+              "Ask a grown-up",
+              "Download it fast",
+              "Ask a stranger"
+            ],
+            "correct_answer": "Ask a grown-up"
+          },
+          {
+            "question": "A message says \"Click to get free coins!\" What is BEST?",
+            "options": [
+              "Don't click; tell an adult",
+              "Click it now",
+              "Send it to friends"
+            ],
+            "correct_answer": "Don't click; tell an adult"
+          },
+          {
+            "question": "Who is a trusted grown-up?",
+            "options": [
+              "your parent or teacher",
+              "a stranger in a game",
+              "a pop-up message"
+            ],
+            "correct_answer": "your parent or teacher"
+          },
+          {
+            "question": "What should you do if a site shows something scary?",
+            "options": [
+              "Close it and tell an adult",
+              "Keep looking",
+              "Show it to your little sister"
+            ],
+            "correct_answer": "Close it and tell an adult"
+          },
+          {
+            "question": "Is it OK to buy things in a game without asking?",
+            "options": [
+              "No, ask first",
+              "Yes, always",
+              "Yes, if it is cheap"
+            ],
+            "correct_answer": "No, ask first"
+          },
+          {
+            "question": "Why can pop-ups be tricky?",
+            "options": [
+              "Some are ads or tricks",
+              "They are always safe",
+              "They are made by teachers"
+            ],
+            "correct_answer": "Some are ads or tricks"
+          },
+          {
+            "question": "A new player asks for your name and school. What do you do?",
+            "options": [
+              "Don't answer; tell an adult",
+              "Tell them everything",
+              "Send a photo"
+            ],
+            "correct_answer": "Don't answer; tell an adult"
+          },
+          {
+            "question": "When should you tell a grown-up about something online?",
+            "options": [
+              "Right away",
+              "Next month",
+              "Never"
+            ],
+            "correct_answer": "Right away"
+          },
+          {
+            "question": "Which action is SAFE?",
+            "options": [
+              "Using a kids' app your mom chose",
+              "Opening a link from a stranger",
+              "Chatting with someone you don't know"
+            ],
+            "correct_answer": "Using a kids' app your mom chose"
+          },
+          {
+            "question": "Your friend dares you to open a site you're not allowed to. What should you do?",
+            "options": [
+              "Say no",
+              "Open it secretly",
+              "Ask your friend to open it"
+            ],
+            "correct_answer": "Say no"
+          },
+          {
+            "question": "How should a grown-up feel when you tell them about a problem online?",
+            "options": [
+              "Glad you told them",
+              "Angry at you forever",
+              "They won't care"
+            ],
+            "correct_answer": "Glad you told them"
+          },
+          {
+            "question": "What does \"ASK FIRST\" help you do?",
+            "options": [
+              "Stay safe online",
+              "Play longer without rules",
+              "Win every game"
+            ],
+            "correct_answer": "Stay safe online"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Ang bawat pamilya ay may **pananagutan** sa pamayanan\n- Pagboto, pagdalo sa pulong, pagsunod sa iskedyul ng basura, paglilinis\n- Kapag tinupad ng lahat, **maayos at ligtas** ang pamayanan\n\nMabuhay ang pamilyang responsable! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang tungkulin ng pamilya sa pamayanan?",
+            "options": [
+              "pagsunod sa alituntunin ng barangay",
+              "pagtatapon ng basura sa ilog",
+              "pagsira ng poste",
+              "pagsusulat sa pader ng barangay hall"
+            ],
+            "correct_answer": "pagsunod sa alituntunin ng barangay"
+          },
+          {
+            "question": "Ano ang ipinapakita ng pamilyang dumadalo sa pulong ng barangay?",
+            "options": [
+              "pakikiisa",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "pakikiisa"
+          },
+          {
+            "question": "Kailan dapat ilabas ang basura?",
+            "options": [
+              "sa takdang araw ng pagkolekta",
+              "kahit kailan",
+              "sa gabi bago umulan",
+              "kahit anong oras na gusto ng pamilya"
+            ],
+            "correct_answer": "sa takdang araw ng pagkolekta"
+          },
+          {
+            "question": "Alin ang paraan ng pagtulong ng bata sa pananagutan ng pamilya?",
+            "options": [
+              "Pagwawalis sa harap ng bahay",
+              "Pagkakalat sa bakuran",
+              "Pag-iyak para hindi tumulong"
+            ],
+            "correct_answer": "Pagwawalis sa harap ng bahay"
+          },
+          {
+            "question": "Bakit bumoboto ang mga magulang?",
+            "options": [
+              "Para pumili ng mabuting pinuno",
+              "Para makakuha ng laruan",
+              "Para lang mamasyal",
+              "Para makakuha ng libreng laruan at pagkain"
+            ],
+            "correct_answer": "Para pumili ng mabuting pinuno"
+          },
+          {
+            "question": "Ano ang mangyayari kapag hindi naglinis ang mga pamilya?",
+            "options": [
+              "Dadami ang lamok at sakit",
+              "Gaganda ang paligid",
+              "Walang magbabago",
+              "Lalaki ang mga puno sa buong kalye"
+            ],
+            "correct_answer": "Dadami ang lamok at sakit"
+          },
+          {
+            "question": "Paano magpapaalala nang tama sa magulang?",
+            "options": [
+              "nang magalang at mahinahon",
+              "nang pasigaw",
+              "nang pabalang",
+              "nang pasigaw sa harap ng mga kapitbahay"
+            ],
+            "correct_answer": "nang magalang at mahinahon"
+          },
+          {
+            "question": "Ano ang kahulugan ng pamayanan?",
+            "options": [
+              "lugar kung saan magkakasama ang mga pamilya",
+              "isang uri ng pagkain",
+              "isang laruan"
+            ],
+            "correct_answer": "lugar kung saan magkakasama ang mga pamilya"
+          },
+          {
+            "question": "Alin ang HINDI mabuting gawi ng pamilya?",
+            "options": [
+              "Pagsusunog ng basura sa kalye",
+              "Pagsali sa Oplan Linis",
+              "Pagtulong sa kapitbahay"
+            ],
+            "correct_answer": "Pagsusunog ng basura sa kalye"
+          },
+          {
+            "question": "May pulong ang barangay tungkol sa baha. Bakit dapat dumalo ang pamilya?",
+            "options": [
+              "Para malaman ang gagawin ng lahat",
+              "Para makakain lang ng meryenda",
+              "Para makipag-away"
+            ],
+            "correct_answer": "Para malaman ang gagawin ng lahat"
+          },
+          {
+            "question": "Sino ang may pananagutan sa kalinisan ng pamayanan?",
+            "options": [
+              "lahat ng pamilya",
+              "kapitan lang",
+              "walang tao",
+              "ang mga batang naglalaro lamang sa kalye"
+            ],
+            "correct_answer": "lahat ng pamilya"
+          },
+          {
+            "question": "Nakita mong nagkalat ang basura ng aso ninyo sa kalsada. Ano ang PINAKAMABUTING gawin ng pamilya?",
+            "options": [
+              "Linisin ito agad",
+              "Iwan lang doon",
+              "Itapon sa bakuran ng kapitbahay"
+            ],
+            "correct_answer": "Linisin ito agad"
+          }
+        ]
+      }
+    }
+  }
+}
