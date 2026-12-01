@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Reading Posters and Historical Photos",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What are the words under a photo that explain it called?",
+          "options": [
+            "caption",
+            "headline",
+            "border",
+            "the frame around the picture"
+          ],
+          "correct_answer": "caption"
+        },
+        {
+          "tier": 1,
+          "question": "Which poster part is in the biggest letters?",
+          "options": [
+            "headline",
+            "caption",
+            "barcode",
+            "the tiny details at the very bottom"
+          ],
+          "correct_answer": "headline"
+        },
+        {
+          "tier": 2,
+          "question": "A poster says \"Don't litter! Keep our park clean.\" What is its purpose?",
+          "options": [
+            "to persuade",
+            "to announce a concert",
+            "to tell a story",
+            "to sell park tickets to tourists"
+          ],
+          "correct_answer": "to persuade"
+        },
+        {
+          "tier": 2,
+          "question": "Which is a FACT from a photo of an old plaza?",
+          "options": [
+            "There is a fountain in the middle.",
+            "The plaza looks lovely.",
+            "I wish I lived there.",
+            "It must have been a happy day for everyone."
+          ],
+          "correct_answer": "There is a fountain in the middle."
+        },
+        {
+          "tier": 3,
+          "question": "A caption says \"Fishermen in Batangas, 1948.\" When was it taken?",
+          "options": [
+            "1948",
+            "Batangas",
+            "fishermen",
+            "in the morning before sunrise"
+          ],
+          "correct_answer": "1948"
+        },
+        {
+          "tier": 3,
+          "question": "Which clue best shows a photo is from long ago?",
+          "options": [
+            "old-style clothes and buildings",
+            "a smartphone in someone's hand",
+            "a modern car",
+            "an electric scooter parked by the road"
+          ],
+          "correct_answer": "old-style clothes and buildings"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Decimals to Fractions and Back",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Write 0.3 as a fraction.",
+          "options": [
+            "3/10",
+            "3/100",
+            "1/3",
+            "30/10"
+          ],
+          "correct_answer": "3/10"
+        },
+        {
+          "tier": 1,
+          "question": "Write 0.6 as a fraction.",
+          "options": [
+            "6/10",
+            "6/100",
+            "1/6",
+            "60/10"
+          ],
+          "correct_answer": "6/10"
+        },
+        {
+          "tier": 2,
+          "question": "Leo ran 0.2 km. What fraction of a kilometer is that, in simplest form?",
+          "options": [
+            "1/5 km",
+            "2/100 km",
+            "1/2 km",
+            "2/5 km"
+          ],
+          "correct_answer": "1/5 km"
+        },
+        {
+          "tier": 2,
+          "question": "Write 81/100 as a decimal.",
+          "options": [
+            "0.81",
+            "8.1",
+            "0.081",
+            "81.0"
+          ],
+          "correct_answer": "0.81"
+        },
+        {
+          "tier": 3,
+          "question": "A pitcher holds 3/4 L of juice. How much is that as a decimal?",
+          "options": [
+            "0.75 L",
+            "0.34 L",
+            "0.43 L",
+            "3.4 L"
+          ],
+          "correct_answer": "0.75 L"
+        },
+        {
+          "tier": 3,
+          "question": "Which is greater: 0.4 or 3/10?",
+          "options": [
+            "0.4",
+            "3/10",
+            "they are equal",
+            "you cannot compare them"
+          ],
+          "correct_answer": "0.4"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Tulang Pambata",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa bawat linya ng tula?",
+          "options": [
+            "taludtod",
+            "saknong",
+            "talata",
+            "pamagat ng buong tula"
+          ],
+          "correct_answer": "taludtod"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa grupo ng mga taludtod?",
+          "options": [
+            "saknong",
+            "pantig",
+            "salita",
+            "pangalan ng makata"
+          ],
+          "correct_answer": "saknong"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang magkatugma?",
+          "options": [
+            "dahon, kahon",
+            "aso, puno",
+            "bato, ilog",
+            "isda, bundok sa malayo"
+          ],
+          "correct_answer": "dahon, kahon"
+        },
+        {
+          "tier": 2,
+          "question": "Ilang pantig ang salitang \"bulaklak\"?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "Ang tula ay may dalawang saknong na tig-apat na taludtod. Ilang taludtod lahat?",
+          "options": [
+            "8",
+            "6",
+            "4",
+            "2"
+          ],
+          "correct_answer": "8"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakaangkop na paksa ng tulang pambata?",
+          "options": [
+            "ang aking masayang paaralan",
+            "ang presyo ng langis sa buong mundo",
+            "ang utang ng kompanya",
+            "ang buwis ng mga negosyo sa lungsod"
+          ],
+          "correct_answer": "ang aking masayang paaralan"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Describing Weather: Temperature, Wind, Rain and Clouds",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which tool measures temperature?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "ruler for clouds"
+          ],
+          "correct_answer": "thermometer"
+        },
+        {
+          "tier": 1,
+          "question": "Which tool shows wind direction?",
+          "options": [
+            "wind vane",
+            "thermometer",
+            "rain gauge",
+            "a cup of water left outside"
+          ],
+          "correct_answer": "wind vane"
+        },
+        {
+          "tier": 2,
+          "question": "Which clouds are puffy and white on fair days?",
+          "options": [
+            "cumulus",
+            "stratus",
+            "cumulonimbus",
+            "cirrus"
+          ],
+          "correct_answer": "cumulus"
+        },
+        {
+          "tier": 2,
+          "question": "Which tool measures wind speed?",
+          "options": [
+            "anemometer",
+            "thermometer",
+            "rain gauge",
+            "barometer"
+          ],
+          "correct_answer": "anemometer"
+        },
+        {
+          "tier": 3,
+          "question": "Tall, dark clouds are forming fast. What weather may come?",
+          "options": [
+            "a thunderstorm",
+            "a clear, sunny day",
+            "snow",
+            "a dry, calm afternoon with no wind at all"
+          ],
+          "correct_answer": "a thunderstorm"
+        },
+        {
+          "tier": 3,
+          "question": "Which describes weather, not climate?",
+          "options": [
+            "It is rainy and cool this afternoon.",
+            "The Philippines has two seasons.",
+            "Deserts are dry all year.",
+            "Baguio is usually cooler than Manila every year."
+          ],
+          "correct_answer": "It is rainy and cool this afternoon."
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Pamahalaang Lokal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang pinuno ng lalawigan?",
+          "options": [
+            "Gobernador",
+            "Kapitan",
+            "Kagawad",
+            "Pangulo ng bansa"
+          ],
+          "correct_answer": "Gobernador"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang pinuno ng barangay?",
+          "options": [
+            "Punong Barangay",
+            "Gobernador",
+            "Senador",
+            "Mayor ng buong lalawigan"
+          ],
+          "correct_answer": "Punong Barangay"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ordinansa?",
+          "options": [
+            "lokal na batas",
+            "pista",
+            "uri ng pagkain",
+            "pangalan ng bagong kalsada sa bayan"
+          ],
+          "correct_answer": "lokal na batas"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang gumagawa ng ordinansa sa lungsod?",
+          "options": [
+            "mga konsehal",
+            "mga turista",
+            "mga mag-aaral",
+            "mga tindero sa palengke tuwing umaga"
+          ],
+          "correct_answer": "mga konsehal"
+        },
+        {
+          "tier": 3,
+          "question": "Anong batas ang nagbigay ng kapangyarihan sa pamahalaang lokal?",
+          "options": [
+            "Local Government Code of 1991",
+            "Batas Trapiko",
+            "Saligang Batas ng 1899",
+            "Batas sa Paaralan ng mga Batang Mag-aaral"
+          ],
+          "correct_answer": "Local Government Code of 1991"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mas mabilis matugunan ng barangay ang problema sa kalye?",
+          "options": [
+            "malapit ito sa mga tao",
+            "malayo ito sa mga tao",
+            "wala itong pinuno",
+            "sarado ito tuwing may problema sa buong taon"
+          ],
+          "correct_answer": "malapit ito sa mga tao"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Sequences: Putting Blocks in Order",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a sequence?",
+          "options": [
+            "steps in the right order",
+            "a random pile of blocks",
+            "a sprite costume",
+            "a sound effect that plays at the end"
+          ],
+          "correct_answer": "steps in the right order"
+        },
+        {
+          "tier": 1,
+          "question": "In what order do blocks in a script run?",
+          "options": [
+            "top to bottom",
+            "bottom to top",
+            "randomly",
+            "from the newest block to the oldest one"
+          ],
+          "correct_answer": "top to bottom"
+        },
+        {
+          "tier": 2,
+          "question": "What is a bug?",
+          "options": [
+            "a mistake in a program",
+            "a sprite",
+            "a backdrop",
+            "a block that makes the sprite dance"
+          ],
+          "correct_answer": "a mistake in a program"
+        },
+        {
+          "tier": 2,
+          "question": "Script: move 10, turn 90, say Done. What happens second?",
+          "options": [
+            "the sprite turns",
+            "the sprite moves",
+            "the sprite says Done",
+            "the sprite disappears from the stage"
+          ],
+          "correct_answer": "the sprite turns"
+        },
+        {
+          "tier": 3,
+          "question": "Put in order to make juice: A) stir B) pour water C) add powder",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, A, B",
+            "A, C, B"
+          ],
+          "correct_answer": "B, C, A"
+        },
+        {
+          "tier": 3,
+          "question": "The sprite says \"Done!\" before it moves. How do you debug it?",
+          "options": [
+            "move the say block below the move block",
+            "delete the sprite",
+            "change the backdrop",
+            "add a sound block at the very top"
+          ],
+          "correct_answer": "move the say block below the move block"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Paghuhugas ng Pinggan at Pinaglutuan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang hugasan?",
+          "options": [
+            "baso",
+            "kaldero",
+            "kawali",
+            "sandok na may mantika"
+          ],
+          "correct_answer": "baso"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang unang hakbang sa paghuhugas?",
+          "options": [
+            "simutin ang tira",
+            "patuyuin",
+            "itago sa cabinet",
+            "ibabad sa tubig nang isang linggo"
+          ],
+          "correct_answer": "simutin ang tira"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang gagawin sa kalderong may tutong?",
+          "options": [
+            "ibabad muna",
+            "itapon",
+            "itago",
+            "kaskasin gamit ang kutsilyo nang malakas"
+          ],
+          "correct_answer": "ibabad muna"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit huling hinuhugasan ang kawali?",
+          "options": [
+            "ito ang pinakamamantika",
+            "ito ang pinakamalinis",
+            "ito ang pinakamaliit",
+            "para hindi na ito kailangang hugasan pa"
+          ],
+          "correct_answer": "ito ang pinakamamantika"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatitipid ng tubig sa paghuhugas?",
+          "options": [
+            "gumamit ng palanggana",
+            "iwanang bukas ang gripo",
+            "hugasan isa-isa sa umaagos na tubig",
+            "maghugas sa labas habang umuulan nang malakas"
+          ],
+          "correct_answer": "gumamit ng palanggana"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang ayos ng paghuhugas?",
+          "options": [
+            "baso, kubyertos, pinggan, kaldero",
+            "kaldero, baso, pinggan, kubyertos",
+            "kawali, kaldero, baso, kutsara",
+            "pinggan, kawali, kubyertos, baso"
+          ],
+          "correct_answer": "baso, kubyertos, pinggan, kaldero"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagpapalaganap ng Makasaysayang Lugar",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan idineklara ang kalayaan noong 1898?",
+          "options": [
+            "Kawit, Cavite",
+            "Mactan, Cebu",
+            "Corregidor",
+            "Luneta Park sa gitna ng Maynila"
+          ],
+          "correct_answer": "Kawit, Cavite"
+        },
+        {
+          "tier": 1,
+          "question": "Anong lugar ang may Dambana ni Rizal?",
+          "options": [
+            "Fort Santiago",
+            "Mactan",
+            "Corregidor",
+            "Barasoain Church sa Malolos"
+          ],
+          "correct_answer": "Fort Santiago"
+        },
+        {
+          "tier": 2,
+          "question": "Saan nagtagumpay si Lapulapu?",
+          "options": [
+            "Mactan",
+            "Malolos",
+            "Corregidor",
+            "Fort Santiago sa Maynila"
+          ],
+          "correct_answer": "Mactan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang tamang gawin sa makasaysayang lugar?",
+          "options": [
+            "basahin ang marker at makinig sa gabay",
+            "sulatan ang pader",
+            "umakyat sa bantayog",
+            "magkalat ng balat ng kendi sa damuhan"
+          ],
+          "correct_answer": "basahin ang marker at makinig sa gabay"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatutulong ang bata sa pagpapalaganap?",
+          "options": [
+            "ikuwento nang tama ang kasaysayan sa iba",
+            "gumawa ng pekeng kuwento",
+            "sabihing pangit ang lugar",
+            "mag-post ng maling petsa para sumikat online"
+          ],
+          "correct_answer": "ikuwento nang tama ang kasaysayan sa iba"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang alagaan ang makasaysayang lugar?",
+          "options": [
+            "pamana ito para sa susunod na henerasyon",
+            "para gibain",
+            "para gawing mall",
+            "para lang may lugar na mapagkuhanan ng selfie"
+          ],
+          "correct_answer": "pamana ito para sa susunod na henerasyon"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Being a Smart Consumer",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a consumer?",
+          "options": [
+            "a person who buys and uses goods",
+            "a factory",
+            "a store",
+            "a type of food sold in a market"
+          ],
+          "correct_answer": "a person who buys and uses goods"
+        },
+        {
+          "tier": 1,
+          "question": "Which should you buy first?",
+          "options": [
+            "needs",
+            "wants",
+            "toys",
+            "snacks at the counter"
+          ],
+          "correct_answer": "needs"
+        },
+        {
+          "tier": 2,
+          "question": "What does the expiration date tell you?",
+          "options": [
+            "the last day it is safe to use",
+            "the price",
+            "the store's name",
+            "the day the store opened for business"
+          ],
+          "correct_answer": "the last day it is safe to use"
+        },
+        {
+          "tier": 2,
+          "question": "A can of sardines is dented and leaking. What do you do?",
+          "options": [
+            "don't buy it",
+            "buy it",
+            "shake it",
+            "open it in the store to check"
+          ],
+          "correct_answer": "don't buy it"
+        },
+        {
+          "tier": 3,
+          "question": "An ad says a vitamin makes you fly. What should you think?",
+          "options": [
+            "not every ad is true",
+            "it must be true",
+            "buy ten bottles",
+            "ads are always checked and correct"
+          ],
+          "correct_answer": "not every ad is true"
+        },
+        {
+          "tier": 3,
+          "question": "Which office helps consumers with complaints?",
+          "options": [
+            "DTI",
+            "PAGASA",
+            "LTO",
+            "the school canteen manager"
+          ],
+          "correct_answer": "DTI"
+        }
+      ]
+    }
+  }
+}
