@@ -1,0 +1,2289 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# ✍️ English — Parts of a Friendly Letter: Writing Each Part Right\n\nLast week you learned the **five parts**. This week, let's write each part **correctly**! ✉️\n\n## 1️⃣ Heading (top right)\n- Street, town, and **date**\n- *123 Rizal St.*\n- *Quezon City*\n- ***February 8, 2027*** — a **comma** between day and year\n\n## 2️⃣ Greeting\n- Starts with a **capital letter**, ends with a **comma**: ***Dear Kim,***\n\n## 3️⃣ Body\n- **Indent** each new paragraph\n- Tell your news, ask questions\n\n## 4️⃣ Closing\n- Only the **first word** is capitalized, then a **comma**: ***Your friend,*** · ***With love,***\n\n## 5️⃣ Signature\n- Your **name** under the closing\n\n**Key words:** heading, greeting, body, closing, signature, indent, comma",
+        "quiz": [
+          {
+            "question": "Which greeting is written correctly?",
+            "options": [
+              "Dear Kim,",
+              "dear Kim,",
+              "Dear Kim.",
+              "dear kim"
+            ],
+            "correct_answer": "Dear Kim,"
+          },
+          {
+            "question": "Which closing is written correctly?",
+            "options": [
+              "Your friend,",
+              "Your Friend,",
+              "your friend",
+              "Your friend."
+            ],
+            "correct_answer": "Your friend,"
+          },
+          {
+            "question": "Which date is written correctly?",
+            "options": [
+              "February 8, 2027",
+              "february 8 2027",
+              "February, 8 2027",
+              "8 february, 2027"
+            ],
+            "correct_answer": "February 8, 2027"
+          },
+          {
+            "question": "Where is the heading usually placed?",
+            "options": [
+              "top right",
+              "bottom left",
+              "in the middle of the body",
+              "after the signature"
+            ],
+            "correct_answer": "top right"
+          },
+          {
+            "question": "What punctuation mark comes after the greeting?",
+            "options": [
+              "comma",
+              "period",
+              "question mark",
+              "exclamation point"
+            ],
+            "correct_answer": "comma"
+          },
+          {
+            "question": "In a closing like \"With love,\" which words are capitalized?",
+            "options": [
+              "only the first word",
+              "every word",
+              "no words",
+              "only the last word"
+            ],
+            "correct_answer": "only the first word"
+          },
+          {
+            "question": "What does \"indent\" mean?",
+            "options": [
+              "start a paragraph a little to the right",
+              "write in all capital letters",
+              "skip the greeting",
+              "write the date twice"
+            ],
+            "correct_answer": "start a paragraph a little to the right"
+          },
+          {
+            "question": "What goes right under the closing?",
+            "options": [
+              "signature",
+              "heading",
+              "greeting",
+              "date"
+            ],
+            "correct_answer": "signature"
+          },
+          {
+            "question": "Which part tells your news and asks questions?",
+            "options": [
+              "body",
+              "heading",
+              "closing",
+              "signature"
+            ],
+            "correct_answer": "body"
+          },
+          {
+            "question": "Find the mistake: \"Dear lola,\"",
+            "options": [
+              "lola needs a capital L",
+              "Dear needs a small d",
+              "the comma is wrong",
+              "there is no mistake"
+            ],
+            "correct_answer": "lola needs a capital L"
+          },
+          {
+            "question": "Which is the best closing for a letter to your grandma?",
+            "options": [
+              "With love,",
+              "Dear Lola,",
+              "February 8, 2027",
+              "Hello!"
+            ],
+            "correct_answer": "With love,"
+          },
+          {
+            "question": "What two things are in the heading?",
+            "options": [
+              "address and date",
+              "greeting and closing",
+              "name and age",
+              "body and signature"
+            ],
+            "correct_answer": "address and date"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔢 Mathematics — Tenths and Hundredths: Place Value\n\nThe **decimal point** separates **whole numbers** from **parts**. 🔵\n\n## 📍 Place Value Chart\n| Ones | . | Tenths | Hundredths |\n|---|---|---|---|\n| 3 | . | 4 | 7 |\n\n**3.47** → **3** ones, **4** tenths, **7** hundredths\n\n## 💰 Values\n- In **3.47**, the **4** means **4 tenths = 0.4**\n- The **7** means **7 hundredths = 0.07**\n\n## 🗣️ Reading Decimals\n- **2.5** → \"two **and** five tenths\"\n- **6.08** → \"six **and** eight hundredths\"\n- Say **\"and\"** for the decimal point!\n\n## 🧩 Expanded Form\n**5.36 = 5 + 0.3 + 0.06**\n\n**Key words:** decimal point, ones, tenths, hundredths, expanded form",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Place value of 3.47",
+          "expression": "3.47",
+          "steps": [
+            {
+              "label": "Ones",
+              "detail": "3 → 3"
+            },
+            {
+              "label": "Tenths",
+              "detail": "4 → 0.4"
+            },
+            {
+              "label": "Hundredths",
+              "detail": "7 → 0.07"
+            },
+            {
+              "label": "Expanded form",
+              "detail": "3 + 0.4 + 0.07 = 3.47"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "In 3.47, which digit is in the tenths place?",
+            "options": [
+              "4",
+              "3",
+              "7",
+              "0"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "In 3.47, which digit is in the hundredths place?",
+            "options": [
+              "7",
+              "4",
+              "3",
+              "47"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "In 5.82, what is the value of 8?",
+            "options": [
+              "0.8",
+              "8",
+              "0.08",
+              "80"
+            ],
+            "correct_answer": "0.8"
+          },
+          {
+            "question": "In 2.59, what is the value of 9?",
+            "options": [
+              "0.09",
+              "0.9",
+              "9",
+              "90"
+            ],
+            "correct_answer": "0.09"
+          },
+          {
+            "question": "How do you read 6.08?",
+            "options": [
+              "six and eight hundredths",
+              "six and eight tenths",
+              "sixty-eight",
+              "six point zero eight tenths"
+            ],
+            "correct_answer": "six and eight hundredths"
+          },
+          {
+            "question": "How do you read 2.5?",
+            "options": [
+              "two and five tenths",
+              "twenty-five",
+              "two and five hundredths",
+              "two point fifty"
+            ],
+            "correct_answer": "two and five tenths"
+          },
+          {
+            "question": "What word do we say for the decimal point?",
+            "options": [
+              "and",
+              "plus",
+              "dot dot",
+              "times"
+            ],
+            "correct_answer": "and"
+          },
+          {
+            "question": "Write in expanded form: 4.63",
+            "options": [
+              "4 + 0.6 + 0.03",
+              "4 + 6 + 3",
+              "4 + 0.06 + 0.3",
+              "40 + 6 + 3"
+            ],
+            "correct_answer": "4 + 0.6 + 0.03"
+          },
+          {
+            "question": "Which number has 3 ones, 0 tenths and 5 hundredths?",
+            "options": [
+              "3.05",
+              "3.5",
+              "35.0",
+              "0.35"
+            ],
+            "correct_answer": "3.05"
+          },
+          {
+            "question": "What does the decimal point separate?",
+            "options": [
+              "wholes from parts",
+              "tens from ones",
+              "even from odd",
+              "big from small"
+            ],
+            "correct_answer": "wholes from parts"
+          },
+          {
+            "question": "Which decimal is \"seven and two tenths\"?",
+            "options": [
+              "7.2",
+              "7.02",
+              "72.0",
+              "0.72"
+            ],
+            "correct_answer": "7.2"
+          },
+          {
+            "question": "Which number has 1 one, 4 tenths and 9 hundredths?",
+            "options": [
+              "1.49",
+              "1.94",
+              "14.9",
+              "1.409"
+            ],
+            "correct_answer": "1.49"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ✏️ Filipino — Pagsulat ng Panuto\n\nNoong nakaraang linggo, **sinundan** natin ang panuto. Ngayon, **susulat** naman tayo ng sariling panuto! 📝\n\n## 🧩 Mga Bahagi na Isusulat\n1. **Pamagat** — *Paano Gumawa ng Paper Boat*\n2. **Kagamitan** — *1 papel*\n3. **Mga hakbang** — may **bilang**\n\n## ✅ Mga Tuntunin\n- Simulan ang bawat hakbang sa **pandiwa**: *Tiklupin*, *Ibuka*, *Ilagay*\n- **Isang kilos** lang bawat hakbang\n- **Malinaw** at **maikli**\n- **Tamang pagkakasunod-sunod**\n- Gumamit ng hudyat: **una, sunod, pagkatapos, sa huli**\n\n## 🔍 Subukan\nIpabasa sa iba at tingnan kung **masusundan** nila ito!\n\n**Mahahalagang salita:** pagsulat, pandiwa, malinaw, maikli",
+        "quiz": [
+          {
+            "question": "Saan dapat magsimula ang bawat hakbang?",
+            "options": [
+              "pandiwa",
+              "pangngalan",
+              "tanong",
+              "pang-uri na naglalarawan ng kulay"
+            ],
+            "correct_answer": "pandiwa"
+          },
+          {
+            "question": "Ilang kilos ang dapat nasa bawat hakbang?",
+            "options": [
+              "isa",
+              "lima",
+              "sampu",
+              "kahit ilan basta mahaba"
+            ],
+            "correct_answer": "isa"
+          },
+          {
+            "question": "Alin ang malinaw na hakbang?",
+            "options": [
+              "Tiklupin ang papel sa gitna.",
+              "Gawin mo yung papel.",
+              "Papel na.",
+              "Basta ayusin mo ang papel nang maganda."
+            ],
+            "correct_answer": "Tiklupin ang papel sa gitna."
+          },
+          {
+            "question": "Ano ang isusulat sa itaas ng panuto?",
+            "options": [
+              "pamagat",
+              "huling hakbang",
+              "pangalan ng kaibigan",
+              "petsa ng kaarawan"
+            ],
+            "correct_answer": "pamagat"
+          },
+          {
+            "question": "Bakit dapat may bilang ang mga hakbang?",
+            "options": [
+              "para malinaw ang ayos",
+              "para mahaba",
+              "para maganda lang",
+              "para maraming numero sa pahina"
+            ],
+            "correct_answer": "para malinaw ang ayos"
+          },
+          {
+            "question": "Alin ang mahusay na pamagat ng panuto?",
+            "options": [
+              "Paano Maghugas ng Kamay",
+              "Ang Kamay",
+              "Kamay Ko",
+              "Mga Kamay sa Paaralan"
+            ],
+            "correct_answer": "Paano Maghugas ng Kamay"
+          },
+          {
+            "question": "Alin ang dapat ilista sa kagamitan para sa paghuhugas ng kamay?",
+            "options": [
+              "sabon at tubig",
+              "lapis at papel",
+              "bola at raketa",
+              "kutsara at tinidor"
+            ],
+            "correct_answer": "sabon at tubig"
+          },
+          {
+            "question": "Alin ang mas mahusay na hakbang?",
+            "options": [
+              "Banlawan ang kamay.",
+              "Banlawan ang kamay, punasan, at kumain ng meryenda.",
+              "Kamay.",
+              "Malinis na kamay ay maganda."
+            ],
+            "correct_answer": "Banlawan ang kamay."
+          },
+          {
+            "question": "Paano malalaman kung malinaw ang isinulat mong panuto?",
+            "options": [
+              "Ipabasa at ipasunod sa iba",
+              "Itago ito",
+              "Huwag basahin",
+              "Burahin ang kalahati"
+            ],
+            "correct_answer": "Ipabasa at ipasunod sa iba"
+          },
+          {
+            "question": "Alin ang salitang hudyat na maaaring gamitin?",
+            "options": [
+              "pagkatapos",
+              "maganda",
+              "malaki",
+              "masaya"
+            ],
+            "correct_answer": "pagkatapos"
+          },
+          {
+            "question": "Ayusin ang panuto sa pagsisipilyo: (A) Banlawan ang bibig (B) Lagyan ng toothpaste ang sipilyo (C) Sipilyuhin ang ngipin",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "Ano ang dapat iwasan sa pagsulat ng panuto?",
+            "options": [
+              "mahahaba at magulong hakbang",
+              "pandiwa sa simula",
+              "tamang ayos",
+              "maikling hakbang"
+            ],
+            "correct_answer": "mahahaba at magulong hakbang"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌱 Science — Soil and Plant Growth\n\nWe learned which soil holds water best. Now: **how does soil help plants grow?** 🌿\n\n## 🧺 What Soil Gives Plants\n- **Water** — roots drink it\n- **Nutrients** — plant \"food\" from decayed matter\n- **Air** — roots need air between the grains\n- **Support** — holds the plant **upright**\n\n## 🧪 A Simple Experiment\nPlant the **same seeds** in **sand**, **clay** and **loam**. Give the **same water and sunlight**.\n- **Loam** → plants grow **best** 🌟\n- **Sand** → dries out fast; few nutrients\n- **Clay** → too wet; roots may rot\n\n## 🍂 Making Soil Better\nAdd **compost** (decayed leaves and food scraps) to add **nutrients**.\n\n**Key words:** nutrients, roots, support, compost, humus",
+        "quiz": [
+          {
+            "question": "What do roots take from the soil?",
+            "options": [
+              "water and nutrients",
+              "sunlight from the leaves above",
+              "plastic",
+              "sound"
+            ],
+            "correct_answer": "water and nutrients"
+          },
+          {
+            "question": "What is the dark, rich part of soil made from rotted leaves?",
+            "options": [
+              "humus",
+              "gravel",
+              "sand",
+              "clay bricks"
+            ],
+            "correct_answer": "humus"
+          },
+          {
+            "question": "How does soil help a plant stand up?",
+            "options": [
+              "it holds the roots",
+              "it pushes the leaves",
+              "it gives sunlight",
+              "it makes the stem bend"
+            ],
+            "correct_answer": "it holds the roots"
+          },
+          {
+            "question": "What can you add to soil to give more nutrients?",
+            "options": [
+              "compost",
+              "plastic bags",
+              "oil",
+              "salt water"
+            ],
+            "correct_answer": "compost"
+          },
+          {
+            "question": "Why do plants in sand often wilt?",
+            "options": [
+              "sand dries out fast",
+              "sand holds too much water",
+              "sand is too rich",
+              "sand has too many nutrients"
+            ],
+            "correct_answer": "sand dries out fast"
+          },
+          {
+            "question": "Why might plant roots rot in clay?",
+            "options": [
+              "clay stays too wet",
+              "clay is too dry",
+              "clay is too loose",
+              "clay has big air spaces"
+            ],
+            "correct_answer": "clay stays too wet"
+          },
+          {
+            "question": "In a fair plant test, what do you change?",
+            "options": [
+              "only the soil type",
+              "the seeds",
+              "the amount of water",
+              "the sunlight"
+            ],
+            "correct_answer": "only the soil type"
+          },
+          {
+            "question": "What is compost made from?",
+            "options": [
+              "decayed leaves and food scraps",
+              "rocks and metal",
+              "plastic and glass",
+              "sand, cement and old nails"
+            ],
+            "correct_answer": "decayed leaves and food scraps"
+          },
+          {
+            "question": "Why do roots need air in the soil?",
+            "options": [
+              "roots need air to stay healthy",
+              "air makes soil heavy",
+              "air is food for worms only",
+              "roots don't need air at all"
+            ],
+            "correct_answer": "roots need air to stay healthy"
+          },
+          {
+            "question": "What are nutrients?",
+            "options": [
+              "plant food in the soil",
+              "water drops",
+              "sunlight",
+              "small rocks"
+            ],
+            "correct_answer": "plant food in the soil"
+          },
+          {
+            "question": "Which animal helps make soil richer?",
+            "options": [
+              "earthworm",
+              "cat",
+              "chicken",
+              "goldfish in a garden pond"
+            ],
+            "correct_answer": "earthworm"
+          },
+          {
+            "question": "Plants in loam grew tallest. What does this show?",
+            "options": [
+              "loam helps plants grow best",
+              "sand is best",
+              "soil does not matter",
+              "clay is best"
+            ],
+            "correct_answer": "loam helps plants grow best"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🙋 Araling Panlipunan — Pakikilahok sa Gawaing Sibiko\n\nAng **gawaing sibiko** ay mga gawaing **tumutulong sa pamayanan** at **bayan**. Ang aktibong mamamayan ay **nakikilahok**! 🤝\n\n## 🧹 Mga Gawaing Sibiko\n- **Clean-up drive** at **tree planting**\n- **Brigada Eskwela** — paghahanda ng paaralan bago magbukas\n- **Pagboto** (para sa 18 pataas)\n- **Pagdalo sa pulong ng barangay**\n- **Pagtulong sa nasalanta** ng kalamidad\n- **Pagsali sa Sangguniang Kabataan (SK)** (15–30 taong gulang)\n\n## 🧒 Para sa Batang Mag-aaral\n- Sumali sa **proyekto ng paaralan**\n- **Mag-recycle** at **magtipid** ng tubig at kuryente\n- **Sumunod** sa tuntunin ng barangay\n\n## 💡 Bakit?\nKapag **lahat ay nakikilahok**, mas **maayos**, **malinis** at **ligtas** ang pamayanan.\n\n**Mahahalagang salita:** gawaing sibiko, pakikilahok, Brigada Eskwela, SK",
+        "quiz": [
+          {
+            "question": "Ano ang gawaing sibiko?",
+            "options": [
+              "gawaing tumutulong sa pamayanan",
+              "laro sa cellphone",
+              "pagtulog nang maaga",
+              "panonood ng pelikula sa sinehan"
+            ],
+            "correct_answer": "gawaing tumutulong sa pamayanan"
+          },
+          {
+            "question": "Ano ang Brigada Eskwela?",
+            "options": [
+              "paghahanda ng paaralan bago magbukas",
+              "palaro sa pista",
+              "pagsusulit sa Math",
+              "bakasyon ng mga guro at mag-aaral tuwing Abril"
+            ],
+            "correct_answer": "paghahanda ng paaralan bago magbukas"
+          },
+          {
+            "question": "Ilang taong gulang ang maaaring sumali sa SK?",
+            "options": [
+              "15 hanggang 30",
+              "5 hanggang 10",
+              "40 pataas",
+              "lahat ng sanggol"
+            ],
+            "correct_answer": "15 hanggang 30"
+          },
+          {
+            "question": "Alin ang gawaing sibiko na kaya ng batang Grade 4?",
+            "options": [
+              "mag-recycle ng basura",
+              "bumoto sa halalan",
+              "magmaneho ng trak ng basura",
+              "maging kapitan ng barangay"
+            ],
+            "correct_answer": "mag-recycle ng basura"
+          },
+          {
+            "question": "May tree planting sa barangay. Ano ang gagawin mo?",
+            "options": [
+              "sumali at magtanim",
+              "manood ng TV",
+              "pumutol ng puno",
+              "magtago sa bahay buong araw"
+            ],
+            "correct_answer": "sumali at magtanim"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikilahok?",
+            "options": [
+              "para maayos at ligtas ang pamayanan",
+              "para mapagod lang",
+              "para may litrato",
+              "para magalit ang iba"
+            ],
+            "correct_answer": "para maayos at ligtas ang pamayanan"
+          },
+          {
+            "question": "Paano makatutulong sa pagtitipid ng kuryente?",
+            "options": [
+              "patayin ang ilaw kapag hindi ginagamit",
+              "iwanang bukas ang TV",
+              "buksan lahat ng ilaw",
+              "iwanang naka-charge ang cellphone buong araw"
+            ],
+            "correct_answer": "patayin ang ilaw kapag hindi ginagamit"
+          },
+          {
+            "question": "Ano ang ginagawa sa clean-up drive?",
+            "options": [
+              "sama-samang paglilinis",
+              "sama-samang pagkain",
+              "paglalaro",
+              "pagtitinda"
+            ],
+            "correct_answer": "sama-samang paglilinis"
+          },
+          {
+            "question": "Sinalanta ng baha ang kabilang bayan. Paano makikilahok ang paaralan?",
+            "options": [
+              "magbigay ng donasyon",
+              "pagtawanan sila",
+              "huwag pansinin",
+              "itago ang mga gamit"
+            ],
+            "correct_answer": "magbigay ng donasyon"
+          },
+          {
+            "question": "Ano ang tawag sa mamamayang nakikilahok sa gawaing pambayan?",
+            "options": [
+              "aktibong mamamayan",
+              "tamad na mamamayan",
+              "bisita",
+              "turista"
+            ],
+            "correct_answer": "aktibong mamamayan"
+          },
+          {
+            "question": "Alin ang HINDI gawaing sibiko?",
+            "options": [
+              "pagkakalat sa parke",
+              "pagtatanim ng puno",
+              "pagre-recycle",
+              "pagdalo sa clean-up drive"
+            ],
+            "correct_answer": "pagkakalat sa parke"
+          },
+          {
+            "question": "Paano makikilahok ang matatanda sa pagpili ng pinuno?",
+            "options": [
+              "bumoto nang matalino",
+              "magbenta ng boto",
+              "huwag bumoto",
+              "bumoto nang dalawang beses"
+            ],
+            "correct_answer": "bumoto nang matalino"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🧩 EPP (ICT) — Intro to Block Coding: What Is a Program?\n\nA **program** is a list of **instructions** that tells a computer **what to do**, step by step. 🤖\n\n## 📜 Algorithms\nAn **algorithm** is a set of **steps in order** to solve a problem.\n- *Brushing teeth:* get brush → add toothpaste → brush → rinse\n\n## 🧱 Block Coding\nIn **block coding** (like **Scratch**), you **drag and snap blocks** together instead of typing code.\n- 🟨 **Events** — *when green flag clicked*\n- 🟦 **Motion** — *move 10 steps*\n- 🟪 **Looks** — *say Hello!*\n\n## 🐞 Bugs\nA **bug** is a **mistake** in a program. **Debugging** means **finding and fixing** it.\n\n## 💡 Order Matters!\nComputers do **exactly** what you say, **in order**.\n\n**Key words:** program, algorithm, block coding, bug, debug, sequence",
+        "quiz": [
+          {
+            "question": "What is a program?",
+            "options": [
+              "instructions for a computer",
+              "a computer screen",
+              "a TV show",
+              "a type of keyboard with extra keys"
+            ],
+            "correct_answer": "instructions for a computer"
+          },
+          {
+            "question": "What is an algorithm?",
+            "options": [
+              "steps in order to solve a problem",
+              "a type of mouse",
+              "a picture",
+              "a computer brand sold in big malls"
+            ],
+            "correct_answer": "steps in order to solve a problem"
+          },
+          {
+            "question": "What do you do in block coding?",
+            "options": [
+              "snap blocks together",
+              "type long codes",
+              "draw with a pen",
+              "build with wooden blocks"
+            ],
+            "correct_answer": "snap blocks together"
+          },
+          {
+            "question": "What is a bug in a program?",
+            "options": [
+              "a mistake",
+              "an insect",
+              "a sticker",
+              "a fast computer"
+            ],
+            "correct_answer": "a mistake"
+          },
+          {
+            "question": "What does debugging mean?",
+            "options": [
+              "finding and fixing mistakes",
+              "adding more bugs",
+              "turning off the computer",
+              "catching insects"
+            ],
+            "correct_answer": "finding and fixing mistakes"
+          },
+          {
+            "question": "Which is a popular block coding tool for kids?",
+            "options": [
+              "Scratch",
+              "Calculator",
+              "Paint",
+              "Email"
+            ],
+            "correct_answer": "Scratch"
+          },
+          {
+            "question": "Which block starts many Scratch programs?",
+            "options": [
+              "when green flag clicked",
+              "move 10 steps",
+              "say Hello! for 2 seconds",
+              "hide"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Why does order matter in a program?",
+            "options": [
+              "the computer follows steps exactly in order",
+              "the computer picks any order",
+              "order never matters",
+              "the computer skips steps"
+            ],
+            "correct_answer": "the computer follows steps exactly in order"
+          },
+          {
+            "question": "Put in order: rinse, add toothpaste, brush",
+            "options": [
+              "add toothpaste, brush, rinse",
+              "rinse, brush, add toothpaste",
+              "brush, rinse, add toothpaste",
+              "rinse, add toothpaste, brush"
+            ],
+            "correct_answer": "add toothpaste, brush, rinse"
+          },
+          {
+            "question": "A sprite walks the wrong way. What should you do?",
+            "options": [
+              "debug the program",
+              "throw the computer",
+              "give up",
+              "add more sprites"
+            ],
+            "correct_answer": "debug the program"
+          },
+          {
+            "question": "What is a sequence?",
+            "options": [
+              "steps in a certain order",
+              "a random list",
+              "a single block",
+              "a sound"
+            ],
+            "correct_answer": "steps in a certain order"
+          },
+          {
+            "question": "Which block category makes a sprite move?",
+            "options": [
+              "Motion",
+              "Looks",
+              "Sound",
+              "Events"
+            ],
+            "correct_answer": "Motion"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🍚 EPP (FCS) — Pagsasaing: Kagamitan at Hakbang\n\nAng **kanin** ang pangunahing pagkain ng Pilipino. Matuto tayong **magsaing nang tama at ligtas**! 🍚\n\n## 🧰 Kagamitan\n- **Kaldero** o **rice cooker**\n- **Bigas**, **tubig**\n- **Takal** (measuring cup), **sandok**\n\n## 🪜 Mga Hakbang (Rice Cooker)\n1. **Takalin** ang bigas\n2. **Hugasan** ang bigas 2–3 beses hanggang lumilinaw ang tubig\n3. **Lagyan ng tubig** — mga **isang buko ng daliri** sa ibabaw ng bigas (o ayon sa marka)\n4. **Isaksak** at **pindutin** ang \"cook\"\n5. **Hintayin** hanggang mag-\"warm\", at **paalsahin** nang 10 minuto\n6. **Haluin** gamit ang sandok bago ihain\n\n## ⚠️ Kaligtasan\n- **Tuyo ang kamay** sa pagsaksak\n- **Mag-ingat sa singaw**\n- Laging may **kasamang nakatatanda**\n\n**Mahahalagang salita:** pagsasaing, takal, kaldero, rice cooker, singaw",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa pagsasaing?",
+            "options": [
+              "takalin ang bigas",
+              "isaksak agad",
+              "kumain",
+              "haluin agad ang kaning luto na"
+            ],
+            "correct_answer": "takalin ang bigas"
+          },
+          {
+            "question": "Ilang beses karaniwang hinuhugasan ang bigas?",
+            "options": [
+              "2-3 beses",
+              "isang beses lang",
+              "10 beses",
+              "hindi hinuhugasan"
+            ],
+            "correct_answer": "2-3 beses"
+          },
+          {
+            "question": "Gaano karaming tubig ang ilalagay sa bigas?",
+            "options": [
+              "mga isang buko ng daliri sa ibabaw",
+              "hanggang umapaw",
+              "kaunting patak lang",
+              "walang tubig"
+            ],
+            "correct_answer": "mga isang buko ng daliri sa ibabaw"
+          },
+          {
+            "question": "Ano ang gamit ng takal?",
+            "options": [
+              "pansukat ng bigas",
+              "panghalo",
+              "pang-init",
+              "panghugas ng pinggan"
+            ],
+            "correct_answer": "pansukat ng bigas"
+          },
+          {
+            "question": "Bakit dapat tuyo ang kamay sa pagsaksak ng rice cooker?",
+            "options": [
+              "para hindi makuryente",
+              "para bumilis maluto",
+              "para bumango",
+              "para lumambot ang kanin"
+            ],
+            "correct_answer": "para hindi makuryente"
+          },
+          {
+            "question": "Ano ang dapat iwasan habang nagluluto ang kanin?",
+            "options": [
+              "paghawak sa singaw",
+              "paghihintay",
+              "pagmamasid",
+              "paghahanda ng ulam"
+            ],
+            "correct_answer": "paghawak sa singaw"
+          },
+          {
+            "question": "Ano ang ginagamit panghalo at pangsandok ng kanin?",
+            "options": [
+              "sandok",
+              "kutsilyo",
+              "tinidor",
+              "gunting"
+            ],
+            "correct_answer": "sandok"
+          },
+          {
+            "question": "Bakit hinuhugasan ang bigas?",
+            "options": [
+              "para matanggal ang dumi at alikabok",
+              "para tumaba",
+              "para tumamis",
+              "para bumigat"
+            ],
+            "correct_answer": "para matanggal ang dumi at alikabok"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos maluto bago ihain?",
+            "options": [
+              "paalsahin at haluin",
+              "buhusan ng tubig",
+              "ilagay agad sa ref nang mainit pa",
+              "itapon ang ibabaw"
+            ],
+            "correct_answer": "paalsahin at haluin"
+          },
+          {
+            "question": "Sino ang dapat kasama ng bata sa pagsasaing?",
+            "options": [
+              "nakatatanda",
+              "walang kasama",
+              "nakababatang kapatid",
+              "alagang aso"
+            ],
+            "correct_answer": "nakatatanda"
+          },
+          {
+            "question": "Ano ang mangyayari kung kulang ang tubig?",
+            "options": [
+              "matigas o masusunog ang kanin",
+              "malambot na malambot",
+              "magiging lugaw",
+              "walang epekto"
+            ],
+            "correct_answer": "matigas o masusunog ang kanin"
+          },
+          {
+            "question": "Ano ang mangyayari kung sobra ang tubig?",
+            "options": [
+              "malabsa ang kanin",
+              "matigas ang kanin",
+              "masusunog agad",
+              "hindi maluluto"
+            ],
+            "correct_answer": "malabsa ang kanin"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🏛️ GMRC — Mga Makasaysayang Lugar sa Aming Pamayanan\n\nAng **makasaysayang lugar** ay pook kung saan naganap ang **mahalagang pangyayari** o may kaugnayan sa **bayani**. Ito ay **yaman ng bayan**! 🇵🇭\n\n## 📍 Halimbawa\n- **Lumang simbahan** (hal. **Simbahan ng Barasoain**, Bulacan)\n- **Bantayog** o monumento ng bayani\n- **Dambana** (hal. **Dambana ni Aguinaldo** sa Kawit, Cavite)\n- **Lumang bahay** o **kuta** (hal. **Fort Santiago**)\n- **Museo** ng bayan\n\n## 🤲 Paano Pahalagahan?\n- **Huwag magsulat o magvandal**\n- **Huwag magkalat**\n- **Sundin ang tuntunin** ng lugar\n- **Alamin ang kasaysayan** nito\n- **Ipagmalaki** at **ikuwento** sa iba\n\n**Mahahalagang salita:** makasaysayang lugar, bantayog, dambana, vandalismo",
+        "quiz": [
+          {
+            "question": "Ano ang makasaysayang lugar?",
+            "options": [
+              "pook na may mahalagang pangyayari",
+              "bagong mall",
+              "palaruan ng mga bata",
+              "bagong gusali ng opisina sa lungsod"
+            ],
+            "correct_answer": "pook na may mahalagang pangyayari"
+          },
+          {
+            "question": "Saan matatagpuan ang Simbahan ng Barasoain?",
+            "options": [
+              "Bulacan",
+              "Cebu",
+              "Davao",
+              "Ilocos Norte"
+            ],
+            "correct_answer": "Bulacan"
+          },
+          {
+            "question": "Saan matatagpuan ang Dambana ni Aguinaldo?",
+            "options": [
+              "Kawit, Cavite",
+              "Maynila",
+              "Baguio",
+              "Tagbilaran, Bohol"
+            ],
+            "correct_answer": "Kawit, Cavite"
+          },
+          {
+            "question": "Ano ang vandalismo?",
+            "options": [
+              "pagsira o pagsulat sa pader o gamit",
+              "paglilinis",
+              "pagbisita",
+              "pagkuha ng litrato nang maayos"
+            ],
+            "correct_answer": "pagsira o pagsulat sa pader o gamit"
+          },
+          {
+            "question": "Paano mo pahahalagahan ang bantayog ng bayani?",
+            "options": [
+              "huwag itong sulatan o sirain",
+              "akyatin ito",
+              "sulatan ng pangalan mo at ng barkada",
+              "tapunan ng basura"
+            ],
+            "correct_answer": "huwag itong sulatan o sirain"
+          },
+          {
+            "question": "Bakit mahalaga ang makasaysayang lugar?",
+            "options": [
+              "nagpapaalala ng ating kasaysayan",
+              "para lang sa turista",
+              "walang silbi",
+              "para lang sa negosyo ng mga tindahan sa paligid"
+            ],
+            "correct_answer": "nagpapaalala ng ating kasaysayan"
+          },
+          {
+            "question": "Ano ang Fort Santiago?",
+            "options": [
+              "lumang kuta sa Maynila",
+              "bagong mall",
+              "paaralan",
+              "palengke ng isda"
+            ],
+            "correct_answer": "lumang kuta sa Maynila"
+          },
+          {
+            "question": "Nakita mong sinusulatan ng kaklase ang pader ng lumang simbahan. Ano ang gagawin mo?",
+            "options": [
+              "Pagsabihan siya nang mahinahon",
+              "Sumali sa pagsusulat",
+              "Tumawa",
+              "Kunan ng video at i-post"
+            ],
+            "correct_answer": "Pagsabihan siya nang mahinahon"
+          },
+          {
+            "question": "Ano ang dapat gawin sa basura sa makasaysayang lugar?",
+            "options": [
+              "itapon sa tamang basurahan",
+              "iwan sa sahig",
+              "ibaon sa hardin",
+              "itago sa likod ng bantayog"
+            ],
+            "correct_answer": "itapon sa tamang basurahan"
+          },
+          {
+            "question": "Alin ang HINDI pagpapahalaga sa makasaysayang lugar?",
+            "options": [
+              "Kumuha ng bato bilang souvenir",
+              "Sundin ang tuntunin",
+              "Alamin ang kasaysayan",
+              "Panatilihing malinis"
+            ],
+            "correct_answer": "Kumuha ng bato bilang souvenir"
+          },
+          {
+            "question": "Saan karaniwang nakatago ang mga lumang gamit ng bayan?",
+            "options": [
+              "museo",
+              "palengke",
+              "sinehan",
+              "gasolinahan"
+            ],
+            "correct_answer": "museo"
+          },
+          {
+            "question": "Paano maipagmamalaki ang makasaysayang lugar ng inyong bayan?",
+            "options": [
+              "ikuwento ito sa iba",
+              "kalimutan ito",
+              "sirain ito",
+              "huwag nang bisitahin"
+            ],
+            "correct_answer": "ikuwento ito sa iba"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🩺 MAPEH (Health) — Child's Basic Health Rights\n\nEvery child has the **right to be healthy**! These rights come from the **UN Convention on the Rights of the Child** and Philippine laws. 🧒\n\n## ✅ Basic Health Rights of a Child\n- **Nutritious food** and **clean water** 🥦💧\n- **Health care** — check-ups and medicine when sick 🏥\n- **Vaccines** to prevent diseases 💉\n- **A clean, safe home** 🏠\n- **Rest, play and exercise** ⚽\n- **Protection from harm** — no abuse, no dangerous work 🛡️\n- **Health information** — to learn how to stay healthy 📚\n\n## 🤝 Who Helps?\n**Parents**, **teachers**, **health workers** (barangay health center), and the **government**.\n\n## 💡 Your Part\nEat well, wash hands, sleep enough, and **tell a trusted adult** if you feel unsafe.\n\n**Key words:** rights, health care, vaccine, nutrition, protection",
+        "quiz": [
+          {
+            "question": "Which is a child's basic health right?",
+            "options": [
+              "nutritious food",
+              "a new phone",
+              "unlimited candy",
+              "staying up all night"
+            ],
+            "correct_answer": "nutritious food"
+          },
+          {
+            "question": "Why do children get vaccines?",
+            "options": [
+              "to prevent diseases",
+              "to grow taller fast",
+              "to get sleepy",
+              "to become stronger than adults"
+            ],
+            "correct_answer": "to prevent diseases"
+          },
+          {
+            "question": "Where can families get free check-ups in the barangay?",
+            "options": [
+              "health center",
+              "mall",
+              "cinema",
+              "gas station near the highway"
+            ],
+            "correct_answer": "health center"
+          },
+          {
+            "question": "Which is a right to protection?",
+            "options": [
+              "no dangerous work for children",
+              "working in a factory at age 8",
+              "carrying heavy loads all day at the market",
+              "staying home alone at night"
+            ],
+            "correct_answer": "no dangerous work for children"
+          },
+          {
+            "question": "Why do children have the right to play?",
+            "options": [
+              "play helps the body and mind grow",
+              "play is a waste of time",
+              "only adults should play",
+              "so they skip school"
+            ],
+            "correct_answer": "play helps the body and mind grow"
+          },
+          {
+            "question": "What should you do if you feel unsafe at home or school?",
+            "options": [
+              "tell a trusted adult",
+              "keep it a secret",
+              "run away alone without telling anyone",
+              "ignore it"
+            ],
+            "correct_answer": "tell a trusted adult"
+          },
+          {
+            "question": "Which international agreement lists children's rights?",
+            "options": [
+              "UN Convention on the Rights of the Child",
+              "a school handbook",
+              "a cookbook",
+              "a phone manual from the store"
+            ],
+            "correct_answer": "UN Convention on the Rights of the Child"
+          },
+          {
+            "question": "Clean water is important because ___.",
+            "options": [
+              "dirty water can make you sick",
+              "it tastes like juice",
+              "it makes you taller and stronger overnight",
+              "it is colorful"
+            ],
+            "correct_answer": "dirty water can make you sick"
+          },
+          {
+            "question": "Who helps protect children's health rights?",
+            "options": [
+              "parents, teachers, health workers",
+              "only the child",
+              "nobody",
+              "only strangers"
+            ],
+            "correct_answer": "parents, teachers, health workers"
+          },
+          {
+            "question": "Which is your part in staying healthy?",
+            "options": [
+              "wash your hands often",
+              "skip meals",
+              "sleep at 2 a.m. every school night",
+              "never drink water"
+            ],
+            "correct_answer": "wash your hands often"
+          },
+          {
+            "question": "Which shows the right to health information?",
+            "options": [
+              "learning about healthy food in class",
+              "watching ads for junk food only",
+              "keeping kids from learning",
+              "hiding medicine labels"
+            ],
+            "correct_answer": "learning about healthy food in class"
+          },
+          {
+            "question": "A child is sick with a high fever. Which right should be given?",
+            "options": [
+              "health care",
+              "the right to vote",
+              "the right to drive",
+              "the right to work"
+            ],
+            "correct_answer": "health care"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- Heading: address + date (*February 8, 2027*)\n- Greeting: capital letter + comma (*Dear Kim,*)\n- Body: indent paragraphs\n- Closing: first word capitalized + comma (*Your friend,*)\n- Signature: your name\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which greeting is correct?",
+            "options": [
+              "Dear Uncle Ben,",
+              "dear uncle ben,",
+              "Dear Uncle Ben.",
+              "Dear uncle Ben"
+            ],
+            "correct_answer": "Dear Uncle Ben,"
+          },
+          {
+            "question": "Which closing is correct?",
+            "options": [
+              "Love always,",
+              "Love Always,",
+              "love always",
+              "Love always."
+            ],
+            "correct_answer": "Love always,"
+          },
+          {
+            "question": "Which date is correct?",
+            "options": [
+              "March 3, 2027",
+              "march 3 2027",
+              "March, 3 2027",
+              "3 March, 2027."
+            ],
+            "correct_answer": "March 3, 2027"
+          },
+          {
+            "question": "Which part do you indent?",
+            "options": [
+              "each paragraph of the body",
+              "the signature",
+              "the greeting",
+              "the date"
+            ],
+            "correct_answer": "each paragraph of the body"
+          },
+          {
+            "question": "What punctuation ends a closing?",
+            "options": [
+              "comma",
+              "period",
+              "question mark",
+              "colon"
+            ],
+            "correct_answer": "comma"
+          },
+          {
+            "question": "Find the mistake: \"Your Friend, Mia\"",
+            "options": [
+              "Friend should be friend",
+              "Your should be your",
+              "Mia should be mia",
+              "no mistake"
+            ],
+            "correct_answer": "Friend should be friend"
+          },
+          {
+            "question": "Where does your name go?",
+            "options": [
+              "below the closing",
+              "above the heading",
+              "inside the greeting",
+              "before the date"
+            ],
+            "correct_answer": "below the closing"
+          },
+          {
+            "question": "What goes in the heading besides the date?",
+            "options": [
+              "your address",
+              "your favorite food",
+              "your friend's name",
+              "the closing"
+            ],
+            "correct_answer": "your address"
+          },
+          {
+            "question": "Which part comes right after the greeting?",
+            "options": [
+              "body",
+              "closing",
+              "signature",
+              "heading"
+            ],
+            "correct_answer": "body"
+          },
+          {
+            "question": "Find the mistake: \"Dear Ana.\"",
+            "options": [
+              "the period should be a comma",
+              "Dear should be dear",
+              "Ana should be ana",
+              "no mistake"
+            ],
+            "correct_answer": "the period should be a comma"
+          },
+          {
+            "question": "Which closing fits a letter to a friend?",
+            "options": [
+              "Your pal,",
+              "Dear Ben,",
+              "123 Mabini St.",
+              "Hi there"
+            ],
+            "correct_answer": "Your pal,"
+          },
+          {
+            "question": "In \"Dear Lolo,\" which part of the letter is this?",
+            "options": [
+              "greeting",
+              "closing",
+              "heading",
+              "body"
+            ],
+            "correct_answer": "greeting"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Ones . Tenths Hundredths\n- 5.36 → 5 ones, 3 tenths (0.3), 6 hundredths (0.06)\n- Read \"and\" for the point · expanded form: 5 + 0.3 + 0.06\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In 8.21, which digit is in the tenths place?",
+            "options": [
+              "2",
+              "8",
+              "1",
+              "21"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "In 8.21, which digit is in the hundredths place?",
+            "options": [
+              "1",
+              "2",
+              "8",
+              "0"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "In 4.76, what is the value of 7?",
+            "options": [
+              "0.7",
+              "7",
+              "0.07",
+              "70"
+            ],
+            "correct_answer": "0.7"
+          },
+          {
+            "question": "In 9.13, what is the value of 3?",
+            "options": [
+              "0.03",
+              "0.3",
+              "3",
+              "30"
+            ],
+            "correct_answer": "0.03"
+          },
+          {
+            "question": "How do you read 3.09?",
+            "options": [
+              "three and nine hundredths",
+              "three and nine tenths",
+              "thirty-nine",
+              "three point nine"
+            ],
+            "correct_answer": "three and nine hundredths"
+          },
+          {
+            "question": "Which decimal is \"five and four tenths\"?",
+            "options": [
+              "5.4",
+              "5.04",
+              "54.0",
+              "0.54"
+            ],
+            "correct_answer": "5.4"
+          },
+          {
+            "question": "Write in expanded form: 2.85",
+            "options": [
+              "2 + 0.8 + 0.05",
+              "2 + 8 + 5",
+              "2 + 0.08 + 0.5",
+              "20 + 8 + 5"
+            ],
+            "correct_answer": "2 + 0.8 + 0.05"
+          },
+          {
+            "question": "Which number has 6 ones, 2 tenths and 7 hundredths?",
+            "options": [
+              "6.27",
+              "6.72",
+              "62.7",
+              "6.207"
+            ],
+            "correct_answer": "6.27"
+          },
+          {
+            "question": "Which number has 0 tenths?",
+            "options": [
+              "4.06",
+              "4.6",
+              "4.66",
+              "4.61"
+            ],
+            "correct_answer": "4.06"
+          },
+          {
+            "question": "Which digit is in the ones place of 7.35?",
+            "options": [
+              "7",
+              "3",
+              "5",
+              "35"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Which is \"one and twelve hundredths\"?",
+            "options": [
+              "1.12",
+              "1.2",
+              "11.2",
+              "0.112"
+            ],
+            "correct_answer": "1.12"
+          },
+          {
+            "question": "What is the value of the 5 in 0.58?",
+            "options": [
+              "5 tenths",
+              "5 hundredths",
+              "5 ones",
+              "50 ones"
+            ],
+            "correct_answer": "5 tenths"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- Pamagat · kagamitan · mga hakbang (may bilang)\n- Simulan sa **pandiwa** · isang kilos bawat hakbang · malinaw at maikli\n- Ipabasa sa iba para masubok\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang wastong simula ng hakbang?",
+            "options": [
+              "Ilagay",
+              "Maganda",
+              "Ang bata",
+              "Bakit"
+            ],
+            "correct_answer": "Ilagay"
+          },
+          {
+            "question": "Alin ang pamagat ng panuto?",
+            "options": [
+              "Paano Magtanim ng Kamatis",
+              "Ang Kamatis Ko",
+              "Pula ang Kamatis",
+              "Ang Kamatis sa Bukid ni Lolo"
+            ],
+            "correct_answer": "Paano Magtanim ng Kamatis"
+          },
+          {
+            "question": "Alin ang malinaw at maikling hakbang?",
+            "options": [
+              "Diligan ang buto.",
+              "Diligan, tapos bunutin, tapos itanim ulit.",
+              "Ang tubig ay basa.",
+              "Masarap ang kamatis."
+            ],
+            "correct_answer": "Diligan ang buto."
+          },
+          {
+            "question": "Bakit isang kilos lang bawat hakbang?",
+            "options": [
+              "para madaling sundan",
+              "para mahaba",
+              "para gumanda",
+              "para maraming numero"
+            ],
+            "correct_answer": "para madaling sundan"
+          },
+          {
+            "question": "Ayusin: (A) Ilagay ang palaman (B) Kumuha ng tinapay (C) Takpan ng isa pang tinapay",
+            "options": [
+              "B, A, C",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, A, C"
+          },
+          {
+            "question": "Saang bahagi isusulat ang \"2 tinapay, palaman\"?",
+            "options": [
+              "kagamitan",
+              "pamagat",
+              "huling hakbang",
+              "lagda"
+            ],
+            "correct_answer": "kagamitan"
+          },
+          {
+            "question": "Paano susubukin kung malinaw ang panuto?",
+            "options": [
+              "ipasunod sa kaklase",
+              "itago",
+              "punitin",
+              "huwag nang basahin ulit kahit kailan"
+            ],
+            "correct_answer": "ipasunod sa kaklase"
+          },
+          {
+            "question": "Saan inilalagay ang bilang ng bawat hakbang?",
+            "options": [
+              "sa unahan ng hakbang",
+              "sa dulo ng pamagat",
+              "sa ilalim ng lagda ng sumulat",
+              "wala nang bilang kailanman"
+            ],
+            "correct_answer": "sa unahan ng hakbang"
+          },
+          {
+            "question": "Alin ang dapat iwasan sa pagsulat ng panuto?",
+            "options": [
+              "magulong pagkakasunod",
+              "pandiwa sa simula",
+              "bilang ng hakbang",
+              "maikling pangungusap"
+            ],
+            "correct_answer": "magulong pagkakasunod"
+          },
+          {
+            "question": "Ano ang kulang: \"1. Hugasan ang kamay. 3. Punasan ang kamay.\"",
+            "options": [
+              "ikalawang hakbang",
+              "pamagat lang",
+              "lagda",
+              "larawan"
+            ],
+            "correct_answer": "ikalawang hakbang"
+          },
+          {
+            "question": "Alin ang pandiwa?",
+            "options": [
+              "haluin",
+              "mangkok",
+              "matamis",
+              "malamig"
+            ],
+            "correct_answer": "haluin"
+          },
+          {
+            "question": "Ano ang layunin ng pagsulat ng panuto?",
+            "options": [
+              "ituro kung paano gawin ang isang bagay",
+              "magkuwento",
+              "magpatawa",
+              "maglarawan ng tao"
+            ],
+            "correct_answer": "ituro kung paano gawin ang isang bagay"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- Soil gives plants **water, nutrients, air and support**\n- **Loam** grows plants best · sand dries fast · clay stays wet\n- **Compost** adds nutrients · earthworms help\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which four things does soil give plants?",
+            "options": [
+              "water, nutrients, air, support",
+              "light, heat, sound, color",
+              "sugar, salt, oil, plastic",
+              "rocks, glass, metal, paper"
+            ],
+            "correct_answer": "water, nutrients, air, support"
+          },
+          {
+            "question": "Which soil grew the tallest plants in the test?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "gravel"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "What is compost?",
+            "options": [
+              "decayed plant and food waste",
+              "melted plastic",
+              "crushed glass",
+              "dry cement mixed with sand"
+            ],
+            "correct_answer": "decayed plant and food waste"
+          },
+          {
+            "question": "Which animal mixes and enriches soil?",
+            "options": [
+              "earthworm",
+              "goldfish swimming in a bowl",
+              "parrot",
+              "cat"
+            ],
+            "correct_answer": "earthworm"
+          },
+          {
+            "question": "What part of the plant takes in water from soil?",
+            "options": [
+              "roots",
+              "flowers",
+              "leaves",
+              "fruits"
+            ],
+            "correct_answer": "roots"
+          },
+          {
+            "question": "A plant in sandy soil keeps wilting. What can help?",
+            "options": [
+              "add compost and water more",
+              "add more sand",
+              "stop watering",
+              "put it in a dark closet for a week"
+            ],
+            "correct_answer": "add compost and water more"
+          },
+          {
+            "question": "Why is a plant in clay soil turning yellow and soft?",
+            "options": [
+              "too much water around the roots",
+              "too little water",
+              "too much sunlight",
+              "too many leaves"
+            ],
+            "correct_answer": "too much water around the roots"
+          },
+          {
+            "question": "What holds a tall plant upright?",
+            "options": [
+              "roots in the soil",
+              "the leaves",
+              "the flowers",
+              "the wind blowing from the side"
+            ],
+            "correct_answer": "roots in the soil"
+          },
+          {
+            "question": "In a fair plant test, what must stay the same?",
+            "options": [
+              "seeds, water and sunlight",
+              "the soil type",
+              "nothing",
+              "only the pot color"
+            ],
+            "correct_answer": "seeds, water and sunlight"
+          },
+          {
+            "question": "What are nutrients for plants?",
+            "options": [
+              "food that helps them grow",
+              "rocks and pebbles in the pot",
+              "rain",
+              "wind"
+            ],
+            "correct_answer": "food that helps them grow"
+          },
+          {
+            "question": "Which is the best way to make garden soil richer?",
+            "options": [
+              "mix in compost",
+              "pour oil",
+              "add plastic",
+              "add salt and sugar"
+            ],
+            "correct_answer": "mix in compost"
+          },
+          {
+            "question": "What do roots need besides water?",
+            "options": [
+              "air",
+              "plastic",
+              "sound",
+              "paint"
+            ],
+            "correct_answer": "air"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Gawaing sibiko: clean-up, tree planting, Brigada Eskwela, pagboto, pulong ng barangay, pagtulong sa nasalanta, SK\n- Bata: mag-recycle, magtipid, sumali sa proyekto ng paaralan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Kailan ginagawa ang Brigada Eskwela?",
+            "options": [
+              "bago magbukas ang klase",
+              "tuwing Pasko",
+              "tuwing pista",
+              "tuwing bakasyon sa Abril"
+            ],
+            "correct_answer": "bago magbukas ang klase"
+          },
+          {
+            "question": "Ano ang SK?",
+            "options": [
+              "Sangguniang Kabataan",
+              "Samahan ng Kababaihan",
+              "Sentro ng Kalusugan",
+              "Sangay ng Kalakal"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Alin ang gawaing sibiko?",
+            "options": [
+              "pagtatanim ng puno",
+              "paglalaro ng online game",
+              "pagtulog sa hapon",
+              "panonood ng TV"
+            ],
+            "correct_answer": "pagtatanim ng puno"
+          },
+          {
+            "question": "Paano makikilahok ang bata sa pagtitipid ng tubig?",
+            "options": [
+              "isara ang gripo habang nagsisipilyo",
+              "iwanang bukas ang gripo",
+              "maglaro ng tubig",
+              "maligo nang isang oras araw-araw"
+            ],
+            "correct_answer": "isara ang gripo habang nagsisipilyo"
+          },
+          {
+            "question": "Ano ang tawag sa mamamayang tumutulong sa bayan?",
+            "options": [
+              "aktibong mamamayan",
+              "pasibong mamamayan",
+              "turista",
+              "bisita"
+            ],
+            "correct_answer": "aktibong mamamayan"
+          },
+          {
+            "question": "May donation drive para sa nasunugan. Ano ang maibibigay mo?",
+            "options": [
+              "malinis na lumang damit",
+              "basura",
+              "sirang laruan na walang piyesa",
+              "wala"
+            ],
+            "correct_answer": "malinis na lumang damit"
+          },
+          {
+            "question": "Sino ang maaaring bumoto?",
+            "options": [
+              "18 taong gulang pataas",
+              "lahat ng bata",
+              "Grade 4 lang",
+              "mga guro at punong-guro lang"
+            ],
+            "correct_answer": "18 taong gulang pataas"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang nakikilahok sa gawaing sibiko?",
+            "options": [
+              "magulo at marumi ang pamayanan",
+              "lilinis ang pamayanan",
+              "walang mangyayari",
+              "mas magiging ligtas"
+            ],
+            "correct_answer": "magulo at marumi ang pamayanan"
+          },
+          {
+            "question": "Alin ang HINDI gawaing sibiko?",
+            "options": [
+              "pagsusulat sa pader ng paaralan",
+              "pagre-recycle",
+              "pagdalo sa Brigada Eskwela",
+              "pagtatanim ng puno"
+            ],
+            "correct_answer": "pagsusulat sa pader ng paaralan"
+          },
+          {
+            "question": "Saan pinag-uusapan ng mga tao ang problema ng barangay?",
+            "options": [
+              "pulong ng barangay",
+              "sinehan",
+              "mall",
+              "palaruan sa tabi ng simbahan"
+            ],
+            "correct_answer": "pulong ng barangay"
+          },
+          {
+            "question": "Paano makatutulong ang pamilya sa kalinisan ng barangay?",
+            "options": [
+              "ihiwalay ang nabubulok at di-nabubulok",
+              "itapon ang basura sa ilog",
+              "magsunog ng plastik",
+              "itambak sa kalye"
+            ],
+            "correct_answer": "ihiwalay ang nabubulok at di-nabubulok"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikilahok ng bawat isa?",
+            "options": [
+              "mas mabilis umunlad ang pamayanan",
+              "para mapagod lang",
+              "para lang may litrato sa social media",
+              "walang dahilan"
+            ],
+            "correct_answer": "mas mabilis umunlad ang pamayanan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- **Program** = instructions for a computer · **Algorithm** = steps in order\n- **Block coding** = snap blocks (Scratch)\n- **Bug** = mistake · **Debug** = find and fix\n- Order matters!\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call a set of instructions for a computer?",
+            "options": [
+              "program",
+              "monitor",
+              "keyboard",
+              "printer"
+            ],
+            "correct_answer": "program"
+          },
+          {
+            "question": "What do we call a mistake in code?",
+            "options": [
+              "bug",
+              "block",
+              "sprite",
+              "flag"
+            ],
+            "correct_answer": "bug"
+          },
+          {
+            "question": "What do you call the steps in order to solve a problem?",
+            "options": [
+              "algorithm",
+              "backdrop",
+              "mouse",
+              "screen"
+            ],
+            "correct_answer": "algorithm"
+          },
+          {
+            "question": "In Scratch, how do you build a program?",
+            "options": [
+              "drag and snap blocks",
+              "type long codes",
+              "draw with crayons",
+              "speak to the computer"
+            ],
+            "correct_answer": "drag and snap blocks"
+          },
+          {
+            "question": "What does \"debug\" mean?",
+            "options": [
+              "find and fix mistakes",
+              "add mistakes",
+              "delete everything",
+              "turn off the computer"
+            ],
+            "correct_answer": "find and fix mistakes"
+          },
+          {
+            "question": "Which block category has \"when green flag clicked\"?",
+            "options": [
+              "Events",
+              "Motion",
+              "Looks",
+              "Sound"
+            ],
+            "correct_answer": "Events"
+          },
+          {
+            "question": "Put in order to make a sandwich: eat, add filling, get bread",
+            "options": [
+              "get bread, add filling, eat",
+              "eat, get bread, add filling",
+              "add filling, eat, get bread",
+              "get bread, eat, add filling"
+            ],
+            "correct_answer": "get bread, add filling, eat"
+          },
+          {
+            "question": "What happens if the steps of a program are in the wrong order?",
+            "options": [
+              "the program may not work right",
+              "it works better",
+              "nothing changes",
+              "the computer fixes it"
+            ],
+            "correct_answer": "the program may not work right"
+          },
+          {
+            "question": "Which block makes a sprite talk?",
+            "options": [
+              "say Hello!",
+              "move 10 steps",
+              "turn 15 degrees",
+              "when flag clicked"
+            ],
+            "correct_answer": "say Hello!"
+          },
+          {
+            "question": "A program does exactly what you tell it. True or false?",
+            "options": [
+              "true",
+              "false",
+              "only on weekends",
+              "only with a mouse"
+            ],
+            "correct_answer": "true"
+          },
+          {
+            "question": "What is a sequence?",
+            "options": [
+              "steps in order",
+              "one step only",
+              "random steps",
+              "no steps"
+            ],
+            "correct_answer": "steps in order"
+          },
+          {
+            "question": "Which is NOT a block category in Scratch?",
+            "options": [
+              "Printer",
+              "Motion",
+              "Looks",
+              "Events"
+            ],
+            "correct_answer": "Printer"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (FCS) (Grade 4)\n\n- Kagamitan: kaldero/rice cooker, bigas, tubig, takal, sandok\n- Takalin → hugasan (2–3x) → tubig (isang buko ng daliri) → lutuin → paalsahin → haluin\n- Tuyong kamay · ingat sa singaw · may kasamang nakatatanda\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagamit pansukat ng bigas?",
+            "options": [
+              "takal",
+              "sandok",
+              "kaldero",
+              "tinidor"
+            ],
+            "correct_answer": "takal"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos takalin ang bigas?",
+            "options": [
+              "hugasan",
+              "kainin",
+              "isaksak",
+              "haluin"
+            ],
+            "correct_answer": "hugasan"
+          },
+          {
+            "question": "Ano ang palatandaan na malinis na ang hinuhugasang bigas?",
+            "options": [
+              "lumilinaw ang tubig",
+              "pumuputi ang kaldero",
+              "bumibigat ang bigas",
+              "umiinit ang tubig"
+            ],
+            "correct_answer": "lumilinaw ang tubig"
+          },
+          {
+            "question": "Bakit iniiwasan ang singaw ng sinaing?",
+            "options": [
+              "napakainit nito",
+              "malamig ito",
+              "mabaho ito",
+              "basa lang ito"
+            ],
+            "correct_answer": "napakainit nito"
+          },
+          {
+            "question": "Malabsa ang kanin. Ano ang malamang na dahilan?",
+            "options": [
+              "sobra ang tubig",
+              "kulang ang tubig",
+              "kulang ang bigas",
+              "luma ang sandok"
+            ],
+            "correct_answer": "sobra ang tubig"
+          },
+          {
+            "question": "Matigas ang kanin. Ano ang malamang na dahilan?",
+            "options": [
+              "kulang ang tubig",
+              "sobra ang tubig",
+              "malinis ang bigas",
+              "bago ang kaldero"
+            ],
+            "correct_answer": "kulang ang tubig"
+          },
+          {
+            "question": "Ano ang dapat gawin sa kamay bago isaksak ang rice cooker?",
+            "options": [
+              "patuyuin",
+              "basain",
+              "lagyan ng sabon",
+              "lagyan ng mantika"
+            ],
+            "correct_answer": "patuyuin"
+          },
+          {
+            "question": "Ano ang huling hakbang bago ihain ang kanin?",
+            "options": [
+              "haluin ito",
+              "hugasan ang bigas",
+              "takalin ang bigas",
+              "lagyan ng tubig"
+            ],
+            "correct_answer": "haluin ito"
+          },
+          {
+            "question": "Sino ang dapat kasama ng bata sa kusina?",
+            "options": [
+              "nakatatanda",
+              "walang kasama",
+              "kapatid na sanggol",
+              "kaibigang Grade 1"
+            ],
+            "correct_answer": "nakatatanda"
+          },
+          {
+            "question": "Ano ang gamit ng sandok?",
+            "options": [
+              "panghalo at pangsandok ng kanin",
+              "pansukat ng bigas",
+              "panghiwa",
+              "pang-init"
+            ],
+            "correct_answer": "panghalo at pangsandok ng kanin"
+          },
+          {
+            "question": "Ayusin: (A) Isaksak at pindutin ang cook (B) Hugasan ang bigas (C) Lagyan ng tubig",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "Bakit pinaaalsa ang kanin nang mga 10 minuto?",
+            "options": [
+              "para pantay ang pagkaluto",
+              "para lumamig agad",
+              "para tumigas",
+              "para masunog"
+            ],
+            "correct_answer": "para pantay ang pagkaluto"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Makasaysayang lugar: lumang simbahan, bantayog, dambana, kuta, museo\n- Huwag magvandal o magkalat · sundin ang tuntunin · alamin at ikuwento ang kasaysayan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng makasaysayang lugar?",
+            "options": [
+              "bantayog ng bayani",
+              "bagong mall",
+              "fast food",
+              "bagong gasolinahan sa highway"
+            ],
+            "correct_answer": "bantayog ng bayani"
+          },
+          {
+            "question": "Saan nakatayo ang Simbahan ng Barasoain?",
+            "options": [
+              "Malolos, Bulacan",
+              "Kawit, Cavite",
+              "Maynila",
+              "Lungsod ng Cebu"
+            ],
+            "correct_answer": "Malolos, Bulacan"
+          },
+          {
+            "question": "Ano ang dapat iwasan sa makasaysayang lugar?",
+            "options": [
+              "vandalismo",
+              "pagbabasa ng karatula",
+              "pagkuha ng litrato nang maayos",
+              "pakikinig sa gabay"
+            ],
+            "correct_answer": "vandalismo"
+          },
+          {
+            "question": "Saan iniingatan ang mga lumang bagay at larawan ng bayan?",
+            "options": [
+              "museo",
+              "palengke",
+              "sinehan",
+              "palaruan"
+            ],
+            "correct_answer": "museo"
+          },
+          {
+            "question": "Bakit hindi dapat kumuha ng bato o bagay sa makasaysayang lugar?",
+            "options": [
+              "masisira ang yaman ng bayan",
+              "mabigat ito",
+              "marumi ito",
+              "hindi ito maganda at walang halaga"
+            ],
+            "correct_answer": "masisira ang yaman ng bayan"
+          },
+          {
+            "question": "Ano ang matututuhan sa pagbisita sa dambana ng bayani?",
+            "options": [
+              "kasaysayan ng bayan",
+              "paglalaro",
+              "pagtitinda",
+              "pagluluto ng meryenda"
+            ],
+            "correct_answer": "kasaysayan ng bayan"
+          },
+          {
+            "question": "May karatulang \"Bawal Hawakan\" sa museo. Ano ang gagawin mo?",
+            "options": [
+              "sundin ito",
+              "hawakan pa rin",
+              "pagtawanan",
+              "tanggalin ang karatula"
+            ],
+            "correct_answer": "sundin ito"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral sa makasaysayang lugar?",
+            "options": [
+              "panatilihin itong malinis",
+              "magsulat ng pangalan",
+              "magtapon ng basura",
+              "umakyat sa bantayog para sa litrato"
+            ],
+            "correct_answer": "panatilihin itong malinis"
+          },
+          {
+            "question": "Alin ang lumang kuta sa Maynila?",
+            "options": [
+              "Fort Santiago",
+              "SM Mall",
+              "Rizal Park Hotel",
+              "Manila Zoo"
+            ],
+            "correct_answer": "Fort Santiago"
+          },
+          {
+            "question": "Ano ang vandalismo?",
+            "options": [
+              "pagsira o pagsulat sa pampublikong ari-arian",
+              "paglilinis",
+              "pagpipinta ng larawan sa papel",
+              "pagbisita"
+            ],
+            "correct_answer": "pagsira o pagsulat sa pampublikong ari-arian"
+          },
+          {
+            "question": "Bakit tinatawag na yaman ng bayan ang makasaysayang lugar?",
+            "options": [
+              "bahagi ito ng ating kasaysayan",
+              "maraming pera roon",
+              "bago ito",
+              "malaki at mataas ito"
+            ],
+            "correct_answer": "bahagi ito ng ating kasaysayan"
+          },
+          {
+            "question": "Paano maipagmamalaki ang makasaysayang lugar ng bayan?",
+            "options": [
+              "ikuwento at ipakilala sa iba",
+              "kalimutan",
+              "sirain",
+              "huwag pansinin kapag may nagtatanong"
+            ],
+            "correct_answer": "ikuwento at ipakilala sa iba"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Rights: nutritious food, clean water, health care, vaccines, safe home, rest and play, protection, health information\n- Helpers: parents, teachers, health workers, government\n- Your part: eat well, wash hands, sleep, tell a trusted adult\n\nStay healthy! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a basic health right of every child?",
+            "options": [
+              "clean water",
+              "a tablet",
+              "fast food every day",
+              "no bedtime"
+            ],
+            "correct_answer": "clean water"
+          },
+          {
+            "question": "Where can a child get a free vaccine in the barangay?",
+            "options": [
+              "health center",
+              "toy store",
+              "bakery",
+              "arcade in the mall"
+            ],
+            "correct_answer": "health center"
+          },
+          {
+            "question": "Why is rest a health right?",
+            "options": [
+              "the body needs sleep to grow",
+              "rest is boring",
+              "rest wastes time",
+              "only adults need rest after work"
+            ],
+            "correct_answer": "the body needs sleep to grow"
+          },
+          {
+            "question": "Which shows protection from harm?",
+            "options": [
+              "children are not made to do dangerous work",
+              "kids carry heavy sacks all day",
+              "kids work late at night",
+              "kids are left alone in danger"
+            ],
+            "correct_answer": "children are not made to do dangerous work"
+          },
+          {
+            "question": "Who should a child tell if someone hurts them?",
+            "options": [
+              "a trusted adult",
+              "no one",
+              "a stranger online",
+              "a pet"
+            ],
+            "correct_answer": "a trusted adult"
+          },
+          {
+            "question": "Why are vaccines important?",
+            "options": [
+              "they protect against diseases",
+              "they make you sleepy",
+              "they are candy",
+              "they make you taller in one week"
+            ],
+            "correct_answer": "they protect against diseases"
+          },
+          {
+            "question": "Which food helps a child's health?",
+            "options": [
+              "vegetables and fruits",
+              "only chips",
+              "only soda",
+              "only candy and sweet drinks"
+            ],
+            "correct_answer": "vegetables and fruits"
+          },
+          {
+            "question": "Which is the child's part in staying healthy?",
+            "options": [
+              "wash hands before eating",
+              "skip breakfast",
+              "sleep very late every night",
+              "never exercise"
+            ],
+            "correct_answer": "wash hands before eating"
+          },
+          {
+            "question": "Which group helps make sure children's health rights are met?",
+            "options": [
+              "parents, teachers and health workers",
+              "only cartoon characters",
+              "only shopkeepers",
+              "nobody"
+            ],
+            "correct_answer": "parents, teachers and health workers"
+          },
+          {
+            "question": "What does the right to health information mean?",
+            "options": [
+              "children can learn how to stay healthy",
+              "children can't ask questions",
+              "only adults can know",
+              "health facts are secret"
+            ],
+            "correct_answer": "children can learn how to stay healthy"
+          },
+          {
+            "question": "Which shows the right to play?",
+            "options": [
+              "having time for games and sports",
+              "working all day",
+              "studying all day with no breaks ever",
+              "staying indoors always"
+            ],
+            "correct_answer": "having time for games and sports"
+          },
+          {
+            "question": "A child is sick and needs medicine. Which right applies?",
+            "options": [
+              "health care",
+              "right to vote",
+              "right to drive",
+              "right to own land"
+            ],
+            "correct_answer": "health care"
+          }
+        ]
+      }
+    }
+  }
+}

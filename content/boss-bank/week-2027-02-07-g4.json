@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Parts of a Friendly Letter",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which part of a letter ends with your name?",
+          "options": [
+            "signature",
+            "heading",
+            "greeting",
+            "the first line of the body"
+          ],
+          "correct_answer": "signature"
+        },
+        {
+          "tier": 1,
+          "question": "Pick the correctly written greeting.",
+          "options": [
+            "Dear Tita Rose,",
+            "dear tita rose,",
+            "Dear Tita Rose.",
+            "Dear tita Rose"
+          ],
+          "correct_answer": "Dear Tita Rose,"
+        },
+        {
+          "tier": 2,
+          "question": "Pick the correctly written closing.",
+          "options": [
+            "Sincerely yours,",
+            "Sincerely Yours,",
+            "sincerely yours",
+            "Sincerely yours."
+          ],
+          "correct_answer": "Sincerely yours,"
+        },
+        {
+          "tier": 2,
+          "question": "Where does the date go in a friendly letter?",
+          "options": [
+            "in the heading",
+            "in the closing",
+            "after the signature",
+            "inside the greeting line"
+          ],
+          "correct_answer": "in the heading"
+        },
+        {
+          "tier": 3,
+          "question": "Find ALL the mistakes: \"dear Ben. I miss you. your friend, Ana\"",
+          "options": [
+            "dear, the period after Ben, and your",
+            "only dear",
+            "only your",
+            "there are no mistakes in it"
+          ],
+          "correct_answer": "dear, the period after Ben, and your"
+        },
+        {
+          "tier": 3,
+          "question": "Mia wrote two paragraphs but both start at the very edge. What should she do?",
+          "options": [
+            "indent each paragraph",
+            "add a second greeting",
+            "write the date again",
+            "remove her signature from the end"
+          ],
+          "correct_answer": "indent each paragraph"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Tenths and Hundredths: Place Value",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In 6.28, which digit is in the tenths place?",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "28"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "tier": 1,
+          "question": "How do you read 4.7?",
+          "options": [
+            "four and seven tenths",
+            "forty-seven",
+            "four and seven hundredths",
+            "four point seventy"
+          ],
+          "correct_answer": "four and seven tenths"
+        },
+        {
+          "tier": 2,
+          "question": "In 3.95, what is the value of the 5?",
+          "options": [
+            "0.05",
+            "0.5",
+            "5",
+            "50"
+          ],
+          "correct_answer": "0.05"
+        },
+        {
+          "tier": 2,
+          "question": "Which shows 7.03 in expanded form?",
+          "options": [
+            "7 + 0.03",
+            "7 + 0.3",
+            "7 + 3",
+            "70 + 3"
+          ],
+          "correct_answer": "7 + 0.03"
+        },
+        {
+          "tier": 3,
+          "question": "A number has 2 ones, 9 hundredths and 0 tenths. What is it?",
+          "options": [
+            "2.09",
+            "2.9",
+            "2.90",
+            "0.29"
+          ],
+          "correct_answer": "2.09"
+        },
+        {
+          "tier": 3,
+          "question": "Which digit has the greatest value in 0.86?",
+          "options": [
+            "8",
+            "6",
+            "0",
+            "they are equal"
+          ],
+          "correct_answer": "8"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagsulat ng Panuto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong uri ng salita ang dapat sa simula ng hakbang?",
+          "options": [
+            "pandiwa",
+            "pang-uri",
+            "pangngalan",
+            "pang-ukol na tungkol sa"
+          ],
+          "correct_answer": "pandiwa"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang wastong pamagat ng panuto?",
+          "options": [
+            "Paano Magtupi ng Damit",
+            "Ang Damit",
+            "Damit Ko Ito",
+            "Mga Damit sa Aparador ni Nanay"
+          ],
+          "correct_answer": "Paano Magtupi ng Damit"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang hakbang na may iisang kilos?",
+          "options": [
+            "Ilagay ang tubig sa baso.",
+            "Ilagay ang tubig, inumin, at hugasan ang baso.",
+            "Tubig.",
+            "Malinis ang tubig sa baso."
+          ],
+          "correct_answer": "Ilagay ang tubig sa baso."
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang kulang sa panutong ito? \"1. Kumuha ng papel. 2. Tiklupin.\"",
+          "options": [
+            "pamagat at kagamitan",
+            "lagda",
+            "petsa",
+            "larawan ng sumulat"
+          ],
+          "correct_answer": "pamagat at kagamitan"
+        },
+        {
+          "tier": 3,
+          "question": "Ayusin ang panuto sa pagdidilig: (A) Diligan ang halaman (B) Punuin ng tubig ang regadera (C) Ibalik ang regadera",
+          "options": [
+            "B, A, C",
+            "A, B, C",
+            "C, B, A",
+            "A, C, B"
+          ],
+          "correct_answer": "B, A, C"
+        },
+        {
+          "tier": 3,
+          "question": "Hindi masundan ng kapatid mo ang isinulat mong panuto. Ano ang dapat mong gawin?",
+          "options": [
+            "Gawing mas malinaw at maikli ang mga hakbang",
+            "Sisihin ang kapatid",
+            "Dagdagan ng mahahabang paliwanag",
+            "Itago ang panuto"
+          ],
+          "correct_answer": "Gawing mas malinaw at maikli ang mga hakbang"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Soil and Plant Growth",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which plant part grows down into the soil?",
+          "options": [
+            "roots",
+            "leaves",
+            "flowers",
+            "fruits hanging from the branch"
+          ],
+          "correct_answer": "roots"
+        },
+        {
+          "tier": 1,
+          "question": "What do we add to soil to give plants more food?",
+          "options": [
+            "compost",
+            "plastic",
+            "glass",
+            "salt and oil from the kitchen"
+          ],
+          "correct_answer": "compost"
+        },
+        {
+          "tier": 2,
+          "question": "Three pots get the same seeds, water and light. Only the soil is different. What is being tested?",
+          "options": [
+            "which soil helps plants grow best",
+            "which seed is biggest",
+            "which pot is prettiest",
+            "how much water plants need each day"
+          ],
+          "correct_answer": "which soil helps plants grow best"
+        },
+        {
+          "tier": 2,
+          "question": "Why do earthworms help plants?",
+          "options": [
+            "they loosen and enrich the soil",
+            "they eat the leaves",
+            "they block the roots",
+            "they make the soil dry"
+          ],
+          "correct_answer": "they loosen and enrich the soil"
+        },
+        {
+          "tier": 3,
+          "question": "Leo's plant in sandy soil wilts every afternoon. What is the best fix?",
+          "options": [
+            "mix in compost to hold water",
+            "add more sand",
+            "water it only once a week",
+            "move it to full shade forever"
+          ],
+          "correct_answer": "mix in compost to hold water"
+        },
+        {
+          "tier": 3,
+          "question": "Why do plants in clay soil sometimes grow poorly?",
+          "options": [
+            "roots get too little air",
+            "clay has too much air",
+            "clay dries too fast",
+            "clay has big grains"
+          ],
+          "correct_answer": "roots get too little air"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Pakikilahok sa Gawaing Sibiko",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang gawaing sibiko?",
+          "options": [
+            "clean-up drive",
+            "online game",
+            "pamimili sa mall",
+            "panonood ng pelikula sa bahay"
+          ],
+          "correct_answer": "clean-up drive"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa samahan ng kabataan sa barangay?",
+          "options": [
+            "SK",
+            "DOH",
+            "PNP",
+            "LTO"
+          ],
+          "correct_answer": "SK"
+        },
+        {
+          "tier": 2,
+          "question": "Paano makikilahok ang batang Grade 4 sa Brigada Eskwela?",
+          "options": [
+            "tumulong maglinis ng silid",
+            "bumoto",
+            "magkumpuni ng bubong mag-isa",
+            "magmaneho ng trak"
+          ],
+          "correct_answer": "tumulong maglinis ng silid"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nagpapakita ng aktibong mamamayan?",
+          "options": [
+            "dumadalo sa pulong ng barangay",
+            "nagkakalat sa kalye",
+            "walang pakialam",
+            "sumisira ng karatula sa daan"
+          ],
+          "correct_answer": "dumadalo sa pulong ng barangay"
+        },
+        {
+          "tier": 3,
+          "question": "Laging baha sa inyong kalye dahil barado ang kanal. Ano ang pinakamabuting gawaing sibiko?",
+          "options": [
+            "Makiisa sa paglilinis ng kanal",
+            "Magreklamo lang sa social media",
+            "Magtapon pa ng basura",
+            "Lumipat ng bahay"
+          ],
+          "correct_answer": "Makiisa sa paglilinis ng kanal"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing tungkulin din ng bata ang gawaing sibiko?",
+          "options": [
+            "Bahagi rin siya ng pamayanan",
+            "Wala siyang ginagawa",
+            "Matanda lang ang may tungkulin",
+            "Para lang may gawain sa bakasyon"
+          ],
+          "correct_answer": "Bahagi rin siya ng pamayanan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Intro to Block Coding: What Is a Program?",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do we call a list of instructions for a computer?",
+          "options": [
+            "program",
+            "monitor",
+            "mouse",
+            "a box of paper for the printer"
+          ],
+          "correct_answer": "program"
+        },
+        {
+          "tier": 1,
+          "question": "What is a mistake in a program called?",
+          "options": [
+            "bug",
+            "flag",
+            "sprite",
+            "a block that is colored blue"
+          ],
+          "correct_answer": "bug"
+        },
+        {
+          "tier": 2,
+          "question": "Which is an algorithm?",
+          "options": [
+            "steps to wash your hands",
+            "a red apple",
+            "a keyboard",
+            "a song title written on a sheet of paper"
+          ],
+          "correct_answer": "steps to wash your hands"
+        },
+        {
+          "tier": 2,
+          "question": "A Scratch program has no \"when green flag clicked\" block. What happens when you click the flag?",
+          "options": [
+            "nothing starts",
+            "the sprite flies",
+            "the computer turns off",
+            "the backdrop changes color every second"
+          ],
+          "correct_answer": "nothing starts"
+        },
+        {
+          "tier": 3,
+          "question": "Your sprite says \"Goodbye!\" before \"Hello!\" What kind of bug is it?",
+          "options": [
+            "the blocks are in the wrong order",
+            "the sprite is too small",
+            "the screen is broken",
+            "the computer needs a new mouse"
+          ],
+          "correct_answer": "the blocks are in the wrong order"
+        },
+        {
+          "tier": 3,
+          "question": "Why is block coding good for beginners?",
+          "options": [
+            "blocks snap together so there are fewer typing mistakes",
+            "it needs no thinking",
+            "it only makes music",
+            "it can't make games"
+          ],
+          "correct_answer": "blocks snap together so there are fewer typing mistakes"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagsasaing: Kagamitan at Hakbang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pansukat ng bigas?",
+          "options": [
+            "takal",
+            "sandok",
+            "kawali",
+            "malaking kutsilyo sa kusina"
+          ],
+          "correct_answer": "takal"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa sa bigas bago lutuin?",
+          "options": [
+            "hinuhugasan",
+            "pinipiga",
+            "pinipinturahan",
+            "pinaiinitan sa araw nang isang oras"
+          ],
+          "correct_answer": "hinuhugasan"
+        },
+        {
+          "tier": 2,
+          "question": "Gaano karaming tubig ang karaniwang ilalagay sa bigas sa kaldero?",
+          "options": [
+            "isang buko ng daliri sa ibabaw",
+            "hanggang sa labi ng kaldero",
+            "isang patak",
+            "wala"
+          ],
+          "correct_answer": "isang buko ng daliri sa ibabaw"
+        },
+        {
+          "tier": 2,
+          "question": "Malabsa ang kanin. Ano ang gagawin sa susunod na pagsaing?",
+          "options": [
+            "bawasan ang tubig",
+            "dagdagan ang tubig",
+            "huwag hugasan ang bigas",
+            "lutuin nang mas maikli at buksan ang takip"
+          ],
+          "correct_answer": "bawasan ang tubig"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hindi dapat buksan agad ang takip ng rice cooker habang nagluluto?",
+          "options": [
+            "lalabas ang singaw at hindi pantay ang luto",
+            "lalamig ang kusina",
+            "lalakas ang kuryente",
+            "mapupuno ng tubig ang kaldero"
+          ],
+          "correct_answer": "lalabas ang singaw at hindi pantay ang luto"
+        },
+        {
+          "tier": 3,
+          "question": "Basa ang kamay ni Ben at isasaksak niya ang rice cooker. Ano ang dapat niyang gawin?",
+          "options": [
+            "Patuyuin muna ang kamay",
+            "Isaksak agad",
+            "Gumamit ng basang tuwalya",
+            "Ipasaksak sa nakababatang kapatid"
+          ],
+          "correct_answer": "Patuyuin muna ang kamay"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Makasaysayang Lugar sa Aming Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan nakatago ang lumang gamit at larawan ng bayan?",
+          "options": [
+            "museo",
+            "palengke",
+            "sinehan",
+            "gasolinahan sa tabi ng highway"
+          ],
+          "correct_answer": "museo"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang makasaysayang lugar sa Kawit, Cavite?",
+          "options": [
+            "Dambana ni Aguinaldo",
+            "bagong mall",
+            "palaruan",
+            "bagong istasyon ng tren sa lungsod"
+          ],
+          "correct_answer": "Dambana ni Aguinaldo"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tawag sa pagsulat o pagsira sa pader ng makasaysayang lugar?",
+          "options": [
+            "vandalismo",
+            "pagpapaganda",
+            "paglilinis",
+            "pagbisita kasama ang klase"
+          ],
+          "correct_answer": "vandalismo"
+        },
+        {
+          "tier": 2,
+          "question": "May karatulang \"Bawal Umakyat\" sa bantayog. Ano ang gagawin?",
+          "options": [
+            "sundin ito",
+            "umakyat pa rin",
+            "tanggalin ang karatula",
+            "umakyat kapag walang nakatingin"
+          ],
+          "correct_answer": "sundin ito"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang ingatan ang lumang simbahan kahit luma na ito?",
+          "options": [
+            "Bahagi ito ng kasaysayan at kultura ng bayan",
+            "Dahil bago ito",
+            "Dahil may tindahan sa loob",
+            "Dahil walang ibang gusali sa bayan"
+          ],
+          "correct_answer": "Bahagi ito ng kasaysayan at kultura ng bayan"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto ng klase na makatulong sa lumang bahay ng bayani sa inyong bayan. Ano ang pinakamabuting proyekto?",
+          "options": [
+            "Maglinis doon at gumawa ng poster tungkol sa kasaysayan nito",
+            "Magsulat ng pangalan sa pader",
+            "Kumuha ng souvenir na bato",
+            "Huwag na itong pansinin"
+          ],
+          "correct_answer": "Maglinis doon at gumawa ng poster tungkol sa kasaysayan nito"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Child's Basic Health Rights",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is a child's health right?",
+          "options": [
+            "vaccines",
+            "a video game",
+            "a pet dragon",
+            "staying up until 3 a.m. every night"
+          ],
+          "correct_answer": "vaccines"
+        },
+        {
+          "tier": 1,
+          "question": "Where can families get check-ups in the barangay?",
+          "options": [
+            "health center",
+            "toy shop",
+            "bakery",
+            "the arcade on the second floor of the mall"
+          ],
+          "correct_answer": "health center"
+        },
+        {
+          "tier": 2,
+          "question": "A 9-year-old is made to work in a factory all day. Which right is broken?",
+          "options": [
+            "protection from harmful work",
+            "right to play video games",
+            "right to buy toys",
+            "right to choose any bedtime they want every night"
+          ],
+          "correct_answer": "protection from harmful work"
+        },
+        {
+          "tier": 2,
+          "question": "Which shows the right to nutritious food?",
+          "options": [
+            "a school feeding program with rice and vegetables",
+            "candy for lunch",
+            "skipping meals",
+            "soda and chips instead of water and real meals"
+          ],
+          "correct_answer": "a school feeding program with rice and vegetables"
+        },
+        {
+          "tier": 3,
+          "question": "A classmate says someone at home hurts them. What is the best thing to do?",
+          "options": [
+            "tell a teacher or trusted adult right away",
+            "keep it a secret forever and never tell anybody",
+            "post it online",
+            "laugh it off"
+          ],
+          "correct_answer": "tell a teacher or trusted adult right away"
+        },
+        {
+          "tier": 3,
+          "question": "Why do children have health rights written in laws?",
+          "options": [
+            "children need special care and protection to grow well",
+            "children are not important",
+            "only adults need health",
+            "so children can skip school"
+          ],
+          "correct_answer": "children need special care and protection to grow well"
+        }
+      ]
+    }
+  }
+}
