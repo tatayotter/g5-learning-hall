@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-03",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Reflexive Pronouns",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which reflexive pronoun goes with \"you\" (talking to one person)?",
+          "options": [
+            "yourself",
+            "yourselves",
+            "yours",
+            "your own self"
+          ],
+          "correct_answer": "yourself"
+        },
+        {
+          "tier": 1,
+          "question": "Which is NOT a real word?",
+          "options": [
+            "hisself",
+            "himself",
+            "herself",
+            "itself"
+          ],
+          "correct_answer": "hisself"
+        },
+        {
+          "tier": 2,
+          "question": "Complete: \"The twins made ___ a snack after school.\"",
+          "options": [
+            "themselves",
+            "theirselves",
+            "themself",
+            "them two"
+          ],
+          "correct_answer": "themselves"
+        },
+        {
+          "tier": 2,
+          "question": "\"Lola baked the cake herself.\" What does \"herself\" show here?",
+          "options": [
+            "emphasis",
+            "a question",
+            "the past tense",
+            "a place where it happened"
+          ],
+          "correct_answer": "emphasis"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses a reflexive pronoun WRONGLY?",
+          "options": [
+            "Please give the report to myself.",
+            "I made myself a cup of tea.",
+            "We taught ourselves to swim.",
+            "The dog licked itself clean."
+          ],
+          "correct_answer": "Please give the report to myself."
+        },
+        {
+          "tier": 3,
+          "question": "Fix the sentence: \"Ben and myself will lead the prayer.\"",
+          "options": [
+            "Ben and I will lead the prayer.",
+            "Ben and me will lead the prayer.",
+            "Myself and Ben will lead the prayer.",
+            "Ben and himself will lead the prayer."
+          ],
+          "correct_answer": "Ben and I will lead the prayer."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Surface Area Word Problems",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many faces does a cube have?",
+          "options": [
+            "6",
+            "4",
+            "8",
+            "12"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 1,
+          "question": "What is the surface area of a cube with 2 cm sides?",
+          "options": [
+            "24 cm²",
+            "8 cm²",
+            "12 cm²",
+            "16 cm²"
+          ],
+          "correct_answer": "24 cm²"
+        },
+        {
+          "tier": 2,
+          "question": "A box is 4 cm × 3 cm × 2 cm. What is its surface area?",
+          "options": [
+            "52 cm²",
+            "24 cm²",
+            "26 cm²",
+            "48 cm²"
+          ],
+          "correct_answer": "52 cm²"
+        },
+        {
+          "tier": 2,
+          "question": "An open box (no lid) is 5 cm × 5 cm × 3 cm. What is its surface area?",
+          "options": [
+            "85 cm²",
+            "110 cm²",
+            "75 cm²",
+            "60 cm²"
+          ],
+          "correct_answer": "85 cm²"
+        },
+        {
+          "tier": 3,
+          "question": "A cube-shaped box has a surface area of 294 cm². How long is each side?",
+          "options": [
+            "7 cm",
+            "49 cm",
+            "6 cm",
+            "8 cm"
+          ],
+          "correct_answer": "7 cm"
+        },
+        {
+          "tier": 3,
+          "question": "Ten 3-cm cubes are each wrapped fully in paper. How much paper is used in all?",
+          "options": [
+            "540 cm²",
+            "270 cm²",
+            "54 cm²",
+            "900 cm²"
+          ],
+          "correct_answer": "540 cm²"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Sanhi at Bunga sa Tekstong Eksposisyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling salita ang pananda ng BUNGA?",
+          "options": [
+            "kaya naman",
+            "sapagkat",
+            "dahil",
+            "kasi"
+          ],
+          "correct_answer": "kaya naman"
+        },
+        {
+          "tier": 1,
+          "question": "Ang sanhi ay sumasagot sa tanong na ___.",
+          "options": [
+            "Bakit?",
+            "Sino?",
+            "Saan?",
+            "Ilan?"
+          ],
+          "correct_answer": "Bakit?"
+        },
+        {
+          "tier": 2,
+          "question": "\"Nagkaroon ng El Niño kaya kumaunti ang tubig sa dam.\" Ano ang SANHI?",
+          "options": [
+            "nagkaroon ng El Niño",
+            "kumaunti ang tubig sa dam",
+            "may dam sa probinsiya",
+            "maraming isda sa dam"
+          ],
+          "correct_answer": "nagkaroon ng El Niño"
+        },
+        {
+          "tier": 2,
+          "question": "\"Kumaunti ang tubig sa dam. Bunga nito, nagkaroon ng ___.\" Alin ang angkop na bunga?",
+          "options": [
+            "kakulangan ng tubig sa mga bahay",
+            "mas maraming ulan sa bundok",
+            "mas malinis na hangin sa lungsod",
+            "bagong tulay sa ibabaw ng dam"
+          ],
+          "correct_answer": "kakulangan ng tubig sa mga bahay"
+        },
+        {
+          "tier": 3,
+          "question": "Sa tekstong \"Dumami ang daga kaya dumami ang may leptospirosis,\" ano ang maaaring SANHI ng pagdami ng daga?",
+          "options": [
+            "nakakalat na basura at pagkain",
+            "malinis na kapaligiran",
+            "maraming pusang gala sa bawat kalye",
+            "matinding init ng araw"
+          ],
+          "correct_answer": "nakakalat na basura at pagkain"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pangungusap na may tamang pananda ng sanhi at bunga?",
+          "options": [
+            "Nagtanim kami ng puno kaya lumamig ang paligid.",
+            "Nagtanim kami ng puno sapagkat lumamig ang paligid.",
+            "Lumamig ang paligid kaya nagtanim kami ng puno.",
+            "Nagtanim kami ng puno dahil dito lumamig ang paligid."
+          ],
+          "correct_answer": "Nagtanim kami ng puno kaya lumamig ang paligid."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "How Soil Forms: Weathering and Erosion",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which process MOVES soil from one place to another?",
+          "options": [
+            "erosion",
+            "weathering",
+            "photosynthesis",
+            "evaporation"
+          ],
+          "correct_answer": "erosion"
+        },
+        {
+          "tier": 1,
+          "question": "Which of these causes weathering?",
+          "options": [
+            "plant roots",
+            "plastic toys",
+            "rubber shoes",
+            "glass windows"
+          ],
+          "correct_answer": "plant roots"
+        },
+        {
+          "tier": 2,
+          "question": "Soil is made of tiny rock pieces mixed with ___.",
+          "options": [
+            "humus, air and water",
+            "sugar and salt only",
+            "plastic and paper",
+            "metal and glass"
+          ],
+          "correct_answer": "humus, air and water"
+        },
+        {
+          "tier": 2,
+          "question": "Which slope will lose the LEAST soil in a typhoon?",
+          "options": [
+            "a slope with grass and trees",
+            "a bare, steep slope",
+            "a slope after a forest fire",
+            "a slope with all roots removed"
+          ],
+          "correct_answer": "a slope with grass and trees"
+        },
+        {
+          "tier": 3,
+          "question": "A rock on a mountain top cracks after many years of hot days and cool nights. Then rain washes the pieces down. Which processes happened, in order?",
+          "options": [
+            "weathering, then erosion",
+            "erosion, then weathering",
+            "only erosion",
+            "only weathering"
+          ],
+          "correct_answer": "weathering, then erosion"
+        },
+        {
+          "tier": 3,
+          "question": "Why is it bad when topsoil is washed away from a farm?",
+          "options": [
+            "It is the richest soil for plants",
+            "It makes the farm too wet forever",
+            "It makes the rocks grow bigger",
+            "It stops rain from falling"
+          ],
+          "correct_answer": "It is the richest soil for plants"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Kilusang Propaganda at La Solidaridad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sa anong taon itinatag ang La Solidaridad?",
+          "options": [
+            "1889",
+            "1872",
+            "1896",
+            "1898"
+          ],
+          "correct_answer": "1889"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang sumulat ng Noli Me Tangere?",
+          "options": [
+            "José Rizal",
+            "Marcelo H. del Pilar",
+            "Graciano López Jaena",
+            "Andres Bonifacio"
+          ],
+          "correct_answer": "José Rizal"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pagkakaiba ng Kilusang Propaganda sa Katipunan?",
+          "options": [
+            "Reporma sa mapayapang paraan ang hiling ng Propaganda",
+            "Pareho silang gumamit ng armas",
+            "Ang Propaganda ay laban sa edukasyon",
+            "Walang pagkakaiba ang dalawa"
+          ],
+          "correct_answer": "Reporma sa mapayapang paraan ang hiling ng Propaganda"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit tinawag na \"ilustrado\" ang mga propagandista?",
+          "options": [
+            "Sila ay mga edukadong Pilipino",
+            "Sila ay mga pintor ng larawan",
+            "Sila ay mga sundalo ng Espanya",
+            "Sila ay mga prayleng Espanyol"
+          ],
+          "correct_answer": "Sila ay mga edukadong Pilipino"
+        },
+        {
+          "tier": 3,
+          "question": "Kung tinanggap ng Espanya ang representasyon sa Cortes, ano ang MAAARING naging epekto?",
+          "options": [
+            "May boses sana ang Pilipino sa paggawa ng batas",
+            "Nawala sana ang lahat ng paaralan",
+            "Naging bansang Hapon sana ang Pilipinas",
+            "Wala nang Pilipinong marunong sumulat"
+          ],
+          "correct_answer": "May boses sana ang Pilipino sa paggawa ng batas"
+        },
+        {
+          "tier": 3,
+          "question": "Ayusin ayon sa panahon: (A) La Solidaridad (B) Pagbitay sa GOMBURZA (C) Pagkakatatag ng Katipunan",
+          "options": [
+            "B, A, C",
+            "A, B, C",
+            "C, A, B",
+            "A, C, B"
+          ],
+          "correct_answer": "B, A, C"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "MIN, MAX and COUNT Functions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which function counts cells that contain numbers?",
+          "options": [
+            "=COUNT",
+            "=MAX",
+            "=MIN",
+            "=SUM"
+          ],
+          "correct_answer": "=COUNT"
+        },
+        {
+          "tier": 1,
+          "question": "What does =MIN(A1:A4) find?",
+          "options": [
+            "the smallest number",
+            "the largest number",
+            "the total of all numbers",
+            "how many cells are blank"
+          ],
+          "correct_answer": "the smallest number"
+        },
+        {
+          "tier": 2,
+          "question": "A1:A4 holds 15, 3, 22, 8. What does =MAX(A1:A4) show?",
+          "options": [
+            "22",
+            "15",
+            "48",
+            "3"
+          ],
+          "correct_answer": "22"
+        },
+        {
+          "tier": 2,
+          "question": "A1:A5 holds 6, (blank), \"none\", 9, 0. What does =COUNT(A1:A5) show?",
+          "options": [
+            "3",
+            "2",
+            "5",
+            "4"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "B2:B6 holds 12, 18, 9, 15, 6. What is =MAX(B2:B6)-MIN(B2:B6)?",
+          "options": [
+            "12",
+            "9",
+            "6",
+            "18"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 3,
+          "question": "You add a new score in B7, but =MAX(B2:B6) does not change. Why?",
+          "options": [
+            "B7 is outside the range",
+            "B7 is too small a number",
+            "MAX only works on Mondays",
+            "The sheet needs to be printed first"
+          ],
+          "correct_answer": "B7 is outside the range"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Mga Karaniwang Sira at Kasangkapan sa Pagkukumpuni",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong kasangkapan ang ginagamit sa pagpukpok ng pako?",
+          "options": [
+            "martilyo",
+            "liha",
+            "plais",
+            "distornilyador"
+          ],
+          "correct_answer": "martilyo"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang karaniwang sira ng kordon ng de-kuryenteng gamit?",
+          "options": [
+            "punit o gasgas",
+            "kalawang sa kahoy",
+            "pagkabulok ng tela",
+            "pagtubo ng amag sa bakal"
+          ],
+          "correct_answer": "punit o gasgas"
+        },
+        {
+          "tier": 2,
+          "question": "Kinakalawang ang bakal na upuan sa bakuran. Ano ang unang gagawin bago ito pinturahan?",
+          "options": [
+            "Lihain ang kalawang",
+            "Basain ng tubig-ulan",
+            "Pukpukin ng martilyo",
+            "Balutin ng plastik"
+          ],
+          "correct_answer": "Lihain ang kalawang"
+        },
+        {
+          "tier": 2,
+          "question": "Lumuwag ang bisagra ng pinto dahil sa turnilyo. Anong kasangkapan ang kailangan?",
+          "options": [
+            "distornilyador",
+            "lagari",
+            "liha",
+            "pandilig"
+          ],
+          "correct_answer": "distornilyador"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mapanganib ang pagkukumpuni ng bentilador habang nakasaksak?",
+          "options": [
+            "Maaaring makuryente ang nag-aayos",
+            "Mas bibilis ang pag-ikot ng elisi",
+            "Masisira agad ang pintura nito",
+            "Lalamig nang husto ang silid"
+          ],
+          "correct_answer": "Maaaring makuryente ang nag-aayos"
+        },
+        {
+          "tier": 3,
+          "question": "May maluwag na paa ang mesa at may bitak din ang ibabaw nito. Alin ang TAMANG pagkakasunod ng gagawin?",
+          "options": [
+            "Suriin ang sira, ihanda ang kasangkapan, saka kumpunihin",
+            "Kumpunihin agad nang walang pagsusuri",
+            "Itapon na ang mesa at bumili ng bago",
+            "Pinturahan muna bago ayusin ang paa"
+          ],
+          "correct_answer": "Suriin ang sira, ihanda ang kasangkapan, saka kumpunihin"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pag-iingat Laban sa Aksidente",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang dapat isuot kapag nagbibisikleta?",
+          "options": [
+            "helmet",
+            "tsinelas",
+            "kuwintas",
+            "salaming pang-araw lamang"
+          ],
+          "correct_answer": "helmet"
+        },
+        {
+          "tier": 1,
+          "question": "Saan dapat tumawid sa kalsada?",
+          "options": [
+            "sa pedestrian lane",
+            "sa gitna ng kanto",
+            "sa likod ng bus",
+            "kahit saan basta mabilis"
+          ],
+          "correct_answer": "sa pedestrian lane"
+        },
+        {
+          "tier": 2,
+          "question": "Napansin mong maluwag ang hawakan ng hagdan sa bahay. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Sabihan ang magulang para maayos",
+            "Kumapit pa rin nang malakas",
+            "Huwag nang pansinin ito",
+            "Tanggalin ito nang mag-isa"
+          ],
+          "correct_answer": "Sabihan ang magulang para maayos"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat paglaruan ang posporo at lighter?",
+          "options": [
+            "Maaari itong magdulot ng sunog",
+            "Mabilis itong maubos kapag ginamit",
+            "Mahal itong bilhin",
+            "Mabaho ang amoy nito"
+          ],
+          "correct_answer": "Maaari itong magdulot ng sunog"
+        },
+        {
+          "tier": 3,
+          "question": "Nagluluto si Nanay at may hawakan ng kaserola na nakausli sa gilid ng kalan. Ano ang dapat gawin para maiwasan ang aksidente?",
+          "options": [
+            "Iharap ang hawakan papasok sa kalan",
+            "Hayaan lang na nakausli palabas",
+            "Isabit ang tuwalya sa hawakan",
+            "Paglaruan ang hawakan habang nagluluto"
+          ],
+          "correct_answer": "Iharap ang hawakan papasok sa kalan"
+        },
+        {
+          "tier": 3,
+          "question": "Paano naipapakita ang malasakit sa kapuwa sa pamamagitan ng pag-iingat?",
+          "options": [
+            "Inaayos o iniuulat ang panganib bago may masaktan",
+            "Hinihintay munang may maaksidente bago kumilos",
+            "Iniiwasan lang ang panganib para sa sarili",
+            "Pinagtatawanan ang mga naaaksidente"
+          ],
+          "correct_answer": "Inaayos o iniuulat ang panganib bago may masaktan"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Harmony: Melodic and Harmonic Intervals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "An interval is the ___ between two notes.",
+          "options": [
+            "distance",
+            "speed",
+            "loudness",
+            "color"
+          ],
+          "correct_answer": "distance"
+        },
+        {
+          "tier": 1,
+          "question": "Two notes sounded TOGETHER form a ___ interval.",
+          "options": [
+            "harmonic",
+            "melodic",
+            "silent",
+            "rhythmic"
+          ],
+          "correct_answer": "harmonic"
+        },
+        {
+          "tier": 2,
+          "question": "What interval is E to G?",
+          "options": [
+            "3rd",
+            "2nd",
+            "4th",
+            "5th"
+          ],
+          "correct_answer": "3rd"
+        },
+        {
+          "tier": 2,
+          "question": "What interval is F to C (going up)?",
+          "options": [
+            "5th",
+            "4th",
+            "3rd",
+            "6th"
+          ],
+          "correct_answer": "5th"
+        },
+        {
+          "tier": 3,
+          "question": "A tenor sings G while a bass sings C below it at the same time. What interval do you hear?",
+          "options": [
+            "a harmonic 5th",
+            "a melodic 5th",
+            "a harmonic 3rd",
+            "a melodic 3rd"
+          ],
+          "correct_answer": "a harmonic 5th"
+        },
+        {
+          "tier": 3,
+          "question": "Why did singing in parts spread in the Philippines during the Spanish colonial period?",
+          "options": [
+            "Church choirs sang hymns in harmony",
+            "Radios played pop songs every day",
+            "Schools banned all singing",
+            "Only drums were allowed"
+          ],
+          "correct_answer": "Church choirs sang hymns in harmony"
+        }
+      ]
+    }
+  }
+}

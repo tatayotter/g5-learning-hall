@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-03",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Recount, Procedure or Description?",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A text that tells events in the order they happened is a ___.",
+          "options": [
+            "recount",
+            "procedure",
+            "description",
+            "poem"
+          ],
+          "correct_answer": "recount"
+        },
+        {
+          "tier": 1,
+          "question": "A recipe for making leche flan is an example of a ___.",
+          "options": [
+            "procedure",
+            "recount",
+            "description",
+            "letter"
+          ],
+          "correct_answer": "procedure"
+        },
+        {
+          "tier": 2,
+          "question": "\"The jeepney is long, shiny and covered in bright paintings.\" What kind of text is this?",
+          "options": [
+            "description",
+            "procedure",
+            "recount",
+            "news headline"
+          ],
+          "correct_answer": "description"
+        },
+        {
+          "tier": 2,
+          "question": "Which words are MOST common in a procedure?",
+          "options": [
+            "first, next, then, finally",
+            "yesterday, last week, we went",
+            "shiny, soft, huge, colorful",
+            "once upon a time, happily"
+          ],
+          "correct_answer": "first, next, then, finally"
+        },
+        {
+          "tier": 3,
+          "question": "Mia writes about her trip to Vigan last summer, from arriving to going home. Which text type is she writing?",
+          "options": [
+            "recount",
+            "procedure",
+            "description",
+            "advertisement"
+          ],
+          "correct_answer": "recount"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence would BEST start a procedure on planting a seed?",
+          "options": [
+            "First, fill a small pot with soil.",
+            "Last Sunday, I planted a seed with Lola.",
+            "The seed is small, brown and round.",
+            "Seeds are found inside many fruits."
+          ],
+          "correct_answer": "First, fill a small pot with soil."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Patterns and Number Sentences",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What comes next? 5, 10, 15, 20, ___",
+          "options": [
+            "25",
+            "30",
+            "22",
+            "21"
+          ],
+          "correct_answer": "25"
+        },
+        {
+          "tier": 1,
+          "question": "Which property is shown? 6 × 9 = 9 × 6",
+          "options": [
+            "commutative",
+            "associative",
+            "identity",
+            "zero"
+          ],
+          "correct_answer": "commutative"
+        },
+        {
+          "tier": 2,
+          "question": "What comes next? 4, 12, 36, 108, ___",
+          "options": [
+            "324",
+            "216",
+            "144",
+            "112"
+          ],
+          "correct_answer": "324"
+        },
+        {
+          "tier": 2,
+          "question": "Use the distributive property: 7 × 12 = 7 × 10 + 7 × ___",
+          "options": [
+            "2",
+            "12",
+            "7",
+            "10"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "tier": 3,
+          "question": "What is 25 × 13 × 4? (Hint: group the friendly numbers first.)",
+          "options": [
+            "1,300",
+            "1,200",
+            "325",
+            "1,040"
+          ],
+          "correct_answer": "1,300"
+        },
+        {
+          "tier": 3,
+          "question": "The rule is \"subtract 7.\" The pattern starts at 80. What is the 4th number?",
+          "options": [
+            "59",
+            "66",
+            "52",
+            "73"
+          ],
+          "correct_answer": "59"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Panghalip Pananong at Panaklaw",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong panghalip pananong ang ginagamit sa pagtatanong tungkol sa LUGAR?",
+          "options": [
+            "Saan",
+            "Sino",
+            "Kailan",
+            "Ilan"
+          ],
+          "correct_answer": "Saan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang panghalip panaklaw?",
+          "options": [
+            "lahat",
+            "sino",
+            "bakit",
+            "paano"
+          ],
+          "correct_answer": "lahat"
+        },
+        {
+          "tier": 2,
+          "question": "\"___ ang halaga ng isang kilong bigas?\" Anong pananong ang angkop?",
+          "options": [
+            "Magkano",
+            "Ilan",
+            "Sino",
+            "Saan"
+          ],
+          "correct_answer": "Magkano"
+        },
+        {
+          "tier": 2,
+          "question": "\"Sinuman ay puwedeng sumali sa paligsahan.\" Anong uri ng panghalip ang \"sinuman\"?",
+          "options": [
+            "panaklaw",
+            "pananong",
+            "panao",
+            "pamatlig"
+          ],
+          "correct_answer": "panaklaw"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pangungusap ang gumagamit ng panghalip PANANONG?",
+          "options": [
+            "Kanino ang payong na ito?",
+            "Lahat kami ay nagdala ng payong.",
+            "Alinman sa dalawa ay puwede.",
+            "Kahit sino ay tutulong."
+          ],
+          "correct_answer": "Kanino ang payong na ito?"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto mong malaman ang DAHILAN ng pagliban ng kaklase. Anong pananong ang gagamitin mo?",
+          "options": [
+            "Bakit",
+            "Kailan",
+            "Ilan",
+            "Alin"
+          ],
+          "correct_answer": "Bakit"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Sound, Light and Heat Energy",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is our biggest natural source of light and heat?",
+          "options": [
+            "the Sun",
+            "the Moon",
+            "a candle",
+            "a flashlight"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "Sound is made when objects ___.",
+          "options": [
+            "vibrate",
+            "melt",
+            "freeze",
+            "shine"
+          ],
+          "correct_answer": "vibrate"
+        },
+        {
+          "tier": 2,
+          "question": "Which object gives off heat AND light?",
+          "options": [
+            "a burning candle",
+            "a mirror",
+            "a glass of water",
+            "a wooden chair"
+          ],
+          "correct_answer": "a burning candle"
+        },
+        {
+          "tier": 2,
+          "question": "Why can you see your face in a mirror?",
+          "options": [
+            "It reflects light",
+            "It makes its own light",
+            "It gives off heat",
+            "It absorbs all light"
+          ],
+          "correct_answer": "It reflects light"
+        },
+        {
+          "tier": 3,
+          "question": "You touch a guitar string after plucking it and the sound stops. Why?",
+          "options": [
+            "The string stopped vibrating",
+            "The string became much hotter",
+            "The light around it went out",
+            "The guitar ran out of energy"
+          ],
+          "correct_answer": "The string stopped vibrating"
+        },
+        {
+          "tier": 3,
+          "question": "Which shirt will feel HOTTER under the noon sun?",
+          "options": [
+            "a black shirt",
+            "a white shirt",
+            "a light yellow shirt",
+            "a pale blue shirt"
+          ],
+          "correct_answer": "a black shirt"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Pambansang Badyet",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pambansang badyet?",
+          "options": [
+            "plano ng gastos at kita ng pamahalaan",
+            "listahan ng lahat ng mga bayani ng bansa",
+            "mapa ng mga lalawigan",
+            "iskedyul ng mga pista"
+          ],
+          "correct_answer": "plano ng gastos at kita ng pamahalaan"
+        },
+        {
+          "tier": 1,
+          "question": "Saan pangunahing nanggagaling ang pera ng pamahalaan?",
+          "options": [
+            "sa buwis ng mamamayan",
+            "sa mga laruan",
+            "sa mga pista at handaan lamang",
+            "sa ulan at hangin"
+          ],
+          "correct_answer": "sa buwis ng mamamayan"
+        },
+        {
+          "tier": 2,
+          "question": "Aling sangay ng pamahalaan ang nag-aapruba ng badyet bago ito pirmahan ng Pangulo?",
+          "options": [
+            "Kongreso",
+            "Korte Suprema",
+            "barangay",
+            "paaralan"
+          ],
+          "correct_answer": "Kongreso"
+        },
+        {
+          "tier": 2,
+          "question": "Aling sektor ang karaniwang may pinakamalaking bahagi ng pambansang badyet?",
+          "options": [
+            "edukasyon",
+            "palakasan",
+            "turismo",
+            "libangan"
+          ],
+          "correct_answer": "edukasyon"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang magbayad ng tamang buwis ang mamamayan?",
+          "options": [
+            "Dito kinukuha ang pondo para sa paaralan at ospital",
+            "Para may maipambili ang pamahalaan ng laruan",
+            "Para mapalitan ang watawat taon-taon",
+            "Para hindi na kailangang mag-aral ang bata"
+          ],
+          "correct_answer": "Dito kinukuha ang pondo para sa paaralan at ospital"
+        },
+        {
+          "tier": 3,
+          "question": "Ayusin ang daloy ng badyet: (A) pinipirmahan ng Pangulo (B) inihahanda ng ehekutibo (C) inaaprubahan ng Kongreso",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, B, A",
+            "B, A, C"
+          ],
+          "correct_answer": "B, C, A"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Entering and Sorting Data in a Spreadsheet",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do you call one box in a spreadsheet?",
+          "options": [
+            "cell",
+            "page",
+            "slide",
+            "folder"
+          ],
+          "correct_answer": "cell"
+        },
+        {
+          "tier": 1,
+          "question": "Sorting names from A to Z is called ___ order.",
+          "options": [
+            "ascending",
+            "descending",
+            "random",
+            "reverse"
+          ],
+          "correct_answer": "ascending"
+        },
+        {
+          "tier": 2,
+          "question": "Scores 7, 10, 4 are sorted from HIGHEST to LOWEST. What is the order?",
+          "options": [
+            "10, 7, 4",
+            "4, 7, 10",
+            "7, 10, 4",
+            "10, 4, 7"
+          ],
+          "correct_answer": "10, 7, 4"
+        },
+        {
+          "tier": 2,
+          "question": "After typing data in a cell, which key moves you to the cell BELOW?",
+          "options": [
+            "Enter",
+            "Shift",
+            "Caps Lock",
+            "Esc"
+          ],
+          "correct_answer": "Enter"
+        },
+        {
+          "tier": 3,
+          "question": "You sort only the Name column, but not the Score column. What problem happens?",
+          "options": [
+            "Names no longer match their scores",
+            "The file is deleted forever",
+            "All scores become zero",
+            "The sheet turns blank"
+          ],
+          "correct_answer": "Names no longer match their scores"
+        },
+        {
+          "tier": 3,
+          "question": "A teacher wants to see the pupil with the LOWEST score first. How should she sort the Score column?",
+          "options": [
+            "smallest to largest",
+            "largest to smallest",
+            "Z to A by name",
+            "by row color"
+          ],
+          "correct_answer": "smallest to largest"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Sistema ng Pagsukat: English at Metric",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang yunit ng sistemang METRIC?",
+          "options": [
+            "sentimetro",
+            "pulgada",
+            "talampakan",
+            "yarda"
+          ],
+          "correct_answer": "sentimetro"
+        },
+        {
+          "tier": 1,
+          "question": "Ilang pulgada ang isang talampakan?",
+          "options": [
+            "12",
+            "10",
+            "3",
+            "100"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 2,
+          "question": "Ilang sentimetro ang 2 pulgada? (1 pulgada = 2.54 cm)",
+          "options": [
+            "5.08 cm",
+            "4.54 cm",
+            "2.54 cm",
+            "25.4 cm"
+          ],
+          "correct_answer": "5.08 cm"
+        },
+        {
+          "tier": 2,
+          "question": "Ilang talampakan ang 2 yarda?",
+          "options": [
+            "6",
+            "3",
+            "24",
+            "12"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 3,
+          "question": "Kailangan mo ng 36 pulgadang tabla. Ilang talampakan ito?",
+          "options": [
+            "3",
+            "4",
+            "12",
+            "36"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang tama ang pagsukat sa proyekto?",
+          "options": [
+            "Para magkasya nang maayos ang mga bahagi",
+            "Para mas maraming kahoy ang masayang",
+            "Para mas matagal matapos ang proyekto",
+            "Para hindi na kailangan ng plano"
+          ],
+          "correct_answer": "Para magkasya nang maayos ang mga bahagi"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagkilala sa mga Taong May Kapansanan (PWD)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ibig sabihin ng PWD?",
+          "options": [
+            "Person with Disability",
+            "People Who Dance",
+            "Public Water District Office",
+            "Pupils With Diplomas"
+          ],
+          "correct_answer": "Person with Disability"
+        },
+        {
+          "tier": 1,
+          "question": "Paano dapat pakitunguhan ang mga PWD?",
+          "options": [
+            "nang may paggalang",
+            "nang may pangungutya",
+            "nang may pag-iwas",
+            "nang may takot"
+          ],
+          "correct_answer": "nang may paggalang"
+        },
+        {
+          "tier": 2,
+          "question": "May kaklase kang naka-wheelchair at nahihirapang umakyat. Ano ang gagawin mo?",
+          "options": [
+            "Magtanong kung paano makatutulong",
+            "Tumawa habang pinapanood siya",
+            "Iwan siya at maunang umakyat",
+            "Itulak siya nang mabilis nang walang tanong"
+          ],
+          "correct_answer": "Magtanong kung paano makatutulong"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ipinapakita ng batang nagpapasalamat sa tulong ng iba?",
+          "options": [
+            "pagiging mapagpasalamat",
+            "pagiging mayabang",
+            "pagiging madamot",
+            "pagiging mainggitin"
+          ],
+          "correct_answer": "pagiging mapagpasalamat"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit may mga ramp at upuang nakalaan sa PWD sa mga pampublikong lugar?",
+          "options": [
+            "Para pantay ang pagkakataon ng lahat",
+            "Para may mapaglaruan ang mga bata sa labas",
+            "Para mas mahirap pumasok ang iba",
+            "Para maging dekorasyon lamang"
+          ],
+          "correct_answer": "Para pantay ang pagkakataon ng lahat"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklaseng bingi na gustong sumali sa laro. Alin ang PINAKAMABUTING gawin?",
+          "options": [
+            "Gumamit ng senyas o sulat para maipaliwanag",
+            "Huwag na siyang isali sa laro ng buong klase",
+            "Sigawan siya para marinig",
+            "Pagtawanan ang kaniyang pagsenyas"
+          ],
+          "correct_answer": "Gumamit ng senyas o sulat para maipaliwanag"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Form and Texture in Celebration Music",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In STROPHIC form, every verse uses ___.",
+          "options": [
+            "the same melody",
+            "a new melody",
+            "no melody",
+            "only drums"
+          ],
+          "correct_answer": "the same melody"
+        },
+        {
+          "tier": 1,
+          "question": "One singer with no instruments makes a ___ texture.",
+          "options": [
+            "thin",
+            "thick",
+            "loud",
+            "fast"
+          ],
+          "correct_answer": "thin"
+        },
+        {
+          "tier": 2,
+          "question": "A rondalla plays while a choir sings. What texture is this?",
+          "options": [
+            "thick",
+            "thin",
+            "silent",
+            "solo"
+          ],
+          "correct_answer": "thick"
+        },
+        {
+          "tier": 2,
+          "question": "Music that keeps changing and does not repeat a set pattern is in ___ form.",
+          "options": [
+            "free",
+            "strophic",
+            "round",
+            "unison"
+          ],
+          "correct_answer": "free"
+        },
+        {
+          "tier": 3,
+          "question": "A song has 3 verses with different words but the same tune each time. What is its form?",
+          "options": [
+            "strophic",
+            "free",
+            "thin",
+            "thick"
+          ],
+          "correct_answer": "strophic"
+        },
+        {
+          "tier": 3,
+          "question": "A soloist sings, then drums, brass and more singers join in. How does the texture change?",
+          "options": [
+            "thin to thick",
+            "thick to thin",
+            "it stays thin",
+            "strophic to free"
+          ],
+          "correct_answer": "thin to thick"
+        }
+      ]
+    }
+  }
+}
