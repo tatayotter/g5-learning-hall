@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-24",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Personification in Texts About Culture",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence uses personification?",
+          "options": [
+            "The river sang to the town.",
+            "The river is long.",
+            "The river is in Laguna.",
+            "The river flows into the sea at the end of the valley."
+          ],
+          "correct_answer": "The river sang to the town."
+        },
+        {
+          "tier": 1,
+          "question": "\"The bells called the people to church.\" What is personified?",
+          "options": [
+            "bells",
+            "people",
+            "church",
+            "the town plaza nearby"
+          ],
+          "correct_answer": "bells"
+        },
+        {
+          "tier": 2,
+          "question": "Which word shows a human action in \"The flowers danced at the Panagbenga\"?",
+          "options": [
+            "danced",
+            "flowers",
+            "Panagbenga",
+            "the festival in Baguio City"
+          ],
+          "correct_answer": "danced"
+        },
+        {
+          "tier": 2,
+          "question": "Which is NOT personification?",
+          "options": [
+            "The lantern was round.",
+            "The lantern winked at us.",
+            "The lantern sang softly.",
+            "The lantern smiled at the children."
+          ],
+          "correct_answer": "The lantern was round."
+        },
+        {
+          "tier": 3,
+          "question": "What does \"The old house remembered the war\" suggest?",
+          "options": [
+            "The house is very old",
+            "The house has a brain",
+            "The house can talk",
+            "The house was built last year by workers"
+          ],
+          "correct_answer": "The house is very old"
+        },
+        {
+          "tier": 3,
+          "question": "Why do writers use personification about festivals?",
+          "options": [
+            "to make them feel alive",
+            "to give exact dates",
+            "to list prices",
+            "to make the text shorter and full of numbers"
+          ],
+          "correct_answer": "to make them feel alive"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Proportion",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a proportion?",
+          "options": [
+            "two equal ratios",
+            "two different numbers",
+            "one fraction",
+            "the sum of two ratios"
+          ],
+          "correct_answer": "two equal ratios"
+        },
+        {
+          "tier": 1,
+          "question": "Find n: 1/3 = n/9",
+          "options": [
+            "3",
+            "9",
+            "6",
+            "27"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 2,
+          "question": "Is 4/6 = 6/9 a proportion?",
+          "options": [
+            "yes",
+            "no",
+            "only if added",
+            "only when the numbers are odd"
+          ],
+          "correct_answer": "yes"
+        },
+        {
+          "tier": 2,
+          "question": "Find n: 4/n = 12/15",
+          "options": [
+            "5",
+            "4",
+            "3",
+            "45"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 3,
+          "question": "6 mangoes cost ₱90. How much do 10 mangoes cost?",
+          "options": [
+            "₱150",
+            "₱100",
+            "₱160",
+            "₱540"
+          ],
+          "correct_answer": "₱150"
+        },
+        {
+          "tier": 3,
+          "question": "A map scale is 1 cm : 8 km. Two towns are 6 cm apart. How far is the real distance?",
+          "options": [
+            "48 km",
+            "14 km",
+            "8 km",
+            "6 km"
+          ],
+          "correct_answer": "48 km"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pang-uri: Pahambing na Magkatulad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pahambing na magkatulad?",
+          "options": [
+            "kasingganda",
+            "mas maganda",
+            "pinakamaganda",
+            "napakaganda ng tanawin"
+          ],
+          "correct_answer": "kasingganda"
+        },
+        {
+          "tier": 1,
+          "question": "Kailan ginagamit ang pahambing na magkatulad?",
+          "options": [
+            "kapag pantay",
+            "kapag mas mataas ang isa",
+            "kapag iisa",
+            "kapag tanong ang pangungusap"
+          ],
+          "correct_answer": "kapag pantay"
+        },
+        {
+          "tier": 2,
+          "question": "\"___ ni Carlo si Ben.\" (parehong matalino)",
+          "options": [
+            "Kasintalino",
+            "Mas matalino",
+            "Pinakamatalino",
+            "Napakatalino"
+          ],
+          "correct_answer": "Kasintalino"
+        },
+        {
+          "tier": 2,
+          "question": "\"___ ang dalawang bag.\" (parehong mabigat)",
+          "options": [
+            "Magkasimbigat",
+            "Kasimbigat",
+            "Mas mabigat",
+            "Pinakamabigat sa lahat ng bag"
+          ],
+          "correct_answer": "Magkasimbigat"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang ibig sabihin ng \"Gabundok ang hugasin\"?",
+          "options": [
+            "napakarami ng hugasin",
+            "may bundok sa kusina",
+            "kaunti ang hugasin",
+            "malinis na ang lahat ng pinggan"
+          ],
+          "correct_answer": "napakarami ng hugasin"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang wastong pangungusap?",
+          "options": [
+            "Magkasinlaki ang dalawang pakwan.",
+            "Kasinlaki ang dalawang pakwan.",
+            "Magkasinlaki ng pakwan ang pakwan.",
+            "Mas magkasinlaki ang mga pakwan."
+          ],
+          "correct_answer": "Magkasinlaki ang dalawang pakwan."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Clouds and Precipitation",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is precipitation?",
+          "options": [
+            "water falling from clouds",
+            "water rising",
+            "ground water",
+            "water stored in a dam"
+          ],
+          "correct_answer": "water falling from clouds"
+        },
+        {
+          "tier": 1,
+          "question": "Which clouds are puffy like cotton?",
+          "options": [
+            "cumulus",
+            "cirrus",
+            "stratus",
+            "thin, wispy feather clouds"
+          ],
+          "correct_answer": "cumulus"
+        },
+        {
+          "tier": 2,
+          "question": "Which clouds bring thunder and lightning?",
+          "options": [
+            "cumulonimbus",
+            "cirrus",
+            "stratus",
+            "small, white, fair-weather clouds"
+          ],
+          "correct_answer": "cumulonimbus"
+        },
+        {
+          "tier": 2,
+          "question": "What is hail?",
+          "options": [
+            "ice balls",
+            "tiny rain",
+            "fog",
+            "warm wind from the sea"
+          ],
+          "correct_answer": "ice balls"
+        },
+        {
+          "tier": 3,
+          "question": "Why do cloud droplets fall as rain?",
+          "options": [
+            "They join and get heavy",
+            "Wind pushes them up",
+            "The sun pulls them",
+            "They become lighter than the air"
+          ],
+          "correct_answer": "They join and get heavy"
+        },
+        {
+          "tier": 3,
+          "question": "Thin, wispy clouds are high in the sky. What weather is likely?",
+          "options": [
+            "fair weather",
+            "hail",
+            "a typhoon",
+            "heavy thunderstorms all afternoon"
+          ],
+          "correct_answer": "fair weather"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "La Liga Filipina",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang nagtatag ng La Liga Filipina?",
+          "options": [
+            "José Rizal",
+            "Bonifacio",
+            "Aguinaldo",
+            "Marcelo H. del Pilar at López Jaena"
+          ],
+          "correct_answer": "José Rizal"
+        },
+        {
+          "tier": 1,
+          "question": "Anong taon itinatag ang La Liga Filipina?",
+          "options": [
+            "1892",
+            "1898",
+            "1896",
+            "1872, kasabay ng GomBurZa"
+          ],
+          "correct_answer": "1892"
+        },
+        {
+          "tier": 2,
+          "question": "Saan ipinatapon si Rizal pagkatapos itatag ang Liga?",
+          "options": [
+            "Dapitan",
+            "Maynila",
+            "Hong Kong",
+            "Barcelona sa Espanya"
+          ],
+          "correct_answer": "Dapitan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pangunahing layunin ng La Liga?",
+          "options": [
+            "pagkakaisa",
+            "digmaan",
+            "negosyo",
+            "pagtatayo ng mga simbahang bato"
+          ],
+          "correct_answer": "pagkakaisa"
+        },
+        {
+          "tier": 3,
+          "question": "Anong samahan ang itinatag ni Bonifacio pagkatapos mahati ang Liga?",
+          "options": [
+            "Katipunan",
+            "La Solidaridad",
+            "Propaganda",
+            "Diariong Tagalog ni del Pilar"
+          ],
+          "correct_answer": "Katipunan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit natakot ang mga Espanyol sa La Liga Filipina?",
+          "options": [
+            "Baka magkaisa ang mga Pilipino",
+            "Maliit ito",
+            "Walang kasapi",
+            "Nagbebenta ito ng pagkain sa palengke"
+          ],
+          "correct_answer": "Baka magkaisa ang mga Pilipino"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Block Categories: Events and Motion",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do Events blocks do?",
+          "options": [
+            "start scripts",
+            "change colors",
+            "play sounds",
+            "store the project on the computer"
+          ],
+          "correct_answer": "start scripts"
+        },
+        {
+          "tier": 1,
+          "question": "Which block moves the sprite smoothly?",
+          "options": [
+            "glide",
+            "go to",
+            "say",
+            "when green flag clicked"
+          ],
+          "correct_answer": "glide"
+        },
+        {
+          "tier": 2,
+          "question": "In \"point in direction\", what is 90?",
+          "options": [
+            "right",
+            "left",
+            "up",
+            "down toward the bottom"
+          ],
+          "correct_answer": "right"
+        },
+        {
+          "tier": 2,
+          "question": "Which block jumps the sprite instantly to a spot?",
+          "options": [
+            "go to x: y:",
+            "glide",
+            "turn",
+            "when this sprite clicked"
+          ],
+          "correct_answer": "go to x: y:"
+        },
+        {
+          "tier": 3,
+          "question": "Which script moves a sprite left when the left arrow is pressed?",
+          "options": [
+            "when left arrow pressed → point -90 → move 10",
+            "when left arrow pressed → point 90 → move 10",
+            "when flag clicked → say Left",
+            "when space pressed → turn 180"
+          ],
+          "correct_answer": "when left arrow pressed → point -90 → move 10"
+        },
+        {
+          "tier": 3,
+          "question": "What do x and y set in \"go to x: y:\"?",
+          "options": [
+            "position",
+            "size",
+            "color",
+            "the loudness of the sound"
+          ],
+          "correct_answer": "position"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagkukumpuni ng Kagamitang Kahoy",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang hakbang sa pagkukumpuni?",
+          "options": [
+            "suriin ang sira",
+            "pinturahan",
+            "itapon",
+            "bumili ng bagong upuan sa tindahan"
+          ],
+          "correct_answer": "suriin ang sira"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang gamit ng liha?",
+          "options": [
+            "pakinisin",
+            "magpako",
+            "magsukat",
+            "magputol ng makakapal na tabla"
+          ],
+          "correct_answer": "pakinisin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang inilalagay sa bitak ng kahoy?",
+          "options": [
+            "wood glue",
+            "tubig",
+            "asin",
+            "mantika at sabon"
+          ],
+          "correct_answer": "wood glue"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang gamit ng clamp?",
+          "options": [
+            "ipitin ang kahoy",
+            "magpako",
+            "magpinta",
+            "magsukat ng haba at lapad ng tabla"
+          ],
+          "correct_answer": "ipitin ang kahoy"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasunod?",
+          "options": [
+            "suriin, kumpunihin, lihain, barnisan",
+            "barnisan, suriin, lihain",
+            "lihain, itapon, bumili",
+            "kumpunihin, suriin, pinturahan, suriin muli"
+          ],
+          "correct_answer": "suriin, kumpunihin, lihain, barnisan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mabuting kumpunihin ang lumang mesa?",
+          "options": [
+            "nakatitipid",
+            "mas mahal",
+            "mas maraming basura",
+            "para may maitapon sa kalye"
+          ],
+          "correct_answer": "nakatitipid"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Masayahin sa Kapitbahay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Paano bumati ang masayahing kapitbahay?",
+          "options": [
+            "nakangiti",
+            "nakasimangot",
+            "pasigaw",
+            "nakayuko at hindi nagsasalita"
+          ],
+          "correct_answer": "nakangiti"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat iwasan sa kapitbahay?",
+          "options": [
+            "tsismis",
+            "pagbati",
+            "pagngiti",
+            "pagpapasalamat sa tulong nila"
+          ],
+          "correct_answer": "tsismis"
+        },
+        {
+          "tier": 2,
+          "question": "Binigyan kayo ng kapitbahay ng kakanin. Ano ang sasabihin mo?",
+          "options": [
+            "\"Salamat po!\"",
+            "\"Kulang po.\"",
+            "Wala",
+            "\"Ayaw ko po ng ganyang pagkain.\""
+          ],
+          "correct_answer": "\"Salamat po!\""
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang masayahing gawi sa pamayanan?",
+          "options": [
+            "Makisali sa paglilinis",
+            "Magreklamo",
+            "Magkulong",
+            "Panoorin lang sila mula sa bintana"
+          ],
+          "correct_answer": "Makisali sa paglilinis"
+        },
+        {
+          "tier": 3,
+          "question": "Malungkot ang kapitbahay mong si Lola Rosa. Ano ang gagawin mo?",
+          "options": [
+            "Kumustahin siya",
+            "Pagtawanan siya",
+            "Iwasan siya",
+            "Ikuwento sa iba ang problema niya"
+          ],
+          "correct_answer": "Kumustahin siya"
+        },
+        {
+          "tier": 3,
+          "question": "Kapag masayahin at magiliw ang magkakapitbahay, ano ang nangyayari sa kanilang samahan?",
+          "options": [
+            "gumagaan",
+            "lumalala",
+            "nawawala",
+            "nagiging puno ng away at tsismis"
+          ],
+          "correct_answer": "gumagaan"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Visual Arts of the Colonial Period",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a bahay na bato?",
+          "options": [
+            "stone below, wood above",
+            "an ice house",
+            "a paper house",
+            "a house made of bamboo and nipa only"
+          ],
+          "correct_answer": "stone below, wood above"
+        },
+        {
+          "tier": 1,
+          "question": "Who painted the Spoliarium?",
+          "options": [
+            "Juan Luna",
+            "Damián Domingo",
+            "José Rizal",
+            "Fernando Amorsolo and Botong Francisco"
+          ],
+          "correct_answer": "Juan Luna"
+        },
+        {
+          "tier": 2,
+          "question": "What is a santero?",
+          "options": [
+            "a carver of saint statues",
+            "a painter of landscapes",
+            "a church singer",
+            "a builder of bahay na bato"
+          ],
+          "correct_answer": "a carver of saint statues"
+        },
+        {
+          "tier": 2,
+          "question": "What were bahay na bato windows made of?",
+          "options": [
+            "capiz shells",
+            "plastic",
+            "iron",
+            "thick sheets of colored glass"
+          ],
+          "correct_answer": "capiz shells"
+        },
+        {
+          "tier": 3,
+          "question": "Which church is in Ilocos Norte?",
+          "options": [
+            "Paoay Church",
+            "Baclayon Church",
+            "Quiapo Church",
+            "Manila Cathedral in Intramuros"
+          ],
+          "correct_answer": "Paoay Church"
+        },
+        {
+          "tier": 3,
+          "question": "What subjects did painters add later in the Spanish period?",
+          "options": [
+            "portraits and landscapes",
+            "cartoons",
+            "robots",
+            "only saints and angels, nothing else"
+          ],
+          "correct_answer": "portraits and landscapes"
+        }
+      ]
+    }
+  }
+}
