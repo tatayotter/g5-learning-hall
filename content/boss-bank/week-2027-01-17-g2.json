@@ -1,0 +1,485 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-17",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "VCCV Words (basket, window, insect)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which shows \"napkin\" split the right way?",
+          "options": [
+            "nap | kin",
+            "na | pkin",
+            "napk | in",
+            "n | apkin"
+          ],
+          "correct_answer": "nap | kin"
+        },
+        {
+          "tier": 1,
+          "question": "Which word has TWO syllables?",
+          "options": [
+            "basket",
+            "bat",
+            "bus",
+            "box"
+          ],
+          "correct_answer": "basket"
+        },
+        {
+          "tier": 2,
+          "question": "Which word fits? \"I wiped my mouth with a ___.\"",
+          "options": [
+            "napkin",
+            "rabbit",
+            "helmet",
+            "sunset"
+          ],
+          "correct_answer": "napkin"
+        },
+        {
+          "tier": 2,
+          "question": "In \"hel | met\", is the e in the first syllable short or long?",
+          "options": [
+            "short",
+            "long",
+            "silent",
+            "it makes no sound at all"
+          ],
+          "correct_answer": "short"
+        },
+        {
+          "tier": 3,
+          "question": "Which word is split the WRONG way?",
+          "options": [
+            "ki | tten",
+            "pic | nic",
+            "lit | tle",
+            "sis | ter"
+          ],
+          "correct_answer": "ki | tten"
+        },
+        {
+          "tier": 3,
+          "question": "Join the parts to make an animal: rab + bit",
+          "options": [
+            "rabbit",
+            "rabit",
+            "rebbit",
+            "robbit"
+          ],
+          "correct_answer": "rabbit"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Similar Fractions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which pair are similar fractions?",
+          "options": [
+            "3/8 and 5/8",
+            "3/8 and 3/5",
+            "1/2 and 1/8"
+          ],
+          "correct_answer": "3/8 and 5/8"
+        },
+        {
+          "tier": 1,
+          "question": "Which is bigger?",
+          "options": [
+            "4/6",
+            "1/6",
+            "they are equal"
+          ],
+          "correct_answer": "4/6"
+        },
+        {
+          "tier": 2,
+          "question": "Which sign makes this true? 2/9 ___ 7/9",
+          "options": [
+            "<",
+            ">",
+            "="
+          ],
+          "correct_answer": "<"
+        },
+        {
+          "tier": 2,
+          "question": "Order from least to greatest: 4/10, 9/10, 2/10",
+          "options": [
+            "2/10, 4/10, 9/10",
+            "9/10, 4/10, 2/10",
+            "4/10, 2/10, 9/10"
+          ],
+          "correct_answer": "2/10, 4/10, 9/10"
+        },
+        {
+          "tier": 3,
+          "question": "A chocolate bar has 5 equal pieces. Ana ate 1, Ben ate 3. What fraction did Ben eat, and who ate more?",
+          "options": [
+            "3/5, Ben",
+            "1/5, Ben",
+            "3/5, Ana",
+            "5/3, Ana"
+          ],
+          "correct_answer": "3/5, Ben"
+        },
+        {
+          "tier": 3,
+          "question": "Which fraction is between 2/7 and 5/7?",
+          "options": [
+            "4/7",
+            "1/7",
+            "6/7",
+            "7/7"
+          ],
+          "correct_answer": "4/7"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pamatlig: Ito, Iyan, Iyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong pamatlig ang para sa bagay na hawak mo?",
+          "options": [
+            "ito",
+            "iyan",
+            "iyon"
+          ],
+          "correct_answer": "ito"
+        },
+        {
+          "tier": 1,
+          "question": "Anong pamatlig ang para sa bagay na malayo sa inyong dalawa?",
+          "options": [
+            "iyon",
+            "ito",
+            "iyan"
+          ],
+          "correct_answer": "iyon"
+        },
+        {
+          "tier": 2,
+          "question": "Hawak ng nanay mo ang sandok. Tanong mo, \"Para saan po ___?\"",
+          "options": [
+            "iyan",
+            "ito",
+            "iyon"
+          ],
+          "correct_answer": "iyan"
+        },
+        {
+          "tier": 2,
+          "question": "Tinuro ni Tatay ang bundok sa malayo. Ano ang sasabihin niya?",
+          "options": [
+            "Iyon ang Bundok Apo.",
+            "Ito ang Bundok Apo.",
+            "Iyan ang Bundok Apo."
+          ],
+          "correct_answer": "Iyon ang Bundok Apo."
+        },
+        {
+          "tier": 3,
+          "question": "Hawak ni Ana ang manika. Hawak ni Mia ang bola. Sabi ni Ana kay Mia, \"Akin ___, iyo ___.\"",
+          "options": [
+            "ito, iyan",
+            "iyan, ito",
+            "iyon, ito",
+            "ito, iyon"
+          ],
+          "correct_answer": "ito, iyan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang MALI ang gamit ng pamatlig?",
+          "options": [
+            "Iyon ang lapis na hawak ko.",
+            "Ito ang lapis na hawak ko.",
+            "Iyan ang lapis na hawak mo."
+          ],
+          "correct_answer": "Iyon ang lapis na hawak ko."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Solids Keep Their Shape, Liquids Take the Container's Shape",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which keeps its own shape?",
+          "options": [
+            "a coin",
+            "milk",
+            "water",
+            "orange juice"
+          ],
+          "correct_answer": "a coin"
+        },
+        {
+          "tier": 1,
+          "question": "Which takes the shape of its container?",
+          "options": [
+            "water",
+            "stone",
+            "book",
+            "spoon"
+          ],
+          "correct_answer": "water"
+        },
+        {
+          "tier": 2,
+          "question": "Lea pours juice from a box into a round cup. What shape is the juice now?",
+          "options": [
+            "round like the cup",
+            "square like the box",
+            "flat like a plate"
+          ],
+          "correct_answer": "round like the cup"
+        },
+        {
+          "tier": 2,
+          "question": "Which group shows a solid and a liquid?",
+          "options": [
+            "rock and milk",
+            "milk and juice",
+            "rock and book"
+          ],
+          "correct_answer": "rock and milk"
+        },
+        {
+          "tier": 3,
+          "question": "Ben pours 1 glass of water into a big pail. He says there is less water now. Is he right?",
+          "options": [
+            "No, it is the same amount",
+            "Yes, it shrank",
+            "Yes, half is gone"
+          ],
+          "correct_answer": "No, it is the same amount"
+        },
+        {
+          "tier": 3,
+          "question": "Why can you stack blocks but not stack water?",
+          "options": [
+            "Blocks are solids that keep their shape",
+            "Water is too heavy to stack",
+            "Blocks are liquids that flow"
+          ],
+          "correct_answer": "Blocks are solids that keep their shape"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Tungkulin ng Bata sa Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang tungkulin ng bata sa komunidad?",
+          "options": [
+            "Panatilihing malinis ang paligid",
+            "Magkalat sa kalsada",
+            "Mag-ingay sa gabi"
+          ],
+          "correct_answer": "Panatilihing malinis ang paligid"
+        },
+        {
+          "tier": 1,
+          "question": "Paano igagalang ang matatanda sa komunidad?",
+          "options": [
+            "Gumamit ng po at opo",
+            "Sigawan sila",
+            "Huwag silang pansinin",
+            "Tumakbo palayo kapag tinatawag ka nila"
+          ],
+          "correct_answer": "Gumamit ng po at opo"
+        },
+        {
+          "tier": 2,
+          "question": "May tanim na halaman sa tabi ng daan. Ano ang dapat gawin?",
+          "options": [
+            "Huwag itong sirain",
+            "Bunutin ito",
+            "Tapakan ito",
+            "Pitasin ang lahat ng dahon at iuwi sa bahay"
+          ],
+          "correct_answer": "Huwag itong sirain"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit tayo sumusunod sa alituntunin ng komunidad?",
+          "options": [
+            "Para maayos at ligtas ang lahat",
+            "Para mapagalitan ang iba",
+            "Para walang makapaglaro"
+          ],
+          "correct_answer": "Para maayos at ligtas ang lahat"
+        },
+        {
+          "tier": 3,
+          "question": "Nakita mong itinatapon ng batang kapitbahay ang basura sa kanal. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Paalalahanan siya nang mabait",
+            "Gayahin siya",
+            "Sigawan siya",
+            "Huwag na lang pansinin at umuwi na lang agad"
+          ],
+          "correct_answer": "Paalalahanan siya nang mabait"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng LAHAT ng mabuting tungkulin ng bata?",
+          "options": [
+            "Malinis, magalang at matulungin",
+            "Magalang pero nagkakalat",
+            "Matulungin pero bastos",
+            "Malinis pero nananakit ng hayop sa kalye"
+          ],
+          "correct_answer": "Malinis, magalang at matulungin"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Secret Passwords",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Who is it okay to tell your password to?",
+          "options": [
+            "your parent",
+            "your classmate",
+            "a new online friend",
+            "anyone who asks you for it nicely"
+          ],
+          "correct_answer": "your parent"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a strong password?",
+          "options": [
+            "Star8Rice4",
+            "1234",
+            "abc",
+            "my name"
+          ],
+          "correct_answer": "Star8Rice4"
+        },
+        {
+          "tier": 2,
+          "question": "Why is your birthday a bad password?",
+          "options": [
+            "It is easy to guess",
+            "It is too long",
+            "It has too many letters"
+          ],
+          "correct_answer": "It is easy to guess"
+        },
+        {
+          "tier": 2,
+          "question": "You finish playing on Lola's phone. What should you do?",
+          "options": [
+            "Log out",
+            "Leave it logged in",
+            "Post your password",
+            "Give the phone and your password to a friend"
+          ],
+          "correct_answer": "Log out"
+        },
+        {
+          "tier": 3,
+          "question": "A game chat says, \"I'm the game boss. Send your password to get a gift.\" What is TRUE?",
+          "options": [
+            "It is a trick; tell a grown-up",
+            "It is safe because he is the boss",
+            "You should send it fast"
+          ],
+          "correct_answer": "It is a trick; tell a grown-up"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the BEST way to make a password strong?",
+          "options": [
+            "Mix words and numbers",
+            "Use only your name",
+            "Use 1111",
+            "Use the word password because it is easy to remember"
+          ],
+          "correct_answer": "Mix words and numbers"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Palakaibigan sa mga Pagdiriwang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa ng batang palakaibigan sa pista?",
+          "options": [
+            "Bumabati sa mga bisita",
+            "Nagtatago sa kuwarto",
+            "Sumisimangot sa lahat",
+            "Nagkukulong sa kuwarto habang may bisita sa sala"
+          ],
+          "correct_answer": "Bumabati sa mga bisita"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang sasabihin mo sa nagbigay ng regalo?",
+          "options": [
+            "Salamat po!",
+            "Iyan lang?",
+            "Ayoko niyan.",
+            "Bakit po ito ang ibinigay ninyo sa akin?"
+          ],
+          "correct_answer": "Salamat po!"
+        },
+        {
+          "tier": 2,
+          "question": "Naglalaro kayo sa kaarawan at may batang gustong sumali. Ano ang gagawin mo?",
+          "options": [
+            "Isali siya",
+            "Paalisin siya",
+            "Pagtawanan siya",
+            "Sabihing wala nang puwesto kahit marami pa"
+          ],
+          "correct_answer": "Isali siya"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat magbahagi ng pagkain sa pagdiriwang?",
+          "options": [
+            "Para masaya ang lahat",
+            "Para maubos agad",
+            "Para walang makakain ang iba"
+          ],
+          "correct_answer": "Para masaya ang lahat"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto mo ang huling laruan sa pabitin pero nakuha ito ng mas batang pinsan. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Hayaan siya at maging masaya para sa kaniya",
+            "Agawin ang laruan",
+            "Umiyak hanggang ibigay niya",
+            "Magsumbong para kunin sa kaniya ang laruan"
+          ],
+          "correct_answer": "Hayaan siya at maging masaya para sa kaniya"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng palakaibigan, pagbabahagi AT pasasalamat?",
+          "options": [
+            "Batiin ang bisita, magbahagi ng kendi at magpasalamat",
+            "Batiin ang bisita pero itago ang kendi",
+            "Magbahagi ng kendi pero hindi magpasalamat"
+          ],
+          "correct_answer": "Batiin ang bisita, magbahagi ng kendi at magpasalamat"
+        }
+      ]
+    }
+  }
+}
