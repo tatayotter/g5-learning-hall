@@ -97,7 +97,6 @@ function jaccard(a, b) {
   for (const w of A) if (B.has(w)) inter++;
   return inter / (A.size + B.size - inter);
 }
-const stripMd = (s) => String(s).replace(/[#*_`>|-]/g, ' ');
 
 // Earlier questions of the same grade (all OTHER packages) for the repeat check.
 const earlierByGrade = {};
