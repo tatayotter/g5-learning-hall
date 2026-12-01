@@ -1,0 +1,2266 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-03-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎤 English — Presenting Research Clearly\n\nYou did your research — now **share it clearly**! 🗣️\n\n## 🧩 Organize Your Talk\n1. **Introduction** — greet, state your **topic** and **main question**\n2. **Body** — share **2-3 main findings** with **facts and examples**\n3. **Conclusion** — **sum up** and share what you **learned**\n4. **Sources** — say where your information came from 📚\n\n## 🗣️ Speaking Tips\n- **Speak clearly** and **loud enough**\n- **Look at** your audience 👀\n- Use **note cards**, not a full script\n- Use **visuals** (charts, pictures) to explain\n- **Pace** yourself — not too fast!\n\n## ❓ Questions\n**Answer politely**. If you don't know: *\"Good question! I'll find out.\"*\n\n**Key words:** presentation, findings, sources, visuals, audience",
+        "quiz": [
+          {
+            "question": "What should you say in the introduction?",
+            "options": [
+              "your topic and main question",
+              "only your sources and nothing else",
+              "the last fact from your notes",
+              "a joke with no topic"
+            ],
+            "correct_answer": "your topic and main question"
+          },
+          {
+            "question": "What goes in the body of your talk?",
+            "options": [
+              "main findings with facts",
+              "a long story about your weekend",
+              "your password and email",
+              "nothing"
+            ],
+            "correct_answer": "main findings with facts"
+          },
+          {
+            "question": "What does the conclusion do?",
+            "options": [
+              "sums up what you learned",
+              "starts a brand-new topic you didn't research",
+              "lists every word you read",
+              "nothing"
+            ],
+            "correct_answer": "sums up what you learned"
+          },
+          {
+            "question": "Why mention your sources?",
+            "options": [
+              "to show where facts came from",
+              "to make the talk longer for no reason",
+              "to confuse the audience",
+              "no reason"
+            ],
+            "correct_answer": "to show where facts came from"
+          },
+          {
+            "question": "How should you speak?",
+            "options": [
+              "clearly and loud enough",
+              "very fast and very softly",
+              "with your back to the audience",
+              "in a whisper"
+            ],
+            "correct_answer": "clearly and loud enough"
+          },
+          {
+            "question": "Where should you look while presenting?",
+            "options": [
+              "at the audience",
+              "only at the floor",
+              "only at the ceiling",
+              "out the window"
+            ],
+            "correct_answer": "at the audience"
+          },
+          {
+            "question": "What should you use to remember your points?",
+            "options": [
+              "note cards",
+              "a full script read word for word",
+              "nothing at all, just guess",
+              "your classmate's notes"
+            ],
+            "correct_answer": "note cards"
+          },
+          {
+            "question": "How do visuals help?",
+            "options": [
+              "they explain ideas",
+              "they cover the speaker's face",
+              "they make the talk confusing",
+              "they don't help"
+            ],
+            "correct_answer": "they explain ideas"
+          },
+          {
+            "question": "Someone asks a question you can't answer. What do you say?",
+            "options": [
+              "\"Good question! I'll find out.\"",
+              "\"That's a silly question.\"",
+              "\"I don't care.\"",
+              "Say nothing and walk away."
+            ],
+            "correct_answer": "\"Good question! I'll find out.\""
+          },
+          {
+            "question": "How many main findings should the body have?",
+            "options": [
+              "about 2 or 3",
+              "about 50 or more",
+              "none at all",
+              "only the title"
+            ],
+            "correct_answer": "about 2 or 3"
+          },
+          {
+            "question": "What does \"pace yourself\" mean?",
+            "options": [
+              "don't speak too fast",
+              "speak as fast as you can",
+              "stop talking in the middle",
+              "walk around the room"
+            ],
+            "correct_answer": "don't speak too fast"
+          },
+          {
+            "question": "Which is the best opening line?",
+            "options": [
+              "Good morning! Today I'll share what I learned about coral reefs.",
+              "Um... so... yeah.",
+              "I didn't want to do this.",
+              "Hi bye."
+            ],
+            "correct_answer": "Good morning! Today I'll share what I learned about coral reefs."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📍 Mathematics — Plotting Points on a Grid\n\nA **coordinate grid** helps us find **exact locations**. 🗺️\n\n## 📏 Parts\n- **x-axis** — the **horizontal** line (left-right) ↔️\n- **y-axis** — the **vertical** line (up-down) ↕️\n- **Origin** — where they meet: **(0, 0)**\n\n## 📌 Ordered Pairs (x, y)\n- **First number (x):** move **right** →\n- **Second number (y):** move **up** ↑\n- Example: **(3, 5)** → 3 right, 5 up\n\n## 💡 Remember\n**\"Walk before you climb!\"** 🚶‍♂️🧗 — go **across** first, then **up**.\n\n## 🔁 Examples\n- (0, 4) → on the **y-axis**, 4 up\n- (6, 0) → on the **x-axis**, 6 right\n\n**Key words:** coordinate grid, x-axis, y-axis, origin, ordered pair",
+        "quiz": [
+          {
+            "question": "What is the horizontal line on a grid called?",
+            "options": [
+              "x-axis",
+              "y-axis",
+              "origin",
+              "ordered pair"
+            ],
+            "correct_answer": "x-axis"
+          },
+          {
+            "question": "What is the vertical line on a grid called?",
+            "options": [
+              "y-axis",
+              "x-axis",
+              "origin",
+              "scale"
+            ],
+            "correct_answer": "y-axis"
+          },
+          {
+            "question": "What is the point (0, 0) called?",
+            "options": [
+              "origin",
+              "x-axis",
+              "y-axis",
+              "top"
+            ],
+            "correct_answer": "origin"
+          },
+          {
+            "question": "In (3, 5), what does 3 tell you?",
+            "options": [
+              "move 3 to the right",
+              "move 3 up",
+              "move 3 down",
+              "move 3 left"
+            ],
+            "correct_answer": "move 3 to the right"
+          },
+          {
+            "question": "In (3, 5), what does 5 tell you?",
+            "options": [
+              "move 5 up",
+              "move 5 right",
+              "move 5 left",
+              "move 5 down"
+            ],
+            "correct_answer": "move 5 up"
+          },
+          {
+            "question": "Which do you do first when plotting a point?",
+            "options": [
+              "move across",
+              "move up",
+              "move down",
+              "skip it"
+            ],
+            "correct_answer": "move across"
+          },
+          {
+            "question": "Where is (0, 4)?",
+            "options": [
+              "on the y-axis",
+              "on the x-axis",
+              "at the origin",
+              "off the grid"
+            ],
+            "correct_answer": "on the y-axis"
+          },
+          {
+            "question": "Where is (6, 0)?",
+            "options": [
+              "on the x-axis",
+              "on the y-axis",
+              "at the origin",
+              "in the sky"
+            ],
+            "correct_answer": "on the x-axis"
+          },
+          {
+            "question": "Which ordered pair means 2 right, 7 up?",
+            "options": [
+              "(2, 7)",
+              "(7, 2)",
+              "(2, 2)",
+              "(7, 7)"
+            ],
+            "correct_answer": "(2, 7)"
+          },
+          {
+            "question": "Which point is farther right: (8, 1) or (3, 9)?",
+            "options": [
+              "(8, 1)",
+              "(3, 9)",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "(8, 1)"
+          },
+          {
+            "question": "Which point is higher: (1, 6) or (6, 1)?",
+            "options": [
+              "(1, 6)",
+              "(6, 1)",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "(1, 6)"
+          },
+          {
+            "question": "A treasure is at (4, 3). From the origin, how do you get there?",
+            "options": [
+              "4 right, then 3 up",
+              "3 right, then 4 up",
+              "4 up, then 3 left",
+              "3 down, then 4 left"
+            ],
+            "correct_answer": "4 right, then 3 up"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📘 Filipino — Handbook Bilang Sanggunian\n\nAng **handbook** (gabay-aklat) ay **aklat ng impormasyon at patakaran** tungkol sa isang **paksa** o **organisasyon**. 📖\n\n## 📋 Mga Halimbawa\n- **Student Handbook** — patakaran ng paaralan (uniporme, oras, disiplina) 🏫\n- **First Aid Handbook** — paano gamutin ang sugat at paso 🩹\n- **Handbook sa Kaligtasan sa Kalamidad**\n\n## 🔍 Paano Gamitin?\n1. Tingnan ang **talaan ng nilalaman** (table of contents)\n2. Hanapin ang **paksa** sa **indeks**\n3. Basahin ang **bahaging kailangan** lamang\n4. **Sundin** ang mga patakaran o hakbang\n\n## ✅ Bakit Mahalaga?\n**Mabilis** makahanap ng **tamang impormasyon** at **gabay**.\n\n**Mahahalagang salita:** handbook, patakaran, talaan ng nilalaman, indeks",
+        "quiz": [
+          {
+            "question": "Ano ang handbook?",
+            "options": [
+              "aklat ng impormasyon at patakaran",
+              "isang nobela tungkol sa pag-ibig at bayani",
+              "isang tula na may apat na saknong",
+              "isang komiks"
+            ],
+            "correct_answer": "aklat ng impormasyon at patakaran"
+          },
+          {
+            "question": "Ano ang makikita sa Student Handbook?",
+            "options": [
+              "patakaran ng paaralan",
+              "resipe ng mga ulam sa pista",
+              "mga awit sa radyo",
+              "mapa ng mundo"
+            ],
+            "correct_answer": "patakaran ng paaralan"
+          },
+          {
+            "question": "Aling handbook ang tutulong kapag may sugat?",
+            "options": [
+              "First Aid Handbook",
+              "Student Handbook tungkol sa uniporme",
+              "Handbook ng mga laro sa recess",
+              "diksiyonaryo"
+            ],
+            "correct_answer": "First Aid Handbook"
+          },
+          {
+            "question": "Ano ang unang titingnan para makita ang mga bahagi ng handbook?",
+            "options": [
+              "talaan ng nilalaman",
+              "huling pahina ng aklat",
+              "larawan sa pabalat",
+              "presyo ng aklat"
+            ],
+            "correct_answer": "talaan ng nilalaman"
+          },
+          {
+            "question": "Ano ang indeks?",
+            "options": [
+              "alpabetikong listahan ng paksa at pahina",
+              "larawan sa harap ng aklat",
+              "pangalan ng tagapaglathala",
+              "pamagat"
+            ],
+            "correct_answer": "alpabetikong listahan ng paksa at pahina"
+          },
+          {
+            "question": "Saan matatagpuan ang indeks?",
+            "options": [
+              "sa hulihan ng aklat",
+              "sa pabalat sa harap",
+              "sa gitna ng unang kabanata",
+              "wala"
+            ],
+            "correct_answer": "sa hulihan ng aklat"
+          },
+          {
+            "question": "Bakit binabasa lang ang bahaging kailangan?",
+            "options": [
+              "para mabilis makuha ang impormasyon",
+              "para hindi na matuto ng kahit ano",
+              "para humaba ang pagbabasa",
+              "walang dahilan"
+            ],
+            "correct_answer": "para mabilis makuha ang impormasyon"
+          },
+          {
+            "question": "Gusto mong malaman ang tamang uniporme tuwing Lunes. Saan ka titingin?",
+            "options": [
+              "Student Handbook",
+              "First Aid Handbook",
+              "aklat ng kuwentong pambata",
+              "kalendaryo"
+            ],
+            "correct_answer": "Student Handbook"
+          },
+          {
+            "question": "Ano ang dapat gawin sa patakarang nabasa sa handbook?",
+            "options": [
+              "sundin ito",
+              "balewalain ito",
+              "punitin ang pahina",
+              "kalimutan"
+            ],
+            "correct_answer": "sundin ito"
+          },
+          {
+            "question": "Bakit mahalaga ang Handbook sa Kaligtasan sa Kalamidad?",
+            "options": [
+              "nagbibigay ito ng gabay kung may sakuna",
+              "para may mabasa lang sa bakasyon",
+              "para matakot ang mga tao",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "nagbibigay ito ng gabay kung may sakuna"
+          },
+          {
+            "question": "Alin ang HINDI handbook?",
+            "options": [
+              "nobelang pambata",
+              "Student Handbook",
+              "First Aid Handbook",
+              "Handbook sa Kaligtasan"
+            ],
+            "correct_answer": "nobelang pambata"
+          },
+          {
+            "question": "Ano ang pakinabang ng handbook sa mag-aaral?",
+            "options": [
+              "alam niya ang tamang gawin",
+              "naliligaw siya sa paaralan",
+              "nakalilimot siya sa patakaran",
+              "wala"
+            ],
+            "correct_answer": "alam niya ang tamang gawin"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌙 Science — Phases of the Moon\n\nThe **Moon** doesn't make its own light — it **reflects sunlight**. ☀️➡️🌕\n\n## 🔄 Why Phases?\nAs the Moon **orbits the Earth** (about **29½ days**), we see **different amounts** of its **lit side**.\n\n## 🌑🌒🌓🌔🌕🌖🌗🌘 The 8 Phases\n1. **New Moon** 🌑 — can't see it\n2. **Waxing Crescent** 🌒 — thin sliver, growing\n3. **First Quarter** 🌓 — half lit\n4. **Waxing Gibbous** 🌔 — more than half, growing\n5. **Full Moon** 🌕 — whole face lit\n6. **Waning Gibbous** 🌖 — shrinking\n7. **Last (Third) Quarter** 🌗 — half lit\n8. **Waning Crescent** 🌘 — thin sliver, shrinking\n\n## 💡 Words to Know\n- **Waxing** = **growing** · **Waning** = **shrinking**\n\n**Key words:** phase, reflect, waxing, waning, orbit",
+        "quiz": [
+          {
+            "question": "Where does the Moon's light come from?",
+            "options": [
+              "it reflects sunlight",
+              "it makes its own fire inside",
+              "it comes from the stars",
+              "it glows from electricity"
+            ],
+            "correct_answer": "it reflects sunlight"
+          },
+          {
+            "question": "Why do we see Moon phases?",
+            "options": [
+              "we see different amounts of its lit side",
+              "the Moon changes its real shape every night",
+              "clouds cut the Moon into pieces",
+              "the Moon turns on and off"
+            ],
+            "correct_answer": "we see different amounts of its lit side"
+          },
+          {
+            "question": "About how long does the Moon take to orbit the Earth?",
+            "options": [
+              "29½ days",
+              "24 hours",
+              "365 days",
+              "7 days"
+            ],
+            "correct_answer": "29½ days"
+          },
+          {
+            "question": "Which phase can we NOT see?",
+            "options": [
+              "new moon",
+              "full moon",
+              "first quarter",
+              "waxing gibbous"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "Which phase shows the whole face lit?",
+            "options": [
+              "full moon",
+              "new moon",
+              "waxing crescent",
+              "last quarter"
+            ],
+            "correct_answer": "full moon"
+          },
+          {
+            "question": "What does waxing mean?",
+            "options": [
+              "growing",
+              "shrinking",
+              "disappearing",
+              "spinning"
+            ],
+            "correct_answer": "growing"
+          },
+          {
+            "question": "What does waning mean?",
+            "options": [
+              "shrinking",
+              "growing",
+              "exploding",
+              "stopping"
+            ],
+            "correct_answer": "shrinking"
+          },
+          {
+            "question": "Which phase comes right after the new moon?",
+            "options": [
+              "waxing crescent",
+              "full moon",
+              "waning gibbous",
+              "last quarter"
+            ],
+            "correct_answer": "waxing crescent"
+          },
+          {
+            "question": "Which phase comes right after the full moon?",
+            "options": [
+              "waning gibbous",
+              "new moon",
+              "waxing crescent",
+              "first quarter"
+            ],
+            "correct_answer": "waning gibbous"
+          },
+          {
+            "question": "How many main phases are there?",
+            "options": [
+              "8",
+              "4",
+              "12",
+              "2"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "In the first quarter phase, how much of the Moon looks lit?",
+            "options": [
+              "half",
+              "none",
+              "all",
+              "a tiny sliver"
+            ],
+            "correct_answer": "half"
+          },
+          {
+            "question": "What path does the Moon travel around the Earth?",
+            "options": [
+              "its orbit",
+              "its axis",
+              "the equator",
+              "a straight line"
+            ],
+            "correct_answer": "its orbit"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏛️ Araling Panlipunan — Ang Kumbensiyon sa Tejeros\n\nNoong **Marso 22, 1897**, nagpulong ang mga **Katipunero** sa **Tejeros, San Francisco de Malabon, Cavite** para pumili ng **pinuno ng rebolusyon**. 🗳️\n\n## ⚔️ Dalawang Pangkat\n- **Magdalo** — pangkat ni **Emilio Aguinaldo**\n- **Magdiwang** — pangkat na kaalyado ni **Andres Bonifacio**\n\n## 🗳️ Resulta ng Halalan\n- **Pangulo:** **Emilio Aguinaldo** (wala sa pulong — nasa labanan)\n- **Direktor ng Interyor:** **Andres Bonifacio**\n\n## 😠 Ang Pagtutol\n- Kinuwestiyon ni **Daniel Tirona** ang kakayahan ni Bonifacio (dahil hindi siya abogado)\n- **Nainsulto** si Bonifacio at **pinawalang-bisa** niya ang halalan\n\n## 📌 Bunga\n- **Pagkakahati** ng mga rebolusyonaryo\n- Nauwi sa **paglilitis** at **pagkamatay ni Bonifacio** (Mayo 1897)\n\n## 💡 Aral\nAng **pagkakaisa** ay mahalaga sa pagkamit ng layunin.\n\n**Mahahalagang salita:** kumbensiyon, Magdalo, Magdiwang, halalan",
+        "quiz": [
+          {
+            "question": "Kailan ginanap ang Kumbensiyon sa Tejeros?",
+            "options": [
+              "Marso 22, 1897",
+              "Hunyo 12, 1898",
+              "Agosto 26, 1896",
+              "Disyembre 30, 1896"
+            ],
+            "correct_answer": "Marso 22, 1897"
+          },
+          {
+            "question": "Saan ginanap ang Kumbensiyon sa Tejeros?",
+            "options": [
+              "Cavite",
+              "Bulacan",
+              "Laguna",
+              "Batangas"
+            ],
+            "correct_answer": "Cavite"
+          },
+          {
+            "question": "Ano ang layunin ng kumbensiyon?",
+            "options": [
+              "pumili ng pinuno ng rebolusyon",
+              "magdiwang ng pista ng bayan",
+              "magtayo ng bagong paaralan",
+              "magtanim ng palay"
+            ],
+            "correct_answer": "pumili ng pinuno ng rebolusyon"
+          },
+          {
+            "question": "Sino ang pinuno ng pangkat na Magdalo?",
+            "options": [
+              "Emilio Aguinaldo",
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Emilio Aguinaldo"
+          },
+          {
+            "question": "Sino ang kaalyado ng pangkat na Magdiwang?",
+            "options": [
+              "Andres Bonifacio",
+              "Emilio Aguinaldo",
+              "Daniel Tirona",
+              "Jose Rizal"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Sino ang nahalal na pangulo?",
+            "options": [
+              "Emilio Aguinaldo",
+              "Andres Bonifacio",
+              "Daniel Tirona",
+              "Marcelo H. del Pilar"
+            ],
+            "correct_answer": "Emilio Aguinaldo"
+          },
+          {
+            "question": "Anong posisyon ang napunta kay Bonifacio?",
+            "options": [
+              "Direktor ng Interyor",
+              "Pangulo ng rebolusyon",
+              "Pangalawang Pangulo",
+              "Kalihim ng Digmaan"
+            ],
+            "correct_answer": "Direktor ng Interyor"
+          },
+          {
+            "question": "Sino ang kumuwestiyon sa kakayahan ni Bonifacio?",
+            "options": [
+              "Daniel Tirona",
+              "Emilio Aguinaldo",
+              "Gregoria de Jesus",
+              "Melchora Aquino"
+            ],
+            "correct_answer": "Daniel Tirona"
+          },
+          {
+            "question": "Ano ang ginawa ni Bonifacio nang mainsulto?",
+            "options": [
+              "pinawalang-bisa ang halalan",
+              "tinanggap ang lahat nang masaya",
+              "umalis papuntang Espanya",
+              "nagtago sa bundok habambuhay"
+            ],
+            "correct_answer": "pinawalang-bisa ang halalan"
+          },
+          {
+            "question": "Ano ang isang bunga ng kumbensiyon?",
+            "options": [
+              "pagkakahati ng mga rebolusyonaryo",
+              "pagkakaisa ng lahat ng Pilipino agad",
+              "pagtatapos ng digmaan",
+              "wala"
+            ],
+            "correct_answer": "pagkakahati ng mga rebolusyonaryo"
+          },
+          {
+            "question": "Ano ang nangyari kay Bonifacio pagkatapos?",
+            "options": [
+              "nilitis at namatay",
+              "naging pangulo ng bansa",
+              "naging hari ng Espanya",
+              "wala"
+            ],
+            "correct_answer": "nilitis at namatay"
+          },
+          {
+            "question": "Ano ang aral ng Kumbensiyon sa Tejeros?",
+            "options": [
+              "mahalaga ang pagkakaisa",
+              "mas mabuti ang pag-aaway",
+              "hindi mahalaga ang halalan",
+              "wala"
+            ],
+            "correct_answer": "mahalaga ang pagkakaisa"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📤 EPP (ICT) — Sharing Your Project\n\nYour project is done! Let's **share** it **well** and **safely**. 🎉\n\n## 📁 Get Ready\n- **Check** your work for errors (spelling, bugs) ✅\n- **Save** a final copy with a **clear file name**\n- **Export** in the right format: **PDF** (documents), **MP4** (videos), **PNG/JPG** (pictures)\n\n## 🌐 Ways to Share\n- **Present** in class on the screen\n- **Upload** to your **school's learning site** (with permission)\n- **Print** for a display 🖨️\n- **Email** to your teacher (with an adult's help)\n\n## 🛡️ Stay Safe\n- No **personal info** · use **class-only** settings\n- **Give credit** for pictures and music you used\n\n## 💬 Feedback\n**Listen** to comments and **improve** your project.\n\n**Key words:** export, upload, file format, feedback, credit",
+        "quiz": [
+          {
+            "question": "What should you do before sharing?",
+            "options": [
+              "check for errors",
+              "share it right away without looking",
+              "delete half of the project",
+              "rename it to asdf"
+            ],
+            "correct_answer": "check for errors"
+          },
+          {
+            "question": "Which file format is best for a document?",
+            "options": [
+              "PDF",
+              "MP4",
+              "MP3",
+              "GIF"
+            ],
+            "correct_answer": "PDF"
+          },
+          {
+            "question": "Which file format is used for videos?",
+            "options": [
+              "MP4",
+              "PDF",
+              "PNG",
+              "TXT"
+            ],
+            "correct_answer": "MP4"
+          },
+          {
+            "question": "Which file format is used for pictures?",
+            "options": [
+              "PNG",
+              "MP4",
+              "MP3",
+              "DOC only"
+            ],
+            "correct_answer": "PNG"
+          },
+          {
+            "question": "What does export mean?",
+            "options": [
+              "save in a format to share",
+              "delete the file forever",
+              "print the file on paper",
+              "rename the folder"
+            ],
+            "correct_answer": "save in a format to share"
+          },
+          {
+            "question": "Where is the safest place to upload a school project?",
+            "options": [
+              "your school's learning site",
+              "an unknown website with ads",
+              "a stranger's chat group",
+              "anywhere online"
+            ],
+            "correct_answer": "your school's learning site"
+          },
+          {
+            "question": "What should you give for music you didn't make?",
+            "options": [
+              "credit",
+              "nothing at all",
+              "a fake name",
+              "your password"
+            ],
+            "correct_answer": "credit"
+          },
+          {
+            "question": "What should you do with feedback?",
+            "options": [
+              "use it to improve",
+              "ignore all of it",
+              "argue with everyone",
+              "delete your project"
+            ],
+            "correct_answer": "use it to improve"
+          },
+          {
+            "question": "Who should help you email your teacher?",
+            "options": [
+              "an adult",
+              "a stranger online",
+              "nobody",
+              "a game friend"
+            ],
+            "correct_answer": "an adult"
+          },
+          {
+            "question": "Why use a clear file name?",
+            "options": [
+              "so it is easy to find",
+              "so it is hard to find",
+              "so it gets deleted",
+              "no reason"
+            ],
+            "correct_answer": "so it is easy to find"
+          },
+          {
+            "question": "Which is NOT safe to include?",
+            "options": [
+              "your home address",
+              "your project title",
+              "a chart you made",
+              "a picture you drew"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "How can you share a poster project in school?",
+            "options": [
+              "print it for a display",
+              "send it to strangers",
+              "post your address on it",
+              "hide it"
+            ],
+            "correct_answer": "print it for a display"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 💰 EPP — Pagtataya ng Gastos sa Pagkukumpuni\n\nBago magkumpuni, **tantiyahin** muna ang **gastos**! 🧮\n\n## 📋 Mga Hakbang\n1. **Ilista** ang lahat ng **materyales** (pako, pandikit, pintura, liha)\n2. **Alamin** ang **presyo** ng bawat isa (sa tindahan o hardware) 🏪\n3. **I-multiply**: **dami × presyo** = halaga\n4. **Pagsamahin** lahat ng halaga = **kabuuang gastos**\n5. Magdagdag ng **kaunting reserba** para sa hindi inaasahan\n\n## 🧾 Halimbawa\n| Materyales | Dami | Presyo | Halaga |\n|---|---|---|---|\n| Pako | 20 pcs | ₱1 | ₱20 |\n| Pandikit | 1 | ₱45 | ₱45 |\n| Liha | 2 | ₱15 | ₱30 |\n| **Kabuuan** | | | **₱95** |\n\n## 💡 Matalinong Pagtitipid\n- **Ihambing** ang presyo · gumamit ng **natirang materyales** · **huwag bumili nang sobra**\n\n**Mahahalagang salita:** tantiya, gastos, materyales, kabuuan",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa pagtataya ng gastos?",
+            "options": [
+              "ilista ang materyales",
+              "bumili agad nang hindi naglilista",
+              "itapon ang lumang gamit",
+              "magkumpuni agad"
+            ],
+            "correct_answer": "ilista ang materyales"
+          },
+          {
+            "question": "Paano kinukuwenta ang halaga ng bawat materyales?",
+            "options": [
+              "dami × presyo",
+              "dami + presyo",
+              "presyo − dami",
+              "dami ÷ presyo"
+            ],
+            "correct_answer": "dami × presyo"
+          },
+          {
+            "question": "20 pako na tig-₱1. Magkano lahat?",
+            "options": [
+              "₱20",
+              "₱21",
+              "₱1",
+              "₱200"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "2 liha na tig-₱15. Magkano lahat?",
+            "options": [
+              "₱30",
+              "₱17",
+              "₱15",
+              "₱13"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "₱20 + ₱45 + ₱30 = ?",
+            "options": [
+              "₱95",
+              "₱85",
+              "₱105",
+              "₱75"
+            ],
+            "correct_answer": "₱95"
+          },
+          {
+            "question": "Ano ang reserba?",
+            "options": [
+              "dagdag na pera para sa hindi inaasahan",
+              "perang ibinibigay sa tindero bilang regalo",
+              "pera na itinatapon",
+              "utang"
+            ],
+            "correct_answer": "dagdag na pera para sa hindi inaasahan"
+          },
+          {
+            "question": "Saan malalaman ang presyo ng materyales?",
+            "options": [
+              "sa tindahan o hardware",
+              "sa loob ng aparador ng damit",
+              "sa kusina ng kapitbahay",
+              "sa ulap"
+            ],
+            "correct_answer": "sa tindahan o hardware"
+          },
+          {
+            "question": "Bakit inihahambing ang presyo sa iba't ibang tindahan?",
+            "options": [
+              "para makatipid",
+              "para gumastos nang mas malaki",
+              "para mapagod sa paglalakad",
+              "walang dahilan"
+            ],
+            "correct_answer": "para makatipid"
+          },
+          {
+            "question": "Paano makatitipid sa pagkukumpuni?",
+            "options": [
+              "gumamit ng natirang materyales",
+              "bumili ng sobra-sobra",
+              "bumili ng pinakamahal palagi",
+              "itapon ang materyales"
+            ],
+            "correct_answer": "gumamit ng natirang materyales"
+          },
+          {
+            "question": "Ano ang kabuuang gastos?",
+            "options": [
+              "suma ng lahat ng halaga",
+              "presyo ng isang pako lamang",
+              "pera na natira sa bulsa",
+              "wala"
+            ],
+            "correct_answer": "suma ng lahat ng halaga"
+          },
+          {
+            "question": "3 lata ng pintura na tig-₱120. Magkano lahat?",
+            "options": [
+              "₱360",
+              "₱123",
+              "₱240",
+              "₱320"
+            ],
+            "correct_answer": "₱360"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtataya bago magkumpuni?",
+            "options": [
+              "para handa ang pera",
+              "para mabigla sa gastos",
+              "para hindi matapos ang proyekto",
+              "walang dahilan"
+            ],
+            "correct_answer": "para handa ang pera"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🤲 GMRC — Pagmamalasakit sa Kapuwa\n\nAng **pagmamalasakit** ay **taos-pusong pag-aalala** at **pagkilos** para sa **kabutihan ng iba**. 💗\n\n## 👀 Pansinin ang Pangangailangan\n- Kaklaseng **malungkot** o **nag-iisa**\n- **Matanda** na nangangailangan ng tulong\n- Kapitbahay na **nasalanta** ng kalamidad\n- Mga **may kapansanan**\n\n## 🤝 Mga Paraan ng Pagmamalasakit\n- **Makinig** sa may problema 👂\n- **Magbahagi** ng oras, gamit, o pagkain\n- **Sumali** sa **outreach** o **donation drive** 📦\n- **Ipagtanggol** ang inaapi (sabihan ang guro)\n- **Magboluntaryo** sa gawaing pampamayanan\n\n## 💡 Tandaan\nAng tunay na pagmamalasakit ay **walang hinihintay na kapalit** at **ginagawa kahit walang nakatingin**.\n\n**Mahahalagang salita:** pagmamalasakit, taos-puso, boluntaryo, outreach",
+        "quiz": [
+          {
+            "question": "Ano ang pagmamalasakit?",
+            "options": [
+              "taos-pusong pag-aalala at pagkilos para sa iba",
+              "pagtulong lamang kapag may nakatingin",
+              "pag-iwas sa mga taong may problema",
+              "pagdamot"
+            ],
+            "correct_answer": "taos-pusong pag-aalala at pagkilos para sa iba"
+          },
+          {
+            "question": "May kaklase kang malungkot. Ano ang unang magagawa mo?",
+            "options": [
+              "makinig sa kaniya",
+              "pagtawanan siya kasama ng iba",
+              "iwanan siya nang mag-isa sa sulok",
+              "wala"
+            ],
+            "correct_answer": "makinig sa kaniya"
+          },
+          {
+            "question": "Ano ang outreach?",
+            "options": [
+              "pagtulong sa mga nangangailangan sa komunidad",
+              "isang laro na nilalaro sa labas tuwing hapon kasama ang mga kaibigan",
+              "isang uri ng pagkain sa pista",
+              "isang aklat"
+            ],
+            "correct_answer": "pagtulong sa mga nangangailangan sa komunidad"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng magboluntaryo?",
+            "options": [
+              "kusang tumulong nang walang bayad",
+              "tumulong lang kapag may bayad o regalo mula sa iba",
+              "tumanggi sa lahat ng gawain",
+              "wala"
+            ],
+            "correct_answer": "kusang tumulong nang walang bayad"
+          },
+          {
+            "question": "May kaklase kang binu-bully. Ano ang dapat gawin?",
+            "options": [
+              "sabihan ang guro",
+              "sumali sa pang-aasar",
+              "manood lang at tumawa",
+              "wala"
+            ],
+            "correct_answer": "sabihan ang guro"
+          },
+          {
+            "question": "Paano ka makatutulong sa kapitbahay na nasalanta ng baha?",
+            "options": [
+              "magbigay ng damit o pagkain",
+              "pagtawanan ang kanilang sira na bahay",
+              "huwag silang pansinin",
+              "wala"
+            ],
+            "correct_answer": "magbigay ng damit o pagkain"
+          },
+          {
+            "question": "Ano ang tunay na pagmamalasakit?",
+            "options": [
+              "walang hinihintay na kapalit",
+              "laging humihingi ng bayad o regalo",
+              "ginagawa lang para mapuri sa social media",
+              "wala"
+            ],
+            "correct_answer": "walang hinihintay na kapalit"
+          },
+          {
+            "question": "Paano ka makatutulong sa kaklaseng may kapansanan?",
+            "options": [
+              "tulungan siya kung kailangan at isali",
+              "huwag siyang isali sa mga laro",
+              "pagtawanan ang kaniyang kalagayan",
+              "wala"
+            ],
+            "correct_answer": "tulungan siya kung kailangan at isali"
+          },
+          {
+            "question": "Ano ang maibabahagi mo kahit wala kang pera?",
+            "options": [
+              "oras at tulong",
+              "wala, kailangan laging pera",
+              "pera lang ang puwede",
+              "wala"
+            ],
+            "correct_answer": "oras at tulong"
+          },
+          {
+            "question": "Alin ang HINDI pagmamalasakit?",
+            "options": [
+              "pagtulong para lang ipagmalaki sa iba",
+              "pakikinig sa may problema",
+              "pagbibigay ng donasyon",
+              "pagboboluntaryo"
+            ],
+            "correct_answer": "pagtulong para lang ipagmalaki sa iba"
+          },
+          {
+            "question": "Paano ka makasasali sa donation drive?",
+            "options": [
+              "magbigay ng mga gamit na maayos pa",
+              "magbigay ng sirang gamit na hindi na magagamit",
+              "huwag sumali kahit kailan",
+              "wala"
+            ],
+            "correct_answer": "magbigay ng mga gamit na maayos pa"
+          },
+          {
+            "question": "Bakit mahalaga ang pagmamalasakit sa pamayanan?",
+            "options": [
+              "nagiging mas matatag at masaya ang lahat",
+              "nagkakagulo ang lahat ng tao",
+              "lumalaki ang problema ng lahat sa buong barangay",
+              "wala"
+            ],
+            "correct_answer": "nagiging mas matatag at masaya ang lahat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🏛️ MAPEH — Creating Art Inspired by the Colonial Period\n\nDuring **Spanish colonial times** (1565-1898), new art styles came to the Philippines! 🎨\n\n## ⛪ Colonial Art Forms\n- **Church architecture** — **Baroque** style with thick walls (e.g., **Paoay Church**, **Miag-ao Church**)\n- **Religious paintings** and **santos** (carved wooden statues)\n- **Bahay na bato** — stone first floor, wooden second floor, **capiz** windows 🏠\n- **Calado** — lacy carved wood panels\n- **Piña cloth** and **embroidery**\n\n## 🖌️ Make Your Own Artwork\n1. **Choose** a colonial subject (church, bahay na bato, capiz window)\n2. **Study** its **shapes, lines, and patterns**\n3. **Sketch** it ✏️\n4. Add **details** (arches, carvings) and **color** (earth tones: brown, ochre, white)\n5. **Display** with a label\n\n**Key words:** colonial, Baroque, bahay na bato, capiz, santos",
+        "quiz": [
+          {
+            "question": "When was the Spanish colonial period in the Philippines?",
+            "options": [
+              "1565 to 1898",
+              "1946 to 1965",
+              "1200 to 1300",
+              "2000 to 2020"
+            ],
+            "correct_answer": "1565 to 1898"
+          },
+          {
+            "question": "Which art style is seen in many old Philippine churches?",
+            "options": [
+              "Baroque",
+              "modern pop art",
+              "cartoon style",
+              "pixel art"
+            ],
+            "correct_answer": "Baroque"
+          },
+          {
+            "question": "Which is a famous Baroque church?",
+            "options": [
+              "Paoay Church",
+              "a modern mall",
+              "a new skyscraper",
+              "a bamboo hut"
+            ],
+            "correct_answer": "Paoay Church"
+          },
+          {
+            "question": "What is a bahay na bato?",
+            "options": [
+              "a house with a stone first floor and wooden second floor",
+              "a house made only of glass and steel",
+              "a tent made of cloth for camping",
+              "a tree house"
+            ],
+            "correct_answer": "a house with a stone first floor and wooden second floor"
+          },
+          {
+            "question": "What material is used for the windows of a bahay na bato?",
+            "options": [
+              "capiz shells",
+              "plastic bottles",
+              "thin metal sheets",
+              "nothing"
+            ],
+            "correct_answer": "capiz shells"
+          },
+          {
+            "question": "What are santos?",
+            "options": [
+              "carved wooden religious statues",
+              "modern cartoon characters",
+              "plastic toys from a store",
+              "paintings of food"
+            ],
+            "correct_answer": "carved wooden religious statues"
+          },
+          {
+            "question": "What is calado?",
+            "options": [
+              "lacy carved wood panels",
+              "a type of cooking pot",
+              "a kind of dance step",
+              "a song"
+            ],
+            "correct_answer": "lacy carved wood panels"
+          },
+          {
+            "question": "Which cloth is made from pineapple fibers?",
+            "options": [
+              "piña",
+              "denim",
+              "silk from worms",
+              "nylon"
+            ],
+            "correct_answer": "piña"
+          },
+          {
+            "question": "Which colors are earth tones?",
+            "options": [
+              "brown, ochre and white",
+              "neon pink and bright green",
+              "electric blue and silver",
+              "rainbow colors only"
+            ],
+            "correct_answer": "brown, ochre and white"
+          },
+          {
+            "question": "What is the first step in making colonial-inspired art?",
+            "options": [
+              "choose a subject",
+              "display your finished work",
+              "add color right away",
+              "clean up"
+            ],
+            "correct_answer": "choose a subject"
+          },
+          {
+            "question": "Which detail is common in colonial churches?",
+            "options": [
+              "arches",
+              "neon lights",
+              "glass skyscraper walls",
+              "cartoon stickers"
+            ],
+            "correct_answer": "arches"
+          },
+          {
+            "question": "Why study shapes and patterns before drawing?",
+            "options": [
+              "to draw the details correctly",
+              "to make the art take longer for no reason",
+              "to skip sketching",
+              "no reason"
+            ],
+            "correct_answer": "to draw the details correctly"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Intro (topic, question) → Body (2-3 findings with facts) → Conclusion (sum up) → Sources\n- Speak clearly, look at the audience, use note cards and visuals, pace yourself\n- Answer questions politely\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which part of a research talk states the topic?",
+            "options": [
+              "introduction",
+              "conclusion at the very end",
+              "the list of sources",
+              "the thank-you"
+            ],
+            "correct_answer": "introduction"
+          },
+          {
+            "question": "Which part shares your main facts?",
+            "options": [
+              "body",
+              "title slide only",
+              "the goodbye",
+              "the question time"
+            ],
+            "correct_answer": "body"
+          },
+          {
+            "question": "Which part sums up what you learned?",
+            "options": [
+              "conclusion",
+              "introduction with a greeting",
+              "the first fact",
+              "the title"
+            ],
+            "correct_answer": "conclusion"
+          },
+          {
+            "question": "Why use a chart in your talk?",
+            "options": [
+              "to show data clearly",
+              "to hide your findings from the class",
+              "to make the talk confusing",
+              "no reason"
+            ],
+            "correct_answer": "to show data clearly"
+          },
+          {
+            "question": "Note cards should have ___.",
+            "options": [
+              "key words and short notes",
+              "your whole report written word for word",
+              "nothing at all",
+              "jokes only"
+            ],
+            "correct_answer": "key words and short notes"
+          },
+          {
+            "question": "Where should your eyes be most of the time?",
+            "options": [
+              "on the audience",
+              "on your shoes the whole time",
+              "on the ceiling fan",
+              "closed tight"
+            ],
+            "correct_answer": "on the audience"
+          },
+          {
+            "question": "Which voice is best for presenting?",
+            "options": [
+              "clear and loud enough",
+              "whispering so only you hear",
+              "shouting every word as loud as possible",
+              "mumbling"
+            ],
+            "correct_answer": "clear and loud enough"
+          },
+          {
+            "question": "Why say your sources at the end?",
+            "options": [
+              "to show your facts are from real books or sites",
+              "to make the audience leave early",
+              "to fill time with no purpose",
+              "no reason"
+            ],
+            "correct_answer": "to show your facts are from real books or sites"
+          },
+          {
+            "question": "A classmate asks a hard question. What should you do?",
+            "options": [
+              "answer politely or say you'll find out",
+              "get angry and refuse to answer any more questions",
+              "laugh at the question",
+              "walk away"
+            ],
+            "correct_answer": "answer politely or say you'll find out"
+          },
+          {
+            "question": "Which is the best way to end your talk?",
+            "options": [
+              "\"In conclusion, coral reefs need our help. Thank you!\"",
+              "\"Okay, that's it, bye.\"",
+              "\"I don't know what else to say.\"",
+              "Stop talking suddenly."
+            ],
+            "correct_answer": "\"In conclusion, coral reefs need our help. Thank you!\""
+          },
+          {
+            "question": "What helps you not to speak too fast?",
+            "options": [
+              "practice and pause between points",
+              "drinking soda right before so you have more energy",
+              "skipping practice",
+              "reading faster"
+            ],
+            "correct_answer": "practice and pause between points"
+          },
+          {
+            "question": "Which finding is best for a talk on recycling?",
+            "options": [
+              "Recycling one can saves energy for a TV for 3 hours.",
+              "My cousin likes the color green.",
+              "I ate rice for lunch.",
+              "The sky is blue today."
+            ],
+            "correct_answer": "Recycling one can saves energy for a TV for 3 hours."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- x-axis (across) · y-axis (up) · origin (0, 0)\n- (x, y): move right x, then up y — walk before you climb!\n- (0, y) is on the y-axis · (x, 0) is on the x-axis\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which number comes first in an ordered pair?",
+            "options": [
+              "x",
+              "y",
+              "the bigger number",
+              "the smaller number"
+            ],
+            "correct_answer": "x"
+          },
+          {
+            "question": "To plot (5, 2), you go ___.",
+            "options": [
+              "5 right, 2 up",
+              "5 up, 2 right",
+              "2 right, 5 up",
+              "5 left, 2 down"
+            ],
+            "correct_answer": "5 right, 2 up"
+          },
+          {
+            "question": "Which point is the origin?",
+            "options": [
+              "(0, 0)",
+              "(1, 1)",
+              "(0, 1)",
+              "(10, 10)"
+            ],
+            "correct_answer": "(0, 0)"
+          },
+          {
+            "question": "Which point is on the x-axis?",
+            "options": [
+              "(7, 0)",
+              "(0, 7)",
+              "(7, 7)",
+              "(1, 7)"
+            ],
+            "correct_answer": "(7, 0)"
+          },
+          {
+            "question": "Which point is on the y-axis?",
+            "options": [
+              "(0, 3)",
+              "(3, 0)",
+              "(3, 3)",
+              "(3, 1)"
+            ],
+            "correct_answer": "(0, 3)"
+          },
+          {
+            "question": "A school is at (2, 6). A park is at (6, 2). Which is higher on the grid?",
+            "options": [
+              "the school",
+              "the park",
+              "they are the same height",
+              "cannot tell"
+            ],
+            "correct_answer": "the school"
+          },
+          {
+            "question": "From (1, 1), move 3 right. Where are you?",
+            "options": [
+              "(4, 1)",
+              "(1, 4)",
+              "(3, 3)",
+              "(4, 4)"
+            ],
+            "correct_answer": "(4, 1)"
+          },
+          {
+            "question": "From (2, 3), move 2 up. Where are you?",
+            "options": [
+              "(2, 5)",
+              "(4, 3)",
+              "(5, 2)",
+              "(2, 1)"
+            ],
+            "correct_answer": "(2, 5)"
+          },
+          {
+            "question": "Points (1, 1), (1, 4), (4, 4), (4, 1) make what shape?",
+            "options": [
+              "square",
+              "triangle",
+              "circle",
+              "star"
+            ],
+            "correct_answer": "square"
+          },
+          {
+            "question": "What is the distance across from (2, 5) to (7, 5)?",
+            "options": [
+              "5 units",
+              "7 units",
+              "2 units",
+              "12 units"
+            ],
+            "correct_answer": "5 units"
+          },
+          {
+            "question": "Which pair shows 0 right and 0 up?",
+            "options": [
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)",
+              "(1, 1)"
+            ],
+            "correct_answer": "(0, 0)"
+          },
+          {
+            "question": "Ben plots (4, 6) as 6 right, 4 up. What mistake did he make?",
+            "options": [
+              "he switched x and y",
+              "he started at the origin",
+              "he used whole numbers",
+              "no mistake"
+            ],
+            "correct_answer": "he switched x and y"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- **Handbook:** aklat ng impormasyon at patakaran\n- Student Handbook · First Aid Handbook · Handbook sa Kaligtasan\n- Talaan ng nilalaman (simula) → indeks (hulihan) → basahin ang kailangan → sundin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng aklat ang naglalaman ng patakaran ng paaralan?",
+            "options": [
+              "Student Handbook",
+              "nobela tungkol sa isang bayani",
+              "komiks tungkol sa superhero",
+              "aklat ng tula"
+            ],
+            "correct_answer": "Student Handbook"
+          },
+          {
+            "question": "May paso ang kapatid mo. Aling handbook ang titingnan?",
+            "options": [
+              "First Aid Handbook",
+              "Student Handbook tungkol sa uniporme",
+              "aklat ng mga laro",
+              "diksiyonaryo ng mga salita"
+            ],
+            "correct_answer": "First Aid Handbook"
+          },
+          {
+            "question": "Saan karaniwang nakalagay ang talaan ng nilalaman?",
+            "options": [
+              "sa unahan ng aklat",
+              "sa pinakahuling pahina",
+              "sa likod ng pabalat",
+              "wala"
+            ],
+            "correct_answer": "sa unahan ng aklat"
+          },
+          {
+            "question": "Ano ang makikita sa indeks?",
+            "options": [
+              "mga paksa at pahina nito",
+              "mga larawan ng sumulat at ng kaniyang pamilya",
+              "mga presyo ng aklat",
+              "wala"
+            ],
+            "correct_answer": "mga paksa at pahina nito"
+          },
+          {
+            "question": "Bakit hindi kailangang basahin ang buong handbook?",
+            "options": [
+              "hanapin lang ang kailangang bahagi",
+              "dahil walang laman ang handbook",
+              "dahil bawal itong basahin",
+              "wala"
+            ],
+            "correct_answer": "hanapin lang ang kailangang bahagi"
+          },
+          {
+            "question": "Ano ang gagawin mo kung hindi mo alam ang patakaran sa pagliban?",
+            "options": [
+              "tingnan ang Student Handbook",
+              "hulaan na lang ang patakaran",
+              "huwag nang pumasok",
+              "wala"
+            ],
+            "correct_answer": "tingnan ang Student Handbook"
+          },
+          {
+            "question": "Aling handbook ang makatutulong kapag may lindol?",
+            "options": [
+              "Handbook sa Kaligtasan sa Kalamidad",
+              "Student Handbook sa uniporme at oras ng klase",
+              "aklat ng resipe",
+              "komiks"
+            ],
+            "correct_answer": "Handbook sa Kaligtasan sa Kalamidad"
+          },
+          {
+            "question": "Ano ang layunin ng handbook?",
+            "options": [
+              "magbigay ng gabay at impormasyon",
+              "magkuwento ng kathang-isip",
+              "magpatawa sa mambabasa",
+              "wala"
+            ],
+            "correct_answer": "magbigay ng gabay at impormasyon"
+          },
+          {
+            "question": "Alin ang tamang hakbang sa paggamit ng handbook?",
+            "options": [
+              "hanapin ang paksa sa talaan o indeks",
+              "basahin nang pabaligtad mula sa dulo",
+              "punitin ang mga pahinang hindi kailangan",
+              "wala"
+            ],
+            "correct_answer": "hanapin ang paksa sa talaan o indeks"
+          },
+          {
+            "question": "Bakit dapat sundin ang nakasulat sa Student Handbook?",
+            "options": [
+              "ito ang patakaran ng paaralan",
+              "dahil walang kuwenta ito para sa mga mag-aaral",
+              "para mapagalitan",
+              "wala"
+            ],
+            "correct_answer": "ito ang patakaran ng paaralan"
+          },
+          {
+            "question": "Paano nakatutulong ang First Aid Handbook sa pamilya?",
+            "options": [
+              "alam nila ang gagawin kapag may sugat",
+              "natatakot sila sa dugo",
+              "naliligaw sila sa ospital",
+              "wala"
+            ],
+            "correct_answer": "alam nila ang gagawin kapag may sugat"
+          },
+          {
+            "question": "Alin ang HINDI makikita sa Student Handbook?",
+            "options": [
+              "resipe ng adobo",
+              "patakaran sa uniporme",
+              "oras ng klase",
+              "disiplina"
+            ],
+            "correct_answer": "resipe ng adobo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- The Moon reflects sunlight\n- Phases: new → waxing crescent → first quarter → waxing gibbous → full → waning gibbous → last quarter → waning crescent\n- Waxing = growing · waning = shrinking · one cycle ≈ 29½ days\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Does the Moon make its own light?",
+            "options": [
+              "no, it reflects sunlight",
+              "yes, it burns like the Sun",
+              "yes, it has lights inside",
+              "only on weekends"
+            ],
+            "correct_answer": "no, it reflects sunlight"
+          },
+          {
+            "question": "Which phase looks like a full bright circle?",
+            "options": [
+              "full moon",
+              "new moon",
+              "first quarter",
+              "waning crescent"
+            ],
+            "correct_answer": "full moon"
+          },
+          {
+            "question": "On which night is the Moon almost invisible to us?",
+            "options": [
+              "new moon",
+              "full moon",
+              "waxing gibbous",
+              "first quarter"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "The lit part is growing each night. What is the Moon doing?",
+            "options": [
+              "waxing",
+              "waning",
+              "stopping",
+              "melting"
+            ],
+            "correct_answer": "waxing"
+          },
+          {
+            "question": "The lit part is shrinking each night. What is the Moon doing?",
+            "options": [
+              "waning",
+              "waxing",
+              "growing",
+              "spinning"
+            ],
+            "correct_answer": "waning"
+          },
+          {
+            "question": "First quarter, then ___, then full moon.",
+            "options": [
+              "waxing gibbous",
+              "waning crescent",
+              "new moon",
+              "last quarter"
+            ],
+            "correct_answer": "waxing gibbous"
+          },
+          {
+            "question": "Last quarter, then ___, then new moon.",
+            "options": [
+              "waning crescent",
+              "waxing crescent",
+              "full moon",
+              "first quarter"
+            ],
+            "correct_answer": "waning crescent"
+          },
+          {
+            "question": "About how long from one full moon to the next?",
+            "options": [
+              "29½ days",
+              "7 days",
+              "1 year",
+              "24 hours"
+            ],
+            "correct_answer": "29½ days"
+          },
+          {
+            "question": "Half of the Moon looks lit and it is shrinking. Which phase?",
+            "options": [
+              "last quarter",
+              "first quarter",
+              "full moon",
+              "new moon"
+            ],
+            "correct_answer": "last quarter"
+          },
+          {
+            "question": "Why does the Moon's shape seem to change?",
+            "options": [
+              "its position around Earth changes what we see",
+              "the Moon breaks into pieces",
+              "clouds eat the Moon",
+              "the Sun turns off"
+            ],
+            "correct_answer": "its position around Earth changes what we see"
+          },
+          {
+            "question": "A thin sliver of Moon is growing. Which phase?",
+            "options": [
+              "waxing crescent",
+              "waning crescent",
+              "full moon",
+              "new moon"
+            ],
+            "correct_answer": "waxing crescent"
+          },
+          {
+            "question": "What does the Moon travel around?",
+            "options": [
+              "the Earth",
+              "the Sun only",
+              "Mars",
+              "the stars"
+            ],
+            "correct_answer": "the Earth"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **Marso 22, 1897**, Tejeros, Cavite — pagpili ng pinuno\n- **Magdalo** (Aguinaldo) vs **Magdiwang** (kaalyado ni Bonifacio)\n- Pangulo: **Aguinaldo** · Direktor ng Interyor: **Bonifacio**\n- **Daniel Tirona** kumuwestiyon → pinawalang-bisa ni Bonifacio → pagkakahati\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saang lalawigan naganap ang Kumbensiyon sa Tejeros?",
+            "options": [
+              "Cavite",
+              "Pampanga",
+              "Ilocos Norte",
+              "Cebu"
+            ],
+            "correct_answer": "Cavite"
+          },
+          {
+            "question": "Sa anong taon naganap ang Kumbensiyon sa Tejeros?",
+            "options": [
+              "1897",
+              "1898",
+              "1896",
+              "1946"
+            ],
+            "correct_answer": "1897"
+          },
+          {
+            "question": "Anong pangkat ang kay Emilio Aguinaldo?",
+            "options": [
+              "Magdalo",
+              "Magdiwang",
+              "Katipunan ng Maynila",
+              "La Liga Filipina"
+            ],
+            "correct_answer": "Magdalo"
+          },
+          {
+            "question": "Anong pangkat ang kaalyado ni Bonifacio?",
+            "options": [
+              "Magdiwang",
+              "Magdalo",
+              "Propaganda",
+              "La Solidaridad"
+            ],
+            "correct_answer": "Magdiwang"
+          },
+          {
+            "question": "Sino ang naging pangulo sa halalan?",
+            "options": [
+              "Aguinaldo",
+              "Bonifacio",
+              "Tirona",
+              "Rizal"
+            ],
+            "correct_answer": "Aguinaldo"
+          },
+          {
+            "question": "Bakit kinuwestiyon ni Tirona si Bonifacio?",
+            "options": [
+              "dahil hindi siya abogado",
+              "dahil napakatangkad niya",
+              "dahil wala siyang kabayo",
+              "dahil bata pa siya"
+            ],
+            "correct_answer": "dahil hindi siya abogado"
+          },
+          {
+            "question": "Ano ang naging reaksiyon ni Bonifacio?",
+            "options": [
+              "pinawalang-bisa niya ang halalan",
+              "nagpasalamat siya sa lahat",
+              "umalis siya papuntang Hong Kong",
+              "wala"
+            ],
+            "correct_answer": "pinawalang-bisa niya ang halalan"
+          },
+          {
+            "question": "Nasaan si Aguinaldo nang mahalal siya?",
+            "options": [
+              "nasa labanan",
+              "nasa Espanya",
+              "nasa paaralan",
+              "nasa bahay natutulog"
+            ],
+            "correct_answer": "nasa labanan"
+          },
+          {
+            "question": "Ano ang naging epekto ng kumbensiyon sa rebolusyon?",
+            "options": [
+              "nahati ang mga rebolusyonaryo",
+              "nagkaisa ang lahat agad",
+              "natapos ang digmaan",
+              "wala"
+            ],
+            "correct_answer": "nahati ang mga rebolusyonaryo"
+          },
+          {
+            "question": "Kailan namatay si Bonifacio?",
+            "options": [
+              "Mayo 1897",
+              "Hunyo 1898",
+              "Disyembre 1896",
+              "Agosto 1896"
+            ],
+            "correct_answer": "Mayo 1897"
+          },
+          {
+            "question": "Ano ang kumbensiyon?",
+            "options": [
+              "malaking pulong para magpasya",
+              "isang pista sa bayan",
+              "isang laro ng mga bata",
+              "isang aklat"
+            ],
+            "correct_answer": "malaking pulong para magpasya"
+          },
+          {
+            "question": "Ano ang aral na maaari nating gamitin ngayon?",
+            "options": [
+              "mag-usap nang mahinahon at magkaisa",
+              "mag-away kapag hindi gusto ang resulta",
+              "huwag igalang ang botohan",
+              "wala"
+            ],
+            "correct_answer": "mag-usap nang mahinahon at magkaisa"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- Check for errors → save with a clear name → export (PDF, MP4, PNG/JPG)\n- Share: present, upload to school site, print, email with an adult\n- No personal info · give credit · use feedback to improve\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Your report is a document. Which format should you export?",
+            "options": [
+              "PDF",
+              "MP4",
+              "MP3",
+              "WAV"
+            ],
+            "correct_answer": "PDF"
+          },
+          {
+            "question": "Your project is a video. Which format should you export?",
+            "options": [
+              "MP4",
+              "PDF",
+              "TXT",
+              "DOC"
+            ],
+            "correct_answer": "MP4"
+          },
+          {
+            "question": "Your project is a drawing. Which format is good?",
+            "options": [
+              "PNG",
+              "MP3",
+              "MP4",
+              "EXE"
+            ],
+            "correct_answer": "PNG"
+          },
+          {
+            "question": "What should you check before sharing?",
+            "options": [
+              "spelling and mistakes",
+              "how many likes you will get",
+              "your friend's password",
+              "nothing"
+            ],
+            "correct_answer": "spelling and mistakes"
+          },
+          {
+            "question": "Which file name is best for a science report?",
+            "options": [
+              "Science_Report_Plants",
+              "aaaa",
+              "newfile123",
+              "untitled"
+            ],
+            "correct_answer": "Science_Report_Plants"
+          },
+          {
+            "question": "Where should you upload a school project?",
+            "options": [
+              "the school's learning site",
+              "a random site with pop-ups",
+              "a stranger's group chat",
+              "anywhere"
+            ],
+            "correct_answer": "the school's learning site"
+          },
+          {
+            "question": "You want to email your project to your teacher. Who should help you?",
+            "options": [
+              "a parent or guardian",
+              "an online stranger who asked for your email",
+              "a game friend",
+              "nobody"
+            ],
+            "correct_answer": "a parent or guardian"
+          },
+          {
+            "question": "Your teacher says your chart is hard to read. What do you do?",
+            "options": [
+              "make the labels bigger and clearer",
+              "ignore the comment",
+              "delete the whole project and start over from nothing",
+              "argue with the teacher"
+            ],
+            "correct_answer": "make the labels bigger and clearer"
+          },
+          {
+            "question": "You used a photo from a website. What should you add?",
+            "options": [
+              "a credit line saying where it came from",
+              "nothing at all",
+              "your home address",
+              "a fake source"
+            ],
+            "correct_answer": "a credit line saying where it came from"
+          },
+          {
+            "question": "What does export mean?",
+            "options": [
+              "save in a format for sharing",
+              "delete the file forever",
+              "change the computer's color",
+              "turn off the screen"
+            ],
+            "correct_answer": "save in a format for sharing"
+          },
+          {
+            "question": "Which information should NOT be in your project?",
+            "options": [
+              "your phone number",
+              "your project title",
+              "your findings",
+              "your charts"
+            ],
+            "correct_answer": "your phone number"
+          },
+          {
+            "question": "Why save a final copy before sharing?",
+            "options": [
+              "so you don't lose your work",
+              "so the file gets deleted from the computer",
+              "so it becomes slower",
+              "no reason"
+            ],
+            "correct_answer": "so you don't lose your work"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 5)\n\n- Ilista → alamin ang presyo → dami × presyo → pagsamahin → reserba\n- Ihambing ang presyo · gumamit ng natira · huwag bumili nang sobra\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dapat gawin bago bumili ng materyales?",
+            "options": [
+              "ilista ang kailangan",
+              "bumili ng kahit ano na makita",
+              "humiram ng pera nang walang plano",
+              "wala"
+            ],
+            "correct_answer": "ilista ang kailangan"
+          },
+          {
+            "question": "5 turnilyo na tig-₱3. Magkano lahat?",
+            "options": [
+              "₱15",
+              "₱8",
+              "₱35",
+              "₱53"
+            ],
+            "correct_answer": "₱15"
+          },
+          {
+            "question": "Isang pandikit na ₱50 at isang liha na ₱20. Magkano lahat?",
+            "options": [
+              "₱70",
+              "₱30",
+              "₱60",
+              "₱520"
+            ],
+            "correct_answer": "₱70"
+          },
+          {
+            "question": "2 lata ng pintura na tig-₱150. Magkano lahat?",
+            "options": [
+              "₱300",
+              "₱152",
+              "₱250",
+              "₱150"
+            ],
+            "correct_answer": "₱300"
+          },
+          {
+            "question": "May ₱500 ka at ₱430 ang kabuuang gastos. Magkano ang matitira?",
+            "options": [
+              "₱70",
+              "₱930",
+              "₱170",
+              "₱80"
+            ],
+            "correct_answer": "₱70"
+          },
+          {
+            "question": "Bakit nagdadagdag ng reserba?",
+            "options": [
+              "para sa hindi inaasahang gastos",
+              "para gumastos nang walang dahilan",
+              "para ibigay sa kaibigan",
+              "wala"
+            ],
+            "correct_answer": "para sa hindi inaasahang gastos"
+          },
+          {
+            "question": "Ano ang matalinong gawin kung may natirang pako mula sa dating proyekto?",
+            "options": [
+              "gamitin ito",
+              "itapon at bumili ng bago",
+              "ibenta nang mahal",
+              "wala"
+            ],
+            "correct_answer": "gamitin ito"
+          },
+          {
+            "question": "Ano ang kabuuang gastos?",
+            "options": [
+              "pinagsamang halaga ng lahat ng materyales",
+              "presyo ng isang materyales lang",
+              "pera na natira",
+              "wala"
+            ],
+            "correct_answer": "pinagsamang halaga ng lahat ng materyales"
+          },
+          {
+            "question": "Bakit inihahambing ang presyo sa dalawang hardware?",
+            "options": [
+              "para makahanap ng mas mura",
+              "para mapagod at gumastos sa pamasahe",
+              "para bumili sa dalawa nang sabay",
+              "wala"
+            ],
+            "correct_answer": "para makahanap ng mas mura"
+          },
+          {
+            "question": "Ano ang mangyayari kung hindi nagtantiya ng gastos?",
+            "options": [
+              "maaaring kulangin ang pera",
+              "laging sobra ang pera",
+              "mas mura ang lahat",
+              "wala"
+            ],
+            "correct_answer": "maaaring kulangin ang pera"
+          },
+          {
+            "question": "Kailangan mo ng 10 pako pero 100 ang binili mo. Ano ang problema?",
+            "options": [
+              "bumili nang sobra",
+              "kulang ang pako",
+              "tama lang",
+              "wala"
+            ],
+            "correct_answer": "bumili nang sobra"
+          },
+          {
+            "question": "Ano ang \"dami × presyo\"?",
+            "options": [
+              "halaga ng isang uri ng materyales",
+              "bilang ng tindahan",
+              "oras ng pagkukumpuni",
+              "wala"
+            ],
+            "correct_answer": "halaga ng isang uri ng materyales"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Pagmamalasakit: taos-pusong pag-aalala at pagkilos para sa iba\n- Makinig · magbahagi · outreach · ipagtanggol ang inaapi · magboluntaryo\n- Walang hinihintay na kapalit, kahit walang nakatingin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang pinakamahalagang katangian ng tunay na pagmamalasakit?",
+            "options": [
+              "bukal sa loob",
+              "may hinihintay na bayad",
+              "ginagawa lang kapag may nakatingin",
+              "pakitang-tao"
+            ],
+            "correct_answer": "bukal sa loob"
+          },
+          {
+            "question": "May bagong kaklase na nahihiya. Paano ka magmamalasakit?",
+            "options": [
+              "batiin at kaibiganin siya",
+              "pagtawanan ang kaniyang hiya",
+              "huwag siyang pansinin",
+              "wala"
+            ],
+            "correct_answer": "batiin at kaibiganin siya"
+          },
+          {
+            "question": "Ang paglilinis ng parke nang walang bayad ay halimbawa ng ___.",
+            "options": [
+              "pagboboluntaryo",
+              "pagnanakaw",
+              "pagdadamot",
+              "pagtatampo"
+            ],
+            "correct_answer": "pagboboluntaryo"
+          },
+          {
+            "question": "Nakita mong may batang tinutukso. Ano ang gagawin mo?",
+            "options": [
+              "ipagtanggol at sabihan ang guro",
+              "sumali sa panunukso",
+              "tumawa kasama ng iba",
+              "wala"
+            ],
+            "correct_answer": "ipagtanggol at sabihan ang guro"
+          },
+          {
+            "question": "Paano mo maipapakita ang pagmamalasakit sa matanda?",
+            "options": [
+              "tulungan siyang magbuhat",
+              "pagtawanan ang kaniyang bagal",
+              "huwag siyang pansinin",
+              "wala"
+            ],
+            "correct_answer": "tulungan siyang magbuhat"
+          },
+          {
+            "question": "Ano ang maaaring ibahagi kahit walang pera?",
+            "options": [
+              "oras at kakayahan",
+              "wala dahil pera lang ang tulong",
+              "sirang laruan",
+              "wala"
+            ],
+            "correct_answer": "oras at kakayahan"
+          },
+          {
+            "question": "May donation drive para sa nasalanta. Ano ang ibibigay mo?",
+            "options": [
+              "mga damit na malinis at maayos pa",
+              "mga punit at maruming damit",
+              "wala dahil hindi mo kilala sila",
+              "wala"
+            ],
+            "correct_answer": "mga damit na malinis at maayos pa"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikinig sa may problema?",
+            "options": [
+              "gumagaan ang loob niya",
+              "lumalala ang problema niya",
+              "nagagalit siya sa iyo",
+              "wala"
+            ],
+            "correct_answer": "gumagaan ang loob niya"
+          },
+          {
+            "question": "Alin ang HINDI tunay na pagmamalasakit?",
+            "options": [
+              "tumulong para lang mag-post at magpasikat",
+              "tumulong kahit walang nakakita",
+              "makinig sa malungkot",
+              "magbahagi ng pagkain"
+            ],
+            "correct_answer": "tumulong para lang mag-post at magpasikat"
+          },
+          {
+            "question": "Ano ang naidudulot ng pagmamalasakit sa sarili mo?",
+            "options": [
+              "kasiyahan sa puso",
+              "inis at pagod lamang",
+              "galit sa iba",
+              "wala"
+            ],
+            "correct_answer": "kasiyahan sa puso"
+          },
+          {
+            "question": "Paano matutulungan ang kaklaseng hindi makabili ng gamit sa proyekto?",
+            "options": [
+              "magbahagi ng sobrang gamit",
+              "pagtawanan siya sa harap ng klase",
+              "sabihing hindi siya puwedeng sumali",
+              "wala"
+            ],
+            "correct_answer": "magbahagi ng sobrang gamit"
+          },
+          {
+            "question": "Ano ang pagmamalasakit sa kalikasan?",
+            "options": [
+              "pag-aalaga sa halaman at hayop",
+              "pagputol ng puno nang walang dahilan",
+              "pagtatapon ng basura sa ilog",
+              "wala"
+            ],
+            "correct_answer": "pag-aalaga sa halaman at hayop"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- Spanish colonial period: 1565-1898\n- Baroque churches (Paoay, Miag-ao) · santos · bahay na bato · capiz windows · calado · piña cloth\n- Make art: choose → study → sketch → add details and earth tones → display\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which church in Ilocos Norte is known for its Baroque style?",
+            "options": [
+              "Paoay Church",
+              "a mall chapel",
+              "a modern glass church",
+              "a tent church"
+            ],
+            "correct_answer": "Paoay Church"
+          },
+          {
+            "question": "Which church in Iloilo has a carved fortress-like front?",
+            "options": [
+              "Miag-ao Church",
+              "a bamboo hut",
+              "a beach cottage",
+              "a city tower"
+            ],
+            "correct_answer": "Miag-ao Church"
+          },
+          {
+            "question": "What were the windows of a bahay na bato made of?",
+            "options": [
+              "capiz shells",
+              "bottle caps and old soda cans",
+              "cardboard",
+              "bubble wrap"
+            ],
+            "correct_answer": "capiz shells"
+          },
+          {
+            "question": "What material was the first floor of a bahay na bato?",
+            "options": [
+              "stone",
+              "glass",
+              "plastic",
+              "paper"
+            ],
+            "correct_answer": "stone"
+          },
+          {
+            "question": "What are santos made from?",
+            "options": [
+              "carved wood",
+              "plastic from soda bottles",
+              "rubber",
+              "paper"
+            ],
+            "correct_answer": "carved wood"
+          },
+          {
+            "question": "What is calado?",
+            "options": [
+              "lacy carved wood panels",
+              "a woven basket for rice",
+              "a painted wall poster",
+              "a clay pot"
+            ],
+            "correct_answer": "lacy carved wood panels"
+          },
+          {
+            "question": "Piña cloth is made from which plant?",
+            "options": [
+              "pineapple",
+              "banana",
+              "coconut",
+              "bamboo"
+            ],
+            "correct_answer": "pineapple"
+          },
+          {
+            "question": "Which colors would best fit a colonial church drawing?",
+            "options": [
+              "brown, ochre and white",
+              "neon green and hot pink",
+              "glitter silver",
+              "black only"
+            ],
+            "correct_answer": "brown, ochre and white"
+          },
+          {
+            "question": "Which shape is common on colonial church doors and windows?",
+            "options": [
+              "arches",
+              "zigzags",
+              "stars",
+              "hearts"
+            ],
+            "correct_answer": "arches"
+          },
+          {
+            "question": "Why sketch first before coloring?",
+            "options": [
+              "to plan shapes and details",
+              "to waste paper",
+              "to skip the study step and go straight to coloring",
+              "no reason"
+            ],
+            "correct_answer": "to plan shapes and details"
+          },
+          {
+            "question": "What should go on your artwork label?",
+            "options": [
+              "title, name and materials",
+              "your password",
+              "your address",
+              "nothing"
+            ],
+            "correct_answer": "title, name and materials"
+          },
+          {
+            "question": "Why do we study colonial art?",
+            "options": [
+              "to understand our history and heritage",
+              "to copy it and sell it",
+              "to forget the past",
+              "no reason"
+            ],
+            "correct_answer": "to understand our history and heritage"
+          }
+        ]
+      }
+    }
+  }
+}
