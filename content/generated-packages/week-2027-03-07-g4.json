@@ -1,0 +1,2266 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-03-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🏃 English — Adverbs of Manner, Place and Time\n\nAn **adverb** tells more about a **verb** (an action word). ✨\n\n## 🎨 Adverbs of Manner — *How?*\n- She sings **sweetly**. He runs **quickly**.\n- Many end in **-ly**!\n\n## 📍 Adverbs of Place — *Where?*\n- The cat is **outside**. Come **here**. Look **up**.\n\n## ⏰ Adverbs of Time — *When?*\n- We will play **later**. I ate **yesterday**. Do it **now**.\n\n## 🔍 Tip\nAsk the verb: **How? Where? When?** The answer is the adverb!\n\n**Key words:** adverb, manner, place, time, verb",
+        "quiz": [
+          {
+            "question": "What does an adverb describe?",
+            "options": [
+              "a verb",
+              "a noun like a book or a cat",
+              "the title of a story",
+              "a punctuation mark"
+            ],
+            "correct_answer": "a verb"
+          },
+          {
+            "question": "Which question does an adverb of manner answer?",
+            "options": [
+              "How?",
+              "Where?",
+              "When?",
+              "Who?"
+            ],
+            "correct_answer": "How?"
+          },
+          {
+            "question": "Which question does an adverb of place answer?",
+            "options": [
+              "Where?",
+              "How?",
+              "When?",
+              "Why?"
+            ],
+            "correct_answer": "Where?"
+          },
+          {
+            "question": "Which question does an adverb of time answer?",
+            "options": [
+              "When?",
+              "Where?",
+              "How?",
+              "What?"
+            ],
+            "correct_answer": "When?"
+          },
+          {
+            "question": "\"She sings sweetly.\" Which word is the adverb?",
+            "options": [
+              "sweetly",
+              "she",
+              "sings",
+              "the"
+            ],
+            "correct_answer": "sweetly"
+          },
+          {
+            "question": "\"The dog is outside.\" What kind of adverb is \"outside\"?",
+            "options": [
+              "place",
+              "manner",
+              "time",
+              "a noun"
+            ],
+            "correct_answer": "place"
+          },
+          {
+            "question": "\"We will play later.\" What kind of adverb is \"later\"?",
+            "options": [
+              "time",
+              "place",
+              "manner",
+              "a verb"
+            ],
+            "correct_answer": "time"
+          },
+          {
+            "question": "\"He runs quickly.\" What kind of adverb is \"quickly\"?",
+            "options": [
+              "manner",
+              "place",
+              "time",
+              "an adjective"
+            ],
+            "correct_answer": "manner"
+          },
+          {
+            "question": "Many adverbs of manner end in ___.",
+            "options": [
+              "-ly",
+              "-ing",
+              "-ed",
+              "-s"
+            ],
+            "correct_answer": "-ly"
+          },
+          {
+            "question": "Which is an adverb of place?",
+            "options": [
+              "here",
+              "slowly",
+              "yesterday",
+              "happily"
+            ],
+            "correct_answer": "here"
+          },
+          {
+            "question": "Which is an adverb of time?",
+            "options": [
+              "tomorrow",
+              "loudly",
+              "inside",
+              "carefully"
+            ],
+            "correct_answer": "tomorrow"
+          },
+          {
+            "question": "Choose the best adverb: \"Walk ___ on the wet floor.\"",
+            "options": [
+              "carefully",
+              "yesterday",
+              "upstairs",
+              "soon"
+            ],
+            "correct_answer": "carefully"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🎯 Mathematics — Rounding Decimals\n\n**Rounding** makes a number **simpler** but still **close** to the real value. 🔢\n\n## 📏 Steps\n1. Find the **place** you are rounding to\n2. Look at the **digit to its right**\n3. **5 or more** → round **up** ⬆️ · **4 or less** → **stay** ➡️\n4. Drop the digits after\n\n## 🧮 Examples\n- **3.47** to the nearest **tenth** → look at 7 → **3.5**\n- **3.42** to the nearest **tenth** → look at 2 → **3.4**\n- **6.8** to the nearest **whole number** → look at 8 → **7**\n- **2.365** to the nearest **hundredth** → look at 5 → **2.37**\n\n**Key words:** round, tenth, hundredth, whole number",
+        "quiz": [
+          {
+            "question": "Why do we round numbers?",
+            "options": [
+              "to make them simpler",
+              "to make them much harder to read and use",
+              "to change them into fractions only",
+              "to add digits"
+            ],
+            "correct_answer": "to make them simpler"
+          },
+          {
+            "question": "When rounding, which digit do you look at?",
+            "options": [
+              "the digit to the right",
+              "the digit to the far left",
+              "the biggest digit in the number",
+              "the last zero"
+            ],
+            "correct_answer": "the digit to the right"
+          },
+          {
+            "question": "If the digit to the right is 5 or more, you ___.",
+            "options": [
+              "round up",
+              "stay the same",
+              "round down by two",
+              "remove the decimal point"
+            ],
+            "correct_answer": "round up"
+          },
+          {
+            "question": "Round 3.47 to the nearest tenth.",
+            "options": [
+              "3.5",
+              "3.4",
+              "3.0",
+              "4.0"
+            ],
+            "correct_answer": "3.5"
+          },
+          {
+            "question": "Round 3.42 to the nearest tenth.",
+            "options": [
+              "3.4",
+              "3.5",
+              "3.0",
+              "4.2"
+            ],
+            "correct_answer": "3.4"
+          },
+          {
+            "question": "Round 6.8 to the nearest whole number.",
+            "options": [
+              "7",
+              "6",
+              "6.8",
+              "8"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Round 2.3 to the nearest whole number.",
+            "options": [
+              "2",
+              "3",
+              "2.3",
+              "20"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Round 5.65 to the nearest tenth.",
+            "options": [
+              "5.7",
+              "5.6",
+              "5.0",
+              "6.0"
+            ],
+            "correct_answer": "5.7"
+          },
+          {
+            "question": "Round 2.365 to the nearest hundredth.",
+            "options": [
+              "2.37",
+              "2.36",
+              "2.4",
+              "2.3"
+            ],
+            "correct_answer": "2.37"
+          },
+          {
+            "question": "Round 9.51 to the nearest whole number.",
+            "options": [
+              "10",
+              "9",
+              "9.5",
+              "9.6"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "A pencil costs ₱12.75. About how much is it, to the nearest peso?",
+            "options": [
+              "₱13",
+              "₱12",
+              "₱12.7",
+              "₱14"
+            ],
+            "correct_answer": "₱13"
+          },
+          {
+            "question": "Which number rounds to 4.3 (nearest tenth)?",
+            "options": [
+              "4.26",
+              "4.36",
+              "4.21",
+              "4.35"
+            ],
+            "correct_answer": "4.26"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📜 Filipino — Mito at Epiko: Paghahambing\n\n## 🌋 Mito (Myth)\nKuwentong nagpapaliwanag kung **paano nagsimula** ang mga bagay sa **kalikasan**.\n- May **mga diyos at diyosa**\n- Halimbawa: *Si Malakas at si Maganda*, *Bakit Mataas ang Langit*\n\n## ⚔️ Epiko (Epic)\n**Mahabang tula** tungkol sa **kabayanihan** ng isang **bayani** na may **pambihirang lakas**.\n- Halimbawa: *Biag ni Lam-ang* (Ilocano), *Hinilawod* (Panay)\n\n## 🔍 Pagkakaiba\n| | Mito | Epiko |\n|---|---|---|\n| Paksa | pinagmulan ng kalikasan | kabayanihan |\n| Tauhan | diyos, diyosa | bayani |\n| Anyo | kuwento | mahabang tula |\n\n## 🤝 Pagkakatulad\nParehong **matandang panitikan**, **ipinasa nang pasalita**, at nagpapakita ng **kultura**.\n\n**Mahahalagang salita:** mito, epiko, bayani, diyos",
+        "quiz": [
+          {
+            "question": "Ano ang mito?",
+            "options": [
+              "kuwentong nagpapaliwanag ng pinagmulan ng kalikasan",
+              "isang balita tungkol sa nangyari kahapon sa bayan",
+              "isang awit na kinakanta sa kaarawan",
+              "isang liham"
+            ],
+            "correct_answer": "kuwentong nagpapaliwanag ng pinagmulan ng kalikasan"
+          },
+          {
+            "question": "Ano ang epiko?",
+            "options": [
+              "mahabang tula tungkol sa kabayanihan",
+              "maikling bugtong na may nakatagong sagot",
+              "isang patalastas sa telebisyon tungkol sa sabon",
+              "isang resipe"
+            ],
+            "correct_answer": "mahabang tula tungkol sa kabayanihan"
+          },
+          {
+            "question": "Sino ang madalas na tauhan sa mito?",
+            "options": [
+              "mga diyos at diyosa",
+              "mga artista sa pelikula ngayon",
+              "mga tindero sa palengke",
+              "mga robot"
+            ],
+            "correct_answer": "mga diyos at diyosa"
+          },
+          {
+            "question": "Sino ang pangunahing tauhan sa epiko?",
+            "options": [
+              "isang bayani",
+              "isang diyosa na gumawa ng araw",
+              "isang ordinaryong pusa sa bahay",
+              "isang guro"
+            ],
+            "correct_answer": "isang bayani"
+          },
+          {
+            "question": "Alin ang halimbawa ng epiko?",
+            "options": [
+              "Biag ni Lam-ang",
+              "Si Malakas at si Maganda",
+              "Bakit Mataas ang Langit",
+              "Ang Alamat ng Pinya"
+            ],
+            "correct_answer": "Biag ni Lam-ang"
+          },
+          {
+            "question": "Alin ang halimbawa ng mito?",
+            "options": [
+              "Si Malakas at si Maganda",
+              "Biag ni Lam-ang",
+              "Hinilawod",
+              "Darangan"
+            ],
+            "correct_answer": "Si Malakas at si Maganda"
+          },
+          {
+            "question": "Saang rehiyon nagmula ang Biag ni Lam-ang?",
+            "options": [
+              "Ilocos",
+              "Panay",
+              "Mindanao",
+              "Bicol"
+            ],
+            "correct_answer": "Ilocos"
+          },
+          {
+            "question": "Ano ang anyo ng epiko?",
+            "options": [
+              "mahabang tula",
+              "maikling talata na may tatlong pangungusap",
+              "isang tula na may apat na linya lamang",
+              "dula"
+            ],
+            "correct_answer": "mahabang tula"
+          },
+          {
+            "question": "Ano ang pagkakatulad ng mito at epiko?",
+            "options": [
+              "parehong matandang panitikan",
+              "parehong isinulat ngayong taon sa internet",
+              "parehong tungkol sa teknolohiya",
+              "wala"
+            ],
+            "correct_answer": "parehong matandang panitikan"
+          },
+          {
+            "question": "Ano ang madalas taglay ng bayani sa epiko?",
+            "options": [
+              "pambihirang lakas",
+              "takot sa lahat ng bagay at tao",
+              "walang kakayahan kahit ano",
+              "katamaran"
+            ],
+            "correct_answer": "pambihirang lakas"
+          },
+          {
+            "question": "Paano naipasa ang mito at epiko noon?",
+            "options": [
+              "pasalita",
+              "sa pamamagitan ng email at text",
+              "sa telebisyon at radyo",
+              "sa diyaryo"
+            ],
+            "correct_answer": "pasalita"
+          },
+          {
+            "question": "Bakit mahalaga ang mito at epiko?",
+            "options": [
+              "ipinakikita nito ang ating kultura",
+              "dahil nakakatakot ang mga kuwento",
+              "para may mabasa lang sa klase",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "ipinakikita nito ang ating kultura"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ⛈️ Science — Staying Safe in Extreme Weather\n\n**Extreme weather** is **very strong or dangerous** weather. ⚠️\n\n## 🌀 Typhoon (Bagyo)\n- **Before:** prepare a **go bag** (food, water, flashlight, radio, first aid) 🎒\n- **During:** **stay indoors**, away from windows\n- Listen to **PAGASA** signals\n\n## 🌊 Flood (Baha)\n- **Move to higher ground**\n- **Don't walk or swim** in floodwater (germs, live wires!)\n\n## ⚡ Thunderstorm\n- **Stay inside**; avoid tall trees and open fields\n- **Unplug** appliances\n\n## 🔥 Extreme Heat\n- **Drink water** 💧, stay in the **shade**, wear **light clothes**\n\n**Key words:** typhoon, flood, thunderstorm, go bag, PAGASA",
+        "quiz": [
+          {
+            "question": "What is extreme weather?",
+            "options": [
+              "very strong or dangerous weather",
+              "a calm, sunny morning with a soft breeze",
+              "a light cloud passing in the sky",
+              "a rainbow"
+            ],
+            "correct_answer": "very strong or dangerous weather"
+          },
+          {
+            "question": "What should you prepare before a typhoon?",
+            "options": [
+              "a go bag",
+              "a kite to fly in the strong winds",
+              "a beach ball for the flood",
+              "nothing"
+            ],
+            "correct_answer": "a go bag"
+          },
+          {
+            "question": "Which item belongs in a go bag?",
+            "options": [
+              "flashlight",
+              "video game console",
+              "big heavy toy truck",
+              "pillow pet"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "Where should you stay during a typhoon?",
+            "options": [
+              "indoors, away from windows",
+              "outside, watching the strong winds",
+              "at the beach, looking at the big waves",
+              "on the roof"
+            ],
+            "correct_answer": "indoors, away from windows"
+          },
+          {
+            "question": "What should you do during a flood?",
+            "options": [
+              "move to higher ground",
+              "swim in the floodwater for fun",
+              "walk through deep water to play",
+              "sleep near the river"
+            ],
+            "correct_answer": "move to higher ground"
+          },
+          {
+            "question": "Why should you not walk in floodwater?",
+            "options": [
+              "it may have germs and live wires",
+              "it is warm and good for your skin",
+              "it makes you run faster",
+              "no reason"
+            ],
+            "correct_answer": "it may have germs and live wires"
+          },
+          {
+            "question": "Where should you NOT stand during a thunderstorm?",
+            "options": [
+              "under a tall tree",
+              "inside a strong house",
+              "in a room away from windows",
+              "in a school building"
+            ],
+            "correct_answer": "under a tall tree"
+          },
+          {
+            "question": "What should you do with appliances during a thunderstorm?",
+            "options": [
+              "unplug them",
+              "turn them all on at once",
+              "touch them with wet hands",
+              "plug in more"
+            ],
+            "correct_answer": "unplug them"
+          },
+          {
+            "question": "What helps during extreme heat?",
+            "options": [
+              "drinking water",
+              "wearing a thick jacket all day",
+              "running in the sun at noon",
+              "staying in a hot car"
+            ],
+            "correct_answer": "drinking water"
+          },
+          {
+            "question": "Which agency gives typhoon signals in the Philippines?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "LTO",
+              "DOT"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Which clothes are best for very hot days?",
+            "options": [
+              "light, loose clothes",
+              "thick wool sweaters and scarves",
+              "raincoats and boots",
+              "winter coats"
+            ],
+            "correct_answer": "light, loose clothes"
+          },
+          {
+            "question": "Your family hears Signal No. 3 on the radio. What should you do?",
+            "options": [
+              "stay in a safe place and follow adults",
+              "go out to see how strong the wind is",
+              "go fishing at sea",
+              "ignore it"
+            ],
+            "correct_answer": "stay in a safe place and follow adults"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🇵🇭 Araling Panlipunan — Mga Hamon at Oportunidad ng Bansa\n\n## ⚠️ Mga Hamon (Challenges)\n- **Kalamidad** — bagyo, lindol, baha 🌀\n- **Kahirapan** at **kawalan ng trabaho**\n- **Polusyon** at **pagkasira ng kalikasan**\n- **Trapiko** sa malalaking lungsod 🚗\n\n## 🌟 Mga Oportunidad (Opportunities)\n- **Turismo** — magagandang beach at tanawin 🏝️\n- **Likas na yaman** — dagat, lupa, mineral\n- **Masisipag at mahuhusay na Pilipino**\n- **Agrikultura** — palay, niyog, saging 🍌\n- **Teknolohiya** at **BPO**\n\n## 🤝 Ano ang Magagawa Natin?\n**Mag-aral**, **magtipid**, **alagaan ang kalikasan**, **suportahan** ang sariling produkto.\n\n**Mahahalagang salita:** hamon, oportunidad, turismo, likas na yaman",
+        "quiz": [
+          {
+            "question": "Ano ang hamon?",
+            "options": [
+              "problemang kailangang harapin",
+              "isang regalo na natanggap sa kaarawan",
+              "isang laro sa pista ng bayan",
+              "isang pagkain"
+            ],
+            "correct_answer": "problemang kailangang harapin"
+          },
+          {
+            "question": "Ano ang oportunidad?",
+            "options": [
+              "pagkakataong umunlad",
+              "isang problema na walang solusyon kahit kailan",
+              "isang kalamidad na sumisira sa bahay",
+              "utang"
+            ],
+            "correct_answer": "pagkakataong umunlad"
+          },
+          {
+            "question": "Alin ang hamon sa bansa?",
+            "options": [
+              "kalamidad",
+              "magagandang beach na dinarayo",
+              "masisipag na mamamayan",
+              "matabang lupa"
+            ],
+            "correct_answer": "kalamidad"
+          },
+          {
+            "question": "Alin ang oportunidad ng bansa?",
+            "options": [
+              "turismo",
+              "polusyon sa hangin at tubig",
+              "trapiko sa lungsod tuwing umaga",
+              "kahirapan"
+            ],
+            "correct_answer": "turismo"
+          },
+          {
+            "question": "Bakit madalas tamaan ng bagyo ang Pilipinas?",
+            "options": [
+              "nasa daanan ito ng bagyo",
+              "dahil malamig ang panahon dito buong taon",
+              "dahil maraming bundok na nagdadala ng bagyo",
+              "walang dahilan"
+            ],
+            "correct_answer": "nasa daanan ito ng bagyo"
+          },
+          {
+            "question": "Paano nakatutulong ang turismo?",
+            "options": [
+              "nagbibigay ng trabaho at kita",
+              "nagdadala ng mas maraming basura at gulo lang",
+              "nagpapataas ng kahirapan",
+              "wala"
+            ],
+            "correct_answer": "nagbibigay ng trabaho at kita"
+          },
+          {
+            "question": "Ano ang likas na yaman?",
+            "options": [
+              "mga yamang galing sa kalikasan",
+              "mga laruan na gawa sa pabrika",
+              "mga gusali sa lungsod",
+              "pera sa bangko"
+            ],
+            "correct_answer": "mga yamang galing sa kalikasan"
+          },
+          {
+            "question": "Alin ang produktong agrikultural ng bansa?",
+            "options": [
+              "palay",
+              "cellphone",
+              "kotse",
+              "telebisyon"
+            ],
+            "correct_answer": "palay"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa pag-unlad ng bansa?",
+            "options": [
+              "mag-aral nang mabuti",
+              "magtapon ng basura kahit saan",
+              "mag-aksaya ng tubig at kuryente",
+              "matulog buong araw"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Ano ang epekto ng polusyon?",
+            "options": [
+              "nagkakasakit ang tao",
+              "lumilinis ang hangin at tubig",
+              "dumarami ang isda sa dagat",
+              "wala"
+            ],
+            "correct_answer": "nagkakasakit ang tao"
+          },
+          {
+            "question": "Paano masusuportahan ang sariling produkto?",
+            "options": [
+              "bumili ng gawang Pilipino",
+              "bumili lang ng gawa sa ibang bansa",
+              "huwag bumili ng kahit ano kahit kailangan",
+              "magreklamo"
+            ],
+            "correct_answer": "bumili ng gawang Pilipino"
+          },
+          {
+            "question": "Bakit oportunidad ang masisipag na Pilipino?",
+            "options": [
+              "mahusay sila sa trabaho",
+              "dahil tamad sila sa lahat ng bagay",
+              "dahil ayaw nilang matuto ng bago",
+              "hindi ito oportunidad"
+            ],
+            "correct_answer": "mahusay sila sa trabaho"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🎞️ EPP (ICT) — Making a Simple Animation\n\nAn **animation** is a set of **pictures (frames)** shown **quickly** so things look like they **move**! 🏃‍♀️\n\n## 🖼️ Frames\n- Each picture is a **frame**\n- Small changes from frame to frame = **smooth motion**\n\n## 🛠️ Simple Tools\n- **Flipbook** — draw on paper corners and flip 📒\n- **Scratch** — use **costumes** and **move** blocks\n- **Slides** — change a shape a little on each slide\n\n## 🧩 Scratch Example\n**when green flag clicked → forever → next costume → wait 0.2 seconds**\n\n## ⚡ Speed\n- **Shorter wait** → **faster** animation\n- **More frames** → **smoother** animation\n\n**Key words:** animation, frame, costume, flipbook",
+        "quiz": [
+          {
+            "question": "What is an animation?",
+            "options": [
+              "pictures shown quickly to look like moving",
+              "one still photo on the wall that never changes",
+              "a song played on the radio",
+              "a letter"
+            ],
+            "correct_answer": "pictures shown quickly to look like moving"
+          },
+          {
+            "question": "What is each picture in an animation called?",
+            "options": [
+              "a frame",
+              "a sprite sound",
+              "a folder",
+              "a password"
+            ],
+            "correct_answer": "a frame"
+          },
+          {
+            "question": "What makes an animation look smooth?",
+            "options": [
+              "small changes between frames",
+              "huge changes in every frame",
+              "using only one frame for everything",
+              "no changes"
+            ],
+            "correct_answer": "small changes between frames"
+          },
+          {
+            "question": "Which is a simple paper animation?",
+            "options": [
+              "flipbook",
+              "spreadsheet",
+              "calculator",
+              "keyboard"
+            ],
+            "correct_answer": "flipbook"
+          },
+          {
+            "question": "In Scratch, what do we switch to make a sprite look like it moves?",
+            "options": [
+              "costumes",
+              "passwords",
+              "folders",
+              "printers"
+            ],
+            "correct_answer": "costumes"
+          },
+          {
+            "question": "Which block shows the sprite's next picture in Scratch?",
+            "options": [
+              "next costume",
+              "play sound",
+              "say hello",
+              "stop all"
+            ],
+            "correct_answer": "next costume"
+          },
+          {
+            "question": "A shorter wait between costumes makes the animation ___.",
+            "options": [
+              "faster",
+              "slower",
+              "silent",
+              "disappear"
+            ],
+            "correct_answer": "faster"
+          },
+          {
+            "question": "More frames make an animation ___.",
+            "options": [
+              "smoother",
+              "choppier",
+              "shorter",
+              "louder"
+            ],
+            "correct_answer": "smoother"
+          },
+          {
+            "question": "\"forever: next costume, wait 0.2 seconds\" — what happens?",
+            "options": [
+              "the sprite keeps changing costumes",
+              "the sprite stops after one change",
+              "the sprite deletes itself from the stage",
+              "nothing happens"
+            ],
+            "correct_answer": "the sprite keeps changing costumes"
+          },
+          {
+            "question": "To make a walking animation, the frames should show ___.",
+            "options": [
+              "legs in slightly different spots",
+              "the same exact picture each time",
+              "a totally different animal each frame",
+              "blank pages"
+            ],
+            "correct_answer": "legs in slightly different spots"
+          },
+          {
+            "question": "Which tool can make an animation by changing a shape a little on each slide?",
+            "options": [
+              "presentation slides",
+              "a calculator app",
+              "a music player app",
+              "a clock"
+            ],
+            "correct_answer": "presentation slides"
+          },
+          {
+            "question": "What starts the Scratch animation when the flag is clicked?",
+            "options": [
+              "when green flag clicked",
+              "next costume",
+              "wait 1 second",
+              "forever"
+            ],
+            "correct_answer": "when green flag clicked"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 👕 EPP — Pamamalantsa\n\nAng **pamamalantsa** ay nagpapakinis at nag-aayos ng **damit**. 🧺\n\n## 🛠️ Kailangan\n- **Plantsa** · **Plantsahan** (ironing board) · **Tubig/spray** · **Hanger**\n\n## 📋 Mga Hakbang\n1. **Basahin ang label** ng damit (gaano kainit?) 🏷️\n2. **Ihiwalay** ang damit ayon sa tela\n3. **Unahin** ang **manipis na tela** (mababang init) bago ang makakapal\n4. Plantsahin ang **kuwelyo, manggas, at harapan**\n5. **Isabit** agad sa hanger\n\n## ⚠️ Kaligtasan\n- **Huwag iwanang nakabukas** ang plantsa 🔌\n- **Itayo** ang plantsa kapag hindi ginagamit\n- **Tuyong kamay** sa paghawak ng saksakan\n- Humingi ng **tulong ng nakatatanda**\n\n**Mahahalagang salita:** plantsa, plantsahan, label, tela",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng pamamalantsa?",
+            "options": [
+              "pakinisin ang damit",
+              "dumihan ang damit para labhan ulit",
+              "punitin ang lumang damit",
+              "basain ang damit"
+            ],
+            "correct_answer": "pakinisin ang damit"
+          },
+          {
+            "question": "Ano ang tawag sa mesang pinagpaplantsahan?",
+            "options": [
+              "plantsahan",
+              "lababo",
+              "kalan",
+              "aparador"
+            ],
+            "correct_answer": "plantsahan"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago mamalantsa?",
+            "options": [
+              "basahin ang label ng damit",
+              "isaksak ang plantsa at iwanan nang matagal",
+              "plantsahin agad ang pinakamakapal na damit",
+              "magluto"
+            ],
+            "correct_answer": "basahin ang label ng damit"
+          },
+          {
+            "question": "Aling tela ang dapat unahin?",
+            "options": [
+              "manipis na tela",
+              "makapal na maong at kumot",
+              "basang-basang tuwalya",
+              "wala"
+            ],
+            "correct_answer": "manipis na tela"
+          },
+          {
+            "question": "Bakit inuuna ang manipis na tela?",
+            "options": [
+              "kailangan nito ng mababang init",
+              "dahil mas gusto ito ng plantsa",
+              "dahil mas mabigat ito sa lahat",
+              "walang dahilan"
+            ],
+            "correct_answer": "kailangan nito ng mababang init"
+          },
+          {
+            "question": "Saan isinasabit ang damit pagkatapos plantsahin?",
+            "options": [
+              "sa hanger",
+              "sa sahig sa tabi ng pinto",
+              "sa loob ng balde ng tubig",
+              "sa labas"
+            ],
+            "correct_answer": "sa hanger"
+          },
+          {
+            "question": "Paano dapat ilagay ang plantsa kapag hindi ginagamit?",
+            "options": [
+              "nakatayo",
+              "nakadapa sa damit",
+              "nakabaligtad sa sahig",
+              "nasa kama"
+            ],
+            "correct_answer": "nakatayo"
+          },
+          {
+            "question": "Ano ang dapat gawin sa plantsa pagkatapos gamitin?",
+            "options": [
+              "hugutin sa saksakan",
+              "iwanang nakasaksak buong araw",
+              "ilagay agad sa loob ng aparador kahit mainit",
+              "basain"
+            ],
+            "correct_answer": "hugutin sa saksakan"
+          },
+          {
+            "question": "Bakit dapat tuyo ang kamay sa paghawak ng saksakan?",
+            "options": [
+              "para hindi makuryente",
+              "para mas mabilis uminit ang plantsa",
+              "para hindi madulas ang damit",
+              "walang dahilan"
+            ],
+            "correct_answer": "para hindi makuryente"
+          },
+          {
+            "question": "Ano ang sinasabi ng label ng damit?",
+            "options": [
+              "tamang init sa pamamalantsa",
+              "pangalan ng may-ari ng damit",
+              "presyo ng damit sa tindahan",
+              "kulay ng sapatos"
+            ],
+            "correct_answer": "tamang init sa pamamalantsa"
+          },
+          {
+            "question": "Aling bahagi ng polo ang madalas unahin?",
+            "options": [
+              "kuwelyo",
+              "bulsa sa likod ng pantalon",
+              "sintas ng sapatos",
+              "butones"
+            ],
+            "correct_answer": "kuwelyo"
+          },
+          {
+            "question": "Sino ang dapat tumulong sa batang namamalantsa?",
+            "options": [
+              "nakatatanda",
+              "nakababatang kapatid na tatlong taong gulang",
+              "kaibigan na hindi pa marunong",
+              "walang kailangan"
+            ],
+            "correct_answer": "nakatatanda"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌈 GMRC — Paggalang sa Pagkakaiba-iba\n\nIba-iba tayo — sa **itsura, wika, relihiyon, kultura, at kakayahan** — pero **pantay-pantay** tayong tao! 🤝\n\n## 🌏 Mga Pagkakaiba\n- **Wika** — Tagalog, Cebuano, Ilocano, Hiligaynon...\n- **Relihiyon** — Kristiyano, Muslim, at iba pa\n- **Kultura** — pagkain, pananamit, kaugalian\n- **Kakayahan** — may kapansanan o wala ♿\n\n## ✅ Paano Igalang?\n- **Huwag manukso** o magbiro tungkol sa pagkakaiba\n- **Makinig** at **matuto** tungkol sa iba\n- **Isali** ang lahat sa laro\n- **Tratuhin nang patas** ang bawat isa\n\n## 💡 Bakit?\nAng pagkakaiba-iba ay **yaman** — mas **masaya at malakas** tayo nang magkakasama!\n\n**Mahahalagang salita:** paggalang, pagkakaiba-iba, pantay, kultura",
+        "quiz": [
+          {
+            "question": "Ano ang paggalang sa pagkakaiba-iba?",
+            "options": [
+              "pagtanggap at pagrespeto sa iba",
+              "pagtukso sa mga kaklaseng iba ang itsura",
+              "pagpili lang ng kaibigang kapareho mo",
+              "pag-iwas"
+            ],
+            "correct_answer": "pagtanggap at pagrespeto sa iba"
+          },
+          {
+            "question": "Alin ang halimbawa ng pagkakaiba sa wika?",
+            "options": [
+              "Cebuano at Ilocano",
+              "mangga at saging sa basket",
+              "lapis at papel sa mesa",
+              "aso at pusa"
+            ],
+            "correct_answer": "Cebuano at Ilocano"
+          },
+          {
+            "question": "May kaklase kang Muslim na hindi kumakain ng baboy. Ano ang gagawin mo?",
+            "options": [
+              "igalang ito",
+              "pilitin siyang kumain ng baboy",
+              "pagtawanan ang kaniyang paniniwala",
+              "huwag siyang kausapin"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "May bagong kaklase na iba ang punto ng pagsasalita. Ano ang gagawin mo?",
+            "options": [
+              "makinig at makipagkaibigan",
+              "gayahin siya para pagtawanan ng iba",
+              "huwag siyang isali sa grupo",
+              "asarin"
+            ],
+            "correct_answer": "makinig at makipagkaibigan"
+          },
+          {
+            "question": "May kaklase kang naka-wheelchair. Paano mo siya maisasali?",
+            "options": [
+              "pumili ng larong kaya niya",
+              "sabihing hindi siya puwedeng sumali kahit kailan",
+              "iwanan siya habang naglalaro kayo",
+              "pagtawanan"
+            ],
+            "correct_answer": "pumili ng larong kaya niya"
+          },
+          {
+            "question": "Bakit yaman ang pagkakaiba-iba?",
+            "options": [
+              "marami tayong natututunan sa isa't isa",
+              "dahil nagdudulot ito ng away palagi",
+              "dahil mas mabuti kung pare-pareho tayo",
+              "hindi ito yaman"
+            ],
+            "correct_answer": "marami tayong natututunan sa isa't isa"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "panunukso sa itsura ng iba",
+              "pakikinig sa kuwento ng iba",
+              "pagsali sa lahat sa laro",
+              "pagtrato nang patas"
+            ],
+            "correct_answer": "panunukso sa itsura ng iba"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pantay-pantay?",
+            "options": [
+              "pareho ang halaga ng bawat tao",
+              "mas mahalaga ang mayayaman kaysa iba",
+              "mas mahalaga ang matatangkad lamang",
+              "wala"
+            ],
+            "correct_answer": "pareho ang halaga ng bawat tao"
+          },
+          {
+            "question": "Paano matututo tungkol sa ibang kultura?",
+            "options": [
+              "magtanong nang magalang",
+              "pagtawanan ang kanilang mga kaugalian",
+              "iwasan ang mga taong iba sa iyo",
+              "manghula"
+            ],
+            "correct_answer": "magtanong nang magalang"
+          },
+          {
+            "question": "Tinutukso ng kaklase ang batang iba ang kulay ng balat. Ano ang gagawin mo?",
+            "options": [
+              "sabihing mali ang panunukso at isumbong sa guro",
+              "sumali sa panunukso para hindi ka matukso",
+              "tumawa nang malakas kasama nila",
+              "manood lang"
+            ],
+            "correct_answer": "sabihing mali ang panunukso at isumbong sa guro"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag iba ang paniniwala ng kaibigan mo?",
+            "options": [
+              "igalang ito",
+              "pilitin siyang sumunod sa paniniwala mo",
+              "sabihing mali siya sa harap ng lahat",
+              "layuan"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "Paano nagiging mas malakas ang isang grupo?",
+            "options": [
+              "kapag iginagalang ang bawat isa",
+              "kapag inaapi ang mga naiiba sa grupo",
+              "kapag iilan lang ang pinapayagang magsalita",
+              "kapag nag-aaway"
+            ],
+            "correct_answer": "kapag iginagalang ang bawat isa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎨 MAPEH — Planning a Festival Artwork\n\nPhilippine **festivals** are full of **color, patterns, and costumes**! 🎉 Let's plan an artwork inspired by them.\n\n## 🎊 Festival Ideas\n- **Pahiyas** (Lucban) — colorful **kiping** on houses 🌈\n- **Sinulog** (Cebu) — dancing for the Santo Niño\n- **MassKara** (Bacolod) — **smiling masks** 😄\n- **Panagbenga** (Baguio) — **flower** floats 🌸\n\n## 📝 Planning Steps\n1. **Choose** a festival\n2. **Research** its colors, symbols and patterns\n3. **Sketch** your design ✏️\n4. **Pick** materials (paper, paint, recycled items)\n5. **Make** and **present** your art\n\n## 🎨 Art Elements to Use\n**Color**, **shape**, **pattern** (repeated designs), **balance**\n\n**Key words:** festival, sketch, pattern, materials, design",
+        "quiz": [
+          {
+            "question": "What is the first step in planning a festival artwork?",
+            "options": [
+              "choose a festival",
+              "paint the final artwork right away",
+              "throw away the materials",
+              "present it to the class"
+            ],
+            "correct_answer": "choose a festival"
+          },
+          {
+            "question": "Which festival is known for smiling masks?",
+            "options": [
+              "MassKara",
+              "Pahiyas",
+              "Panagbenga",
+              "Sinulog"
+            ],
+            "correct_answer": "MassKara"
+          },
+          {
+            "question": "Which festival is known for flower floats?",
+            "options": [
+              "Panagbenga",
+              "MassKara",
+              "Ati-Atihan",
+              "Kadayawan"
+            ],
+            "correct_answer": "Panagbenga"
+          },
+          {
+            "question": "Which festival decorates houses with colorful kiping?",
+            "options": [
+              "Pahiyas",
+              "MassKara",
+              "Panagbenga",
+              "Sinulog"
+            ],
+            "correct_answer": "Pahiyas"
+          },
+          {
+            "question": "Where is the Sinulog Festival held?",
+            "options": [
+              "Cebu",
+              "Baguio",
+              "Bacolod",
+              "Lucban"
+            ],
+            "correct_answer": "Cebu"
+          },
+          {
+            "question": "What is a sketch?",
+            "options": [
+              "a simple first drawing of your plan",
+              "the final painted artwork in a frame",
+              "a list of festival dates for the year",
+              "a costume"
+            ],
+            "correct_answer": "a simple first drawing of your plan"
+          },
+          {
+            "question": "What is a pattern?",
+            "options": [
+              "a design that repeats",
+              "one single dot in the middle of the page",
+              "a blank space with nothing in it",
+              "a big mistake"
+            ],
+            "correct_answer": "a design that repeats"
+          },
+          {
+            "question": "Why do we research a festival before drawing?",
+            "options": [
+              "to learn its colors and symbols",
+              "to copy another pupil's finished work",
+              "to make the art take longer for no reason",
+              "no reason"
+            ],
+            "correct_answer": "to learn its colors and symbols"
+          },
+          {
+            "question": "Which material is eco-friendly for art?",
+            "options": [
+              "recycled paper",
+              "new plastic bought only for one use",
+              "styrofoam thrown in the sea",
+              "nothing"
+            ],
+            "correct_answer": "recycled paper"
+          },
+          {
+            "question": "Which art element is about light and dark or bright and dull hues?",
+            "options": [
+              "color",
+              "pattern",
+              "balance",
+              "shape"
+            ],
+            "correct_answer": "color"
+          },
+          {
+            "question": "Panagbenga is held in which city?",
+            "options": [
+              "Baguio",
+              "Cebu",
+              "Bacolod",
+              "Davao"
+            ],
+            "correct_answer": "Baguio"
+          },
+          {
+            "question": "What is the last step in the plan?",
+            "options": [
+              "make and present your art",
+              "choose a festival to research",
+              "sketch the first design",
+              "pick materials"
+            ],
+            "correct_answer": "make and present your art"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Manner** (How?): quickly, softly · **Place** (Where?): here, outside · **Time** (When?): now, later\n- Adverbs tell more about verbs\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Adverbs give more details about ___.",
+            "options": [
+              "verbs",
+              "nouns like a table",
+              "punctuation marks",
+              "titles"
+            ],
+            "correct_answer": "verbs"
+          },
+          {
+            "question": "\"The baby sleeps peacefully.\" Find the adverb.",
+            "options": [
+              "peacefully",
+              "baby",
+              "sleeps",
+              "the"
+            ],
+            "correct_answer": "peacefully"
+          },
+          {
+            "question": "\"Put the box there.\" What kind of adverb is \"there\"?",
+            "options": [
+              "place",
+              "time",
+              "manner",
+              "a noun"
+            ],
+            "correct_answer": "place"
+          },
+          {
+            "question": "\"I will call you soon.\" What kind of adverb is \"soon\"?",
+            "options": [
+              "time",
+              "place",
+              "manner",
+              "a pronoun"
+            ],
+            "correct_answer": "time"
+          },
+          {
+            "question": "\"Lia whispered softly.\" What kind of adverb is \"softly\"?",
+            "options": [
+              "manner",
+              "time",
+              "place",
+              "a verb"
+            ],
+            "correct_answer": "manner"
+          },
+          {
+            "question": "Which word answers \"Where?\"",
+            "options": [
+              "upstairs",
+              "quietly",
+              "today",
+              "bravely"
+            ],
+            "correct_answer": "upstairs"
+          },
+          {
+            "question": "Which word answers \"When?\"",
+            "options": [
+              "yesterday",
+              "neatly",
+              "nearby",
+              "gently"
+            ],
+            "correct_answer": "yesterday"
+          },
+          {
+            "question": "Which word answers \"How?\"",
+            "options": [
+              "neatly",
+              "outside",
+              "tonight",
+              "everywhere"
+            ],
+            "correct_answer": "neatly"
+          },
+          {
+            "question": "Choose the adverb of time: \"We visited Lola ___.\"",
+            "options": [
+              "last week",
+              "in Cebu",
+              "happily",
+              "carefully"
+            ],
+            "correct_answer": "last week"
+          },
+          {
+            "question": "Choose the adverb of place: \"The kids are playing ___.\"",
+            "options": [
+              "outside",
+              "early",
+              "loudly",
+              "now"
+            ],
+            "correct_answer": "outside"
+          },
+          {
+            "question": "Choose the adverb of manner: \"Please close the door ___.\"",
+            "options": [
+              "gently",
+              "tomorrow",
+              "here",
+              "upstairs"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "\"Ben ran as fast as he could to his school this morning.\" Which words tell WHEN?",
+            "options": [
+              "this morning",
+              "as fast as he could",
+              "to his school",
+              "Ben and his sister"
+            ],
+            "correct_answer": "this morning"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Find the rounding place → look right → 5+ up, 4- stay\n- Tenth = 1 decimal place · hundredth = 2 decimal places\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Round 4.62 to the nearest tenth.",
+            "options": [
+              "4.6",
+              "4.7",
+              "5.0",
+              "4.0"
+            ],
+            "correct_answer": "4.6"
+          },
+          {
+            "question": "Round 7.38 to the nearest tenth.",
+            "options": [
+              "7.4",
+              "7.3",
+              "7.0",
+              "8.0"
+            ],
+            "correct_answer": "7.4"
+          },
+          {
+            "question": "Round 1.5 to the nearest whole number.",
+            "options": [
+              "2",
+              "1",
+              "1.5",
+              "15"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Round 8.49 to the nearest whole number.",
+            "options": [
+              "8",
+              "9",
+              "8.5",
+              "8.4"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Round 3.141 to the nearest hundredth.",
+            "options": [
+              "3.14",
+              "3.15",
+              "3.1",
+              "3.2"
+            ],
+            "correct_answer": "3.14"
+          },
+          {
+            "question": "Round 0.96 to the nearest tenth.",
+            "options": [
+              "1.0",
+              "0.9",
+              "0.10",
+              "9.6"
+            ],
+            "correct_answer": "1.0"
+          },
+          {
+            "question": "Which digit decides rounding 5.27 to the nearest tenth?",
+            "options": [
+              "7",
+              "2",
+              "5",
+              "0"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Which number rounds to 6 (nearest whole)?",
+            "options": [
+              "5.7",
+              "5.2",
+              "6.5",
+              "6.9"
+            ],
+            "correct_answer": "5.7"
+          },
+          {
+            "question": "A mango weighs 0.38 kg. About how much is that, to the nearest tenth?",
+            "options": [
+              "0.4 kg",
+              "0.3 kg",
+              "1.0 kg",
+              "0.5 kg"
+            ],
+            "correct_answer": "0.4 kg"
+          },
+          {
+            "question": "Round ₱49.50 to the nearest peso.",
+            "options": [
+              "₱50",
+              "₱49",
+              "₱40",
+              "₱45"
+            ],
+            "correct_answer": "₱50"
+          },
+          {
+            "question": "Which rounds to 2.5 at the nearest tenth?",
+            "options": [
+              "2.46",
+              "2.44",
+              "2.56",
+              "2.55"
+            ],
+            "correct_answer": "2.46"
+          },
+          {
+            "question": "Round 12.345 to the nearest hundredth.",
+            "options": [
+              "12.35",
+              "12.34",
+              "12.3",
+              "12.4"
+            ],
+            "correct_answer": "12.35"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Mito:** pinagmulan ng kalikasan · mga diyos at diyosa · kuwento\n- **Epiko:** kabayanihan · bayaning may pambihirang lakas · mahabang tula\n- Pareho: matandang panitikan, pasalita, nagpapakita ng kultura\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong akda ang nagpapaliwanag kung paano nagsimula ang kalikasan?",
+            "options": [
+              "mito",
+              "epiko",
+              "balita",
+              "patalastas"
+            ],
+            "correct_answer": "mito"
+          },
+          {
+            "question": "Anong akda ang tungkol sa kabayanihan ng isang tauhan?",
+            "options": [
+              "epiko",
+              "mito",
+              "bugtong",
+              "resipe"
+            ],
+            "correct_answer": "epiko"
+          },
+          {
+            "question": "Ang Hinilawod ay epiko mula sa ___.",
+            "options": [
+              "Panay",
+              "Ilocos",
+              "Batanes",
+              "Bicol"
+            ],
+            "correct_answer": "Panay"
+          },
+          {
+            "question": "Sino si Lam-ang?",
+            "options": [
+              "bayani sa isang epiko",
+              "diyos ng araw sa isang mito",
+              "tindero sa palengke",
+              "guro"
+            ],
+            "correct_answer": "bayani sa isang epiko"
+          },
+          {
+            "question": "Anong mito ang tungkol sa unang lalaki at babae?",
+            "options": [
+              "Si Malakas at si Maganda",
+              "Biag ni Lam-ang",
+              "Hinilawod",
+              "Darangan"
+            ],
+            "correct_answer": "Si Malakas at si Maganda"
+          },
+          {
+            "question": "Paano isinasalaysay ang epiko?",
+            "options": [
+              "sa anyong tula",
+              "sa anyong listahan ng bilihin",
+              "sa anyong patalastas sa radyo",
+              "sa anyong liham"
+            ],
+            "correct_answer": "sa anyong tula"
+          },
+          {
+            "question": "Ano ang madalas na paksa ng mito?",
+            "options": [
+              "kalikasan at mga diyos",
+              "teknolohiya at mga robot sa hinaharap",
+              "presyo ng bilihin sa palengke",
+              "sports"
+            ],
+            "correct_answer": "kalikasan at mga diyos"
+          },
+          {
+            "question": "Alin ang totoo sa parehong mito at epiko?",
+            "options": [
+              "ipinasa nang pasalita noon",
+              "isinulat ito gamit ang kompyuter",
+              "ginawa ito noong nakaraang linggo",
+              "walang kultura"
+            ],
+            "correct_answer": "ipinasa nang pasalita noon"
+          },
+          {
+            "question": "Ano ang naiiba sa tauhan ng mito kumpara sa epiko?",
+            "options": [
+              "diyos ang sa mito, bayani ang sa epiko",
+              "pareho silang mga hayop na nagsasalita",
+              "walang tauhan ang mito kahit isa",
+              "wala"
+            ],
+            "correct_answer": "diyos ang sa mito, bayani ang sa epiko"
+          },
+          {
+            "question": "Bakit dapat basahin ang mito at epiko?",
+            "options": [
+              "para makilala ang ating kultura",
+              "para matakot sa gabi at hindi makatulog",
+              "para lang may mabasa kapag walang magawa",
+              "hindi dapat"
+            ],
+            "correct_answer": "para makilala ang ating kultura"
+          },
+          {
+            "question": "Ano ang \"Bakit Mataas ang Langit\"?",
+            "options": [
+              "isang mito",
+              "isang epiko",
+              "isang balita",
+              "isang awit"
+            ],
+            "correct_answer": "isang mito"
+          },
+          {
+            "question": "Ano ang katangian ng bayani sa epiko?",
+            "options": [
+              "matapang at malakas",
+              "duwag at mahina sa lahat",
+              "tamad at walang pakialam",
+              "masungit"
+            ],
+            "correct_answer": "matapang at malakas"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Typhoon:** go bag, stay indoors, listen to PAGASA\n- **Flood:** higher ground, avoid floodwater\n- **Thunderstorm:** stay inside, avoid tall trees, unplug\n- **Heat:** water, shade, light clothes\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What should a family pack before a strong storm?",
+            "options": [
+              "a go bag",
+              "party balloons and toys",
+              "a picnic basket for the beach",
+              "nothing"
+            ],
+            "correct_answer": "a go bag"
+          },
+          {
+            "question": "Which belongs in a go bag?",
+            "options": [
+              "first aid kit",
+              "a heavy television set",
+              "a big potted plant",
+              "a skateboard"
+            ],
+            "correct_answer": "first aid kit"
+          },
+          {
+            "question": "Where is the safest place during a typhoon?",
+            "options": [
+              "inside a strong building",
+              "on the beach watching waves",
+              "under a big tree outside",
+              "in a small boat"
+            ],
+            "correct_answer": "inside a strong building"
+          },
+          {
+            "question": "If floodwater is rising, where should you go?",
+            "options": [
+              "higher ground",
+              "to the river to see the water",
+              "down to the basement",
+              "into the water"
+            ],
+            "correct_answer": "higher ground"
+          },
+          {
+            "question": "Why is floodwater dangerous?",
+            "options": [
+              "it can have germs and hidden holes",
+              "it is clean and safe to drink",
+              "it is fun for swimming",
+              "it is warm"
+            ],
+            "correct_answer": "it can have germs and hidden holes"
+          },
+          {
+            "question": "During lightning, where should you NOT be?",
+            "options": [
+              "in an open field",
+              "inside your house",
+              "in a school building",
+              "in a car with the windows closed"
+            ],
+            "correct_answer": "in an open field"
+          },
+          {
+            "question": "During very hot days, what should you drink often?",
+            "options": [
+              "water",
+              "nothing at all for many hours",
+              "only very sugary soft drinks",
+              "hot coffee"
+            ],
+            "correct_answer": "water"
+          },
+          {
+            "question": "Who announces storm signals?",
+            "options": [
+              "PAGASA",
+              "the barangay tanod",
+              "the school canteen",
+              "the post office"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "What should you do with electric fans during a thunderstorm?",
+            "options": [
+              "unplug them",
+              "turn them to high speed",
+              "touch the plugs with wet hands",
+              "plug more in"
+            ],
+            "correct_answer": "unplug them"
+          },
+          {
+            "question": "Which is a sign of extreme heat danger?",
+            "options": [
+              "feeling dizzy and very thirsty",
+              "feeling cool and full of energy",
+              "shivering from the cold",
+              "sneezing"
+            ],
+            "correct_answer": "feeling dizzy and very thirsty"
+          },
+          {
+            "question": "Why stay away from windows during a typhoon?",
+            "options": [
+              "glass may break from strong winds",
+              "windows make the typhoon stronger",
+              "you can see the wind better",
+              "no reason"
+            ],
+            "correct_answer": "glass may break from strong winds"
+          },
+          {
+            "question": "Which radio is best for a go bag?",
+            "options": [
+              "battery-powered radio",
+              "radio that needs a wall plug",
+              "a broken old radio",
+              "no radio"
+            ],
+            "correct_answer": "battery-powered radio"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- **Hamon:** kalamidad, kahirapan, polusyon, trapiko\n- **Oportunidad:** turismo, likas na yaman, masisipag na Pilipino, agrikultura, teknolohiya\n- Mag-aral, magtipid, alagaan ang kalikasan, suportahan ang sariling produkto\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ang lindol at bagyo ay halimbawa ng ___.",
+            "options": [
+              "hamon",
+              "oportunidad",
+              "produkto",
+              "pista"
+            ],
+            "correct_answer": "hamon"
+          },
+          {
+            "question": "Ang magagandang beach ng Palawan ay isang ___.",
+            "options": [
+              "oportunidad sa turismo",
+              "hamon sa kalikasan na dapat iwasan",
+              "uri ng polusyon",
+              "kalamidad"
+            ],
+            "correct_answer": "oportunidad sa turismo"
+          },
+          {
+            "question": "Ano ang tawag sa yamang galing sa kalikasan?",
+            "options": [
+              "likas na yaman",
+              "gawang-pabrika na produkto",
+              "imported na gamit",
+              "utang"
+            ],
+            "correct_answer": "likas na yaman"
+          },
+          {
+            "question": "Alin ang HINDI hamon?",
+            "options": [
+              "masisipag na manggagawa",
+              "polusyon",
+              "trapiko",
+              "kahirapan"
+            ],
+            "correct_answer": "masisipag na manggagawa"
+          },
+          {
+            "question": "Paano nakatutulong ang agrikultura sa bansa?",
+            "options": [
+              "nagbibigay ng pagkain at trabaho",
+              "nagdudulot ng baha at trapiko",
+              "nagpapadumi ng hangin sa lungsod",
+              "wala"
+            ],
+            "correct_answer": "nagbibigay ng pagkain at trabaho"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral laban sa polusyon?",
+            "options": [
+              "huwag magkalat",
+              "magsunog ng plastik sa bakuran",
+              "magtapon ng basura sa ilog",
+              "walang magagawa"
+            ],
+            "correct_answer": "huwag magkalat"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng pagbili ng gawang Pilipino?",
+            "options": [
+              "umuunlad ang lokal na negosyo",
+              "nalulugi ang mga Pilipinong negosyante",
+              "tumataas ang kahirapan",
+              "wala"
+            ],
+            "correct_answer": "umuunlad ang lokal na negosyo"
+          },
+          {
+            "question": "Alin ang oportunidad sa teknolohiya?",
+            "options": [
+              "trabaho sa BPO at online",
+              "pagkawala ng kuryente buong araw",
+              "pagkasira ng mga kalsada",
+              "baha"
+            ],
+            "correct_answer": "trabaho sa BPO at online"
+          },
+          {
+            "question": "Bakit hamon ang trapiko?",
+            "options": [
+              "nasasayang ang oras at gasolina",
+              "dahil mabilis ang biyahe sa lungsod",
+              "dahil walang sasakyan sa daan",
+              "hindi ito hamon"
+            ],
+            "correct_answer": "nasasayang ang oras at gasolina"
+          },
+          {
+            "question": "Ano ang magagawa ng pamilya para makatipid?",
+            "options": [
+              "patayin ang ilaw na hindi ginagamit",
+              "bumili ng hindi kailangan araw-araw",
+              "iwanang bukas ang gripo",
+              "mag-aksaya"
+            ],
+            "correct_answer": "patayin ang ilaw na hindi ginagamit"
+          },
+          {
+            "question": "Paano nagiging oportunidad ang ating dagat?",
+            "options": [
+              "pinagkukunan ito ng isda at turismo",
+              "dahil tinatapunan ito ng basura",
+              "dahil walang pakinabang ito",
+              "hindi ito oportunidad"
+            ],
+            "correct_answer": "pinagkukunan ito ng isda at turismo"
+          },
+          {
+            "question": "Sino ang may tungkuling harapin ang hamon ng bansa?",
+            "options": [
+              "lahat ng Pilipino",
+              "ang mga turista lamang",
+              "ang mga dayuhan lamang",
+              "walang may tungkulin"
+            ],
+            "correct_answer": "lahat ng Pilipino"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- **Animation:** frames shown quickly\n- Small changes = smooth · more frames = smoother · shorter wait = faster\n- Scratch: costumes + next costume + wait + forever\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Animation makes pictures look like they ___.",
+            "options": [
+              "move",
+              "disappear forever",
+              "turn into sound",
+              "print"
+            ],
+            "correct_answer": "move"
+          },
+          {
+            "question": "A single picture in an animation is a ___.",
+            "options": [
+              "frame",
+              "button",
+              "file name",
+              "keyboard"
+            ],
+            "correct_answer": "frame"
+          },
+          {
+            "question": "What should change between frames for smooth motion?",
+            "options": [
+              "only a little",
+              "everything, all at once",
+              "nothing at all",
+              "the whole background"
+            ],
+            "correct_answer": "only a little"
+          },
+          {
+            "question": "Which is a paper animation tool?",
+            "options": [
+              "flipbook",
+              "printer",
+              "mouse",
+              "speaker"
+            ],
+            "correct_answer": "flipbook"
+          },
+          {
+            "question": "In Scratch, a sprite's different pictures are its ___.",
+            "options": [
+              "costumes",
+              "backdrops only",
+              "sounds",
+              "variables"
+            ],
+            "correct_answer": "costumes"
+          },
+          {
+            "question": "To make a sprite's animation speed up, you should ___.",
+            "options": [
+              "shorten the wait",
+              "make the wait much longer",
+              "delete all costumes",
+              "add a stop block"
+            ],
+            "correct_answer": "shorten the wait"
+          },
+          {
+            "question": "To make an animation smoother, you should ___.",
+            "options": [
+              "add more frames",
+              "remove most frames",
+              "use only one frame",
+              "make frames blank"
+            ],
+            "correct_answer": "add more frames"
+          },
+          {
+            "question": "Which block repeats the costume changes without stopping?",
+            "options": [
+              "forever",
+              "say",
+              "stop all",
+              "hide"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "A bird animation has wings up, then wings down. What does it show?",
+            "options": [
+              "flapping",
+              "sleeping",
+              "swimming",
+              "nothing"
+            ],
+            "correct_answer": "flapping"
+          },
+          {
+            "question": "Which block makes the sprite wait between costume changes?",
+            "options": [
+              "wait (0.2) seconds",
+              "next costume",
+              "when this sprite clicked",
+              "show"
+            ],
+            "correct_answer": "wait (0.2) seconds"
+          },
+          {
+            "question": "Which app can make an animation using many slides?",
+            "options": [
+              "a presentation app",
+              "a calculator",
+              "a clock app",
+              "a dictionary"
+            ],
+            "correct_answer": "a presentation app"
+          },
+          {
+            "question": "Why plan the frames before animating?",
+            "options": [
+              "to know what changes in each frame",
+              "to make the computer slower",
+              "to use more electricity",
+              "no reason"
+            ],
+            "correct_answer": "to know what changes in each frame"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 4)\n\n- Basahin ang label · unahin ang manipis na tela · kuwelyo, manggas, harapan · isabit agad\n- Itayo ang plantsa · hugutin pagkatapos · tuyong kamay · humingi ng tulong\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan nakasulat ang tamang init sa pamamalantsa?",
+            "options": [
+              "sa label ng damit",
+              "sa pinto ng aparador",
+              "sa takip ng kaldero",
+              "sa sapatos"
+            ],
+            "correct_answer": "sa label ng damit"
+          },
+          {
+            "question": "Alin ang dapat huling plantsahin?",
+            "options": [
+              "makapal na tela",
+              "manipis na tela",
+              "seda o silk",
+              "kurtinang manipis"
+            ],
+            "correct_answer": "makapal na tela"
+          },
+          {
+            "question": "Ano ang gamit ng spray ng tubig?",
+            "options": [
+              "pinapadali ang pag-alis ng gusot",
+              "pinapadumi ang damit",
+              "pinapainit ang plantsa",
+              "wala"
+            ],
+            "correct_answer": "pinapadali ang pag-alis ng gusot"
+          },
+          {
+            "question": "Ano ang gagawin agad pagkatapos plantsahin ang damit?",
+            "options": [
+              "isabit sa hanger",
+              "itupi nang basa at ilagay sa sahig",
+              "ibalik sa labahan",
+              "itapon"
+            ],
+            "correct_answer": "isabit sa hanger"
+          },
+          {
+            "question": "Bakit itinatayo ang plantsa kapag hindi ginagamit?",
+            "options": [
+              "para hindi masunog ang damit o plantsahan",
+              "para mas mabilis itong lumamig at masira",
+              "para mukhang maganda sa mesa",
+              "walang dahilan"
+            ],
+            "correct_answer": "para hindi masunog ang damit o plantsahan"
+          },
+          {
+            "question": "Kailan dapat hugutin ang plantsa?",
+            "options": [
+              "pagkatapos gamitin",
+              "habang namamalantsa pa",
+              "bago pa ito isaksak",
+              "hindi kailanman"
+            ],
+            "correct_answer": "pagkatapos gamitin"
+          },
+          {
+            "question": "Ano ang maaaring mangyari kung basa ang kamay sa saksakan?",
+            "options": [
+              "makuryente",
+              "lilinis ang plantsa",
+              "mas iinit ang damit",
+              "wala"
+            ],
+            "correct_answer": "makuryente"
+          },
+          {
+            "question": "Aling bahagi ng polo ang inuuna?",
+            "options": [
+              "kuwelyo",
+              "laylayan ng pantalon",
+              "sintas",
+              "tali ng sombrero"
+            ],
+            "correct_answer": "kuwelyo"
+          },
+          {
+            "question": "Bakit inihihiwalay ang damit ayon sa tela?",
+            "options": [
+              "iba-iba ang tamang init",
+              "para mas maraming oras ang magamit",
+              "para mapagod ka agad",
+              "wala"
+            ],
+            "correct_answer": "iba-iba ang tamang init"
+          },
+          {
+            "question": "Sino ang dapat kasama ng batang namamalantsa sa unang pagkakataon?",
+            "options": [
+              "nakatatanda",
+              "kaklase na hindi pa marunong",
+              "sanggol na kapatid",
+              "walang kailangan"
+            ],
+            "correct_answer": "nakatatanda"
+          },
+          {
+            "question": "Ano ang mangyayari kung masyadong mainit ang plantsa sa manipis na tela?",
+            "options": [
+              "maaaring masunog ito",
+              "lalo itong kikinis nang walang problema",
+              "magiging mas makapal ito",
+              "wala"
+            ],
+            "correct_answer": "maaaring masunog ito"
+          },
+          {
+            "question": "Ano ang tawag sa kagamitang nagpapakinis ng damit?",
+            "options": [
+              "plantsa",
+              "walis",
+              "kaldero",
+              "sandok"
+            ],
+            "correct_answer": "plantsa"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Iba-iba ang wika, relihiyon, kultura at kakayahan — pantay-pantay tayo\n- Huwag manukso · makinig at matuto · isali ang lahat · maging patas\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dapat gawin sa kaklaseng iba ang wika?",
+            "options": [
+              "igalang at makipagkaibigan",
+              "gayahin siya para pagtawanan",
+              "iwasan siya buong taon",
+              "asarin"
+            ],
+            "correct_answer": "igalang at makipagkaibigan"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang?",
+            "options": [
+              "pagsali sa lahat sa laro",
+              "panunukso sa itsura ng iba",
+              "pagpili lang ng kapareho mo",
+              "pang-iinsulto"
+            ],
+            "correct_answer": "pagsali sa lahat sa laro"
+          },
+          {
+            "question": "May kaklase kang may kapansanan sa pandinig. Paano mo siya matutulungan?",
+            "options": [
+              "magsalita nang malinaw at nakaharap sa kaniya",
+              "sumigaw nang malakas sa tainga niya",
+              "huwag na siyang kausapin kahit kailan",
+              "pagtawanan siya"
+            ],
+            "correct_answer": "magsalita nang malinaw at nakaharap sa kaniya"
+          },
+          {
+            "question": "Iba ang pagkain sa bahay ng kaibigan mo. Ano ang gagawin mo?",
+            "options": [
+              "igalang at subukan nang magalang",
+              "sabihing kadiri ang kanilang pagkain",
+              "umalis agad nang walang paalam",
+              "magreklamo"
+            ],
+            "correct_answer": "igalang at subukan nang magalang"
+          },
+          {
+            "question": "Bakit masaya ang grupong magkakaiba?",
+            "options": [
+              "maraming bagong natututunan",
+              "dahil laging nag-aaway ang mga miyembro",
+              "dahil walang nakikinig sa isa't isa",
+              "hindi ito masaya"
+            ],
+            "correct_answer": "maraming bagong natututunan"
+          },
+          {
+            "question": "Ano ang dapat sabihin sa tumutukso sa iba?",
+            "options": [
+              "\"Huwag nating tuksuhin, hindi iyan tama.\"",
+              "\"Sige, dagdagan mo pa!\"",
+              "\"Nakakatawa nga iyan!\"",
+              "Wala"
+            ],
+            "correct_answer": "\"Huwag nating tuksuhin, hindi iyan tama.\""
+          },
+          {
+            "question": "Alin ang halimbawa ng pagkakaiba sa relihiyon?",
+            "options": [
+              "Kristiyano at Muslim",
+              "mangga at bayabas sa puno",
+              "bola at raketa",
+              "lapis at pambura"
+            ],
+            "correct_answer": "Kristiyano at Muslim"
+          },
+          {
+            "question": "Ano ang patas na pagtrato?",
+            "options": [
+              "pareho ang respeto sa lahat",
+              "mas mabait sa mga kaibigan lang",
+              "masungit sa mga bagong kaklase",
+              "wala"
+            ],
+            "correct_answer": "pareho ang respeto sa lahat"
+          },
+          {
+            "question": "Paano mo maipapakita na tanggap mo ang kultura ng iba?",
+            "options": [
+              "matuto tungkol dito nang may respeto",
+              "pagtawanan ang kanilang mga kaugalian",
+              "sabihing mas magaling ang sa iyo",
+              "umiwas"
+            ],
+            "correct_answer": "matuto tungkol dito nang may respeto"
+          },
+          {
+            "question": "Ano ang mararamdaman ng batang laging hindi isinasali?",
+            "options": [
+              "malungkot",
+              "masaya at proud sa sarili",
+              "excited at puno ng sigla",
+              "wala"
+            ],
+            "correct_answer": "malungkot"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa pagkakaiba-iba?",
+            "options": [
+              "pagbibigay ng palayaw na nanunukso",
+              "pakikinig sa ibang opinyon",
+              "pagbati sa kaibigang ibang relihiyon",
+              "pagsali sa lahat"
+            ],
+            "correct_answer": "pagbibigay ng palayaw na nanunukso"
+          },
+          {
+            "question": "Ano ang pinakamahalagang tandaan tungkol sa pagkakaiba-iba?",
+            "options": [
+              "pantay-pantay ang halaga ng bawat tao",
+              "mas mahalaga ang kapareho mo",
+              "dapat pare-pareho ang lahat ng tao",
+              "wala"
+            ],
+            "correct_answer": "pantay-pantay ang halaga ng bawat tao"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Pahiyas (kiping) · Sinulog (Cebu) · MassKara (masks, Bacolod) · Panagbenga (flowers, Baguio)\n- Plan: choose → research → sketch → materials → make and present\n- Use color, shape, pattern and balance\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which festival is held in Bacolod?",
+            "options": [
+              "MassKara",
+              "Pahiyas",
+              "Panagbenga",
+              "Sinulog"
+            ],
+            "correct_answer": "MassKara"
+          },
+          {
+            "question": "Which festival is held in Lucban, Quezon?",
+            "options": [
+              "Pahiyas",
+              "MassKara",
+              "Panagbenga",
+              "Sinulog"
+            ],
+            "correct_answer": "Pahiyas"
+          },
+          {
+            "question": "Which festival honors the Santo Niño in Cebu?",
+            "options": [
+              "Sinulog",
+              "Pahiyas",
+              "Panagbenga",
+              "MassKara"
+            ],
+            "correct_answer": "Sinulog"
+          },
+          {
+            "question": "Which festival is called the Flower Festival?",
+            "options": [
+              "Panagbenga",
+              "MassKara",
+              "Pahiyas",
+              "Sinulog"
+            ],
+            "correct_answer": "Panagbenga"
+          },
+          {
+            "question": "What do you make after researching the festival?",
+            "options": [
+              "a sketch",
+              "the final presentation",
+              "a speech about another topic",
+              "nothing"
+            ],
+            "correct_answer": "a sketch"
+          },
+          {
+            "question": "Repeating shapes or colors in art makes a ___.",
+            "options": [
+              "pattern",
+              "mistake",
+              "blank page",
+              "shadow"
+            ],
+            "correct_answer": "pattern"
+          },
+          {
+            "question": "Which is a good material to reuse in festival art?",
+            "options": [
+              "old magazines",
+              "new plastic bags bought just to throw away",
+              "food that is still good to eat",
+              "nothing"
+            ],
+            "correct_answer": "old magazines"
+          },
+          {
+            "question": "Why sketch before making the final artwork?",
+            "options": [
+              "to plan and fix ideas",
+              "to waste paper and time",
+              "to skip the research step",
+              "no reason"
+            ],
+            "correct_answer": "to plan and fix ideas"
+          },
+          {
+            "question": "What would you draw for a MassKara artwork?",
+            "options": [
+              "colorful smiling masks",
+              "snowmen and pine trees",
+              "rice fields at night",
+              "cars"
+            ],
+            "correct_answer": "colorful smiling masks"
+          },
+          {
+            "question": "What would you draw for a Panagbenga artwork?",
+            "options": [
+              "flower floats",
+              "smiling masks",
+              "kiping on houses",
+              "boats"
+            ],
+            "correct_answer": "flower floats"
+          },
+          {
+            "question": "Which art element is about equal weight on both sides?",
+            "options": [
+              "balance",
+              "pattern",
+              "texture",
+              "color"
+            ],
+            "correct_answer": "balance"
+          },
+          {
+            "question": "What should you do with your finished artwork?",
+            "options": [
+              "present it and explain it",
+              "hide it so no one sees",
+              "throw it away right away",
+              "tear it"
+            ],
+            "correct_answer": "present it and explain it"
+          }
+        ]
+      }
+    }
+  }
+}

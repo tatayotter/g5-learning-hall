@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-03-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Adverbs of Manner, Place and Time",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word is an adverb of manner?",
+          "options": [
+            "slowly",
+            "yesterday at noon",
+            "inside the house",
+            "a slow turtle"
+          ],
+          "correct_answer": "slowly"
+        },
+        {
+          "tier": 1,
+          "question": "Which word is an adverb of place?",
+          "options": [
+            "nearby",
+            "bravely and proudly",
+            "last Sunday",
+            "a happy child"
+          ],
+          "correct_answer": "nearby"
+        },
+        {
+          "tier": 2,
+          "question": "\"The bell rang early.\" What kind of adverb is \"early\"?",
+          "options": [
+            "time",
+            "place, telling where it rang",
+            "manner, telling how it rang",
+            "a noun naming a thing"
+          ],
+          "correct_answer": "time"
+        },
+        {
+          "tier": 2,
+          "question": "\"The children waited patiently outside.\" Which word tells HOW?",
+          "options": [
+            "patiently",
+            "outside the gate",
+            "children",
+            "waited for an hour"
+          ],
+          "correct_answer": "patiently"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses an adverb of place?",
+          "options": [
+            "The puppy sleeps upstairs.",
+            "The puppy sleeps quietly every night.",
+            "The puppy slept yesterday after lunch.",
+            "The puppy is small and brown."
+          ],
+          "correct_answer": "The puppy sleeps upstairs."
+        },
+        {
+          "tier": 3,
+          "question": "Choose the best adverb: \"The firefighters worked ___ to save the house.\"",
+          "options": [
+            "bravely",
+            "yesterday morning at seven",
+            "downstairs in the basement",
+            "a brave man"
+          ],
+          "correct_answer": "bravely"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Rounding Decimals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Round 5.3 to the nearest whole number.",
+          "options": [
+            "5",
+            "6",
+            "5.5",
+            "53"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 1,
+          "question": "Round 2.78 to the nearest tenth.",
+          "options": [
+            "2.8",
+            "2.7",
+            "3.0",
+            "2.0"
+          ],
+          "correct_answer": "2.8"
+        },
+        {
+          "tier": 2,
+          "question": "Round 4.55 to the nearest tenth.",
+          "options": [
+            "4.6",
+            "4.5",
+            "5.0",
+            "4.0"
+          ],
+          "correct_answer": "4.6"
+        },
+        {
+          "tier": 2,
+          "question": "Round 7.064 to the nearest hundredth.",
+          "options": [
+            "7.06",
+            "7.07",
+            "7.1",
+            "7.0"
+          ],
+          "correct_answer": "7.06"
+        },
+        {
+          "tier": 3,
+          "question": "A bag of rice weighs 2.46 kg. Round to the nearest tenth.",
+          "options": [
+            "2.5 kg",
+            "2.4 kg",
+            "3.0 kg",
+            "2.0 kg"
+          ],
+          "correct_answer": "2.5 kg"
+        },
+        {
+          "tier": 3,
+          "question": "Which number does NOT round to 3 (nearest whole)?",
+          "options": [
+            "3.5",
+            "2.5",
+            "3.4",
+            "2.9"
+          ],
+          "correct_answer": "3.5"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Mito at Epiko: Paghahambing",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong akda ang nagpapaliwanag ng pinagmulan ng mga bagay?",
+          "options": [
+            "mito",
+            "epiko tungkol sa isang bayani",
+            "balita sa diyaryo kahapon",
+            "patalastas sa telebisyon"
+          ],
+          "correct_answer": "mito"
+        },
+        {
+          "tier": 1,
+          "question": "Ang Biag ni Lam-ang ay isang ___.",
+          "options": [
+            "epiko",
+            "mito tungkol sa mga diyos",
+            "bugtong na may sagot",
+            "liham sa kaibigan"
+          ],
+          "correct_answer": "epiko"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang mga tauhan sa \"Si Malakas at si Maganda\"?",
+          "options": [
+            "unang lalaki at babae",
+            "isang bayaning may espada at kalasag",
+            "dalawang hayop na nag-aaway",
+            "mga guro"
+          ],
+          "correct_answer": "unang lalaki at babae"
+        },
+        {
+          "tier": 2,
+          "question": "Paano naiiba ang epiko sa mito?",
+          "options": [
+            "tungkol sa kabayanihan ang epiko",
+            "tungkol sa pinagmulan ng araw ang epiko",
+            "walang tauhan ang epiko kahit isa",
+            "pareho sila"
+          ],
+          "correct_answer": "tungkol sa kabayanihan ang epiko"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pagkakatulad ng mito at epiko?",
+          "options": [
+            "parehong nagpapakita ng kultura",
+            "parehong isinulat sa kompyuter ngayon",
+            "parehong tungkol sa robot at makina",
+            "wala silang pagkakatulad"
+          ],
+          "correct_answer": "parehong nagpapakita ng kultura"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit madalas may pambihirang lakas ang bayani sa epiko?",
+          "options": [
+            "para ipakita ang tapang at kabayanihan",
+            "para matakot ang lahat ng bumabasa",
+            "para maging nakakatawa ang kuwento",
+            "walang dahilan"
+          ],
+          "correct_answer": "para ipakita ang tapang at kabayanihan"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Staying Safe in Extreme Weather",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What should you do when there is a strong typhoon?",
+          "options": [
+            "stay indoors",
+            "go swimming at the beach with friends",
+            "climb a tall tree to watch",
+            "fly a kite outside"
+          ],
+          "correct_answer": "stay indoors"
+        },
+        {
+          "tier": 1,
+          "question": "Which belongs in a go bag?",
+          "options": [
+            "drinking water",
+            "a large television set",
+            "a heavy bag of toys",
+            "a potted plant"
+          ],
+          "correct_answer": "drinking water"
+        },
+        {
+          "tier": 2,
+          "question": "What should you do if floodwater enters your street?",
+          "options": [
+            "move to higher ground",
+            "play and swim in the water",
+            "walk through it barefoot to school",
+            "wait near the river"
+          ],
+          "correct_answer": "move to higher ground"
+        },
+        {
+          "tier": 2,
+          "question": "Why unplug appliances during a thunderstorm?",
+          "options": [
+            "lightning can damage them",
+            "so they work faster during the storm",
+            "so the storm goes away sooner",
+            "no reason at all"
+          ],
+          "correct_answer": "lightning can damage them"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best way to stay safe on a very hot day?",
+          "options": [
+            "drink water and stay in the shade",
+            "run around in the sun at noon",
+            "wear thick clothes and a jacket",
+            "skip water all day"
+          ],
+          "correct_answer": "drink water and stay in the shade"
+        },
+        {
+          "tier": 3,
+          "question": "Your family must leave home because of a flood. Why is a go bag ready by the door helpful?",
+          "options": [
+            "you can leave quickly with what you need",
+            "it makes the flood stop sooner",
+            "it keeps the house from getting wet",
+            "it is not helpful at all"
+          ],
+          "correct_answer": "you can leave quickly with what you need"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Hamon at Oportunidad ng Bansa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ang bagyo ay isang ___ ng bansa.",
+          "options": [
+            "hamon",
+            "oportunidad para sa turismo",
+            "produkto na ibinebenta",
+            "pista sa probinsiya"
+          ],
+          "correct_answer": "hamon"
+        },
+        {
+          "tier": 1,
+          "question": "Ang turismo ay isang ___.",
+          "options": [
+            "oportunidad",
+            "kalamidad na sumisira",
+            "uri ng polusyon sa hangin",
+            "problema sa trapiko"
+          ],
+          "correct_answer": "oportunidad"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang likas na yaman ng bansa?",
+          "options": [
+            "dagat at kagubatan",
+            "cellphone na gawa sa pabrika",
+            "mga kotse sa kalsada",
+            "mga gusali sa lungsod"
+          ],
+          "correct_answer": "dagat at kagubatan"
+        },
+        {
+          "tier": 2,
+          "question": "Paano makatutulong ang bata sa pag-unlad ng bansa?",
+          "options": [
+            "mag-aral nang mabuti",
+            "mag-aksaya ng tubig at kuryente araw-araw",
+            "magtapon ng basura sa ilog",
+            "huwag pumasok sa paaralan"
+          ],
+          "correct_answer": "mag-aral nang mabuti"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong ang pagbili ng produktong Pilipino?",
+          "options": [
+            "umuunlad ang lokal na negosyo",
+            "nalulugi ang mga magsasaka at negosyante",
+            "tumataas ang presyo ng lahat",
+            "wala itong epekto"
+          ],
+          "correct_answer": "umuunlad ang lokal na negosyo"
+        },
+        {
+          "tier": 3,
+          "question": "Paano magiging oportunidad ang isang hamon tulad ng basura?",
+          "options": [
+            "gawing recycled na produkto",
+            "itapon sa dagat para mawala",
+            "sunugin sa bakuran tuwing gabi",
+            "pabayaan na lang ito"
+          ],
+          "correct_answer": "gawing recycled na produkto"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making a Simple Animation",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a frame in animation?",
+          "options": [
+            "one picture",
+            "a sound that plays at the start",
+            "the name of the file you saved",
+            "the computer's keyboard"
+          ],
+          "correct_answer": "one picture"
+        },
+        {
+          "tier": 1,
+          "question": "Which tool lets you flip pages to see drawings move?",
+          "options": [
+            "flipbook",
+            "calculator on a phone",
+            "music player with headphones",
+            "a printer with paper"
+          ],
+          "correct_answer": "flipbook"
+        },
+        {
+          "tier": 2,
+          "question": "In Scratch, which block switches to the sprite's next picture?",
+          "options": [
+            "next costume",
+            "play sound until done",
+            "say hello for 2 seconds",
+            "go to x: 0 y: 0"
+          ],
+          "correct_answer": "next costume"
+        },
+        {
+          "tier": 2,
+          "question": "What happens if you make the wait between costumes longer?",
+          "options": [
+            "the animation gets slower",
+            "the animation gets much faster",
+            "the sprite disappears from the stage",
+            "the sound gets louder"
+          ],
+          "correct_answer": "the animation gets slower"
+        },
+        {
+          "tier": 3,
+          "question": "Why do small changes between frames make motion look smooth?",
+          "options": [
+            "our eyes blend the pictures together",
+            "the computer adds sound to each frame",
+            "big changes are not allowed",
+            "small changes are louder"
+          ],
+          "correct_answer": "our eyes blend the pictures together"
+        },
+        {
+          "tier": 3,
+          "question": "A sprite has 4 costumes. \"repeat 8: next costume\" runs. How many times does it go through all 4?",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "32"
+          ],
+          "correct_answer": "2"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pamamalantsa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ginagamit sa pamamalantsa?",
+          "options": [
+            "plantsa",
+            "walis tingting sa bakuran",
+            "kaldero sa kusina",
+            "sandok at kawali"
+          ],
+          "correct_answer": "plantsa"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat basahin bago mamalantsa?",
+          "options": [
+            "label ng damit",
+            "pangalan ng tindahan ng damit",
+            "resipe ng ulam",
+            "kalendaryo"
+          ],
+          "correct_answer": "label ng damit"
+        },
+        {
+          "tier": 2,
+          "question": "Aling tela ang uunahin?",
+          "options": [
+            "manipis",
+            "makapal na maong at kumot",
+            "basang tuwalya galing labahan",
+            "lahat nang sabay"
+          ],
+          "correct_answer": "manipis"
+        },
+        {
+          "tier": 2,
+          "question": "Paano ilalagay ang plantsa kapag hindi ginagamit?",
+          "options": [
+            "nakatayo",
+            "nakadapa sa ibabaw ng damit",
+            "nakabaligtad sa sahig",
+            "nakapatong sa kama"
+          ],
+          "correct_answer": "nakatayo"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hinuhugot ang plantsa pagkatapos gamitin?",
+          "options": [
+            "para maiwasan ang sunog",
+            "para mas uminit ito kinabukasan",
+            "para mas mabilis itong masira",
+            "walang dahilan"
+          ],
+          "correct_answer": "para maiwasan ang sunog"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong umuusok ang manipis na damit habang pinaplantsa. Ano ang dapat gawin?",
+          "options": [
+            "iangat ang plantsa at hinaan ang init",
+            "ituloy at diinan pa lalo",
+            "iwanan ang plantsa sa damit",
+            "buhusan ng maraming tubig ang saksakan"
+          ],
+          "correct_answer": "iangat ang plantsa at hinaan ang init"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paggalang sa Pagkakaiba-iba",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang dapat gawin sa pagkakaiba-iba ng tao?",
+          "options": [
+            "igalang",
+            "tuksuhin ang mga naiiba sa iyo",
+            "iwasan ang mga naiiba",
+            "pagtawanan sila"
+          ],
+          "correct_answer": "igalang"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang halimbawa ng pagkakaiba sa kultura?",
+          "options": [
+            "iba-ibang pagkain at kasuotan",
+            "iisang uri ng tsinelas sa tindahan na binili sa palengke",
+            "parehong kulay ng lapis sa kahon",
+            "isang bola lamang"
+          ],
+          "correct_answer": "iba-ibang pagkain at kasuotan"
+        },
+        {
+          "tier": 2,
+          "question": "May kaklase kang bagong lipat mula Mindanao. Ano ang gagawin mo?",
+          "options": [
+            "makipagkaibigan at alamin ang kaniyang kultura",
+            "huwag siyang isali sa inyong grupo",
+            "tuksuhin ang kaniyang punto",
+            "layuan siya"
+          ],
+          "correct_answer": "makipagkaibigan at alamin ang kaniyang kultura"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat manukso tungkol sa itsura?",
+          "options": [
+            "nakasasakit ito ng damdamin",
+            "dahil nakakatawa ito para sa lahat",
+            "dahil masaya ang tinutukso",
+            "walang dahilan"
+          ],
+          "correct_answer": "nakasasakit ito ng damdamin"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo maipapakita ang paggalang sa kaklaseng may kapansanan?",
+          "options": [
+            "isali siya at tulungan kung kailangan",
+            "sabihing hindi siya puwedeng sumali sa kahit anong laro sa klase",
+            "pagtawanan ang kaniyang kalagayan",
+            "iwasan siya"
+          ],
+          "correct_answer": "isali siya at tulungan kung kailangan"
+        },
+        {
+          "tier": 3,
+          "question": "Sa pangkatang gawain, ayaw ng isang kagrupo na isali ang batang iba ang relihiyon. Ano ang pinakamabuting gawin?",
+          "options": [
+            "ipaliwanag na pantay ang lahat at isali siya",
+            "sumang-ayon at huwag siyang isali",
+            "umalis ka na rin sa grupo",
+            "manahimik na lang"
+          ],
+          "correct_answer": "ipaliwanag na pantay ang lahat at isali siya"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Planning a Festival Artwork",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which festival uses colorful kiping?",
+          "options": [
+            "Pahiyas",
+            "MassKara with masks",
+            "Panagbenga with flowers",
+            "Sinulog in Cebu"
+          ],
+          "correct_answer": "Pahiyas"
+        },
+        {
+          "tier": 1,
+          "question": "Which festival is famous for smiling masks?",
+          "options": [
+            "MassKara",
+            "Pahiyas in Lucban",
+            "Panagbenga in Baguio",
+            "a birthday party"
+          ],
+          "correct_answer": "MassKara"
+        },
+        {
+          "tier": 2,
+          "question": "What is a sketch?",
+          "options": [
+            "a first simple drawing",
+            "the final painted poster in a frame",
+            "a list of all festival dates",
+            "a costume for dancing"
+          ],
+          "correct_answer": "a first simple drawing"
+        },
+        {
+          "tier": 2,
+          "question": "Why research a festival before making art?",
+          "options": [
+            "to learn its colors and symbols",
+            "to copy a classmate's finished work",
+            "to skip the planning step",
+            "to use more paper"
+          ],
+          "correct_answer": "to learn its colors and symbols"
+        },
+        {
+          "tier": 3,
+          "question": "Which art element is a design that repeats?",
+          "options": [
+            "pattern",
+            "balance on both sides",
+            "one single big shape",
+            "a blank space"
+          ],
+          "correct_answer": "pattern"
+        },
+        {
+          "tier": 3,
+          "question": "You want to make Panagbenga art using recycled items. Which plan is best?",
+          "options": [
+            "cut flower shapes from old magazines",
+            "buy new plastic to throw away later",
+            "use food that is still good to eat",
+            "skip materials and just talk"
+          ],
+          "correct_answer": "cut flower shapes from old magazines"
+        }
+      ]
+    }
+  }
+}
