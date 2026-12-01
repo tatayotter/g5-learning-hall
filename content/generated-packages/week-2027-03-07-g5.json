@@ -1,0 +1,2266 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-03-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🖥️ English — Planning a Slideshow\n\nA **slideshow** uses **slides** to share information with an audience. 🎤\n\n## 📝 Planning Steps\n1. **Know your topic and audience** — Who will watch?\n2. **Make an outline** — title slide, main points, conclusion\n3. **One main idea per slide** 💡\n4. **Use few words** — short phrases or bullet points\n5. **Add pictures** that match the idea 🖼️\n6. **Practice** speaking with your slides\n\n## ✅ Good Slide Tips\n- **Big, readable** text\n- **Simple** colors with good contrast\n- **6 lines or fewer** per slide\n- Don't **read** every word — **explain**!\n\n**Key words:** slideshow, slide, outline, audience, bullet point",
+        "quiz": [
+          {
+            "question": "What is a slideshow?",
+            "options": [
+              "slides used to share information",
+              "a long essay written on one page",
+              "a song played during recess",
+              "a board game"
+            ],
+            "correct_answer": "slides used to share information"
+          },
+          {
+            "question": "What should you know first when planning?",
+            "options": [
+              "your topic and audience",
+              "the color of your shoes on the day",
+              "how many pages your notebook has",
+              "the time"
+            ],
+            "correct_answer": "your topic and audience"
+          },
+          {
+            "question": "How many main ideas should each slide have?",
+            "options": [
+              "one",
+              "ten or more",
+              "none at all",
+              "as many as fit"
+            ],
+            "correct_answer": "one"
+          },
+          {
+            "question": "What should the first slide be?",
+            "options": [
+              "the title slide",
+              "the conclusion and thank-you slide",
+              "a slide full of tiny words",
+              "a blank slide"
+            ],
+            "correct_answer": "the title slide"
+          },
+          {
+            "question": "Slide text should be ___.",
+            "options": [
+              "short",
+              "as long as a full page of a book",
+              "written in very tiny letters",
+              "in many colors"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "What are bullet points?",
+            "options": [
+              "short phrases in a list",
+              "long paragraphs with many sentences",
+              "pictures of bullets and toys",
+              "page numbers"
+            ],
+            "correct_answer": "short phrases in a list"
+          },
+          {
+            "question": "Why add pictures to slides?",
+            "options": [
+              "to help explain the idea",
+              "to cover all the words so no one reads them",
+              "to make the file bigger for no reason",
+              "no reason"
+            ],
+            "correct_answer": "to help explain the idea"
+          },
+          {
+            "question": "Which is a good slide tip?",
+            "options": [
+              "use big, readable text",
+              "use 20 lines of tiny text per slide",
+              "use red text on a red background",
+              "use no title"
+            ],
+            "correct_answer": "use big, readable text"
+          },
+          {
+            "question": "What should you do before presenting?",
+            "options": [
+              "practice",
+              "skip practicing to save time",
+              "delete half of the slides",
+              "sleep"
+            ],
+            "correct_answer": "practice"
+          },
+          {
+            "question": "While presenting, you should ___.",
+            "options": [
+              "explain the points",
+              "read every word with your back to the audience",
+              "stay silent and let slides play",
+              "leave"
+            ],
+            "correct_answer": "explain the points"
+          },
+          {
+            "question": "What helps you put slides in order?",
+            "options": [
+              "an outline",
+              "a calculator",
+              "a dictionary",
+              "a map"
+            ],
+            "correct_answer": "an outline"
+          },
+          {
+            "question": "What is the last slide usually?",
+            "options": [
+              "a conclusion",
+              "the title",
+              "a random picture",
+              "a blank page"
+            ],
+            "correct_answer": "a conclusion"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📊 Mathematics — Reading Line and Bar Graphs\n\n## 📊 Bar Graph\nUses **bars** to **compare** amounts.\n| Fruit | Pupils |\n|---|---|\n| Mango | 12 |\n| Banana | 8 |\n| Apple | 5 |\n- **Tallest bar** = most (Mango) · **shortest** = least (Apple)\n\n## 📈 Line Graph\nUses **points joined by lines** to show **change over time**.\n| Day | Mon | Tue | Wed | Thu |\n|---|---|---|---|---|\n| Rain (mm) | 10 | 15 | 5 | 20 |\n- Line **goes up** = increase · **goes down** = decrease\n\n## 🔍 Parts\n**Title**, **labels** on each axis, **scale** (the numbers)\n\n**Key words:** bar graph, line graph, axis, scale, trend",
+        "quiz": [
+          {
+            "question": "What does a bar graph mainly do?",
+            "options": [
+              "compares amounts",
+              "shows a map of the city",
+              "lists words in ABC order",
+              "tells a story"
+            ],
+            "correct_answer": "compares amounts"
+          },
+          {
+            "question": "What does a line graph mainly show?",
+            "options": [
+              "change over time",
+              "the shape of a country on a map",
+              "which word is the longest",
+              "a recipe"
+            ],
+            "correct_answer": "change over time"
+          },
+          {
+            "question": "In the fruit graph, which fruit has the most pupils?",
+            "options": [
+              "mango",
+              "banana",
+              "apple",
+              "grapes"
+            ],
+            "correct_answer": "mango"
+          },
+          {
+            "question": "In the fruit graph, which fruit has the fewest pupils?",
+            "options": [
+              "apple",
+              "mango",
+              "banana",
+              "they are equal"
+            ],
+            "correct_answer": "apple"
+          },
+          {
+            "question": "How many more pupils chose mango than banana?",
+            "options": [
+              "4",
+              "12",
+              "20",
+              "8"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "How many pupils chose a fruit in all?",
+            "options": [
+              "25",
+              "20",
+              "12",
+              "17"
+            ],
+            "correct_answer": "25"
+          },
+          {
+            "question": "In the rain graph, which day had the most rain?",
+            "options": [
+              "Thursday",
+              "Monday",
+              "Tuesday",
+              "Wednesday"
+            ],
+            "correct_answer": "Thursday"
+          },
+          {
+            "question": "From Tuesday to Wednesday, the rain ___.",
+            "options": [
+              "decreased",
+              "increased",
+              "stayed the same",
+              "doubled"
+            ],
+            "correct_answer": "decreased"
+          },
+          {
+            "question": "How much rain fell on Tuesday?",
+            "options": [
+              "15 mm",
+              "10 mm",
+              "5 mm",
+              "20 mm"
+            ],
+            "correct_answer": "15 mm"
+          },
+          {
+            "question": "The numbers along the side of a graph are called the ___.",
+            "options": [
+              "scale",
+              "title",
+              "legend picture",
+              "bar"
+            ],
+            "correct_answer": "scale"
+          },
+          {
+            "question": "When a line goes up from left to right, it shows ___.",
+            "options": [
+              "an increase",
+              "a decrease",
+              "no change at all",
+              "an error"
+            ],
+            "correct_answer": "an increase"
+          },
+          {
+            "question": "What does a graph's title tell you?",
+            "options": [
+              "what the graph is about",
+              "the name of the person who drew it",
+              "the date you were born",
+              "nothing"
+            ],
+            "correct_answer": "what the graph is about"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📰 Filipino — Pahayagan at Magasin Bilang Sanggunian\n\n## 📰 Pahayagan (Newspaper)\n- Lumalabas **araw-araw**\n- May **balita, editoryal, isports, lifestyle, anunsiyo**\n- Halimbawa: *Philippine Daily Inquirer, Philippine Star, Abante*\n\n## 📖 Magasin (Magazine)\n- Lumalabas **lingguhan o buwanan**\n- Mas **makulay**, mas **mahahabang artikulo**\n- Tungkol sa isang **paksa** (agham, kalusugan, kabataan)\n\n## 🔍 Paano Gamitin Bilang Sanggunian?\n1. Tingnan ang **petsa** — bago ba?\n2. Basahin ang **pamagat** at **ulo ng balita**\n3. Tandaan ang **pangalan ng pahayagan/magasin**, **may-akda**, at **petsa**\n4. **Ihambing** sa ibang sanggunian\n\n**Mahahalagang salita:** pahayagan, magasin, sanggunian, ulo ng balita",
+        "quiz": [
+          {
+            "question": "Ano ang pahayagan?",
+            "options": [
+              "babasahing may balita na lumalabas araw-araw",
+              "isang aklat ng mga tula na binabasa tuwing Pasko",
+              "isang laruan na gawa sa papel",
+              "isang mapa"
+            ],
+            "correct_answer": "babasahing may balita na lumalabas araw-araw"
+          },
+          {
+            "question": "Gaano kadalas lumalabas ang magasin?",
+            "options": [
+              "lingguhan o buwanan",
+              "bawat oras ng araw",
+              "isang beses bawat sampung taon",
+              "hindi kailanman"
+            ],
+            "correct_answer": "lingguhan o buwanan"
+          },
+          {
+            "question": "Ano ang ulo ng balita?",
+            "options": [
+              "pamagat ng balita",
+              "larawan ng sumulat sa likod ng diyaryo",
+              "presyo ng diyaryo",
+              "huling pahina"
+            ],
+            "correct_answer": "pamagat ng balita"
+          },
+          {
+            "question": "Aling bahagi ng pahayagan ang nagbibigay ng opinyon ng patnugot?",
+            "options": [
+              "editoryal",
+              "isports",
+              "anunsiyo",
+              "komiks"
+            ],
+            "correct_answer": "editoryal"
+          },
+          {
+            "question": "Bakit mahalaga ang petsa ng pahayagan?",
+            "options": [
+              "para malaman kung bago ang impormasyon",
+              "para malaman kung ilang pahina ito",
+              "para malaman ang presyo ng papel",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "para malaman kung bago ang impormasyon"
+          },
+          {
+            "question": "Alin ang dapat itala kapag ginamit ang pahayagan bilang sanggunian?",
+            "options": [
+              "pangalan, may-akda at petsa",
+              "kulay ng papel at ng tinta",
+              "bigat ng buong pahayagan",
+              "wala"
+            ],
+            "correct_answer": "pangalan, may-akda at petsa"
+          },
+          {
+            "question": "Ano ang pagkakaiba ng magasin sa pahayagan?",
+            "options": [
+              "mas makulay at mas mahaba ang artikulo ng magasin",
+              "mas madalas lumabas ang magasin kaysa pahayagan",
+              "walang larawan ang magasin kahit isa",
+              "pareho sila"
+            ],
+            "correct_answer": "mas makulay at mas mahaba ang artikulo ng magasin"
+          },
+          {
+            "question": "Saang bahagi ng pahayagan makikita ang resulta ng laro?",
+            "options": [
+              "isports",
+              "editoryal",
+              "balitang pandaigdig",
+              "anunsiyo"
+            ],
+            "correct_answer": "isports"
+          },
+          {
+            "question": "Bakit dapat ihambing ang pahayagan sa ibang sanggunian?",
+            "options": [
+              "para matiyak na tama ang impormasyon",
+              "para lumaki ang sanaysay mo nang walang dahilan",
+              "para kopyahin ang lahat ng salita",
+              "walang dahilan"
+            ],
+            "correct_answer": "para matiyak na tama ang impormasyon"
+          },
+          {
+            "question": "Gusto mong malaman ang tungkol sa kalusugan ng kabataan. Alin ang angkop?",
+            "options": [
+              "magasin tungkol sa kalusugan",
+              "magasin tungkol sa mga kotse at motor",
+              "komiks na nakakatawa",
+              "kalendaryo"
+            ],
+            "correct_answer": "magasin tungkol sa kalusugan"
+          },
+          {
+            "question": "Ano ang anunsiyo?",
+            "options": [
+              "paunawa o patalastas",
+              "balita tungkol sa isang laro",
+              "opinyon ng patnugot sa isang isyu",
+              "tula"
+            ],
+            "correct_answer": "paunawa o patalastas"
+          },
+          {
+            "question": "Ano ang unang dapat tingnan sa pahayagan bilang sanggunian?",
+            "options": [
+              "petsa",
+              "kulay ng larawan sa harap",
+              "dami ng patalastas sa loob",
+              "presyo"
+            ],
+            "correct_answer": "petsa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌍☀️ Science — Earth's Revolution: The Year\n\n**Revolution** = the Earth **travels around the Sun**. 🔄\n\n## ⏰ How Long?\nOne trip around the Sun = about **365¼ days** = **1 year**\n- The extra ¼ day adds up → every **4 years** we have a **leap year** (366 days, with **February 29**) 📅\n\n## 🔄 Rotation vs Revolution\n| | Rotation | Revolution |\n|---|---|---|\n| Motion | spinning on its axis | moving around the Sun |\n| Time | 24 hours | 365¼ days |\n| Causes | day and night | the year (and seasons) |\n\n## 🌏 Tilt and Seasons\nThe Earth is **tilted** (about 23.5°). As it revolves, different places get **more or less direct sunlight** → **seasons**.\n\n**Key words:** revolution, orbit, year, leap year, tilt",
+        "quiz": [
+          {
+            "question": "What is the Earth's revolution?",
+            "options": [
+              "moving around the Sun",
+              "spinning like a top on its axis",
+              "the Moon moving around the Earth",
+              "a volcano erupting"
+            ],
+            "correct_answer": "moving around the Sun"
+          },
+          {
+            "question": "How long does one revolution take?",
+            "options": [
+              "about 365¼ days",
+              "about 24 hours",
+              "about 30 days",
+              "about 7 days"
+            ],
+            "correct_answer": "about 365¼ days"
+          },
+          {
+            "question": "What does one revolution make?",
+            "options": [
+              "one year",
+              "one day",
+              "one hour",
+              "one week"
+            ],
+            "correct_answer": "one year"
+          },
+          {
+            "question": "How many days are in a leap year?",
+            "options": [
+              "366",
+              "365",
+              "364",
+              "360"
+            ],
+            "correct_answer": "366"
+          },
+          {
+            "question": "How often is there a leap year?",
+            "options": [
+              "every 4 years",
+              "every year",
+              "every 10 years",
+              "every 100 days"
+            ],
+            "correct_answer": "every 4 years"
+          },
+          {
+            "question": "Which date only appears in a leap year?",
+            "options": [
+              "February 29",
+              "December 25",
+              "January 1",
+              "June 12"
+            ],
+            "correct_answer": "February 29"
+          },
+          {
+            "question": "Why do we have leap years?",
+            "options": [
+              "the extra ¼ day adds up",
+              "the Sun gets bigger every 4 years",
+              "the Moon stops moving every 4 years",
+              "no reason"
+            ],
+            "correct_answer": "the extra ¼ day adds up"
+          },
+          {
+            "question": "What is the path of the Earth around the Sun called?",
+            "options": [
+              "orbit",
+              "axis",
+              "equator",
+              "shadow"
+            ],
+            "correct_answer": "orbit"
+          },
+          {
+            "question": "What does rotation cause?",
+            "options": [
+              "day and night",
+              "the year",
+              "leap years",
+              "earthquakes"
+            ],
+            "correct_answer": "day and night"
+          },
+          {
+            "question": "What causes seasons in many countries?",
+            "options": [
+              "the Earth's tilt as it revolves",
+              "the Earth getting closer to the Moon",
+              "clouds covering the Sun for months",
+              "the wind"
+            ],
+            "correct_answer": "the Earth's tilt as it revolves"
+          },
+          {
+            "question": "About how many degrees is the Earth tilted?",
+            "options": [
+              "23.5°",
+              "90°",
+              "0°",
+              "180°"
+            ],
+            "correct_answer": "23.5°"
+          },
+          {
+            "question": "Which takes longer?",
+            "options": [
+              "revolution",
+              "rotation",
+              "one day",
+              "one hour"
+            ],
+            "correct_answer": "revolution"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 👩 Araling Panlipunan — Kababaihan sa Katipunan\n\nHindi lang kalalakihan ang lumaban sa **Katipunan**! Malaki ang ambag ng **kababaihan**. 💪\n\n## 🌟 Mga Bayaning Babae\n- **Gregoria de Jesus** — **\"Lakambini ng Katipunan\"**; asawa ni Bonifacio; nag-ingat ng mga **dokumento** at **selyo**\n- **Melchora Aquino (Tandang Sora)** — **\"Ina ng Katipunan\"**; nag-alaga at nagpakain sa sugatang Katipunero sa edad na **84** 🍲\n- **Marina Dizon** — kalihim ng sangay ng kababaihan; nagtago ng mga **lihim na dokumento**\n- **Teresa Magbanua** — **\"Joan of Arc ng Visayas\"**; namuno sa labanan\n\n## 🛡️ Mga Ambag\n- **Nagtago** ng mga dokumento at armas\n- **Nag-alaga** ng sugatan\n- **Nagbantay** sa mga pulong habang nagsasayawan para malinlang ang mga Espanyol 💃\n- **Lumaban** sa digmaan\n\n**Mahahalagang salita:** Katipunan, Lakambini, Tandang Sora, ambag",
+        "quiz": [
+          {
+            "question": "Sino ang tinaguriang \"Lakambini ng Katipunan\"?",
+            "options": [
+              "Gregoria de Jesus",
+              "Melchora Aquino",
+              "Teresa Magbanua",
+              "Gabriela Silang"
+            ],
+            "correct_answer": "Gregoria de Jesus"
+          },
+          {
+            "question": "Sino ang tinaguriang \"Ina ng Katipunan\"?",
+            "options": [
+              "Melchora Aquino",
+              "Gregoria de Jesus",
+              "Marina Dizon",
+              "Josefa Llanes Escoda"
+            ],
+            "correct_answer": "Melchora Aquino"
+          },
+          {
+            "question": "Ano ang ginawa ni Tandang Sora para sa Katipunan?",
+            "options": [
+              "nag-alaga at nagpakain sa sugatan",
+              "sumulat ng mga nobela sa Espanya",
+              "namuno sa hukbong-dagat ng Amerika",
+              "nagtayo ng paaralan"
+            ],
+            "correct_answer": "nag-alaga at nagpakain sa sugatan"
+          },
+          {
+            "question": "Ilang taon si Tandang Sora nang tumulong sa Katipunan?",
+            "options": [
+              "84",
+              "24",
+              "44",
+              "14"
+            ],
+            "correct_answer": "84"
+          },
+          {
+            "question": "Sino ang asawa ni Andres Bonifacio?",
+            "options": [
+              "Gregoria de Jesus",
+              "Melchora Aquino",
+              "Teresa Magbanua",
+              "Marina Dizon"
+            ],
+            "correct_answer": "Gregoria de Jesus"
+          },
+          {
+            "question": "Ano ang iningatan ni Gregoria de Jesus?",
+            "options": [
+              "mga dokumento at selyo ng Katipunan",
+              "mga alahas at pera ng mga Espanyol na nakatago sa palasyo",
+              "mga barko ng Katipunan sa dagat",
+              "mga hayop"
+            ],
+            "correct_answer": "mga dokumento at selyo ng Katipunan"
+          },
+          {
+            "question": "Sino ang tinaguriang \"Joan of Arc ng Visayas\"?",
+            "options": [
+              "Teresa Magbanua",
+              "Gregoria de Jesus",
+              "Melchora Aquino",
+              "Marina Dizon"
+            ],
+            "correct_answer": "Teresa Magbanua"
+          },
+          {
+            "question": "Paano tumulong ang kababaihan sa lihim na pulong?",
+            "options": [
+              "nagsasayawan para malinlang ang mga Espanyol",
+              "nagsusumbong sa mga Espanyol tungkol sa pulong",
+              "natutulog habang may pulong",
+              "umaalis sa bayan"
+            ],
+            "correct_answer": "nagsasayawan para malinlang ang mga Espanyol"
+          },
+          {
+            "question": "Ano ang ginawa ni Marina Dizon?",
+            "options": [
+              "nagtago ng lihim na dokumento",
+              "nagpatayo ng simbahan sa Maynila",
+              "naging pangulo ng bansa",
+              "nagluto lang"
+            ],
+            "correct_answer": "nagtago ng lihim na dokumento"
+          },
+          {
+            "question": "Ano ang aral mula sa kababaihan ng Katipunan?",
+            "options": [
+              "kahit sino ay makatutulong sa bayan",
+              "lalaki lang ang may ambag sa kasaysayan",
+              "hindi mahalaga ang kababaihan",
+              "wala"
+            ],
+            "correct_answer": "kahit sino ay makatutulong sa bayan"
+          },
+          {
+            "question": "Alin ang HINDI ambag ng kababaihan sa Katipunan?",
+            "options": [
+              "pagsuko sa mga Espanyol",
+              "pagtatago ng armas ng mga Katipunero",
+              "pag-aalaga sa sugatan",
+              "paglaban sa digmaan"
+            ],
+            "correct_answer": "pagsuko sa mga Espanyol"
+          },
+          {
+            "question": "Bakit mahalagang kilalanin ang kababaihan sa Katipunan?",
+            "options": [
+              "malaki rin ang kanilang ambag sa kalayaan",
+              "dahil wala silang naitulong kahit kaunti ng ibang bayani",
+              "para lang may maisaulo sa pagsusulit",
+              "hindi mahalaga"
+            ],
+            "correct_answer": "malaki rin ang kanilang ambag sa kalayaan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🐞 EPP (ICT) — Debugging: Finding and Fixing Mistakes\n\nA **bug** is a **mistake** in a program. **Debugging** means **finding and fixing** it! 🔧\n\n## 🔍 Debugging Steps\n1. **Run** the program and **watch** what happens 👀\n2. **Compare** with what **should** happen\n3. **Find** the block or line that is wrong\n4. **Fix** one thing at a time\n5. **Test** again ✅\n\n## 🐛 Common Bugs\n- **Wrong order** of blocks\n- **Wrong number** (move 100 instead of 10)\n- **Missing event** (no \"when green flag clicked\")\n- **Loop never ends** or runs the wrong number of times\n\n## 💡 Tips\n- Stay **calm** — bugs are normal!\n- **Read** your code slowly, step by step\n\n**Key words:** bug, debugging, test, error",
+        "quiz": [
+          {
+            "question": "What is a bug in programming?",
+            "options": [
+              "a mistake in a program",
+              "a small insect that lives inside the keyboard",
+              "a new game you can download",
+              "a printer"
+            ],
+            "correct_answer": "a mistake in a program"
+          },
+          {
+            "question": "What is debugging?",
+            "options": [
+              "finding and fixing mistakes",
+              "adding as many new bugs as possible",
+              "deleting the whole program at once",
+              "turning off the computer"
+            ],
+            "correct_answer": "finding and fixing mistakes"
+          },
+          {
+            "question": "What is the first step in debugging?",
+            "options": [
+              "run the program and watch",
+              "delete everything and start over at once",
+              "blame the computer and give up",
+              "close the app"
+            ],
+            "correct_answer": "run the program and watch"
+          },
+          {
+            "question": "After fixing a bug, what should you do?",
+            "options": [
+              "test again",
+              "stop and never run it again",
+              "add more bugs to check",
+              "shout"
+            ],
+            "correct_answer": "test again"
+          },
+          {
+            "question": "A sprite moves too far. What might be wrong?",
+            "options": [
+              "the number in the move block",
+              "the color of the stage background",
+              "the name of the project file",
+              "the mouse"
+            ],
+            "correct_answer": "the number in the move block"
+          },
+          {
+            "question": "Nothing happens when the flag is clicked. What is likely missing?",
+            "options": [
+              "when green flag clicked",
+              "a costume with a hat",
+              "a sound effect",
+              "a backdrop"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "The sprite says \"Goodbye\" before \"Hello.\" What kind of bug is this?",
+            "options": [
+              "wrong order",
+              "wrong color",
+              "too many sprites",
+              "missing sound"
+            ],
+            "correct_answer": "wrong order"
+          },
+          {
+            "question": "Why fix one thing at a time?",
+            "options": [
+              "to know which change worked",
+              "to make debugging take much longer",
+              "to confuse yourself on purpose",
+              "no reason"
+            ],
+            "correct_answer": "to know which change worked"
+          },
+          {
+            "question": "How should you feel about bugs?",
+            "options": [
+              "calm, because they are normal",
+              "angry, because they mean you failed",
+              "scared to ever code again",
+              "nothing"
+            ],
+            "correct_answer": "calm, because they are normal"
+          },
+          {
+            "question": "A loop should run 5 times but runs 10. What should you check?",
+            "options": [
+              "the number in the repeat block",
+              "the color of the sprite",
+              "the size of the stage",
+              "the speaker"
+            ],
+            "correct_answer": "the number in the repeat block"
+          },
+          {
+            "question": "Which is a good debugging habit?",
+            "options": [
+              "read the code step by step",
+              "guess randomly without reading",
+              "change many blocks at once",
+              "give up"
+            ],
+            "correct_answer": "read the code step by step"
+          },
+          {
+            "question": "Debugging helps programs ___.",
+            "options": [
+              "work correctly",
+              "break more often",
+              "become slower and harder to use",
+              "stop"
+            ],
+            "correct_answer": "work correctly"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔧 EPP — Pagpaplano ng Proyektong Pagkukumpuni\n\nBago magkumpuni, kailangan ng **maayos na plano**! 📝\n\n## 📋 Mga Bahagi ng Plano\n1. **Pangalan ng proyekto** — hal., *Pagkukumpuni ng Upuang Kahoy* 🪑\n2. **Layunin** — ano ang gusto mong mangyari?\n3. **Mga materyales** — pako, pandikit, liha, pintura\n4. **Mga kagamitan** — martilyo, distornilyador, lagari\n5. **Mga hakbang** — sunod-sunod na gagawin\n6. **Tantiyang gastos** 💰\n7. **Pag-iingat** — guwantes, salaming pangkaligtasan 🧤\n\n## ✅ Pagtataya\nPagkatapos, **suriin**: Maayos na ba? Matibay na ba?\n\n**Mahahalagang salita:** plano, layunin, materyales, kagamitan, tantiyang gastos",
+        "quiz": [
+          {
+            "question": "Bakit kailangan ng plano bago magkumpuni?",
+            "options": [
+              "para maayos at ligtas ang gawain",
+              "para mas matagal at magulo ang gawain",
+              "para masayang ang materyales",
+              "hindi kailangan"
+            ],
+            "correct_answer": "para maayos at ligtas ang gawain"
+          },
+          {
+            "question": "Ano ang layunin sa plano?",
+            "options": [
+              "ang gustong mangyari sa proyekto",
+              "ang listahan ng mga pangalan ng kaklase",
+              "ang presyo ng meryenda",
+              "ang kulay ng damit"
+            ],
+            "correct_answer": "ang gustong mangyari sa proyekto"
+          },
+          {
+            "question": "Alin ang materyales?",
+            "options": [
+              "pako",
+              "martilyo",
+              "distornilyador",
+              "lagari"
+            ],
+            "correct_answer": "pako"
+          },
+          {
+            "question": "Alin ang kagamitan?",
+            "options": [
+              "martilyo",
+              "pintura",
+              "pako",
+              "pandikit"
+            ],
+            "correct_answer": "martilyo"
+          },
+          {
+            "question": "Ano ang tantiyang gastos?",
+            "options": [
+              "halagang inaasahang magagastos",
+              "halagang kikitain sa pagbebenta ng upuan",
+              "utang sa kaibigan",
+              "presyo ng bahay"
+            ],
+            "correct_answer": "halagang inaasahang magagastos"
+          },
+          {
+            "question": "Ano ang dapat isuot para sa kaligtasan?",
+            "options": [
+              "guwantes at salaming pangkaligtasan",
+              "tsinelas at sando lamang",
+              "pinakamagandang damit pang-party",
+              "wala"
+            ],
+            "correct_answer": "guwantes at salaming pangkaligtasan"
+          },
+          {
+            "question": "Bakit sunod-sunod ang mga hakbang sa plano?",
+            "options": [
+              "para malinaw ang gagawin",
+              "para malito ang gagawa ng proyekto",
+              "para humaba lang ang papel",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malinaw ang gagawin"
+          },
+          {
+            "question": "Ano ang ginagawa pagkatapos ng proyekto?",
+            "options": [
+              "suriin kung maayos at matibay",
+              "itapon agad ang naayos na gamit",
+              "kalimutan na ang proyekto",
+              "sirain ulit"
+            ],
+            "correct_answer": "suriin kung maayos at matibay"
+          },
+          {
+            "question": "Ano ang gamit ng liha?",
+            "options": [
+              "pakinisin ang kahoy",
+              "pukpukin ang pako",
+              "sukatin ang haba",
+              "putulin ang kahoy"
+            ],
+            "correct_answer": "pakinisin ang kahoy"
+          },
+          {
+            "question": "Ano ang maaaring proyektong pagkukumpuni?",
+            "options": [
+              "pag-aayos ng sirang upuan",
+              "pagluluto ng adobo para sa hapunan",
+              "pagtatanim ng gulay sa bakuran",
+              "paglalaba"
+            ],
+            "correct_answer": "pag-aayos ng sirang upuan"
+          },
+          {
+            "question": "Bakit isinusulat ang mga materyales?",
+            "options": [
+              "para handa ang lahat bago magsimula",
+              "para may mabasa lang habang naghihintay",
+              "para hindi na kailangan ang mga ito",
+              "walang dahilan"
+            ],
+            "correct_answer": "para handa ang lahat bago magsimula"
+          },
+          {
+            "question": "Sino ang dapat kasama ng bata sa paggamit ng lagari?",
+            "options": [
+              "nakatatanda",
+              "nakababatang kapatid",
+              "kaibigang hindi pa marunong",
+              "walang kailangan"
+            ],
+            "correct_answer": "nakatatanda"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ✅ GMRC — Pagiging Responsable sa Gawain\n\nAng **responsableng tao** ay **tumutupad** sa kaniyang **tungkulin** nang **maayos at sa tamang oras**. ⏰\n\n## 🏠 Sa Bahay\n- **Ligpitin** ang sariling gamit\n- **Gawin** ang nakatakdang gawaing-bahay 🧹\n\n## 🏫 Sa Paaralan\n- **Ipasa** ang takdang-aralin sa **tamang oras**\n- **Gawin** ang bahagi mo sa **pangkatang gawain**\n- **Alagaan** ang gamit ng paaralan\n\n## 🙋 Kapag Nagkamali\n- **Aminin** ang pagkakamali\n- **Itama** ito\n- **Huwag isisi** sa iba\n\n## 🌟 Bunga\n**Tiwala** ng iba, **tagumpay**, at **pagiging maaasahan**.\n\n**Mahahalagang salita:** responsable, tungkulin, maaasahan, pag-amin",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng responsable?",
+            "options": [
+              "tumutupad sa tungkulin",
+              "laging nagdadahilan para hindi gumawa",
+              "ipinapasa ang trabaho sa iba palagi",
+              "natutulog"
+            ],
+            "correct_answer": "tumutupad sa tungkulin"
+          },
+          {
+            "question": "Alin ang responsableng gawain sa bahay?",
+            "options": [
+              "pagliligpit ng sariling gamit",
+              "pag-iwan ng kalat para linisin ng iba",
+              "pagtulog habang naglilinis ang pamilya",
+              "pagrereklamo"
+            ],
+            "correct_answer": "pagliligpit ng sariling gamit"
+          },
+          {
+            "question": "Kailan dapat ipasa ang takdang-aralin?",
+            "options": [
+              "sa tamang oras",
+              "kahit kailan mo gusto, kahit huli na",
+              "hindi na kailangang ipasa kahit kailan",
+              "sa susunod na taon"
+            ],
+            "correct_answer": "sa tamang oras"
+          },
+          {
+            "question": "Sa pangkatang gawain, ano ang dapat mong gawin?",
+            "options": [
+              "gawin ang iyong bahagi",
+              "hayaan ang iba na gumawa ng lahat",
+              "magtago habang nagtatrabaho ang grupo",
+              "magreklamo"
+            ],
+            "correct_answer": "gawin ang iyong bahagi"
+          },
+          {
+            "question": "Nabasag mo ang baso. Ano ang responsableng gawin?",
+            "options": [
+              "aminin at linisin",
+              "itago ang bubog at manahimik",
+              "isisi sa kapatid mo",
+              "umalis"
+            ],
+            "correct_answer": "aminin at linisin"
+          },
+          {
+            "question": "Bakit hindi dapat isisi sa iba ang sariling mali?",
+            "options": [
+              "hindi ito tapat at makatarungan",
+              "dahil mas madali ito at walang masasaktan",
+              "dahil iyon ang gawain ng responsable",
+              "walang dahilan"
+            ],
+            "correct_answer": "hindi ito tapat at makatarungan"
+          },
+          {
+            "question": "Ano ang bunga ng pagiging responsable?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng mga kaibigan at pamilya",
+              "pagkawala ng lahat ng kaibigan",
+              "wala"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng maaasahan?",
+            "options": [
+              "mapagkakatiwalaan",
+              "laging nawawala kapag kailangan",
+              "hindi tumutupad sa pangako",
+              "tamad"
+            ],
+            "correct_answer": "mapagkakatiwalaan"
+          },
+          {
+            "question": "Napunit mo ang hiniram na aklat. Ano ang dapat gawin?",
+            "options": [
+              "sabihin sa may-ari at ayusin o palitan",
+              "ibalik nang tahimik at umasang hindi mapansin",
+              "itapon ang aklat at sabihing nawala",
+              "itago"
+            ],
+            "correct_answer": "sabihin sa may-ari at ayusin o palitan"
+          },
+          {
+            "question": "Paano mo aalagaan ang gamit ng paaralan?",
+            "options": [
+              "gamitin nang maayos",
+              "sulatan at sirain ang mga upuan",
+              "iwanang bukas ang gripo",
+              "magkalat"
+            ],
+            "correct_answer": "gamitin nang maayos"
+          },
+          {
+            "question": "Alin ang HINDI pagiging responsable?",
+            "options": [
+              "pagpapabaya sa tungkulin",
+              "pagtatapos ng gawain",
+              "pag-amin sa pagkakamali",
+              "pagtupad sa pangako"
+            ],
+            "correct_answer": "pagpapabaya sa tungkulin"
+          },
+          {
+            "question": "Nakalimutan mong gawin ang gawaing-bahay. Ano ang tamang gawin?",
+            "options": [
+              "gawin ito agad at humingi ng paumanhin",
+              "magkunwaring hindi mo alam na may gawain",
+              "utusan ang nakababatang kapatid",
+              "matulog"
+            ],
+            "correct_answer": "gawin ito agad at humingi ng paumanhin"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 💃 MAPEH — Social Dance Mixers in 3/4 Time\n\n**Social dance mixers** are dances where **partners change** so everyone dances with **many people**! 🔄\n\n## 🎵 3/4 Time\n- **Three beats** in a measure: **ONE**-two-three, **ONE**-two-three\n- The **first beat is strong**\n- Feels like a **waltz** 🎶\n\n## 💃 Dances in 3/4 Time\n- **Waltz** — smooth, gliding steps\n- **Rigodon**-style and **Philippine folk dances** with waltz steps (e.g., **Balse**)\n\n## 👣 Basic Waltz Step\n1. **Step** forward (beat 1, strong)\n2. **Step** to the side (beat 2)\n3. **Close** feet together (beat 3)\n\n## 🤝 Mixer Manners\n- **Bow or curtsy** to your partner\n- **Smile** and **be polite** to every partner\n- **Move on** when it is time to change\n\n**Key words:** mixer, 3/4 time, waltz, beat, partner",
+        "quiz": [
+          {
+            "question": "What is a social dance mixer?",
+            "options": [
+              "a dance where partners change",
+              "a dance done alone in your room",
+              "a song with no beat at all",
+              "a cooking tool"
+            ],
+            "correct_answer": "a dance where partners change"
+          },
+          {
+            "question": "How many beats are in one measure of 3/4 time?",
+            "options": [
+              "3",
+              "4",
+              "2",
+              "6"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which beat is strong in 3/4 time?",
+            "options": [
+              "the first beat",
+              "the third beat only",
+              "none of the beats",
+              "all beats equally loud"
+            ],
+            "correct_answer": "the first beat"
+          },
+          {
+            "question": "Which dance is in 3/4 time?",
+            "options": [
+              "waltz",
+              "hip-hop with fast beats",
+              "a march for soldiers",
+              "tinikling in 2/4"
+            ],
+            "correct_answer": "waltz"
+          },
+          {
+            "question": "How do you count 3/4 time?",
+            "options": [
+              "ONE-two-three",
+              "ONE-two-three-four",
+              "ONE-two",
+              "ONE through ten"
+            ],
+            "correct_answer": "ONE-two-three"
+          },
+          {
+            "question": "What is the first step of a basic waltz?",
+            "options": [
+              "step forward",
+              "close feet together",
+              "jump in the air",
+              "sit down"
+            ],
+            "correct_answer": "step forward"
+          },
+          {
+            "question": "What is the last step of a basic waltz box?",
+            "options": [
+              "close feet together",
+              "step forward on beat 1",
+              "run in a circle",
+              "spin three times"
+            ],
+            "correct_answer": "close feet together"
+          },
+          {
+            "question": "Why do we change partners in a mixer?",
+            "options": [
+              "to dance with many people",
+              "to avoid dancing with anyone at all",
+              "to finish the song faster",
+              "no reason"
+            ],
+            "correct_answer": "to dance with many people"
+          },
+          {
+            "question": "What should you do before dancing with a new partner?",
+            "options": [
+              "bow or curtsy",
+              "turn your back on them",
+              "walk away without a word",
+              "laugh at them"
+            ],
+            "correct_answer": "bow or curtsy"
+          },
+          {
+            "question": "Which Philippine dance uses waltz steps?",
+            "options": [
+              "Balse",
+              "Tinikling with bamboo poles",
+              "Maglalatik with coconut shells",
+              "Itik-Itik"
+            ],
+            "correct_answer": "Balse"
+          },
+          {
+            "question": "A waltz feels ___.",
+            "options": [
+              "smooth and gliding",
+              "fast and jumpy like popcorn",
+              "stiff like a robot",
+              "silent"
+            ],
+            "correct_answer": "smooth and gliding"
+          },
+          {
+            "question": "What is good mixer manners?",
+            "options": [
+              "smile and be polite",
+              "refuse partners you don't know",
+              "step on your partner's feet on purpose",
+              "leave early"
+            ],
+            "correct_answer": "smile and be polite"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Know topic and audience → outline → one idea per slide → few words → pictures → practice\n- Big text, simple colors, 6 lines or fewer; explain, don't read\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Who are the people watching your slideshow?",
+            "options": [
+              "the audience",
+              "the authors of the slides",
+              "the computer makers",
+              "the printers"
+            ],
+            "correct_answer": "the audience"
+          },
+          {
+            "question": "What plan lists your slides in order?",
+            "options": [
+              "an outline",
+              "a receipt from the store",
+              "a weather report",
+              "a recipe"
+            ],
+            "correct_answer": "an outline"
+          },
+          {
+            "question": "How many lines of text should a slide have at most?",
+            "options": [
+              "about 6",
+              "about 40",
+              "about 100",
+              "as many as possible"
+            ],
+            "correct_answer": "about 6"
+          },
+          {
+            "question": "Which slide design is easiest to read?",
+            "options": [
+              "dark text on a light background",
+              "yellow text on a white background",
+              "tiny gray text on a black background",
+              "no text at all, only noise"
+            ],
+            "correct_answer": "dark text on a light background"
+          },
+          {
+            "question": "Which is the best slide title for a talk about frogs?",
+            "options": [
+              "The Life Cycle of a Frog",
+              "Here Is a Very Long Title About Many Things Including Frogs and Toads",
+              "Slide 1",
+              "Untitled"
+            ],
+            "correct_answer": "The Life Cycle of a Frog"
+          },
+          {
+            "question": "Why use short phrases instead of long paragraphs?",
+            "options": [
+              "they are easier to read",
+              "they make the slides harder to follow",
+              "they take longer to understand",
+              "no reason"
+            ],
+            "correct_answer": "they are easier to read"
+          },
+          {
+            "question": "What should a picture on a slide do?",
+            "options": [
+              "match the idea",
+              "have nothing to do with the topic",
+              "cover all the text so no one can read it",
+              "blink"
+            ],
+            "correct_answer": "match the idea"
+          },
+          {
+            "question": "What should you do while speaking with slides?",
+            "options": [
+              "face the audience and explain",
+              "turn your back and read every word",
+              "whisper so no one hears",
+              "skip all slides"
+            ],
+            "correct_answer": "face the audience and explain"
+          },
+          {
+            "question": "Which comes right after knowing your topic and audience?",
+            "options": [
+              "making an outline",
+              "presenting to the class",
+              "adding a thank-you slide",
+              "printing"
+            ],
+            "correct_answer": "making an outline"
+          },
+          {
+            "question": "Why practice before presenting?",
+            "options": [
+              "to speak smoothly and confidently",
+              "to make the slideshow longer",
+              "to forget what to say",
+              "no reason"
+            ],
+            "correct_answer": "to speak smoothly and confidently"
+          },
+          {
+            "question": "A slide has ten different ideas. What should you do?",
+            "options": [
+              "split it into several slides",
+              "make the text even smaller to fit",
+              "add more ideas to the slide",
+              "delete the title"
+            ],
+            "correct_answer": "split it into several slides"
+          },
+          {
+            "question": "What does the conclusion slide do?",
+            "options": [
+              "sums up the main points",
+              "introduces a brand-new topic",
+              "shows only the title again with no words",
+              "nothing"
+            ],
+            "correct_answer": "sums up the main points"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- **Bar graph:** compares amounts · **Line graph:** change over time\n- Read the title, labels and scale\n- Line up = increase · down = decrease\n\nPupils' favorite colors: Blue 10 · Red 7 · Green 4 · Yellow 9\nTemperature (°C): 8 AM 26 · 10 AM 29 · 12 NN 32 · 2 PM 31\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which graph is best to compare favorite colors?",
+            "options": [
+              "bar graph",
+              "line graph",
+              "a map",
+              "a clock"
+            ],
+            "correct_answer": "bar graph"
+          },
+          {
+            "question": "Which graph is best to show temperature through the day?",
+            "options": [
+              "line graph",
+              "bar graph",
+              "a calendar",
+              "a list"
+            ],
+            "correct_answer": "line graph"
+          },
+          {
+            "question": "Which color has the most votes?",
+            "options": [
+              "blue",
+              "red",
+              "green",
+              "yellow"
+            ],
+            "correct_answer": "blue"
+          },
+          {
+            "question": "Which color has the fewest votes?",
+            "options": [
+              "green",
+              "blue",
+              "red",
+              "yellow"
+            ],
+            "correct_answer": "green"
+          },
+          {
+            "question": "How many more votes did yellow get than red?",
+            "options": [
+              "2",
+              "9",
+              "16",
+              "7"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "How many pupils voted in all?",
+            "options": [
+              "30",
+              "20",
+              "10",
+              "25"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "What was the temperature at 10 AM?",
+            "options": [
+              "29°C",
+              "26°C",
+              "32°C",
+              "31°C"
+            ],
+            "correct_answer": "29°C"
+          },
+          {
+            "question": "When was it hottest?",
+            "options": [
+              "12 NN",
+              "8 AM",
+              "10 AM",
+              "2 PM"
+            ],
+            "correct_answer": "12 NN"
+          },
+          {
+            "question": "From 12 NN to 2 PM, the temperature ___.",
+            "options": [
+              "went down",
+              "went up",
+              "stayed the same",
+              "doubled"
+            ],
+            "correct_answer": "went down"
+          },
+          {
+            "question": "By how many degrees did it rise from 8 AM to 12 NN?",
+            "options": [
+              "6",
+              "32",
+              "3",
+              "58"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "What do the labels on a graph tell you?",
+            "options": [
+              "what each axis shows",
+              "the price of the paper",
+              "the name of the printer",
+              "nothing"
+            ],
+            "correct_answer": "what each axis shows"
+          },
+          {
+            "question": "Which two colors together have 14 votes?",
+            "options": [
+              "blue and green",
+              "red and yellow",
+              "blue and red",
+              "green and yellow"
+            ],
+            "correct_answer": "blue and green"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- **Pahayagan:** araw-araw · balita, editoryal, isports, anunsiyo\n- **Magasin:** lingguhan o buwanan · makulay · mahahabang artikulo sa isang paksa\n- Bilang sanggunian: tingnan ang petsa, itala ang pangalan, may-akda at petsa, ihambing\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang lumalabas araw-araw?",
+            "options": [
+              "pahayagan",
+              "magasin na buwanan",
+              "aklat ng kasaysayan",
+              "diksiyonaryo"
+            ],
+            "correct_answer": "pahayagan"
+          },
+          {
+            "question": "Alin ang karaniwang may mas makulay na larawan at mahahabang artikulo?",
+            "options": [
+              "magasin",
+              "pahayagan na lumalabas araw-araw",
+              "kalendaryo sa dingding",
+              "resibo"
+            ],
+            "correct_answer": "magasin"
+          },
+          {
+            "question": "Ano ang tawag sa pamagat ng isang balita?",
+            "options": [
+              "ulo ng balita",
+              "editoryal ng patnugot",
+              "anunsiyo ng tindahan",
+              "komiks"
+            ],
+            "correct_answer": "ulo ng balita"
+          },
+          {
+            "question": "Saan mo makikita ang opinyon ng pahayagan sa isang isyu?",
+            "options": [
+              "editoryal",
+              "isports",
+              "anunsiyo",
+              "pangalan ng pahayagan"
+            ],
+            "correct_answer": "editoryal"
+          },
+          {
+            "question": "Gusto mong malaman ang iskor ng laban kagabi. Saan ka titingin?",
+            "options": [
+              "sa pahinang isports",
+              "sa pahinang editoryal tungkol sa isyu",
+              "sa mga anunsiyo ng trabaho",
+              "sa komiks"
+            ],
+            "correct_answer": "sa pahinang isports"
+          },
+          {
+            "question": "Bakit dapat tingnan ang petsa ng magasin?",
+            "options": [
+              "para malaman kung napapanahon",
+              "para malaman ang bigat ng papel",
+              "para makita ang kulay ng pabalat",
+              "hindi kailangan"
+            ],
+            "correct_answer": "para malaman kung napapanahon"
+          },
+          {
+            "question": "Ano ang dapat isulat kapag kumuha ka ng impormasyon sa magasin?",
+            "options": [
+              "pamagat, may-akda at petsa",
+              "paboritong kulay ng sumulat",
+              "presyo ng magasin sa tindahan",
+              "wala"
+            ],
+            "correct_answer": "pamagat, may-akda at petsa"
+          },
+          {
+            "question": "Ano ang mabuting gawin kung magkaiba ang sinasabi ng dalawang pahayagan?",
+            "options": [
+              "maghanap pa ng ibang sanggunian",
+              "piliin ang may mas maraming larawan",
+              "huwag nang magbasa kahit kailan",
+              "maniwala agad"
+            ],
+            "correct_answer": "maghanap pa ng ibang sanggunian"
+          },
+          {
+            "question": "Aling magasin ang angkop sa ulat tungkol sa mga planeta?",
+            "options": [
+              "magasin pang-agham",
+              "magasin tungkol sa fashion at damit",
+              "magasin tungkol sa pagluluto ng kakanin",
+              "komiks"
+            ],
+            "correct_answer": "magasin pang-agham"
+          },
+          {
+            "question": "Nakakita ka ng \"Bili na! Sale ngayong Sabado\" sa pahayagan. Anong bahagi ito?",
+            "options": [
+              "anunsiyo",
+              "balita tungkol sa paligsahan",
+              "editoryal tungkol sa isang isyu",
+              "ulo ng balita"
+            ],
+            "correct_answer": "anunsiyo"
+          },
+          {
+            "question": "Alin ang HINDI bahagi ng pahayagan?",
+            "options": [
+              "kabanata ng nobela",
+              "balita tungkol sa pag-ibig",
+              "editoryal",
+              "isports"
+            ],
+            "correct_answer": "kabanata ng nobela"
+          },
+          {
+            "question": "Bakit mahusay na sanggunian ang pahayagan sa balita?",
+            "options": [
+              "napapanahon ang impormasyon",
+              "dahil luma na ang lahat ng laman",
+              "dahil puro komiks ang laman",
+              "hindi ito mahusay"
+            ],
+            "correct_answer": "napapanahon ang impormasyon"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Revolution:** Earth moves around the Sun in about 365¼ days = 1 year\n- **Leap year:** every 4 years, 366 days, February 29\n- **Rotation:** 24 hours → day and night\n- **Tilt (23.5°)** + revolution → seasons\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call the Earth's trip around the Sun?",
+            "options": [
+              "revolution",
+              "rotation",
+              "eclipse",
+              "erosion"
+            ],
+            "correct_answer": "revolution"
+          },
+          {
+            "question": "About how many days is one trip around the Sun?",
+            "options": [
+              "365¼",
+              "24",
+              "30",
+              "7"
+            ],
+            "correct_answer": "365¼"
+          },
+          {
+            "question": "How many days does a normal year have?",
+            "options": [
+              "365",
+              "366",
+              "360",
+              "300"
+            ],
+            "correct_answer": "365"
+          },
+          {
+            "question": "In a leap year, which month has 29 days?",
+            "options": [
+              "February",
+              "January",
+              "December",
+              "June"
+            ],
+            "correct_answer": "February"
+          },
+          {
+            "question": "Is 2028 a leap year? (2024 was one.)",
+            "options": [
+              "yes",
+              "no",
+              "only in December",
+              "nobody knows"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "The Earth's orbit is its ___.",
+            "options": [
+              "path around the Sun",
+              "spin on its own axis",
+              "shadow on the Moon",
+              "middle line around the globe"
+            ],
+            "correct_answer": "path around the Sun"
+          },
+          {
+            "question": "Which motion causes day and night?",
+            "options": [
+              "rotation",
+              "revolution",
+              "the Moon's orbit",
+              "wind"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "Which motion causes the year?",
+            "options": [
+              "revolution",
+              "rotation",
+              "tides",
+              "earthquakes"
+            ],
+            "correct_answer": "revolution"
+          },
+          {
+            "question": "What, together with revolution, causes seasons?",
+            "options": [
+              "the Earth's tilt",
+              "the Earth's size",
+              "the Moon's color",
+              "clouds"
+            ],
+            "correct_answer": "the Earth's tilt"
+          },
+          {
+            "question": "How long is one rotation?",
+            "options": [
+              "about 24 hours",
+              "about 365 days",
+              "about 1 month",
+              "about 1 week"
+            ],
+            "correct_answer": "about 24 hours"
+          },
+          {
+            "question": "A girl was born on February 29. How often is her real birthday on the calendar?",
+            "options": [
+              "every 4 years",
+              "every year",
+              "every month",
+              "never"
+            ],
+            "correct_answer": "every 4 years"
+          },
+          {
+            "question": "Which is longer: one rotation or one revolution?",
+            "options": [
+              "one revolution",
+              "one rotation",
+              "they are equal",
+              "neither"
+            ],
+            "correct_answer": "one revolution"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **Gregoria de Jesus:** Lakambini ng Katipunan · nag-ingat ng dokumento at selyo\n- **Melchora Aquino (Tandang Sora):** Ina ng Katipunan · nag-alaga ng sugatan sa edad 84\n- **Marina Dizon:** nagtago ng lihim na dokumento · **Teresa Magbanua:** Joan of Arc ng Visayas\n- Ambag: nagtago, nag-alaga, nagbantay, lumaban\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang Lakambini ng Katipunan?",
+            "options": [
+              "Gregoria de Jesus",
+              "Teresa Magbanua",
+              "Tandang Sora",
+              "Marina Dizon"
+            ],
+            "correct_answer": "Gregoria de Jesus"
+          },
+          {
+            "question": "Ano ang palayaw ni Melchora Aquino?",
+            "options": [
+              "Tandang Sora",
+              "Lakambini",
+              "Joan of Arc ng Visayas",
+              "Ina ng Wika"
+            ],
+            "correct_answer": "Tandang Sora"
+          },
+          {
+            "question": "Saan nagmula si Teresa Magbanua?",
+            "options": [
+              "Visayas",
+              "Ilocos",
+              "Batanes",
+              "Bicol"
+            ],
+            "correct_answer": "Visayas"
+          },
+          {
+            "question": "Ano ang ibinigay ni Tandang Sora sa mga Katipunero?",
+            "options": [
+              "pagkain at pag-aalaga",
+              "baril at kanyon mula Espanya",
+              "barko at eroplano",
+              "pera mula sa bangko"
+            ],
+            "correct_answer": "pagkain at pag-aalaga"
+          },
+          {
+            "question": "Paano nalilinlang ng kababaihan ang mga guwardiya-sibil?",
+            "options": [
+              "nagsasayawan habang may lihim na pulong",
+              "nagsusumbong sila sa mga Espanyol",
+              "umaalis sila sa bayan bago ang pulong",
+              "natutulog"
+            ],
+            "correct_answer": "nagsasayawan habang may lihim na pulong"
+          },
+          {
+            "question": "Ano ang naging tungkulin ni Gregoria de Jesus sa mga lihim na papeles?",
+            "options": [
+              "iningatan at itinago ang mga ito",
+              "sinunog niya ang lahat ng ito agad",
+              "ibinigay niya ito sa mga Espanyol",
+              "binasa nang malakas sa plaza"
+            ],
+            "correct_answer": "iningatan at itinago ang mga ito"
+          },
+          {
+            "question": "Sino ang naging kalihim ng sangay ng kababaihan at nagtago ng lihim na dokumento?",
+            "options": [
+              "Marina Dizon",
+              "Teresa Magbanua",
+              "Melchora Aquino",
+              "Gabriela Silang"
+            ],
+            "correct_answer": "Marina Dizon"
+          },
+          {
+            "question": "Sino ang namuno sa mga labanan sa Visayas?",
+            "options": [
+              "Teresa Magbanua",
+              "Marina Dizon",
+              "Gregoria de Jesus",
+              "Melchora Aquino"
+            ],
+            "correct_answer": "Teresa Magbanua"
+          },
+          {
+            "question": "Ano ang ipinakikita ng ambag ng kababaihan?",
+            "options": [
+              "lahat ay may papel sa paglaya ng bansa",
+              "lalaki lamang ang may kakayahang tumulong",
+              "hindi mahalaga ang tulong ng babae",
+              "wala"
+            ],
+            "correct_answer": "lahat ay may papel sa paglaya ng bansa"
+          },
+          {
+            "question": "Paano natin maipakikita ang paggalang sa mga bayaning babae?",
+            "options": [
+              "alamin at ikuwento ang kanilang ambag",
+              "kalimutan ang kanilang mga pangalan",
+              "sabihing hindi sila tunay na bayani",
+              "wala"
+            ],
+            "correct_answer": "alamin at ikuwento ang kanilang ambag"
+          },
+          {
+            "question": "Bakit mapanganib ang ginawa ni Tandang Sora?",
+            "options": [
+              "maaari siyang hulihin ng mga Espanyol",
+              "dahil maraming pagkain ang naubos niya",
+              "dahil napagod siya sa pagluluto",
+              "hindi ito mapanganib"
+            ],
+            "correct_answer": "maaari siyang hulihin ng mga Espanyol"
+          },
+          {
+            "question": "Ano ang aral sa atin ng kababaihan sa Katipunan?",
+            "options": [
+              "may magagawa ang bawat isa para sa bayan",
+              "bata at babae ay walang maitutulong",
+              "dapat manood lang sa gilid",
+              "wala"
+            ],
+            "correct_answer": "may magagawa ang bawat isa para sa bayan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **Bug** = mistake · **Debugging** = finding and fixing it\n- Run → compare → find → fix one thing → test again\n- Common bugs: wrong order, wrong number, missing event, wrong loop count\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A mistake in a program is called a ___.",
+            "options": [
+              "bug",
+              "sprite",
+              "folder",
+              "costume"
+            ],
+            "correct_answer": "bug"
+          },
+          {
+            "question": "What do we call finding and fixing mistakes?",
+            "options": [
+              "debugging",
+              "downloading",
+              "decorating",
+              "deleting"
+            ],
+            "correct_answer": "debugging"
+          },
+          {
+            "question": "What should you compare when debugging?",
+            "options": [
+              "what happens vs. what should happen",
+              "the colors of two different sprites",
+              "your code with a stranger's password",
+              "nothing"
+            ],
+            "correct_answer": "what happens vs. what should happen"
+          },
+          {
+            "question": "Your sprite should turn right but turns left. What should you check?",
+            "options": [
+              "the direction or turn block",
+              "the size of the backdrop you picked for the stage",
+              "the name of your computer",
+              "the sound volume"
+            ],
+            "correct_answer": "the direction or turn block"
+          },
+          {
+            "question": "A program never starts. Which block might be missing?",
+            "options": [
+              "the event hat block",
+              "a costume change",
+              "a sound block",
+              "a color effect"
+            ],
+            "correct_answer": "the event hat block"
+          },
+          {
+            "question": "\"repeat 3: say Hi\" should say Hi 5 times. What is the fix?",
+            "options": [
+              "change 3 to 5",
+              "delete the say block",
+              "add a forever loop",
+              "change Hi to Hello"
+            ],
+            "correct_answer": "change 3 to 5"
+          },
+          {
+            "question": "Why test again after a fix?",
+            "options": [
+              "to make sure it works",
+              "to find new things to delete",
+              "to make the program slower",
+              "no reason"
+            ],
+            "correct_answer": "to make sure it works"
+          },
+          {
+            "question": "A cat sprite eats the food before the food appears. What is the bug?",
+            "options": [
+              "wrong order of blocks",
+              "wrong color of food that the cat eats",
+              "too many sprites",
+              "missing sound"
+            ],
+            "correct_answer": "wrong order of blocks"
+          },
+          {
+            "question": "Which helps you spot a bug?",
+            "options": [
+              "reading code one step at a time",
+              "changing ten blocks at once",
+              "guessing without looking",
+              "closing the program"
+            ],
+            "correct_answer": "reading code one step at a time"
+          },
+          {
+            "question": "Why change one thing at a time?",
+            "options": [
+              "to know which change fixed it",
+              "to make it confusing for everyone",
+              "to waste time on purpose",
+              "no reason"
+            ],
+            "correct_answer": "to know which change fixed it"
+          },
+          {
+            "question": "Your friend's game has a bug. What is a kind thing to do?",
+            "options": [
+              "help them find it calmly",
+              "laugh and say they are bad at coding",
+              "delete their whole project",
+              "ignore them"
+            ],
+            "correct_answer": "help them find it calmly"
+          },
+          {
+            "question": "After debugging, a program should ___.",
+            "options": [
+              "work as planned",
+              "crash every time",
+              "have more mistakes",
+              "stop forever"
+            ],
+            "correct_answer": "work as planned"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 5)\n\n- Plano: pangalan · layunin · materyales · kagamitan · hakbang · tantiyang gastos · pag-iingat\n- Pagkatapos: suriin kung maayos at matibay\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang isinusulat sa plano ng proyekto?",
+            "options": [
+              "pangalan ng proyekto",
+              "tantiyang gastos ng meryenda",
+              "pangalan ng kapitbahay",
+              "resulta ng pagsusuri"
+            ],
+            "correct_answer": "pangalan ng proyekto"
+          },
+          {
+            "question": "Ano ang sinasabi ng layunin?",
+            "options": [
+              "ang gustong makamit",
+              "ang presyo ng bawat pako",
+              "ang mga kagamitang kailangan lang",
+              "wala"
+            ],
+            "correct_answer": "ang gustong makamit"
+          },
+          {
+            "question": "Ang pandikit at pintura ay mga ___.",
+            "options": [
+              "materyales",
+              "kagamitang tulad ng martilyo",
+              "hakbang sa plano",
+              "gastos sa pamasahe"
+            ],
+            "correct_answer": "materyales"
+          },
+          {
+            "question": "Ang distornilyador ay isang ___.",
+            "options": [
+              "kagamitan",
+              "materyales na nauubos",
+              "layunin ng proyekto",
+              "uri ng pintura"
+            ],
+            "correct_answer": "kagamitan"
+          },
+          {
+            "question": "Bakit isinasama ang tantiyang gastos?",
+            "options": [
+              "para malaman kung magkano ang kailangan",
+              "para malaman ang kulay ng pintura",
+              "para mapahaba ang plano",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malaman kung magkano ang kailangan"
+          },
+          {
+            "question": "Ano ang gamit ng salaming pangkaligtasan?",
+            "options": [
+              "protektahan ang mata",
+              "pagandahin ang itsura habang nagkukumpuni",
+              "makakita sa dilim",
+              "wala"
+            ],
+            "correct_answer": "protektahan ang mata"
+          },
+          {
+            "question": "Ano ang gagawin bago gamitin ang martilyo?",
+            "options": [
+              "suriin kung maayos ang hawakan",
+              "ipahiram agad sa maliit na bata",
+              "ihagis sa kaibigan",
+              "wala"
+            ],
+            "correct_answer": "suriin kung maayos ang hawakan"
+          },
+          {
+            "question": "Pagkatapos ayusin ang upuan, ano ang susuriin?",
+            "options": [
+              "kung matibay at ligtas na",
+              "kung anong kulay ang gusto ng kapatid",
+              "kung ilang pako ang natira sa kahon",
+              "wala"
+            ],
+            "correct_answer": "kung matibay at ligtas na"
+          },
+          {
+            "question": "Alin ang dapat unahin sa mga hakbang ng pag-aayos ng upuang umuuga?",
+            "options": [
+              "alamin kung aling bahagi ang maluwag",
+              "pinturahan agad ang buong upuan",
+              "itapon ang upuan",
+              "bumili ng bago"
+            ],
+            "correct_answer": "alamin kung aling bahagi ang maluwag"
+          },
+          {
+            "question": "Bakit hindi dapat laktawan ang pag-iingat sa plano?",
+            "options": [
+              "para walang masaktan",
+              "dahil mas mabilis matapos kapag walang ingat",
+              "dahil hindi mahalaga ang kaligtasan",
+              "walang dahilan"
+            ],
+            "correct_answer": "para walang masaktan"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang plano?",
+            "options": [
+              "maaaring magulo at masayang ang materyales",
+              "laging magiging perpekto ang proyekto",
+              "mas mura ang lahat ng gastos",
+              "wala"
+            ],
+            "correct_answer": "maaaring magulo at masayang ang materyales"
+          },
+          {
+            "question": "Ano ang gamit ng lagari?",
+            "options": [
+              "pumutol ng kahoy",
+              "pakinisin ang kahoy",
+              "magpukpok ng pako",
+              "sukatin ang haba"
+            ],
+            "correct_answer": "pumutol ng kahoy"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 GMRC — Friday Review (Grade 5)\n\n- Responsable: tumutupad sa tungkulin nang maayos at sa tamang oras\n- Bahay: ligpitin ang gamit · Paaralan: ipasa sa oras, gawin ang bahagi\n- Kapag nagkamali: aminin, itama, huwag isisi sa iba\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang responsable?",
+            "options": [
+              "si Mia na tapos ang gawain sa oras",
+              "si Leo na laging nagdadahilan",
+              "si Ana na ipinapasa sa iba ang trabaho",
+              "walang responsable"
+            ],
+            "correct_answer": "si Mia na tapos ang gawain sa oras"
+          },
+          {
+            "question": "Ano ang responsableng gawin sa sariling kalat?",
+            "options": [
+              "ligpitin ito",
+              "iwanan para linisin ng nanay",
+              "itago sa ilalim ng kama",
+              "itapon sa labas ng bintana"
+            ],
+            "correct_answer": "ligpitin ito"
+          },
+          {
+            "question": "Ano ang gagawin mo sa bahagi mo sa pangkatang proyekto?",
+            "options": [
+              "tapusin ito nang maayos",
+              "hayaang gawin ng iba",
+              "kalimutan hanggang sa araw ng pasahan",
+              "magreklamo"
+            ],
+            "correct_answer": "tapusin ito nang maayos"
+          },
+          {
+            "question": "Natapon mo ang tubig sa sahig. Ano ang gagawin?",
+            "options": [
+              "punasan agad",
+              "iwanan at umalis na lang",
+              "sabihing ibang tao ang nagtapon",
+              "matulog"
+            ],
+            "correct_answer": "punasan agad"
+          },
+          {
+            "question": "Ano ang naidudulot ng pagtupad sa tungkulin?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng guro at magulang",
+              "pagkawala ng kaibigan",
+              "wala"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Bakit dapat aminin ang pagkakamali?",
+            "options": [
+              "tanda ito ng katapatan",
+              "para mapagalitan ka lang",
+              "para magmukhang mahina ka",
+              "hindi dapat"
+            ],
+            "correct_answer": "tanda ito ng katapatan"
+          },
+          {
+            "question": "Alin ang responsableng paggamit ng gamit ng paaralan?",
+            "options": [
+              "ingatan ang mga aklat",
+              "sulatan ang mga upuan at pader",
+              "iwanang bukas ang mga ilaw",
+              "sirain"
+            ],
+            "correct_answer": "ingatan ang mga aklat"
+          },
+          {
+            "question": "Nangako kang tutulong sa kapatid sa takdang-aralin. Ano ang gagawin?",
+            "options": [
+              "tuparin ang pangako",
+              "kalimutan at maglaro",
+              "sabihing wala kang oras kahit mayroon",
+              "magtago"
+            ],
+            "correct_answer": "tuparin ang pangako"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng tungkulin?",
+            "options": [
+              "gawaing dapat gampanan",
+              "isang laro sa labas ng bahay",
+              "isang uri ng meryenda",
+              "isang kanta"
+            ],
+            "correct_answer": "gawaing dapat gampanan"
+          },
+          {
+            "question": "Alin ang tanda ng iresponsable?",
+            "options": [
+              "laging huli sa pagpasa ng gawain",
+              "pagtatapos ng gawain sa oras",
+              "pag-amin sa mali",
+              "pagtulong sa grupo"
+            ],
+            "correct_answer": "laging huli sa pagpasa ng gawain"
+          },
+          {
+            "question": "Paano nagiging maaasahan ang isang mag-aaral?",
+            "options": [
+              "tinutupad niya ang pangako",
+              "nangangako siya pero hindi tumutupad",
+              "umaasa siya sa iba sa lahat",
+              "wala"
+            ],
+            "correct_answer": "tinutupad niya ang pangako"
+          },
+          {
+            "question": "Nawala mo ang hiniram na lapis. Ano ang responsableng gawin?",
+            "options": [
+              "sabihin at palitan ito",
+              "manahimik na lang",
+              "sabihing hindi mo hiniram",
+              "umiwas sa may-ari"
+            ],
+            "correct_answer": "sabihin at palitan ito"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- **Mixer:** partners change so everyone dances with many people\n- **3/4 time:** ONE-two-three · first beat strong · waltz feel\n- Waltz box: step forward · step side · close\n- Manners: bow or curtsy, smile, be polite\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In a mixer, what happens to partners?",
+            "options": [
+              "they change",
+              "they never move",
+              "they dance alone",
+              "they leave"
+            ],
+            "correct_answer": "they change"
+          },
+          {
+            "question": "3/4 time has how many beats per measure?",
+            "options": [
+              "three",
+              "four",
+              "two",
+              "eight"
+            ],
+            "correct_answer": "three"
+          },
+          {
+            "question": "Which beat is accented in 3/4 time?",
+            "options": [
+              "beat 1",
+              "beat 3",
+              "beat 2",
+              "no beat"
+            ],
+            "correct_answer": "beat 1"
+          },
+          {
+            "question": "Which dance style uses 3/4 time?",
+            "options": [
+              "waltz",
+              "march",
+              "2/4 polka",
+              "hip-hop"
+            ],
+            "correct_answer": "waltz"
+          },
+          {
+            "question": "What is the count for a waltz?",
+            "options": [
+              "1-2-3",
+              "1-2-3-4",
+              "1-2",
+              "1-2-3-4-5"
+            ],
+            "correct_answer": "1-2-3"
+          },
+          {
+            "question": "In the waltz box, what happens on beat 3?",
+            "options": [
+              "close feet together",
+              "step forward with a stamp",
+              "jump high",
+              "sit"
+            ],
+            "correct_answer": "close feet together"
+          },
+          {
+            "question": "What do you do to greet a new partner?",
+            "options": [
+              "bow or curtsy",
+              "ignore them",
+              "turn around",
+              "run away"
+            ],
+            "correct_answer": "bow or curtsy"
+          },
+          {
+            "question": "Why are mixers good for a class?",
+            "options": [
+              "everyone gets to dance with others",
+              "only the best dancers get to join",
+              "nobody needs to move at all",
+              "no reason"
+            ],
+            "correct_answer": "everyone gets to dance with others"
+          },
+          {
+            "question": "Which Philippine dance uses waltz steps?",
+            "options": [
+              "Balse",
+              "Tinikling",
+              "Maglalatik",
+              "Sayaw sa Bangko"
+            ],
+            "correct_answer": "Balse"
+          },
+          {
+            "question": "How should a waltz look?",
+            "options": [
+              "smooth and flowing",
+              "jumpy and fast",
+              "stiff and still",
+              "silent and frozen"
+            ],
+            "correct_answer": "smooth and flowing"
+          },
+          {
+            "question": "Your new partner steps on your foot by accident. What should you do?",
+            "options": [
+              "smile and keep dancing",
+              "shout at your partner",
+              "stop dancing and leave",
+              "step on theirs back"
+            ],
+            "correct_answer": "smile and keep dancing"
+          },
+          {
+            "question": "Which shows good mixer manners?",
+            "options": [
+              "thanking each partner",
+              "choosing only your best friend",
+              "refusing to change partners",
+              "complaining"
+            ],
+            "correct_answer": "thanking each partner"
+          }
+        ]
+      }
+    }
+  }
+}

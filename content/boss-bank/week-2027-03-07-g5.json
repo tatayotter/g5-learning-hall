@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-03-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Planning a Slideshow",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What should each slide focus on?",
+          "options": [
+            "one main idea",
+            "as many ideas as can fit on it",
+            "only pictures with no meaning",
+            "a different topic every time"
+          ],
+          "correct_answer": "one main idea"
+        },
+        {
+          "tier": 1,
+          "question": "Which slide usually comes first?",
+          "options": [
+            "title slide",
+            "conclusion slide with a thank-you",
+            "a slide full of small notes",
+            "a blank black slide"
+          ],
+          "correct_answer": "title slide"
+        },
+        {
+          "tier": 2,
+          "question": "Why think about your audience when planning?",
+          "options": [
+            "to choose words they understand",
+            "to make the slides harder for them",
+            "to make the talk as long as possible",
+            "no reason at all"
+          ],
+          "correct_answer": "to choose words they understand"
+        },
+        {
+          "tier": 2,
+          "question": "Which text is easiest to read on a slide?",
+          "options": [
+            "large text with good contrast",
+            "tiny gray letters on a black background",
+            "yellow letters on a white background",
+            "many fonts in one line"
+          ],
+          "correct_answer": "large text with good contrast"
+        },
+        {
+          "tier": 3,
+          "question": "Lea's slide has a full paragraph. How can she improve it?",
+          "options": [
+            "change it to short bullet points",
+            "make the font even smaller to fit more",
+            "add another long paragraph below",
+            "remove the title"
+          ],
+          "correct_answer": "change it to short bullet points"
+        },
+        {
+          "tier": 3,
+          "question": "Why should a speaker not read every word on the slides?",
+          "options": [
+            "the audience can read; the speaker should explain",
+            "because reading aloud is not allowed in school",
+            "so the talk becomes much longer",
+            "no reason at all"
+          ],
+          "correct_answer": "the audience can read; the speaker should explain"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Reading Line and Bar Graphs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which graph is best to compare amounts?",
+          "options": [
+            "bar graph",
+            "line graph showing time",
+            "a map of the town",
+            "a clock face"
+          ],
+          "correct_answer": "bar graph"
+        },
+        {
+          "tier": 1,
+          "question": "Which graph best shows change over time?",
+          "options": [
+            "line graph",
+            "bar graph of colors",
+            "a pie of a party",
+            "a list of names"
+          ],
+          "correct_answer": "line graph"
+        },
+        {
+          "tier": 2,
+          "question": "A bar graph shows: Cats 6, Dogs 9, Fish 3. How many pets in all?",
+          "options": [
+            "18",
+            "9",
+            "15",
+            "12"
+          ],
+          "correct_answer": "18"
+        },
+        {
+          "tier": 2,
+          "question": "Using the same graph, how many more dogs than fish?",
+          "options": [
+            "6",
+            "3",
+            "9",
+            "12"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 3,
+          "question": "A line graph shows sales: Mon 20, Tue 25, Wed 15. From Tue to Wed, sales ___.",
+          "options": [
+            "decreased by 10",
+            "increased by 10",
+            "stayed the same",
+            "decreased by 5"
+          ],
+          "correct_answer": "decreased by 10"
+        },
+        {
+          "tier": 3,
+          "question": "Plant height: Week 1 2 cm, Week 2 5 cm, Week 3 9 cm. What is the trend?",
+          "options": [
+            "the plant keeps growing taller",
+            "the plant is getting shorter",
+            "the plant stopped growing",
+            "the plant grew the same each week"
+          ],
+          "correct_answer": "the plant keeps growing taller"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pahayagan at Magasin Bilang Sanggunian",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang lumalabas araw-araw?",
+          "options": [
+            "pahayagan",
+            "magasin na buwanan",
+            "aklat ng kuwento",
+            "diksiyonaryo"
+          ],
+          "correct_answer": "pahayagan"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ulo ng balita?",
+          "options": [
+            "pamagat ng balita",
+            "larawan ng sumulat sa likod",
+            "presyo ng isang kopya",
+            "huling pahina ng diyaryo"
+          ],
+          "correct_answer": "pamagat ng balita"
+        },
+        {
+          "tier": 2,
+          "question": "Saang bahagi makikita ang opinyon ng patnugot?",
+          "options": [
+            "editoryal",
+            "isports at resulta ng laro",
+            "mga anunsiyo ng trabaho",
+            "komiks"
+          ],
+          "correct_answer": "editoryal"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat itala ang petsa ng pahayagang ginamit?",
+          "options": [
+            "para malaman kung kailan nalathala ang impormasyon",
+            "para malaman ang presyo ng papel",
+            "para maalala ang kulay ng larawan",
+            "walang dahilan"
+          ],
+          "correct_answer": "para malaman kung kailan nalathala ang impormasyon"
+        },
+        {
+          "tier": 3,
+          "question": "Magkaiba ang ulat ng dalawang magasin tungkol sa isang isyu. Ano ang dapat gawin?",
+          "options": [
+            "suriin pa sa ibang mapagkakatiwalaang sanggunian",
+            "piliin ang may mas makulay na larawan",
+            "huwag nang gamitin ang alinman sa dalawa",
+            "maniwala agad sa una"
+          ],
+          "correct_answer": "suriin pa sa ibang mapagkakatiwalaang sanggunian"
+        },
+        {
+          "tier": 3,
+          "question": "Gagawa ka ng ulat tungkol sa bagyong dumaan noong nakaraang linggo. Alin ang pinakaangkop?",
+          "options": [
+            "pahayagan mula noong nakaraang linggo",
+            "magasin mula sampung taon na ang nakalipas",
+            "komiks tungkol sa superhero",
+            "kalendaryo"
+          ],
+          "correct_answer": "pahayagan mula noong nakaraang linggo"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Earth's Revolution: The Year",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the Earth's revolution?",
+          "options": [
+            "its trip around the Sun",
+            "its spin that makes day and night",
+            "the Moon going around it",
+            "its shaking during earthquakes"
+          ],
+          "correct_answer": "its trip around the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "How long is one revolution?",
+          "options": [
+            "about 365¼ days",
+            "about 24 hours",
+            "about 30 days",
+            "about 12 hours"
+          ],
+          "correct_answer": "about 365¼ days"
+        },
+        {
+          "tier": 2,
+          "question": "Which year has a February 29?",
+          "options": [
+            "a leap year",
+            "every single year",
+            "only years ending in 5",
+            "no year at all"
+          ],
+          "correct_answer": "a leap year"
+        },
+        {
+          "tier": 2,
+          "question": "Why is there a leap year every 4 years?",
+          "options": [
+            "four extra quarter days make one full day",
+            "the Sun moves faster every 4 years",
+            "the Earth stops for one day",
+            "the Moon adds a day"
+          ],
+          "correct_answer": "four extra quarter days make one full day"
+        },
+        {
+          "tier": 3,
+          "question": "Which is caused by revolution together with the Earth's tilt?",
+          "options": [
+            "seasons",
+            "day and night",
+            "tides",
+            "earthquakes"
+          ],
+          "correct_answer": "seasons"
+        },
+        {
+          "tier": 3,
+          "question": "If the Earth took 400 days to go around the Sun, what would change?",
+          "options": [
+            "a year would be longer",
+            "a day would be shorter",
+            "there would be no night",
+            "nothing would change"
+          ],
+          "correct_answer": "a year would be longer"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Kababaihan sa Katipunan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang Lakambini ng Katipunan?",
+          "options": [
+            "Gregoria de Jesus",
+            "Melchora Aquino ng Balintawak",
+            "Teresa Magbanua ng Iloilo",
+            "Gabriela Silang ng Ilocos"
+          ],
+          "correct_answer": "Gregoria de Jesus"
+        },
+        {
+          "tier": 1,
+          "question": "Sino si Tandang Sora?",
+          "options": [
+            "Melchora Aquino",
+            "Gregoria de Jesus na asawa ni Bonifacio",
+            "Marina Dizon na kalihim",
+            "Teresa Magbanua na heneral"
+          ],
+          "correct_answer": "Melchora Aquino"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ginawa ni Tandang Sora para sa mga Katipunero?",
+          "options": [
+            "inalagaan at pinakain ang sugatan",
+            "sinulat ang lahat ng batas ng bansa",
+            "pinamunuan ang hukbong-dagat",
+            "nagtayo ng unibersidad"
+          ],
+          "correct_answer": "inalagaan at pinakain ang sugatan"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang tinaguriang Joan of Arc ng Visayas?",
+          "options": [
+            "Teresa Magbanua",
+            "Gregoria de Jesus ng Caloocan",
+            "Melchora Aquino ng Balintawak",
+            "Marina Dizon ng Maynila"
+          ],
+          "correct_answer": "Teresa Magbanua"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nagsasayawan ang kababaihan habang may lihim na pulong?",
+          "options": [
+            "para malinlang ang mga guwardiya-sibil",
+            "para maging masaya lang ang pista",
+            "para maubos ang oras ng pulong",
+            "walang dahilan"
+          ],
+          "correct_answer": "para malinlang ang mga guwardiya-sibil"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pinakamahalagang aral mula sa kababaihan ng Katipunan?",
+          "options": [
+            "may magagawa ang bawat isa para sa bayan",
+            "lalaki lang ang dapat tumulong sa bayan",
+            "mas mabuting manood lang sa gilid",
+            "walang aral"
+          ],
+          "correct_answer": "may magagawa ang bawat isa para sa bayan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Debugging: Finding and Fixing Mistakes",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a bug?",
+          "options": [
+            "a mistake in a program",
+            "a small insect inside the mouse",
+            "a new sprite with wings",
+            "a fast computer"
+          ],
+          "correct_answer": "a mistake in a program"
+        },
+        {
+          "tier": 1,
+          "question": "What is the last step after fixing a bug?",
+          "options": [
+            "test again",
+            "delete the whole project",
+            "close the computer without saving",
+            "add more bugs"
+          ],
+          "correct_answer": "test again"
+        },
+        {
+          "tier": 2,
+          "question": "A sprite moves 100 steps instead of 10. What kind of bug is this?",
+          "options": [
+            "wrong number",
+            "wrong order of blocks",
+            "missing event block",
+            "missing costume"
+          ],
+          "correct_answer": "wrong number"
+        },
+        {
+          "tier": 2,
+          "question": "Why should you fix one thing at a time?",
+          "options": [
+            "to know which change worked",
+            "to make the program more confusing",
+            "to finish debugging much later",
+            "no reason at all"
+          ],
+          "correct_answer": "to know which change worked"
+        },
+        {
+          "tier": 3,
+          "question": "The sprite says \"Bye\" then \"Hi\" but should say \"Hi\" first. What is the fix?",
+          "options": [
+            "swap the order of the say blocks",
+            "change the sprite's color",
+            "add a forever loop around both",
+            "delete the green flag block"
+          ],
+          "correct_answer": "swap the order of the say blocks"
+        },
+        {
+          "tier": 3,
+          "question": "\"repeat 4: move 10 steps, turn 90 degrees\" should draw a triangle. What is wrong?",
+          "options": [
+            "it should repeat 3 and turn 120 degrees",
+            "it should repeat 10 and turn 10 degrees",
+            "it should use forever and turn 1 degree",
+            "nothing is wrong"
+          ],
+          "correct_answer": "it should repeat 3 and turn 120 degrees"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagpaplano ng Proyektong Pagkukumpuni",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang bahagi ng plano?",
+          "options": [
+            "pangalan ng proyekto",
+            "pagsusuri pagkatapos ng proyekto",
+            "listahan ng meryenda ng grupo",
+            "resibo ng tindahan"
+          ],
+          "correct_answer": "pangalan ng proyekto"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang materyales?",
+          "options": [
+            "pako",
+            "martilyo na may hawakan",
+            "lagari na pang-kahoy",
+            "distornilyador"
+          ],
+          "correct_answer": "pako"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang kagamitan?",
+          "options": [
+            "distornilyador",
+            "pintura sa lata",
+            "liha na nauubos",
+            "pandikit sa tubo"
+          ],
+          "correct_answer": "distornilyador"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit isinasama ang tantiyang gastos sa plano?",
+          "options": [
+            "para malaman ang perang kailangan",
+            "para malaman ang kulay ng pintura",
+            "para mapahaba lang ang plano",
+            "walang dahilan"
+          ],
+          "correct_answer": "para malaman ang perang kailangan"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat suriin pagkatapos ng pagkukumpuni?",
+          "options": [
+            "kung matibay at ligtas na ito",
+            "kung ilang oras kang naglaro",
+            "kung maganda ang panahon",
+            "kung ilang pako ang nabili"
+          ],
+          "correct_answer": "kung matibay at ligtas na ito"
+        },
+        {
+          "tier": 3,
+          "question": "Umuuga ang upuan dahil maluwag ang isang paa. Alin ang tamang ayos ng hakbang?",
+          "options": [
+            "suriin ang paa, higpitan o pakuin, at subukan",
+            "pinturahan muna, saka itapon",
+            "bumili agad ng bagong upuan nang hindi tinitingnan",
+            "upuan ito nang malakas para tumibay"
+          ],
+          "correct_answer": "suriin ang paa, higpitan o pakuin, at subukan"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Responsable sa Gawain",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ibig sabihin ng responsable?",
+          "options": [
+            "tumutupad sa tungkulin",
+            "laging nagdadahilan sa guro",
+            "ipinapasa sa iba ang trabaho",
+            "natutulog sa klase"
+          ],
+          "correct_answer": "tumutupad sa tungkulin"
+        },
+        {
+          "tier": 1,
+          "question": "Kailan dapat ipasa ang takdang-aralin?",
+          "options": [
+            "sa tamang oras",
+            "kahit kailan mo gustuhin",
+            "sa susunod na buwan",
+            "hindi na kailangang ipasa"
+          ],
+          "correct_answer": "sa tamang oras"
+        },
+        {
+          "tier": 2,
+          "question": "Nabasag mo ang plorera. Ano ang responsableng gawin?",
+          "options": [
+            "aminin at tumulong maglinis",
+            "itago ang bubog sa ilalim ng mesa",
+            "isisi sa alagang pusa",
+            "umalis na lang"
+          ],
+          "correct_answer": "aminin at tumulong maglinis"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nagtitiwala ang tao sa responsableng mag-aaral?",
+          "options": [
+            "tinutupad niya ang pangako",
+            "dahil madalas siyang mangako nang hindi tinutupad",
+            "dahil siya ang pinakamatangkad",
+            "walang dahilan"
+          ],
+          "correct_answer": "tinutupad niya ang pangako"
+        },
+        {
+          "tier": 3,
+          "question": "Hindi ginagawa ng isang kagrupo ang kaniyang bahagi. Ano ang pinakamabuting gawin?",
+          "options": [
+            "kausapin siya nang mahinahon at alamin kung bakit",
+            "gawin mo na lang ang lahat nang tahimik at magalit",
+            "isumbong agad nang hindi siya kinakausap",
+            "huwag na rin gawin ang sa iyo"
+          ],
+          "correct_answer": "kausapin siya nang mahinahon at alamin kung bakit"
+        },
+        {
+          "tier": 3,
+          "question": "Nakalimutan mong pakainin ang alagang aso kaninang umaga. Ano ang responsableng gawin?",
+          "options": [
+            "pakainin agad at maglagay ng paalala",
+            "hayaan na lang hanggang bukas",
+            "sabihing kapatid mo ang may kasalanan",
+            "umasang may ibang magpapakain"
+          ],
+          "correct_answer": "pakainin agad at maglagay ng paalala"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Social Dance Mixers in 3/4 Time",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many beats are in each measure of 3/4 time?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "6"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 1,
+          "question": "Which beat is strongest in 3/4 time?",
+          "options": [
+            "the first",
+            "the second",
+            "the third",
+            "none"
+          ],
+          "correct_answer": "the first"
+        },
+        {
+          "tier": 2,
+          "question": "Which dance is done in 3/4 time?",
+          "options": [
+            "waltz",
+            "a march for a parade",
+            "a fast 2/4 polka",
+            "a hip-hop routine"
+          ],
+          "correct_answer": "waltz"
+        },
+        {
+          "tier": 2,
+          "question": "What makes a dance a mixer?",
+          "options": [
+            "partners change during the dance",
+            "everyone dances alone the whole time",
+            "only two people dance all day",
+            "the music never stops"
+          ],
+          "correct_answer": "partners change during the dance"
+        },
+        {
+          "tier": 3,
+          "question": "Why do dancers bow or curtsy to a new partner?",
+          "options": [
+            "to show respect",
+            "to end the dance early",
+            "to rest their legs",
+            "to avoid dancing"
+          ],
+          "correct_answer": "to show respect"
+        },
+        {
+          "tier": 3,
+          "question": "Which count matches the waltz box step: forward, side, close?",
+          "options": [
+            "1-2-3",
+            "1-2-3-4",
+            "1-2",
+            "1-2-3-4-5-6"
+          ],
+          "correct_answer": "1-2-3"
+        }
+      ]
+    }
+  }
+}
