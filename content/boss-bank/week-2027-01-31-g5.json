@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-31",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Hyperbole",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which one is an exaggeration for effect?",
+          "options": [
+            "I ate a mountain of rice!",
+            "I ate one cup of rice.",
+            "Rice is a grain.",
+            "We buy two big sacks of rice at the market."
+          ],
+          "correct_answer": "I ate a mountain of rice!"
+        },
+        {
+          "tier": 1,
+          "question": "A hyperbole is meant to be ___.",
+          "options": [
+            "not taken literally",
+            "an exact fact",
+            "a question",
+            "a sentence with exact numbers"
+          ],
+          "correct_answer": "not taken literally"
+        },
+        {
+          "tier": 2,
+          "question": "\"My feet are killing me.\" What does the speaker mean?",
+          "options": [
+            "My feet hurt a lot.",
+            "My feet attacked me.",
+            "My feet are happy.",
+            "My shoes are new."
+          ],
+          "correct_answer": "My feet hurt a lot."
+        },
+        {
+          "tier": 2,
+          "question": "Which hyperbole shows that someone is very rich?",
+          "options": [
+            "He has more money than the stars.",
+            "He has ₱100.",
+            "He works at a bank.",
+            "He saves every week."
+          ],
+          "correct_answer": "He has more money than the stars."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses hyperbole to show nervousness?",
+          "options": [
+            "My heart was beating a thousand times a second!",
+            "My heart beats faster when I run.",
+            "The doctor checked my heart.",
+            "Hearts pump blood."
+          ],
+          "correct_answer": "My heart was beating a thousand times a second!"
+        },
+        {
+          "tier": 3,
+          "question": "\"I've been waiting for ages!\" Rewrite it as a plain fact.",
+          "options": [
+            "I've been waiting for 20 minutes.",
+            "I've been waiting for 100 years.",
+            "I've waited since dinosaurs lived.",
+            "I'll wait forever and ever."
+          ],
+          "correct_answer": "I've been waiting for 20 minutes."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Percent",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is 40% as a fraction out of 100?",
+          "options": [
+            "40/100",
+            "4/100",
+            "40/10",
+            "1/40"
+          ],
+          "correct_answer": "40/100"
+        },
+        {
+          "tier": 1,
+          "question": "What is 10% of 70?",
+          "options": [
+            "7",
+            "70",
+            "10",
+            "0.7"
+          ],
+          "correct_answer": "7"
+        },
+        {
+          "tier": 2,
+          "question": "What is 75% of 40?",
+          "options": [
+            "30",
+            "10",
+            "75",
+            "35"
+          ],
+          "correct_answer": "30"
+        },
+        {
+          "tier": 2,
+          "question": "A ₱250 book is 20% off. What is the sale price?",
+          "options": [
+            "₱200",
+            "₱50",
+            "₱230",
+            "₱270"
+          ],
+          "correct_answer": "₱200"
+        },
+        {
+          "tier": 3,
+          "question": "Lea scored 21 out of 25. What is her score in percent?",
+          "options": [
+            "84%",
+            "21%",
+            "75%",
+            "90%"
+          ],
+          "correct_answer": "84%"
+        },
+        {
+          "tier": 3,
+          "question": "Store A: ₱400 shoes, 25% off. Store B: ₱350 shoes, 10% off. Which is cheaper?",
+          "options": [
+            "Store A (₱300)",
+            "Store B (₱315)",
+            "both cost the same",
+            "Store B (₱290)"
+          ],
+          "correct_answer": "Store A (₱300)"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pokus ng Pandiwa: Sanhi",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pandiwang may panlaping ikina-?",
+          "options": [
+            "ikinatakot",
+            "tumakbo",
+            "naglaba ng damit",
+            "kinain"
+          ],
+          "correct_answer": "ikinatakot"
+        },
+        {
+          "tier": 1,
+          "question": "Sa pokus sa sanhi, ang paksa ay ang ___.",
+          "options": [
+            "dahilan",
+            "gumagawa",
+            "lugar",
+            "pinaglalaanan ng kilos"
+          ],
+          "correct_answer": "dahilan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ikinainis ni Rey ang trapik.\" Ano ang paksa?",
+          "options": [
+            "ang trapik",
+            "Rey",
+            "ikinainis",
+            "ang kotse ni Rey sa kalsada"
+          ],
+          "correct_answer": "ang trapik"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nasa pokus sa sanhi?",
+          "options": [
+            "Ikinaiyak ng sanggol ang gutom.",
+            "Umiyak ang sanggol.",
+            "Pinakain ang sanggol.",
+            "Natulog ang sanggol sa duyan."
+          ],
+          "correct_answer": "Ikinaiyak ng sanggol ang gutom."
+        },
+        {
+          "tier": 3,
+          "question": "Gawing pokus sa sanhi: \"Nagalit si Tatay dahil sa kasinungalingan.\"",
+          "options": [
+            "Ikinagalit ni Tatay ang kasinungalingan.",
+            "Nagalit ang kasinungalingan kay Tatay.",
+            "Si Tatay ay kasinungalingan.",
+            "Ginalit ni Tatay ang kasinungalingan ng kapitbahay."
+          ],
+          "correct_answer": "Ikinagalit ni Tatay ang kasinungalingan."
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pagkakaiba ng \"Natuwa ako sa regalo\" at \"Ikinatuwa ko ang regalo\"?",
+          "options": [
+            "Iba ang paksa: ako at ang regalo",
+            "Pareho ang paksa",
+            "Walang pandiwa ang isa",
+            "Pareho silang pokus sa aktor"
+          ],
+          "correct_answer": "Iba ang paksa: ako at ang regalo"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Tropical Cyclones in the Philippines",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do we call the calm middle of a typhoon?",
+          "options": [
+            "the eye",
+            "the arm",
+            "the nose",
+            "the foot"
+          ],
+          "correct_answer": "the eye"
+        },
+        {
+          "tier": 1,
+          "question": "Which agency raises wind signals?",
+          "options": [
+            "PAGASA",
+            "LTO",
+            "BIR",
+            "PhilHealth"
+          ],
+          "correct_answer": "PAGASA"
+        },
+        {
+          "tier": 2,
+          "question": "Which list goes from weakest to strongest?",
+          "options": [
+            "tropical storm, typhoon, super typhoon",
+            "super typhoon, typhoon, storm",
+            "typhoon, depression, storm",
+            "storm, super typhoon, depression"
+          ],
+          "correct_answer": "tropical storm, typhoon, super typhoon"
+        },
+        {
+          "tier": 2,
+          "question": "Why do cyclones get weaker over land?",
+          "options": [
+            "they lose warm ocean water",
+            "land is too warm",
+            "mountains add water",
+            "they gain more rain"
+          ],
+          "correct_answer": "they lose warm ocean water"
+        },
+        {
+          "tier": 3,
+          "question": "Signal No. 3 is up. Your family lives near the shore. What is the best action?",
+          "options": [
+            "evacuate to a safe center",
+            "go swimming",
+            "stay by the shore to watch",
+            "fix the roof during the storm"
+          ],
+          "correct_answer": "evacuate to a safe center"
+        },
+        {
+          "tier": 3,
+          "question": "The wind stops suddenly during a typhoon. What is most likely happening?",
+          "options": [
+            "the eye is passing over",
+            "the typhoon is over for good",
+            "it is snowing",
+            "the sun is setting"
+          ],
+          "correct_answer": "the eye is passing over"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Pagkakatatag ng Katipunan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang Supremo ng KKK?",
+          "options": [
+            "Andres Bonifacio",
+            "José Rizal",
+            "Emilio Aguinaldo",
+            "Antonio Luna"
+          ],
+          "correct_answer": "Andres Bonifacio"
+        },
+        {
+          "tier": 1,
+          "question": "Sa anong lungsod itinatag ang Katipunan?",
+          "options": [
+            "Maynila",
+            "Cebu",
+            "Davao",
+            "Iloilo"
+          ],
+          "correct_answer": "Maynila"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang Kartilya ng Katipunan?",
+          "options": [
+            "aklat ng mga aral ng kasapi",
+            "pahayagan",
+            "watawat",
+            "sandatang ginamit sa laban"
+          ],
+          "correct_answer": "aklat ng mga aral ng kasapi"
+        },
+        {
+          "tier": 2,
+          "question": "Anong pangyayari ang nauna sa pagkakatatag ng Katipunan?",
+          "options": [
+            "pagpapatapon kay Rizal sa Dapitan",
+            "Sigaw sa Pugad Lawin",
+            "pagdeklara ng kalayaan",
+            "pagdating ng mga Amerikano sa Maynila"
+          ],
+          "correct_answer": "pagpapatapon kay Rizal sa Dapitan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit lihim ang Katipunan noong una?",
+          "options": [
+            "Huhulihin sila ng mga Espanyol",
+            "Gusto nilang sorpresahin ang lahat",
+            "Wala silang pangalan",
+            "Bawal ang pulong sa gabi ayon sa kanilang batas"
+          ],
+          "correct_answer": "Huhulihin sila ng mga Espanyol"
+        },
+        {
+          "tier": 3,
+          "question": "Paano naiiba ang paraan ni Bonifacio sa paraan ni Rizal?",
+          "options": [
+            "Himagsikan kay Bonifacio, panulat kay Rizal",
+            "Pareho silang lumaban gamit ang espada",
+            "Pareho silang sumulat ng nobela",
+            "Hindi sila naghangad ng anumang pagbabago para sa bayan"
+          ],
+          "correct_answer": "Himagsikan kay Bonifacio, panulat kay Rizal"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Looks and Sound Blocks",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which block category makes a sprite talk?",
+          "options": [
+            "Looks",
+            "Motion",
+            "Sensing",
+            "Operators"
+          ],
+          "correct_answer": "Looks"
+        },
+        {
+          "tier": 1,
+          "question": "Which block plays a sound and keeps going right away?",
+          "options": [
+            "start sound",
+            "play sound until done",
+            "stop all sounds",
+            "set volume to 0%"
+          ],
+          "correct_answer": "start sound"
+        },
+        {
+          "tier": 2,
+          "question": "A sprite should say \"Hi!\" then say \"Bye!\". Which blocks work best?",
+          "options": [
+            "say Hi! for 2 secs, then say Bye! for 2 secs",
+            "say Hi!, then say Bye! right away with no wait at all",
+            "think Hi!, then hide",
+            "start sound Hi!"
+          ],
+          "correct_answer": "say Hi! for 2 secs, then say Bye! for 2 secs"
+        },
+        {
+          "tier": 2,
+          "question": "What does \"set size to 100%\" do?",
+          "options": [
+            "returns the sprite to normal size",
+            "makes it 100 times bigger than the stage",
+            "hides it",
+            "plays a sound"
+          ],
+          "correct_answer": "returns the sprite to normal size"
+        },
+        {
+          "tier": 3,
+          "question": "A walking cat looks like it's sliding, not walking. What is missing?",
+          "options": [
+            "next costume blocks",
+            "more move blocks",
+            "a backdrop",
+            "a louder sound effect for each step"
+          ],
+          "correct_answer": "next costume blocks"
+        },
+        {
+          "tier": 3,
+          "question": "A song plays over itself again and again in a forever loop. Which block fixes it?",
+          "options": [
+            "play sound until done",
+            "start sound",
+            "change volume by 10",
+            "next costume"
+          ],
+          "correct_answer": "play sound until done"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagkukumpuni ng Kagamitang Kawayan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa insektong kumakain ng kawayan?",
+          "options": [
+            "bukbok",
+            "lamok",
+            "langgam",
+            "gamu-gamo"
+          ],
+          "correct_answer": "bukbok"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ginagamit sa pagputol ng kawayan?",
+          "options": [
+            "lagari",
+            "liha",
+            "barnis",
+            "yantok"
+          ],
+          "correct_answer": "lagari"
+        },
+        {
+          "tier": 2,
+          "question": "Ayusin: (A) Barnisan (B) Suriin ang sira (C) Palitan ang nabiyak",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, A, B",
+            "A, C, B"
+          ],
+          "correct_answer": "B, C, A"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat tuyo ang kawayang ipapalit?",
+          "options": [
+            "para hindi lumiit at lumuwag",
+            "para bumigat",
+            "para mabasa",
+            "para mabulok agad"
+          ],
+          "correct_answer": "para hindi lumiit at lumuwag"
+        },
+        {
+          "tier": 3,
+          "question": "Kumikiskis at may tinik pa ang bagong piraso ng upuan. Anong hakbang ang nakaligtaan?",
+          "options": [
+            "pagliliha",
+            "paglalagari",
+            "pagsusuri",
+            "pagbili"
+          ],
+          "correct_answer": "pagliliha"
+        },
+        {
+          "tier": 3,
+          "question": "Mas mabuting kumpunihin kaysa itapon ang basket na kawayan dahil ___.",
+          "options": [
+            "nakatitipid at nakababawas ng basura",
+            "mas maganda ang bago",
+            "mahal ang yantok",
+            "walang silbi ang luma"
+          ],
+          "correct_answer": "nakatitipid at nakababawas ng basura"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagbati at Magalang na Pakikitungo",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang bati sa gabi?",
+          "options": [
+            "Magandang gabi po",
+            "Magandang umaga po",
+            "Maligayang kaarawan",
+            "Paalam na"
+          ],
+          "correct_answer": "Magandang gabi po"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang sinasabi kapag nagmamano?",
+          "options": [
+            "Mano po",
+            "Alis po",
+            "Ayaw ko po",
+            "Bilisan mo na po diyan"
+          ],
+          "correct_answer": "Mano po"
+        },
+        {
+          "tier": 2,
+          "question": "Tumawag ang tita mo sa telepono. Paano ka sasagot?",
+          "options": [
+            "Hello po, magandang hapon!",
+            "Ano?",
+            "Sino ka?",
+            "Wala si Nanay, bye. (sabay baba ng telepono)"
+          ],
+          "correct_answer": "Hello po, magandang hapon!"
+        },
+        {
+          "tier": 2,
+          "question": "Nagsasalita ang punong-guro sa flag ceremony. Ano ang tamang gawin?",
+          "options": [
+            "makinig nang tahimik",
+            "makipagkuwentuhan",
+            "maglaro",
+            "umupo sa sahig"
+          ],
+          "correct_answer": "makinig nang tahimik"
+        },
+        {
+          "tier": 3,
+          "question": "Bagong lipat ang kapitbahay ninyo. Ano ang pinakamagalang na gawin?",
+          "options": [
+            "Bumati at magpakilala sa kanila",
+            "Silipin sila mula sa bintana",
+            "Pag-usapan sila",
+            "Huwag silang pansinin"
+          ],
+          "correct_answer": "Bumati at magpakilala sa kanila"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing salamin ng ugali ang pananalita?",
+          "options": [
+            "Ipinapakita nito kung paano tayo pinalaki",
+            "Dahil makintab ito",
+            "Dahil walang kinalaman ito sa ugali",
+            "Dahil mahalaga lang ito sa paaralan at hindi sa bahay"
+          ],
+          "correct_answer": "Ipinapakita nito kung paano tayo pinalaki"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Safety Hazards at Home and School",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which one can cause someone to slip?",
+          "options": [
+            "a wet floor",
+            "a dry mat",
+            "a carpet",
+            "a clean tile"
+          ],
+          "correct_answer": "a wet floor"
+        },
+        {
+          "tier": 1,
+          "question": "Who should you tell about a hazard?",
+          "options": [
+            "an adult",
+            "nobody",
+            "your pet",
+            "a stranger online"
+          ],
+          "correct_answer": "an adult"
+        },
+        {
+          "tier": 2,
+          "question": "Which pair are BOTH hazards?",
+          "options": [
+            "exposed wire, broken glass",
+            "neat desk, clean floor",
+            "closed cabinet, dry floor",
+            "made bed, open window with screen"
+          ],
+          "correct_answer": "exposed wire, broken glass"
+        },
+        {
+          "tier": 2,
+          "question": "Why keep medicine in its original labeled bottle?",
+          "options": [
+            "so no one takes the wrong medicine",
+            "so it tastes better",
+            "so it looks pretty",
+            "so it lasts forever and never expires"
+          ],
+          "correct_answer": "so no one takes the wrong medicine"
+        },
+        {
+          "tier": 3,
+          "question": "Boxes are stacked in front of the classroom's back door. What is the danger?",
+          "options": [
+            "people can't get out fast in an emergency",
+            "the room looks neat",
+            "boxes keep the room cool",
+            "nothing at all"
+          ],
+          "correct_answer": "people can't get out fast in an emergency"
+        },
+        {
+          "tier": 3,
+          "question": "Your baby sister can now crawl. Which change makes your home safer?",
+          "options": [
+            "cover outlets and lock cabinets",
+            "leave scissors on the floor",
+            "put bleach on a low shelf",
+            "leave the stairs open"
+          ],
+          "correct_answer": "cover outlets and lock cabinets"
+        }
+      ]
+    }
+  }
+}

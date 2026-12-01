@@ -1,0 +1,2285 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-31",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎈 English — Hyperbole\n\nA **hyperbole** (hy-PER-bo-lee) is a **big exaggeration** used for **fun or strong feeling**. It is **not meant to be true**! 😲\n\n## 💬 Examples\n- *I'm so hungry I could eat a **horse**!* → very hungry\n- *This bag weighs a **ton**!* → very heavy\n- *I've told you a **million times**!* → many times\n- *I'm dying of **boredom**.* → very bored\n- *She runs **faster than lightning**.* → very fast\n\n## 🆚 Hyperbole or Fact?\n- *I walked **2 km**.* → fact\n- *I walked **a thousand miles** today!* → hyperbole\n\n## 💡 Why Writers Use It\nTo make writing **funny**, **lively** and **show strong feelings**.\n\n**Key words:** hyperbole, exaggeration, figurative language",
+        "quiz": [
+          {
+            "question": "What is a hyperbole?",
+            "options": [
+              "a big exaggeration",
+              "a true fact",
+              "a question",
+              "a word that sounds like its meaning"
+            ],
+            "correct_answer": "a big exaggeration"
+          },
+          {
+            "question": "Which is a hyperbole?",
+            "options": [
+              "I could sleep for a year!",
+              "I slept 8 hours.",
+              "I sleep at 9 p.m.",
+              "My bed is next to the window."
+            ],
+            "correct_answer": "I could sleep for a year!"
+          },
+          {
+            "question": "\"This bag weighs a ton!\" What does it mean?",
+            "options": [
+              "The bag is very heavy.",
+              "The bag weighs 1,000 kg.",
+              "The bag is empty.",
+              "The bag is made of stone and metal."
+            ],
+            "correct_answer": "The bag is very heavy."
+          },
+          {
+            "question": "\"I've told you a million times!\" What does it really mean?",
+            "options": [
+              "many times",
+              "exactly a million times",
+              "once",
+              "never, not even one time"
+            ],
+            "correct_answer": "many times"
+          },
+          {
+            "question": "Why do writers use hyperbole?",
+            "options": [
+              "to show strong feelings",
+              "to give exact numbers",
+              "to tell lies",
+              "to make the story shorter and boring"
+            ],
+            "correct_answer": "to show strong feelings"
+          },
+          {
+            "question": "Which is NOT a hyperbole?",
+            "options": [
+              "The bus came at 7:15.",
+              "I'm so hungry I could eat a horse.",
+              "My backpack weighs a ton.",
+              "I waited forever."
+            ],
+            "correct_answer": "The bus came at 7:15."
+          },
+          {
+            "question": "\"She runs faster than lightning.\" What does it mean?",
+            "options": [
+              "She is very fast.",
+              "She is lightning.",
+              "She is slow.",
+              "She runs only during storms."
+            ],
+            "correct_answer": "She is very fast."
+          },
+          {
+            "question": "Is a hyperbole meant to be taken as true?",
+            "options": [
+              "no",
+              "yes",
+              "only on weekends",
+              "only when written in a newspaper"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Complete the hyperbole: \"It's so cold, I'm turning into an ___!\"",
+            "options": [
+              "ice cube",
+              "orange",
+              "umbrella",
+              "old pencil case"
+            ],
+            "correct_answer": "ice cube"
+          },
+          {
+            "question": "\"My teacher has eyes at the back of her head.\" What does it mean?",
+            "options": [
+              "She notices everything.",
+              "She has four eyes.",
+              "She can't see.",
+              "She wears glasses on the back of her head."
+            ],
+            "correct_answer": "She notices everything."
+          },
+          {
+            "question": "Which word often shows a hyperbole?",
+            "options": [
+              "million",
+              "two",
+              "seven",
+              "three"
+            ],
+            "correct_answer": "million"
+          },
+          {
+            "question": "\"I'm dying of boredom.\" How does the speaker feel?",
+            "options": [
+              "very bored",
+              "very sick",
+              "very happy",
+              "very sleepy after a long trip"
+            ],
+            "correct_answer": "very bored"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 💯 Mathematics — Percent\n\n**Percent** means **\"out of 100\"**. The sign is **%**. 💯\n\n## 🔄 Percent, Fraction, Decimal\n- **50% = 50/100 = 1/2 = 0.5**\n- **25% = 25/100 = 1/4 = 0.25**\n- **10% = 10/100 = 1/10 = 0.1**\n- **100% = 1 whole**\n\n## 🧮 Finding a Percent of a Number\n**10% of 80** → 80 ÷ 10 = **8**\n**50% of 60** → 60 ÷ 2 = **30**\n**25% of 40** → 40 ÷ 4 = **10**\n\n## 🛒 Real Life\n- **Sale: 20% off** a ₱100 toy → save **₱20**, pay **₱80**\n- Score **18 out of 20** → 18/20 = 90/100 = **90%**\n\n**Key words:** percent, %, out of 100, discount",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Find 20% of ₱150",
+          "expression": "20% of 150 = ?",
+          "steps": [
+            {
+              "label": "Find 10%",
+              "detail": "150 ÷ 10 = 15"
+            },
+            {
+              "label": "Double it",
+              "detail": "20% is 2 × 10%, so 15 × 2 = 30"
+            },
+            {
+              "label": "Answer",
+              "detail": "20% of ₱150 = ₱30"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does percent mean?",
+            "options": [
+              "out of 100",
+              "out of 10",
+              "out of 1,000",
+              "more than one whole"
+            ],
+            "correct_answer": "out of 100"
+          },
+          {
+            "question": "What is 50% as a fraction in lowest terms?",
+            "options": [
+              "1/2",
+              "1/5",
+              "5/10",
+              "50/10"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "What is 25% as a decimal?",
+            "options": [
+              "0.25",
+              "2.5",
+              "25.0",
+              "0.025"
+            ],
+            "correct_answer": "0.25"
+          },
+          {
+            "question": "What is 10% of 90?",
+            "options": [
+              "9",
+              "90",
+              "10",
+              "0.9"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What is 50% of 48?",
+            "options": [
+              "24",
+              "12",
+              "48",
+              "96"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "What is 25% of 60?",
+            "options": [
+              "15",
+              "25",
+              "30",
+              "20"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "What does 100% mean?",
+            "options": [
+              "the whole thing",
+              "half",
+              "nothing",
+              "one hundred times bigger"
+            ],
+            "correct_answer": "the whole thing"
+          },
+          {
+            "question": "Write 3/4 as a percent.",
+            "options": [
+              "75%",
+              "34%",
+              "43%",
+              "25%"
+            ],
+            "correct_answer": "75%"
+          },
+          {
+            "question": "A ₱200 shirt is 10% off. How much do you save?",
+            "options": [
+              "₱20",
+              "₱10",
+              "₱180",
+              "₱2"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "Ana got 18 out of 20. What is her score in percent?",
+            "options": [
+              "90%",
+              "18%",
+              "80%",
+              "20%"
+            ],
+            "correct_answer": "90%"
+          },
+          {
+            "question": "What is 20% of ₱150?",
+            "options": [
+              "₱30",
+              "₱15",
+              "₱20",
+              "₱120"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "A ₱100 toy is 30% off. How much do you pay?",
+            "options": [
+              "₱70",
+              "₱30",
+              "₱130",
+              "₱97"
+            ],
+            "correct_answer": "₱70"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🎯 Filipino — Pokus ng Pandiwa: Sanhi\n\nSa **pokus sa sanhi** (kosatibo), ang **paksa** ng pangungusap ay ang **dahilan o sanhi** ng kilos. 🔍\n\n## 🔑 Mga Panlapi\n- **ika-** — *Ikinatuwa* ni Ana **ang regalo**.\n- **ikina-** — *Ikinagalit* ng guro **ang ingay**.\n- **ipinag-** / **ika-** + ugat — *Ikinalungkot* namin **ang balita**.\n\n## 🧩 Paano Malalaman?\nItanong: **\"Bakit?\"** o **\"Ano ang dahilan?\"**\n- *Ikinasaya ng mga bata **ang bakasyon**.* → Bakit masaya? Dahil sa **bakasyon** → ito ang **paksa/sanhi**.\n\n## 💡 Paghahambing\n- **Aktor:** *Natuwa si Ana dahil sa regalo.* (paksa = si Ana)\n- **Sanhi:** *Ikinatuwa ni Ana ang regalo.* (paksa = ang regalo)\n\n**Mahahalagang salita:** pokus, sanhi, kosatibo, ika-, ikina-",
+        "quiz": [
+          {
+            "question": "Sa pokus sa sanhi, ano ang paksa?",
+            "options": [
+              "ang dahilan ng kilos",
+              "ang gumagawa",
+              "ang lugar",
+              "ang taong tumanggap ng bagay"
+            ],
+            "correct_answer": "ang dahilan ng kilos"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng paksa sa pokus sa sanhi?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Kailan?",
+              "Sino ang gumawa ng kilos?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus sa sanhi?",
+            "options": [
+              "ikinatuwa",
+              "tumakbo",
+              "kumain",
+              "naglinis ng bakuran"
+            ],
+            "correct_answer": "ikinatuwa"
+          },
+          {
+            "question": "\"Ikinagalit ng guro ang ingay.\" Ano ang paksa?",
+            "options": [
+              "ang ingay",
+              "guro",
+              "ikinagalit",
+              "ang mga mag-aaral sa silid"
+            ],
+            "correct_answer": "ang ingay"
+          },
+          {
+            "question": "\"Ikinalungkot namin ang balita.\" Ano ang sanhi ng kalungkutan?",
+            "options": [
+              "ang balita",
+              "kami",
+              "ikinalungkot",
+              "ang aming bahay at paaralan"
+            ],
+            "correct_answer": "ang balita"
+          },
+          {
+            "question": "Alin ang panlaping madalas gamitin sa pokus sa sanhi?",
+            "options": [
+              "ikina-",
+              "um-",
+              "mag-",
+              "-an"
+            ],
+            "correct_answer": "ikina-"
+          },
+          {
+            "question": "Alin ang nasa pokus sa sanhi?",
+            "options": [
+              "Ikinasaya ng bata ang laruan.",
+              "Masaya ang bata.",
+              "Naglaro ang bata.",
+              "Ang bata ay may bagong laruan sa bahay."
+            ],
+            "correct_answer": "Ikinasaya ng bata ang laruan."
+          },
+          {
+            "question": "Gawing pokus sa sanhi: \"Nagulat si Ben dahil sa kulog.\"",
+            "options": [
+              "Ikinagulat ni Ben ang kulog.",
+              "Nagulat ang kulog kay Ben.",
+              "Si Ben ay kulog.",
+              "Ginulat ni Ben ang malakas na kulog kahapon."
+            ],
+            "correct_answer": "Ikinagulat ni Ben ang kulog."
+          },
+          {
+            "question": "\"Ikinapagod ni Lolo ang mahabang lakad.\" Bakit napagod si Lolo?",
+            "options": [
+              "dahil sa mahabang lakad",
+              "dahil sa ulan",
+              "dahil sa gutom",
+              "dahil sa ingay ng mga apo niya"
+            ],
+            "correct_answer": "dahil sa mahabang lakad"
+          },
+          {
+            "question": "Sa \"Natuwa si Ana dahil sa regalo,\" anong pokus ito?",
+            "options": [
+              "aktor",
+              "sanhi",
+              "ganapan",
+              "layon"
+            ],
+            "correct_answer": "aktor"
+          },
+          {
+            "question": "Alin ang tamang pandiwa? \"___ ng mga magsasaka ang ulan.\"",
+            "options": [
+              "Ikinatuwa",
+              "Natuwa",
+              "Tumuwa",
+              "Matutuwa sila"
+            ],
+            "correct_answer": "Ikinatuwa"
+          },
+          {
+            "question": "Ano pa ang tawag sa pokus sa sanhi?",
+            "options": [
+              "kosatibo",
+              "aktor",
+              "lokatibo",
+              "benepaktibo"
+            ],
+            "correct_answer": "kosatibo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌀 Science — Tropical Cyclones in the Philippines\n\nA **tropical cyclone** (bagyo) is a huge storm that **spins** around a calm center called the **eye**. 🌪️\n\n## 🌊 How It Forms\n- Over **warm ocean water**\n- Warm, moist air **rises**, forms **clouds**, and starts to **spin**\n- The Philippines gets about **20 cyclones a year**\n\n## 📊 Kinds by Strength (PAGASA)\n1. **Tropical Depression** — weakest\n2. **Tropical Storm**\n3. **Severe Tropical Storm**\n4. **Typhoon**\n5. **Super Typhoon** — strongest\n\n## 🚨 Wind Signals\n**Signal No. 1 to No. 5** — higher number = **stronger winds**\n\n## 🎒 Be Ready\n- Prepare a **go bag** (water, food, flashlight, radio)\n- Listen to **PAGASA** updates\n- **Evacuate** when told\n\n**Key words:** tropical cyclone, eye, PAGASA, signal, typhoon",
+        "quiz": [
+          {
+            "question": "What is the calm center of a cyclone called?",
+            "options": [
+              "eye",
+              "tail",
+              "wall",
+              "mouth"
+            ],
+            "correct_answer": "eye"
+          },
+          {
+            "question": "Where do tropical cyclones form?",
+            "options": [
+              "over warm ocean water",
+              "over cold mountains",
+              "in deserts",
+              "inside caves and tunnels"
+            ],
+            "correct_answer": "over warm ocean water"
+          },
+          {
+            "question": "Which agency gives typhoon updates in the Philippines?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "DOH",
+              "LTO"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Which is the WEAKEST kind of tropical cyclone?",
+            "options": [
+              "tropical depression",
+              "typhoon",
+              "super typhoon",
+              "severe tropical storm"
+            ],
+            "correct_answer": "tropical depression"
+          },
+          {
+            "question": "Which is the STRONGEST?",
+            "options": [
+              "super typhoon",
+              "tropical storm",
+              "tropical depression",
+              "light rain shower in the afternoon"
+            ],
+            "correct_answer": "super typhoon"
+          },
+          {
+            "question": "What does a higher wind signal number mean?",
+            "options": [
+              "stronger winds",
+              "weaker winds",
+              "no rain",
+              "sunny skies all day long"
+            ],
+            "correct_answer": "stronger winds"
+          },
+          {
+            "question": "About how many cyclones enter the Philippines each year?",
+            "options": [
+              "20",
+              "2",
+              "100",
+              "500"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Which belongs in a go bag?",
+            "options": [
+              "flashlight",
+              "video game",
+              "pillow pet",
+              "big heavy television"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "What should you do when officials say to evacuate?",
+            "options": [
+              "leave right away",
+              "stay and watch",
+              "go swimming",
+              "wait until the roof flies off"
+            ],
+            "correct_answer": "leave right away"
+          },
+          {
+            "question": "What makes a cyclone spin and grow?",
+            "options": [
+              "warm, moist rising air",
+              "cold, dry air",
+              "snow",
+              "dust from the road"
+            ],
+            "correct_answer": "warm, moist rising air"
+          },
+          {
+            "question": "What is the highest wind signal number?",
+            "options": [
+              "5",
+              "3",
+              "10",
+              "1"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "What is a cyclone called in Filipino?",
+            "options": [
+              "bagyo",
+              "lindol",
+              "baha",
+              "tag-init"
+            ],
+            "correct_answer": "bagyo"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# ⚔️ Araling Panlipunan — Ang Pagkakatatag ng Katipunan\n\nNang **ipatapon si Rizal** sa Dapitan at mabuwag ang **La Liga Filipina**, nagpasya si **Andres Bonifacio** na **gumamit ng lakas** para sa kalayaan. 🇵🇭\n\n## 📅 Mahahalagang Detalye\n- Itinatag noong **Hulyo 7, 1892** sa **Tondo, Maynila**\n- Buong pangalan: **Kataas-taasang, Kagalang-galangang Katipunan ng mga Anak ng Bayan (KKK)**\n- Layunin: **kalayaan ng Pilipinas** mula sa Espanya sa pamamagitan ng **himagsikan**\n\n## 👥 Mahahalagang Kasapi\n- **Andres Bonifacio** — Supremo\n- **Emilio Jacinto** — **Utak ng Katipunan**, sumulat ng **Kartilya**\n- **Gregoria de Jesus** — **Lakambini** ng Katipunan\n- **Melchora Aquino** — Ina ng Katipunan\n\n## 📰 Kalayaan\nAng pahayagan ng Katipunan.\n\n**Mahahalagang salita:** Katipunan, KKK, Kartilya, himagsikan",
+        "quiz": [
+          {
+            "question": "Kailan itinatag ang Katipunan?",
+            "options": [
+              "Hulyo 7, 1892",
+              "Hunyo 12, 1898",
+              "Agosto 26, 1896",
+              "Disyembre 30, 1896"
+            ],
+            "correct_answer": "Hulyo 7, 1892"
+          },
+          {
+            "question": "Sino ang nagtatag ng Katipunan?",
+            "options": [
+              "Andres Bonifacio",
+              "José Rizal",
+              "Emilio Aguinaldo",
+              "Marcelo H. del Pilar"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Saan itinatag ang Katipunan?",
+            "options": [
+              "Tondo, Maynila",
+              "Dapitan",
+              "Cavite",
+              "Malolos, Bulacan"
+            ],
+            "correct_answer": "Tondo, Maynila"
+          },
+          {
+            "question": "Ano ang layunin ng Katipunan?",
+            "options": [
+              "kalayaan sa pamamagitan ng himagsikan",
+              "reporma lang",
+              "maging probinsiya ng Espanya",
+              "magtayo ng mga paaralan sa Espanya"
+            ],
+            "correct_answer": "kalayaan sa pamamagitan ng himagsikan"
+          },
+          {
+            "question": "Sino ang tinaguriang Utak ng Katipunan?",
+            "options": [
+              "Emilio Jacinto",
+              "Apolinario Mabini",
+              "José Rizal",
+              "Antonio Luna"
+            ],
+            "correct_answer": "Emilio Jacinto"
+          },
+          {
+            "question": "Ano ang isinulat ni Emilio Jacinto?",
+            "options": [
+              "Kartilya",
+              "Noli Me Tangere",
+              "Lupang Hinirang",
+              "La Solidaridad"
+            ],
+            "correct_answer": "Kartilya"
+          },
+          {
+            "question": "Sino ang Lakambini ng Katipunan?",
+            "options": [
+              "Gregoria de Jesus",
+              "Tandang Sora",
+              "Gabriela Silang",
+              "Teresa Magbanua"
+            ],
+            "correct_answer": "Gregoria de Jesus"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng KKK?",
+            "options": [
+              "Kataas-taasang, Kagalang-galangang Katipunan",
+              "Kilusang Kabataan ng Kapuluan",
+              "Kapisanan ng Kababaihan",
+              "Katipunan ng Kalayaan at Kapayapaan"
+            ],
+            "correct_answer": "Kataas-taasang, Kagalang-galangang Katipunan"
+          },
+          {
+            "question": "Ano ang nangyari kay Rizal bago itinatag ang Katipunan?",
+            "options": [
+              "ipinatapon sa Dapitan",
+              "naging pangulo",
+              "nagtungo sa Amerika",
+              "naging kasapi ng Katipunan sa Tondo"
+            ],
+            "correct_answer": "ipinatapon sa Dapitan"
+          },
+          {
+            "question": "Ano ang pangalan ng pahayagan ng Katipunan?",
+            "options": [
+              "Kalayaan",
+              "La Solidaridad",
+              "Diaryong Tagalog",
+              "Ang Bayan ng Maynila"
+            ],
+            "correct_answer": "Kalayaan"
+          },
+          {
+            "question": "Ano ang titulo ni Bonifacio sa Katipunan?",
+            "options": [
+              "Supremo",
+              "Hari",
+              "Gobernador",
+              "Obispo"
+            ],
+            "correct_answer": "Supremo"
+          },
+          {
+            "question": "Bakit pinili ni Bonifacio ang himagsikan?",
+            "options": [
+              "Hindi gumana ang mapayapang paraan",
+              "Gusto niya ng gulo",
+              "Inutos ng Espanya",
+              "Gusto niyang maging hari ng bansa"
+            ],
+            "correct_answer": "Hindi gumana ang mapayapang paraan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🎨 EPP (ICT) — Looks and Sound Blocks (Scratch)\n\nLast week you made sprites move with **Motion** and **Events**. Now let's make them **talk**, **change** and **make noise**! 🐱🔊\n\n## 💜 Looks Blocks (purple)\n- **say [Hello!] for 2 seconds** — speech bubble\n- **think [Hmm...]** — thought bubble\n- **switch costume to** / **next costume** — change look (makes walking animation!)\n- **switch backdrop to** — change the background\n- **change size by 10** / **set size to 100%**\n- **show** / **hide**\n\n## 💗 Sound Blocks (pink)\n- **start sound [Meow]** — plays and goes on\n- **play sound [Meow] until done** — waits until it ends\n- **change volume by -10**\n\n## 💡 Animation Trick\n**next costume** + **wait 0.2 seconds** inside **forever** = walking sprite!\n\n**Key words:** Looks, Sound, costume, backdrop, animation",
+        "quiz": [
+          {
+            "question": "What color are Looks blocks in Scratch?",
+            "options": [
+              "purple",
+              "blue",
+              "yellow",
+              "green"
+            ],
+            "correct_answer": "purple"
+          },
+          {
+            "question": "What color are Sound blocks?",
+            "options": [
+              "pink",
+              "orange",
+              "blue",
+              "purple"
+            ],
+            "correct_answer": "pink"
+          },
+          {
+            "question": "Which block shows a speech bubble?",
+            "options": [
+              "say",
+              "move",
+              "turn",
+              "glide to a random spot"
+            ],
+            "correct_answer": "say"
+          },
+          {
+            "question": "Which block shows a thought bubble?",
+            "options": [
+              "think",
+              "say",
+              "show",
+              "play sound until done"
+            ],
+            "correct_answer": "think"
+          },
+          {
+            "question": "What is a costume in Scratch?",
+            "options": [
+              "a sprite's look",
+              "the background",
+              "a sound",
+              "a block that makes the sprite jump"
+            ],
+            "correct_answer": "a sprite's look"
+          },
+          {
+            "question": "What is a backdrop?",
+            "options": [
+              "the stage background",
+              "a sprite",
+              "a sound",
+              "the green flag button"
+            ],
+            "correct_answer": "the stage background"
+          },
+          {
+            "question": "Which blocks make a walking animation?",
+            "options": [
+              "next costume + wait in forever",
+              "say + think",
+              "hide + show once",
+              "start sound only"
+            ],
+            "correct_answer": "next costume + wait in forever"
+          },
+          {
+            "question": "Which block makes a sprite disappear?",
+            "options": [
+              "hide",
+              "show",
+              "say",
+              "next costume"
+            ],
+            "correct_answer": "hide"
+          },
+          {
+            "question": "What's the difference: \"start sound\" vs \"play sound until done\"?",
+            "options": [
+              "only one waits for the sound to end",
+              "they are the same",
+              "start sound is louder",
+              "play sound changes the costume too"
+            ],
+            "correct_answer": "only one waits for the sound to end"
+          },
+          {
+            "question": "Which block makes a sprite bigger?",
+            "options": [
+              "change size by 10",
+              "change volume by 10",
+              "move 10 steps",
+              "turn 10 degrees to the right"
+            ],
+            "correct_answer": "change size by 10"
+          },
+          {
+            "question": "Which block changes the scene to a beach?",
+            "options": [
+              "switch backdrop to Beach",
+              "switch costume to Beach",
+              "say Beach",
+              "start sound Beach Waves"
+            ],
+            "correct_answer": "switch backdrop to Beach"
+          },
+          {
+            "question": "Which block makes sounds softer?",
+            "options": [
+              "change volume by -10",
+              "change size by -10",
+              "hide",
+              "move -10 steps"
+            ],
+            "correct_answer": "change volume by -10"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🎋 EPP (IA) — Pagkukumpuni ng Kagamitang Kawayan\n\nMarami tayong gamit na **gawa sa kawayan**: **upuan**, **bangkito**, **basket**, **papag**, **walis tingting holder**. Kapag nasira, **kumpunihin** natin! 🔧\n\n## 🔍 Karaniwang Sira\n- **Lumuwag** na pagkakatali o pako\n- **Nabiyak** o **nabali** na piraso\n- **Inanay** o **binukbok**\n\n## 🧰 Kagamitan\n**Lagari**, **itak/gulok**, **martilyo**, **pako**, **alambre** o **yantok** (pantali), **papel de liha**, **barnis**\n\n## 🪜 Mga Hakbang\n1. **Suriin** ang sira\n2. **Palitan** ang nabiyak na piraso ng bagong kawayan na **parehong laki**\n3. **Talian o pakuan** nang mahigpit\n4. **Liha** para kuminis\n5. **Barnisan** para tumibay at hindi bukbukin\n\n## ⚠️ Kaligtasan\nMag-ingat sa **matatalim na gilid** ng kawayan. Magsuot ng **guwantes**.\n\n**Mahahalagang salita:** kawayan, bukbok, yantok, barnis",
+        "quiz": [
+          {
+            "question": "Alin ang gawa sa kawayan?",
+            "options": [
+              "bangkito",
+              "kutsara na bakal",
+              "plastik na baso",
+              "salaming bintana ng kotse"
+            ],
+            "correct_answer": "bangkito"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagkukumpuni?",
+            "options": [
+              "suriin ang sira",
+              "barnisan agad",
+              "itapon ito",
+              "pinturahan ng kahit anong kulay"
+            ],
+            "correct_answer": "suriin ang sira"
+          },
+          {
+            "question": "Ano ang ginagamit na pantali sa kawayan?",
+            "options": [
+              "yantok o alambre",
+              "sinulid",
+              "papel",
+              "laso ng regalo"
+            ],
+            "correct_answer": "yantok o alambre"
+          },
+          {
+            "question": "Para saan ang papel de liha?",
+            "options": [
+              "pakinisin",
+              "putulin",
+              "ipako",
+              "pagdikitin ang dalawang piraso"
+            ],
+            "correct_answer": "pakinisin"
+          },
+          {
+            "question": "Bakit binabarnisan ang kawayan?",
+            "options": [
+              "para tumibay at hindi bukbukin",
+              "para lumambot",
+              "para mabasa",
+              "para bumigat"
+            ],
+            "correct_answer": "para tumibay at hindi bukbukin"
+          },
+          {
+            "question": "Ano ang bukbok?",
+            "options": [
+              "insektong sumisira sa kawayan",
+              "uri ng pako",
+              "kasangkapan",
+              "uri ng pintura na pang-kawayan"
+            ],
+            "correct_answer": "insektong sumisira sa kawayan"
+          },
+          {
+            "question": "Nabiyak ang isang baitang ng bangkito. Ano ang gagawin?",
+            "options": [
+              "palitan ng bagong kawayan",
+              "hayaan na lang",
+              "tapalan ng papel",
+              "lagyan ng tape at kalimutan"
+            ],
+            "correct_answer": "palitan ng bagong kawayan"
+          },
+          {
+            "question": "Anong kasangkapan ang pamputol ng kawayan?",
+            "options": [
+              "lagari",
+              "martilyo",
+              "liha",
+              "barnis"
+            ],
+            "correct_answer": "lagari"
+          },
+          {
+            "question": "Bakit dapat magsuot ng guwantes?",
+            "options": [
+              "matalim ang gilid ng kawayan",
+              "para pumorma",
+              "para hindi mapagod",
+              "para mas mabilis matapos"
+            ],
+            "correct_answer": "matalim ang gilid ng kawayan"
+          },
+          {
+            "question": "Ano ang dapat sukat ng ipapalit na kawayan?",
+            "options": [
+              "parehong laki",
+              "mas maliit",
+              "kahit anong laki",
+              "dalawang beses na mas mahaba"
+            ],
+            "correct_answer": "parehong laki"
+          },
+          {
+            "question": "Lumuwag ang tali ng upuang kawayan. Ano ang gagawin?",
+            "options": [
+              "talian muli nang mahigpit",
+              "upuan pa rin",
+              "putulin ang tali",
+              "itapon ang buong upuan"
+            ],
+            "correct_answer": "talian muli nang mahigpit"
+          },
+          {
+            "question": "Ano ang huling hakbang sa pagkukumpuni?",
+            "options": [
+              "barnisan",
+              "suriin",
+              "lagariin",
+              "talian"
+            ],
+            "correct_answer": "barnisan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 👋 GMRC — Pagbati at Magalang na Pakikitungo\n\nAng **pagbati** at **magalang na pakikitungo** ay nagpapakita ng **paggalang** at **pagpapahalaga** sa kapuwa. 🙏\n\n## 🌞 Mga Pagbati\n- **Magandang umaga / hapon / gabi po**\n- **Kumusta po kayo?**\n- **Mano po** — sa nakatatanda\n\n## 💬 Magagalang na Salita\n- **Po at opo** — sa nakatatanda\n- **Salamat po**, **Walang anuman**\n- **Paumanhin po** / **Pasensya na po**\n- **Makikiraan po**\n\n## 🤝 Magalang na Kilos\n- **Tumingin** sa kausap\n- **Hintayin** matapos magsalita bago sumagot\n- **Bumati sa bisita** at **ihatid** sila sa pinto\n- **Ngumiti** sa kapitbahay\n\n**Mahahalagang salita:** pagbati, paggalang, po at opo, pagmamano",
+        "quiz": [
+          {
+            "question": "Ano ang tamang bati sa guro sa umaga?",
+            "options": [
+              "Magandang umaga po!",
+              "Hoy!",
+              "Ano ba?",
+              "Bakit ka nandito sa silid namin?"
+            ],
+            "correct_answer": "Magandang umaga po!"
+          },
+          {
+            "question": "Ano ang ginagawa natin sa lolo at lola bilang paggalang?",
+            "options": [
+              "nagmamano",
+              "tumatalikod",
+              "sumisigaw",
+              "tumatakbo palayo sa kanila"
+            ],
+            "correct_answer": "nagmamano"
+          },
+          {
+            "question": "Ano ang sasabihin mo kapag dadaan sa harap ng nag-uusap?",
+            "options": [
+              "Makikiraan po",
+              "Tabi!",
+              "Alis diyan!",
+              "Wala akong sasabihin kahit ano"
+            ],
+            "correct_answer": "Makikiraan po"
+          },
+          {
+            "question": "Ano ang isasagot mo kapag pinasalamatan ka?",
+            "options": [
+              "Walang anuman po",
+              "Bayaran mo ako",
+              "Ano ngayon?",
+              "Sana dagdagan mo pa ang pasasalamat"
+            ],
+            "correct_answer": "Walang anuman po"
+          },
+          {
+            "question": "Kanino natin ginagamit ang po at opo?",
+            "options": [
+              "sa nakatatanda",
+              "sa sanggol lang",
+              "sa alagang aso",
+              "sa sarili lang kapag nag-iisa"
+            ],
+            "correct_answer": "sa nakatatanda"
+          },
+          {
+            "question": "Nakabangga ka ng tao nang di sinasadya. Ano ang sasabihin mo?",
+            "options": [
+              "Paumanhin po",
+              "Bahala ka",
+              "Ikaw kasi",
+              "Tumingin ka kasi sa dinadaanan mo"
+            ],
+            "correct_answer": "Paumanhin po"
+          },
+          {
+            "question": "Ano ang magalang na gawin habang may nagsasalita?",
+            "options": [
+              "makinig at tumingin sa kaniya",
+              "sumabat",
+              "maglaro ng cellphone",
+              "tumalikod at umalis na lang"
+            ],
+            "correct_answer": "makinig at tumingin sa kaniya"
+          },
+          {
+            "question": "May bisita sa bahay. Ano ang dapat gawin?",
+            "options": [
+              "batiin at paupuin sila",
+              "magtago sa kuwarto",
+              "huwag pansinin",
+              "manood lang ng TV nang malakas"
+            ],
+            "correct_answer": "batiin at paupuin sila"
+          },
+          {
+            "question": "Ano ang ipinapakita ng magalang na pakikitungo?",
+            "options": [
+              "paggalang sa kapuwa",
+              "pagmamataas",
+              "pagkainip",
+              "pagkainggit sa ibang tao"
+            ],
+            "correct_answer": "paggalang sa kapuwa"
+          },
+          {
+            "question": "Paano ka babati sa kapitbahay na nakasalubong mo?",
+            "options": [
+              "ngumiti at bumati",
+              "umiwas ng tingin",
+              "sumimangot",
+              "tumakbo palayo nang mabilis"
+            ],
+            "correct_answer": "ngumiti at bumati"
+          },
+          {
+            "question": "Alin ang HINDI magalang?",
+            "options": [
+              "Sumabat habang nagsasalita ang guro",
+              "Magsabi ng salamat po",
+              "Magmano sa lola",
+              "Bumati ng magandang hapon"
+            ],
+            "correct_answer": "Sumabat habang nagsasalita ang guro"
+          },
+          {
+            "question": "Paalis na ang bisita. Ano ang magalang na gawin?",
+            "options": [
+              "ihatid sila sa pinto",
+              "isara agad ang pinto",
+              "matulog na",
+              "huwag silang pansinin hanggang makaalis"
+            ],
+            "correct_answer": "ihatid sila sa pinto"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# ⚠️ MAPEH (Health) — Safety Hazards at Home and School\n\nA **hazard** is anything that can **cause an accident or injury**. Spot them and fix them! 🔍\n\n## 🏠 Hazards at Home\n- **Wet or slippery floors**\n- **Sharp objects** (knives, scissors, broken glass) left out\n- **Overloaded outlets** and **exposed wires**\n- **Medicines and cleaning chemicals** within kids' reach\n- **Toys on stairs**\n\n## 🏫 Hazards at School\n- **Running in hallways**\n- **Broken chairs** or loose nails\n- **Blocked exits**\n- **Climbing** on tables or railings\n\n## ✅ What to Do\n1. **Spot** the hazard\n2. **Tell** an adult right away\n3. **Fix** it if safe (pick up toys, wipe spills)\n4. **Warn** others (\"Wet floor!\")\n\n**Key words:** hazard, accident, injury, prevention",
+        "quiz": [
+          {
+            "question": "What is a hazard?",
+            "options": [
+              "something that can cause injury",
+              "a safe place to play",
+              "a type of food",
+              "a kind of school subject"
+            ],
+            "correct_answer": "something that can cause injury"
+          },
+          {
+            "question": "Which is a hazard at home?",
+            "options": [
+              "a wet floor",
+              "a clean table",
+              "a closed cabinet",
+              "a neatly made bed"
+            ],
+            "correct_answer": "a wet floor"
+          },
+          {
+            "question": "Where should medicines be kept?",
+            "options": [
+              "out of kids' reach",
+              "on the floor",
+              "in the toy box",
+              "on the dining table with the food"
+            ],
+            "correct_answer": "out of kids' reach"
+          },
+          {
+            "question": "What should you do first when you see a hazard?",
+            "options": [
+              "tell an adult",
+              "ignore it",
+              "play near it",
+              "take a picture and walk away"
+            ],
+            "correct_answer": "tell an adult"
+          },
+          {
+            "question": "Which is a school hazard?",
+            "options": [
+              "running in the hallway",
+              "walking in line",
+              "sitting properly",
+              "raising your hand to speak"
+            ],
+            "correct_answer": "running in the hallway"
+          },
+          {
+            "question": "Why are toys on the stairs dangerous?",
+            "options": [
+              "someone may trip and fall",
+              "they make stairs pretty",
+              "they keep stairs clean",
+              "they help people climb faster"
+            ],
+            "correct_answer": "someone may trip and fall"
+          },
+          {
+            "question": "What is wrong with plugging many things into one outlet?",
+            "options": [
+              "it can cause a fire",
+              "it saves power",
+              "it is very safe",
+              "it makes the lights brighter"
+            ],
+            "correct_answer": "it can cause a fire"
+          },
+          {
+            "question": "You see a broken chair in class. What should you do?",
+            "options": [
+              "tell the teacher",
+              "sit on it",
+              "hide it",
+              "give it to a classmate"
+            ],
+            "correct_answer": "tell the teacher"
+          },
+          {
+            "question": "Why must school exits never be blocked?",
+            "options": [
+              "so people can get out fast",
+              "so it looks nice",
+              "so no one leaves",
+              "so we can store boxes there"
+            ],
+            "correct_answer": "so people can get out fast"
+          },
+          {
+            "question": "Your little brother spilled water on the floor. What can you do safely?",
+            "options": [
+              "wipe it up",
+              "leave it",
+              "slide on it",
+              "pour more water"
+            ],
+            "correct_answer": "wipe it up"
+          },
+          {
+            "question": "Where should cleaning chemicals be stored?",
+            "options": [
+              "in a high, locked cabinet",
+              "in a water bottle",
+              "near food",
+              "on a low open shelf"
+            ],
+            "correct_answer": "in a high, locked cabinet"
+          },
+          {
+            "question": "What does \"prevention\" mean?",
+            "options": [
+              "stopping accidents before they happen",
+              "fixing a broken bone",
+              "calling a doctor",
+              "making a big mess"
+            ],
+            "correct_answer": "stopping accidents before they happen"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Hyperbole = **big exaggeration**, not meant to be true\n- Shows strong feeling or humor: *a ton*, *a million times*, *forever*\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which sentence is a hyperbole?",
+            "options": [
+              "My homework took forever!",
+              "My homework took 30 minutes.",
+              "I did my homework.",
+              "My homework is on page 12."
+            ],
+            "correct_answer": "My homework took forever!"
+          },
+          {
+            "question": "\"I'm so tired I could sleep for a week.\" What does it mean?",
+            "options": [
+              "very tired",
+              "will sleep 7 days",
+              "not tired",
+              "wants to stay awake all night"
+            ],
+            "correct_answer": "very tired"
+          },
+          {
+            "question": "\"Her smile was a mile wide.\" What does it mean?",
+            "options": [
+              "She smiled very big.",
+              "Her smile was 1.6 km.",
+              "She was sad.",
+              "She didn't smile at all."
+            ],
+            "correct_answer": "She smiled very big."
+          },
+          {
+            "question": "Which is a fact, NOT a hyperbole?",
+            "options": [
+              "Our school has 500 students.",
+              "There were a zillion people.",
+              "I'm starving to death.",
+              "This is the best day ever in the whole universe."
+            ],
+            "correct_answer": "Our school has 500 students."
+          },
+          {
+            "question": "Complete the hyperbole: \"My bag is so heavy, it weighs a ___!\"",
+            "options": [
+              "ton",
+              "gram",
+              "feather",
+              "small piece of paper"
+            ],
+            "correct_answer": "ton"
+          },
+          {
+            "question": "\"I laughed my head off.\" What does it mean?",
+            "options": [
+              "laughed very hard",
+              "lost a head",
+              "cried",
+              "stayed quiet the whole time"
+            ],
+            "correct_answer": "laughed very hard"
+          },
+          {
+            "question": "Hyperbole is a kind of ___.",
+            "options": [
+              "figurative language",
+              "math sign",
+              "punctuation",
+              "science experiment"
+            ],
+            "correct_answer": "figurative language"
+          },
+          {
+            "question": "Why might a writer say \"It's a million degrees outside\"?",
+            "options": [
+              "to show it is very hot",
+              "to give the exact temperature",
+              "to show it is cold",
+              "to talk about a math problem"
+            ],
+            "correct_answer": "to show it is very hot"
+          },
+          {
+            "question": "\"The line was so long it reached the moon.\" What does it mean?",
+            "options": [
+              "The line was very long.",
+              "The line went to space.",
+              "There was no line.",
+              "The line was short and quick."
+            ],
+            "correct_answer": "The line was very long."
+          },
+          {
+            "question": "Which word is often used in hyperboles?",
+            "options": [
+              "forever",
+              "Tuesday",
+              "pencil",
+              "seven"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Is \"I have a ton of homework\" meant literally?",
+            "options": [
+              "no",
+              "yes",
+              "only on Mondays",
+              "only in science class"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Which BEST describes a hyperbole?",
+            "options": [
+              "saying more than the truth for effect",
+              "giving exact numbers",
+              "asking a question",
+              "using a word that sounds like a noise"
+            ],
+            "correct_answer": "saying more than the truth for effect"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- **Percent = out of 100**\n- 50% = 1/2 · 25% = 1/4 · 10% = 1/10 · 100% = whole\n- 10% of a number: ÷ 10 · discount: price − savings\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is 10% of 250?",
+            "options": [
+              "25",
+              "2.5",
+              "250",
+              "10"
+            ],
+            "correct_answer": "25"
+          },
+          {
+            "question": "What is 50% of 90?",
+            "options": [
+              "45",
+              "50",
+              "90",
+              "180"
+            ],
+            "correct_answer": "45"
+          },
+          {
+            "question": "What is 25% of 80?",
+            "options": [
+              "20",
+              "25",
+              "40",
+              "4"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Write 1/4 as a percent.",
+            "options": [
+              "25%",
+              "14%",
+              "40%",
+              "4%"
+            ],
+            "correct_answer": "25%"
+          },
+          {
+            "question": "Write 0.6 as a percent.",
+            "options": [
+              "60%",
+              "6%",
+              "0.6%",
+              "600%"
+            ],
+            "correct_answer": "60%"
+          },
+          {
+            "question": "Write 35% as a decimal.",
+            "options": [
+              "0.35",
+              "3.5",
+              "35.0",
+              "0.035"
+            ],
+            "correct_answer": "0.35"
+          },
+          {
+            "question": "Ben answered 16 out of 20 correctly. What percent is that?",
+            "options": [
+              "80%",
+              "16%",
+              "20%",
+              "60%"
+            ],
+            "correct_answer": "80%"
+          },
+          {
+            "question": "A ₱500 bag is 20% off. How much do you save?",
+            "options": [
+              "₱100",
+              "₱20",
+              "₱400",
+              "₱50"
+            ],
+            "correct_answer": "₱100"
+          },
+          {
+            "question": "A ₱300 shoe is 10% off. What is the sale price?",
+            "options": [
+              "₱270",
+              "₱30",
+              "₱290",
+              "₱330"
+            ],
+            "correct_answer": "₱270"
+          },
+          {
+            "question": "Which is greater: 45% or 1/2?",
+            "options": [
+              "1/2",
+              "45%",
+              "they are equal",
+              "you can't compare them"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "There are 40 students. 75% are present. How many are present?",
+            "options": [
+              "30",
+              "10",
+              "75",
+              "35"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "Which shows the same amount as 20%?",
+            "options": [
+              "1/5",
+              "1/2",
+              "1/20",
+              "2/10 of 100"
+            ],
+            "correct_answer": "1/5"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Pokus sa sanhi (kosatibo): paksa = **dahilan ng kilos**\n- Panlapi: **ika-, ikina-** (ikinatuwa, ikinagalit, ikinalungkot)\n- Itanong: **\"Bakit?\"**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Ikinatakot ng bata ang kulog.\" Ano ang paksa?",
+            "options": [
+              "ang kulog",
+              "bata",
+              "ikinatakot",
+              "ang ina ng bata sa bahay"
+            ],
+            "correct_answer": "ang kulog"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus sa sanhi?",
+            "options": [
+              "ikinahiya",
+              "naglaro",
+              "kumain",
+              "sumulat ng liham"
+            ],
+            "correct_answer": "ikinahiya"
+          },
+          {
+            "question": "\"Ikinasaya ng pamilya ang pagdating ni Tatay.\" Bakit masaya ang pamilya?",
+            "options": [
+              "dahil sa pagdating ni Tatay",
+              "dahil sa pera",
+              "dahil sa ulan",
+              "dahil sa bagong bahay nila sa probinsiya"
+            ],
+            "correct_answer": "dahil sa pagdating ni Tatay"
+          },
+          {
+            "question": "Gawing pokus sa sanhi: \"Nalungkot si Mia dahil sa pag-alis ng kaibigan.\"",
+            "options": [
+              "Ikinalungkot ni Mia ang pag-alis ng kaibigan.",
+              "Nalungkot ang kaibigan kay Mia.",
+              "Si Mia ay umalis.",
+              "Lumungkot ang pag-alis."
+            ],
+            "correct_answer": "Ikinalungkot ni Mia ang pag-alis ng kaibigan."
+          },
+          {
+            "question": "Anong pokus kapag ang paksa ang gumagawa ng kilos?",
+            "options": [
+              "aktor",
+              "sanhi",
+              "layon",
+              "ganapan"
+            ],
+            "correct_answer": "aktor"
+          },
+          {
+            "question": "Ano ang itatanong para makita ang paksa sa pokus sa sanhi?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Para kanino?",
+              "Kailan nangyari ito?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "\"___ ng mga mag-aaral ang mahabang bakasyon.\"",
+            "options": [
+              "Ikinatuwa",
+              "Natuwa",
+              "Tumuwa",
+              "Matuwa kayo"
+            ],
+            "correct_answer": "Ikinatuwa"
+          },
+          {
+            "question": "Alin ang HINDI nasa pokus sa sanhi?",
+            "options": [
+              "Nagluto si Nanay ng adobo.",
+              "Ikinagulat ko ang balita.",
+              "Ikinagalit niya ang biro.",
+              "Ikinatuwa namin ang regalo."
+            ],
+            "correct_answer": "Nagluto si Nanay ng adobo."
+          },
+          {
+            "question": "Sa \"Ikinapagod ni Ana ang paglilinis,\" ano ang sanhi?",
+            "options": [
+              "ang paglilinis",
+              "Ana",
+              "ikinapagod",
+              "ang bahay"
+            ],
+            "correct_answer": "ang paglilinis"
+          },
+          {
+            "question": "Ano ang tawag sa pokus sa sanhi sa Ingles?",
+            "options": [
+              "kosatibo",
+              "aktor",
+              "lokatibo",
+              "direksiyonal"
+            ],
+            "correct_answer": "kosatibo"
+          },
+          {
+            "question": "Anong panlapi ang nasa \"ikinagulat\"?",
+            "options": [
+              "ikina-",
+              "um-",
+              "-in-",
+              "mag-"
+            ],
+            "correct_answer": "ikina-"
+          },
+          {
+            "question": "\"Ikinabahala ng mga tao ang bagyo.\" Ano ang dahilan ng pagkabahala?",
+            "options": [
+              "ang bagyo",
+              "mga tao",
+              "ikinabahala",
+              "ang balita sa radyo kagabi"
+            ],
+            "correct_answer": "ang bagyo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- Cyclones form over **warm ocean water** and spin around the **eye**\n- Depression → Storm → Severe Storm → Typhoon → **Super Typhoon**\n- **Signal 1–5** · PAGASA · go bag · evacuate when told\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What fuels a tropical cyclone?",
+            "options": [
+              "warm ocean water",
+              "cold wind",
+              "snow",
+              "ash from a nearby volcano"
+            ],
+            "correct_answer": "warm ocean water"
+          },
+          {
+            "question": "Which part of a cyclone is calm?",
+            "options": [
+              "eye",
+              "outer bands",
+              "eyewall",
+              "tail"
+            ],
+            "correct_answer": "eye"
+          },
+          {
+            "question": "Put in order from weakest: typhoon, tropical depression, tropical storm",
+            "options": [
+              "depression, storm, typhoon",
+              "typhoon, storm, depression",
+              "storm, depression, typhoon",
+              "depression, typhoon, storm"
+            ],
+            "correct_answer": "depression, storm, typhoon"
+          },
+          {
+            "question": "Signal No. 4 is raised. What does it mean?",
+            "options": [
+              "very strong winds",
+              "light breeze",
+              "no wind",
+              "a sunny day with no clouds"
+            ],
+            "correct_answer": "very strong winds"
+          },
+          {
+            "question": "Who announces wind signals?",
+            "options": [
+              "PAGASA",
+              "the mall",
+              "the barangay store",
+              "a TV actor"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Which is NOT needed in a go bag?",
+            "options": [
+              "toys and games",
+              "drinking water",
+              "flashlight",
+              "first aid kit"
+            ],
+            "correct_answer": "toys and games"
+          },
+          {
+            "question": "Why do so many cyclones hit the Philippines?",
+            "options": [
+              "it is near warm Pacific waters",
+              "it is very cold",
+              "it has no seas",
+              "it is a desert"
+            ],
+            "correct_answer": "it is near warm Pacific waters"
+          },
+          {
+            "question": "During a typhoon, what should you do?",
+            "options": [
+              "stay indoors and listen to updates",
+              "go to the beach",
+              "fly a kite",
+              "climb a tall tree to watch the storm"
+            ],
+            "correct_answer": "stay indoors and listen to updates"
+          },
+          {
+            "question": "What is the eye of a cyclone like?",
+            "options": [
+              "calm and clear",
+              "the windiest part",
+              "full of snow",
+              "full of fire"
+            ],
+            "correct_answer": "calm and clear"
+          },
+          {
+            "question": "Which cyclone is stronger than a typhoon?",
+            "options": [
+              "super typhoon",
+              "tropical storm",
+              "tropical depression",
+              "low pressure area"
+            ],
+            "correct_answer": "super typhoon"
+          },
+          {
+            "question": "The eye passes and it's calm. What should you do?",
+            "options": [
+              "stay inside; strong winds will return",
+              "go outside to play",
+              "open all windows",
+              "go fishing"
+            ],
+            "correct_answer": "stay inside; strong winds will return"
+          },
+          {
+            "question": "Why should families evacuate when told?",
+            "options": [
+              "to stay safe from floods and winds",
+              "to go on vacation",
+              "to buy toys",
+              "to watch the storm from the seawall"
+            ],
+            "correct_answer": "to stay safe from floods and winds"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- Katipunan: **Hulyo 7, 1892**, Tondo · itinatag ni **Bonifacio** (Supremo)\n- **Emilio Jacinto** (Utak, Kartilya) · **Gregoria de Jesus** (Lakambini)\n- Layunin: kalayaan sa pamamagitan ng **himagsikan** · pahayagan: **Kalayaan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong taon itinatag ang Katipunan?",
+            "options": [
+              "1892",
+              "1872",
+              "1896",
+              "1898"
+            ],
+            "correct_answer": "1892"
+          },
+          {
+            "question": "Sino ang Supremo ng Katipunan?",
+            "options": [
+              "Andres Bonifacio",
+              "Emilio Jacinto",
+              "José Rizal",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Ano ang tawag sa aral ng Katipunan na isinulat ni Jacinto?",
+            "options": [
+              "Kartilya",
+              "Saligang Batas",
+              "Noli Me Tangere",
+              "Pacto de Sangre"
+            ],
+            "correct_answer": "Kartilya"
+          },
+          {
+            "question": "Sino ang asawa ni Bonifacio at Lakambini ng Katipunan?",
+            "options": [
+              "Gregoria de Jesus",
+              "Melchora Aquino",
+              "Josephine Bracken",
+              "Trinidad Tecson"
+            ],
+            "correct_answer": "Gregoria de Jesus"
+          },
+          {
+            "question": "Ano ang pagkakaiba ng La Liga at Katipunan?",
+            "options": [
+              "La Liga: reporma; Katipunan: himagsikan",
+              "Pareho silang himagsikan",
+              "Pareho silang reporma",
+              "Walang pagkakaiba"
+            ],
+            "correct_answer": "La Liga: reporma; Katipunan: himagsikan"
+          },
+          {
+            "question": "Anong lugar itinatag ang Katipunan?",
+            "options": [
+              "Tondo",
+              "Dapitan",
+              "Kawit",
+              "Malolos"
+            ],
+            "correct_answer": "Tondo"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng himagsikan?",
+            "options": [
+              "rebolusyon o paglaban",
+              "pista",
+              "halalan",
+              "kasunduan"
+            ],
+            "correct_answer": "rebolusyon o paglaban"
+          },
+          {
+            "question": "Ano ang pahayagan ng Katipunan?",
+            "options": [
+              "Kalayaan",
+              "La Solidaridad",
+              "Tribune",
+              "El Renacimiento"
+            ],
+            "correct_answer": "Kalayaan"
+          },
+          {
+            "question": "Bakit tinawag na Utak ng Katipunan si Jacinto?",
+            "options": [
+              "matalino siya at sumulat ng Kartilya",
+              "siya ang pinakamatanda",
+              "siya ang pinakamayaman",
+              "siya ang hari"
+            ],
+            "correct_answer": "matalino siya at sumulat ng Kartilya"
+          },
+          {
+            "question": "Ano ang nagtulak kay Bonifacio na itatag ang Katipunan?",
+            "options": [
+              "pagpapatapon kay Rizal",
+              "pagdating ng Amerikano",
+              "pagdating ni Magellan",
+              "pagtatapos ng digmaan"
+            ],
+            "correct_answer": "pagpapatapon kay Rizal"
+          },
+          {
+            "question": "Ano ang layunin ng Katipunan?",
+            "options": [
+              "kalayaan ng Pilipinas",
+              "maging bahagi ng Espanya",
+              "magtayo ng simbahan",
+              "magbenta ng produkto"
+            ],
+            "correct_answer": "kalayaan ng Pilipinas"
+          },
+          {
+            "question": "Sino ang tinaguriang Ina ng Katipunan?",
+            "options": [
+              "Melchora Aquino",
+              "Gregoria de Jesus",
+              "Gabriela Silang",
+              "Teodora Alonso"
+            ],
+            "correct_answer": "Melchora Aquino"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **Looks** (purple): say, think, costume, backdrop, size, show/hide\n- **Sound** (pink): start sound, play until done, volume\n- Animation: next costume + wait in forever\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which block category has \"say Hello!\"?",
+            "options": [
+              "Looks",
+              "Motion",
+              "Sound",
+              "Events"
+            ],
+            "correct_answer": "Looks"
+          },
+          {
+            "question": "Which category has \"start sound\"?",
+            "options": [
+              "Sound",
+              "Looks",
+              "Motion",
+              "Control"
+            ],
+            "correct_answer": "Sound"
+          },
+          {
+            "question": "Which block changes a sprite's look to the next picture?",
+            "options": [
+              "next costume",
+              "next backdrop",
+              "move 10 steps",
+              "change volume"
+            ],
+            "correct_answer": "next costume"
+          },
+          {
+            "question": "Which block hides a sprite?",
+            "options": [
+              "hide",
+              "show",
+              "think",
+              "say"
+            ],
+            "correct_answer": "hide"
+          },
+          {
+            "question": "What does \"think Hmm...\" show?",
+            "options": [
+              "a thought bubble",
+              "a speech bubble",
+              "a new backdrop for the stage",
+              "a sound"
+            ],
+            "correct_answer": "a thought bubble"
+          },
+          {
+            "question": "A sprite keeps changing costumes very fast and looks blurry. What should you add?",
+            "options": [
+              "a wait block",
+              "more costumes",
+              "a hide block",
+              "a louder sound"
+            ],
+            "correct_answer": "a wait block"
+          },
+          {
+            "question": "Which block waits for a sound to finish?",
+            "options": [
+              "play sound until done",
+              "start sound",
+              "change volume",
+              "stop all sounds"
+            ],
+            "correct_answer": "play sound until done"
+          },
+          {
+            "question": "What is the stage background called?",
+            "options": [
+              "backdrop",
+              "costume",
+              "sprite",
+              "script"
+            ],
+            "correct_answer": "backdrop"
+          },
+          {
+            "question": "Which block makes a sprite smaller?",
+            "options": [
+              "change size by -10",
+              "change size by 10",
+              "change volume by -10",
+              "turn -10 degrees"
+            ],
+            "correct_answer": "change size by -10"
+          },
+          {
+            "question": "Which block brings a hidden sprite back?",
+            "options": [
+              "show",
+              "hide",
+              "think",
+              "next backdrop"
+            ],
+            "correct_answer": "show"
+          },
+          {
+            "question": "To change the scene from forest to castle, which block?",
+            "options": [
+              "switch backdrop to Castle",
+              "switch costume to Castle",
+              "say Castle for 2 seconds",
+              "move to Castle"
+            ],
+            "correct_answer": "switch backdrop to Castle"
+          },
+          {
+            "question": "Which makes a walking animation?",
+            "options": [
+              "forever: next costume, wait 0.2",
+              "say Hello once",
+              "hide then show",
+              "start sound once"
+            ],
+            "correct_answer": "forever: next costume, wait 0.2"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- Sira: maluwag na tali, nabiyak, binukbok\n- Gamit: lagari, itak, martilyo, yantok/alambre, liha, barnis\n- Hakbang: suriin → palitan → talian/pakuan → liha → barnis\n- Mag-ingat sa matalim na gilid, magsuot ng guwantes\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong insekto ang sumisira sa kawayan?",
+            "options": [
+              "bukbok",
+              "paru-paro",
+              "tutubi",
+              "salagubang sa dahon"
+            ],
+            "correct_answer": "bukbok"
+          },
+          {
+            "question": "Ano ang pampakinis ng kawayan?",
+            "options": [
+              "papel de liha",
+              "martilyo",
+              "lagari",
+              "pako na pang-kawayan"
+            ],
+            "correct_answer": "papel de liha"
+          },
+          {
+            "question": "Ano ang ipinapahid para hindi bukbukin ang kawayan?",
+            "options": [
+              "barnis",
+              "tubig",
+              "mantika",
+              "putik mula sa bakuran"
+            ],
+            "correct_answer": "barnis"
+          },
+          {
+            "question": "Alin ang pantali sa kawayang upuan?",
+            "options": [
+              "yantok",
+              "sinulid na pananahi",
+              "laso",
+              "goma ng buhok"
+            ],
+            "correct_answer": "yantok"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago kumpunihin?",
+            "options": [
+              "suriin ang sira",
+              "barnisan",
+              "lihain",
+              "itapon agad sa basurahan"
+            ],
+            "correct_answer": "suriin ang sira"
+          },
+          {
+            "question": "Binukbok na ang isang paa ng papag. Ano ang gagawin?",
+            "options": [
+              "palitan ito ng bagong kawayan",
+              "pinturahan lang",
+              "hayaan",
+              "lagyan ng papel"
+            ],
+            "correct_answer": "palitan ito ng bagong kawayan"
+          },
+          {
+            "question": "Bakit nililiha ang kawayan?",
+            "options": [
+              "para kuminis at walang tinik",
+              "para humaba",
+              "para lumambot",
+              "para mabasa at lumambot nang husto"
+            ],
+            "correct_answer": "para kuminis at walang tinik"
+          },
+          {
+            "question": "Anong kasangkapan ang pampako?",
+            "options": [
+              "martilyo",
+              "liha",
+              "lagari",
+              "barnis"
+            ],
+            "correct_answer": "martilyo"
+          },
+          {
+            "question": "Ano ang panganib sa paggawa ng kawayan?",
+            "options": [
+              "matalim na gilid",
+              "malambot na gilid",
+              "mabangong amoy",
+              "magaang timbang"
+            ],
+            "correct_answer": "matalim na gilid"
+          },
+          {
+            "question": "Ano ang huling hakbang?",
+            "options": [
+              "pagbabarnis",
+              "pagsusuri",
+              "paglalagari",
+              "pagtatali"
+            ],
+            "correct_answer": "pagbabarnis"
+          },
+          {
+            "question": "Bakit dapat parehong laki ang ipapalit na kawayan?",
+            "options": [
+              "para pantay at matibay",
+              "para gumanda lang",
+              "para bumigat",
+              "para mas mahal ang ibenta sa palengke"
+            ],
+            "correct_answer": "para pantay at matibay"
+          },
+          {
+            "question": "Ano ang pakinabang ng pagkukumpuni?",
+            "options": [
+              "nakatitipid at tumatagal ang gamit",
+              "nasasayang ang pera",
+              "nasisira ang gamit",
+              "napapagod lang"
+            ],
+            "correct_answer": "nakatitipid at tumatagal ang gamit"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Bati: magandang umaga/hapon/gabi po · mano po\n- Salita: po at opo, salamat po, paumanhin po, makikiraan po\n- Kilos: makinig, tumingin, bumati sa bisita, ngumiti\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang bati sa hapon?",
+            "options": [
+              "Magandang hapon po",
+              "Magandang umaga po",
+              "Magandang gabi po",
+              "Maligayang Pasko po sa inyong lahat"
+            ],
+            "correct_answer": "Magandang hapon po"
+          },
+          {
+            "question": "Paano ipinapakita ang paggalang sa lolo pagdating sa bahay?",
+            "options": [
+              "nagmamano",
+              "tumatalikod",
+              "nagtatago",
+              "sumisigaw ng pangalan niya mula sa malayo"
+            ],
+            "correct_answer": "nagmamano"
+          },
+          {
+            "question": "Ano ang sasabihin kapag may hihingin ka?",
+            "options": [
+              "Pakisuyo po",
+              "Akin na!",
+              "Bigay mo!",
+              "Dali, ngayon na, bilisan mo"
+            ],
+            "correct_answer": "Pakisuyo po"
+          },
+          {
+            "question": "Nagkamali ka sa kaklase. Ano ang sasabihin?",
+            "options": [
+              "Pasensya na",
+              "Bahala ka",
+              "Kasalanan mo",
+              "Hindi ko kasalanan, ikaw ang may mali"
+            ],
+            "correct_answer": "Pasensya na"
+          },
+          {
+            "question": "Kanino ginagamit ang po at opo?",
+            "options": [
+              "sa nakatatanda",
+              "sa nakababatang kapatid lang",
+              "sa alagang pusa",
+              "sa laruang robot"
+            ],
+            "correct_answer": "sa nakatatanda"
+          },
+          {
+            "question": "May nagbigay sa iyo ng pagkain. Ano ang sasabihin mo?",
+            "options": [
+              "Salamat po",
+              "Kulang",
+              "Ayaw ko niyan",
+              "Bakit ito lang ang ibinigay mo sa akin"
+            ],
+            "correct_answer": "Salamat po"
+          },
+          {
+            "question": "Ano ang magalang na kilos habang nagsasalita ang matanda?",
+            "options": [
+              "makinig nang mabuti",
+              "sumabat",
+              "tumawa nang malakas",
+              "magcellphone habang nakatalikod sa kaniya"
+            ],
+            "correct_answer": "makinig nang mabuti"
+          },
+          {
+            "question": "Ano ang gagawin mo kapag may bisitang dumating?",
+            "options": [
+              "batiin sila",
+              "magkunwaring tulog",
+              "magtago",
+              "isara ang pinto at huwag nang buksan"
+            ],
+            "correct_answer": "batiin sila"
+          },
+          {
+            "question": "Alin ang HINDI magalang na pakikitungo?",
+            "options": [
+              "Sigawan ang kapatid",
+              "Magsabi ng salamat",
+              "Magmano",
+              "Bumati sa kapitbahay"
+            ],
+            "correct_answer": "Sigawan ang kapatid"
+          },
+          {
+            "question": "Bakit mahalaga ang pagbati sa kapuwa?",
+            "options": [
+              "nagpapakita ito ng paggalang",
+              "para magmukhang mayabang",
+              "para mapansin lang",
+              "para makahingi ng regalo sa kanila"
+            ],
+            "correct_answer": "nagpapakita ito ng paggalang"
+          },
+          {
+            "question": "Dadaan ka sa pagitan ng dalawang nag-uusap. Ano ang sasabihin?",
+            "options": [
+              "Makikiraan po",
+              "Alis!",
+              "Tabi kayo!",
+              "Wala, dadaan na lang ako nang mabilis"
+            ],
+            "correct_answer": "Makikiraan po"
+          },
+          {
+            "question": "Ano ang tamang sagot sa \"Salamat\"?",
+            "options": [
+              "Walang anuman",
+              "Ano ngayon?",
+              "Bayaran mo ako",
+              "Sana may regalo ka rin para sa akin bukas"
+            ],
+            "correct_answer": "Walang anuman"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- Hazard = can cause accident or injury\n- Home: wet floors, sharp objects, overloaded outlets, chemicals in reach, toys on stairs\n- School: running in halls, broken chairs, blocked exits, climbing\n- **Spot → Tell an adult → Fix if safe → Warn others**\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a hazard?",
+            "options": [
+              "broken glass on the floor",
+              "a neat bookshelf with books in rows",
+              "a closed door",
+              "a clean desk"
+            ],
+            "correct_answer": "broken glass on the floor"
+          },
+          {
+            "question": "Why are exposed wires dangerous?",
+            "options": [
+              "they can cause shocks or fires",
+              "they look nice",
+              "they save electricity",
+              "they keep the room cool"
+            ],
+            "correct_answer": "they can cause shocks or fires"
+          },
+          {
+            "question": "Where should knives be kept?",
+            "options": [
+              "in a drawer or knife holder",
+              "on the floor",
+              "in a toy box with the little kids' toys",
+              "on the sofa"
+            ],
+            "correct_answer": "in a drawer or knife holder"
+          },
+          {
+            "question": "What should you say to warn others about a spill?",
+            "options": [
+              "\"Wet floor!\"",
+              "\"Let's slide!\"",
+              "\"Nothing here!\"",
+              "\"Run faster!\""
+            ],
+            "correct_answer": "\"Wet floor!\""
+          },
+          {
+            "question": "What is the first step after spotting a hazard?",
+            "options": [
+              "tell an adult",
+              "ignore it",
+              "play with it",
+              "hide it so no one sees it"
+            ],
+            "correct_answer": "tell an adult"
+          },
+          {
+            "question": "Why shouldn't you climb on school tables?",
+            "options": [
+              "you might fall and get hurt",
+              "tables are made for climbing and jumping",
+              "it is good exercise",
+              "teachers like it"
+            ],
+            "correct_answer": "you might fall and get hurt"
+          },
+          {
+            "question": "A bottle of bleach is in the kitchen near the juice. What's the hazard?",
+            "options": [
+              "someone may drink it by mistake",
+              "it makes juice sweeter",
+              "it keeps juice cold",
+              "nothing is wrong"
+            ],
+            "correct_answer": "someone may drink it by mistake"
+          },
+          {
+            "question": "What is an \"injury\"?",
+            "options": [
+              "harm to the body",
+              "a kind of food",
+              "a game",
+              "a school rule about uniforms"
+            ],
+            "correct_answer": "harm to the body"
+          },
+          {
+            "question": "What can you do safely about toys on the stairs?",
+            "options": [
+              "pick them up and put them away",
+              "leave them",
+              "add more toys",
+              "step on them"
+            ],
+            "correct_answer": "pick them up and put them away"
+          },
+          {
+            "question": "Why is running in the hallway a hazard?",
+            "options": [
+              "you may bump into others",
+              "it makes you faster",
+              "it is a school rule to run",
+              "hallways are made for races"
+            ],
+            "correct_answer": "you may bump into others"
+          },
+          {
+            "question": "A chair in class has a loose nail sticking out. What should you do?",
+            "options": [
+              "tell the teacher",
+              "sit on it carefully",
+              "pull the nail with your teeth",
+              "ignore it"
+            ],
+            "correct_answer": "tell the teacher"
+          },
+          {
+            "question": "What is the goal of spotting hazards?",
+            "options": [
+              "to prevent accidents",
+              "to cause accidents",
+              "to make the room messy",
+              "to scare people"
+            ],
+            "correct_answer": "to prevent accidents"
+          }
+        ]
+      }
+    }
+  }
+}
