@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-21",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Compound-Complex Sentences",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence is correctly punctuated?",
+          "options": [
+            "Although the bus was late, we arrived on time, and the show began.",
+            "Although the bus was late we arrived on time and, the show began.",
+            "Although, the bus was late we arrived on time and the show began.",
+            "Although the bus was late we arrived, on time and the show, began."
+          ],
+          "correct_answer": "Although the bus was late, we arrived on time, and the show began."
+        },
+        {
+          "tier": 1,
+          "question": "Combine into one compound-complex sentence: \"It rained. We stayed inside. We played chess.\"",
+          "options": [
+            "Because it rained, we stayed inside, and we played chess.",
+            "It rained, we stayed inside, we played chess.",
+            "It rained and we stayed.",
+            "Because it rained."
+          ],
+          "correct_answer": "Because it rained, we stayed inside, and we played chess."
+        },
+        {
+          "tier": 2,
+          "question": "How many clauses are in: \"The boy who won the race smiled, and his coach cheered because he trained hard\"?",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "1"
+          ],
+          "correct_answer": "4"
+        },
+        {
+          "tier": 2,
+          "question": "Which conjunction best completes the sentence? \"___ she was tired, Lia finished her report, and she helped her brother.\"",
+          "options": [
+            "Although",
+            "And",
+            "Or",
+            "So"
+          ],
+          "correct_answer": "Although"
+        },
+        {
+          "tier": 3,
+          "question": "Which is NOT a compound-complex sentence?",
+          "options": [
+            "When the bell rang, the students left the room.",
+            "When the bell rang, the students left, and the teacher locked the door.",
+            "The students left, and the teacher, who was tired, locked the door.",
+            "Because it was late, we hurried, but we still missed the bus."
+          ],
+          "correct_answer": "When the bell rang, the students left the room."
+        },
+        {
+          "tier": 3,
+          "question": "What job does the dependent clause do in \"If you finish early, you can read, or you can draw\"?",
+          "options": [
+            "it tells the condition for the two choices",
+            "it is the main idea of the sentence",
+            "it joins two nouns together",
+            "it gives the sentence a title and nothing else"
+          ],
+          "correct_answer": "it tells the condition for the two choices"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Ratio and Proportion",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "The ratio of boys to girls is 3 : 5. There are 40 pupils in all. How many are girls?",
+          "options": [
+            "25",
+            "15",
+            "24",
+            "8"
+          ],
+          "correct_answer": "25"
+        },
+        {
+          "tier": 1,
+          "question": "A car uses 6 liters of gas for 90 km. How many liters for 150 km?",
+          "options": [
+            "10 liters",
+            "9 liters",
+            "15 liters",
+            "12 liters"
+          ],
+          "correct_answer": "10 liters"
+        },
+        {
+          "tier": 2,
+          "question": "On a map, 2 cm = 15 km. Two cities are 8 cm apart. What is the real distance?",
+          "options": [
+            "60 km",
+            "30 km",
+            "120 km",
+            "23 km"
+          ],
+          "correct_answer": "60 km"
+        },
+        {
+          "tier": 2,
+          "question": "Which pair of ratios forms a proportion?",
+          "options": [
+            "4 : 10 and 6 : 15",
+            "3 : 4 and 4 : 5",
+            "2 : 7 and 4 : 12",
+            "5 : 6 and 6 : 5"
+          ],
+          "correct_answer": "4 : 10 and 6 : 15"
+        },
+        {
+          "tier": 3,
+          "question": "Mang Ben mixes cement and sand in a 1 : 3 ratio. He uses 12 sacks of sand. How many sacks of cement?",
+          "options": [
+            "4",
+            "36",
+            "9",
+            "15"
+          ],
+          "correct_answer": "4"
+        },
+        {
+          "tier": 3,
+          "question": "₱500 is shared between Ana and Ben in the ratio 2 : 3. How much does Ben get?",
+          "options": [
+            "₱300",
+            "₱200",
+            "₱250",
+            "₱150"
+          ],
+          "correct_answer": "₱300"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Tekstong Persweysib: Katuwiran",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pinakamatibay na katuwiran para sa \"Dapat may bantay-tawiran sa harap ng paaralan\"?",
+          "options": [
+            "Ayon sa ulat ng barangay, may 5 aksidente sa tawiran ngayong taon.",
+            "Gusto ko lang na may bantay sa tawiran.",
+            "Maganda ang uniporme ng mga bantay.",
+            "Kasi lahat ng paaralan ay may ganito siguro."
+          ],
+          "correct_answer": "Ayon sa ulat ng barangay, may 5 aksidente sa tawiran ngayong taon."
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang panawagan sa isang tekstong persweysib tungkol sa pagtitipid ng tubig?",
+          "options": [
+            "Kaya, isara natin ang gripo habang nagsisipilyo!",
+            "Ang tubig ay H2O.",
+            "Maraming ilog sa Pilipinas.",
+            "Umulan kahapon nang malakas sa ating bayan at bumaha sa may palengke."
+          ],
+          "correct_answer": "Kaya, isara natin ang gripo habang nagsisipilyo!"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahina ang katuwirang \"Bilhin ninyo ito dahil lahat ay bumibili\"?",
+          "options": [
+            "sumusunod lang sa uso at walang tunay na batayan",
+            "dahil may ebidensya ito mula sa eksperto",
+            "dahil napakahaba nito",
+            "dahil gumamit ito ng datos mula sa isang malaking pag-aaral ng mga siyentipiko"
+          ],
+          "correct_answer": "sumusunod lang sa uso at walang tunay na batayan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang angkop na pang-ugnay? \"Mahalaga ang pagtulog nang maaga; ___, bumubuti ang ating memorya.\"",
+          "options": [
+            "bukod dito",
+            "ngunit",
+            "habang",
+            "kahit na"
+          ],
+          "correct_answer": "bukod dito"
+        },
+        {
+          "tier": 3,
+          "question": "Sumulat ka ng editoryal laban sa pagtatapon ng basura sa ilog. Alin ang angkop na ebidensya?",
+          "options": [
+            "larawan at ulat ng pagbaha dahil sa baradong ilog",
+            "paborito mong kulay",
+            "kuwento ng iyong bakasyon",
+            "listahan ng lahat ng mga laro mo sa cellphone at computer sa bahay"
+          ],
+          "correct_answer": "larawan at ulat ng pagbaha dahil sa baradong ilog"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat gawin kung may katuwiran ang kabilang panig?",
+          "options": [
+            "kilalanin ito at sagutin nang may mas matibay na patunay",
+            "huwag pansinin at sigawan ang kausap",
+            "palitan agad ang sariling panig nang walang pag-iisip o pagsusuri ng patunay",
+            "pagtawanan ang kabilang panig"
+          ],
+          "correct_answer": "kilalanin ito at sagutin nang may mas matibay na patunay"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Simple Machines: Advantages and Limits",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A lever lifts a 900 N rock with 300 N of effort. What is its mechanical advantage?",
+          "options": [
+            "3",
+            "600",
+            "1,200",
+            "270,000"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 1,
+          "question": "A ramp is 6 m long and 1 m high. A steeper ramp is 2 m long and 1 m high. Which statement is true?",
+          "options": [
+            "the 6 m ramp needs less force but a longer push",
+            "the 2 m ramp needs less force",
+            "both need exactly the same force",
+            "neither ramp makes work easier"
+          ],
+          "correct_answer": "the 6 m ramp needs less force but a longer push"
+        },
+        {
+          "tier": 2,
+          "question": "A machine has an input of 100 J of work but gives out only 80 J. Where did the 20 J go?",
+          "options": [
+            "mostly lost as heat because of friction",
+            "it was destroyed forever",
+            "it turned into more machines that work by themselves",
+            "it went back in time"
+          ],
+          "correct_answer": "mostly lost as heat because of friction"
+        },
+        {
+          "tier": 2,
+          "question": "Why can't a perpetual motion machine (one that runs forever with no energy added) work?",
+          "options": [
+            "friction always wastes some energy",
+            "machines don't need energy",
+            "gravity stops on weekends",
+            "the parts are too shiny"
+          ],
+          "correct_answer": "friction always wastes some energy"
+        },
+        {
+          "tier": 3,
+          "question": "Which change would INCREASE the efficiency of a rusty wheelbarrow?",
+          "options": [
+            "oil the wheel axle",
+            "add more rust",
+            "put sand in the axle",
+            "carry heavier loads only"
+          ],
+          "correct_answer": "oil the wheel axle"
+        },
+        {
+          "tier": 3,
+          "question": "A screw has threads that are close together. Compared with a screw with far-apart threads, it ___.",
+          "options": [
+            "needs less force but more turns",
+            "needs more force and fewer turns",
+            "needs no turning at all",
+            "is not a simple machine"
+          ],
+          "correct_answer": "needs less force but more turns"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Isyu sa Paggawa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit itinuturing na isyu ang kontraktuwalisasyon?",
+          "options": [
+            "nawawalan ng seguridad at benepisyo ang manggagawa",
+            "dahil tumataas ang sahod ng lahat",
+            "dahil nagiging panghabambuhay at may mataas na sahod ang lahat ng trabaho",
+            "dahil mas maraming bakasyon ang manggagawa"
+          ],
+          "correct_answer": "nawawalan ng seguridad at benepisyo ang manggagawa"
+        },
+        {
+          "tier": 1,
+          "question": "Paano nakatutulong ang unyon sa manggagawa?",
+          "options": [
+            "sama-samang ipinaglalaban ang makatarungang sahod at kondisyon",
+            "pinapababa nito ang sahod",
+            "pinapaalis nito ang manggagawa",
+            "walang naitutulong sa manggagawa dahil ang may-ari lang ang pinakikinggan"
+          ],
+          "correct_answer": "sama-samang ipinaglalaban ang makatarungang sahod at kondisyon"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang maaaring epekto ng child labor sa kinabukasan ng bata?",
+          "options": [
+            "hindi nakapag-aral kaya limitado ang oportunidad",
+            "mas maraming oportunidad sa hinaharap",
+            "mas mataas ang pinag-aralan",
+            "walang epekto sa kinabukasan dahil matututo rin siya sa trabaho kahit hindi nag-aaral"
+          ],
+          "correct_answer": "hindi nakapag-aral kaya limitado ang oportunidad"
+        },
+        {
+          "tier": 2,
+          "question": "Anong solusyon ang makatutulong sa kawalan ng trabaho?",
+          "options": [
+            "pagsasanay sa kasanayan at paglikha ng trabaho",
+            "pagsasara ng mga pabrika",
+            "pagbabawal sa pag-aaral",
+            "pagbabawas ng mga paaralan at guro sa buong bansa para makatipid"
+          ],
+          "correct_answer": "pagsasanay sa kasanayan at paglikha ng trabaho"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit tinatawag na \"bagong bayani\" ang mga OFW?",
+          "options": [
+            "malaki ang ambag ng kanilang padala sa ekonomiya",
+            "dahil lumaban sila sa digmaan",
+            "dahil sila ay mga artista",
+            "dahil hindi sila nagtatrabaho"
+          ],
+          "correct_answer": "malaki ang ambag ng kanilang padala sa ekonomiya"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat gawin ng manggagawa kung hindi ligtas ang kanyang lugar-trabaho?",
+          "options": [
+            "iulat sa DOLE o sa unyon",
+            "manahimik na lang at magtiis",
+            "magtrabaho nang mas matagal",
+            "sirain ang mga makina sa pabrika"
+          ],
+          "correct_answer": "iulat sa DOLE o sa unyon"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Conditions: If-Then",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"if score > 50 then say 'Gold' else if score > 20 then say 'Silver' else say 'Bronze'\" — score is 35. What is said?",
+          "options": [
+            "Silver",
+            "Gold",
+            "Bronze",
+            "nothing at all"
+          ],
+          "correct_answer": "Silver"
+        },
+        {
+          "tier": 1,
+          "question": "A game should end when lives reach 0. Which code is correct?",
+          "options": [
+            "forever: if lives = 0 then stop all",
+            "if lives = 3 then stop all",
+            "forever: stop all",
+            "if lives > 0 then stop all"
+          ],
+          "correct_answer": "forever: if lives = 0 then stop all"
+        },
+        {
+          "tier": 2,
+          "question": "A sprite should say 'Hot!' when temperature is above 30, otherwise 'Nice!'. Temperature is 30. What does it say?",
+          "options": [
+            "Nice!",
+            "Hot!",
+            "both",
+            "nothing"
+          ],
+          "correct_answer": "Nice!"
+        },
+        {
+          "tier": 2,
+          "question": "Why might \"if touching wall then bounce\" fail if it is NOT inside a loop?",
+          "options": [
+            "it checks only once at the start",
+            "loops make sprites invisible",
+            "conditions only work on Mondays",
+            "bouncing needs a sound block"
+          ],
+          "correct_answer": "it checks only once at the start"
+        },
+        {
+          "tier": 3,
+          "question": "Which condition is true when x = 7?",
+          "options": [
+            "x > 5",
+            "x < 5",
+            "x = 5",
+            "x < 7"
+          ],
+          "correct_answer": "x > 5"
+        },
+        {
+          "tier": 3,
+          "question": "A quiz says 'Correct!' only if the answer equals 12. The player types 12. Which block runs?",
+          "options": [
+            "the 'then' block",
+            "the 'else' block",
+            "both blocks",
+            "neither block"
+          ],
+          "correct_answer": "the 'then' block"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagpapabuti at Pagpapaganda ng Produkto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Mabagal ang benta ng inyong banana chips kahit masarap. Ano ang unang dapat suriin?",
+          "options": [
+            "packaging, label at presyo",
+            "dagdagan ang asukal",
+            "itigil ang pagtitinda",
+            "palitan ang lahat ng sangkap"
+          ],
+          "correct_answer": "packaging, label at presyo"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit mahalagang malinaw ang petsa ng paggawa at expiration sa label?",
+          "options": [
+            "para matiyak ng mamimili na sariwa at ligtas ang produkto",
+            "para gumanda lang ang balot",
+            "para mapataas ang presyo",
+            "walang halaga ito sa mamimili dahil ang presyo lang ang tinitingnan nila"
+          ],
+          "correct_answer": "para matiyak ng mamimili na sariwa at ligtas ang produkto"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pinakamainam na paraan ng pagkuha ng puna mula sa mamimili?",
+          "options": [
+            "magbigay ng maikling survey o tanungin sila nang magalang",
+            "hulaan na lang ang gusto nila",
+            "huwag silang kausapin",
+            "itaas ang presyo at tingnan kung may bibili pa rin kahit walang pagbabago"
+          ],
+          "correct_answer": "magbigay ng maikling survey o tanungin sila nang magalang"
+        },
+        {
+          "tier": 2,
+          "question": "Paano gagawing eco-friendly ang packaging ng kakanin?",
+          "options": [
+            "gumamit ng dahon ng saging o karton na nabubulok",
+            "gumamit ng styrofoam",
+            "balutin sa tatlong patong ng plastik",
+            "gumamit ng makapal na plastik na hindi nabubulok kahit ilang daang taon"
+          ],
+          "correct_answer": "gumamit ng dahon ng saging o karton na nabubulok"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong ang logo sa pagbebenta?",
+          "options": [
+            "madaling makilala at matandaan ang produkto",
+            "para mapamahal lang ang produkto",
+            "para malito ang mamimili",
+            "walang tulong ang logo sa benta"
+          ],
+          "correct_answer": "madaling makilala at matandaan ang produkto"
+        },
+        {
+          "tier": 3,
+          "question": "Gumawa ka ng bag mula sa lumang tela. Paano mo ito mapapaganda pa?",
+          "options": [
+            "dagdagan ng maayos na tahi at disenyo",
+            "iwan ang mga sinulid na nakalawit",
+            "gumamit ng maruming tela",
+            "huwag tapusin ang tahi"
+          ],
+          "correct_answer": "dagdagan ng maayos na tahi at disenyo"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Tradisyong Panrelihiyon sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "May kaklase kang Muslim na nag-aayuno tuwing Ramadan. Paano mo siya maigagalang sa oras ng tanghalian?",
+          "options": [
+            "huwag siyang tuksuhin ng pagkain at unawain siya",
+            "kumain sa harap niya at alukin siya nang paulit-ulit",
+            "pagtawanan siya dahil hindi siya kumakain",
+            "sabihing mali ang kanyang ginagawa"
+          ],
+          "correct_answer": "huwag siyang tuksuhin ng pagkain at unawain siya"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit sinasabing nagbubuklod ng pamayanan ang pista?",
+          "options": [
+            "nagtutulungan ang mga tao sa paghahanda at pagdiriwang",
+            "dahil nag-aaway ang mga tao",
+            "dahil naghihiwalay ang mga pamilya",
+            "walang kinalaman ang pista sa pamayanan dahil para lang ito sa simbahan"
+          ],
+          "correct_answer": "nagtutulungan ang mga tao sa paghahanda at pagdiriwang"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tamang gawin kung dumalo ka sa pagdiriwang ng ibang relihiyon?",
+          "options": [
+            "sundin ang kanilang alituntunin at kumilos nang magalang",
+            "gawin ang gusto mo",
+            "tumawa sa kanilang ritwal",
+            "umalis nang maingay habang nagdarasal pa ang lahat ng tao sa loob"
+          ],
+          "correct_answer": "sundin ang kanilang alituntunin at kumilos nang magalang"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong ang paggalang sa iba't ibang pananampalataya sa bansa?",
+          "options": [
+            "nagkakaroon ng kapayapaan at pagkakaisa",
+            "nagkakaroon ng away",
+            "nagkakahiwa-hiwalay ang mga tao",
+            "walang naitutulong sa bansa dahil personal lang ang pananampalataya ng bawat isa"
+          ],
+          "correct_answer": "nagkakaroon ng kapayapaan at pagkakaisa"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pagkakatulad ng Simbang Gabi at Ramadan?",
+          "options": [
+            "pareho silang panahon ng panalangin at sakripisyo",
+            "pareho silang tungkol sa palakasan",
+            "pareho silang pista ng pagkain lang",
+            "walang anumang pagkakatulad"
+          ],
+          "correct_answer": "pareho silang panahon ng panalangin at sakripisyo"
+        },
+        {
+          "tier": 3,
+          "question": "Narinig mong pinagtatawanan ng kaibigan mo ang paniniwala ng iba. Ano ang gagawin mo?",
+          "options": [
+            "paalalahanan siyang igalang ang paniniwala ng iba",
+            "makitawa rin",
+            "ikalat pa sa iba",
+            "huwag nang pansinin kahit mali"
+          ],
+          "correct_answer": "paalalahanan siyang igalang ang paniniwala ng iba"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Traditional Dances with Implements",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In Tinikling, what are the dancers imitating?",
+          "options": [
+            "the tikling bird dodging bamboo traps",
+            "a fisherman casting a net",
+            "a farmer planting rice in a flooded field during the rainy season",
+            "a cook stirring a pot"
+          ],
+          "correct_answer": "the tikling bird dodging bamboo traps"
+        },
+        {
+          "tier": 1,
+          "question": "Maglalatik dancers wear coconut shells on their bodies. What does the dance show?",
+          "options": [
+            "a mock fight over coconut meat",
+            "a wedding",
+            "a boat race",
+            "a harvest of rice only, done by women in the mountains"
+          ],
+          "correct_answer": "a mock fight over coconut meat"
+        },
+        {
+          "tier": 2,
+          "question": "Why must Pandanggo sa Ilaw dancers move smoothly?",
+          "options": [
+            "to keep the oil lamps balanced and lit",
+            "to make the music louder",
+            "to finish quickly",
+            "to hide the lamps from the audience until the very end"
+          ],
+          "correct_answer": "to keep the oil lamps balanced and lit"
+        },
+        {
+          "tier": 2,
+          "question": "Singkil tells a story of a princess. What do the clapping bamboo poles represent?",
+          "options": [
+            "falling trees during an earthquake",
+            "rain falling",
+            "a river",
+            "a festival parade"
+          ],
+          "correct_answer": "falling trees during an earthquake"
+        },
+        {
+          "tier": 3,
+          "question": "What skill is most important in Sayaw sa Bangko?",
+          "options": [
+            "balance on a narrow bench",
+            "speed in running",
+            "loud singing",
+            "throwing objects"
+          ],
+          "correct_answer": "balance on a narrow bench"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows respect when performing a folk dance with implements?",
+          "options": [
+            "learning its origin and using implements carefully",
+            "changing the steps to look funny",
+            "breaking the implements",
+            "dancing without practice and skipping the hard parts of the steps"
+          ],
+          "correct_answer": "learning its origin and using implements carefully"
+        }
+      ]
+    }
+  }
+}
