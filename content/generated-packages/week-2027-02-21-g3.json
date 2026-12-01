@@ -1,0 +1,1766 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-21",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🐉 English — Myths, Legends and Fables\n\nThree kinds of **old stories** people have told for a long time! 📜\n\n## ⚡ Myth\n- Explains **nature** (why it rains, how the world began)\n- Has **gods** or **goddesses**\n- Example: *How the sky became high*\n\n## 🏰 Legend\n- About a **hero** or a **place**; may be partly true\n- Often explains **how a thing got its name**\n- Example: *The Legend of the Pineapple*\n\n## 🐢 Fable\n- Short story with **talking animals**\n- Ends with a **lesson** (moral)\n- Example: *The Tortoise and the Hare* — slow and steady wins!\n\n## 💡 Quick Check\n- Gods + nature → **myth**\n- Hero or name of a place/thing → **legend**\n- Animals + lesson → **fable**\n\n**Key words:** myth, legend, fable, moral",
+        "quiz": [
+          {
+            "question": "Which story has talking animals and a lesson?",
+            "options": [
+              "fable",
+              "myth",
+              "legend",
+              "news report"
+            ],
+            "correct_answer": "fable"
+          },
+          {
+            "question": "What is the lesson at the end of a fable called?",
+            "options": [
+              "moral",
+              "title",
+              "setting",
+              "character list at the start"
+            ],
+            "correct_answer": "moral"
+          },
+          {
+            "question": "Which story often explains nature and has gods?",
+            "options": [
+              "myth",
+              "fable",
+              "recipe",
+              "comic strip about school"
+            ],
+            "correct_answer": "myth"
+          },
+          {
+            "question": "Which story often tells how a place or thing got its name?",
+            "options": [
+              "legend",
+              "fable",
+              "poem about the weather",
+              "letter"
+            ],
+            "correct_answer": "legend"
+          },
+          {
+            "question": "\"The Tortoise and the Hare\" is a ___.",
+            "options": [
+              "fable",
+              "myth",
+              "legend",
+              "news story"
+            ],
+            "correct_answer": "fable"
+          },
+          {
+            "question": "\"The Legend of the Pineapple\" explains ___.",
+            "options": [
+              "how the pineapple got its name",
+              "why the sky is blue",
+              "how to cook rice",
+              "how to plant corn in rows"
+            ],
+            "correct_answer": "how the pineapple got its name"
+          },
+          {
+            "question": "What is the moral of \"The Tortoise and the Hare\"?",
+            "options": [
+              "slow and steady wins the race",
+              "always run very fast",
+              "never race with friends",
+              "sleeping is better than winning"
+            ],
+            "correct_answer": "slow and steady wins the race"
+          },
+          {
+            "question": "A story tells why the Sun and Moon take turns in the sky. It has gods. It is a ___.",
+            "options": [
+              "myth",
+              "fable",
+              "recipe",
+              "diary"
+            ],
+            "correct_answer": "myth"
+          },
+          {
+            "question": "Which is TRUE about legends?",
+            "options": [
+              "they may be partly based on real people or places",
+              "they are always about talking animals",
+              "they never have heroes",
+              "they are only about cooking food"
+            ],
+            "correct_answer": "they may be partly based on real people or places"
+          },
+          {
+            "question": "A fox tricks a crow and the story ends: \"Don't trust flatterers.\" What kind of story is it?",
+            "options": [
+              "fable",
+              "myth",
+              "legend",
+              "biography"
+            ],
+            "correct_answer": "fable"
+          },
+          {
+            "question": "Who tells these old stories?",
+            "options": [
+              "people passing them down for many years",
+              "only robots",
+              "only TV shows made last year",
+              "nobody tells them"
+            ],
+            "correct_answer": "people passing them down for many years"
+          },
+          {
+            "question": "Why do people tell fables to children?",
+            "options": [
+              "to teach good lessons",
+              "to scare them",
+              "to make them sleep all day",
+              "to teach math facts only"
+            ],
+            "correct_answer": "to teach good lessons"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➡️ Mathematics — Slides (Translations) of Shapes\n\nA **slide** (also called a **translation**) moves a shape **without turning or flipping it**. 🛝\n\n## 🔄 What Stays the Same?\n- **Size** ✅\n- **Shape** ✅\n- **Facing direction** ✅\n\n## 🧭 What Changes?\nOnly the **position** (where it is)!\n- Slide **left** ⬅️ or **right** ➡️\n- Slide **up** ⬆️ or **down** ⬇️\n\n## 📐 Example\nA triangle at square 2 slides **3 squares right** → now at square 5.\n\n## 🚫 Not a Slide\n- **Flip** (mirror image)\n- **Turn** (rotate)\n\n**Key words:** slide, translation, position, left, right, up, down",
+        "quiz": [
+          {
+            "question": "What is another name for a slide?",
+            "options": [
+              "translation",
+              "flip",
+              "turn",
+              "fraction"
+            ],
+            "correct_answer": "translation"
+          },
+          {
+            "question": "When a shape slides, what changes?",
+            "options": [
+              "its position",
+              "its size",
+              "its shape",
+              "its number of sides"
+            ],
+            "correct_answer": "its position"
+          },
+          {
+            "question": "When a shape slides, does its size change?",
+            "options": [
+              "no",
+              "yes, it gets bigger",
+              "yes, it gets smaller",
+              "yes, it doubles every time"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Which movement is a slide?",
+            "options": [
+              "moving a book across the table",
+              "flipping a pancake",
+              "spinning a top",
+              "turning a doorknob to open the door"
+            ],
+            "correct_answer": "moving a book across the table"
+          },
+          {
+            "question": "A square at square 1 slides 4 squares right. Where is it now?",
+            "options": [
+              "square 5",
+              "square 4",
+              "square 3",
+              "square 1"
+            ],
+            "correct_answer": "square 5"
+          },
+          {
+            "question": "A star at row 6 slides 2 rows down. Where is it now?",
+            "options": [
+              "row 4",
+              "row 8",
+              "row 6",
+              "row 2"
+            ],
+            "correct_answer": "row 4"
+          },
+          {
+            "question": "Which is NOT a slide?",
+            "options": [
+              "a flip",
+              "moving right",
+              "moving up",
+              "moving left"
+            ],
+            "correct_answer": "a flip"
+          },
+          {
+            "question": "After a slide, the arrow points ___.",
+            "options": [
+              "the same way as before",
+              "the opposite way",
+              "upside down",
+              "sideways all the time"
+            ],
+            "correct_answer": "the same way as before"
+          },
+          {
+            "question": "Which directions can a shape slide?",
+            "options": [
+              "left, right, up or down",
+              "only up",
+              "only in circles",
+              "only by flipping it over like a pancake"
+            ],
+            "correct_answer": "left, right, up or down"
+          },
+          {
+            "question": "A circle slides 3 squares left from square 7. Where is it now?",
+            "options": [
+              "square 4",
+              "square 10",
+              "square 3",
+              "square 7"
+            ],
+            "correct_answer": "square 4"
+          },
+          {
+            "question": "Which stays the same after a slide?",
+            "options": [
+              "the shape and size",
+              "the position",
+              "the place on the grid",
+              "the square it is on"
+            ],
+            "correct_answer": "the shape and size"
+          },
+          {
+            "question": "Pushing a box straight across the floor is like a ___.",
+            "options": [
+              "slide",
+              "flip",
+              "turn",
+              "fold"
+            ],
+            "correct_answer": "slide"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🍍 Filipino — Alamat\n\nAng **alamat** ay kuwentong nagpapaliwanag kung **paano nagsimula** ang isang **bagay**, **lugar** o **pangalan**. 📖\n\n## 📚 Mga Halimbawa\n- **Alamat ng Pinya** 🍍 — si Pina na tamad maghanap; nagkaroon siya ng maraming \"mata\"\n- **Alamat ng Ampalaya** 🥒 — kung bakit mapait ang ampalaya\n- **Alamat ng Bulkang Mayon** 🌋 — tungkol kay Daragang Magayon\n\n## 🧩 Mga Bahagi\n- **Tauhan** — sino ang nasa kuwento\n- **Tagpuan** — saan at kailan\n- **Banghay** — simula, gitna, wakas\n- **Aral** — natutuhan natin\n\n## 💡 Tandaan\nAng alamat ay **kathang-isip** pero may **mabuting aral**.\n\n**Mahahalagang salita:** alamat, tauhan, tagpuan, aral",
+        "quiz": [
+          {
+            "question": "Ano ang alamat?",
+            "options": [
+              "kuwento kung paano nagsimula ang isang bagay o lugar",
+              "balita sa radyo",
+              "resipe ng pagkain",
+              "listahan ng bibilhin"
+            ],
+            "correct_answer": "kuwento kung paano nagsimula ang isang bagay o lugar"
+          },
+          {
+            "question": "Sino ang tamad na bata sa Alamat ng Pinya?",
+            "options": [
+              "Pina",
+              "Maria",
+              "Juan",
+              "Magayon"
+            ],
+            "correct_answer": "Pina"
+          },
+          {
+            "question": "Bakit maraming \"mata\" ang pinya ayon sa alamat?",
+            "options": [
+              "dahil sa sinabi ng ina na sana magkaroon si Pina ng maraming mata",
+              "dahil kinain ng ibon",
+              "dahil itinanim nang baligtad",
+              "dahil umulan nang malakas sa bukid"
+            ],
+            "correct_answer": "dahil sa sinabi ng ina na sana magkaroon si Pina ng maraming mata"
+          },
+          {
+            "question": "Ano ang ipinapaliwanag ng Alamat ng Ampalaya?",
+            "options": [
+              "kung bakit mapait ang ampalaya",
+              "kung bakit matamis at dilaw ang hinog na mangga",
+              "kung paano magluto",
+              "kung bakit bilog ang buwan"
+            ],
+            "correct_answer": "kung bakit mapait ang ampalaya"
+          },
+          {
+            "question": "Saan tungkol ang Alamat ng Bulkang Mayon?",
+            "options": [
+              "kay Daragang Magayon",
+              "kay Pina",
+              "kay Juan Tamad",
+              "sa isang pagong na mabagal"
+            ],
+            "correct_answer": "kay Daragang Magayon"
+          },
+          {
+            "question": "Ano ang tawag sa mga tao o hayop sa kuwento?",
+            "options": [
+              "tauhan",
+              "tagpuan",
+              "aral",
+              "pamagat"
+            ],
+            "correct_answer": "tauhan"
+          },
+          {
+            "question": "Ano ang tagpuan?",
+            "options": [
+              "saan at kailan nangyari ang kuwento",
+              "sino ang bida",
+              "ang natutuhan sa kuwento",
+              "ang huling salita sa huling pahina ng kuwento"
+            ],
+            "correct_answer": "saan at kailan nangyari ang kuwento"
+          },
+          {
+            "question": "Ano ang aral?",
+            "options": [
+              "ang natutuhan natin sa kuwento",
+              "ang pangalan ng sumulat at ang petsa nito",
+              "ang lugar ng kuwento",
+              "ang larawan sa pabalat"
+            ],
+            "correct_answer": "ang natutuhan natin sa kuwento"
+          },
+          {
+            "question": "Totoo bang nangyari ang alamat?",
+            "options": [
+              "Hindi, ito ay kathang-isip",
+              "Oo, lahat ay totoo",
+              "Oo, nakita ng lahat",
+              "Oo, napanood ito ng lahat sa balita kahapon"
+            ],
+            "correct_answer": "Hindi, ito ay kathang-isip"
+          },
+          {
+            "question": "Ano ang aral ng Alamat ng Pinya?",
+            "options": [
+              "huwag maging tamad at matutong maghanap",
+              "laging matulog",
+              "kumain ng maraming pinya",
+              "huwag nang tumulong kay Nanay"
+            ],
+            "correct_answer": "huwag maging tamad at matutong maghanap"
+          },
+          {
+            "question": "Ano ang tatlong bahagi ng banghay?",
+            "options": [
+              "simula, gitna, wakas",
+              "tauhan, aral, pamagat",
+              "umaga, tanghali, gabi",
+              "isa, dalawa, tatlo"
+            ],
+            "correct_answer": "simula, gitna, wakas"
+          },
+          {
+            "question": "Alin ang pamagat ng alamat?",
+            "options": [
+              "Alamat ng Sampaguita",
+              "Paano Magluto ng Adobo",
+              "Balita Ngayong Araw",
+              "Listahan ng mga Gamit sa Paaralan"
+            ],
+            "correct_answer": "Alamat ng Sampaguita"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ✨ Science — Stars and Planets at Night\n\nWhen the sky is dark, we can see **stars** and some **planets**! 🌌\n\n## ⭐ Stars\n- Giant balls of **hot, glowing gas**\n- Make their **own light**\n- Look tiny because they are **very far**\n- They seem to **twinkle**\n- The **Sun** is a star — the closest one to us!\n\n## 🪐 Planets\n- **Do not** make their own light\n- They **reflect** sunlight\n- Shine with a **steady** light (no twinkle)\n- **Venus** is the brightest planet in our sky\n\n## 🔭 Tools\n- **Telescope** — makes far things look closer\n- Dark places away from city lights are best for stargazing\n\n## ✨ Constellations\nGroups of stars that make **pictures** in the sky, like the **Big Dipper**.\n\n**Key words:** star, planet, twinkle, reflect, telescope, constellation",
+        "quiz": [
+          {
+            "question": "What are stars made of?",
+            "options": [
+              "hot, glowing gas",
+              "ice",
+              "rocks only",
+              "cotton"
+            ],
+            "correct_answer": "hot, glowing gas"
+          },
+          {
+            "question": "Which is the closest star to Earth?",
+            "options": [
+              "the Sun",
+              "the Moon",
+              "Venus",
+              "the Big Dipper"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Do planets make their own light?",
+            "options": [
+              "No, they reflect sunlight",
+              "Yes, like stars",
+              "Yes, they have lamps inside",
+              "Only on weekends"
+            ],
+            "correct_answer": "No, they reflect sunlight"
+          },
+          {
+            "question": "Why do stars look tiny?",
+            "options": [
+              "they are very far away",
+              "they are really tiny",
+              "they are behind clouds always",
+              "they are made of small glass beads"
+            ],
+            "correct_answer": "they are very far away"
+          },
+          {
+            "question": "Which seems to twinkle?",
+            "options": [
+              "stars",
+              "planets",
+              "the Moon",
+              "airplanes parked on the ground"
+            ],
+            "correct_answer": "stars"
+          },
+          {
+            "question": "Which is the brightest planet in our night sky?",
+            "options": [
+              "Venus",
+              "Mars",
+              "the Sun",
+              "Polaris"
+            ],
+            "correct_answer": "Venus"
+          },
+          {
+            "question": "What tool makes far stars look closer?",
+            "options": [
+              "telescope",
+              "microscope",
+              "thermometer",
+              "ruler"
+            ],
+            "correct_answer": "telescope"
+          },
+          {
+            "question": "What is a constellation?",
+            "options": [
+              "a group of stars that makes a picture",
+              "a single planet",
+              "a kind of cloud",
+              "a big telescope"
+            ],
+            "correct_answer": "a group of stars that makes a picture"
+          },
+          {
+            "question": "Where is the best place to see many stars?",
+            "options": [
+              "a dark place away from city lights",
+              "a bright mall",
+              "under a street lamp",
+              "inside a lit room"
+            ],
+            "correct_answer": "a dark place away from city lights"
+          },
+          {
+            "question": "A planet's light is ___.",
+            "options": [
+              "steady, without twinkling",
+              "always red and blinking",
+              "made by fire inside it",
+              "brighter than the Sun at noon"
+            ],
+            "correct_answer": "steady, without twinkling"
+          },
+          {
+            "question": "Which is a famous constellation?",
+            "options": [
+              "Big Dipper",
+              "Mount Mayon",
+              "Pacific Ocean",
+              "Big Ben"
+            ],
+            "correct_answer": "Big Dipper"
+          },
+          {
+            "question": "Why can't we see stars in the daytime?",
+            "options": [
+              "the Sun's bright light hides them",
+              "stars go home",
+              "stars turn off",
+              "stars fall down"
+            ],
+            "correct_answer": "the Sun's bright light hides them"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🎉 Makabansa — Mga Pambansang Pagdiriwang\n\nIto ang mga **araw na ipinagdiriwang ng buong bansa**! 🇵🇭\n\n## 📅 Mahahalagang Araw\n| Petsa | Pagdiriwang |\n|---|---|\n| Enero 1 | Bagong Taon |\n| Abril 9 | Araw ng Kagitingan |\n| Mayo 1 | Araw ng Paggawa |\n| Hunyo 12 | Araw ng Kalayaan |\n| Huling Lunes ng Agosto | Araw ng mga Bayani |\n| Nobyembre 30 | Araw ni Bonifacio |\n| Disyembre 25 | Pasko |\n| Disyembre 30 | Araw ni Rizal |\n\n## 💡 Paano Ipinagdiriwang?\n- **Parada** at **pagtataas ng watawat**\n- **Pag-aalay ng bulaklak** sa bantayog\n- **Salo-salo** ng pamilya\n\n## ❤️ Bakit Mahalaga?\nPara **alalahanin** ang mga bayani at **ipagmalaki** ang bansa.\n\n**Mahahalagang salita:** pagdiriwang, kalayaan, bayani, watawat",
+        "quiz": [
+          {
+            "question": "Kailan ipinagdiriwang ang Araw ng Kalayaan?",
+            "options": [
+              "Hunyo 12",
+              "Disyembre 25",
+              "Enero 1",
+              "Mayo 1"
+            ],
+            "correct_answer": "Hunyo 12"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Disyembre 30?",
+            "options": [
+              "Araw ni Rizal",
+              "Araw ng Paggawa",
+              "Bagong Taon",
+              "Araw ng mga Puso"
+            ],
+            "correct_answer": "Araw ni Rizal"
+          },
+          {
+            "question": "Kailan ang Araw ni Bonifacio?",
+            "options": [
+              "Nobyembre 30",
+              "Hunyo 12",
+              "Abril 9",
+              "Agosto 21"
+            ],
+            "correct_answer": "Nobyembre 30"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Mayo 1?",
+            "options": [
+              "Araw ng Paggawa",
+              "Araw ng Kalayaan",
+              "Pasko",
+              "Araw ni Rizal"
+            ],
+            "correct_answer": "Araw ng Paggawa"
+          },
+          {
+            "question": "Kailan ang Araw ng mga Bayani?",
+            "options": [
+              "huling Lunes ng Agosto",
+              "unang araw ng Enero tuwing taon",
+              "Disyembre 25",
+              "Hunyo 12"
+            ],
+            "correct_answer": "huling Lunes ng Agosto"
+          },
+          {
+            "question": "Ano ang ginagawa tuwing Araw ng Kalayaan?",
+            "options": [
+              "pagtataas ng watawat at parada",
+              "pagtatanim ng palay",
+              "pagsusulit sa paaralan",
+              "paglalaro ng computer buong araw"
+            ],
+            "correct_answer": "pagtataas ng watawat at parada"
+          },
+          {
+            "question": "Bakit ipinagdiriwang ang mga pambansang araw?",
+            "options": [
+              "para alalahanin ang mga bayani at ipagmalaki ang bansa",
+              "para lang walang pasok",
+              "para matulog buong araw",
+              "para bumili ng maraming laruan"
+            ],
+            "correct_answer": "para alalahanin ang mga bayani at ipagmalaki ang bansa"
+          },
+          {
+            "question": "Ano ang Araw ng Kagitingan?",
+            "options": [
+              "araw ng pag-alala sa katapangan ng mga sundalo",
+              "araw ng mga puso",
+              "araw ng mga bata",
+              "araw ng pagkain ng tsokolate at kendi kasama ang buong pamilya"
+            ],
+            "correct_answer": "araw ng pag-alala sa katapangan ng mga sundalo"
+          },
+          {
+            "question": "Ano ang inaalay sa bantayog ng bayani?",
+            "options": [
+              "bulaklak",
+              "basura",
+              "laruan",
+              "kendi"
+            ],
+            "correct_answer": "bulaklak"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Enero 1?",
+            "options": [
+              "Bagong Taon",
+              "Pasko",
+              "Araw ng Kalayaan",
+              "Araw ni Bonifacio"
+            ],
+            "correct_answer": "Bagong Taon"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa watawat?",
+            "options": [
+              "tumayo nang tuwid at ilagay ang kamay sa dibdib",
+              "tumalikod",
+              "maglaro at makipagkuwentuhan habang inaawit ang Lupang Hinirang",
+              "umupo at kumain"
+            ],
+            "correct_answer": "tumayo nang tuwid at ilagay ang kamay sa dibdib"
+          },
+          {
+            "question": "Alin ang pambansang pagdiriwang?",
+            "options": [
+              "Araw ng Kalayaan",
+              "kaarawan ng kaibigan",
+              "unang araw ng bakasyon",
+              "araw ng paglilinis ng kuwarto"
+            ],
+            "correct_answer": "Araw ng Kalayaan"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🔍 Computer — Checking Your Work Before Sharing\n\nBefore you **send** or **share** your work, **check it first**! ✅\n\n## 📝 Check These\n- **Spelling** — are words spelled right?\n- **Capital letters** and **periods**\n- **Correct file** — is it the right one?\n- **Name** — did you put your name?\n- **Nothing private** — no address, phone number or passwords\n\n## 🛠️ Helpful Tools\n- **Spell check** — red wavy lines show possible mistakes\n- **Read it out loud** 🗣️ — you hear mistakes better\n- **Ask a grown-up** 👩‍🏫 to look before you share\n\n## 💡 Why Check?\nOnce shared, it's **hard to take back**. Checking makes your work **neat** and **safe**.\n\n**Key words:** check, spelling, spell check, share, private",
+        "quiz": [
+          {
+            "question": "What should you do before sharing your work?",
+            "options": [
+              "check it first",
+              "share it right away",
+              "delete it",
+              "close the computer"
+            ],
+            "correct_answer": "check it first"
+          },
+          {
+            "question": "What do red wavy lines under a word usually mean?",
+            "options": [
+              "the word may be misspelled",
+              "the word is very good and needs no change",
+              "the word is a link",
+              "the computer is broken"
+            ],
+            "correct_answer": "the word may be misspelled"
+          },
+          {
+            "question": "Which should you NOT put in work you share online?",
+            "options": [
+              "your home address",
+              "your work's title",
+              "your first name for the teacher",
+              "your drawing of a tree"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "Why read your work out loud?",
+            "options": [
+              "you can hear mistakes better",
+              "to make it longer",
+              "to delete it",
+              "to change its color and size on the screen"
+            ],
+            "correct_answer": "you can hear mistakes better"
+          },
+          {
+            "question": "Who can help check your work before you share?",
+            "options": [
+              "a parent or teacher",
+              "a stranger you met in a game chat",
+              "nobody at all",
+              "a pop-up ad"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "Why is it important to check before sharing?",
+            "options": [
+              "once shared, it is hard to take back",
+              "checking makes it disappear",
+              "it is never important",
+              "so it uploads faster"
+            ],
+            "correct_answer": "once shared, it is hard to take back"
+          },
+          {
+            "question": "Which tool finds spelling mistakes?",
+            "options": [
+              "spell check",
+              "calculator",
+              "paint bucket",
+              "volume button"
+            ],
+            "correct_answer": "spell check"
+          },
+          {
+            "question": "What should every sentence start with?",
+            "options": [
+              "a capital letter",
+              "a period",
+              "a number",
+              "a space"
+            ],
+            "correct_answer": "a capital letter"
+          },
+          {
+            "question": "You are sending homework. What should you check?",
+            "options": [
+              "that it is the right file",
+              "the color of the mouse",
+              "the weather",
+              "the time on the clock only"
+            ],
+            "correct_answer": "that it is the right file"
+          },
+          {
+            "question": "Which is private and should not be shared?",
+            "options": [
+              "your password",
+              "your favorite color",
+              "your class drawing",
+              "your story about a cat"
+            ],
+            "correct_answer": "your password"
+          },
+          {
+            "question": "What should every sentence end with?",
+            "options": [
+              "an end mark like a period",
+              "a comma",
+              "a capital letter",
+              "nothing"
+            ],
+            "correct_answer": "an end mark like a period"
+          },
+          {
+            "question": "Spell check missed \"there\" vs. \"their\". What helps?",
+            "options": [
+              "reading it again carefully",
+              "sharing it quickly",
+              "making the font bigger and bolder",
+              "pressing delete"
+            ],
+            "correct_answer": "reading it again carefully"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 💯 GMRC — Pagiging Matapat\n\nAng **matapat** ay **hindi nagsisinungaling**, **hindi nandaraya** at **hindi nagnanakaw**. 🤝\n\n## ✅ Mga Gawain ng Matapat\n- **Nagsasabi ng totoo** sa magulang at guro\n- **Hindi nangongopya** sa pagsusulit\n- **Naglalaro nang patas** — sumusunod sa patakaran\n- **Nagsasauli** ng napulot o hiniram\n- **Umaamin** sa pagkakamali\n\n## 🌟 Bunga ng Katapatan\n- **Pinagkakatiwalaan** ka\n- **Magaan** ang loob mo\n- **Marami** kang tunay na kaibigan\n\n## 📖 Kuwento\nNapansin ni Leo na **sobra ang sukli**. **Ibinalik niya ito** sa tindera. **Natuwa** ang tindera at **pinuri** siya.\n\n**Mahahalagang salita:** matapat, totoo, patas, pagtitiwala",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng taong matapat?",
+            "options": [
+              "nagsasabi ng totoo",
+              "nandaraya sa laro",
+              "nangongopya sa pagsusulit",
+              "nagtatago ng gamit ng iba"
+            ],
+            "correct_answer": "nagsasabi ng totoo"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng paglalaro nang patas?",
+            "options": [
+              "pagsunod sa patakaran ng laro",
+              "pandaraya para manalo",
+              "pag-iyak kapag natalo",
+              "pag-alis sa laro kapag hindi ka nanalo"
+            ],
+            "correct_answer": "pagsunod sa patakaran ng laro"
+          },
+          {
+            "question": "Ano ang ginawa ni Leo sa sobrang sukli?",
+            "options": [
+              "ibinalik sa tindera",
+              "itinago",
+              "ibinili ng kendi",
+              "ibinigay sa kaibigan"
+            ],
+            "correct_answer": "ibinalik sa tindera"
+          },
+          {
+            "question": "Ano ang naramdaman ng tindera?",
+            "options": [
+              "natuwa",
+              "nagalit",
+              "nalungkot",
+              "natakot"
+            ],
+            "correct_answer": "natuwa"
+          },
+          {
+            "question": "Alin ang bunga ng katapatan?",
+            "options": [
+              "pinagkakatiwalaan ka ng iba",
+              "nawawalan ka ng kaibigan",
+              "napapagalitan ka lagi",
+              "walang naniniwala sa iyo kahit nagsasabi ka ng totoo"
+            ],
+            "correct_answer": "pinagkakatiwalaan ka ng iba"
+          },
+          {
+            "question": "Nakita mo ang sagot ng kaklase sa pagsusulit. Ano ang gagawin mo?",
+            "options": [
+              "huwag kopyahin at sagutan nang mag-isa",
+              "kopyahin agad",
+              "ipakita sa iba",
+              "itanong ang sagot sa guro"
+            ],
+            "correct_answer": "huwag kopyahin at sagutan nang mag-isa"
+          },
+          {
+            "question": "Nanghiram ka ng aklat sa aklatan. Ano ang gagawin mo?",
+            "options": [
+              "isauli sa takdang araw",
+              "itago sa bahay",
+              "ibenta",
+              "punitin ang ilang pahina"
+            ],
+            "correct_answer": "isauli sa takdang araw"
+          },
+          {
+            "question": "Natalo ka sa laro. Ano ang tamang gawin?",
+            "options": [
+              "tanggapin at batiin ang nanalo",
+              "sirain ang laro",
+              "sabihing nandaya ang kalaro kahit hindi",
+              "umiyak at umalis"
+            ],
+            "correct_answer": "tanggapin at batiin ang nanalo"
+          },
+          {
+            "question": "Ano ang mararamdaman mo kapag matapat ka?",
+            "options": [
+              "magaan ang loob",
+              "takot at kaba",
+              "hiya buong araw",
+              "galit sa lahat"
+            ],
+            "correct_answer": "magaan ang loob"
+          },
+          {
+            "question": "Alin ang HINDI matapat na gawain?",
+            "options": [
+              "pagkuha ng gamit ng iba nang walang paalam",
+              "pagsasabi ng totoo",
+              "pagsasauli ng napulot",
+              "pag-amin sa pagkakamali"
+            ],
+            "correct_answer": "pagkuha ng gamit ng iba nang walang paalam"
+          },
+          {
+            "question": "Tinanong ka ni Nanay kung kumain ka ng kendi bago kumain. Kumain ka nga. Ano ang sasabihin mo?",
+            "options": [
+              "Opo, kumain po ako.",
+              "Hindi po.",
+              "Si Kuya po.",
+              "Ewan ko po."
+            ],
+            "correct_answer": "Opo, kumain po ako."
+          },
+          {
+            "question": "Bakit mahalagang maging matapat kahit walang nakakakita?",
+            "options": [
+              "dahil ito ang tama",
+              "dahil may premyo lagi",
+              "dahil may camera palagi",
+              "hindi ito mahalaga kapag walang nakakakita"
+            ],
+            "correct_answer": "dahil ito ang tama"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Myth**: gods, explains nature\n- **Legend**: hero or how a place/thing got its name\n- **Fable**: talking animals + moral\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A story has talking animals and ends with a lesson. It is a ___.",
+            "options": [
+              "fable",
+              "myth",
+              "legend",
+              "news report about animals"
+            ],
+            "correct_answer": "fable"
+          },
+          {
+            "question": "A story explains why we have thunder and has gods. It is a ___.",
+            "options": [
+              "myth",
+              "fable",
+              "diary",
+              "recipe for cooking rice"
+            ],
+            "correct_answer": "myth"
+          },
+          {
+            "question": "A story tells how a town got its name. It is a ___.",
+            "options": [
+              "legend",
+              "fable",
+              "shopping list",
+              "weather report"
+            ],
+            "correct_answer": "legend"
+          },
+          {
+            "question": "What do we call the lesson of a fable?",
+            "options": [
+              "moral",
+              "setting",
+              "title",
+              "the list of characters"
+            ],
+            "correct_answer": "moral"
+          },
+          {
+            "question": "\"The Ant and the Grasshopper\" teaches us to ___.",
+            "options": [
+              "work hard and prepare",
+              "sing all day",
+              "sleep all winter",
+              "eat other bugs' food"
+            ],
+            "correct_answer": "work hard and prepare"
+          },
+          {
+            "question": "Which story is most likely a legend?",
+            "options": [
+              "The Legend of the Sampaguita",
+              "The Lion and the Mouse",
+              "How to Bake Bread",
+              "My Trip to the Mall"
+            ],
+            "correct_answer": "The Legend of the Sampaguita"
+          },
+          {
+            "question": "Which story is a fable?",
+            "options": [
+              "The Lion and the Mouse",
+              "How the Sky Became High",
+              "The Legend of Mayon",
+              "A Letter to Grandma"
+            ],
+            "correct_answer": "The Lion and the Mouse"
+          },
+          {
+            "question": "Who often appears in myths?",
+            "options": [
+              "gods and goddesses",
+              "robots",
+              "talking cars",
+              "school teachers from today"
+            ],
+            "correct_answer": "gods and goddesses"
+          },
+          {
+            "question": "Can a legend be partly based on real people?",
+            "options": [
+              "yes",
+              "no, never",
+              "only if it has robots",
+              "only in comics"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "\"The Lion and the Mouse\" moral: ___.",
+            "options": [
+              "even small friends can help",
+              "lions are always mean",
+              "mice should run away",
+              "never help anyone in trouble"
+            ],
+            "correct_answer": "even small friends can help"
+          },
+          {
+            "question": "How are these old stories kept alive?",
+            "options": [
+              "people retell them for many years",
+              "they are hidden away",
+              "nobody tells them",
+              "they are thrown away"
+            ],
+            "correct_answer": "people retell them for many years"
+          },
+          {
+            "question": "Which fits a myth best?",
+            "options": [
+              "how the first rainbow was made by a goddess",
+              "a turtle racing a rabbit",
+              "a boy who gets lost at the mall",
+              "a letter about a school trip"
+            ],
+            "correct_answer": "how the first rainbow was made by a goddess"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- **Slide = translation**: moves left, right, up or down\n- Only the **position** changes; size, shape and facing stay the same\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Another word for slide is ___.",
+            "options": [
+              "translation",
+              "rotation",
+              "reflection",
+              "division"
+            ],
+            "correct_answer": "translation"
+          },
+          {
+            "question": "After a slide, what is different?",
+            "options": [
+              "the position",
+              "the size",
+              "the shape",
+              "the number of corners"
+            ],
+            "correct_answer": "the position"
+          },
+          {
+            "question": "A heart at square 3 slides 5 squares right. Where is it now?",
+            "options": [
+              "square 8",
+              "square 2",
+              "square 5",
+              "square 15"
+            ],
+            "correct_answer": "square 8"
+          },
+          {
+            "question": "A triangle at row 9 slides 4 rows down. Where is it now?",
+            "options": [
+              "row 5",
+              "row 13",
+              "row 4",
+              "row 9"
+            ],
+            "correct_answer": "row 5"
+          },
+          {
+            "question": "Which is a slide?",
+            "options": [
+              "pushing a chair straight across the room",
+              "flipping a coin",
+              "spinning a wheel",
+              "turning a page over"
+            ],
+            "correct_answer": "pushing a chair straight across the room"
+          },
+          {
+            "question": "Which is NOT a slide?",
+            "options": [
+              "a turn",
+              "sliding up",
+              "sliding down",
+              "sliding right"
+            ],
+            "correct_answer": "a turn"
+          },
+          {
+            "question": "After sliding, a shape facing right faces ___.",
+            "options": [
+              "right",
+              "left",
+              "down",
+              "up"
+            ],
+            "correct_answer": "right"
+          },
+          {
+            "question": "Does a shape get bigger after a slide?",
+            "options": [
+              "no",
+              "yes",
+              "only on Mondays",
+              "only if it is a circle"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "A square at square 10 slides 6 squares left. Where is it now?",
+            "options": [
+              "square 4",
+              "square 16",
+              "square 6",
+              "square 10"
+            ],
+            "correct_answer": "square 4"
+          },
+          {
+            "question": "Which stays the same in a slide?",
+            "options": [
+              "size and shape",
+              "position",
+              "the grid square it sits on",
+              "the place on the paper"
+            ],
+            "correct_answer": "size and shape"
+          },
+          {
+            "question": "Which directions can a slide go?",
+            "options": [
+              "left, right, up or down",
+              "only around in a circle",
+              "only upside down",
+              "only flipping over"
+            ],
+            "correct_answer": "left, right, up or down"
+          },
+          {
+            "question": "A toy car rolls straight forward on the floor. This is like a ___.",
+            "options": [
+              "slide",
+              "flip",
+              "turn",
+              "fold"
+            ],
+            "correct_answer": "slide"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Alamat**: paano nagsimula ang bagay, lugar o pangalan\n- Bahagi: **tauhan, tagpuan, banghay, aral**\n- Halimbawa: Pinya, Ampalaya, Bulkang Mayon\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ipinapaliwanag ng alamat?",
+            "options": [
+              "kung paano nagsimula ang isang bagay o lugar",
+              "ang presyo ng mga bilihin sa palengke",
+              "ang lagay ng panahon bukas",
+              "ang mga balita sa radyo ngayon"
+            ],
+            "correct_answer": "kung paano nagsimula ang isang bagay o lugar"
+          },
+          {
+            "question": "Sino si Pina?",
+            "options": [
+              "batang tamad sa Alamat ng Pinya",
+              "diwatang nakatira sa Bulkang Mayon",
+              "bayani ng bansa",
+              "hayop sa pabula"
+            ],
+            "correct_answer": "batang tamad sa Alamat ng Pinya"
+          },
+          {
+            "question": "Saan nagmula ang pangalan ng Bulkang Mayon ayon sa alamat?",
+            "options": [
+              "kay Daragang Magayon",
+              "kay Pina",
+              "kay Juan",
+              "sa isang pagong na mabagal maglakad"
+            ],
+            "correct_answer": "kay Daragang Magayon"
+          },
+          {
+            "question": "Bakit mapait ang ampalaya ayon sa alamat?",
+            "options": [
+              "may paliwanag ang Alamat ng Ampalaya",
+              "dahil nilagyan ng asukal ng magsasaka sa bukid",
+              "dahil sa ulan",
+              "dahil sa araw"
+            ],
+            "correct_answer": "may paliwanag ang Alamat ng Ampalaya"
+          },
+          {
+            "question": "Ano ang tagpuan?",
+            "options": [
+              "lugar at panahon ng kuwento",
+              "mga tauhan",
+              "aral",
+              "pamagat"
+            ],
+            "correct_answer": "lugar at panahon ng kuwento"
+          },
+          {
+            "question": "Ano ang tauhan?",
+            "options": [
+              "mga tao o hayop sa kuwento",
+              "lugar ng kuwento",
+              "oras ng kuwento",
+              "huling bahagi o wakas ng buong kuwento"
+            ],
+            "correct_answer": "mga tao o hayop sa kuwento"
+          },
+          {
+            "question": "Ano ang aral?",
+            "options": [
+              "natutuhan sa kuwento",
+              "may-akda",
+              "pabalat",
+              "pahina"
+            ],
+            "correct_answer": "natutuhan sa kuwento"
+          },
+          {
+            "question": "Ano ang tatlong bahagi ng banghay?",
+            "options": [
+              "simula, gitna, wakas",
+              "tauhan, tagpuan, aral",
+              "una, ikalawa, ikatlo",
+              "umaga, hapon, gabi"
+            ],
+            "correct_answer": "simula, gitna, wakas"
+          },
+          {
+            "question": "Ang alamat ba ay totoong nangyari?",
+            "options": [
+              "Hindi, ito ay kathang-isip",
+              "Oo",
+              "Oo, nakasulat ito sa diyaryo kahapon",
+              "Oo, nasa TV"
+            ],
+            "correct_answer": "Hindi, ito ay kathang-isip"
+          },
+          {
+            "question": "Ano ang aral ng Alamat ng Pinya?",
+            "options": [
+              "maging masipag at matutong maghanap",
+              "laging matulog",
+              "kumain ng maraming prutas araw-araw sa almusal",
+              "maging tamad"
+            ],
+            "correct_answer": "maging masipag at matutong maghanap"
+          },
+          {
+            "question": "Alin ang pamagat ng alamat?",
+            "options": [
+              "Alamat ng Saging",
+              "Ang Aking Pamilya",
+              "Paano Maglaba ng Damit",
+              "Balita sa Umaga"
+            ],
+            "correct_answer": "Alamat ng Saging"
+          },
+          {
+            "question": "Sino ang madalas magkuwento ng alamat sa atin?",
+            "options": [
+              "lolo at lola",
+              "robot",
+              "patalastas sa telebisyon",
+              "cellphone"
+            ],
+            "correct_answer": "lolo at lola"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- **Stars**: hot glowing gas, own light, twinkle · the **Sun** is a star\n- **Planets**: reflect sunlight, steady light · **Venus** is brightest\n- **Telescope** · **constellation** (star picture)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which makes its own light?",
+            "options": [
+              "a star",
+              "a planet",
+              "the Moon",
+              "a cloud"
+            ],
+            "correct_answer": "a star"
+          },
+          {
+            "question": "Which reflects sunlight?",
+            "options": [
+              "a planet",
+              "the Sun",
+              "a star",
+              "a candle"
+            ],
+            "correct_answer": "a planet"
+          },
+          {
+            "question": "What is the Sun?",
+            "options": [
+              "a star",
+              "a planet",
+              "a moon",
+              "a comet"
+            ],
+            "correct_answer": "a star"
+          },
+          {
+            "question": "Which shines with a steady light?",
+            "options": [
+              "a planet",
+              "a star",
+              "a firefly",
+              "a candle in the wind"
+            ],
+            "correct_answer": "a planet"
+          },
+          {
+            "question": "Which planet is the brightest in our night sky?",
+            "options": [
+              "Venus",
+              "Jupiter",
+              "Mars",
+              "Neptune"
+            ],
+            "correct_answer": "Venus"
+          },
+          {
+            "question": "What helps us see far stars?",
+            "options": [
+              "telescope",
+              "magnifying glass for bugs",
+              "microscope",
+              "stethoscope"
+            ],
+            "correct_answer": "telescope"
+          },
+          {
+            "question": "A group of stars that forms a picture is a ___.",
+            "options": [
+              "constellation",
+              "planet",
+              "galaxy cloud",
+              "comet tail"
+            ],
+            "correct_answer": "constellation"
+          },
+          {
+            "question": "Why do stars look small?",
+            "options": [
+              "they are very far away",
+              "they are tiny",
+              "they are cold",
+              "they are behind the Moon"
+            ],
+            "correct_answer": "they are very far away"
+          },
+          {
+            "question": "Where can you see more stars?",
+            "options": [
+              "in the countryside at night",
+              "in a bright city mall",
+              "under a lamp",
+              "at noon"
+            ],
+            "correct_answer": "in the countryside at night"
+          },
+          {
+            "question": "Which twinkles?",
+            "options": [
+              "a star",
+              "a planet",
+              "the Moon",
+              "the ground"
+            ],
+            "correct_answer": "a star"
+          },
+          {
+            "question": "Which is a constellation?",
+            "options": [
+              "Big Dipper",
+              "Venus",
+              "the Moon",
+              "Mars"
+            ],
+            "correct_answer": "Big Dipper"
+          },
+          {
+            "question": "What hides the stars during the day?",
+            "options": [
+              "sunlight",
+              "the ocean",
+              "the wind",
+              "the trees"
+            ],
+            "correct_answer": "sunlight"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Hunyo 12 Kalayaan · Mayo 1 Paggawa · Nob 30 Bonifacio · Dis 30 Rizal\n- Abril 9 Kagitingan · huling Lunes ng Agosto: mga Bayani\n- Parada, watawat, bulaklak sa bantayog\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Hunyo 12?",
+            "options": [
+              "Araw ng Kalayaan",
+              "Araw ni Rizal",
+              "Pasko",
+              "Araw ng mga Puso"
+            ],
+            "correct_answer": "Araw ng Kalayaan"
+          },
+          {
+            "question": "Kailan ang Araw ni Rizal?",
+            "options": [
+              "Disyembre 30",
+              "Hunyo 12 ng bawat taon",
+              "Mayo 1",
+              "Abril 9"
+            ],
+            "correct_answer": "Disyembre 30"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Nobyembre 30?",
+            "options": [
+              "Araw ni Bonifacio",
+              "Bagong Taon",
+              "Araw ng Paggawa ng mga Manggagawa",
+              "Undas"
+            ],
+            "correct_answer": "Araw ni Bonifacio"
+          },
+          {
+            "question": "Kailan ang Araw ng Paggawa?",
+            "options": [
+              "Mayo 1",
+              "Hunyo 12",
+              "Disyembre 25",
+              "Agosto 21"
+            ],
+            "correct_answer": "Mayo 1"
+          },
+          {
+            "question": "Kailan ang Araw ng Kagitingan?",
+            "options": [
+              "Abril 9",
+              "Enero 1",
+              "Disyembre 30",
+              "Nobyembre 30"
+            ],
+            "correct_answer": "Abril 9"
+          },
+          {
+            "question": "Anong araw ang Araw ng mga Bayani?",
+            "options": [
+              "huling Lunes ng Agosto",
+              "Disyembre 25",
+              "unang Linggo ng Mayo",
+              "Pebrero 14"
+            ],
+            "correct_answer": "huling Lunes ng Agosto"
+          },
+          {
+            "question": "Ano ang madalas gawin sa pambansang pagdiriwang?",
+            "options": [
+              "parada at pagtataas ng watawat",
+              "pagsusulit",
+              "paglalaba",
+              "pagtulog buong araw hanggang gabi sa bahay"
+            ],
+            "correct_answer": "parada at pagtataas ng watawat"
+          },
+          {
+            "question": "Ano ang iniaalay sa bantayog ng bayani?",
+            "options": [
+              "bulaklak",
+              "laruan",
+              "basura",
+              "kendi"
+            ],
+            "correct_answer": "bulaklak"
+          },
+          {
+            "question": "Bakit may pambansang pagdiriwang?",
+            "options": [
+              "para alalahanin ang mga bayani",
+              "para lang walang pasok",
+              "para matulog",
+              "para maglaro ng computer buong araw sa bahay"
+            ],
+            "correct_answer": "para alalahanin ang mga bayani"
+          },
+          {
+            "question": "Paano igalang ang watawat?",
+            "options": [
+              "tumayo nang tuwid habang inaawit ang Lupang Hinirang",
+              "umupo at maglaro",
+              "tumakbo palayo",
+              "kumain habang inaawit"
+            ],
+            "correct_answer": "tumayo nang tuwid habang inaawit ang Lupang Hinirang"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang tuwing Disyembre 25?",
+            "options": [
+              "Pasko",
+              "Araw ng Kalayaan",
+              "Araw ni Rizal",
+              "Araw ng Paggawa"
+            ],
+            "correct_answer": "Pasko"
+          },
+          {
+            "question": "Sino ang inaalala sa Araw ng mga Bayani?",
+            "options": [
+              "lahat ng bayaning nagmahal sa bansa",
+              "mga artista sa TV",
+              "mga manlalaro ng computer",
+              "mga bagong kaibigan na nakilala mo sa paaralan"
+            ],
+            "correct_answer": "lahat ng bayaning nagmahal sa bansa"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Check spelling, capitals, periods, right file, your name\n- No private info (address, phone, password)\n- Spell check · read aloud · ask a grown-up\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What should you always do before sending your work?",
+            "options": [
+              "check it",
+              "delete it",
+              "send it twice",
+              "turn off the screen"
+            ],
+            "correct_answer": "check it"
+          },
+          {
+            "question": "Red wavy lines under a word often mean ___.",
+            "options": [
+              "it may be spelled wrong",
+              "it is perfect",
+              "it is a picture",
+              "it is a secret message from the teacher"
+            ],
+            "correct_answer": "it may be spelled wrong"
+          },
+          {
+            "question": "Which is private information?",
+            "options": [
+              "your phone number",
+              "the title of your story",
+              "your favorite fruit",
+              "your drawing of a dog"
+            ],
+            "correct_answer": "your phone number"
+          },
+          {
+            "question": "Who should check your work with you?",
+            "options": [
+              "a parent or teacher",
+              "a stranger in a game chat",
+              "a pop-up window",
+              "nobody"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "Which tool helps find misspelled words?",
+            "options": [
+              "spell check",
+              "paint bucket",
+              "calculator",
+              "speaker"
+            ],
+            "correct_answer": "spell check"
+          },
+          {
+            "question": "Why read your work aloud?",
+            "options": [
+              "to hear mistakes",
+              "to make it louder",
+              "to change the font",
+              "to delete it"
+            ],
+            "correct_answer": "to hear mistakes"
+          },
+          {
+            "question": "A sentence should start with a ___.",
+            "options": [
+              "capital letter",
+              "period",
+              "comma",
+              "number"
+            ],
+            "correct_answer": "capital letter"
+          },
+          {
+            "question": "Why check the file before you send it?",
+            "options": [
+              "to make sure it is the right one",
+              "to change its color",
+              "to make it bigger",
+              "to hide it from the teacher"
+            ],
+            "correct_answer": "to make sure it is the right one"
+          },
+          {
+            "question": "Once you share something online, ___.",
+            "options": [
+              "it can be hard to take back",
+              "it disappears in 1 second and nobody ever sees it",
+              "nobody can see it",
+              "it turns into a game"
+            ],
+            "correct_answer": "it can be hard to take back"
+          },
+          {
+            "question": "Which should NOT be in a project you post?",
+            "options": [
+              "your password",
+              "your project title",
+              "your topic",
+              "your picture of a flower"
+            ],
+            "correct_answer": "your password"
+          },
+          {
+            "question": "Spell check can miss words like \"to\" and \"two\". What should you do?",
+            "options": [
+              "read it again carefully",
+              "trust it always",
+              "share right away",
+              "close the app"
+            ],
+            "correct_answer": "read it again carefully"
+          },
+          {
+            "question": "What should a sentence end with?",
+            "options": [
+              "an end mark",
+              "a capital letter",
+              "a comma",
+              "a space"
+            ],
+            "correct_answer": "an end mark"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Matapat: nagsasabi ng totoo, hindi nandaraya, hindi nagnanakaw\n- Naglalaro nang patas · nagsasauli · umaamin\n- Bunga: pagtitiwala, magaan na loob, tunay na kaibigan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang ugali ng matapat?",
+            "options": [
+              "hindi nandaraya",
+              "nangongopya",
+              "nagnanakaw",
+              "nagsisinungaling sa guro"
+            ],
+            "correct_answer": "hindi nandaraya"
+          },
+          {
+            "question": "Ano ang paglalaro nang patas?",
+            "options": [
+              "pagsunod sa patakaran",
+              "pandaraya",
+              "pagtatago ng bola",
+              "pag-alis kapag talo"
+            ],
+            "correct_answer": "pagsunod sa patakaran"
+          },
+          {
+            "question": "Ibinalik ni Leo ang sobrang sukli. Ano ang ugali niya?",
+            "options": [
+              "matapat",
+              "madaya",
+              "tamad",
+              "maramot"
+            ],
+            "correct_answer": "matapat"
+          },
+          {
+            "question": "Ano ang bunga ng katapatan?",
+            "options": [
+              "pagtitiwala ng iba",
+              "pagkawala ng kaibigan",
+              "pagkapahiya",
+              "pagkagalit ng lahat"
+            ],
+            "correct_answer": "pagtitiwala ng iba"
+          },
+          {
+            "question": "Nakita mo ang sagot ng katabi. Ano ang gagawin mo?",
+            "options": [
+              "huwag kopyahin",
+              "kopyahin",
+              "ipakopya sa iba",
+              "sabihin sa lahat ang sagot"
+            ],
+            "correct_answer": "huwag kopyahin"
+          },
+          {
+            "question": "Hiniram mo ang aklat sa aklatan. Kailan mo ito isasauli?",
+            "options": [
+              "sa takdang araw",
+              "hindi na",
+              "kapag gusto ko lang",
+              "pagkalipas ng isang taon"
+            ],
+            "correct_answer": "sa takdang araw"
+          },
+          {
+            "question": "Natalo ka sa paligsahan. Ano ang tamang gawin?",
+            "options": [
+              "batiin ang nanalo",
+              "sirain ang premyo",
+              "umiyak at sumigaw",
+              "sabihing nandaya sila"
+            ],
+            "correct_answer": "batiin ang nanalo"
+          },
+          {
+            "question": "Ano ang nararamdaman ng matapat?",
+            "options": [
+              "magaan ang loob",
+              "kaba",
+              "takot",
+              "hiya"
+            ],
+            "correct_answer": "magaan ang loob"
+          },
+          {
+            "question": "Alin ang HINDI matapat?",
+            "options": [
+              "pagkuha ng baon ng iba",
+              "pagsasauli ng lapis",
+              "pagsasabi ng totoo",
+              "pag-amin sa pagkakamali"
+            ],
+            "correct_answer": "pagkuha ng baon ng iba"
+          },
+          {
+            "question": "Kinain mo ang huling saging. Tinanong ka ni Lola. Ano ang sasabihin mo?",
+            "options": [
+              "Ako po ang kumain.",
+              "Si bunso po.",
+              "Hindi ko po alam.",
+              "Baka po ang daga."
+            ],
+            "correct_answer": "Ako po ang kumain."
+          },
+          {
+            "question": "Bakit dapat maging matapat kahit walang nakakakita?",
+            "options": [
+              "dahil ito ang tama",
+              "dahil may premyo",
+              "dahil may camera",
+              "hindi kailangan kapag walang tao"
+            ],
+            "correct_answer": "dahil ito ang tama"
+          },
+          {
+            "question": "Napulot mo ang ID ng kaklase. Ano ang gagawin mo?",
+            "options": [
+              "ibalik sa kaklase o sa guro",
+              "itapon",
+              "itago sa bag nang matagal",
+              "guhitan ang larawan sa ID"
+            ],
+            "correct_answer": "ibalik sa kaklase o sa guro"
+          }
+        ]
+      }
+    }
+  }
+}

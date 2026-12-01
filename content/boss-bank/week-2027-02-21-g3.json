@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-21",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Myths, Legends and Fables",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A story says a goddess painted the first rainbow. What kind of story is it?",
+          "options": [
+            "myth",
+            "fable",
+            "legend about a real town hero",
+            "news report from last night"
+          ],
+          "correct_answer": "myth"
+        },
+        {
+          "tier": 1,
+          "question": "A rabbit brags, a turtle keeps going, and the turtle wins. What kind of story is it?",
+          "options": [
+            "fable",
+            "myth about the gods of the sky",
+            "legend about how a town got its name",
+            "recipe"
+          ],
+          "correct_answer": "fable"
+        },
+        {
+          "tier": 2,
+          "question": "Which title sounds like a legend?",
+          "options": [
+            "How Lake Lanao Got Its Name",
+            "The Fox and the Grapes",
+            "Why the Gods Made Rain Fall from Clouds",
+            "My Weekend at the Beach"
+          ],
+          "correct_answer": "How Lake Lanao Got Its Name"
+        },
+        {
+          "tier": 2,
+          "question": "What is the moral of \"The Fox and the Grapes\"?",
+          "options": [
+            "people sometimes pretend not to want what they cannot get",
+            "foxes love to eat grapes every day",
+            "grapes always grow very high",
+            "never climb a tree"
+          ],
+          "correct_answer": "people sometimes pretend not to want what they cannot get"
+        },
+        {
+          "tier": 3,
+          "question": "How is a fable different from a myth?",
+          "options": [
+            "a fable has talking animals and a lesson",
+            "a fable is always about gods and goddesses",
+            "a fable explains how the world began",
+            "there is no difference at all between them"
+          ],
+          "correct_answer": "a fable has talking animals and a lesson"
+        },
+        {
+          "tier": 3,
+          "question": "Why are legends often linked to real places?",
+          "options": [
+            "they explain how a place or thing got its name",
+            "they are school maps",
+            "they are weather reports",
+            "they are written by scientists in a laboratory"
+          ],
+          "correct_answer": "they explain how a place or thing got its name"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Slides (Translations) of Shapes",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A shape slides 2 squares right, then 3 squares right. How far did it move in all?",
+          "options": [
+            "5 squares right",
+            "1 square right",
+            "5 squares left",
+            "6 squares up and down"
+          ],
+          "correct_answer": "5 squares right"
+        },
+        {
+          "tier": 1,
+          "question": "A star at (row 4, square 2) slides 3 squares right. Where is it now?",
+          "options": [
+            "row 4, square 5",
+            "row 7, square 2",
+            "row 1, square 2",
+            "row 4, square 1"
+          ],
+          "correct_answer": "row 4, square 5"
+        },
+        {
+          "tier": 2,
+          "question": "After a slide, a letter L looks ___.",
+          "options": [
+            "exactly the same, only in a new place",
+            "like a backward L",
+            "upside down",
+            "bigger than before"
+          ],
+          "correct_answer": "exactly the same, only in a new place"
+        },
+        {
+          "tier": 2,
+          "question": "Which shows a slide?",
+          "options": [
+            "a train moving along a straight track",
+            "a door swinging open on its hinges",
+            "a mirror showing your face",
+            "a fan spinning around and around very fast"
+          ],
+          "correct_answer": "a train moving along a straight track"
+        },
+        {
+          "tier": 3,
+          "question": "A square at square 9 slides left and lands on square 3. How many squares did it slide?",
+          "options": [
+            "6",
+            "12",
+            "3",
+            "9"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 3,
+          "question": "A heart slides 4 squares up, then 4 squares down. Where is it?",
+          "options": [
+            "back where it started",
+            "8 squares up",
+            "4 squares up",
+            "8 squares down from where it started"
+          ],
+          "correct_answer": "back where it started"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Alamat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sa Alamat ng Pinya, bakit nagalit ang ina kay Pina?",
+          "options": [
+            "dahil laging sinasabi ni Pina na hindi niya mahanap ang mga bagay",
+            "dahil kumain si Pina ng pinya",
+            "dahil naglaro si Pina sa ulan",
+            "dahil umalis si Pina"
+          ],
+          "correct_answer": "dahil laging sinasabi ni Pina na hindi niya mahanap ang mga bagay"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang pagkakaiba ng alamat at balita?",
+          "options": [
+            "kathang-isip ang alamat, totoo ang balita",
+            "pareho silang totoong nangyari at nakita ng lahat ng tao",
+            "ang balita ay tungkol sa diwata",
+            "ang alamat ay laging nasa TV"
+          ],
+          "correct_answer": "kathang-isip ang alamat, totoo ang balita"
+        },
+        {
+          "tier": 2,
+          "question": "Anong bahagi ng kuwento ang \"Noong unang panahon, sa isang malayong nayon...\"?",
+          "options": [
+            "simula",
+            "wakas",
+            "aral",
+            "pamagat"
+          ],
+          "correct_answer": "simula"
+        },
+        {
+          "tier": 2,
+          "question": "Kung susulat ka ng \"Alamat ng Mangga,\" ano ang ipapaliwanag mo?",
+          "options": [
+            "kung paano nagsimula ang mangga",
+            "kung paano magluto ng adobo",
+            "kung saan nakatira ang lola mo",
+            "kung ilan ang kaklase mo sa paaralan"
+          ],
+          "correct_answer": "kung paano nagsimula ang mangga"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tagpuan sa \"Sa paanan ng bundok, isang gabing maliwanag ang buwan\"?",
+          "options": [
+            "paanan ng bundok, gabi",
+            "ang buwan lang",
+            "ang bundok na umaawit",
+            "walang tagpuan sa pangungusap na ito"
+          ],
+          "correct_answer": "paanan ng bundok, gabi"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit ikinukuwento pa rin ang mga alamat hanggang ngayon?",
+          "options": [
+            "para matuto ng aral at makilala ang kultura",
+            "para matakot ang mga bata",
+            "para lang may mabasa sa gabi",
+            "dahil wala nang ibang kuwento sa mundo"
+          ],
+          "correct_answer": "para matuto ng aral at makilala ang kultura"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Stars and Planets at Night",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You see a bright dot that does not twinkle near the Moon at sunset. It is probably ___.",
+          "options": [
+            "a planet like Venus",
+            "a star far away",
+            "an airplane parked on the runway",
+            "a firefly"
+          ],
+          "correct_answer": "a planet like Venus"
+        },
+        {
+          "tier": 1,
+          "question": "Why does the Sun look much bigger than other stars?",
+          "options": [
+            "it is the closest star to Earth",
+            "it is the biggest star in the whole universe",
+            "it is a planet",
+            "it is made of fire"
+          ],
+          "correct_answer": "it is the closest star to Earth"
+        },
+        {
+          "tier": 2,
+          "question": "How do planets shine in the night sky?",
+          "options": [
+            "they reflect light from the Sun",
+            "they burn like a campfire",
+            "they have light bulbs inside them",
+            "they glow from the cold"
+          ],
+          "correct_answer": "they reflect light from the Sun"
+        },
+        {
+          "tier": 2,
+          "question": "Why do people use a telescope?",
+          "options": [
+            "to make far objects look closer",
+            "to measure how hot it is",
+            "to see tiny germs on a leaf",
+            "to hear the stars"
+          ],
+          "correct_answer": "to make far objects look closer"
+        },
+        {
+          "tier": 3,
+          "question": "Why is it easier to see stars in a farm than in a big city?",
+          "options": [
+            "the farm is darker with fewer lights",
+            "farms are closer to the stars",
+            "city stars are turned off",
+            "stars only shine on farms where there are many animals"
+          ],
+          "correct_answer": "the farm is darker with fewer lights"
+        },
+        {
+          "tier": 3,
+          "question": "Long ago, how did farmers and sailors use constellations?",
+          "options": [
+            "to tell direction and seasons",
+            "to cook food",
+            "to count money",
+            "to make clothes and blankets for the cold nights"
+          ],
+          "correct_answer": "to tell direction and seasons"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Pambansang Pagdiriwang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong pagdiriwang ang naaalala natin kapag nakita natin ang petsang Hunyo 12, 1898?",
+          "options": [
+            "Araw ng Kalayaan",
+            "Araw ni Rizal at ng kanyang mga isinulat",
+            "Pasko",
+            "Araw ng mga Puso"
+          ],
+          "correct_answer": "Araw ng Kalayaan"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang inaalala tuwing Nobyembre 30?",
+          "options": [
+            "Andres Bonifacio",
+            "Jose Rizal",
+            "Emilio Aguinaldo",
+            "Lapu-Lapu"
+          ],
+          "correct_answer": "Andres Bonifacio"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang inaalala tuwing Abril 9, Araw ng Kagitingan?",
+          "options": [
+            "ang katapangan ng mga sundalo noong digmaan",
+            "ang unang araw ng pasukan sa paaralan",
+            "ang kaarawan ng pangulo at ng kanyang buong pamilya sa Malacañang",
+            "ang pagdating ng tag-ulan sa bansa"
+          ],
+          "correct_answer": "ang katapangan ng mga sundalo noong digmaan"
+        },
+        {
+          "tier": 2,
+          "question": "Paano maipagdiriwang ng mag-aaral ang Araw ng mga Bayani?",
+          "options": [
+            "alamin at ikuwento ang buhay ng mga bayani",
+            "matulog buong araw dahil walang pasok",
+            "maglaro ng computer at manood ng TV hanggang hatinggabi",
+            "huwag pansinin ang araw na iyon"
+          ],
+          "correct_answer": "alamin at ikuwento ang buhay ng mga bayani"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit walang pasok sa mga pambansang pagdiriwang?",
+          "options": [
+            "para makilahok ang lahat sa pag-alala",
+            "para makapamasyal lang sa mall",
+            "dahil sarado ang lahat ng tindahan",
+            "walang dahilan"
+          ],
+          "correct_answer": "para makilahok ang lahat sa pag-alala"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat gawin kapag itinataas ang watawat sa pagdiriwang?",
+          "options": [
+            "tumayo nang tuwid at igalang ito",
+            "umupo at kumain ng meryenda",
+            "makipagkuwentuhan at makipagbiruan sa katabi",
+            "tumakbo palayo sa watawat"
+          ],
+          "correct_answer": "tumayo nang tuwid at igalang ito"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Checking Your Work Before Sharing",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Spell check shows no red lines, but you wrote \"I ate too apples.\" What is wrong?",
+          "options": [
+            "\"too\" should be \"two\"",
+            "nothing is wrong",
+            "\"ate\" should be \"eight\"",
+            "\"apples\" should be \"apple's\""
+          ],
+          "correct_answer": "\"too\" should be \"two\""
+        },
+        {
+          "tier": 1,
+          "question": "Your story has your home address at the end. What should you do before sharing?",
+          "options": [
+            "remove the address",
+            "make the address bold",
+            "add your phone number too",
+            "share it right away"
+          ],
+          "correct_answer": "remove the address"
+        },
+        {
+          "tier": 2,
+          "question": "You made two files: \"story-draft\" and \"story-final\". Which should you send to the teacher?",
+          "options": [
+            "story-final",
+            "story-draft",
+            "both, without telling the teacher which is which",
+            "neither"
+          ],
+          "correct_answer": "story-final"
+        },
+        {
+          "tier": 2,
+          "question": "What is the best order before sharing?",
+          "options": [
+            "write, check, ask a grown-up, then share",
+            "share, then write",
+            "share, then check later",
+            "write, then share without checking"
+          ],
+          "correct_answer": "write, check, ask a grown-up, then share"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence needs fixing?",
+          "options": [
+            "my dog likes to run",
+            "My dog likes to run.",
+            "The cat is sleeping.",
+            "We went to the park."
+          ],
+          "correct_answer": "my dog likes to run"
+        },
+        {
+          "tier": 3,
+          "question": "Why should a grown-up look before you post something online?",
+          "options": [
+            "to help keep you safe and your work correct",
+            "to change your drawing into a game",
+            "to delete it forever",
+            "to make it go faster"
+          ],
+          "correct_answer": "to help keep you safe and your work correct"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Matapat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Walang nakakita nang nabasag mo ang plorera. Ano ang tapat na gawin?",
+          "options": [
+            "sabihin kay Nanay ang totoo",
+            "itago ang mga bubog sa ilalim ng kama",
+            "sisihin ang pusa",
+            "umalis at magkunwaring walang alam"
+          ],
+          "correct_answer": "sabihin kay Nanay ang totoo"
+        },
+        {
+          "tier": 1,
+          "question": "Nakalimutan ng guro na itsek ang mali mong sagot kaya mataas ang marka mo. Ano ang gagawin mo?",
+          "options": [
+            "sabihin sa guro",
+            "magsaya at manahimik",
+            "ipagmalaki sa kaklase",
+            "itago ang papel"
+          ],
+          "correct_answer": "sabihin sa guro"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong ang katapatan sa pagkakaibigan?",
+          "options": [
+            "nagtitiwala kayo sa isa't isa",
+            "nagiging madaya ang magkakaibigan",
+            "nawawala ang mga kaibigan",
+            "walang naitutulong ang katapatan"
+          ],
+          "correct_answer": "nagtitiwala kayo sa isa't isa"
+        },
+        {
+          "tier": 2,
+          "question": "Sa larong taguan, sumisilip ang taya habang nagbibilang. Ano ito?",
+          "options": [
+            "pandaraya",
+            "katapatan",
+            "pagiging masipag",
+            "paggalang"
+          ],
+          "correct_answer": "pandaraya"
+        },
+        {
+          "tier": 3,
+          "question": "Nakita mong kinuha ng kaklase ang lapis ng iba. Ano ang tamang gawin?",
+          "options": [
+            "sabihan siyang isauli ito o sabihin sa guro",
+            "tulungan siyang itago ito",
+            "kunin mo rin ang lapis ng iba",
+            "pagtawanan ang nawalan"
+          ],
+          "correct_answer": "sabihan siyang isauli ito o sabihin sa guro"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamatapat na sagot kapag hindi mo alam ang sagot sa tanong ng guro?",
+          "options": [
+            "Hindi ko po alam, pero aalamin ko po.",
+            "Alam ko po pero ayaw kong sabihin.",
+            "Ang katabi ko po ang may alam.",
+            "Wala pong ganyang tanong."
+          ],
+          "correct_answer": "Hindi ko po alam, pero aalamin ko po."
+        }
+      ]
+    }
+  }
+}
