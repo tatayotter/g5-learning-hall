@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-28",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Adjectives and Their Order",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Put in order: (red, shiny, new) car",
+          "options": [
+            "a shiny new red car",
+            "a red new shiny car",
+            "a new red shiny car",
+            "a red shiny new car"
+          ],
+          "correct_answer": "a shiny new red car"
+        },
+        {
+          "tier": 1,
+          "question": "Which phrase is in the correct order?",
+          "options": [
+            "a delicious hot Filipino soup",
+            "a Filipino hot delicious soup",
+            "a hot Filipino delicious soup",
+            "a soup delicious hot Filipino"
+          ],
+          "correct_answer": "a delicious hot Filipino soup"
+        },
+        {
+          "tier": 2,
+          "question": "Which adjective is in the wrong place? \"a wooden big old chest\"",
+          "options": [
+            "wooden",
+            "big",
+            "old",
+            "none, it is correct"
+          ],
+          "correct_answer": "wooden"
+        },
+        {
+          "tier": 2,
+          "question": "Which order is correct: opinion, size, color or color, size, opinion?",
+          "options": [
+            "opinion, size, color",
+            "color, size, opinion",
+            "size, color, opinion",
+            "color, opinion, size"
+          ],
+          "correct_answer": "opinion, size, color"
+        },
+        {
+          "tier": 3,
+          "question": "Which phrase uses a purpose adjective correctly?",
+          "options": [
+            "a comfortable pair of running shoes",
+            "a running comfortable pair of shoes",
+            "a pair of shoes running comfortable",
+            "running a comfortable pair of shoes"
+          ],
+          "correct_answer": "a comfortable pair of running shoes"
+        },
+        {
+          "tier": 3,
+          "question": "Choose the best description: (silk, beautiful, long) gown",
+          "options": [
+            "a beautiful long silk gown",
+            "a silk long beautiful gown",
+            "a long silk beautiful gown",
+            "a silk beautiful long gown"
+          ],
+          "correct_answer": "a beautiful long silk gown"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Comparing and Ordering Decimals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which number is greater than 3.45 but less than 3.5?",
+          "options": [
+            "3.48",
+            "3.4",
+            "3.51",
+            "3.05"
+          ],
+          "correct_answer": "3.48"
+        },
+        {
+          "tier": 1,
+          "question": "Order from least to greatest: 0.8, 0.08, 0.88",
+          "options": [
+            "0.08, 0.8, 0.88",
+            "0.8, 0.08, 0.88",
+            "0.88, 0.8, 0.08",
+            "0.08, 0.88, 0.8"
+          ],
+          "correct_answer": "0.08, 0.8, 0.88"
+        },
+        {
+          "tier": 2,
+          "question": "In a race, times were 12.5 s, 12.05 s and 12.45 s. Which time is fastest (smallest)?",
+          "options": [
+            "12.05 s",
+            "12.5 s",
+            "12.45 s",
+            "all are the same"
+          ],
+          "correct_answer": "12.05 s"
+        },
+        {
+          "tier": 2,
+          "question": "Which statement is TRUE?",
+          "options": [
+            "0.6 > 0.59",
+            "0.6 < 0.59",
+            "0.6 = 0.59",
+            "0.06 > 0.6"
+          ],
+          "correct_answer": "0.6 > 0.59"
+        },
+        {
+          "tier": 3,
+          "question": "Mark says 4.12 > 4.2 because 12 > 2. What is his mistake?",
+          "options": [
+            "he must compare tenths first: 1 tenth < 2 tenths",
+            "nothing, he is right",
+            "he should add the numbers",
+            "he should compare the last digits only"
+          ],
+          "correct_answer": "he must compare tenths first: 1 tenth < 2 tenths"
+        },
+        {
+          "tier": 3,
+          "question": "Which list is in order from greatest to least?",
+          "options": [
+            "7.3, 7.25, 7.2, 7.03",
+            "7.03, 7.2, 7.25, 7.3",
+            "7.25, 7.3, 7.2, 7.03",
+            "7.2, 7.3, 7.03, 7.25"
+          ],
+          "correct_answer": "7.3, 7.25, 7.2, 7.03"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagbibigay-puna sa Dula-dulaan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pinakamahusay na puna na may papuri at mungkahi?",
+          "options": [
+            "Malinaw ang inyong mensahe; mas mainam kung haharap kayo sa manonood.",
+            "Ang pangit ng dula ninyo, sobra.",
+            "Ayos lang, wala akong masabi tungkol dito.",
+            "Hindi ko nagustuhan, umulit kayo agad."
+          ],
+          "correct_answer": "Malinaw ang inyong mensahe; mas mainam kung haharap kayo sa manonood."
+        },
+        {
+          "tier": 1,
+          "question": "Mahina ang boses ng gumanap at hindi narinig ng nasa likod. Ano ang angkop na mungkahi?",
+          "options": [
+            "lakasan ang boses at magsalita nang malinaw",
+            "bawasan pa ang boses para tahimik ang lahat sa buong bulwagan habang may palabas",
+            "huwag na lang magsalita at sumayaw na lang",
+            "ipalit ang gumanap sa ibang kaklase agad"
+          ],
+          "correct_answer": "lakasan ang boses at magsalita nang malinaw"
+        },
+        {
+          "tier": 2,
+          "question": "Malungkot ang eksena pero nakangiti ang tauhan. Ano ang pupunahin?",
+          "options": [
+            "ang ekspresyon ng mukha",
+            "ang kulay ng entablado",
+            "ang presyo ng tiket",
+            "ang bilang ng manonood sa likod"
+          ],
+          "correct_answer": "ang ekspresyon ng mukha"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mas mainam magsimula sa papuri bago magbigay ng mungkahi?",
+          "options": [
+            "para bukas ang loob ng gumanap na tanggapin ang puna",
+            "para mapahiya ang gumanap pagkatapos",
+            "para tumagal ang usapan",
+            "walang dahilan, pareho lang kahit ano"
+          ],
+          "correct_answer": "para bukas ang loob ng gumanap na tanggapin ang puna"
+        },
+        {
+          "tier": 3,
+          "question": "Ang tauhan ay isang mangingisda pero nakasuot ng uniporme ng paaralan. Ano ang dapat mungkahiin?",
+          "options": [
+            "iangkop ang kasuotan sa tauhan",
+            "palitan ang buong kuwento",
+            "alisin ang tauhan",
+            "walang dapat baguhin sa kasuotan"
+          ],
+          "correct_answer": "iangkop ang kasuotan sa tauhan"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ipapakita ang paggalang habang nanonood ng dula-dulaan?",
+          "options": [
+            "manahimik at makinig hanggang matapos",
+            "makipagkuwentuhan sa katabi habang may nagsasalita sa entablado",
+            "tumawa sa bawat pagkakamali",
+            "umalis sa gitna ng palabas"
+          ],
+          "correct_answer": "manahimik at makinig hanggang matapos"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Reading a Weather Chart",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Using this week's chart, how much hotter was Friday than Wednesday?",
+          "options": [
+            "6 °C",
+            "4 °C",
+            "3 °C",
+            "33 °C"
+          ],
+          "correct_answer": "6 °C"
+        },
+        {
+          "tier": 1,
+          "question": "Using the chart, what was the total rainfall for the whole week?",
+          "options": [
+            "32 mm",
+            "25 mm",
+            "30 mm",
+            "7 mm"
+          ],
+          "correct_answer": "32 mm"
+        },
+        {
+          "tier": 2,
+          "question": "Which day on the chart would be best for drying laundry outside?",
+          "options": [
+            "Friday",
+            "Wednesday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "correct_answer": "Friday"
+        },
+        {
+          "tier": 2,
+          "question": "What pattern links rain and temperature in the chart?",
+          "options": [
+            "more rain came with lower temperatures",
+            "more rain came with higher temperatures",
+            "rain did not change at all",
+            "the hottest day was the rainiest"
+          ],
+          "correct_answer": "more rain came with lower temperatures"
+        },
+        {
+          "tier": 3,
+          "question": "If Saturday had 31 °C and 0 mm rain, what weather symbol would fit best?",
+          "options": [
+            "☀️",
+            "🌧️",
+            "⛈️",
+            "❄️"
+          ],
+          "correct_answer": "☀️"
+        },
+        {
+          "tier": 3,
+          "question": "Why is a chart easier to use than a long paragraph of weather notes?",
+          "options": [
+            "data is organized in rows and columns",
+            "charts have more words",
+            "paragraphs show patterns better",
+            "charts hide the numbers"
+          ],
+          "correct_answer": "data is organized in rows and columns"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Pangangalaga sa Likas na Yaman",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit nakatutulong ang marine sanctuary sa mga mangingisda kahit bawal mangisda roon?",
+          "options": [
+            "dumarami ang isda na lumalabas sa paligid nito",
+            "nawawala ang lahat ng isda sa dagat dahil hinuhuli ang mga ito ng mga turista gabi-gabi",
+            "nagiging marumi ang dagat",
+            "walang naitutulong ito sa kanila"
+          ],
+          "correct_answer": "dumarami ang isda na lumalabas sa paligid nito"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang halimbawa ng \"reduce\"?",
+          "options": [
+            "pagdadala ng sariling bag sa pamimili",
+            "pagbili ng maraming plastik na isang beses lang gagamitin at itatapon agad",
+            "pagtatapon ng bote sa ilog",
+            "pagsunog ng basura sa bakuran"
+          ],
+          "correct_answer": "pagdadala ng sariling bag sa pamimili"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang maaaring mangyari kung hindi susundin ang RA 9003?",
+          "options": [
+            "babaha dahil sa baradong kanal at dadami ang sakit",
+            "mas lilinis ang kapaligiran dahil kusang mawawala ang basura sa kalye",
+            "dadami ang puno sa lungsod",
+            "walang mangyayari sa komunidad"
+          ],
+          "correct_answer": "babaha dahil sa baradong kanal at dadami ang sakit"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong ang paghihiwalay ng nabubulok at di-nabubulok na basura?",
+          "options": [
+            "mas madaling i-recycle at gawing compost",
+            "mas dumarami ang basura sa buong barangay at sa mga ilog",
+            "mas mahirap maglinis",
+            "walang naitutulong ang paghihiwalay"
+          ],
+          "correct_answer": "mas madaling i-recycle at gawing compost"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamainam na gawin ng isang paaralan para sa kalikasan?",
+          "options": [
+            "magtayo ng gulayan at compost pit",
+            "magsunog ng tuyong dahon araw-araw",
+            "magbawal ng recycling",
+            "magtapon ng basura sa likod ng paaralan"
+          ],
+          "correct_answer": "magtayo ng gulayan at compost pit"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang sustainable use ng likas na yaman?",
+          "options": [
+            "para hindi ito maubos at may magamit pa sa hinaharap",
+            "para maubos agad ito ngayon",
+            "para mapamahal ang lahat ng bilihin",
+            "para sa mga dayuhan lang"
+          ],
+          "correct_answer": "para hindi ito maubos at may magamit pa sa hinaharap"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Events: When This Is Clicked",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A game has two sprites. You want only the cat to meow when clicked. Where do you put the script?",
+          "options": [
+            "in the cat's scripts with \"when this sprite clicked\"",
+            "in the dog's scripts",
+            "on the backdrop with \"when green flag clicked\" so it runs for every sprite",
+            "nowhere, it happens by itself"
+          ],
+          "correct_answer": "in the cat's scripts with \"when this sprite clicked\""
+        },
+        {
+          "tier": 1,
+          "question": "You press the space key but nothing happens. The script starts with \"when up arrow key pressed.\" What is wrong?",
+          "options": [
+            "the event is for the up arrow, not space",
+            "the sprite is the wrong color and the costume is upside down",
+            "the sound is off",
+            "the green flag was not clicked twice"
+          ],
+          "correct_answer": "the event is for the up arrow, not space"
+        },
+        {
+          "tier": 2,
+          "question": "Which event best starts a quiz game for everyone at once?",
+          "options": [
+            "when green flag clicked",
+            "when this sprite clicked",
+            "when b key pressed",
+            "when backdrop switches to night"
+          ],
+          "correct_answer": "when green flag clicked"
+        },
+        {
+          "tier": 2,
+          "question": "\"when this sprite clicked: change size by 10\" — You click the sprite 3 times. What happens?",
+          "options": [
+            "it grows bigger 3 times",
+            "it shrinks",
+            "nothing happens",
+            "it disappears"
+          ],
+          "correct_answer": "it grows bigger 3 times"
+        },
+        {
+          "tier": 3,
+          "question": "Why must an event block be at the top of a script?",
+          "options": [
+            "it tells the computer when to start the blocks below",
+            "it is the prettiest block and should always be on top for decoration",
+            "blocks only work upside down",
+            "it holds the sounds"
+          ],
+          "correct_answer": "it tells the computer when to start the blocks below"
+        },
+        {
+          "tier": 3,
+          "question": "A button sprite should switch the scene to a forest. Which code is right?",
+          "options": [
+            "when this sprite clicked: switch backdrop to forest",
+            "when green flag clicked: hide",
+            "forever: say hello",
+            "when space key pressed: move 10 steps"
+          ],
+          "correct_answer": "when this sprite clicked: switch backdrop to forest"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Paglalaba ng Damit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Kumupas ang kulay ng pulang damit sa puting polo. Anong hakbang ang nakaligtaan?",
+          "options": [
+            "paghihiwalay ng puti at de-kolor",
+            "pagbabanlaw nang tatlong beses",
+            "pagsasampay sa araw",
+            "pagtitiklop ng damit"
+          ],
+          "correct_answer": "paghihiwalay ng puti at de-kolor"
+        },
+        {
+          "tier": 1,
+          "question": "May mantsa ng putik ang damit. Ano ang pinakamabuting gawin bago labhan?",
+          "options": [
+            "alisin muna ang putik at ibabad",
+            "isampay agad",
+            "plantsahin agad",
+            "itago sa kabinet hanggang sa susunod na linggo"
+          ],
+          "correct_answer": "alisin muna ang putik at ibabad"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit binabanlawan nang mabuti ang damit?",
+          "options": [
+            "para matanggal ang sabon na nakakakati sa balat",
+            "para mas matagal matuyo sa ilalim ng araw buong hapon",
+            "para mas dumumi",
+            "walang dahilan"
+          ],
+          "correct_answer": "para matanggal ang sabon na nakakakati sa balat"
+        },
+        {
+          "tier": 2,
+          "question": "Ang care label ay may larawan ng palanggana na may kamay. Ano ang ibig sabihin?",
+          "options": [
+            "labhan sa kamay lamang",
+            "huwag labhan kailanman",
+            "plantsahin nang mainit",
+            "isampay sa loob ng ref"
+          ],
+          "correct_answer": "labhan sa kamay lamang"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hindi dapat iwanang basa ang damit sa palanggana nang matagal?",
+          "options": [
+            "maaaring mangamoy at magkaamag",
+            "mas lilinis ito",
+            "mas gaganda ang kulay",
+            "walang mangyayari"
+          ],
+          "correct_answer": "maaaring mangamoy at magkaamag"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasunod-sunod?",
+          "options": [
+            "ihiwalay, basain, sabunin, banlawan, pigain, isampay",
+            "sabunin, isampay, ihiwalay, basain, banlawan, pigain",
+            "isampay, basain, sabunin, pigain, ihiwalay, banlawan",
+            "pigain, ihiwalay, isampay, sabunin, basain, banlawan"
+          ],
+          "correct_answer": "ihiwalay, basain, sabunin, banlawan, pigain, isampay"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Masunurin",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sinabi ni Nanay na tapusin muna ang takdang-aralin bago maglaro. Paano mo ito susundin nang buong puso?",
+          "options": [
+            "tapusin nang maayos ang takdang-aralin bago maglaro",
+            "maglaro muna nang palihim",
+            "gawin nang mabilis at pabaya para matapos agad at makapaglaro",
+            "magreklamo habang ginagawa"
+          ],
+          "correct_answer": "tapusin nang maayos ang takdang-aralin bago maglaro"
+        },
+        {
+          "tier": 1,
+          "question": "May kaklaseng nag-uudyok na lumabas ng paaralan nang walang paalam. Ano ang gagawin mo?",
+          "options": [
+            "tumanggi at sundin ang patakaran ng paaralan",
+            "sumama para hindi siya magalit at hindi ka niya iwasan bukas",
+            "magtago sa likod ng gusali",
+            "sabihing papayag ka bukas"
+          ],
+          "correct_answer": "tumanggi at sundin ang patakaran ng paaralan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mas mabuting sumunod agad kaysa paulit-ulit pang utusan?",
+          "options": [
+            "nagpapakita ito ng paggalang at responsibilidad",
+            "para mapagod ang magulang hanggang sa mapagod siya at hindi na mag-utos",
+            "para mapagalitan ka",
+            "walang pinagkaiba"
+          ],
+          "correct_answer": "nagpapakita ito ng paggalang at responsibilidad"
+        },
+        {
+          "tier": 2,
+          "question": "Hindi mo naiintindihan ang isang utos ng guro. Ano ang tamang gawin?",
+          "options": [
+            "magtanong nang magalang para malinaw",
+            "hulaan na lang",
+            "huwag nang gawin",
+            "gayahin ang kaklase kahit mali"
+          ],
+          "correct_answer": "magtanong nang magalang para malinaw"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang maaaring mangyari kung hindi susundin ang babala na \"Bawal Lumangoy\"?",
+          "options": [
+            "maaaring malunod o mapahamak",
+            "mas magiging ligtas",
+            "mas sasaya ang lahat",
+            "walang mangyayari kahit kailan"
+          ],
+          "correct_answer": "maaaring malunod o mapahamak"
+        },
+        {
+          "tier": 3,
+          "question": "Paano naiiba ang pagsunod sa tamang utos at sa masamang utos?",
+          "options": [
+            "sinusunod ang tama; tinatanggihan at isinusumbong ang masama",
+            "sinusunod lahat ng utos ng kahit sino",
+            "tinatanggihan lahat ng utos",
+            "walang pagkakaiba ang dalawa"
+          ],
+          "correct_answer": "sinusunod ang tama; tinatanggihan at isinusumbong ang masama"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Local Celebration Theater",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Why do Moriones performers wear masks during Holy Week?",
+          "options": [
+            "to portray Roman soldiers in the story of Longinus",
+            "to hide from the rain",
+            "to scare tourists away who come to watch the parade",
+            "because it is Halloween"
+          ],
+          "correct_answer": "to portray Roman soldiers in the story of Longinus"
+        },
+        {
+          "tier": 1,
+          "question": "How is Panunuluyan usually performed?",
+          "options": [
+            "actors go house to house asking for shelter",
+            "actors sing in a studio and post the video online",
+            "actors play basketball",
+            "actors cook in a kitchen"
+          ],
+          "correct_answer": "actors go house to house asking for shelter"
+        },
+        {
+          "tier": 2,
+          "question": "What makes Komedya or Moro-moro exciting to watch?",
+          "options": [
+            "costumes, dialogue and staged sword battles",
+            "silent reading",
+            "solving math problems",
+            "nobody moves at all"
+          ],
+          "correct_answer": "costumes, dialogue and staged sword battles"
+        },
+        {
+          "tier": 2,
+          "question": "Your town holds a Santacruzan. Which is the best way to take part?",
+          "options": [
+            "join the parade or help prepare the costumes",
+            "make noise to disturb the parade with drums and whistles all night",
+            "throw trash on the street",
+            "laugh at the performers"
+          ],
+          "correct_answer": "join the parade or help prepare the costumes"
+        },
+        {
+          "tier": 3,
+          "question": "Why are many fiesta plays held outdoors in the streets?",
+          "options": [
+            "so the whole community can watch and join",
+            "because theaters are banned by the town for many years",
+            "because it never rains",
+            "so only a few can see"
+          ],
+          "correct_answer": "so the whole community can watch and join"
+        },
+        {
+          "tier": 3,
+          "question": "How do local celebration plays help Filipino culture?",
+          "options": [
+            "they pass stories and traditions to the next generation",
+            "they make traditions disappear",
+            "they replace school",
+            "they stop people from gathering"
+          ],
+          "correct_answer": "they pass stories and traditions to the next generation"
+        }
+      ]
+    }
+  }
+}
