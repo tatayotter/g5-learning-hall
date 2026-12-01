@@ -1,0 +1,1766 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-28",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧩 English — Problem and Solution in Stories\n\nMost stories have a **problem** and a **solution**! 📖\n\n## ❗ Problem\nSomething **goes wrong** or a character **wants something** hard to get.\n- *Lila lost her dog.*\n\n## ✅ Solution\nHow the problem is **fixed** or **solved**.\n- *She made posters, and a neighbor found the dog.*\n\n## 🔎 How to Find Them\n- **Problem:** Ask, *\"What is wrong?\"* (usually near the **beginning**)\n- **Solution:** Ask, *\"How was it fixed?\"* (usually near the **end**)\n\n## 🗣️ Clue Words\n- Problem: *but, uh-oh, trouble, couldn't*\n- Solution: *finally, so, at last, solved*\n\n**Key words:** problem, solution, beginning, end, character",
+        "quiz": [
+          {
+            "question": "What is the problem in a story?",
+            "options": [
+              "something that goes wrong for a character",
+              "the name of the author",
+              "the last page of the book",
+              "the picture on the cover"
+            ],
+            "correct_answer": "something that goes wrong for a character"
+          },
+          {
+            "question": "What is the solution in a story?",
+            "options": [
+              "how the problem is fixed",
+              "where the story happens",
+              "the title of the story",
+              "the first word of the story"
+            ],
+            "correct_answer": "how the problem is fixed"
+          },
+          {
+            "question": "Where is the problem usually found?",
+            "options": [
+              "near the beginning",
+              "on the back cover",
+              "only in the title",
+              "after the story ends"
+            ],
+            "correct_answer": "near the beginning"
+          },
+          {
+            "question": "Where is the solution usually found?",
+            "options": [
+              "near the end",
+              "in the title only",
+              "on the first line always",
+              "in the list of characters"
+            ],
+            "correct_answer": "near the end"
+          },
+          {
+            "question": "\"Ben's kite got stuck in a tree.\" This is the ___.",
+            "options": [
+              "problem",
+              "solution",
+              "setting",
+              "title"
+            ],
+            "correct_answer": "problem"
+          },
+          {
+            "question": "\"Dad used a long pole to get the kite down.\" This is the ___.",
+            "options": [
+              "solution",
+              "problem",
+              "setting",
+              "character list"
+            ],
+            "correct_answer": "solution"
+          },
+          {
+            "question": "Which question helps you find the problem?",
+            "options": [
+              "What is wrong?",
+              "How was it fixed?",
+              "What color is the cover?",
+              "How many pages are there?"
+            ],
+            "correct_answer": "What is wrong?"
+          },
+          {
+            "question": "Which clue word often shows a solution?",
+            "options": [
+              "finally",
+              "uh-oh",
+              "but",
+              "trouble"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Mia forgot her lunch. Her friend shared half a sandwich. What is the solution?",
+            "options": [
+              "her friend shared a sandwich",
+              "Mia forgot her lunch",
+              "Mia went to school",
+              "Mia was very hungry all day long"
+            ],
+            "correct_answer": "her friend shared a sandwich"
+          },
+          {
+            "question": "The ants could not cross the river. They made a bridge of leaves. What is the problem?",
+            "options": [
+              "the ants could not cross the river",
+              "they made a bridge",
+              "the leaves were green",
+              "the river was pretty and blue"
+            ],
+            "correct_answer": "the ants could not cross the river"
+          },
+          {
+            "question": "Why do stories need a problem?",
+            "options": [
+              "it makes the story exciting",
+              "it makes the story shorter",
+              "it adds more pictures",
+              "stories never need problems"
+            ],
+            "correct_answer": "it makes the story exciting"
+          },
+          {
+            "question": "Which is a good solution to \"It started to rain at the picnic\"?",
+            "options": [
+              "They moved under a big tent.",
+              "They felt sad.",
+              "The sky was gray.",
+              "They brought sandwiches and juice for everyone."
+            ],
+            "correct_answer": "They moved under a big tent."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔁 Mathematics — Repeating and Growing Patterns\n\nA **pattern** follows a **rule**! 🔢\n\n## 🔁 Repeating Pattern\nThe same group **repeats** again and again.\n- 🔴🔵🔴🔵🔴🔵 → rule: red, blue\n- A, B, B, A, B, B → the **core** is A, B, B\n\n## 📈 Growing Pattern\nEach step **gets bigger** (or smaller) by a rule.\n- 2, 4, 6, 8 → **add 2**\n- 5, 10, 15, 20 → **add 5**\n- ⭐, ⭐⭐, ⭐⭐⭐ → add 1 star each time\n\n## 🔍 How to Find the Rule\n1. Look at what **changes**\n2. Check how much it changes **each time**\n3. Use the rule to find **what comes next**\n\n**Key words:** pattern, rule, repeating, growing, core",
+        "quiz": [
+          {
+            "question": "What is a pattern?",
+            "options": [
+              "something that follows a rule",
+              "a random list of numbers",
+              "a kind of shape only",
+              "a type of graph"
+            ],
+            "correct_answer": "something that follows a rule"
+          },
+          {
+            "question": "In a repeating pattern, what happens?",
+            "options": [
+              "the same group repeats",
+              "each step gets bigger",
+              "nothing ever repeats",
+              "the numbers are mixed up"
+            ],
+            "correct_answer": "the same group repeats"
+          },
+          {
+            "question": "What comes next? red, blue, red, blue, ___",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "yellow"
+            ],
+            "correct_answer": "red"
+          },
+          {
+            "question": "What comes next? 2, 4, 6, 8, ___",
+            "options": [
+              "10",
+              "9",
+              "12",
+              "16"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "What is the rule? 5, 10, 15, 20",
+            "options": [
+              "add 5",
+              "add 10",
+              "subtract 5",
+              "add 2"
+            ],
+            "correct_answer": "add 5"
+          },
+          {
+            "question": "What comes next? A, B, B, A, B, B, ___",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "correct_answer": "A"
+          },
+          {
+            "question": "Which is a growing pattern?",
+            "options": [
+              "3, 6, 9, 12",
+              "3, 3, 3, 3",
+              "3, 1, 3, 1",
+              "1, 3, 1, 3"
+            ],
+            "correct_answer": "3, 6, 9, 12"
+          },
+          {
+            "question": "What comes next? 10, 20, 30, ___",
+            "options": [
+              "40",
+              "35",
+              "50",
+              "31"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "What is the core of: circle, square, square, circle, square, square?",
+            "options": [
+              "circle, square, square",
+              "circle only",
+              "square only",
+              "square, circle"
+            ],
+            "correct_answer": "circle, square, square"
+          },
+          {
+            "question": "What comes next? 1, 3, 5, 7, ___",
+            "options": [
+              "9",
+              "8",
+              "10",
+              "11"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What comes next? 20, 18, 16, 14, ___",
+            "options": [
+              "12",
+              "10",
+              "13",
+              "16"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "What is the rule? 4, 8, 12, 16",
+            "options": [
+              "add 4",
+              "add 8",
+              "subtract 4",
+              "add 2"
+            ],
+            "correct_answer": "add 4"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔗 Filipino — Sanhi at Bunga\n\n## ❓ Sanhi\nAng **dahilan** kung bakit nangyari ang isang bagay.\n- Sinasagot ang **\"Bakit?\"**\n\n## 💥 Bunga\nAng **resulta** o **epekto** ng sanhi.\n- Sinasagot ang **\"Ano ang nangyari?\"**\n\n## 📖 Halimbawa\n- **Sanhi:** Umulan nang malakas.\n- **Bunga:** Bumaha sa kalsada.\n\n## 🔗 Mga Pang-ugnay\n- **dahil, sapagkat, kasi** → sanhi\n- **kaya, kung kaya, tuloy** → bunga\n\n*Hindi nag-aral si Lito, **kaya** mababa ang kanyang marka.*\n\n**Mahahalagang salita:** sanhi, bunga, dahil, kaya",
+        "quiz": [
+          {
+            "question": "Ano ang sanhi?",
+            "options": [
+              "ang dahilan kung bakit nangyari ang isang bagay",
+              "ang resulta ng pangyayari",
+              "ang pamagat ng kuwento",
+              "ang pangalan ng tauhan"
+            ],
+            "correct_answer": "ang dahilan kung bakit nangyari ang isang bagay"
+          },
+          {
+            "question": "Ano ang bunga?",
+            "options": [
+              "ang resulta o epekto ng sanhi",
+              "ang dahilan ng pangyayari",
+              "ang may-akda ng kuwento",
+              "ang unang salita ng pangungusap"
+            ],
+            "correct_answer": "ang resulta o epekto ng sanhi"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng sanhi?",
+            "options": [
+              "Bakit?",
+              "Sino?",
+              "Kailan?",
+              "Ilan ang mga tauhan?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "\"Umulan nang malakas kaya bumaha.\" Ano ang sanhi?",
+            "options": [
+              "umulan nang malakas",
+              "bumaha",
+              "kaya",
+              "walang sanhi sa pangungusap"
+            ],
+            "correct_answer": "umulan nang malakas"
+          },
+          {
+            "question": "\"Umulan nang malakas kaya bumaha.\" Ano ang bunga?",
+            "options": [
+              "bumaha",
+              "umulan nang malakas",
+              "kaya",
+              "walang bunga sa pangungusap"
+            ],
+            "correct_answer": "bumaha"
+          },
+          {
+            "question": "Aling pang-ugnay ang nagpapakita ng bunga?",
+            "options": [
+              "kaya",
+              "dahil",
+              "sapagkat",
+              "kasi"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Aling pang-ugnay ang nagpapakita ng sanhi?",
+            "options": [
+              "dahil",
+              "kaya",
+              "tuloy",
+              "kung kaya"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "\"Nadapa si Ana dahil madulas ang sahig.\" Ano ang sanhi?",
+            "options": [
+              "madulas ang sahig",
+              "nadapa si Ana",
+              "dahil",
+              "walang sanhi"
+            ],
+            "correct_answer": "madulas ang sahig"
+          },
+          {
+            "question": "Hindi kumain ng almusal si Ben. Ano ang posibleng bunga?",
+            "options": [
+              "nagutom siya sa klase",
+              "nabusog siya buong araw",
+              "tumaba siya agad",
+              "nanalo siya sa paligsahan"
+            ],
+            "correct_answer": "nagutom siya sa klase"
+          },
+          {
+            "question": "Nagtanim at nagdilig si Lola araw-araw. Ano ang bunga?",
+            "options": [
+              "lumago ang mga halaman",
+              "natuyo ang mga halaman",
+              "nawala ang hardin",
+              "umulan ng yelo sa hardin"
+            ],
+            "correct_answer": "lumago ang mga halaman"
+          },
+          {
+            "question": "Punan: \"Nag-aral si Mia nang mabuti, ___ mataas ang kanyang marka.\"",
+            "options": [
+              "kaya",
+              "dahil",
+              "sapagkat",
+              "kasi"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Bakit mahalagang malaman ang sanhi at bunga?",
+            "options": [
+              "para maunawaan kung bakit nangyayari ang mga bagay",
+              "para humaba ang kuwento",
+              "para malito tayo",
+              "hindi ito mahalaga sa pagbasa"
+            ],
+            "correct_answer": "para maunawaan kung bakit nangyayari ang mga bagay"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ☀️ Science — How the Sun Seems to Move Across the Sky\n\nThe Sun **looks like** it moves across the sky every day, but really **Earth is spinning**! 🌍\n\n## 🌅 The Sun's Daily Path\n- **Morning:** rises in the **east**, low in the sky\n- **Noon:** **highest** in the sky\n- **Afternoon:** goes lower toward the **west**\n- **Evening:** sets in the **west**\n\n## 👤 Shadows Change Too!\n- **Morning & afternoon:** shadows are **long**\n- **Noon:** shadows are **shortest**\n- Shadows point **away** from the Sun\n\n## ⏰ Sundial\nAn old clock that tells time using a **shadow**.\n\n**Key words:** sunrise, sunset, east, west, shadow, sundial",
+        "quiz": [
+          {
+            "question": "Why does the Sun seem to move across the sky?",
+            "options": [
+              "because Earth is spinning",
+              "because the Sun walks",
+              "because the wind pushes it",
+              "because clouds carry it"
+            ],
+            "correct_answer": "because Earth is spinning"
+          },
+          {
+            "question": "Where is the Sun in the early morning?",
+            "options": [
+              "low in the east",
+              "high overhead",
+              "low in the west",
+              "under our feet"
+            ],
+            "correct_answer": "low in the east"
+          },
+          {
+            "question": "When is the Sun highest in the sky?",
+            "options": [
+              "around noon",
+              "early morning",
+              "late evening",
+              "midnight"
+            ],
+            "correct_answer": "around noon"
+          },
+          {
+            "question": "When are shadows the shortest?",
+            "options": [
+              "around noon",
+              "early morning",
+              "late afternoon",
+              "just before sunset"
+            ],
+            "correct_answer": "around noon"
+          },
+          {
+            "question": "When are shadows long?",
+            "options": [
+              "in the morning and late afternoon",
+              "only at noon",
+              "only at midnight",
+              "never"
+            ],
+            "correct_answer": "in the morning and late afternoon"
+          },
+          {
+            "question": "Which way do shadows point?",
+            "options": [
+              "away from the Sun",
+              "toward the Sun",
+              "always north",
+              "always straight down"
+            ],
+            "correct_answer": "away from the Sun"
+          },
+          {
+            "question": "What is a sundial?",
+            "options": [
+              "a clock that uses a shadow to tell time",
+              "a lamp that shines at night",
+              "a toy that spins in the wind",
+              "a tool that measures rain"
+            ],
+            "correct_answer": "a clock that uses a shadow to tell time"
+          },
+          {
+            "question": "In the afternoon, the Sun moves toward the ___.",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "ground"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "Your shadow points to the west. Where is the Sun?",
+            "options": [
+              "in the east",
+              "in the west",
+              "right above you",
+              "under the ground"
+            ],
+            "correct_answer": "in the east"
+          },
+          {
+            "question": "Does the Sun really travel around Earth each day?",
+            "options": [
+              "No, Earth spins",
+              "Yes, every day",
+              "Only in summer",
+              "Only on weekends"
+            ],
+            "correct_answer": "No, Earth spins"
+          },
+          {
+            "question": "At sunset, where is the Sun?",
+            "options": [
+              "low in the west",
+              "high overhead",
+              "low in the east",
+              "in the middle of the sky"
+            ],
+            "correct_answer": "low in the west"
+          },
+          {
+            "question": "Why do shadows change during the day?",
+            "options": [
+              "the Sun's position in the sky changes",
+              "the ground moves",
+              "our bodies grow",
+              "the shadows get tired"
+            ],
+            "correct_answer": "the Sun's position in the sky changes"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🇵🇭 Makabansa — Pagtangkilik sa Sariling Produkto\n\nAng **pagtangkilik** ay **pagbili at paggamit** ng mga produktong **gawa sa Pilipinas**! 🛍️\n\n## 🧺 Mga Halimbawa\n- **Pagkain:** dried mangoes, tsokolate ng Davao, kape ng Batangas\n- **Damit at tela:** piña, abaca, inabel\n- **Gamit:** banig, sapatos ng Marikina, palayok\n\n## 💡 Bakit Mahalaga?\n- **Kumikita** ang mga lokal na magsasaka at manlilikha\n- **Dumarami** ang trabaho sa bansa\n- **Umuunlad** ang ating ekonomiya\n- **Naipagmamalaki** ang galing ng Pilipino\n\n## ✅ Paano Tumangkilik?\n- Hanapin ang **\"Made in the Philippines\"**\n- Bumili sa **lokal na palengke**\n- **Ipagmalaki** ang ating produkto\n\n**Mahahalagang salita:** pagtangkilik, lokal na produkto, ekonomiya",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pagtangkilik sa sariling produkto?",
+            "options": [
+              "pagbili at paggamit ng produktong gawa sa Pilipinas",
+              "pagbili lang ng produkto mula sa ibang bansa",
+              "pagtatapon ng lokal na produkto",
+              "pagtawa sa produktong Pilipino"
+            ],
+            "correct_answer": "pagbili at paggamit ng produktong gawa sa Pilipinas"
+          },
+          {
+            "question": "Saan kilala ang sapatos ng Pilipinas?",
+            "options": [
+              "Marikina",
+              "Davao",
+              "Batangas",
+              "Ilocos"
+            ],
+            "correct_answer": "Marikina"
+          },
+          {
+            "question": "Anong tela ang gawa sa dahon ng pinya?",
+            "options": [
+              "piña",
+              "koton",
+              "seda",
+              "denim"
+            ],
+            "correct_answer": "piña"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng pagtangkilik?",
+            "options": [
+              "kumikita ang lokal na manggagawa",
+              "nawawalan sila ng trabaho",
+              "nagsasara ang mga pabrika",
+              "walang mabuting epekto sa mga manggagawa at sa bayan"
+            ],
+            "correct_answer": "kumikita ang lokal na manggagawa"
+          },
+          {
+            "question": "Anong tatak ang dapat hanapin sa produkto?",
+            "options": [
+              "Made in the Philippines",
+              "Made on the Moon",
+              "Not for sale",
+              "Do not touch"
+            ],
+            "correct_answer": "Made in the Philippines"
+          },
+          {
+            "question": "Saan mabibili ang mga lokal na produkto?",
+            "options": [
+              "sa lokal na palengke",
+              "sa ilalim ng dagat",
+              "sa loob ng ulap",
+              "sa bulsa ng kaibigan"
+            ],
+            "correct_answer": "sa lokal na palengke"
+          },
+          {
+            "question": "Alin ang lokal na produkto?",
+            "options": [
+              "dried mangoes ng Cebu",
+              "tsokolate mula sa Switzerland",
+              "sapatos mula sa Italy",
+              "kotse mula sa Germany"
+            ],
+            "correct_answer": "dried mangoes ng Cebu"
+          },
+          {
+            "question": "Paano nakatutulong ang pagtangkilik sa bansa?",
+            "options": [
+              "umuunlad ang ekonomiya",
+              "bumabagsak ang ekonomiya",
+              "nawawala ang trabaho",
+              "walang epekto sa bansa"
+            ],
+            "correct_answer": "umuunlad ang ekonomiya"
+          },
+          {
+            "question": "Ano ang abaca?",
+            "options": [
+              "halamang ginagawang tela at lubid",
+              "isang uri ng prutas",
+              "isang uri ng isda",
+              "isang laro sa kalye tuwing hapon kasama ang kaibigan"
+            ],
+            "correct_answer": "halamang ginagawang tela at lubid"
+          },
+          {
+            "question": "Paano maipagmamalaki ang produktong Pilipino?",
+            "options": [
+              "gamitin at irekomenda sa iba",
+              "itago sa kahon",
+              "sabihing pangit ito",
+              "huwag itong bilhin kahit kailan"
+            ],
+            "correct_answer": "gamitin at irekomenda sa iba"
+          },
+          {
+            "question": "Ano ang inabel?",
+            "options": [
+              "habing tela mula sa Ilocos",
+              "isang uri ng tinapay",
+              "isang uri ng sapatos",
+              "isang awit ng Pilipino"
+            ],
+            "correct_answer": "habing tela mula sa Ilocos"
+          },
+          {
+            "question": "Bakit dapat ipagmalaki ang gawang Pilipino?",
+            "options": [
+              "ipinapakita nito ang galing ng Pilipino",
+              "dahil mas mahal ito palagi",
+              "dahil ito lang ang mayroon",
+              "hindi ito dapat ipagmalaki dahil mas maganda ang gawa sa ibang bansa"
+            ],
+            "correct_answer": "ipinapakita nito ang galing ng Pilipino"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🎤 Computer — Presenting Your Project\n\nWhen your project is ready, **present** it to your class! 🖥️\n\n## 🧩 Parts of a Good Presentation\n- **Title slide** — project name and your name\n- **Main slides** — a few **key points** with **pictures**\n- **Ending slide** — *Thank you!* or a question\n\n## 📝 Slide Tips\n- **Few words** on each slide\n- **Big, easy-to-read** letters\n- **Pictures** that match the topic\n\n## 🗣️ Speaking Tips\n- **Practice** before you present\n- **Look** at your audience 👀\n- **Speak clearly** and not too fast\n- Use the **arrow key** or **click** to go to the next slide\n\n**Key words:** presentation, slide, title slide, audience, practice",
+        "quiz": [
+          {
+            "question": "What should the first slide show?",
+            "options": [
+              "the title and your name",
+              "a long story",
+              "only a blank page",
+              "the last part of your project"
+            ],
+            "correct_answer": "the title and your name"
+          },
+          {
+            "question": "How many words should be on each slide?",
+            "options": [
+              "only a few",
+              "as many as possible",
+              "a whole page",
+              "none at all, ever"
+            ],
+            "correct_answer": "only a few"
+          },
+          {
+            "question": "Why add pictures to slides?",
+            "options": [
+              "to help explain your topic",
+              "to make the slide messy",
+              "to hide the words",
+              "to make it load slowly"
+            ],
+            "correct_answer": "to help explain your topic"
+          },
+          {
+            "question": "What should you do before presenting?",
+            "options": [
+              "practice",
+              "skip practice",
+              "delete your slides",
+              "close the computer"
+            ],
+            "correct_answer": "practice"
+          },
+          {
+            "question": "Where should you look while presenting?",
+            "options": [
+              "at your audience",
+              "at the floor the whole time",
+              "at the ceiling",
+              "behind you"
+            ],
+            "correct_answer": "at your audience"
+          },
+          {
+            "question": "How should you speak?",
+            "options": [
+              "clearly and not too fast",
+              "very fast",
+              "in a whisper",
+              "with your mouth covered by your hand the whole time"
+            ],
+            "correct_answer": "clearly and not too fast"
+          },
+          {
+            "question": "How do you go to the next slide?",
+            "options": [
+              "press the arrow key or click",
+              "press the power button",
+              "unplug the mouse",
+              "close the window"
+            ],
+            "correct_answer": "press the arrow key or click"
+          },
+          {
+            "question": "What can the last slide say?",
+            "options": [
+              "Thank you!",
+              "Goodbye forever!",
+              "Start",
+              "Page 1"
+            ],
+            "correct_answer": "Thank you!"
+          },
+          {
+            "question": "Which letters are best on slides?",
+            "options": [
+              "big and easy to read",
+              "tiny and hard to read",
+              "all mixed colors",
+              "upside down"
+            ],
+            "correct_answer": "big and easy to read"
+          },
+          {
+            "question": "Who is the audience?",
+            "options": [
+              "the people listening to you",
+              "the computer",
+              "the slides",
+              "the mouse"
+            ],
+            "correct_answer": "the people listening to you"
+          },
+          {
+            "question": "Which picture fits a slide about frogs?",
+            "options": [
+              "a picture of a frog",
+              "a picture of a car",
+              "a picture of pizza",
+              "a picture of a phone"
+            ],
+            "correct_answer": "a picture of a frog"
+          },
+          {
+            "question": "Why practice before presenting?",
+            "options": [
+              "so you feel ready and confident",
+              "so you forget everything",
+              "so the slides change",
+              "to make the computer run faster and louder"
+            ],
+            "correct_answer": "so you feel ready and confident"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🙏 GMRC — Pagpapasalamat\n\nAng **pagpapasalamat** ay pagpapakita na **pinahahalagahan** natin ang **kabutihan** ng iba. 💝\n\n## 🗣️ Paano Magpasalamat?\n- Sabihin ang **\"Salamat po!\"**\n- **Ngumiti** at **yumakap** sa pamilya\n- Gumawa ng **card** o **sulat ng pasasalamat** 💌\n- **Tumulong din** bilang ganti\n\n## 👥 Kanino Magpapasalamat?\n- **Magulang** na nag-aalaga\n- **Guro** na nagtuturo\n- **Kaibigan** na tumutulong\n- **Diyos** sa mga biyaya\n- **Mga manggagawa** — drayber, tindera, kartero\n\n## 💡 Bakit Mahalaga?\n- **Natutuwa** ang tinutulungan at tumutulong\n- **Tumitibay** ang samahan\n\n**Mahahalagang salita:** pagpapasalamat, biyaya, kabutihan",
+        "quiz": [
+          {
+            "question": "Ano ang pagpapasalamat?",
+            "options": [
+              "pagpapakita na pinahahalagahan ang kabutihan ng iba",
+              "pagkuha ng gamit ng iba",
+              "pagtatampo sa kaibigan",
+              "pagsisinungaling sa magulang"
+            ],
+            "correct_answer": "pagpapakita na pinahahalagahan ang kabutihan ng iba"
+          },
+          {
+            "question": "Ano ang sasabihin mo kapag may tumulong sa iyo?",
+            "options": [
+              "Salamat po!",
+              "Bahala ka.",
+              "Ano ngayon?",
+              "Wala akong pakialam."
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Binigyan ka ng regalo ni Tita. Ano ang gagawin mo?",
+            "options": [
+              "magpasalamat at ngumiti",
+              "itapon ang regalo",
+              "magreklamo na maliit ito",
+              "huwag pansinin si Tita"
+            ],
+            "correct_answer": "magpasalamat at ngumiti"
+          },
+          {
+            "question": "Paano ka magpapasalamat sa guro?",
+            "options": [
+              "gumawa ng card ng pasasalamat",
+              "sirain ang aklat niya",
+              "umalis sa silid habang nagtuturo pa siya sa harap",
+              "huwag nang pumasok"
+            ],
+            "correct_answer": "gumawa ng card ng pasasalamat"
+          },
+          {
+            "question": "Kanino tayo nagpapasalamat sa mga biyaya?",
+            "options": [
+              "sa Diyos",
+              "sa telebisyon",
+              "sa cellphone",
+              "sa laruan"
+            ],
+            "correct_answer": "sa Diyos"
+          },
+          {
+            "question": "Paano mo maipapakita ang pasasalamat sa magulang?",
+            "options": [
+              "tumulong sa gawaing-bahay",
+              "magreklamo palagi",
+              "sigawan sila",
+              "itago ang gamit nila"
+            ],
+            "correct_answer": "tumulong sa gawaing-bahay"
+          },
+          {
+            "question": "Ano ang nararamdaman ng taong pinasalamatan?",
+            "options": [
+              "natutuwa",
+              "nagagalit",
+              "nalulungkot",
+              "natatakot"
+            ],
+            "correct_answer": "natutuwa"
+          },
+          {
+            "question": "Inihatid ka ng drayber ng tricycle. Ano ang sasabihin mo?",
+            "options": [
+              "Salamat po, Kuya!",
+              "Ang bagal mo!",
+              "Wala.",
+              "Bakit ang mahal ng pamasahe ngayon?"
+            ],
+            "correct_answer": "Salamat po, Kuya!"
+          },
+          {
+            "question": "Tinulungan ka ng kaibigan sa takdang-aralin. Paano ka gaganti?",
+            "options": [
+              "tulungan din siya kapag kailangan niya",
+              "kalimutan ang ginawa niya",
+              "pagtawanan siya",
+              "huwag na siyang kausapin"
+            ],
+            "correct_answer": "tulungan din siya kapag kailangan niya"
+          },
+          {
+            "question": "Bakit mahalaga ang pagpapasalamat?",
+            "options": [
+              "tumitibay ang samahan",
+              "dumarami ang kaaway",
+              "nagagalit ang lahat",
+              "hindi ito mahalaga dahil trabaho naman nila ang tumulong"
+            ],
+            "correct_answer": "tumitibay ang samahan"
+          },
+          {
+            "question": "Alin ang HINDI pagpapasalamat?",
+            "options": [
+              "pagrereklamo sa natanggap na tulong",
+              "pagsasabi ng salamat",
+              "paggawa ng card",
+              "pagtulong bilang ganti sa taong tumulong sa iyo noon"
+            ],
+            "correct_answer": "pagrereklamo sa natanggap na tulong"
+          },
+          {
+            "question": "Nagluto si Nanay ng paborito mong ulam. Ano ang gagawin mo?",
+            "options": [
+              "magpasalamat at ubusin ito",
+              "sabihing ayaw mo",
+              "itapon",
+              "kumain nang hindi nagsasalita at umalis agad"
+            ],
+            "correct_answer": "magpasalamat at ubusin ito"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Problem**: what goes wrong (beginning) · **Solution**: how it is fixed (end)\n- Clue words: but, uh-oh → problem · finally, at last → solution\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call the thing that goes wrong in a story?",
+            "options": [
+              "problem",
+              "solution",
+              "title",
+              "the author's name on the cover"
+            ],
+            "correct_answer": "problem"
+          },
+          {
+            "question": "What do we call how the trouble gets fixed?",
+            "options": [
+              "solution",
+              "problem",
+              "setting",
+              "the first page of the book"
+            ],
+            "correct_answer": "solution"
+          },
+          {
+            "question": "\"The puppy was stuck in a hole.\" This is the ___.",
+            "options": [
+              "problem",
+              "solution",
+              "title",
+              "ending page"
+            ],
+            "correct_answer": "problem"
+          },
+          {
+            "question": "\"Kuya lifted the puppy out gently.\" This is the ___.",
+            "options": [
+              "solution",
+              "problem",
+              "setting",
+              "character list"
+            ],
+            "correct_answer": "solution"
+          },
+          {
+            "question": "Which clue word often shows a problem?",
+            "options": [
+              "uh-oh",
+              "finally",
+              "at last",
+              "solved"
+            ],
+            "correct_answer": "uh-oh"
+          },
+          {
+            "question": "Which clue word often shows a solution?",
+            "options": [
+              "at last",
+              "but",
+              "trouble",
+              "uh-oh"
+            ],
+            "correct_answer": "at last"
+          },
+          {
+            "question": "Where do we usually read about the solution?",
+            "options": [
+              "near the end",
+              "on the cover",
+              "in the title only",
+              "before the story starts"
+            ],
+            "correct_answer": "near the end"
+          },
+          {
+            "question": "Ana's pencil broke during the test. Her seatmate lent her one. What is the problem?",
+            "options": [
+              "Ana's pencil broke",
+              "the seatmate lent a pencil",
+              "the test was easy",
+              "Ana liked her new pencil case very much"
+            ],
+            "correct_answer": "Ana's pencil broke"
+          },
+          {
+            "question": "The bird couldn't reach the water in the jar. It dropped pebbles in. What is the solution?",
+            "options": [
+              "it dropped pebbles in",
+              "it couldn't reach the water",
+              "the jar was tall",
+              "the bird was thirsty and tired"
+            ],
+            "correct_answer": "it dropped pebbles in"
+          },
+          {
+            "question": "Which question helps you find the solution?",
+            "options": [
+              "How was it fixed?",
+              "What is wrong?",
+              "Who drew the pictures?",
+              "What color is the book?"
+            ],
+            "correct_answer": "How was it fixed?"
+          },
+          {
+            "question": "Which is the best solution to \"Leo is lost in the mall\"?",
+            "options": [
+              "He asks a guard for help.",
+              "He cries in a corner.",
+              "He buys a toy.",
+              "He walks out to the busy street alone."
+            ],
+            "correct_answer": "He asks a guard for help."
+          },
+          {
+            "question": "Why are problems important in stories?",
+            "options": [
+              "they make stories exciting",
+              "they make stories boring",
+              "they shorten stories",
+              "they are never needed"
+            ],
+            "correct_answer": "they make stories exciting"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- **Repeating**: a core repeats (A B B, A B B)\n- **Growing**: changes by a rule (add 2, add 5, subtract 3)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What comes next? star, moon, star, moon, ___",
+            "options": [
+              "star",
+              "moon",
+              "sun",
+              "cloud"
+            ],
+            "correct_answer": "star"
+          },
+          {
+            "question": "What comes next? 3, 6, 9, 12, ___",
+            "options": [
+              "15",
+              "14",
+              "13",
+              "18"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "What is the rule? 7, 14, 21, 28",
+            "options": [
+              "add 7",
+              "add 14",
+              "subtract 7",
+              "add 2"
+            ],
+            "correct_answer": "add 7"
+          },
+          {
+            "question": "Which is a repeating pattern?",
+            "options": [
+              "A, B, A, B, A, B",
+              "1, 2, 3, 4, 5",
+              "2, 4, 8, 16",
+              "10, 20, 30, 40"
+            ],
+            "correct_answer": "A, B, A, B, A, B"
+          },
+          {
+            "question": "Which is a growing pattern?",
+            "options": [
+              "5, 10, 15, 20",
+              "5, 5, 5, 5",
+              "5, 1, 5, 1",
+              "1, 5, 1, 5"
+            ],
+            "correct_answer": "5, 10, 15, 20"
+          },
+          {
+            "question": "What comes next? 25, 30, 35, ___",
+            "options": [
+              "40",
+              "45",
+              "36",
+              "50"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "Find the missing shape: X, O, O, X, O, O, ___",
+            "options": [
+              "X",
+              "O",
+              "Y",
+              "Z"
+            ],
+            "correct_answer": "X"
+          },
+          {
+            "question": "What comes next? 30, 27, 24, 21, ___",
+            "options": [
+              "18",
+              "17",
+              "19",
+              "24"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "What is the core? red, red, green, red, red, green",
+            "options": [
+              "red, red, green",
+              "red only",
+              "green only",
+              "green, red"
+            ],
+            "correct_answer": "red, red, green"
+          },
+          {
+            "question": "What comes next? 2, 5, 8, 11, ___",
+            "options": [
+              "14",
+              "13",
+              "12",
+              "15"
+            ],
+            "correct_answer": "14"
+          },
+          {
+            "question": "What is the rule? 50, 45, 40, 35",
+            "options": [
+              "subtract 5",
+              "add 5",
+              "subtract 10",
+              "add 10"
+            ],
+            "correct_answer": "subtract 5"
+          },
+          {
+            "question": "What comes next? 100, 200, 300, ___",
+            "options": [
+              "400",
+              "350",
+              "500",
+              "301"
+            ],
+            "correct_answer": "400"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Sanhi**: dahilan (Bakit?) · pang-ugnay: dahil, sapagkat, kasi\n- **Bunga**: resulta · pang-ugnay: kaya, tuloy\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa dahilan ng pangyayari?",
+            "options": [
+              "sanhi",
+              "bunga",
+              "pamagat",
+              "tauhan sa simula ng kuwento"
+            ],
+            "correct_answer": "sanhi"
+          },
+          {
+            "question": "Ano ang tawag sa resulta ng pangyayari?",
+            "options": [
+              "bunga",
+              "sanhi",
+              "tagpuan",
+              "may-akda ng kuwento sa pabalat"
+            ],
+            "correct_answer": "bunga"
+          },
+          {
+            "question": "\"Nagkasakit si Lito dahil naligo siya sa ulan.\" Ano ang sanhi?",
+            "options": [
+              "naligo siya sa ulan",
+              "nagkasakit si Lito",
+              "dahil",
+              "walang sanhi sa pangungusap"
+            ],
+            "correct_answer": "naligo siya sa ulan"
+          },
+          {
+            "question": "\"Nagkasakit si Lito dahil naligo siya sa ulan.\" Ano ang bunga?",
+            "options": [
+              "nagkasakit si Lito",
+              "naligo siya sa ulan",
+              "dahil",
+              "walang bunga sa pangungusap"
+            ],
+            "correct_answer": "nagkasakit si Lito"
+          },
+          {
+            "question": "Aling pang-ugnay ang hudyat ng bunga?",
+            "options": [
+              "tuloy",
+              "dahil",
+              "sapagkat",
+              "kasi"
+            ],
+            "correct_answer": "tuloy"
+          },
+          {
+            "question": "Aling pang-ugnay ang hudyat ng sanhi?",
+            "options": [
+              "sapagkat",
+              "kaya",
+              "tuloy",
+              "kung kaya"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "Nag-ipon si Ana araw-araw. Ano ang posibleng bunga?",
+            "options": [
+              "nakabili siya ng gusto niyang aklat",
+              "naubos agad ang pera niya",
+              "nawala ang alkansiya",
+              "nagalit ang nanay niya"
+            ],
+            "correct_answer": "nakabili siya ng gusto niyang aklat"
+          },
+          {
+            "question": "Iniwan ni Ben na bukas ang gripo. Ano ang posibleng bunga?",
+            "options": [
+              "umapaw ang tubig sa lababo",
+              "lumamig ang panahon",
+              "tumubo ang halaman sa bubong",
+              "dumami ang isda sa ilog"
+            ],
+            "correct_answer": "umapaw ang tubig sa lababo"
+          },
+          {
+            "question": "Punan: \"Malakas ang hangin, ___ nalaglag ang mga mangga.\"",
+            "options": [
+              "kaya",
+              "dahil",
+              "sapagkat",
+              "kasi"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Punan: \"Masaya si Mia ___ nanalo siya sa paligsahan.\"",
+            "options": [
+              "dahil",
+              "kaya",
+              "tuloy",
+              "kung kaya"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng sanhi?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Kailan?",
+              "Sino ang sumulat?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Bakit mahalaga ang pag-unawa sa sanhi at bunga?",
+            "options": [
+              "para maunawaan ang mga pangyayari",
+              "para malito",
+              "para humaba ang kuwento",
+              "hindi ito mahalaga kahit kailan"
+            ],
+            "correct_answer": "para maunawaan ang mga pangyayari"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Earth spins → Sun seems to move east to west\n- Noon: Sun highest, shortest shadows · morning/afternoon: long shadows\n- Shadows point away from the Sun · sundial tells time by shadow\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What really makes the Sun seem to move?",
+            "options": [
+              "Earth spinning",
+              "the Sun walking",
+              "strong winds",
+              "moving clouds"
+            ],
+            "correct_answer": "Earth spinning"
+          },
+          {
+            "question": "Where does the Sun come up?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Where does the Sun go down?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "south"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "At what time is the Sun highest?",
+            "options": [
+              "noon",
+              "sunrise",
+              "sunset",
+              "midnight"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "At noon, shadows are ___.",
+            "options": [
+              "shortest",
+              "longest",
+              "gone forever",
+              "purple"
+            ],
+            "correct_answer": "shortest"
+          },
+          {
+            "question": "Early in the morning, shadows are ___.",
+            "options": [
+              "long",
+              "shortest",
+              "invisible",
+              "round"
+            ],
+            "correct_answer": "long"
+          },
+          {
+            "question": "Shadows point ___ the Sun.",
+            "options": [
+              "away from",
+              "toward",
+              "inside",
+              "on top of"
+            ],
+            "correct_answer": "away from"
+          },
+          {
+            "question": "What old tool tells time using a shadow?",
+            "options": [
+              "sundial",
+              "thermometer",
+              "compass",
+              "telescope"
+            ],
+            "correct_answer": "sundial"
+          },
+          {
+            "question": "Your shadow points east. Where is the Sun?",
+            "options": [
+              "west",
+              "east",
+              "overhead",
+              "nowhere"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "In the late afternoon, where is the Sun?",
+            "options": [
+              "low in the west",
+              "high overhead",
+              "low in the east",
+              "under the ground"
+            ],
+            "correct_answer": "low in the west"
+          },
+          {
+            "question": "Does the Sun circle Earth every day?",
+            "options": [
+              "No",
+              "Yes",
+              "Only in summer",
+              "Only at noon"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "Why does your shadow change during the day?",
+            "options": [
+              "the Sun's place in the sky changes",
+              "you grow taller",
+              "the ground moves",
+              "shadows get tired"
+            ],
+            "correct_answer": "the Sun's place in the sky changes"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Tangkilikin: bilhin at gamitin ang gawang Pilipino\n- Piña, abaca, inabel · sapatos ng Marikina · dried mangoes\n- Bunga: kita, trabaho, maunlad na ekonomiya\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang pagtangkilik?",
+            "options": [
+              "pagbili at paggamit ng gawang Pilipino",
+              "pagbili lang ng imported",
+              "pagtatapon ng lokal na produkto",
+              "pagtawa sa produktong Pilipino na gawa ng mga kababayan natin"
+            ],
+            "correct_answer": "pagbili at paggamit ng gawang Pilipino"
+          },
+          {
+            "question": "Saan kilala ang paggawa ng sapatos?",
+            "options": [
+              "Marikina",
+              "Baguio",
+              "Cebu",
+              "Bohol"
+            ],
+            "correct_answer": "Marikina"
+          },
+          {
+            "question": "Anong tela ang galing sa pinya?",
+            "options": [
+              "piña",
+              "denim",
+              "seda",
+              "lana"
+            ],
+            "correct_answer": "piña"
+          },
+          {
+            "question": "Ano ang tatak na dapat hanapin?",
+            "options": [
+              "Made in the Philippines",
+              "Made in Space",
+              "Fragile",
+              "Keep Out of Reach of Everyone"
+            ],
+            "correct_answer": "Made in the Philippines"
+          },
+          {
+            "question": "Alin ang lokal na produkto?",
+            "options": [
+              "banig mula sa Samar",
+              "relo mula sa Switzerland",
+              "kotse mula sa Japan",
+              "sapatos mula sa Italy"
+            ],
+            "correct_answer": "banig mula sa Samar"
+          },
+          {
+            "question": "Ano ang epekto ng pagtangkilik sa mga manggagawa?",
+            "options": [
+              "kumikita sila",
+              "nawawalan sila ng trabaho",
+              "nalulugi sila",
+              "walang epekto"
+            ],
+            "correct_answer": "kumikita sila"
+          },
+          {
+            "question": "Saan mainam bumili ng lokal na produkto?",
+            "options": [
+              "lokal na palengke",
+              "ilalim ng dagat",
+              "ulap",
+              "buwan"
+            ],
+            "correct_answer": "lokal na palengke"
+          },
+          {
+            "question": "Ano ang inabel?",
+            "options": [
+              "habing tela ng Ilocos",
+              "tinapay",
+              "sapatos na gawa sa goma",
+              "awit"
+            ],
+            "correct_answer": "habing tela ng Ilocos"
+          },
+          {
+            "question": "Ano ang abaca?",
+            "options": [
+              "halamang ginagawang tela at lubid",
+              "prutas na matamis at dilaw",
+              "isda",
+              "laro"
+            ],
+            "correct_answer": "halamang ginagawang tela at lubid"
+          },
+          {
+            "question": "Paano umuunlad ang bansa sa pagtangkilik?",
+            "options": [
+              "dumarami ang trabaho at kita",
+              "bumabagsak ang kita",
+              "nawawala ang trabaho",
+              "walang nangyayari sa bansa kahit kailan"
+            ],
+            "correct_answer": "dumarami ang trabaho at kita"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang gawang Pilipino?",
+            "options": [
+              "gamitin at irekomenda",
+              "itago",
+              "sabihing pangit",
+              "huwag bilhin"
+            ],
+            "correct_answer": "gamitin at irekomenda"
+          },
+          {
+            "question": "Ano ang ipinapakita ng magandang lokal na produkto?",
+            "options": [
+              "galing ng Pilipino",
+              "kahinaan ng bansa",
+              "walang kuwenta at mabilis masira",
+              "kalungkutan"
+            ],
+            "correct_answer": "galing ng Pilipino"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Title slide · few words · big letters · matching pictures · thank-you slide\n- Practice · look at the audience · speak clearly · arrow key or click\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What goes on the title slide?",
+            "options": [
+              "project name and your name",
+              "a long paragraph",
+              "nothing at all",
+              "the ending of your talk"
+            ],
+            "correct_answer": "project name and your name"
+          },
+          {
+            "question": "How much text should a slide have?",
+            "options": [
+              "a few key words",
+              "a full page",
+              "every word you will say",
+              "no letters ever"
+            ],
+            "correct_answer": "a few key words"
+          },
+          {
+            "question": "Why use pictures on slides?",
+            "options": [
+              "to explain the topic",
+              "to hide the text",
+              "to make it messy",
+              "to slow it down and make it hard to read"
+            ],
+            "correct_answer": "to explain the topic"
+          },
+          {
+            "question": "Before presenting, you should ___.",
+            "options": [
+              "practice",
+              "skip practice",
+              "delete slides",
+              "unplug the computer"
+            ],
+            "correct_answer": "practice"
+          },
+          {
+            "question": "While presenting, look at ___.",
+            "options": [
+              "your audience",
+              "the floor",
+              "the ceiling",
+              "the wall behind you"
+            ],
+            "correct_answer": "your audience"
+          },
+          {
+            "question": "How should you talk while presenting?",
+            "options": [
+              "clearly and not too fast",
+              "very fast",
+              "in a whisper",
+              "while covering your mouth"
+            ],
+            "correct_answer": "clearly and not too fast"
+          },
+          {
+            "question": "Which key moves to the next slide?",
+            "options": [
+              "the arrow key",
+              "the power button",
+              "the delete key",
+              "the escape key forever"
+            ],
+            "correct_answer": "the arrow key"
+          },
+          {
+            "question": "What can the final slide say?",
+            "options": [
+              "Thank you!",
+              "Page 1",
+              "Start here",
+              "Loading..."
+            ],
+            "correct_answer": "Thank you!"
+          },
+          {
+            "question": "Which font is best for slides?",
+            "options": [
+              "big and easy to read",
+              "tiny",
+              "upside down",
+              "many mixed colors"
+            ],
+            "correct_answer": "big and easy to read"
+          },
+          {
+            "question": "Who is your audience?",
+            "options": [
+              "the people listening",
+              "the projector",
+              "the mouse",
+              "the slides"
+            ],
+            "correct_answer": "the people listening"
+          },
+          {
+            "question": "A slide about the Moon should show ___.",
+            "options": [
+              "a picture of the Moon",
+              "a picture of a burger",
+              "a picture of a car",
+              "a picture of a shoe"
+            ],
+            "correct_answer": "a picture of the Moon"
+          },
+          {
+            "question": "Why practice your talk?",
+            "options": [
+              "to feel ready and confident",
+              "to forget it",
+              "to change the slides",
+              "to make the PC run faster during the talk"
+            ],
+            "correct_answer": "to feel ready and confident"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Magpasalamat: \"Salamat po!\", ngiti, card, tumulong bilang ganti\n- Magulang, guro, kaibigan, Diyos, mga manggagawa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang sasabihin kapag may nagbigay sa iyo?",
+            "options": [
+              "Salamat po!",
+              "Bahala ka.",
+              "Ano ngayon?",
+              "Wala akong pakialam diyan."
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Paano magpasalamat sa guro sa katapusan ng taon?",
+            "options": [
+              "gumawa ng card ng pasasalamat",
+              "sirain ang mesa niya",
+              "huwag siyang batiin",
+              "magreklamo tungkol sa klase niya"
+            ],
+            "correct_answer": "gumawa ng card ng pasasalamat"
+          },
+          {
+            "question": "Kanino tayo nagpapasalamat sa ating mga biyaya?",
+            "options": [
+              "sa Diyos",
+              "sa cellphone",
+              "sa TV",
+              "sa laruan"
+            ],
+            "correct_answer": "sa Diyos"
+          },
+          {
+            "question": "Paano ipakita ang pasasalamat sa magulang?",
+            "options": [
+              "tumulong sa bahay",
+              "magreklamo",
+              "sigawan sila",
+              "itago ang gamit nila"
+            ],
+            "correct_answer": "tumulong sa bahay"
+          },
+          {
+            "question": "Ano ang nararamdaman ng pinasalamatan?",
+            "options": [
+              "saya",
+              "galit",
+              "lungkot",
+              "takot"
+            ],
+            "correct_answer": "saya"
+          },
+          {
+            "question": "Inihatid ka ng drayber ng jeep. Ano ang sasabihin mo?",
+            "options": [
+              "Salamat po!",
+              "Bilisan mo!",
+              "Wala.",
+              "Ang mahal!"
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Paano gantihan ang kaibigang tumulong?",
+            "options": [
+              "tulungan din siya",
+              "kalimutan siya",
+              "pagtawanan siya",
+              "huwag nang kausapin"
+            ],
+            "correct_answer": "tulungan din siya"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng pagsasabi ng salamat?",
+            "options": [
+              "tumitibay ang samahan",
+              "dumarami ang kaaway",
+              "nagagalit ang lahat",
+              "hindi mahalaga"
+            ],
+            "correct_answer": "tumitibay ang samahan"
+          },
+          {
+            "question": "Alin ang HINDI pagpapasalamat?",
+            "options": [
+              "pagrereklamo sa regalo",
+              "pagsasabi ng salamat",
+              "paggawa ng card",
+              "pagtulong bilang ganti"
+            ],
+            "correct_answer": "pagrereklamo sa regalo"
+          },
+          {
+            "question": "Inihanda ni Lola ang baon mo. Ano ang gagawin mo?",
+            "options": [
+              "magpasalamat at ubusin",
+              "sabihing pangit",
+              "itapon",
+              "iwan sa bag"
+            ],
+            "correct_answer": "magpasalamat at ubusin"
+          },
+          {
+            "question": "Dinala ng kartero ang sulat. Ano ang sasabihin mo?",
+            "options": [
+              "Salamat po!",
+              "Ang tagal mo!",
+              "Bakit ngayon lang?",
+              "Ano iyan?"
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Paano maipakita ang pasasalamat sa pagkain?",
+            "options": [
+              "magdasal bago kumain at huwag sayangin",
+              "itapon ang tira",
+              "magreklamo sa ulam",
+              "kumain habang sumisigaw"
+            ],
+            "correct_answer": "magdasal bago kumain at huwag sayangin"
+          }
+        ]
+      }
+    }
+  }
+}
