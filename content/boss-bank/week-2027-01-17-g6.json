@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-17",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Propaganda: Bad Logic and Loaded Words",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"Everyone in class has one. You need it too!\" Which trick is this?",
+          "options": [
+            "bandwagon",
+            "either-or",
+            "name-calling",
+            "a fair comparison"
+          ],
+          "correct_answer": "bandwagon"
+        },
+        {
+          "tier": 1,
+          "question": "Which phrase uses loaded words?",
+          "options": [
+            "a heavenly, perfect cake",
+            "a 1 kg cake",
+            "a chocolate cake",
+            "a cake"
+          ],
+          "correct_answer": "a heavenly, perfect cake"
+        },
+        {
+          "tier": 2,
+          "question": "\"Join our team or you'll be a loser forever.\" Which trick is this?",
+          "options": [
+            "either-or",
+            "bandwagon",
+            "a fact",
+            "a fair offer with two good reasons to join"
+          ],
+          "correct_answer": "either-or"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ignore his science report. He can't even dance.\" Which trick is this?",
+          "options": [
+            "name-calling",
+            "bandwagon",
+            "a fact",
+            "a strong reason based on the report itself"
+          ],
+          "correct_answer": "name-calling"
+        },
+        {
+          "tier": 3,
+          "question": "\"One mango from that store was sour, so all their fruits are bad.\" What is wrong?",
+          "options": [
+            "too few examples",
+            "loaded words",
+            "bandwagon",
+            "nothing, because one mango proves everything about the store"
+          ],
+          "correct_answer": "too few examples"
+        },
+        {
+          "tier": 3,
+          "question": "Remove the loaded words: \"This stunning, magical lamp lasts 5 years.\" What fact is left?",
+          "options": [
+            "It lasts 5 years.",
+            "It is stunning.",
+            "It is magical.",
+            "It is the best lamp anyone has ever owned."
+          ],
+          "correct_answer": "It lasts 5 years."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Square Centimeters and Square Meters",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "1 m² equals how many square centimeters?",
+          "options": [
+            "10,000",
+            "100",
+            "1,000",
+            "10"
+          ],
+          "correct_answer": "10,000"
+        },
+        {
+          "tier": 1,
+          "question": "Which unit is best for the area of a school yard?",
+          "options": [
+            "m²",
+            "cm²",
+            "mm²",
+            "grams, since yards are heavy"
+          ],
+          "correct_answer": "m²"
+        },
+        {
+          "tier": 2,
+          "question": "Change 6 m² to cm².",
+          "options": [
+            "60,000 cm²",
+            "600 cm²",
+            "6,000 cm²",
+            "600,000 cm²"
+          ],
+          "correct_answer": "60,000 cm²"
+        },
+        {
+          "tier": 2,
+          "question": "Change 90,000 cm² to m².",
+          "options": [
+            "9 m²",
+            "90 m²",
+            "900 m²",
+            "0.9 m² after dividing by 100,000"
+          ],
+          "correct_answer": "9 m²"
+        },
+        {
+          "tier": 3,
+          "question": "A table top is 2 m by 75 cm. What is its area in m²?",
+          "options": [
+            "1.5 m²",
+            "150 m²",
+            "77 m²",
+            "15 m²"
+          ],
+          "correct_answer": "1.5 m²"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the LARGEST area?",
+          "options": [
+            "3 m²",
+            "25,000 cm²",
+            "9,999 cm²",
+            "2 m² plus 5,000 cm² together"
+          ],
+          "correct_answer": "3 m²"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Kaganapan ng Pandiwa: Gamit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang simuno sa kaganapang gamit?",
+          "options": [
+            "bagay na ginamit",
+            "tao",
+            "lugar",
+            "panahon kung kailan ginawa ang kilos"
+          ],
+          "correct_answer": "bagay na ginamit"
+        },
+        {
+          "tier": 1,
+          "question": "Anong panlapi ang karaniwan sa kaganapang gamit?",
+          "options": [
+            "ipang-",
+            "um-",
+            "ma-",
+            "mag- na may -an sa hulihan"
+          ],
+          "correct_answer": "ipang-"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ipinanghiwa ni Nanay ang kutsilyo.\" Ano ang simuno?",
+          "options": [
+            "kutsilyo",
+            "Nanay",
+            "hiwa",
+            "ang gulay na hiniwa ni Nanay kanina"
+          ],
+          "correct_answer": "kutsilyo"
+        },
+        {
+          "tier": 2,
+          "question": "Buuin: \"___ ni Kuya ang lagari sa kahoy.\"",
+          "options": [
+            "Ipinanlagari",
+            "Naglagari",
+            "Nilagari",
+            "Naglalagari siya kanina pa"
+          ],
+          "correct_answer": "Ipinanlagari"
+        },
+        {
+          "tier": 3,
+          "question": "Gawing kaganapang gamit: \"Nagdilig si Lola gamit ang tabo.\"",
+          "options": [
+            "Ipinandilig ni Lola ang tabo.",
+            "Nagdilig si Lola.",
+            "Diniligan ni Lola.",
+            "Si Lola ay nagdilig ng halaman gamit ang tabo at tubig."
+          ],
+          "correct_answer": "Ipinandilig ni Lola ang tabo."
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI kaganapang gamit?",
+          "options": [
+            "Naglaba si Ate.",
+            "Ipinanlaba ni Ate ang sabon.",
+            "Ipinampunas ni Ate ang tuwalya.",
+            "Ipinangkuskos ni Ate ang brush."
+          ],
+          "correct_answer": "Naglaba si Ate."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Sun-Earth-Moon Model",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What causes day and night?",
+          "options": [
+            "Earth's rotation",
+            "Earth's revolution",
+            "the Moon",
+            "the Sun moving"
+          ],
+          "correct_answer": "Earth's rotation"
+        },
+        {
+          "tier": 1,
+          "question": "Why does the Moon shine?",
+          "options": [
+            "It reflects sunlight",
+            "It makes light",
+            "It burns",
+            "It has big lamps inside its craters"
+          ],
+          "correct_answer": "It reflects sunlight"
+        },
+        {
+          "tier": 2,
+          "question": "How long does Earth take to go around the Sun?",
+          "options": [
+            "about 365 days",
+            "24 hours",
+            "27 days",
+            "one week"
+          ],
+          "correct_answer": "about 365 days"
+        },
+        {
+          "tier": 2,
+          "question": "Which phase shows the whole lit side of the Moon?",
+          "options": [
+            "full moon",
+            "new moon",
+            "crescent",
+            "first quarter, when it looks like a half circle"
+          ],
+          "correct_answer": "full moon"
+        },
+        {
+          "tier": 3,
+          "question": "Why does the Moon show phases?",
+          "options": [
+            "We see different amounts of its lit side",
+            "It changes shape",
+            "Clouds cover it",
+            "Earth's shadow"
+          ],
+          "correct_answer": "We see different amounts of its lit side"
+        },
+        {
+          "tier": 3,
+          "question": "In a model with a lamp and a ball, what shows night on the ball?",
+          "options": [
+            "the side away from the lamp",
+            "the side facing the lamp",
+            "the top",
+            "the side that faces the small ball at all times"
+          ],
+          "correct_answer": "the side away from the lamp"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang West Philippine Sea",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Gaano kalayo mula sa baybayin ang EEZ ng isang bansa?",
+          "options": [
+            "200 nautical miles",
+            "12 metro",
+            "50 kilometro",
+            "1,000 nautical miles mula sa pinakamalayong isla"
+          ],
+          "correct_answer": "200 nautical miles"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang UNCLOS?",
+          "options": [
+            "batas sa karagatan",
+            "uri ng isda",
+            "barko",
+            "pangalan ng isla"
+          ],
+          "correct_answer": "batas sa karagatan"
+        },
+        {
+          "tier": 2,
+          "question": "Anong taon nagpasya ang Arbitral Tribunal na pabor sa Pilipinas?",
+          "options": [
+            "2016",
+            "1898",
+            "1983",
+            "1986, noong panahon ng EDSA"
+          ],
+          "correct_answer": "2016"
+        },
+        {
+          "tier": 2,
+          "question": "Saan nagpasya ang Arbitral Tribunal?",
+          "options": [
+            "The Hague",
+            "Maynila",
+            "Tokyo",
+            "New York, sa gusali ng United Nations"
+          ],
+          "correct_answer": "The Hague"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang EEZ sa mangingisdang Pilipino?",
+          "options": [
+            "May karapatan tayo sa isda roon",
+            "Bawal mangisda",
+            "Walang isda",
+            "Doon sila nagtatanim ng palay tuwing tag-ulan"
+          ],
+          "correct_answer": "May karapatan tayo sa isda roon"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang mapayapang paraan ng pagtatanggol sa West Philippine Sea?",
+          "options": [
+            "diplomasya at batas",
+            "digmaan",
+            "pananakot",
+            "pagpapalubog ng barko ng ibang bansa"
+          ],
+          "correct_answer": "diplomasya at batas"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making Charts",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which chart shows parts of a whole?",
+          "options": [
+            "pie chart",
+            "line chart",
+            "column chart",
+            "a table of numbers"
+          ],
+          "correct_answer": "pie chart"
+        },
+        {
+          "tier": 1,
+          "question": "Which tab do you click to add a chart?",
+          "options": [
+            "Insert",
+            "Home",
+            "View",
+            "File, then Save As a picture"
+          ],
+          "correct_answer": "Insert"
+        },
+        {
+          "tier": 2,
+          "question": "Which chart shows change over time?",
+          "options": [
+            "line chart",
+            "pie chart",
+            "a photo",
+            "a pie chart cut into many slices"
+          ],
+          "correct_answer": "line chart"
+        },
+        {
+          "tier": 2,
+          "question": "A chart has two colors. What tells you what each color stands for?",
+          "options": [
+            "the legend",
+            "the title",
+            "the date",
+            "the cell count"
+          ],
+          "correct_answer": "the legend"
+        },
+        {
+          "tier": 3,
+          "question": "You track your savings each week for 10 weeks. Which chart is best?",
+          "options": [
+            "line chart",
+            "pie chart",
+            "no chart",
+            "a pie chart with one slice for each week"
+          ],
+          "correct_answer": "line chart"
+        },
+        {
+          "tier": 3,
+          "question": "Which makes a chart HARDER to read?",
+          "options": [
+            "too many colors",
+            "a title",
+            "axis labels",
+            "a legend that explains each color"
+          ],
+          "correct_answer": "too many colors"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Uri ng Kuryente: DC at AC",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan nanggagaling ang DC?",
+          "options": [
+            "baterya",
+            "saksakan",
+            "kidlat",
+            "planta ng kuryente sa malayong bayan"
+          ],
+          "correct_answer": "baterya"
+        },
+        {
+          "tier": 1,
+          "question": "Paano dumadaloy ang AC?",
+          "options": [
+            "pabalik-balik",
+            "isang direksiyon",
+            "hindi gumagalaw",
+            "pababa lamang"
+          ],
+          "correct_answer": "pabalik-balik"
+        },
+        {
+          "tier": 2,
+          "question": "Sa Pilipinas, ilang volts ang lumalabas sa saksakan sa bahay?",
+          "options": [
+            "220",
+            "12",
+            "1.5",
+            "5, katulad ng sa charger ng cellphone"
+          ],
+          "correct_answer": "220"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ginagawa ng charger ng cellphone?",
+          "options": [
+            "AC → DC",
+            "DC → AC",
+            "nag-iimbak ng tubig",
+            "nagpapainit ng cellphone"
+          ],
+          "correct_answer": "AC → DC"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pares?",
+          "options": [
+            "solar panel — DC",
+            "flashlight — AC",
+            "ref — DC",
+            "baterya ng relo — AC na pabalik-balik"
+          ],
+          "correct_answer": "solar panel — DC"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mapanganib hawakan ang saksakan nang basa ang kamay?",
+          "options": [
+            "Dumadaloy ang kuryente sa tubig",
+            "Masisira ang tubig",
+            "Magiging DC",
+            "Lalakas ito"
+          ],
+          "correct_answer": "Dumadaloy ang kuryente sa tubig"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pananagutan sa Sariling Kilos",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pananagutan?",
+          "options": [
+            "pag-ako sa ginawa",
+            "pagsisi sa iba",
+            "pagtatago",
+            "pagkalimot sa lahat ng nangyari kahapon"
+          ],
+          "correct_answer": "pag-ako sa ginawa"
+        },
+        {
+          "tier": 1,
+          "question": "Nabasag mo ang plorera. Ano ang unang gagawin?",
+          "options": [
+            "Aminin",
+            "Itago",
+            "Isisi sa pusa",
+            "Magkunwaring tulog para hindi matanong"
+          ],
+          "correct_answer": "Aminin"
+        },
+        {
+          "tier": 2,
+          "question": "Nawala mo ang hiniram na payong. Ano ang tama?",
+          "options": [
+            "Palitan ito",
+            "Huwag sabihin",
+            "Magdahilan",
+            "Sabihing ibinalik mo na kahit hindi pa"
+          ],
+          "correct_answer": "Palitan ito"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang nakukuha ng batang may pananagutan?",
+          "options": [
+            "tiwala ng iba",
+            "galit",
+            "parusa",
+            "pera"
+          ],
+          "correct_answer": "tiwala ng iba"
+        },
+        {
+          "tier": 3,
+          "question": "Hindi mo nagawa ang bahagi mo sa pangkat dahil naglaro ka. Ano ang tamang sabihin?",
+          "options": [
+            "\"Kasalanan ko, babawi ako.\"",
+            "\"Nawalan ng kuryente.\"",
+            "\"Si lider ang may sala.\"",
+            "\"Hindi ninyo kasi sinabi nang malinaw kung kailan ang pasahan.\""
+          ],
+          "correct_answer": "\"Kasalanan ko, babawi ako.\""
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat itanong sa sarili BAGO kumilos?",
+          "options": [
+            "Sino ang maaapektuhan?",
+            "Sino ang makakakita?",
+            "Magkano ito?",
+            "Paano ito itatago?"
+          ],
+          "correct_answer": "Sino ang maaapektuhan?"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Musical Form: Binary and Ternary",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is binary form?",
+          "options": [
+            "AB",
+            "ABA",
+            "AAA",
+            "ABCDE with five parts"
+          ],
+          "correct_answer": "AB"
+        },
+        {
+          "tier": 1,
+          "question": "What is ternary form?",
+          "options": [
+            "ABA",
+            "AB",
+            "AA",
+            "ABC, where nothing comes back"
+          ],
+          "correct_answer": "ABA"
+        },
+        {
+          "tier": 2,
+          "question": "In ABA form, what happens at the end?",
+          "options": [
+            "A returns",
+            "B repeats",
+            "a new part C",
+            "the song stops right after B"
+          ],
+          "correct_answer": "A returns"
+        },
+        {
+          "tier": 2,
+          "question": "What do musicians call the plan or structure of a song?",
+          "options": [
+            "form",
+            "tempo",
+            "dynamics",
+            "the name of the singer"
+          ],
+          "correct_answer": "form"
+        },
+        {
+          "tier": 3,
+          "question": "A song goes A A B B. Which form is it?",
+          "options": [
+            "binary",
+            "ternary",
+            "rondo",
+            "ternary, because it has four letters"
+          ],
+          "correct_answer": "binary"
+        },
+        {
+          "tier": 3,
+          "question": "How can you tell AB from ABA when listening?",
+          "options": [
+            "Listen if A comes back",
+            "Count the singers",
+            "Check the tempo",
+            "Watch the lights"
+          ],
+          "correct_answer": "Listen if A comes back"
+        }
+      ]
+    }
+  }
+}

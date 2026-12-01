@@ -1,0 +1,2285 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-17",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🕵️ English — Propaganda: Bad Logic and Loaded Words\n\nLast week you spotted **fear** and **half-truths**. This week, catch two more tricks! 🎯\n\n## 💬 Loaded Words\nWords with **strong feelings** that push you to agree **without facts**.\n- *\"This **amazing**, **life-changing** soap!\"*\n- Calling a plan **\"a disaster\"** instead of explaining it\n\n## 🧠 Bad Logic\n- **Bandwagon**: *\"Everyone is buying it, so you should too!\"*\n- **Either-or**: *\"Buy this or you're not a good parent.\"* (as if there are only 2 choices)\n- **Name-calling**: attacking the **person**, not the idea\n- **Hasty generalization**: *\"One kid from that school was rude, so they're all rude.\"*\n\n## 🛡️ How to Check\n1. Remove the loaded words. **What fact is left?**\n2. Ask: **Are there other choices?**\n3. Ask: **Is it about the idea or the person?**\n\n**Key words:** propaganda, loaded words, bandwagon, either-or, name-calling, generalization",
+        "quiz": [
+          {
+            "question": "What are loaded words?",
+            "options": [
+              "words with strong feelings",
+              "words with many letters",
+              "words in a dictionary",
+              "words that rhyme with each other at the end"
+            ],
+            "correct_answer": "words with strong feelings"
+          },
+          {
+            "question": "\"Everyone has this toy. Get yours now!\" Which trick is this?",
+            "options": [
+              "bandwagon",
+              "name-calling",
+              "either-or",
+              "a fair comparison"
+            ],
+            "correct_answer": "bandwagon"
+          },
+          {
+            "question": "\"Vote for me, or our town will be ruined!\" Which trick is this?",
+            "options": [
+              "either-or",
+              "bandwagon",
+              "loaded words only",
+              "a fact supported by careful research"
+            ],
+            "correct_answer": "either-or"
+          },
+          {
+            "question": "\"Don't listen to her idea. She's messy.\" Which trick is this?",
+            "options": [
+              "name-calling",
+              "bandwagon",
+              "either-or",
+              "a strong reason based on the idea itself"
+            ],
+            "correct_answer": "name-calling"
+          },
+          {
+            "question": "\"One jeepney driver was rude, so all drivers are rude.\" Which mistake is this?",
+            "options": [
+              "hasty generalization",
+              "bandwagon",
+              "loaded words",
+              "a fair conclusion from many examples"
+            ],
+            "correct_answer": "hasty generalization"
+          },
+          {
+            "question": "Which phrase uses loaded words?",
+            "options": [
+              "a miracle drink",
+              "a 250 mL drink",
+              "a cold drink",
+              "a store drink"
+            ],
+            "correct_answer": "a miracle drink"
+          },
+          {
+            "question": "What should you ask about an either-or claim?",
+            "options": [
+              "Are there other choices?",
+              "Is it colorful?",
+              "Is it long?",
+              "Did a famous person say it on television?"
+            ],
+            "correct_answer": "Are there other choices?"
+          },
+          {
+            "question": "Remove the loaded words: \"This awesome, super-fast phone charges in 1 hour.\" What fact is left?",
+            "options": [
+              "It charges in 1 hour.",
+              "It is awesome.",
+              "It is super.",
+              "It is the best phone ever made in the whole world."
+            ],
+            "correct_answer": "It charges in 1 hour."
+          },
+          {
+            "question": "Why is name-calling bad logic?",
+            "options": [
+              "It attacks the person",
+              "It uses numbers",
+              "It is too short",
+              "It always gives too many facts about the idea"
+            ],
+            "correct_answer": "It attacks the person"
+          },
+          {
+            "question": "Which claim is the FAIREST?",
+            "options": [
+              "Tests show it cleans 90% of stains.",
+              "Everyone loves it!",
+              "Only fools don't buy it.",
+              "Best soap ever!"
+            ],
+            "correct_answer": "Tests show it cleans 90% of stains."
+          },
+          {
+            "question": "Which is an example of bandwagon in school?",
+            "options": [
+              "\"Join the club. Everyone else did!\"",
+              "\"The club meets on Fridays.\"",
+              "\"The club has 20 members.\"",
+              "\"The club helps you practice drawing with a teacher.\""
+            ],
+            "correct_answer": "\"Join the club. Everyone else did!\""
+          },
+          {
+            "question": "Why do people use propaganda tricks?",
+            "options": [
+              "to persuade without facts",
+              "to teach math",
+              "to tell time",
+              "to share fair and complete information with readers"
+            ],
+            "correct_answer": "to persuade without facts"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📐 Mathematics — Square Centimeters and Square Meters\n\nArea is measured in **square units**. 🟦\n\n## 📏 Which Unit?\n- **cm²** (square centimeter) — small things: a stamp, a book cover\n- **m²** (square meter) — big things: a room, a garden, a court\n\n## 🔄 Converting\n1 m = 100 cm, so\n**1 m² = 100 cm × 100 cm = 10,000 cm²**\n- m² → cm²: **multiply by 10,000**\n- cm² → m²: **divide by 10,000**\n\n## ✏️ Examples\n- 3 m² = **30,000 cm²**\n- 50,000 cm² = **5 m²**\n\n## ⚠️ Same Units First!\nA rectangle is 2 m by 50 cm. Change 50 cm to **0.5 m**, then 2 × 0.5 = **1 m²**.\n\n**Key words:** square centimeter, square meter, area, convert",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Change 4 m² to cm²",
+          "expression": "4 m² = ? cm²",
+          "steps": [
+            {
+              "label": "Remember the rule",
+              "detail": "1 m² = 10,000 cm²"
+            },
+            {
+              "label": "Multiply",
+              "detail": "4 × 10,000 = 40,000"
+            },
+            {
+              "label": "Answer",
+              "detail": "4 m² = 40,000 cm²"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which unit is best for the area of a stamp?",
+            "options": [
+              "cm²",
+              "m²",
+              "km²",
+              "liters, because a stamp is small"
+            ],
+            "correct_answer": "cm²"
+          },
+          {
+            "question": "Which unit is best for the area of a classroom?",
+            "options": [
+              "m²",
+              "cm²",
+              "mm²",
+              "grams, since rooms are heavy"
+            ],
+            "correct_answer": "m²"
+          },
+          {
+            "question": "How many cm² are in 1 m²?",
+            "options": [
+              "10,000",
+              "100",
+              "1,000",
+              "10"
+            ],
+            "correct_answer": "10,000"
+          },
+          {
+            "question": "Change 2 m² to cm².",
+            "options": [
+              "20,000 cm²",
+              "200 cm²",
+              "2,000 cm²",
+              "200,000 cm² after multiplying twice"
+            ],
+            "correct_answer": "20,000 cm²"
+          },
+          {
+            "question": "Change 70,000 cm² to m².",
+            "options": [
+              "7 m²",
+              "70 m²",
+              "700 m²",
+              "0.7 m² after dividing by 100,000"
+            ],
+            "correct_answer": "7 m²"
+          },
+          {
+            "question": "To change m² to cm², you ___.",
+            "options": [
+              "multiply by 10,000",
+              "divide by 10,000",
+              "multiply by 100",
+              "add 100"
+            ],
+            "correct_answer": "multiply by 10,000"
+          },
+          {
+            "question": "A garden is 5 m by 4 m. What is its area?",
+            "options": [
+              "20 m²",
+              "9 m²",
+              "18 m²",
+              "20 cm², since it is a small garden"
+            ],
+            "correct_answer": "20 m²"
+          },
+          {
+            "question": "A card is 8 cm by 5 cm. What is its area?",
+            "options": [
+              "40 cm²",
+              "13 cm²",
+              "26 cm²",
+              "40 m²"
+            ],
+            "correct_answer": "40 cm²"
+          },
+          {
+            "question": "A mat is 2 m by 50 cm. What is its area in m²?",
+            "options": [
+              "1 m²",
+              "100 m²",
+              "52 m²",
+              "10 m² after multiplying 2 by 5"
+            ],
+            "correct_answer": "1 m²"
+          },
+          {
+            "question": "Which is BIGGER?",
+            "options": [
+              "2 m²",
+              "15,000 cm²",
+              "9,000 cm²",
+              "1 m² plus 500 cm² together"
+            ],
+            "correct_answer": "2 m²"
+          },
+          {
+            "question": "Change 0.5 m² to cm².",
+            "options": [
+              "5,000 cm²",
+              "500 cm²",
+              "50 cm²",
+              "50,000 cm² by moving the point four times"
+            ],
+            "correct_answer": "5,000 cm²"
+          },
+          {
+            "question": "Tiles are 1 m² each. A floor is 6 m by 3 m. How many tiles are needed?",
+            "options": [
+              "18",
+              "9",
+              "12",
+              "36, one for each side of the floor"
+            ],
+            "correct_answer": "18"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔨 Filipino — Kaganapan ng Pandiwa: Gamit\n\nNoong nakaraang linggo, pinag-aralan natin ang **kaganapang layon**. Ngayon, ang **kaganapang gamit** naman! 🧰\n\n## 🛠️ Ano ang Kaganapang Gamit?\nAng **simuno** ang **bagay o kasangkapang ginamit** para gawin ang kilos.\n\n## 🔍 Panlaping Ginagamit\n- **ipang-** / **ipan-** / **ipam-**\n  - *Ipinangsulat ni Ana ang **lapis**.*\n  - *Ipinampunas ko ang **basahan**.*\n  - *Ipanghihiwa ni Nanay ang **kutsilyo**.*\n\n## ❓ Tanong na Sinasagot\n**Ano ang ginamit?**\n\n## ✏️ Paghahambing\n- **Tagaganap** (aktor): *Sumulat **si Ana** gamit ang lapis.*\n- **Gamit**: *Ipinangsulat ni Ana **ang lapis**.*\n\n**Mahahalagang salita:** kaganapang gamit, simuno, ipang-, kasangkapan",
+        "quiz": [
+          {
+            "question": "Ano ang simuno sa kaganapang gamit?",
+            "options": [
+              "bagay na ginamit",
+              "taong gumawa",
+              "lugar ng kilos",
+              "panahon"
+            ],
+            "correct_answer": "bagay na ginamit"
+          },
+          {
+            "question": "Anong panlapi ang karaniwan sa kaganapang gamit?",
+            "options": [
+              "ipang-",
+              "um-",
+              "ma-",
+              "mag- na may kasamang -an sa hulihan"
+            ],
+            "correct_answer": "ipang-"
+          },
+          {
+            "question": "\"Ipinampunas ko ang basahan.\" Ano ang simuno?",
+            "options": [
+              "basahan",
+              "ko",
+              "ipinampunas",
+              "ang mesa na pinunasan ko kanina"
+            ],
+            "correct_answer": "basahan"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng kaganapang gamit?",
+            "options": [
+              "Ano ang ginamit?",
+              "Sino ang gumawa?",
+              "Saan ginawa?",
+              "Kailan at bakit ito ginawa ng tao?"
+            ],
+            "correct_answer": "Ano ang ginamit?"
+          },
+          {
+            "question": "Alin ang nasa kaganapang gamit?",
+            "options": [
+              "Ipinanghiwa ni Tatay ang itak.",
+              "Humiwa si Tatay.",
+              "Hiniwa ni Tatay ang kahoy.",
+              "Si Tatay ang humiwa ng kahoy sa bakuran kahapon."
+            ],
+            "correct_answer": "Ipinanghiwa ni Tatay ang itak."
+          },
+          {
+            "question": "\"Ipinangsulat ni Lea ang bolpen.\" Ano ang ginamit?",
+            "options": [
+              "bolpen",
+              "Lea",
+              "sulat",
+              "papel"
+            ],
+            "correct_answer": "bolpen"
+          },
+          {
+            "question": "Buuin: \"___ ni Lola ang walis.\"",
+            "options": [
+              "Ipinangwalis",
+              "Nagwalis",
+              "Winalisan",
+              "Nagwawalis siya kanina pa"
+            ],
+            "correct_answer": "Ipinangwalis"
+          },
+          {
+            "question": "Ano ang pokus ng \"Ipinambili ko ang pera.\"?",
+            "options": [
+              "gamit",
+              "tagaganap",
+              "layon",
+              "ganapan o lugar ng pagbili"
+            ],
+            "correct_answer": "gamit"
+          },
+          {
+            "question": "Gawing kaganapang gamit: \"Naghugas si Ben gamit ang sabon.\"",
+            "options": [
+              "Ipinanghugas ni Ben ang sabon.",
+              "Naghugas si Ben.",
+              "Hinugasan ni Ben.",
+              "Si Ben ay naghugas ng mga pinggan gamit ang tubig at sabon."
+            ],
+            "correct_answer": "Ipinanghugas ni Ben ang sabon."
+          },
+          {
+            "question": "\"Ipinantakip ni Ana ang payong sa ulan.\" Ano ang simuno?",
+            "options": [
+              "payong",
+              "Ana",
+              "ulan",
+              "ipinantakip na salitang-kilos"
+            ],
+            "correct_answer": "payong"
+          },
+          {
+            "question": "Paano naiiba ang kaganapang gamit sa kaganapang tagaganap?",
+            "options": [
+              "Bagay ang simuno, hindi tao",
+              "Pareho lang sila",
+              "Walang pandiwa",
+              "Laging nasa hulihan ang tao at walang kasangkapan"
+            ],
+            "correct_answer": "Bagay ang simuno, hindi tao"
+          },
+          {
+            "question": "Alin ang tamang anyo para sa \"pala\"?",
+            "options": [
+              "ipinanghukay",
+              "ipinangpala",
+              "nagpala",
+              "hinukay"
+            ],
+            "correct_answer": "ipinanghukay"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌍 Science — The Sun-Earth-Moon Model\n\nLast week we learned about **eclipses**. Let's build a **model** of how the Sun, Earth and Moon move! 🔭\n\n## ☀️ The Sun\n- A **star** at the center of our solar system\n- Gives **light** and **heat**\n\n## 🌍 Earth\n- **Rotates** on its axis every **24 hours** → **day and night**\n- **Revolves** around the Sun every **365¼ days** → **one year**\n\n## 🌙 The Moon\n- **Revolves** around Earth about every **27 days**\n- Shines by **reflecting** sunlight\n- Shows **phases** (new, crescent, half, gibbous, full) because we see different amounts of its **lit side**\n- Same side always faces Earth\n\n## 🏀 Making a Model\nUse a **lamp** (Sun), a **ball** (Earth) and a **small ball** (Moon). Turn and move them to show day, night, phases and eclipses.\n\n**Key words:** rotate, revolve, axis, orbit, phases, reflect",
+        "quiz": [
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "Earth's rotation",
+              "Earth's revolution",
+              "the Moon's phases",
+              "the Sun moving"
+            ],
+            "correct_answer": "Earth's rotation"
+          },
+          {
+            "question": "How long does Earth take to revolve around the Sun?",
+            "options": [
+              "about 365 days",
+              "24 hours",
+              "27 days",
+              "one week"
+            ],
+            "correct_answer": "about 365 days"
+          },
+          {
+            "question": "Why does the Moon shine?",
+            "options": [
+              "It reflects sunlight",
+              "It makes its own light",
+              "It is on fire",
+              "It has big lamps inside its craters"
+            ],
+            "correct_answer": "It reflects sunlight"
+          },
+          {
+            "question": "What does \"revolve\" mean?",
+            "options": [
+              "move around another object",
+              "spin in place",
+              "stay still",
+              "become bigger and brighter at night"
+            ],
+            "correct_answer": "move around another object"
+          },
+          {
+            "question": "Which object is at the center of our solar system?",
+            "options": [
+              "the Sun",
+              "Earth",
+              "the Moon",
+              "Mars"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Why does the Moon have phases?",
+            "options": [
+              "We see different amounts of its lit side",
+              "It changes shape",
+              "Clouds cover it",
+              "Earth's shadow covers part of it every single night"
+            ],
+            "correct_answer": "We see different amounts of its lit side"
+          },
+          {
+            "question": "In a model, what should the lamp stand for?",
+            "options": [
+              "the Sun",
+              "the Moon",
+              "Earth",
+              "a star very far away from the solar system"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "How long does Earth take to rotate once?",
+            "options": [
+              "24 hours",
+              "365 days",
+              "27 days",
+              "12 hours, from sunrise to sunset only"
+            ],
+            "correct_answer": "24 hours"
+          },
+          {
+            "question": "Which phase shows the Moon's whole lit side?",
+            "options": [
+              "full moon",
+              "new moon",
+              "crescent",
+              "first quarter, when it looks like a half circle"
+            ],
+            "correct_answer": "full moon"
+          },
+          {
+            "question": "It is daytime in the Philippines. What is happening on the other side of Earth?",
+            "options": [
+              "nighttime",
+              "daytime too",
+              "an eclipse",
+              "a full moon with no stars in the sky at all"
+            ],
+            "correct_answer": "nighttime"
+          },
+          {
+            "question": "What path does the Moon follow?",
+            "options": [
+              "around Earth",
+              "around Mars",
+              "straight line",
+              "around the Sun only, never near Earth"
+            ],
+            "correct_answer": "around Earth"
+          },
+          {
+            "question": "Why do we always see the same side of the Moon?",
+            "options": [
+              "It spins once each trip around Earth",
+              "It does not move",
+              "The other side is dark forever",
+              "Earth blocks the other side with its big shadow"
+            ],
+            "correct_answer": "It spins once each trip around Earth"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌊 Araling Panlipunan — Ang West Philippine Sea\n\nAng **West Philippine Sea** ay bahagi ng dagat sa **kanluran** ng Pilipinas. 🇵🇭\n\n## 🗺️ Ano ang EEZ?\n**Exclusive Economic Zone** — hanggang **200 nautical miles** mula sa baybayin. Dito, may karapatan ang bansa sa **isda, langis at gas**.\n\n## ⚖️ UNCLOS at ang 2016 Arbitral Award\n- Ang **UNCLOS** ay pandaigdigang batas sa karagatan.\n- Noong **Hulyo 12, 2016**, nagpasya ang **Arbitral Tribunal** sa The Hague na **pabor sa Pilipinas**.\n\n## 🐟 Bakit Mahalaga?\n- **Pangisdaan** ng maraming Pilipino\n- May **likas na yaman** (langis, gas)\n- **Ruta ng kalakalan**\n\n## 🤝 Paano Ipagtanggol?\nSa **mapayapang paraan**: batas, diplomasya at pakikipag-usap sa ibang bansa.\n\n**Mahahalagang salita:** West Philippine Sea, EEZ, UNCLOS, Arbitral Award, soberanya",
+        "quiz": [
+          {
+            "question": "Saan matatagpuan ang West Philippine Sea?",
+            "options": [
+              "kanluran ng Pilipinas",
+              "silangan ng Pilipinas",
+              "hilaga ng Japan",
+              "timog ng Australia at New Zealand"
+            ],
+            "correct_answer": "kanluran ng Pilipinas"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng EEZ?",
+            "options": [
+              "Exclusive Economic Zone",
+              "Easy Earth Zone",
+              "East Edge Zone",
+              "Every Ethnic Zone of the Philippine islands"
+            ],
+            "correct_answer": "Exclusive Economic Zone"
+          },
+          {
+            "question": "Hanggang ilang nautical miles ang EEZ?",
+            "options": [
+              "200",
+              "12",
+              "50",
+              "1,000 mula sa pinakamalayong isla"
+            ],
+            "correct_answer": "200"
+          },
+          {
+            "question": "Ano ang UNCLOS?",
+            "options": [
+              "batas sa karagatan",
+              "uri ng isda",
+              "pangalan ng barko",
+              "pangalan ng isla"
+            ],
+            "correct_answer": "batas sa karagatan"
+          },
+          {
+            "question": "Kailan inilabas ang Arbitral Award?",
+            "options": [
+              "Hulyo 12, 2016",
+              "Hunyo 12, 1898",
+              "Agosto 21, 1983",
+              "Pebrero 25, 1986 sa EDSA"
+            ],
+            "correct_answer": "Hulyo 12, 2016"
+          },
+          {
+            "question": "Kanino pumabor ang Arbitral Award?",
+            "options": [
+              "Pilipinas",
+              "walang nanalo",
+              "Japan",
+              "lahat ng bansa sa Asya nang pantay-pantay"
+            ],
+            "correct_answer": "Pilipinas"
+          },
+          {
+            "question": "Saan ginawa ang pasya ng Arbitral Tribunal?",
+            "options": [
+              "The Hague",
+              "Maynila",
+              "Tokyo",
+              "New York"
+            ],
+            "correct_answer": "The Hague"
+          },
+          {
+            "question": "Ano ang mapapakinabangan sa EEZ?",
+            "options": [
+              "isda, langis at gas",
+              "bundok",
+              "palayan",
+              "mga gusali at mall sa gitna ng dagat"
+            ],
+            "correct_answer": "isda, langis at gas"
+          },
+          {
+            "question": "Bakit mahalaga ang West Philippine Sea sa mangingisda?",
+            "options": [
+              "Pinagkukunan ng kabuhayan",
+              "Lugar ng pasyalan lang",
+              "Walang isda roon",
+              "Doon sila nagtatanim ng palay at mais tuwing tag-ulan"
+            ],
+            "correct_answer": "Pinagkukunan ng kabuhayan"
+          },
+          {
+            "question": "Ano ang mapayapang paraan ng pagtatanggol sa karapatan?",
+            "options": [
+              "diplomasya",
+              "digmaan",
+              "pananakot",
+              "pagpapalubog ng barko ng ibang bansa"
+            ],
+            "correct_answer": "diplomasya"
+          },
+          {
+            "question": "Ano ang soberanya?",
+            "options": [
+              "kapangyarihan ng bansa sa teritoryo",
+              "uri ng isda",
+              "pangalan ng dagat",
+              "buwis"
+            ],
+            "correct_answer": "kapangyarihan ng bansa sa teritoryo"
+          },
+          {
+            "question": "Paano makatutulong ang batang tulad mo?",
+            "options": [
+              "Pag-aralan ang tamang kaalaman",
+              "Magpakalat ng maling balita",
+              "Huwag pansinin",
+              "Mang-away ng ibang lahi sa internet araw-araw"
+            ],
+            "correct_answer": "Pag-aralan ang tamang kaalaman"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📊 EPP (ICT) — Making Charts\n\nLast week you used **SUM** and **AVERAGE**. Now turn your numbers into **pictures**! 📈\n\n## 📊 Kinds of Charts\n- **Column/Bar chart** — **compare** amounts (sales per day)\n- **Line chart** — show **change over time** (temperature each hour)\n- **Pie chart** — show **parts of a whole** (how you spend ₱100)\n\n## 🖱️ Steps\n1. **Select** the data (include the labels)\n2. Click **Insert**\n3. Choose a **chart type**\n4. Add a **chart title** and **axis titles**\n\n## ✅ Good Chart Tips\n- Clear **title**\n- **Labels** on both axes\n- A **legend** if there's more than one data series\n- Don't use too many **colors**\n\n**Key words:** chart, column, line, pie, legend, axis, title",
+        "quiz": [
+          {
+            "question": "Which chart shows parts of a whole?",
+            "options": [
+              "pie chart",
+              "line chart",
+              "column chart",
+              "a table with only numbers in it"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "Which chart shows change over time?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "picture",
+              "a single number in one big cell"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "Which chart is best to compare amounts?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "line chart",
+              "a long paragraph that explains every number"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "What is the FIRST step in making a chart?",
+            "options": [
+              "Select the data",
+              "Add a title",
+              "Print it",
+              "Bold the font"
+            ],
+            "correct_answer": "Select the data"
+          },
+          {
+            "question": "Which tab do you click to add a chart?",
+            "options": [
+              "Insert",
+              "Home",
+              "View",
+              "File, then Save As a new picture"
+            ],
+            "correct_answer": "Insert"
+          },
+          {
+            "question": "What does a legend show?",
+            "options": [
+              "what each color means",
+              "the author",
+              "the date",
+              "the cell count"
+            ],
+            "correct_answer": "what each color means"
+          },
+          {
+            "question": "You want to show how you spend your ₱100 allowance. Which chart?",
+            "options": [
+              "pie chart",
+              "line chart",
+              "scatter",
+              "a line chart that goes up every single day"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "You track the temperature every hour. Which chart?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "no chart",
+              "a pie chart split into twenty-four parts"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "Why should a chart have a title?",
+            "options": [
+              "So readers know what it shows",
+              "To make it heavier",
+              "To hide the data",
+              "To add numbers"
+            ],
+            "correct_answer": "So readers know what it shows"
+          },
+          {
+            "question": "What should you include when selecting data?",
+            "options": [
+              "the labels",
+              "empty rows",
+              "the whole sheet",
+              "only the numbers, never the names of the rows"
+            ],
+            "correct_answer": "the labels"
+          },
+          {
+            "question": "Which is a GOOD chart habit?",
+            "options": [
+              "Label both axes",
+              "Use 20 colors",
+              "Skip the title",
+              "Make the words very tiny so more numbers fit"
+            ],
+            "correct_answer": "Label both axes"
+          },
+          {
+            "question": "Your class sold snacks Monday to Friday. Which chart compares the days best?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "map",
+              "a pie chart showing only Monday and Friday"
+            ],
+            "correct_answer": "column chart"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# ⚡ EPP (IA) — Uri ng Kuryente: DC at AC\n\nMay **dalawang uri** ng kuryente na ginagamit natin araw-araw! 🔌\n\n## 🔋 DC — Direct Current\n- Dumadaloy sa **iisang direksiyon** lamang\n- Galing sa **baterya**, **power bank** at **solar panel**\n- Gamit: **flashlight**, **remote control**, **laruan**, **cellphone**\n\n## 🔌 AC — Alternating Current\n- **Pabalik-balik** ang daloy\n- Galing sa **saksakan** sa bahay (mula sa planta ng kuryente)\n- Sa Pilipinas: **220 volts**, **60 Hz**\n- Gamit: **ref**, **electric fan**, **TV**, **plantsa**\n\n## 🔄 Charger o Adapter\nGinagawa nitong **DC** ang **AC** mula sa saksakan para sa cellphone at laptop.\n\n## ⚠️ Kaligtasan\n- **Huwag hawakan** ang saksakan nang basa ang kamay\n- Mas **mapanganib** ang AC sa bahay kaysa sa maliit na baterya\n\n**Mahahalagang salita:** DC, AC, baterya, saksakan, adapter, volts",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng DC?",
+            "options": [
+              "Direct Current",
+              "Double Current",
+              "Dark Circuit",
+              "Daily Charge"
+            ],
+            "correct_answer": "Direct Current"
+          },
+          {
+            "question": "Saan nanggagaling ang DC?",
+            "options": [
+              "baterya",
+              "saksakan sa pader",
+              "kidlat lang",
+              "planta ng kuryente sa malayong bayan"
+            ],
+            "correct_answer": "baterya"
+          },
+          {
+            "question": "Paano dumadaloy ang AC?",
+            "options": [
+              "pabalik-balik",
+              "iisang direksiyon",
+              "hindi gumagalaw",
+              "pababa lamang, mula sa langit papunta sa lupa"
+            ],
+            "correct_answer": "pabalik-balik"
+          },
+          {
+            "question": "Anong uri ng kuryente ang nasa saksakan sa bahay?",
+            "options": [
+              "AC",
+              "DC",
+              "wala",
+              "kuryenteng galing sa baterya ng kotse"
+            ],
+            "correct_answer": "AC"
+          },
+          {
+            "question": "Ilang volts ang karaniwang kuryente sa bahay sa Pilipinas?",
+            "options": [
+              "220",
+              "12",
+              "1.5",
+              "5, katulad ng sa charger ng cellphone"
+            ],
+            "correct_answer": "220"
+          },
+          {
+            "question": "Alin ang gumagamit ng DC?",
+            "options": [
+              "flashlight",
+              "ref",
+              "plantsa",
+              "malaking aircon na nakasaksak sa pader"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "Ano ang ginagawa ng charger ng cellphone?",
+            "options": [
+              "AC → DC",
+              "DC → AC",
+              "nag-iimbak ng tubig",
+              "nagpapainit ng cellphone para mas mabilis gumana"
+            ],
+            "correct_answer": "AC → DC"
+          },
+          {
+            "question": "Alin ang gumagamit ng AC mula sa saksakan?",
+            "options": [
+              "electric fan",
+              "remote control",
+              "relo",
+              "laruang kotse na may dalawang baterya"
+            ],
+            "correct_answer": "electric fan"
+          },
+          {
+            "question": "Bakit hindi dapat hawakan ang saksakan nang basa ang kamay?",
+            "options": [
+              "Maaaring makuryente",
+              "Masisira ang tubig",
+              "Magiging DC ito",
+              "Lalakas ito"
+            ],
+            "correct_answer": "Maaaring makuryente"
+          },
+          {
+            "question": "Anong uri ng kuryente ang galing sa solar panel?",
+            "options": [
+              "DC",
+              "AC",
+              "wala",
+              "pabalik-balik na kuryente mula sa planta"
+            ],
+            "correct_answer": "DC"
+          },
+          {
+            "question": "Alin ang mas mapanganib hawakan?",
+            "options": [
+              "saksakan sa bahay",
+              "baterya ng relo",
+              "baterya ng remote",
+              "maliit na baterya ng laruang hindi na gumagana"
+            ],
+            "correct_answer": "saksakan sa bahay"
+          },
+          {
+            "question": "Ano ang kahulugan ng AC?",
+            "options": [
+              "Alternating Current",
+              "Always Charged",
+              "Air Conditioner",
+              "Automatic Circuit"
+            ],
+            "correct_answer": "Alternating Current"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🙋 GMRC — Pananagutan sa Sariling Kilos\n\nAng **pananagutan** ay ang pag-**ako** sa resulta ng iyong **ginawa**, mabuti man o hindi. 💪\n\n## ✅ Paano Panagutan ang Kilos?\n- **Aminin** ang pagkakamali, huwag **magsinungaling**\n- **Huwag isisi** sa iba\n- **Humingi ng tawad** nang taos-puso\n- **Ayusin** o **palitan** ang nasira\n- **Matuto** at **huwag nang ulitin**\n\n## 🧠 Bago Kumilos\nItanong sa sarili: *\"Ano ang mangyayari kung gagawin ko ito? Sino ang maaapektuhan?\"*\n\n## 💡 Bakit Mahalaga?\n- Nakukuha mo ang **tiwala** ng iba\n- Ikaw ay nagiging **mas mature** at **matatag**\n\n**Mahahalagang salita:** pananagutan, pag-amin, paghingi ng tawad, tiwala",
+        "quiz": [
+          {
+            "question": "Ano ang pananagutan?",
+            "options": [
+              "pag-ako sa resulta ng ginawa",
+              "pagsisi sa iba",
+              "pagtatago",
+              "pagkalimot"
+            ],
+            "correct_answer": "pag-ako sa resulta ng ginawa"
+          },
+          {
+            "question": "Nabasag mo ang baso ni Nanay. Ano ang gagawin mo?",
+            "options": [
+              "Aminin ito",
+              "Itago ang bubog",
+              "Isisi sa pusa",
+              "Magkunwaring tulog para hindi ka matanong"
+            ],
+            "correct_answer": "Aminin ito"
+          },
+          {
+            "question": "Alin ang HINDI pananagutan?",
+            "options": [
+              "Isisi sa kapatid",
+              "Humingi ng tawad",
+              "Ayusin ang nasira",
+              "Matuto mula sa pagkakamali at huwag nang ulitin"
+            ],
+            "correct_answer": "Isisi sa kapatid"
+          },
+          {
+            "question": "Nawala mo ang hiniram na aklat. Ano ang tamang gawin?",
+            "options": [
+              "Palitan ito",
+              "Huwag sabihin",
+              "Magdahilan",
+              "Sabihing ibinalik mo na kahit hindi pa"
+            ],
+            "correct_answer": "Palitan ito"
+          },
+          {
+            "question": "Ano ang dapat itanong bago kumilos?",
+            "options": [
+              "Sino ang maaapektuhan?",
+              "Sino ang makakakita?",
+              "Ilan ang kaibigan ko?",
+              "Paano ito itatago?"
+            ],
+            "correct_answer": "Sino ang maaapektuhan?"
+          },
+          {
+            "question": "Ano ang nakukuha mo kapag may pananagutan ka?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng iba",
+              "parusa lagi",
+              "pera"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Nakalimutan mo ang bahagi mo sa pangkatang gawain. Ano ang tama?",
+            "options": [
+              "Aminin at bumawi",
+              "Sabihing may sakit ka",
+              "Isisi sa lider",
+              "Huwag nang pumasok sa klase kinabukasan"
+            ],
+            "correct_answer": "Aminin at bumawi"
+          },
+          {
+            "question": "Paano humingi ng tawad nang tama?",
+            "options": [
+              "nang taos-puso",
+              "nang pabiro",
+              "nang pasigaw",
+              "habang tumatawa at naglalaro ng cellphone"
+            ],
+            "correct_answer": "nang taos-puso"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos magkamali?",
+            "options": [
+              "matuto",
+              "ulitin",
+              "kalimutan",
+              "ipagmalaki ito sa mga kaibigan sa paaralan"
+            ],
+            "correct_answer": "matuto"
+          },
+          {
+            "question": "Nakasakit ka ng damdamin ng kaklase sa biro. Ano ang tama?",
+            "options": [
+              "Humingi ng tawad",
+              "Tumawa pa lalo",
+              "Sabihing biro lang",
+              "Ulitin ang biro para masanay na siya"
+            ],
+            "correct_answer": "Humingi ng tawad"
+          },
+          {
+            "question": "Bakit masama ang pagsisinungaling para makaiwas sa parusa?",
+            "options": [
+              "Nawawala ang tiwala",
+              "Mas masaya ito",
+              "Walang masama",
+              "Dahil laging may premyo ang nagsasabi ng totoo sa paaralan"
+            ],
+            "correct_answer": "Nawawala ang tiwala"
+          },
+          {
+            "question": "Anong ugali ang ipinapakita ng batang umaamin sa mali?",
+            "options": [
+              "katapatan",
+              "kaduwagan",
+              "katamaran",
+              "pagmamataas at pagmamayabang sa iba"
+            ],
+            "correct_answer": "katapatan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎼 MAPEH (Music) — Musical Form: Binary and Ternary\n\n**Form** is the **plan** or **structure** of a song. We use **letters** to name the parts! 🔤\n\n## 🅰️🅱️ Binary Form — **AB**\n- **Two** different parts\n- Part A, then a **different** Part B\n- Each part is often **repeated**: **AABB**\n\n## 🅰️🅱️🅰️ Ternary Form — **ABA**\n- **Three** parts\n- A, then a **contrasting** B, then **A comes back**\n- Feels **complete** because it returns home\n\n## 🔍 How to Tell\n1. Listen for the **first melody** (A)\n2. Does a **new** melody come? That's **B**\n3. Does the **first melody return** at the end? Then it's **ABA**!\n\n## 🎵 Examples\n- Many folk songs and dances use **AB**\n- *\"Twinkle, Twinkle, Little Star\"* is **ABA**\n\n**Key words:** form, binary, ternary, AB, ABA, contrast",
+        "quiz": [
+          {
+            "question": "What is musical form?",
+            "options": [
+              "the plan of a song",
+              "the loudness",
+              "the speed",
+              "the singer"
+            ],
+            "correct_answer": "the plan of a song"
+          },
+          {
+            "question": "What is binary form?",
+            "options": [
+              "AB",
+              "ABA",
+              "AAA",
+              "ABCDE with five different parts"
+            ],
+            "correct_answer": "AB"
+          },
+          {
+            "question": "What is ternary form?",
+            "options": [
+              "ABA",
+              "AB",
+              "AA",
+              "ABC, where nothing ever comes back"
+            ],
+            "correct_answer": "ABA"
+          },
+          {
+            "question": "How many different sections does binary form have?",
+            "options": [
+              "2",
+              "3",
+              "1",
+              "4, since each part is played twice"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "In ABA form, what happens at the end?",
+            "options": [
+              "A returns",
+              "B repeats",
+              "a new part C",
+              "the song stops right after the B part"
+            ],
+            "correct_answer": "A returns"
+          },
+          {
+            "question": "What does the letter B show?",
+            "options": [
+              "a contrasting part",
+              "the same part",
+              "the ending only",
+              "the composer"
+            ],
+            "correct_answer": "a contrasting part"
+          },
+          {
+            "question": "\"Twinkle, Twinkle, Little Star\" is in which form?",
+            "options": [
+              "ternary",
+              "binary",
+              "unison",
+              "heterophony with many singers"
+            ],
+            "correct_answer": "ternary"
+          },
+          {
+            "question": "A song goes A A B B. Which form is this?",
+            "options": [
+              "binary",
+              "ternary",
+              "rondo",
+              "ternary, because it has four letters"
+            ],
+            "correct_answer": "binary"
+          },
+          {
+            "question": "Why does ternary form feel complete?",
+            "options": [
+              "It returns to A",
+              "It is very loud",
+              "It is very short",
+              "It never repeats any melody at all from start to end"
+            ],
+            "correct_answer": "It returns to A"
+          },
+          {
+            "question": "How do you know a new section (B) has started?",
+            "options": [
+              "A new melody begins",
+              "The singer sits",
+              "The song ends",
+              "The lights go off"
+            ],
+            "correct_answer": "A new melody begins"
+          },
+          {
+            "question": "Which letters show ternary form with repeated parts?",
+            "options": [
+              "AABA",
+              "AABB",
+              "ABBB",
+              "ABCD, one letter for each line of the lyrics"
+            ],
+            "correct_answer": "AABA"
+          },
+          {
+            "question": "What should you listen for to tell AB from ABA?",
+            "options": [
+              "if A comes back",
+              "the tempo",
+              "the singer's voice",
+              "how many instruments are playing in the background"
+            ],
+            "correct_answer": "if A comes back"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Loaded words**: strong feelings, no facts\n- **Bandwagon** · **Either-or** · **Name-calling** · **Hasty generalization**\n- Check: remove loaded words, look for other choices, judge the idea not the person\n\nGreat thinking! 🌟",
+        "quiz": [
+          {
+            "question": "\"Join the millions who already switched!\" Which trick is this?",
+            "options": [
+              "bandwagon",
+              "either-or",
+              "name-calling",
+              "a fair claim with numbers from a careful study"
+            ],
+            "correct_answer": "bandwagon"
+          },
+          {
+            "question": "\"Eat our cereal or you'll be weak!\" Which trick is this?",
+            "options": [
+              "either-or",
+              "bandwagon",
+              "a fact",
+              "a fair comparison of two healthy breakfasts"
+            ],
+            "correct_answer": "either-or"
+          },
+          {
+            "question": "\"His plan is silly because he wears old shoes.\" Which trick is this?",
+            "options": [
+              "name-calling",
+              "bandwagon",
+              "a fact",
+              "a strong reason based on the plan's details"
+            ],
+            "correct_answer": "name-calling"
+          },
+          {
+            "question": "\"I met one rude tourist, so all tourists are rude.\" Which mistake is this?",
+            "options": [
+              "hasty generalization",
+              "loaded words",
+              "bandwagon",
+              "a fair conclusion from meeting many people"
+            ],
+            "correct_answer": "hasty generalization"
+          },
+          {
+            "question": "Which word is a loaded word?",
+            "options": [
+              "disgusting",
+              "green",
+              "small",
+              "two grams"
+            ],
+            "correct_answer": "disgusting"
+          },
+          {
+            "question": "Which ad uses only facts?",
+            "options": [
+              "\"Costs ₱25, 300 mL.\"",
+              "\"The yummiest drink ever!\"",
+              "\"Everyone drinks it!\"",
+              "\"Only losers drink other brands, so choose ours today!\""
+            ],
+            "correct_answer": "\"Costs ₱25, 300 mL.\""
+          },
+          {
+            "question": "What should you do when you hear an either-or claim?",
+            "options": [
+              "Look for other choices",
+              "Believe it at once",
+              "Share it quickly",
+              "Pick the first one"
+            ],
+            "correct_answer": "Look for other choices"
+          },
+          {
+            "question": "Remove the loaded words: \"This fantastic, unbeatable bag holds 10 books.\" What fact is left?",
+            "options": [
+              "It holds 10 books.",
+              "It is fantastic.",
+              "It is unbeatable.",
+              "It is the greatest bag that any student could ever want."
+            ],
+            "correct_answer": "It holds 10 books."
+          },
+          {
+            "question": "Why is bandwagon bad logic?",
+            "options": [
+              "Popular doesn't mean good",
+              "It uses facts",
+              "It is too short",
+              "It always shows a chart with proof from scientists"
+            ],
+            "correct_answer": "Popular doesn't mean good"
+          },
+          {
+            "question": "What makes hasty generalization unfair?",
+            "options": [
+              "It uses too few examples",
+              "It uses many facts",
+              "It is polite",
+              "It checks everyone"
+            ],
+            "correct_answer": "It uses too few examples"
+          },
+          {
+            "question": "Which response is BEST when an ad uses loaded words?",
+            "options": [
+              "Look for the facts",
+              "Buy it right away",
+              "Tell everyone it's great",
+              "Trust it because the words sound very exciting and strong"
+            ],
+            "correct_answer": "Look for the facts"
+          },
+          {
+            "question": "What is the goal of propaganda?",
+            "options": [
+              "to persuade",
+              "to entertain only",
+              "to measure",
+              "to give both sides of a story fairly and completely"
+            ],
+            "correct_answer": "to persuade"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- **cm²** for small things, **m²** for big things\n- **1 m² = 10,000 cm²**\n- m² → cm²: × 10,000 · cm² → m²: ÷ 10,000\n- Use the **same units** before multiplying\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which unit is best for the area of a basketball court?",
+            "options": [
+              "m²",
+              "cm²",
+              "mm²",
+              "milliliters, since courts can get wet"
+            ],
+            "correct_answer": "m²"
+          },
+          {
+            "question": "Which unit is best for the area of a coin?",
+            "options": [
+              "cm²",
+              "m²",
+              "km²",
+              "hectares, for very flat things"
+            ],
+            "correct_answer": "cm²"
+          },
+          {
+            "question": "Change 5 m² to cm².",
+            "options": [
+              "50,000 cm²",
+              "500 cm²",
+              "5,000 cm²",
+              "500,000 cm² after adding five zeros"
+            ],
+            "correct_answer": "50,000 cm²"
+          },
+          {
+            "question": "Change 30,000 cm² to m².",
+            "options": [
+              "3 m²",
+              "30 m²",
+              "300 m²",
+              "0.3 m² after dividing by 100,000"
+            ],
+            "correct_answer": "3 m²"
+          },
+          {
+            "question": "To change cm² to m², you ___.",
+            "options": [
+              "divide by 10,000",
+              "multiply by 10,000",
+              "divide by 100",
+              "subtract 100"
+            ],
+            "correct_answer": "divide by 10,000"
+          },
+          {
+            "question": "A room is 4 m by 3 m. What is its area?",
+            "options": [
+              "12 m²",
+              "7 m²",
+              "14 m²",
+              "12 cm², because rooms are measured small"
+            ],
+            "correct_answer": "12 m²"
+          },
+          {
+            "question": "A photo is 10 cm by 15 cm. What is its area?",
+            "options": [
+              "150 cm²",
+              "25 cm²",
+              "50 cm²",
+              "150 m²"
+            ],
+            "correct_answer": "150 cm²"
+          },
+          {
+            "question": "A banner is 3 m by 50 cm. What is its area in m²?",
+            "options": [
+              "1.5 m²",
+              "150 m²",
+              "53 m²",
+              "15 m² after multiplying 3 by 5"
+            ],
+            "correct_answer": "1.5 m²"
+          },
+          {
+            "question": "Which is SMALLER?",
+            "options": [
+              "8,000 cm²",
+              "1 m²",
+              "2 m²",
+              "12,000 cm² written as square centimeters"
+            ],
+            "correct_answer": "8,000 cm²"
+          },
+          {
+            "question": "Change 2.5 m² to cm².",
+            "options": [
+              "25,000 cm²",
+              "2,500 cm²",
+              "250 cm²",
+              "250,000 cm² by moving the point five times"
+            ],
+            "correct_answer": "25,000 cm²"
+          },
+          {
+            "question": "A floor is 5 m by 4 m. Each tile is 1 m². How many tiles?",
+            "options": [
+              "20",
+              "9",
+              "18",
+              "40, one for each corner and side of the floor"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Why must both sides use the same unit before multiplying?",
+            "options": [
+              "So the answer is correct",
+              "To make it longer",
+              "It doesn't matter",
+              "The teacher says so"
+            ],
+            "correct_answer": "So the answer is correct"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Kaganapang gamit**: ang simuno ay ang **bagay na ginamit**\n- Panlapi: **ipang-**, **ipan-**, **ipam-**\n- Tanong: **Ano ang ginamit?**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Ipinanlinis ni Kuya ang tela.\" Ano ang simuno?",
+            "options": [
+              "tela",
+              "Kuya",
+              "ipinanlinis",
+              "ang mesa na nilinis ni Kuya kanina"
+            ],
+            "correct_answer": "tela"
+          },
+          {
+            "question": "Alin ang pandiwang nasa kaganapang gamit?",
+            "options": [
+              "ipinangguhit",
+              "gumuhit",
+              "iginuhit",
+              "nagguguhit siya nang buong araw"
+            ],
+            "correct_answer": "ipinangguhit"
+          },
+          {
+            "question": "Ano ang tinutukoy ng simuno sa kaganapang gamit?",
+            "options": [
+              "kasangkapan",
+              "tao",
+              "lugar",
+              "dahilan"
+            ],
+            "correct_answer": "kasangkapan"
+          },
+          {
+            "question": "Buuin: \"___ ni Ate ang gunting sa papel.\"",
+            "options": [
+              "Ipinanggupit",
+              "Gumupit",
+              "Ginupit",
+              "Naggugupit siya ng papel kanina pa"
+            ],
+            "correct_answer": "Ipinanggupit"
+          },
+          {
+            "question": "\"Ipinangtali ni Lolo ang lubid.\" Ano ang ginamit?",
+            "options": [
+              "lubid",
+              "Lolo",
+              "tali",
+              "ang kalabaw na itinali niya sa puno"
+            ],
+            "correct_answer": "lubid"
+          },
+          {
+            "question": "Alin ang HINDI kaganapang gamit?",
+            "options": [
+              "Kumain si Ana ng mangga.",
+              "Ipinangkain ni Ana ang tinidor.",
+              "Ipinanghiwa ni Ana ang kutsilyo.",
+              "Ipinampunas ni Ana ang tuwalya."
+            ],
+            "correct_answer": "Kumain si Ana ng mangga."
+          },
+          {
+            "question": "Gawing kaganapang gamit: \"Nagpinta si Leo gamit ang brotsa.\"",
+            "options": [
+              "Ipinampinta ni Leo ang brotsa.",
+              "Nagpinta si Leo.",
+              "Pininturahan ni Leo.",
+              "Si Leo ay nagpinta ng bakod gamit ang brotsa at pintura."
+            ],
+            "correct_answer": "Ipinampinta ni Leo ang brotsa."
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng simuno sa kaganapang gamit?",
+            "options": [
+              "Ano ang ginamit?",
+              "Sino?",
+              "Saan?",
+              "Kailan?"
+            ],
+            "correct_answer": "Ano ang ginamit?"
+          },
+          {
+            "question": "\"Ipinambayad ko ang barya.\" Ano ang pokus?",
+            "options": [
+              "gamit",
+              "tagaganap",
+              "layon",
+              "sanhi o dahilan ng pagbabayad"
+            ],
+            "correct_answer": "gamit"
+          },
+          {
+            "question": "Ano ang simuno sa kaganapang tagaganap?",
+            "options": [
+              "tao o gumagawa",
+              "bagay na ginamit",
+              "lugar",
+              "panahon kung kailan ginawa ang kilos"
+            ],
+            "correct_answer": "tao o gumagawa"
+          },
+          {
+            "question": "\"Ipinansalok ni Nanay ang sandok sa sabaw.\" Ano ang ginamit?",
+            "options": [
+              "sandok",
+              "sabaw",
+              "Nanay",
+              "ang mangkok na pinaglagyan ng sabaw"
+            ],
+            "correct_answer": "sandok"
+          },
+          {
+            "question": "Alin ang tamang anyo ng \"ipang-\" + \"sulat\"?",
+            "options": [
+              "ipangsulat",
+              "isulat",
+              "sumulat",
+              "nagsusulat nang mabilis sa papel"
+            ],
+            "correct_answer": "ipangsulat"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Rotation** (24 h) → day and night\n- **Revolution** (365¼ days) → one year\n- Moon revolves around Earth (~27 days), reflects sunlight, shows **phases**\n- Model: lamp = Sun, ball = Earth, small ball = Moon\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What does \"rotate\" mean?",
+            "options": [
+              "spin on an axis",
+              "move around the Sun",
+              "stay still",
+              "become bigger and brighter at night"
+            ],
+            "correct_answer": "spin on an axis"
+          },
+          {
+            "question": "What causes a year?",
+            "options": [
+              "Earth's revolution",
+              "Earth's rotation",
+              "the Moon's phases",
+              "the Sun spinning once on its own axis"
+            ],
+            "correct_answer": "Earth's revolution"
+          },
+          {
+            "question": "About how long does the Moon take to go around Earth?",
+            "options": [
+              "27 days",
+              "24 hours",
+              "365 days",
+              "one hour, from start to finish"
+            ],
+            "correct_answer": "27 days"
+          },
+          {
+            "question": "Which phase shows no lit side to us?",
+            "options": [
+              "new moon",
+              "full moon",
+              "gibbous",
+              "half moon, when it looks like a letter D"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "Where does moonlight come from?",
+            "options": [
+              "the Sun",
+              "the Moon itself",
+              "Earth's lamps",
+              "fire burning inside the Moon's big craters"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "In a model, which object is the small ball?",
+            "options": [
+              "the Moon",
+              "the Sun",
+              "Earth",
+              "a comet"
+            ],
+            "correct_answer": "the Moon"
+          },
+          {
+            "question": "Which side of Earth has daytime?",
+            "options": [
+              "the side facing the Sun",
+              "the side facing away",
+              "the top only",
+              "the side that faces the Moon at all times"
+            ],
+            "correct_answer": "the side facing the Sun"
+          },
+          {
+            "question": "What is an orbit?",
+            "options": [
+              "the path around an object",
+              "a type of star",
+              "the Moon's light",
+              "a storm"
+            ],
+            "correct_answer": "the path around an object"
+          },
+          {
+            "question": "Which moves around the Sun?",
+            "options": [
+              "Earth",
+              "the Sun",
+              "nothing",
+              "only the Moon, while Earth stays still"
+            ],
+            "correct_answer": "Earth"
+          },
+          {
+            "question": "Why is it hotter at noon than at sunrise?",
+            "options": [
+              "Sunlight hits more directly",
+              "The Sun is closer",
+              "The Moon is gone",
+              "Earth stops spinning"
+            ],
+            "correct_answer": "Sunlight hits more directly"
+          },
+          {
+            "question": "During which phase can a solar eclipse happen?",
+            "options": [
+              "new moon",
+              "full moon",
+              "half moon",
+              "gibbous moon, when it is almost full"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "How long is one full day on Earth?",
+            "options": [
+              "24 hours",
+              "12 hours",
+              "27 days",
+              "365 days, the same as one full year"
+            ],
+            "correct_answer": "24 hours"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- **West Philippine Sea**: kanluran ng Pilipinas\n- **EEZ**: 200 nautical miles\n- **UNCLOS**: batas sa karagatan\n- **Arbitral Award**: Hulyo 12, 2016, pabor sa Pilipinas\n- Ipagtanggol sa **mapayapang paraan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ilang nautical miles ang EEZ ng isang bansa?",
+            "options": [
+              "200",
+              "12",
+              "100",
+              "500 mula sa pinakamalaking lungsod"
+            ],
+            "correct_answer": "200"
+          },
+          {
+            "question": "Ano ang buong pangalan ng EEZ?",
+            "options": [
+              "Exclusive Economic Zone",
+              "Extra Earth Zone",
+              "East Edge Zone",
+              "Every Economic Zone ng buong Asya"
+            ],
+            "correct_answer": "Exclusive Economic Zone"
+          },
+          {
+            "question": "Anong taon inilabas ang Arbitral Award?",
+            "options": [
+              "2016",
+              "1898",
+              "1946",
+              "1986, noong panahon ng EDSA"
+            ],
+            "correct_answer": "2016"
+          },
+          {
+            "question": "Anong batas ang pinagbatayan ng Arbitral Award?",
+            "options": [
+              "UNCLOS",
+              "Saligang Batas ng Japan",
+              "Batas Trapiko",
+              "batas ng barangay tungkol sa pangingisda"
+            ],
+            "correct_answer": "UNCLOS"
+          },
+          {
+            "question": "Anong likas na yaman ang nasa West Philippine Sea?",
+            "options": [
+              "isda, langis at gas",
+              "ginto at pilak",
+              "bigas at mais",
+              "mga bundok"
+            ],
+            "correct_answer": "isda, langis at gas"
+          },
+          {
+            "question": "Saang lungsod nagpasya ang Arbitral Tribunal?",
+            "options": [
+              "The Hague",
+              "Maynila",
+              "Beijing",
+              "Washington, sa gusali ng gobyerno"
+            ],
+            "correct_answer": "The Hague"
+          },
+          {
+            "question": "Ano ang soberanya?",
+            "options": [
+              "kapangyarihan sa teritoryo",
+              "uri ng barko",
+              "pangalan ng isla",
+              "buwis"
+            ],
+            "correct_answer": "kapangyarihan sa teritoryo"
+          },
+          {
+            "question": "Alin ang mapayapang paraan ng pagtatanggol?",
+            "options": [
+              "pakikipag-usap",
+              "pananakot",
+              "digmaan",
+              "pagbabanta sa ibang bansa sa social media"
+            ],
+            "correct_answer": "pakikipag-usap"
+          },
+          {
+            "question": "Sino ang higit na apektado kapag hindi makapangisda sa West Philippine Sea?",
+            "options": [
+              "mangingisdang Pilipino",
+              "mga artista",
+              "mga piloto",
+              "mga magsasaka"
+            ],
+            "correct_answer": "mangingisdang Pilipino"
+          },
+          {
+            "question": "Bakit mahalaga ang West Philippine Sea sa kalakalan?",
+            "options": [
+              "Daanan ito ng barko",
+              "Walang barko roon",
+              "Bawal ang barko",
+              "Doon ginagawa ang lahat ng eroplano sa mundo"
+            ],
+            "correct_answer": "Daanan ito ng barko"
+          },
+          {
+            "question": "Anong direksiyon mula sa Pilipinas ang West Philippine Sea?",
+            "options": [
+              "kanluran",
+              "silangan",
+              "hilaga lang",
+              "timog, malapit sa Australia"
+            ],
+            "correct_answer": "kanluran"
+          },
+          {
+            "question": "Paano makatutulong ang batang Pilipino?",
+            "options": [
+              "Alamin ang totoo",
+              "Magkalat ng tsismis",
+              "Huwag pansinin",
+              "Mang-away online ng mga tao mula sa ibang bansa"
+            ],
+            "correct_answer": "Alamin ang totoo"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Column/Bar** — compare · **Line** — change over time · **Pie** — parts of a whole\n- Steps: select data → Insert → choose chart → add titles\n- Good charts: title, axis labels, legend, few colors\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which chart is shaped like a circle cut into slices?",
+            "options": [
+              "pie chart",
+              "line chart",
+              "column chart",
+              "a table with rows and columns of numbers"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "Which chart uses dots joined by lines?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "column chart",
+              "a picture of a pizza cut into slices"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "Which chart uses tall rectangles?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "line chart",
+              "a circle that shows how big each part is"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "What do you click after selecting data?",
+            "options": [
+              "Insert",
+              "Delete",
+              "Print",
+              "File, then Close without saving"
+            ],
+            "correct_answer": "Insert"
+          },
+          {
+            "question": "What tells readers what each color stands for?",
+            "options": [
+              "legend",
+              "title",
+              "cell",
+              "the number at the bottom right of the sheet"
+            ],
+            "correct_answer": "legend"
+          },
+          {
+            "question": "You want to show the weight of a puppy each month. Which chart?",
+            "options": [
+              "line chart",
+              "pie chart",
+              "no chart",
+              "a pie chart showing one slice per month"
+            ],
+            "correct_answer": "line chart"
+          },
+          {
+            "question": "You want to compare scores of 5 teams. Which chart?",
+            "options": [
+              "column chart",
+              "pie chart",
+              "line chart",
+              "a line chart where each team is a dot on one line"
+            ],
+            "correct_answer": "column chart"
+          },
+          {
+            "question": "You want to show which fruits classmates like best, as parts of the class. Which chart?",
+            "options": [
+              "pie chart",
+              "line chart",
+              "table",
+              "a line chart going up from left to right"
+            ],
+            "correct_answer": "pie chart"
+          },
+          {
+            "question": "What is missing if readers can't tell what the chart is about?",
+            "options": [
+              "a title",
+              "a color",
+              "a border",
+              "more numbers in the cells beside the chart"
+            ],
+            "correct_answer": "a title"
+          },
+          {
+            "question": "Which is a BAD chart habit?",
+            "options": [
+              "Using too many colors",
+              "Adding a title",
+              "Labeling axes",
+              "Picking a good chart"
+            ],
+            "correct_answer": "Using too many colors"
+          },
+          {
+            "question": "Why use a chart instead of only a table?",
+            "options": [
+              "It is easier to see patterns",
+              "It hides the numbers",
+              "It is always longer",
+              "Charts can't print"
+            ],
+            "correct_answer": "It is easier to see patterns"
+          },
+          {
+            "question": "What are axis titles for?",
+            "options": [
+              "to name what each axis shows",
+              "to color the chart",
+              "to add slices",
+              "to make it move"
+            ],
+            "correct_answer": "to name what each axis shows"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- **DC**: iisang direksiyon; baterya, power bank, solar\n- **AC**: pabalik-balik; saksakan sa bahay (220 V, 60 Hz)\n- **Charger/adapter**: AC → DC\n- Huwag hawakan ang saksakan nang basa ang kamay\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Paano dumadaloy ang DC?",
+            "options": [
+              "iisang direksiyon",
+              "pabalik-balik",
+              "paikot-ikot",
+              "pataas at pababa"
+            ],
+            "correct_answer": "iisang direksiyon"
+          },
+          {
+            "question": "Alin ang pinanggagalingan ng AC?",
+            "options": [
+              "saksakan sa bahay",
+              "baterya ng relo",
+              "power bank",
+              "maliit na baterya ng laruang kotse"
+            ],
+            "correct_answer": "saksakan sa bahay"
+          },
+          {
+            "question": "Alin ang gumagamit ng baterya (DC)?",
+            "options": [
+              "remote control",
+              "ref",
+              "washing machine",
+              "malaking electric fan na nakasaksak"
+            ],
+            "correct_answer": "remote control"
+          },
+          {
+            "question": "Anong uri ng kuryente ang ginagamit ng plantsa sa bahay?",
+            "options": [
+              "AC",
+              "DC",
+              "wala",
+              "kuryenteng galing sa baterya ng relo"
+            ],
+            "correct_answer": "AC"
+          },
+          {
+            "question": "Ano ang ginagawa ng adapter ng laptop?",
+            "options": [
+              "AC → DC",
+              "DC → AC",
+              "nagpapalamig",
+              "nagpapalakas ng WiFi sa buong bahay"
+            ],
+            "correct_answer": "AC → DC"
+          },
+          {
+            "question": "Ano ang \"Hz\" sa 60 Hz?",
+            "options": [
+              "bilis ng pagbalik-balik",
+              "bigat",
+              "kulay",
+              "haba ng kawad"
+            ],
+            "correct_answer": "bilis ng pagbalik-balik"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "baterya — DC",
+              "baterya — AC",
+              "saksakan — DC",
+              "solar panel — AC na pabalik-balik"
+            ],
+            "correct_answer": "baterya — DC"
+          },
+          {
+            "question": "Bakit mas mapanganib ang kuryente sa saksakan kaysa sa baterya ng relo?",
+            "options": [
+              "Mas mataas ang volts",
+              "Mas maliit ito",
+              "Mas malamig ito",
+              "May kulay ito"
+            ],
+            "correct_answer": "Mas mataas ang volts"
+          },
+          {
+            "question": "Ano ang dapat gawin bago hawakan ang plug?",
+            "options": [
+              "Patuyuin ang kamay",
+              "Basain ang kamay",
+              "Hilahin ang kawad",
+              "Hawakan ang tubig sa gripo habang nagsasaksak"
+            ],
+            "correct_answer": "Patuyuin ang kamay"
+          },
+          {
+            "question": "Paano hinuhugot nang tama ang plug?",
+            "options": [
+              "Hawakan ang plug",
+              "Hilahin ang kawad",
+              "Sipain ito",
+              "Hilahin nang malakas ang dulo ng kawad mula sa malayo"
+            ],
+            "correct_answer": "Hawakan ang plug"
+          },
+          {
+            "question": "Anong uri ng kuryente ang nasa power bank?",
+            "options": [
+              "DC",
+              "AC",
+              "wala",
+              "pabalik-balik na kuryente mula sa poste"
+            ],
+            "correct_answer": "DC"
+          },
+          {
+            "question": "Ilang volts ang karaniwang baterya ng remote (AA)?",
+            "options": [
+              "1.5",
+              "220",
+              "110",
+              "60, katulad ng hertz sa saksakan"
+            ],
+            "correct_answer": "1.5"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- **Pananagutan**: akuin ang resulta ng ginawa\n- Aminin · huwag isisi sa iba · humingi ng tawad · ayusin · matuto\n- Bago kumilos: *Sino ang maaapektuhan?*\n- Bunga: **tiwala** ng iba\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa pananagutan sa pagkakamali?",
+            "options": [
+              "aminin",
+              "magtago",
+              "isisi sa iba",
+              "maghintay hanggang may makahuli sa iyo"
+            ],
+            "correct_answer": "aminin"
+          },
+          {
+            "question": "Natapakan mo ang halaman ng kapitbahay. Ano ang tama?",
+            "options": [
+              "Humingi ng tawad at tumulong",
+              "Tumakbo palayo",
+              "Isisi sa aso",
+              "Magkunwaring wala kang alam tungkol dito"
+            ],
+            "correct_answer": "Humingi ng tawad at tumulong"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pananagutan?",
+            "options": [
+              "Pinalitan ang nasirang lapis",
+              "Itinago ang nasirang lapis",
+              "Isinisi sa katabi",
+              "Sinabing sira na ang lapis bago pa niya ito hiniram"
+            ],
+            "correct_answer": "Pinalitan ang nasirang lapis"
+          },
+          {
+            "question": "Bakit hindi dapat isisi sa iba ang sariling pagkakamali?",
+            "options": [
+              "Hindi ito makatarungan",
+              "Mas madali ito",
+              "Walang makakaalam",
+              "May premyo ito"
+            ],
+            "correct_answer": "Hindi ito makatarungan"
+          },
+          {
+            "question": "Ano ang mabuting bunga ng pananagutan?",
+            "options": [
+              "tiwala",
+              "away",
+              "parusa",
+              "pagkawala ng lahat ng kaibigan sa paaralan"
+            ],
+            "correct_answer": "tiwala"
+          },
+          {
+            "question": "Ano ang dapat itanong bago gumawa ng isang bagay?",
+            "options": [
+              "Ano ang mangyayari?",
+              "Sino ang manonood?",
+              "Magkano ito?",
+              "Paano iiwas?"
+            ],
+            "correct_answer": "Ano ang mangyayari?"
+          },
+          {
+            "question": "Nahuli ka sa pagpasa ng proyekto dahil naglaro ka. Ano ang tamang sabihin?",
+            "options": [
+              "\"Kasalanan ko po.\"",
+              "\"Nawala ang kuryente.\"",
+              "\"Kinuha ng kapatid ko.\"",
+              "\"Hindi ninyo po kasi sinabi ang petsa nang malinaw sa amin.\""
+            ],
+            "correct_answer": "\"Kasalanan ko po.\""
+          },
+          {
+            "question": "Paano mo maipapakitang natuto ka sa pagkakamali?",
+            "options": [
+              "Hindi na uulitin",
+              "Uulitin bukas",
+              "Kakalimutan agad",
+              "Ikukuwento ito"
+            ],
+            "correct_answer": "Hindi na uulitin"
+          },
+          {
+            "question": "Ano ang taos-pusong paghingi ng tawad?",
+            "options": [
+              "totoo sa loob",
+              "pabiro",
+              "napilitan lang",
+              "sinabi lang habang nakatalikod at naglalaro ng cellphone"
+            ],
+            "correct_answer": "totoo sa loob"
+          },
+          {
+            "question": "Alin ang HINDI pananagutan?",
+            "options": [
+              "Magsinungaling para makaiwas",
+              "Aminin ang mali",
+              "Ayusin ang nasira",
+              "Humingi ng tawad sa taong nasaktan nang taos-puso"
+            ],
+            "correct_answer": "Magsinungaling para makaiwas"
+          },
+          {
+            "question": "Bakit nagiging mas matatag ang batang may pananagutan?",
+            "options": [
+              "Natututo siya sa mali",
+              "Hindi siya nagkakamali",
+              "Lagi siyang pinupuri",
+              "Dahil may tumutulong sa kanyang magtago ng mali araw-araw"
+            ],
+            "correct_answer": "Natututo siya sa mali"
+          },
+          {
+            "question": "Anong pagpapahalaga ang pananagutan?",
+            "options": [
+              "katapatan",
+              "kaduwagan",
+              "pagsisinungaling",
+              "pagmamataas at pagmamayabang sa mga kaklase"
+            ],
+            "correct_answer": "katapatan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Form** = plan of a song, named with letters\n- **Binary** = **AB** (often AABB)\n- **Ternary** = **ABA** (A comes back)\n- Listen: new melody = B · first melody returns = ABA\n\nKeep listening! 🌟",
+        "quiz": [
+          {
+            "question": "What do letters like A and B show in music?",
+            "options": [
+              "sections of a song",
+              "the singer's name",
+              "the volume",
+              "the band size"
+            ],
+            "correct_answer": "sections of a song"
+          },
+          {
+            "question": "Which form has two sections?",
+            "options": [
+              "binary",
+              "ternary",
+              "unison",
+              "ternary, because three is bigger than two"
+            ],
+            "correct_answer": "binary"
+          },
+          {
+            "question": "Which form has A, then B, then A again?",
+            "options": [
+              "ternary",
+              "binary",
+              "rondo",
+              "binary, with the first part played twice"
+            ],
+            "correct_answer": "ternary"
+          },
+          {
+            "question": "A song goes A B A. How many DIFFERENT melodies does it have?",
+            "options": [
+              "2",
+              "3",
+              "1",
+              "4, counting the ending as a new part"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "What does \"contrast\" mean in musical form?",
+            "options": [
+              "a part that sounds different",
+              "the same melody",
+              "a pause",
+              "the loudest note"
+            ],
+            "correct_answer": "a part that sounds different"
+          },
+          {
+            "question": "A song goes A A B B. Which form?",
+            "options": [
+              "binary",
+              "ternary",
+              "unison",
+              "ternary, because it has more than two letters"
+            ],
+            "correct_answer": "binary"
+          },
+          {
+            "question": "Which part of ABA form is the \"return\"?",
+            "options": [
+              "the last A",
+              "the B",
+              "the first A",
+              "the silence between the parts of the song"
+            ],
+            "correct_answer": "the last A"
+          },
+          {
+            "question": "What should you listen for first when finding the form?",
+            "options": [
+              "the first melody",
+              "the tempo",
+              "the lyrics only",
+              "the crowd"
+            ],
+            "correct_answer": "the first melody"
+          },
+          {
+            "question": "\"Twinkle, Twinkle, Little Star\" returns to its first tune. Which form is it?",
+            "options": [
+              "ABA",
+              "AB",
+              "AAA",
+              "ABC, since every line is different"
+            ],
+            "correct_answer": "ABA"
+          },
+          {
+            "question": "Why do composers use form?",
+            "options": [
+              "to organize music",
+              "to make songs silent",
+              "to stop singing",
+              "to make sure no melody is ever heard more than once"
+            ],
+            "correct_answer": "to organize music"
+          },
+          {
+            "question": "A song has only one melody repeated. Which letters show it?",
+            "options": [
+              "AAA",
+              "AB",
+              "ABA",
+              "ABCD, one letter for each verse sung"
+            ],
+            "correct_answer": "AAA"
+          },
+          {
+            "question": "In binary form, does the A section return at the end?",
+            "options": [
+              "no",
+              "yes",
+              "always twice",
+              "yes, and it is always played louder the second time"
+            ],
+            "correct_answer": "no"
+          }
+        ]
+      }
+    }
+  }
+}
