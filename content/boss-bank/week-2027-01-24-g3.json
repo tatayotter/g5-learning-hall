@@ -1,0 +1,63 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-24",
+  "term": 3,
+  "subjects": {
+    "English": { "topic": "Demonstrative Pronouns", "questions": [
+      { "tier": 1, "question": "You hold one ball. \"___ is my ball.\"", "options": ["This", "Those", "These", "That"], "correct_answer": "This" },
+      { "tier": 1, "question": "Boats are far out at sea. \"___ are boats.\"", "options": ["Those", "These", "This", "That"], "correct_answer": "Those" },
+      { "tier": 2, "question": "Which word is for MANY things NEAR you?", "options": ["these", "those", "that", "this"], "correct_answer": "these" },
+      { "tier": 2, "question": "Which sentence is correct?", "options": ["That is my school.", "That are my school.", "Those is my school.", "These is my school."], "correct_answer": "That is my school." },
+      { "tier": 3, "question": "You point at mangoes on a tall, far tree. What do you say?", "options": ["\"Those are mangoes.\"", "\"These are mangoes.\"", "\"This is mangoes.\"", "\"That are the mangoes up there.\""], "correct_answer": "\"Those are mangoes.\"" },
+      { "tier": 3, "question": "Which pair is correct?", "options": ["this — these", "this — those", "that — these", "these — that one over there"], "correct_answer": "this — these" }
+    ] },
+    "Mathematics": { "topic": "Two-Step Division Word Problems with Money", "questions": [
+      { "tier": 1, "question": "What is (₱30 + ₱10) ÷ 4?", "options": ["₱10", "₱40", "₱4", "₱20"], "correct_answer": "₱10" },
+      { "tier": 1, "question": "What is (₱70 − ₱14) ÷ 7?", "options": ["₱8", "₱56", "₱10", "₱7"], "correct_answer": "₱8" },
+      { "tier": 2, "question": "Kim has ₱25. Dad gives her ₱35. She shares it equally with 6 kids. How much does each get?", "options": ["₱10", "₱6", "₱60", "₱12"], "correct_answer": "₱10" },
+      { "tier": 2, "question": "Jun had ₱90. He bought a ₱18 toy. He saves the rest equally for 8 days. How much each day?", "options": ["₱9", "₱8", "₱72", "₱10"], "correct_answer": "₱9" },
+      { "tier": 3, "question": "Four kids each have ₱12. They pool their money and buy 6 same-priced juices. How much is one juice?", "options": ["₱8", "₱12", "₱48", "₱6"], "correct_answer": "₱8" },
+      { "tier": 3, "question": "A pack of 5 erasers costs ₱35. Ana buys 3 erasers and pays with ₱50. What is her change?", "options": ["₱29", "₱21", "₱15", "₱7"], "correct_answer": "₱29" }
+    ] },
+    "Filipino": { "topic": "Pang-angkop: na, -ng, -g", "questions": [
+      { "tier": 1, "question": "Alin ang tama?", "options": ["mabait na bata", "mabaitng bata", "mabaitg bata", "mabait ng bata"], "correct_answer": "mabait na bata" },
+      { "tier": 1, "question": "Ano ang tawag sa na, -ng at -g?", "options": ["pang-angkop", "pandiwa", "pangngalan", "pang-uri na naglalarawan"], "correct_answer": "pang-angkop" },
+      { "tier": 2, "question": "Alin ang tama?", "options": ["malakas na hangin", "malakasng hangin", "malakasg hangin", "malakas ng hangin"], "correct_answer": "malakas na hangin" },
+      { "tier": 2, "question": "Buuin: \"masaya___ pamilya\"", "options": ["-ng (masayang)", "na", "-g", "ay"], "correct_answer": "-ng (masayang)" },
+      { "tier": 3, "question": "Buuin: \"huwaran___ mag-aaral\"", "options": ["-g (huwarang)", "na", "-ng", "sa"], "correct_answer": "-g (huwarang)" },
+      { "tier": 3, "question": "Alin ang may maling pang-angkop?", "options": ["masipagng magsasaka", "masipag na magsasaka", "magandang tanawin", "luntiang palayan"], "correct_answer": "masipagng magsasaka" }
+    ] },
+    "Science": { "topic": "Useful Things Made from Earth Materials", "questions": [
+      { "tier": 1, "question": "What is a palayok made of?", "options": ["clay", "glass", "metal", "sand and leaves"], "correct_answer": "clay" },
+      { "tier": 1, "question": "Glass is made from ___.", "options": ["sand", "soil", "clay", "wood from trees"], "correct_answer": "sand" },
+      { "tier": 2, "question": "Which is made from metal?", "options": ["a nail", "a brick", "a pot", "a window made of glass"], "correct_answer": "a nail" },
+      { "tier": 2, "question": "What do farmers use soil for?", "options": ["growing food", "making glass", "making wires", "making shiny rings"], "correct_answer": "growing food" },
+      { "tier": 3, "question": "Which pair is correct?", "options": ["clay — brick", "sand — wire", "soil — ring", "metal — glass window"], "correct_answer": "clay — brick" },
+      { "tier": 3, "question": "Why should we recycle glass and metal?", "options": ["So Earth's materials last", "To make more trash", "To waste them", "So we can throw away more"], "correct_answer": "So Earth's materials last" }
+    ] },
+    "Makabansa": { "topic": "Mga Pambansang Sagisag", "questions": [
+      { "tier": 1, "question": "Ano ang pambansang bulaklak?", "options": ["Sampaguita", "Rosas", "Santan", "Gumamelang pula"], "correct_answer": "Sampaguita" },
+      { "tier": 1, "question": "Ano ang pambansang hayop?", "options": ["kalabaw", "aso", "baka", "kabayong mabilis"], "correct_answer": "kalabaw" },
+      { "tier": 2, "question": "Ano ang pambansang puno?", "options": ["Narra", "Niyog", "Akasya", "Punong mangga sa bakuran"], "correct_answer": "Narra" },
+      { "tier": 2, "question": "Ano ang pambansang isda?", "options": ["bangus", "tilapia", "dilis", "galunggong na prito"], "correct_answer": "bangus" },
+      { "tier": 3, "question": "Alin ang tamang pares?", "options": ["Philippine Eagle — ibon", "mangga — isda", "Narra — bulaklak", "kalabaw — pambansang puno"], "correct_answer": "Philippine Eagle — ibon" },
+      { "tier": 3, "question": "Bakit mahalaga ang mga pambansang sagisag?", "options": ["Kumakatawan sila sa bansa", "Laruan sila", "Pagkain sila", "Para lang sa mga turista sila"], "correct_answer": "Kumakatawan sila sa bansa" }
+    ] },
+    "Computer": { "topic": "Adding a Picture to Your Work", "questions": [
+      { "tier": 1, "question": "Which menu has Pictures?", "options": ["Insert", "File", "View", "Help Center"], "correct_answer": "Insert" },
+      { "tier": 1, "question": "How do you move a picture?", "options": ["drag it", "delete it", "print it", "type its name in the box"], "correct_answer": "drag it" },
+      { "tier": 2, "question": "Which handle resizes a picture without stretching?", "options": ["corner handle", "side handle", "top bar", "the scroll bar on the right"], "correct_answer": "corner handle" },
+      { "tier": 2, "question": "Your story is about rain. Which picture fits BEST?", "options": ["an umbrella in rain", "a hot desert", "a pizza", "a birthday cake with candles"], "correct_answer": "an umbrella in rain" },
+      { "tier": 3, "question": "Your picture covers your words. What should you do?", "options": ["make it smaller", "make it bigger", "add more pictures", "delete all of your words"], "correct_answer": "make it smaller" },
+      { "tier": 3, "question": "What should you do before using a picture from the internet?", "options": ["Ask a grown-up", "Use any picture", "Ask a stranger", "Click every pop-up you see"], "correct_answer": "Ask a grown-up" }
+    ] },
+    "GMRC": { "topic": "Pakikibahagi sa Gawaing Pampananampalataya", "questions": [
+      { "tier": 1, "question": "Paano kumilos sa lugar-sambahan?", "options": ["tahimik", "maingay", "tumatakbo", "naglalaro ng habulan"], "correct_answer": "tahimik" },
+      { "tier": 1, "question": "Ano ang ginagawa ng pamilya nang sama-sama?", "options": ["nagdarasal", "nag-aaway", "nagtataguan", "nagsisigawan sa isa't isa"], "correct_answer": "nagdarasal" },
+      { "tier": 2, "question": "Iba ang relihiyon ng kaibigan mo. Ano ang gagawin mo?", "options": ["Igalang siya", "Pagtawanan", "Iwasan", "Sabihing mali ang paniniwala niya"], "correct_answer": "Igalang siya" },
+      { "tier": 2, "question": "May paglilinis sa sambahan. Ano ang gagawin mo?", "options": ["Tumulong", "Magtago", "Magkalat", "Umuwi agad nang walang paalam"], "correct_answer": "Tumulong" },
+      { "tier": 3, "question": "Ano ang mabuting bunga ng sama-samang pagdarasal ng pamilya?", "options": ["mas malapit na pamilya", "mas maraming away", "mas tamad", "mas maingay na bahay"], "correct_answer": "mas malapit na pamilya" },
+      { "tier": 3, "question": "Anong ugali ang natututuhan sa pagbabahagi sa nangangailangan?", "options": ["pagiging mapagbigay", "pagiging madamot", "pagiging tamad", "pagiging maingay sa lahat ng oras"], "correct_answer": "pagiging mapagbigay" }
+    ] }
+  }
+}
