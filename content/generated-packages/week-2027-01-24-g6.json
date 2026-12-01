@@ -1,0 +1,2288 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-24",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧐 English — Fact vs. Opinion\n\nAfter spotting propaganda, it's important to tell **facts** from **opinions**! ⚖️\n\n## ✅ Fact\nA statement that can be **proven** true or false.\n- *Mount Apo is the highest mountain in the Philippines.*\n- *The Philippines has more than 7,000 islands.*\n\n## 💭 Opinion\nA statement of **belief, feeling or judgment**. It **cannot be proven**.\n- *Mount Apo is the most beautiful mountain.*\n- *Adobo is the best dish.*\n\n## 🔍 Clue Words for Opinions\n**best, worst, beautiful, ugly, should, I think, I believe, in my opinion, delicious, boring**\n\n## 🧪 Test\nAsk: **Can I check this in a reliable source?**\n- Yes → **fact**\n- No, it depends on the person → **opinion**\n\n**Key words:** fact, opinion, prove, reliable source, clue words",
+        "quiz": [
+          {
+            "question": "What is a fact?",
+            "options": [
+              "a statement that can be proven",
+              "a feeling",
+              "a guess",
+              "something that everyone happens to like very much"
+            ],
+            "correct_answer": "a statement that can be proven"
+          },
+          {
+            "question": "What is an opinion?",
+            "options": [
+              "a belief or feeling",
+              "a proven statement",
+              "a number",
+              "a date from a history book"
+            ],
+            "correct_answer": "a belief or feeling"
+          },
+          {
+            "question": "Which is a fact?",
+            "options": [
+              "The Philippines has more than 7,000 islands.",
+              "The Philippines is the best country.",
+              "Beaches are more fun than mountains.",
+              "Everyone should visit Boracay."
+            ],
+            "correct_answer": "The Philippines has more than 7,000 islands."
+          },
+          {
+            "question": "Which is an opinion?",
+            "options": [
+              "Sinigang is the most delicious soup.",
+              "Sinigang is a sour soup.",
+              "Sinigang often uses tamarind.",
+              "Sinigang is a Filipino dish."
+            ],
+            "correct_answer": "Sinigang is the most delicious soup."
+          },
+          {
+            "question": "Which word is a clue for an opinion?",
+            "options": [
+              "best",
+              "measured",
+              "recorded",
+              "located in the north"
+            ],
+            "correct_answer": "best"
+          },
+          {
+            "question": "\"Mount Apo is in Mindanao.\" Is this a fact or opinion?",
+            "options": [
+              "fact",
+              "opinion",
+              "both",
+              "neither, because it is a question"
+            ],
+            "correct_answer": "fact"
+          },
+          {
+            "question": "\"I think math is fun.\" Is this a fact or opinion?",
+            "options": [
+              "opinion",
+              "fact",
+              "both",
+              "a fact, because it uses the word math"
+            ],
+            "correct_answer": "opinion"
+          },
+          {
+            "question": "How can you check if a statement is a fact?",
+            "options": [
+              "look it up in a reliable source",
+              "ask if people like it",
+              "see if it sounds nice and has big words",
+              "count its words"
+            ],
+            "correct_answer": "look it up in a reliable source"
+          },
+          {
+            "question": "Which sentence mixes a fact and an opinion?",
+            "options": [
+              "Manila is the capital, and it is the most exciting city.",
+              "Manila is the capital.",
+              "Manila is in Luzon.",
+              "Manila has many people."
+            ],
+            "correct_answer": "Manila is the capital, and it is the most exciting city."
+          },
+          {
+            "question": "Why is it important to tell facts from opinions?",
+            "options": [
+              "to make wise decisions",
+              "to read faster",
+              "to win every argument",
+              "to never listen to anyone else's ideas"
+            ],
+            "correct_answer": "to make wise decisions"
+          },
+          {
+            "question": "Change this fact into an opinion: \"The jeepney is a public vehicle.\"",
+            "options": [
+              "The jeepney is the coolest vehicle.",
+              "The jeepney carries passengers.",
+              "The jeepney has a driver.",
+              "The jeepney runs on diesel fuel every day."
+            ],
+            "correct_answer": "The jeepney is the coolest vehicle."
+          },
+          {
+            "question": "An ad says, \"Our shoes are the most comfortable!\" What is this?",
+            "options": [
+              "opinion",
+              "fact",
+              "a proven number",
+              "a scientific result from many careful tests"
+            ],
+            "correct_answer": "opinion"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔢 Mathematics — Common Factors and GCF\n\nRemember how we simplified ratios? We used the **GCF**! Let's master it. 🎯\n\n## 🧩 Factors\nNumbers that **divide evenly** into a number.\n- Factors of 12: **1, 2, 3, 4, 6, 12**\n- Factors of 18: **1, 2, 3, 6, 9, 18**\n\n## 🤝 Common Factors\nFactors **both** numbers share: **1, 2, 3, 6**\n\n## 🏆 GCF (Greatest Common Factor)\nThe **biggest** common factor: **6**\n\n## 🌳 Another Way: Prime Factorization\n- 12 = 2 × 2 × 3\n- 18 = 2 × 3 × 3\n- Common primes: 2 × 3 = **6**\n\n## 🍬 Real Life\nYou have 12 chocolates and 18 candies. What's the **most** bags you can make with the **same** mix in each? **6 bags**!\n\n**Key words:** factor, common factor, GCF, prime factorization",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Find the GCF of 12 and 18",
+          "steps": [
+            {
+              "label": "List factors of 12",
+              "detail": "1, 2, 3, 4, 6, 12"
+            },
+            {
+              "label": "List factors of 18",
+              "detail": "1, 2, 3, 6, 9, 18"
+            },
+            {
+              "label": "Find common factors",
+              "detail": "1, 2, 3, 6"
+            },
+            {
+              "label": "Pick the greatest",
+              "detail": "GCF = 6"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What are the factors of 8?",
+            "options": [
+              "1, 2, 4, 8",
+              "1, 3, 8",
+              "2, 4, 6, 8",
+              "8, 16, 24"
+            ],
+            "correct_answer": "1, 2, 4, 8"
+          },
+          {
+            "question": "What does GCF stand for?",
+            "options": [
+              "Greatest Common Factor",
+              "Great Counting Factor",
+              "Grand Common Fraction",
+              "Greatest Common Fraction"
+            ],
+            "correct_answer": "Greatest Common Factor"
+          },
+          {
+            "question": "What are the common factors of 6 and 9?",
+            "options": [
+              "1, 3",
+              "1, 2, 3",
+              "3, 6, 9",
+              "1, 9"
+            ],
+            "correct_answer": "1, 3"
+          },
+          {
+            "question": "What is the GCF of 8 and 12?",
+            "options": [
+              "4",
+              "2",
+              "8",
+              "24"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What is the GCF of 15 and 25?",
+            "options": [
+              "5",
+              "3",
+              "15",
+              "75"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "What is the GCF of 7 and 13?",
+            "options": [
+              "1",
+              "7",
+              "13",
+              "91"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "What is the GCF of 16 and 24?",
+            "options": [
+              "8",
+              "4",
+              "2",
+              "48"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "12 = 2 × 2 × 3 and 20 = 2 × 2 × 5. What is the GCF?",
+            "options": [
+              "4",
+              "2",
+              "6",
+              "60"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Which number is a factor of EVERY whole number?",
+            "options": [
+              "1",
+              "0",
+              "2",
+              "10"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "You have 20 pencils and 30 erasers. What is the most kits you can make with the same items in each?",
+            "options": [
+              "10",
+              "5",
+              "50",
+              "60"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Same problem. How many pencils go in each kit?",
+            "options": [
+              "2",
+              "3",
+              "10",
+              "5"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "How is the GCF used with fractions?",
+            "options": [
+              "to simplify them",
+              "to add 1",
+              "to make them bigger",
+              "to change them into decimals with many places"
+            ],
+            "correct_answer": "to simplify them"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🏠 Filipino — Kaganapan ng Pandiwa: Sanhi at Ganapan\n\nNatutuhan na natin ang **layon** at **gamit**. Ngayon, dalawa pa: **sanhi** at **ganapan**! 🎯\n\n## ❓ Kaganapang Sanhi\nAng simuno ay ang **dahilan** o **sanhi** ng kilos.\n- Panlapi: **ika-**, **ikina-**\n- *Ikinatuwa ni Ana ang **regalo**.* (Ang regalo ang dahilan ng tuwa.)\n- *Ikinalungkot ng bata ang **pag-alis** ng kaibigan.*\n- Tanong: **Bakit?**\n\n## 📍 Kaganapang Ganapan\nAng simuno ay ang **lugar** kung saan ginawa ang kilos.\n- Panlapi: **-an**, **-han**, **pag-...-an**\n- *Pinaglutuan ni Nanay ang **kawali**.*\n- *Tinaniman ni Lolo ang **bakuran**.*\n- Tanong: **Saan?**\n\n**Mahahalagang salita:** kaganapang sanhi, kaganapang ganapan, ika-, -an",
+        "quiz": [
+          {
+            "question": "Ano ang simuno sa kaganapang sanhi?",
+            "options": [
+              "dahilan ng kilos",
+              "lugar ng kilos",
+              "gumagawa",
+              "bagay na ginamit sa kilos"
+            ],
+            "correct_answer": "dahilan ng kilos"
+          },
+          {
+            "question": "Ano ang simuno sa kaganapang ganapan?",
+            "options": [
+              "lugar ng kilos",
+              "dahilan",
+              "gumagawa",
+              "kasangkapang ginamit sa paggawa"
+            ],
+            "correct_answer": "lugar ng kilos"
+          },
+          {
+            "question": "Anong panlapi ang karaniwan sa kaganapang sanhi?",
+            "options": [
+              "ika- / ikina-",
+              "um-",
+              "mag-",
+              "ipang- o ipan- sa unahan"
+            ],
+            "correct_answer": "ika- / ikina-"
+          },
+          {
+            "question": "\"Ikinatuwa ni Ana ang regalo.\" Ano ang simuno?",
+            "options": [
+              "regalo",
+              "Ana",
+              "ikinatuwa",
+              "tuwa"
+            ],
+            "correct_answer": "regalo"
+          },
+          {
+            "question": "\"Tinaniman ni Lolo ang bakuran.\" Anong kaganapan ito?",
+            "options": [
+              "ganapan",
+              "sanhi",
+              "tagaganap",
+              "gamit"
+            ],
+            "correct_answer": "ganapan"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng kaganapang sanhi?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Sino?",
+              "Ano ang ginamit?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng kaganapang ganapan?",
+            "options": [
+              "Saan?",
+              "Bakit?",
+              "Sino?",
+              "Kailan?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "\"Pinaglutuan ni Nanay ang kawali.\" Ano ang simuno?",
+            "options": [
+              "kawali",
+              "Nanay",
+              "pinaglutuan",
+              "luto"
+            ],
+            "correct_answer": "kawali"
+          },
+          {
+            "question": "Alin ang nasa kaganapang sanhi?",
+            "options": [
+              "Ikinagalit ni Tatay ang kalat.",
+              "Nilinis ni Tatay ang kalat.",
+              "Naglinis si Tatay.",
+              "Pinaglinisan ni Tatay ang sala."
+            ],
+            "correct_answer": "Ikinagalit ni Tatay ang kalat."
+          },
+          {
+            "question": "Alin ang nasa kaganapang ganapan?",
+            "options": [
+              "Sinulatan ni Ben ang pisara.",
+              "Sumulat si Ben.",
+              "Ikinatuwa ni Ben ang sulat.",
+              "Ipinangsulat ni Ben ang yeso."
+            ],
+            "correct_answer": "Sinulatan ni Ben ang pisara."
+          },
+          {
+            "question": "Buuin sa kaganapang sanhi: \"___ ng mga tao ang malakas na ulan.\"",
+            "options": [
+              "Ikinatakot",
+              "Natakot",
+              "Tinakot",
+              "Pinagtakutan"
+            ],
+            "correct_answer": "Ikinatakot"
+          },
+          {
+            "question": "\"Pinagdausan ng pulong ang barangay hall.\" Ano ang lugar?",
+            "options": [
+              "barangay hall",
+              "pulong",
+              "pinagdausan",
+              "ng"
+            ],
+            "correct_answer": "barangay hall"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ✨ Science — Constellations and Indigenous Sky Lore\n\nAfter learning how the Sun, Earth and Moon move, let's look at the **stars**! 🌌\n\n## ⭐ What Is a Constellation?\nA **group of stars** that forms a **pattern** or picture in the sky.\n- **Orion** (the Hunter) — has 3 stars in a row called **Orion's Belt**\n- **Big Dipper** — looks like a **ladle**; points to **Polaris** (North Star)\n- **Southern Cross** (Crux) — seen in the Philippines; points **south**\n- **Pleiades** — a small cluster of bright stars\n\n## 🌾 Indigenous Sky Lore (Filipino Star Knowledge)\nOur ancestors used stars as a **calendar** and **guide**:\n- **Moroporo / Mapulon** (Pleiades) — when it appears before dawn, it's time to **plant rice**\n- **Balatik** (Orion's Belt area) — seen as a **trap** for animals; also a sign for **planting**\n- Sailors used stars to **navigate** the seas\n\n## 🔄 Why Do Constellations Seem to Move?\nBecause **Earth rotates** (nightly) and **revolves** (seasons).\n\n**Key words:** constellation, Orion, Southern Cross, Polaris, Balatik, Moroporo",
+        "quiz": [
+          {
+            "question": "What is a constellation?",
+            "options": [
+              "a group of stars forming a pattern",
+              "a single planet",
+              "a type of cloud",
+              "the Moon during a full moon phase"
+            ],
+            "correct_answer": "a group of stars forming a pattern"
+          },
+          {
+            "question": "Which constellation has three stars in a row called a belt?",
+            "options": [
+              "Orion",
+              "Big Dipper",
+              "Southern Cross",
+              "Pleiades"
+            ],
+            "correct_answer": "Orion"
+          },
+          {
+            "question": "Which constellation points south?",
+            "options": [
+              "Southern Cross",
+              "Big Dipper",
+              "Orion",
+              "Polaris"
+            ],
+            "correct_answer": "Southern Cross"
+          },
+          {
+            "question": "What is Polaris also called?",
+            "options": [
+              "North Star",
+              "South Star",
+              "Morning Star",
+              "Evening Star"
+            ],
+            "correct_answer": "North Star"
+          },
+          {
+            "question": "What did our ancestors use stars for?",
+            "options": [
+              "knowing when to plant",
+              "making phones",
+              "cooking rice",
+              "building cars and big buses"
+            ],
+            "correct_answer": "knowing when to plant"
+          },
+          {
+            "question": "What is Balatik in Filipino sky lore?",
+            "options": [
+              "a trap in the stars",
+              "a type of fish",
+              "a dance",
+              "a kind of boat used for fishing"
+            ],
+            "correct_answer": "a trap in the stars"
+          },
+          {
+            "question": "Which star group did farmers watch before dawn to know when to plant rice?",
+            "options": [
+              "Pleiades",
+              "Big Dipper",
+              "Southern Cross",
+              "the Moon only"
+            ],
+            "correct_answer": "Pleiades"
+          },
+          {
+            "question": "Why do constellations seem to move across the night sky?",
+            "options": [
+              "Earth rotates",
+              "Stars walk",
+              "The Moon pushes them",
+              "Clouds carry them"
+            ],
+            "correct_answer": "Earth rotates"
+          },
+          {
+            "question": "Who used stars to find their way at sea?",
+            "options": [
+              "sailors",
+              "bakers",
+              "drivers",
+              "painters"
+            ],
+            "correct_answer": "sailors"
+          },
+          {
+            "question": "What does the Big Dipper look like?",
+            "options": [
+              "a ladle",
+              "a fish",
+              "a cross",
+              "a crown"
+            ],
+            "correct_answer": "a ladle"
+          },
+          {
+            "question": "Why do we see different constellations in different months?",
+            "options": [
+              "Earth revolves around the Sun",
+              "Stars die every month",
+              "The Moon hides them",
+              "Stars change color and size every night"
+            ],
+            "correct_answer": "Earth revolves around the Sun"
+          },
+          {
+            "question": "Why is indigenous sky lore important?",
+            "options": [
+              "It shows our ancestors' knowledge",
+              "It is only a game",
+              "It has no use",
+              "It tells us the price of rice"
+            ],
+            "correct_answer": "It shows our ancestors' knowledge"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📰 Araling Panlipunan — Midya Bilang Haligi ng Demokrasya\n\nAng **midya** (media) ay mahalaga sa isang **demokrasya**. 🗳️\n\n## 📺 Mga Uri ng Midya\n- **Print**: pahayagan, magasin\n- **Broadcast**: radyo, telebisyon\n- **Digital**: internet, social media, news websites\n\n## 🏛️ Bakit Haligi ng Demokrasya?\n- **Nagbibigay ng impormasyon** sa mamamayan\n- **Bantay** sa pamahalaan (\"watchdog\")\n- **Daluyan ng opinyon** ng taumbayan\n- Tumutulong sa **matalinong pagboto**\n\n## ⚖️ Malayang Pamamahayag\nNakasaad sa **Saligang Batas ng 1987** ang **kalayaan sa pananalita at pamamahayag**.\n\n## 🛡️ Pananagutan ng Mamamayan\n- **Suriin** ang balita bago maniwala\n- Huwag magpakalat ng **fake news**\n- Kumuha ng balita sa **mapagkakatiwalaang** pinagmulan\n\n**Mahahalagang salita:** midya, demokrasya, malayang pamamahayag, watchdog, fake news",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng print media?",
+            "options": [
+              "pahayagan",
+              "radyo",
+              "telebisyon",
+              "social media sa cellphone"
+            ],
+            "correct_answer": "pahayagan"
+          },
+          {
+            "question": "Alin ang halimbawa ng broadcast media?",
+            "options": [
+              "radyo",
+              "magasin",
+              "pahayagan",
+              "aklat sa silid-aklatan"
+            ],
+            "correct_answer": "radyo"
+          },
+          {
+            "question": "Bakit tinatawag na \"watchdog\" ang midya?",
+            "options": [
+              "Binabantayan nito ang pamahalaan",
+              "May aso ito",
+              "Nagbebenta ito ng mga aso sa palengke tuwing umaga",
+              "Natutulog ito"
+            ],
+            "correct_answer": "Binabantayan nito ang pamahalaan"
+          },
+          {
+            "question": "Anong batas ang nagtatanggol sa malayang pamamahayag?",
+            "options": [
+              "Saligang Batas ng 1987",
+              "Batas Trapiko",
+              "Batas ng Barangay",
+              "Batas sa Pagbubuwis"
+            ],
+            "correct_answer": "Saligang Batas ng 1987"
+          },
+          {
+            "question": "Paano tumutulong ang midya sa halalan?",
+            "options": [
+              "nagbibigay ng impormasyon sa kandidato",
+              "bumoboto para sa atin",
+              "nagbibilang ng boto nang lihim",
+              "pumipili ng pangulo"
+            ],
+            "correct_answer": "nagbibigay ng impormasyon sa kandidato"
+          },
+          {
+            "question": "Ano ang fake news?",
+            "options": [
+              "maling balita",
+              "bagong balita",
+              "balita sa radyo",
+              "balita sa umaga"
+            ],
+            "correct_answer": "maling balita"
+          },
+          {
+            "question": "Ano ang dapat gawin bago maniwala sa balita?",
+            "options": [
+              "suriin ang pinagmulan",
+              "ipakalat agad",
+              "paniwalaan agad",
+              "dagdagan ng sariling kuwento bago i-share"
+            ],
+            "correct_answer": "suriin ang pinagmulan"
+          },
+          {
+            "question": "Alin ang digital media?",
+            "options": [
+              "news website",
+              "pahayagan",
+              "magasin",
+              "liham na ipinadala sa koreo"
+            ],
+            "correct_answer": "news website"
+          },
+          {
+            "question": "Ano ang nangyayari kapag walang malayang pamamahayag?",
+            "options": [
+              "Hindi alam ng tao ang totoo",
+              "Mas masaya ang lahat",
+              "Mas maraming balita",
+              "Mas matalino ang lahat ng botante sa bansa"
+            ],
+            "correct_answer": "Hindi alam ng tao ang totoo"
+          },
+          {
+            "question": "Paano nagiging daluyan ng opinyon ang midya?",
+            "options": [
+              "Naipapahayag ng tao ang saloobin",
+              "Itinatago nito ang saloobin",
+              "Ipinagbabawal ang opinyon",
+              "Isang tao lang ang nagsasalita"
+            ],
+            "correct_answer": "Naipapahayag ng tao ang saloobin"
+          },
+          {
+            "question": "Alin ang responsableng gawi ng mamamayan sa social media?",
+            "options": [
+              "Huwag magpakalat ng maling balita",
+              "I-share lahat ng nakikita sa social media",
+              "Maniwala sa lahat",
+              "Mang-away ng iba"
+            ],
+            "correct_answer": "Huwag magpakalat ng maling balita"
+          },
+          {
+            "question": "Ano ang demokrasya?",
+            "options": [
+              "pamahalaan ng mamamayan",
+              "pamahalaan ng iisang tao",
+              "walang pamahalaan",
+              "pamahalaan ng ibang bansa"
+            ],
+            "correct_answer": "pamahalaan ng mamamayan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔍 EPP (ICT) — Safe Searching and Keywords\n\nNow that you make charts, you need **good data**. Let's search **smart** and **safe**! 🛡️\n\n## 🔑 Smarter Keywords\n- Be **specific**: *population Davao City 2024* beats *Davao*\n- Use **quotation marks** for exact phrases: *\"Juan Luna\" paintings*\n- Use a **minus sign** to remove words: *jaguar -car* (the animal, not the car)\n- Use **site:** to search one website: *typhoon site:pagasa.dost.gov.ph*\n\n## ✅ Check Your Sources\n- **Who** wrote it? Is it an expert or a trusted group?\n- **When** was it written? Is it up to date?\n- Do **other trusted sites** say the same?\n\n## 🛡️ Stay Safe\n- Turn on **SafeSearch**\n- Never share **personal information**\n- **Don't download** files from unknown sites\n\n**Key words:** keywords, quotation marks, minus sign, site:, SafeSearch, source",
+        "quiz": [
+          {
+            "question": "Which search is most specific?",
+            "options": [
+              "population Davao City 2024",
+              "Davao",
+              "city",
+              "a nice big place in Mindanao with many people"
+            ],
+            "correct_answer": "population Davao City 2024"
+          },
+          {
+            "question": "What do quotation marks do in a search?",
+            "options": [
+              "find the exact phrase",
+              "make words bold",
+              "remove words",
+              "translate the page into another language"
+            ],
+            "correct_answer": "find the exact phrase"
+          },
+          {
+            "question": "What does the minus sign do in \"jaguar -car\"?",
+            "options": [
+              "removes results about cars",
+              "adds cars",
+              "subtracts numbers",
+              "makes the search slower and longer"
+            ],
+            "correct_answer": "removes results about cars"
+          },
+          {
+            "question": "What does \"site:\" do?",
+            "options": [
+              "searches only one website",
+              "opens a new site",
+              "deletes a site",
+              "makes a website"
+            ],
+            "correct_answer": "searches only one website"
+          },
+          {
+            "question": "What should you check about a source?",
+            "options": [
+              "who wrote it and when",
+              "the color of the page",
+              "how many ads it has",
+              "the font size"
+            ],
+            "correct_answer": "who wrote it and when"
+          },
+          {
+            "question": "What is SafeSearch?",
+            "options": [
+              "a filter that hides unsafe results",
+              "a game",
+              "a virus",
+              "a password manager"
+            ],
+            "correct_answer": "a filter that hides unsafe results"
+          },
+          {
+            "question": "Why should you check if information is up to date?",
+            "options": [
+              "Facts can change over time",
+              "Old pages are prettier",
+              "Dates are not important",
+              "New pages are always wrong"
+            ],
+            "correct_answer": "Facts can change over time"
+          },
+          {
+            "question": "A site asks for your home address to see results. What should you do?",
+            "options": [
+              "Leave the site",
+              "Type your address",
+              "Ask a stranger",
+              "Share your password too"
+            ],
+            "correct_answer": "Leave the site"
+          },
+          {
+            "question": "Which source is usually the most reliable for typhoon updates?",
+            "options": [
+              "PAGASA's website",
+              "a random meme page",
+              "a pop-up ad",
+              "a video with no name"
+            ],
+            "correct_answer": "PAGASA's website"
+          },
+          {
+            "question": "How can you double-check a fact?",
+            "options": [
+              "compare with other trusted sites",
+              "trust the first result",
+              "ask a pop-up",
+              "share it first"
+            ],
+            "correct_answer": "compare with other trusted sites"
+          },
+          {
+            "question": "You want results about the animal \"python\" but not the computer language. What do you type?",
+            "options": [
+              "python snake -programming",
+              "python",
+              "programming",
+              "python programming code"
+            ],
+            "correct_answer": "python snake -programming"
+          },
+          {
+            "question": "Why shouldn't you download files from unknown sites?",
+            "options": [
+              "They may have viruses",
+              "They are too small",
+              "They are always free",
+              "They make the computer faster"
+            ],
+            "correct_answer": "They may have viruses"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 💡 EPP (IA) — Bahagi ng Simpleng Circuit\n\nNatutuhan natin ang **DC at AC**. Ngayon, buuin natin ang isang **simpleng circuit**! 🔌\n\n## 🔋 Mga Bahagi\n1. **Pinagmumulan ng kuryente** (source) — **baterya**\n2. **Kawad** (wire) — **daanan** ng kuryente\n3. **Load** — gumagamit ng kuryente: **bombilya**, motor, buzzer\n4. **Switch** — **nagbubukas o nagsasara** ng circuit\n\n## 🔄 Saradong Circuit vs. Bukas na Circuit\n- **Sarado (closed)** — tuloy-tuloy ang daloy → **umiilaw** ang bombilya 💡\n- **Bukas (open)** — may putol → **walang ilaw**\n\n## 🧪 Konduktor at Insulator\n- **Konduktor** — **dinadaluyan** ng kuryente (tanso, bakal, aluminyo)\n- **Insulator** — **hindi dinadaluyan** (goma, plastik, kahoy)\n- Kaya **plastik** ang balot ng kawad!\n\n**Mahahalagang salita:** circuit, baterya, kawad, load, switch, konduktor, insulator",
+        "quiz": [
+          {
+            "question": "Ano ang pinagmumulan ng kuryente sa simpleng circuit?",
+            "options": [
+              "baterya",
+              "bombilya",
+              "switch",
+              "plastik na balot ng kawad"
+            ],
+            "correct_answer": "baterya"
+          },
+          {
+            "question": "Ano ang gamit ng kawad?",
+            "options": [
+              "daanan ng kuryente",
+              "pinagmumulan ng ilaw",
+              "pampatay ng ilaw",
+              "panukat ng boltahe"
+            ],
+            "correct_answer": "daanan ng kuryente"
+          },
+          {
+            "question": "Ano ang gamit ng switch?",
+            "options": [
+              "nagbubukas o nagsasara ng circuit",
+              "nagbibigay ng kuryente",
+              "umiilaw",
+              "nagpapainit"
+            ],
+            "correct_answer": "nagbubukas o nagsasara ng circuit"
+          },
+          {
+            "question": "Alin ang halimbawa ng load?",
+            "options": [
+              "bombilya",
+              "baterya",
+              "kawad",
+              "switch"
+            ],
+            "correct_answer": "bombilya"
+          },
+          {
+            "question": "Kailan umiilaw ang bombilya?",
+            "options": [
+              "kapag sarado ang circuit",
+              "kapag bukas ang circuit",
+              "kapag walang baterya ang flashlight",
+              "kapag putol ang kawad"
+            ],
+            "correct_answer": "kapag sarado ang circuit"
+          },
+          {
+            "question": "Ano ang bukas na circuit?",
+            "options": [
+              "may putol kaya walang daloy",
+              "tuloy-tuloy ang daloy",
+              "maraming baterya",
+              "walang bombilya pero may ilaw"
+            ],
+            "correct_answer": "may putol kaya walang daloy"
+          },
+          {
+            "question": "Alin ang konduktor?",
+            "options": [
+              "tanso",
+              "goma",
+              "plastik",
+              "kahoy"
+            ],
+            "correct_answer": "tanso"
+          },
+          {
+            "question": "Alin ang insulator?",
+            "options": [
+              "goma",
+              "bakal",
+              "tanso",
+              "aluminyo"
+            ],
+            "correct_answer": "goma"
+          },
+          {
+            "question": "Bakit plastik ang balot ng kawad?",
+            "options": [
+              "Insulator ito kaya ligtas",
+              "Konduktor ito",
+              "Mas maganda ang kulay ng kawad kapag plastik",
+              "Mas mabigat ito"
+            ],
+            "correct_answer": "Insulator ito kaya ligtas"
+          },
+          {
+            "question": "Hindi umiilaw ang bombilya kahit nakakonekta. Ano ang maaaring dahilan?",
+            "options": [
+              "Ubos na ang baterya",
+              "Masyadong maliwanag",
+              "Sarado ang circuit",
+              "Bago ang bombilya"
+            ],
+            "correct_answer": "Ubos na ang baterya"
+          },
+          {
+            "question": "Alin ang tamang pagkakasunod ng daloy ng kuryente?",
+            "options": [
+              "baterya → kawad → bombilya → kawad → baterya",
+              "bombilya → switch lang",
+              "kawad → kawad",
+              "baterya → walang kawad → bombilya"
+            ],
+            "correct_answer": "baterya → kawad → bombilya → kawad → baterya"
+          },
+          {
+            "question": "Ano ang mangyayari kapag binuksan ang switch?",
+            "options": [
+              "mamamatay ang ilaw",
+              "lalakas ang ilaw",
+              "mapupuno ang baterya",
+              "magiging AC ang kuryente"
+            ],
+            "correct_answer": "mamamatay ang ilaw"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🛠️ GMRC — Kusang Pagwawasto ng Mali\n\nNoong nakaraang linggo, natutuhan natin ang **pananagutan**. Ngayon, **kusang** itama ang mali, kahit **walang nag-uutos**! 💪\n\n## 🌟 Ano ang Kusang Pagwawasto?\nIkaw mismo ang **nakapansin** at **nagtama** ng mali, nang hindi na hinihintay na mahuli o masabihan.\n\n## ✅ Halimbawa\n- Napansin mong mali ang sukli na ibinigay mo sa kapatid → **itama agad**\n- Nalaman mong may maling sagot ka sa takdang-aralin bago ipasa → **ayusin**\n- Nakapagsalita ka ng masakit → **humingi ng tawad agad**\n- Nag-post ka ng maling impormasyon → **burahin at itama**\n\n## 💡 Bakit Mahalaga?\n- Ipinapakita ang **katapatan** at **integridad**\n- Hindi na **lumalala** ang problema\n- Ikaw ay **lumalago** bilang tao\n\n**Mahahalagang salita:** kusang-loob, pagwawasto, integridad, paglago",
+        "quiz": [
+          {
+            "question": "Ano ang kusang pagwawasto ng mali?",
+            "options": [
+              "pagtatama nang walang nag-uutos",
+              "paghihintay na mahuli",
+              "pagsisi sa iba",
+              "pagtatago ng mali hanggang makalimutan"
+            ],
+            "correct_answer": "pagtatama nang walang nag-uutos"
+          },
+          {
+            "question": "Napansin mong mali ang sagot mo bago ipasa ang takdang-aralin. Ano ang gagawin mo?",
+            "options": [
+              "Ayusin ito",
+              "Ipasa pa rin",
+              "Kopyahin ang iba",
+              "Itapon ang papel"
+            ],
+            "correct_answer": "Ayusin ito"
+          },
+          {
+            "question": "Nag-post ka ng maling balita. Ano ang tamang gawin?",
+            "options": [
+              "Burahin at itama",
+              "Iwan na lang",
+              "I-share pa",
+              "Magkunwaring hindi ikaw ang nag-post"
+            ],
+            "correct_answer": "Burahin at itama"
+          },
+          {
+            "question": "Nasabihan mo ng masakit ang kaibigan. Ano ang gagawin?",
+            "options": [
+              "Humingi ng tawad agad",
+              "Hintaying makalimutan niya",
+              "Ulitin",
+              "Sabihing biro lang iyon"
+            ],
+            "correct_answer": "Humingi ng tawad agad"
+          },
+          {
+            "question": "Bakit mahalagang itama agad ang mali?",
+            "options": [
+              "para hindi lumala",
+              "para makalimutan",
+              "para magalit ang iba",
+              "para may maparusahan"
+            ],
+            "correct_answer": "para hindi lumala"
+          },
+          {
+            "question": "Anong pagpapahalaga ang ipinapakita ng kusang pagwawasto?",
+            "options": [
+              "integridad",
+              "kaduwagan",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "integridad"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"kusang-loob\"?",
+            "options": [
+              "sariling pasya",
+              "inutusan",
+              "pinilit",
+              "binayaran para gawin"
+            ],
+            "correct_answer": "sariling pasya"
+          },
+          {
+            "question": "Mali ang sukli mo sa kapatid na tinulungan mong magtinda. Ano ang gagawin mo?",
+            "options": [
+              "Itama agad",
+              "Manahimik",
+              "Itago ang sobra",
+              "Sisihin ang kapatid sa pagkakamali"
+            ],
+            "correct_answer": "Itama agad"
+          },
+          {
+            "question": "Alin ang HINDI kusang pagwawasto?",
+            "options": [
+              "Itama lang kapag nahuli",
+              "Ayusin ang mali bago mapansin",
+              "Humingi ng tawad agad",
+              "Burahin ang maling post"
+            ],
+            "correct_answer": "Itama lang kapag nahuli"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng kusang pagwawasto sa sarili?",
+            "options": [
+              "lumalago bilang tao",
+              "nagiging mayabang",
+              "nawawalan ng kaibigan",
+              "lumalala ang problema"
+            ],
+            "correct_answer": "lumalago bilang tao"
+          },
+          {
+            "question": "Nalaman mong nakuha mo ang lapis ng kaklase nang hindi sinasadya. Ano ang gagawin mo?",
+            "options": [
+              "Ibalik at magpaumanhin",
+              "Itago na lang",
+              "Gamitin hanggang maubos",
+              "Ibigay sa iba"
+            ],
+            "correct_answer": "Ibalik at magpaumanhin"
+          },
+          {
+            "question": "Ano ang mararamdaman mo pagkatapos itama ang sariling mali?",
+            "options": [
+              "magaan ang loob",
+              "mabigat ang loob",
+              "takot",
+              "galit sa sarili"
+            ],
+            "correct_answer": "magaan ang loob"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎵 MAPEH (Music) — Melody: Major and Minor\n\nA **melody** is a series of musical **notes** that make a **tune**. Many melodies sound **major** or **minor**! 🎶\n\n## 😊 Major\n- Sounds **bright**, **happy**, **cheerful**\n- Example: *\"Twinkle, Twinkle, Little Star\"*, *\"Happy Birthday\"*\n- Major scale: **do re mi fa sol la ti do**\n\n## 😢 Minor\n- Sounds **sad**, **serious**, **mysterious** or **dramatic**\n- Many **kundiman** (Filipino love songs) use minor\n- Natural minor scale starts on **la**: **la ti do re mi fa sol la**\n\n## 🎹 How to Tell\n1. **Listen** to the mood\n2. Bright and happy → **major**\n3. Sad or serious → **minor**\n\n## 🎬 Why Composers Use Them\nTo create **feeling**: major for celebrations, minor for sad or tense moments.\n\n**Key words:** melody, major, minor, scale, mood, kundiman",
+        "quiz": [
+          {
+            "question": "What is a melody?",
+            "options": [
+              "a series of notes that make a tune",
+              "the loudness of music",
+              "the speed of music",
+              "the instruments in a band"
+            ],
+            "correct_answer": "a series of notes that make a tune"
+          },
+          {
+            "question": "How does a major melody usually sound?",
+            "options": [
+              "bright and happy",
+              "sad and dark",
+              "silent",
+              "very slow and full of fear"
+            ],
+            "correct_answer": "bright and happy"
+          },
+          {
+            "question": "How does a minor melody usually sound?",
+            "options": [
+              "sad or serious",
+              "bright and cheerful",
+              "silly",
+              "loud and fast like a marching band at a parade"
+            ],
+            "correct_answer": "sad or serious"
+          },
+          {
+            "question": "Which song is usually in a major key?",
+            "options": [
+              "Happy Birthday",
+              "a sad kundiman",
+              "a funeral march",
+              "a scary movie theme"
+            ],
+            "correct_answer": "Happy Birthday"
+          },
+          {
+            "question": "On which syllable does the natural minor scale start?",
+            "options": [
+              "la",
+              "do",
+              "re",
+              "sol"
+            ],
+            "correct_answer": "la"
+          },
+          {
+            "question": "Which Filipino song type often uses minor?",
+            "options": [
+              "kundiman",
+              "birthday songs",
+              "marching songs",
+              "nursery rhymes"
+            ],
+            "correct_answer": "kundiman"
+          },
+          {
+            "question": "What syllables make the major scale?",
+            "options": [
+              "do re mi fa sol la ti do",
+              "la ti do re mi fa sol la",
+              "a b c d e f g",
+              "1 2 3 4"
+            ],
+            "correct_answer": "do re mi fa sol la ti do"
+          },
+          {
+            "question": "A movie scene is scary. Which would the composer likely use?",
+            "options": [
+              "minor",
+              "major",
+              "no music",
+              "a happy birthday song"
+            ],
+            "correct_answer": "minor"
+          },
+          {
+            "question": "A fiesta parade song sounds cheerful. It is probably in ___.",
+            "options": [
+              "major",
+              "minor",
+              "silence",
+              "a sad kundiman style"
+            ],
+            "correct_answer": "major"
+          },
+          {
+            "question": "What is the best way to tell major from minor?",
+            "options": [
+              "listen to the mood",
+              "count the singers",
+              "check the volume",
+              "look at the stage"
+            ],
+            "correct_answer": "listen to the mood"
+          },
+          {
+            "question": "Why do composers choose major or minor?",
+            "options": [
+              "to create a feeling",
+              "to make songs shorter",
+              "to save paper",
+              "to use fewer instruments"
+            ],
+            "correct_answer": "to create a feeling"
+          },
+          {
+            "question": "\"Twinkle, Twinkle, Little Star\" is in which mode?",
+            "options": [
+              "major",
+              "minor",
+              "both at once",
+              "neither, it has no melody"
+            ],
+            "correct_answer": "major"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Fact**: can be proven · **Opinion**: belief or feeling\n- Opinion clue words: best, worst, should, I think, beautiful\n- Test: Can I check it in a reliable source?\n\nGreat thinking! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a fact?",
+            "options": [
+              "Water boils at 100°C at sea level.",
+              "Hot water is the best drink.",
+              "Tea is tastier than coffee.",
+              "Everyone should drink hot water."
+            ],
+            "correct_answer": "Water boils at 100°C at sea level."
+          },
+          {
+            "question": "Which is an opinion?",
+            "options": [
+              "Basketball is the most exciting sport.",
+              "Basketball uses a ball.",
+              "A basketball team has five players on court.",
+              "Basketball has a hoop."
+            ],
+            "correct_answer": "Basketball is the most exciting sport."
+          },
+          {
+            "question": "Which phrase signals an opinion?",
+            "options": [
+              "in my opinion",
+              "according to records",
+              "the data shows",
+              "scientists measured"
+            ],
+            "correct_answer": "in my opinion"
+          },
+          {
+            "question": "\"Rizal was born in 1861.\" What is this?",
+            "options": [
+              "fact",
+              "opinion",
+              "both",
+              "an opinion, because it is about a hero"
+            ],
+            "correct_answer": "fact"
+          },
+          {
+            "question": "\"Rizal was the greatest Filipino.\" What is this?",
+            "options": [
+              "opinion",
+              "fact",
+              "a date",
+              "a fact, because many people believe it"
+            ],
+            "correct_answer": "opinion"
+          },
+          {
+            "question": "Where can you check a fact?",
+            "options": [
+              "a reliable source",
+              "a rumor",
+              "a guess",
+              "a friend's feeling"
+            ],
+            "correct_answer": "a reliable source"
+          },
+          {
+            "question": "Which word is NOT usually an opinion clue?",
+            "options": [
+              "measured",
+              "beautiful",
+              "best",
+              "boring"
+            ],
+            "correct_answer": "measured"
+          },
+          {
+            "question": "Which sentence is a fact about Taal Volcano?",
+            "options": [
+              "Taal Volcano is in Batangas.",
+              "Taal Volcano is the scariest volcano.",
+              "Taal Volcano is too dangerous to visit.",
+              "Taal is the prettiest lake view."
+            ],
+            "correct_answer": "Taal Volcano is in Batangas."
+          },
+          {
+            "question": "Can an opinion be wrong?",
+            "options": [
+              "It can't be proven either way",
+              "Yes, it is always false",
+              "No, it is always true",
+              "Only on weekends"
+            ],
+            "correct_answer": "It can't be proven either way"
+          },
+          {
+            "question": "A news report should mostly contain ___.",
+            "options": [
+              "facts",
+              "opinions",
+              "jokes",
+              "only the writer's feelings about the event"
+            ],
+            "correct_answer": "facts"
+          },
+          {
+            "question": "\"This is the best school in the city.\" What makes it an opinion?",
+            "options": [
+              "the word best",
+              "the word school",
+              "the word city",
+              "the word this"
+            ],
+            "correct_answer": "the word best"
+          },
+          {
+            "question": "Why should readers watch for opinions in ads?",
+            "options": [
+              "Ads try to persuade",
+              "Ads are always facts",
+              "Ads have no words",
+              "Ads are written by scientists"
+            ],
+            "correct_answer": "Ads try to persuade"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- **Factors** divide evenly\n- **Common factors** are shared · **GCF** is the greatest one\n- Use listing or **prime factorization**\n- Use GCF to **simplify** and to make **equal groups**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What are the factors of 10?",
+            "options": [
+              "1, 2, 5, 10",
+              "1, 3, 10",
+              "2, 4, 10",
+              "10, 20, 30"
+            ],
+            "correct_answer": "1, 2, 5, 10"
+          },
+          {
+            "question": "What are the common factors of 10 and 15?",
+            "options": [
+              "1, 5",
+              "1, 2, 5",
+              "5, 10, 15",
+              "1, 3"
+            ],
+            "correct_answer": "1, 5"
+          },
+          {
+            "question": "What is the GCF of 9 and 12?",
+            "options": [
+              "3",
+              "6",
+              "9",
+              "36"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "What is the GCF of 14 and 21?",
+            "options": [
+              "7",
+              "3",
+              "14",
+              "42"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "What is the GCF of 18 and 27?",
+            "options": [
+              "9",
+              "3",
+              "6",
+              "54"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What is the GCF of 5 and 11?",
+            "options": [
+              "1",
+              "5",
+              "11",
+              "55"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "18 = 2 × 3 × 3 and 24 = 2 × 2 × 2 × 3. What is the GCF?",
+            "options": [
+              "6",
+              "3",
+              "2",
+              "72"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Use the GCF to simplify 12/16.",
+            "options": [
+              "3/4",
+              "6/8",
+              "2/3",
+              "4/3"
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "You have 24 cookies and 36 candies. What is the most party bags with the same items in each?",
+            "options": [
+              "12",
+              "6",
+              "60",
+              "72"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Same problem. How many candies go in each bag?",
+            "options": [
+              "3",
+              "2",
+              "12",
+              "6"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which pair has a GCF of 1?",
+            "options": [
+              "8 and 9",
+              "6 and 9",
+              "4 and 8",
+              "10 and 15"
+            ],
+            "correct_answer": "8 and 9"
+          },
+          {
+            "question": "What is the GCF of 20, 30 and 40?",
+            "options": [
+              "10",
+              "5",
+              "20",
+              "2"
+            ],
+            "correct_answer": "10"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Sanhi**: simuno = dahilan · **ika-/ikina-** · Bakit?\n- **Ganapan**: simuno = lugar · **-an/-han, pag-...-an** · Saan?\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Ikinalungkot ng bata ang pag-alis ng kaibigan.\" Ano ang simuno?",
+            "options": [
+              "pag-alis ng kaibigan",
+              "bata",
+              "ikinalungkot",
+              "lungkot"
+            ],
+            "correct_answer": "pag-alis ng kaibigan"
+          },
+          {
+            "question": "\"Pinagtaniman ni Tatay ang paso.\" Anong kaganapan ito?",
+            "options": [
+              "ganapan",
+              "sanhi",
+              "gamit",
+              "tagaganap"
+            ],
+            "correct_answer": "ganapan"
+          },
+          {
+            "question": "Anong panlapi ang karaniwan sa kaganapang ganapan?",
+            "options": [
+              "-an / -han",
+              "ika-",
+              "ipang-",
+              "um-"
+            ],
+            "correct_answer": "-an / -han"
+          },
+          {
+            "question": "Alin ang nasa kaganapang sanhi?",
+            "options": [
+              "Ikinasaya ng lahat ang pista.",
+              "Nagsaya ang lahat.",
+              "Pinagsayahan ang plaza.",
+              "Ipinangsaya ang tugtog."
+            ],
+            "correct_answer": "Ikinasaya ng lahat ang pista."
+          },
+          {
+            "question": "\"Nilangoyan ng mga bata ang ilog.\" Ano ang simuno?",
+            "options": [
+              "ilog",
+              "mga bata",
+              "nilangoyan",
+              "langoy"
+            ],
+            "correct_answer": "ilog"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng simuno sa kaganapang sanhi?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Sino?",
+              "Paano?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Buuin sa kaganapang ganapan: \"___ ng mga bata ang bakuran.\"",
+            "options": [
+              "Pinaglaruan",
+              "Naglaro",
+              "Ikinatuwa",
+              "Ipinanglaro"
+            ],
+            "correct_answer": "Pinaglaruan"
+          },
+          {
+            "question": "\"Ikinagulat ni Lola ang sorpresa.\" Ano ang dahilan ng gulat?",
+            "options": [
+              "sorpresa",
+              "Lola",
+              "ikinagulat",
+              "gulat"
+            ],
+            "correct_answer": "sorpresa"
+          },
+          {
+            "question": "Paano naiiba ang sanhi sa ganapan?",
+            "options": [
+              "Dahilan ang sanhi, lugar ang ganapan",
+              "Pareho sila",
+              "Tao ang sanhi",
+              "Bagay na ginamit ang ganapan"
+            ],
+            "correct_answer": "Dahilan ang sanhi, lugar ang ganapan"
+          },
+          {
+            "question": "Alin ang nasa kaganapang ganapan?",
+            "options": [
+              "Pinagsimbahan namin ang Quiapo.",
+              "Nagsimba kami.",
+              "Ikinatuwa namin ang misa.",
+              "Ipinangsimba ko ang bagong damit."
+            ],
+            "correct_answer": "Pinagsimbahan namin ang Quiapo."
+          },
+          {
+            "question": "\"Ikinapagod ni Ben ang mahabang lakad.\" Anong kaganapan ito?",
+            "options": [
+              "sanhi",
+              "ganapan",
+              "gamit",
+              "layon"
+            ],
+            "correct_answer": "sanhi"
+          },
+          {
+            "question": "Ano ang simuno sa \"Sinampayan ni Ate ang bakod.\"?",
+            "options": [
+              "bakod",
+              "Ate",
+              "sinampayan",
+              "sampay"
+            ],
+            "correct_answer": "bakod"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Constellation** = star pattern: Orion, Big Dipper, Southern Cross, Pleiades\n- Polaris = North Star\n- Filipino sky lore: **Moroporo** (Pleiades), **Balatik** — planting signs, navigation\n- Constellations seem to move because Earth rotates and revolves\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call a pattern of stars in the sky?",
+            "options": [
+              "constellation",
+              "galaxy",
+              "comet",
+              "a single planet"
+            ],
+            "correct_answer": "constellation"
+          },
+          {
+            "question": "Which constellation looks like a hunter?",
+            "options": [
+              "Orion",
+              "Big Dipper",
+              "Southern Cross",
+              "Pleiades"
+            ],
+            "correct_answer": "Orion"
+          },
+          {
+            "question": "What do the Southern Cross stars help people find?",
+            "options": [
+              "south",
+              "north",
+              "east",
+              "west"
+            ],
+            "correct_answer": "south"
+          },
+          {
+            "question": "Which star helps people find north?",
+            "options": [
+              "Polaris",
+              "the Sun",
+              "Sirius",
+              "the Moon"
+            ],
+            "correct_answer": "Polaris"
+          },
+          {
+            "question": "What did Filipino farmers use Moroporo (Pleiades) for?",
+            "options": [
+              "knowing when to plant rice",
+              "counting money",
+              "fishing at noon",
+              "building houses out of stone and wood"
+            ],
+            "correct_answer": "knowing when to plant rice"
+          },
+          {
+            "question": "What shape did some Filipino groups see in Balatik?",
+            "options": [
+              "an animal trap",
+              "a boat",
+              "a crown",
+              "a carabao"
+            ],
+            "correct_answer": "an animal trap"
+          },
+          {
+            "question": "Why do stars rise and set during the night?",
+            "options": [
+              "Earth rotates",
+              "Stars move fast",
+              "Clouds push them",
+              "The Moon pulls them"
+            ],
+            "correct_answer": "Earth rotates"
+          },
+          {
+            "question": "Why do some constellations appear only in certain months?",
+            "options": [
+              "Earth revolves around the Sun",
+              "Stars sleep",
+              "Stars melt",
+              "They move to other planets for a while"
+            ],
+            "correct_answer": "Earth revolves around the Sun"
+          },
+          {
+            "question": "Which constellation looks like a ladle?",
+            "options": [
+              "Big Dipper",
+              "Orion",
+              "Southern Cross",
+              "Pleiades"
+            ],
+            "correct_answer": "Big Dipper"
+          },
+          {
+            "question": "How did early Filipino sailors use stars?",
+            "options": [
+              "to navigate",
+              "to cook",
+              "to sing",
+              "to sleep"
+            ],
+            "correct_answer": "to navigate"
+          },
+          {
+            "question": "What is the Pleiades?",
+            "options": [
+              "a small cluster of stars",
+              "a planet",
+              "a comet",
+              "a moon of Jupiter that glows at night"
+            ],
+            "correct_answer": "a small cluster of stars"
+          },
+          {
+            "question": "Why should we keep learning indigenous sky lore?",
+            "options": [
+              "It preserves our culture",
+              "It is useless",
+              "It replaces science",
+              "It is only for fun"
+            ],
+            "correct_answer": "It preserves our culture"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Midya: **print**, **broadcast**, **digital**\n- Haligi ng demokrasya: impormasyon, **watchdog**, daluyan ng opinyon\n- **Saligang Batas 1987**: malayang pamamahayag\n- Mamamayan: suriin ang balita, iwasan ang fake news\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng digital media?",
+            "options": [
+              "social media",
+              "pahayagang inilalathala tuwing umaga",
+              "magasin",
+              "radyo"
+            ],
+            "correct_answer": "social media"
+          },
+          {
+            "question": "Ano ang tungkulin ng midya bilang \"watchdog\"?",
+            "options": [
+              "bantayan ang pamahalaan",
+              "magbenta ng produkto sa mga mamimili",
+              "magpatawa lang",
+              "pumili ng pinuno"
+            ],
+            "correct_answer": "bantayan ang pamahalaan"
+          },
+          {
+            "question": "Saan nakasaad ang kalayaan sa pamamahayag?",
+            "options": [
+              "Saligang Batas ng 1987",
+              "aklat ng resipe ng mga lutong-bahay",
+              "kalendaryo",
+              "batas trapiko"
+            ],
+            "correct_answer": "Saligang Batas ng 1987"
+          },
+          {
+            "question": "Ano ang dapat gawin sa balitang hindi sigurado?",
+            "options": [
+              "suriin muna",
+              "ipakalat agad",
+              "dagdagan",
+              "paniwalaan agad"
+            ],
+            "correct_answer": "suriin muna"
+          },
+          {
+            "question": "Alin ang broadcast media?",
+            "options": [
+              "telebisyon",
+              "pahayagan",
+              "magasin",
+              "polyetong ipinamimigay sa kalye"
+            ],
+            "correct_answer": "telebisyon"
+          },
+          {
+            "question": "Bakit mahalaga ang midya sa halalan?",
+            "options": [
+              "Nalalaman ng botante ang plataporma",
+              "Pumipili ito ng nanalo",
+              "Nagbibilang ito ng lahat ng boto sa presinto",
+              "Bumoboto ito"
+            ],
+            "correct_answer": "Nalalaman ng botante ang plataporma"
+          },
+          {
+            "question": "Ano ang epekto ng fake news?",
+            "options": [
+              "Nalilinlang ang tao",
+              "Natututo ang tao",
+              "Gumaganda ang bansa",
+              "Walang epekto"
+            ],
+            "correct_answer": "Nalilinlang ang tao"
+          },
+          {
+            "question": "Alin ang mapagkakatiwalaang pinagmulan ng balita?",
+            "options": [
+              "kilalang news organization",
+              "di-kilalang meme page na walang may-ari",
+              "tsismis sa kanto",
+              "pop-up ad"
+            ],
+            "correct_answer": "kilalang news organization"
+          },
+          {
+            "question": "Paano naipapahayag ng mamamayan ang opinyon sa midya?",
+            "options": [
+              "liham sa editor at panayam",
+              "pagtatago",
+              "pananahimik",
+              "pagbabawal"
+            ],
+            "correct_answer": "liham sa editor at panayam"
+          },
+          {
+            "question": "Ano ang mangyayari kung kontrolado ng iisang tao ang lahat ng midya?",
+            "options": [
+              "Isang panig lang ang maririnig",
+              "Mas maraming pananaw ang maririnig ng tao",
+              "Mas malaya ang tao",
+              "Mas tapat ang balita"
+            ],
+            "correct_answer": "Isang panig lang ang maririnig"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"haligi\" sa \"haligi ng demokrasya\"?",
+            "options": [
+              "matibay na suporta",
+              "bubong",
+              "pinto",
+              "bintana"
+            ],
+            "correct_answer": "matibay na suporta"
+          },
+          {
+            "question": "Paano ka magiging responsableng gumagamit ng midya?",
+            "options": [
+              "Suriin ang balita bago i-share",
+              "I-share agad lahat",
+              "Maniwala sa lahat",
+              "Mang-away online"
+            ],
+            "correct_answer": "Suriin ang balita bago i-share"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 EPP (ICT) — Friday Review (Grade 6)\n\n- Specific keywords · **\"quotes\"** for exact phrases · **minus** to remove · **site:** for one website\n- Check **who** wrote it, **when**, and compare with other trusted sites\n- SafeSearch on · no personal info · no unknown downloads\n\nSearch smart! 🌟",
+        "quiz": [
+          {
+            "question": "What do you type to search only PAGASA's site for \"signal 3\"?",
+            "options": [
+              "\"signal 3\" site:pagasa.dost.gov.ph",
+              "signal 3 pagasa please",
+              "-pagasa signal 3",
+              "site signal 3"
+            ],
+            "correct_answer": "\"signal 3\" site:pagasa.dost.gov.ph"
+          },
+          {
+            "question": "What does a minus sign before a word do?",
+            "options": [
+              "removes it from results",
+              "adds it",
+              "makes it bold and underlined in results",
+              "counts it"
+            ],
+            "correct_answer": "removes it from results"
+          },
+          {
+            "question": "Why put a phrase in quotation marks?",
+            "options": [
+              "to find those exact words together",
+              "to make the search results louder on screen",
+              "to delete it",
+              "to hide it"
+            ],
+            "correct_answer": "to find those exact words together"
+          },
+          {
+            "question": "Which question helps you check a source?",
+            "options": [
+              "Who wrote it?",
+              "Is the page colorful?",
+              "Does it have games?",
+              "Is the font big?"
+            ],
+            "correct_answer": "Who wrote it?"
+          },
+          {
+            "question": "What does SafeSearch do?",
+            "options": [
+              "filters unsafe results",
+              "speeds up the internet",
+              "saves passwords",
+              "prints pages"
+            ],
+            "correct_answer": "filters unsafe results"
+          },
+          {
+            "question": "Which result is more reliable for school research?",
+            "options": [
+              "a government or university site",
+              "an anonymous comment with no name or date",
+              "a meme",
+              "a pop-up ad"
+            ],
+            "correct_answer": "a government or university site"
+          },
+          {
+            "question": "Why compare information from several sites?",
+            "options": [
+              "to check if it agrees",
+              "to waste time clicking many pages",
+              "to find ads",
+              "to get viruses"
+            ],
+            "correct_answer": "to check if it agrees"
+          },
+          {
+            "question": "What should you NEVER type into a strange website?",
+            "options": [
+              "your personal information",
+              "a keyword",
+              "a question",
+              "a number for a math problem you are solving"
+            ],
+            "correct_answer": "your personal information"
+          },
+          {
+            "question": "You want facts about apple fruit, not the company. Which search is best?",
+            "options": [
+              "apple fruit -iPhone",
+              "apple",
+              "iPhone",
+              "apple store"
+            ],
+            "correct_answer": "apple fruit -iPhone"
+          },
+          {
+            "question": "Why check the date of an article?",
+            "options": [
+              "Information may be outdated",
+              "Dates are decorations",
+              "Older pages are always better than new ones",
+              "Dates show the price"
+            ],
+            "correct_answer": "Information may be outdated"
+          },
+          {
+            "question": "A site says \"Download this to see the answer!\" What should you do?",
+            "options": [
+              "Don't download it",
+              "Download it now",
+              "Share it",
+              "Enter your password"
+            ],
+            "correct_answer": "Don't download it"
+          },
+          {
+            "question": "Which keywords are most specific for finding the height of Mount Apo?",
+            "options": [
+              "Mount Apo height meters",
+              "mountain",
+              "Mindanao",
+              "tall places"
+            ],
+            "correct_answer": "Mount Apo height meters"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- Bahagi: **baterya** (source), **kawad**, **load** (bombilya), **switch**\n- **Sarado** = may ilaw · **Bukas** = walang ilaw\n- **Konduktor**: tanso, bakal · **Insulator**: goma, plastik, kahoy\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang load sa circuit?",
+            "options": [
+              "buzzer",
+              "baterya",
+              "kawad",
+              "switch"
+            ],
+            "correct_answer": "buzzer"
+          },
+          {
+            "question": "Ano ang tawag sa circuit na may putol?",
+            "options": [
+              "bukas na circuit",
+              "saradong circuit",
+              "maikling circuit",
+              "mahabang circuit"
+            ],
+            "correct_answer": "bukas na circuit"
+          },
+          {
+            "question": "Anong materyales ang nasa loob ng kawad na dinadaluyan ng kuryente?",
+            "options": [
+              "tanso",
+              "goma",
+              "plastik",
+              "kahoy"
+            ],
+            "correct_answer": "tanso"
+          },
+          {
+            "question": "Alin ang HINDI konduktor?",
+            "options": [
+              "plastik",
+              "bakal",
+              "tanso",
+              "aluminyo"
+            ],
+            "correct_answer": "plastik"
+          },
+          {
+            "question": "Ano ang mangyayari kapag isinara ang switch?",
+            "options": [
+              "iilaw ang bombilya",
+              "mamamatay ang ilaw",
+              "masisira ang baterya",
+              "matutunaw ang kawad"
+            ],
+            "correct_answer": "iilaw ang bombilya"
+          },
+          {
+            "question": "Ano ang nagbibigay ng kuryente sa flashlight?",
+            "options": [
+              "baterya",
+              "bombilya",
+              "switch",
+              "salamin"
+            ],
+            "correct_answer": "baterya"
+          },
+          {
+            "question": "Bakit goma ang hawakan ng ilang kasangkapan ng elektrisyan?",
+            "options": [
+              "Insulator ito",
+              "Konduktor ito",
+              "Mas mabigat ito",
+              "Mas makintab ito"
+            ],
+            "correct_answer": "Insulator ito"
+          },
+          {
+            "question": "Ilang bahagi ang pangunahing bumubuo sa simpleng circuit?",
+            "options": [
+              "apat",
+              "isa",
+              "dalawa",
+              "sampu"
+            ],
+            "correct_answer": "apat"
+          },
+          {
+            "question": "Natanggal ang isang dulo ng kawad sa baterya. Ano ang mangyayari?",
+            "options": [
+              "mamamatay ang ilaw",
+              "lalakas ang ilaw",
+              "walang pagbabago",
+              "magiging dalawa ang ilaw"
+            ],
+            "correct_answer": "mamamatay ang ilaw"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "switch — nagbubukas at nagsasara",
+              "baterya — umiilaw",
+              "bombilya — pinagmumulan",
+              "kawad — insulator"
+            ],
+            "correct_answer": "switch — nagbubukas at nagsasara"
+          },
+          {
+            "question": "Bakit hindi dapat gumamit ng kawad na sira ang balot?",
+            "options": [
+              "Maaaring makuryente",
+              "Mas maganda ito",
+              "Mas mabilis ito",
+              "Mas mura ito"
+            ],
+            "correct_answer": "Maaaring makuryente"
+          },
+          {
+            "question": "Ano ang gamit ng bombilya sa circuit?",
+            "options": [
+              "gawing liwanag ang kuryente",
+              "mag-imbak ng kuryente",
+              "magputol ng kuryente",
+              "magbalot ng kawad"
+            ],
+            "correct_answer": "gawing liwanag ang kuryente"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- **Kusang pagwawasto**: itama ang mali nang walang nag-uutos\n- Itama ang sukli · ayusin ang sagot · humingi ng tawad · burahin ang maling post\n- Bunga: integridad, hindi lumalala ang problema, paglago\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pagwawasto?",
+            "options": [
+              "pagtatama",
+              "pagtatago",
+              "pagsisinungaling",
+              "pagsisisi sa iba"
+            ],
+            "correct_answer": "pagtatama"
+          },
+          {
+            "question": "Nakita mong mali ang isinulat mong pangalan ng kaklase sa listahan. Ano ang gagawin mo?",
+            "options": [
+              "Itama ito agad",
+              "Pabayaan",
+              "Itago ang listahan",
+              "Hintaying may makapansin"
+            ],
+            "correct_answer": "Itama ito agad"
+          },
+          {
+            "question": "Alin ang kusang pagwawasto?",
+            "options": [
+              "Humingi ng tawad kahit walang nagsabi",
+              "Humingi ng tawad dahil pinilit",
+              "Magsisi lang kapag nahuli",
+              "Huwag nang humingi ng tawad"
+            ],
+            "correct_answer": "Humingi ng tawad kahit walang nagsabi"
+          },
+          {
+            "question": "Bakit hindi dapat hintaying mahuli bago itama ang mali?",
+            "options": [
+              "Maaaring lumala ang problema",
+              "Mas masaya kapag nahuli ka ng guro sa klase",
+              "Walang mangyayari",
+              "Mas madali ito"
+            ],
+            "correct_answer": "Maaaring lumala ang problema"
+          },
+          {
+            "question": "Ano ang integridad?",
+            "options": [
+              "paggawa ng tama kahit walang nakakakita",
+              "paggawa ng tama kapag may premyo",
+              "pagsunod lang kapag may bantay",
+              "pagtatago ng mali"
+            ],
+            "correct_answer": "paggawa ng tama kahit walang nakakakita"
+          },
+          {
+            "question": "Nakapag-share ka ng maling impormasyon sa group chat. Ano ang gagawin mo?",
+            "options": [
+              "Itama at magpaumanhin",
+              "Huwag nang pansinin",
+              "Mag-share pa",
+              "Umalis sa group chat at huwag nang bumalik"
+            ],
+            "correct_answer": "Itama at magpaumanhin"
+          },
+          {
+            "question": "Ano ang bunga ng kusang pagwawasto?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng iba",
+              "parusa",
+              "kahihiyan habambuhay"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Alin ang HINDI kusang pagwawasto?",
+            "options": [
+              "Itama lang dahil inutusan",
+              "Ayusin ang sariling mali",
+              "Ibalik ang maling nakuha sa kaklase",
+              "Humingi ng tawad agad"
+            ],
+            "correct_answer": "Itama lang dahil inutusan"
+          },
+          {
+            "question": "Nasobrahan ka ng bigay na papel ng guro. Ano ang gagawin mo?",
+            "options": [
+              "Ibalik ang sobra",
+              "Itago ito",
+              "Ibenta ito",
+              "Itapon ito sa basurahan sa labas"
+            ],
+            "correct_answer": "Ibalik ang sobra"
+          },
+          {
+            "question": "Paano lumalago ang taong kusang nagwawasto?",
+            "options": [
+              "Natututo siya sa mali",
+              "Hindi na siya nagkakamali",
+              "Lumalakas ang loob niyang magsinungaling",
+              "Nagiging mayabang siya"
+            ],
+            "correct_answer": "Natututo siya sa mali"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagwawasto ng mali?",
+            "options": [
+              "aminin sa sarili",
+              "itago",
+              "isisi sa iba ang nangyari",
+              "kalimutan"
+            ],
+            "correct_answer": "aminin sa sarili"
+          },
+          {
+            "question": "Anong pakiramdam ang dulot ng pagtatama ng mali?",
+            "options": [
+              "kapanatagan",
+              "kaba",
+              "inis",
+              "galit"
+            ],
+            "correct_answer": "kapanatagan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Melody** = notes that make a tune\n- **Major**: bright, happy · do re mi fa sol la ti do\n- **Minor**: sad, serious · starts on **la**\n- Composers choose them to create **feeling**\n\nKeep listening! 🌟",
+        "quiz": [
+          {
+            "question": "Which mode sounds bright and cheerful?",
+            "options": [
+              "major",
+              "minor",
+              "silent",
+              "neither one"
+            ],
+            "correct_answer": "major"
+          },
+          {
+            "question": "Which mode often sounds sad or mysterious?",
+            "options": [
+              "minor",
+              "major",
+              "march",
+              "lullaby"
+            ],
+            "correct_answer": "minor"
+          },
+          {
+            "question": "What do we call the tune of a song?",
+            "options": [
+              "melody",
+              "tempo",
+              "dynamics",
+              "texture"
+            ],
+            "correct_answer": "melody"
+          },
+          {
+            "question": "Which syllable starts the major scale?",
+            "options": [
+              "do",
+              "la",
+              "mi",
+              "sol"
+            ],
+            "correct_answer": "do"
+          },
+          {
+            "question": "Which syllables make the natural minor scale?",
+            "options": [
+              "la ti do re mi fa sol la",
+              "do re mi fa sol la ti do",
+              "mi fa sol la",
+              "sol la ti do"
+            ],
+            "correct_answer": "la ti do re mi fa sol la"
+          },
+          {
+            "question": "A kundiman sounds sad and longing. Which mode might it use?",
+            "options": [
+              "minor",
+              "major",
+              "no mode",
+              "only drums"
+            ],
+            "correct_answer": "minor"
+          },
+          {
+            "question": "A birthday party song is usually in ___.",
+            "options": [
+              "major",
+              "minor",
+              "a funeral style",
+              "silence"
+            ],
+            "correct_answer": "major"
+          },
+          {
+            "question": "What should you listen for to tell major from minor?",
+            "options": [
+              "the mood",
+              "the volume",
+              "the number of singers",
+              "the length"
+            ],
+            "correct_answer": "the mood"
+          },
+          {
+            "question": "A composer wants a tense, scary scene. Which mode?",
+            "options": [
+              "minor",
+              "major",
+              "a cheerful jingle",
+              "a nursery rhyme"
+            ],
+            "correct_answer": "minor"
+          },
+          {
+            "question": "What is a scale?",
+            "options": [
+              "notes in order from low to high",
+              "a loud sound",
+              "a type of drum",
+              "a kind of dance"
+            ],
+            "correct_answer": "notes in order from low to high"
+          },
+          {
+            "question": "Why do composers use major and minor?",
+            "options": [
+              "to express feelings",
+              "to save time",
+              "to use less paper",
+              "to make songs shorter"
+            ],
+            "correct_answer": "to express feelings"
+          },
+          {
+            "question": "Which describes a major melody?",
+            "options": [
+              "happy and bright",
+              "dark and sad",
+              "quiet and scary",
+              "slow and gloomy"
+            ],
+            "correct_answer": "happy and bright"
+          }
+        ]
+      }
+    }
+  }
+}
