@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Compound Sentences with and, but, or",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Pick the joining word for a choice: \"We can eat now, ___ we can eat later.\"",
+          "options": [
+            "or",
+            "but",
+            "and",
+            "so"
+          ],
+          "correct_answer": "or"
+        },
+        {
+          "tier": 1,
+          "question": "Pick the joining word that adds: \"Lola cooks, ___ Lolo washes the plates.\"",
+          "options": [
+            "and",
+            "or",
+            "but",
+            "if"
+          ],
+          "correct_answer": "and"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence uses \"but\" correctly?",
+          "options": [
+            "I studied hard, but the test was easy.",
+            "I like apples, but I like apples.",
+            "But I studied.",
+            "I studied but."
+          ],
+          "correct_answer": "I studied hard, but the test was easy."
+        },
+        {
+          "tier": 2,
+          "question": "Join the sentences: \"The sky is dark. It is not raining.\"",
+          "options": [
+            "The sky is dark, but it is not raining.",
+            "The sky is dark, or it is not raining.",
+            "The sky, is dark it is not raining.",
+            "Dark sky raining."
+          ],
+          "correct_answer": "The sky is dark, but it is not raining."
+        },
+        {
+          "tier": 3,
+          "question": "Find the mistake: \"I wanted to play but, it was late.\"",
+          "options": [
+            "the comma should be before but",
+            "but should be or",
+            "there should be no comma at all",
+            "play should be plays"
+          ],
+          "correct_answer": "the comma should be before but"
+        },
+        {
+          "tier": 3,
+          "question": "Which is a compound sentence?",
+          "options": [
+            "Ben can draw, and he can paint.",
+            "Ben can draw and paint.",
+            "Ben draws pictures.",
+            "Drawing and painting at school every day."
+          ],
+          "correct_answer": "Ben can draw, and he can paint."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Adding Similar Fractions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Add: 1/4 + 2/4",
+          "options": [
+            "3/4",
+            "3/8",
+            "2/4",
+            "1/4"
+          ],
+          "correct_answer": "3/4"
+        },
+        {
+          "tier": 1,
+          "question": "Add: 2/7 + 4/7",
+          "options": [
+            "6/7",
+            "6/14",
+            "2/7",
+            "8/7"
+          ],
+          "correct_answer": "6/7"
+        },
+        {
+          "tier": 2,
+          "question": "Which sum equals one whole?",
+          "options": [
+            "4/9 + 5/9",
+            "4/9 + 4/9",
+            "1/9 + 5/9",
+            "2/9 + 3/9"
+          ],
+          "correct_answer": "4/9 + 5/9"
+        },
+        {
+          "tier": 2,
+          "question": "Add: 1/12 + 5/12 + 2/12",
+          "options": [
+            "8/12",
+            "8/36",
+            "7/12",
+            "6/12"
+          ],
+          "correct_answer": "8/12"
+        },
+        {
+          "tier": 3,
+          "question": "Mang Ben painted 3/8 of a wall in the morning and 4/8 in the afternoon. How much is NOT yet painted?",
+          "options": [
+            "1/8",
+            "7/8",
+            "7/16",
+            "0"
+          ],
+          "correct_answer": "1/8"
+        },
+        {
+          "tier": 3,
+          "question": "Kim says 2/5 + 2/5 = 4/10. What did Kim do wrong?",
+          "options": [
+            "Kim added the denominators",
+            "Kim added the numerators",
+            "Kim's answer is correct",
+            "Kim should multiply"
+          ],
+          "correct_answer": "Kim added the denominators"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Elemento ng Kuwento",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino o ano ang gumaganap sa kuwento?",
+          "options": [
+            "tauhan",
+            "tagpuan",
+            "banghay",
+            "aral"
+          ],
+          "correct_answer": "tauhan"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang huling bahagi ng banghay?",
+          "options": [
+            "wakas",
+            "simula",
+            "gitna",
+            "tauhan"
+          ],
+          "correct_answer": "wakas"
+        },
+        {
+          "tier": 2,
+          "question": "\"Noong gabi ng pista sa Barangay Malaya...\" Anong elemento ang inilalarawan?",
+          "options": [
+            "tagpuan",
+            "tauhan",
+            "wakas",
+            "suliranin"
+          ],
+          "correct_answer": "tagpuan"
+        },
+        {
+          "tier": 2,
+          "question": "Ayusin ang banghay: (A) Nakita ang susi (B) Nawala ang susi ni Lolo (C) Si Lolo ay nasa bahay",
+          "options": [
+            "C, B, A",
+            "A, B, C",
+            "B, A, C",
+            "C, A, B"
+          ],
+          "correct_answer": "C, B, A"
+        },
+        {
+          "tier": 3,
+          "question": "Sa \"Ang Langgam at ang Tipaklong,\" tamad ang tipaklong at masipag ang langgam. Sino ang pangunahing tauhang huwaran?",
+          "options": [
+            "ang langgam",
+            "ang tipaklong",
+            "ang dahon",
+            "ang taglamig"
+          ],
+          "correct_answer": "ang langgam"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang gitna ng banghay?",
+          "options": [
+            "Dito lumalabas ang suliranin",
+            "Dito nakasulat ang pamagat",
+            "Dito ang may-akda",
+            "Wala itong silbi"
+          ],
+          "correct_answer": "Dito lumalabas ang suliranin"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Sun in the Daytime Sky",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which star is closest to Earth?",
+          "options": [
+            "the Sun",
+            "the Moon",
+            "Mars",
+            "the North Star"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "In the morning, where do you look to see the Sun?",
+          "options": [
+            "east",
+            "west",
+            "down",
+            "north"
+          ],
+          "correct_answer": "east"
+        },
+        {
+          "tier": 2,
+          "question": "Why is your shadow shortest at noon?",
+          "options": [
+            "the Sun is high above you",
+            "the Sun is low",
+            "the Sun is gone",
+            "clouds block it"
+          ],
+          "correct_answer": "the Sun is high above you"
+        },
+        {
+          "tier": 2,
+          "question": "A stick's shadow points west. Where is the Sun?",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "under the stick"
+          ],
+          "correct_answer": "east"
+        },
+        {
+          "tier": 3,
+          "question": "Why does the Sun look like it moves from east to west?",
+          "options": [
+            "Earth spins",
+            "the Sun walks across",
+            "the wind pushes it",
+            "the clouds carry it"
+          ],
+          "correct_answer": "Earth spins"
+        },
+        {
+          "tier": 3,
+          "question": "Lito measured a tree's shadow at 8 a.m., noon and 4 p.m. When was it shortest?",
+          "options": [
+            "noon",
+            "8 a.m.",
+            "4 p.m.",
+            "all the same"
+          ],
+          "correct_answer": "noon"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Bayani ng Aming Rehiyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang bayaning taga-Ilocos?",
+          "options": [
+            "Diego Silang",
+            "Sultan Kudarat",
+            "Dagohoy",
+            "López Jaena"
+          ],
+          "correct_answer": "Diego Silang"
+        },
+        {
+          "tier": 1,
+          "question": "Saang lalawigan ang bayani na si Dagohoy?",
+          "options": [
+            "Bohol",
+            "Bulacan",
+            "Ilocos",
+            "Cavite"
+          ],
+          "correct_answer": "Bohol"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang bayani ng Mindanao na nagtanggol sa kanilang lupain?",
+          "options": [
+            "Sultan Kudarat",
+            "Rajah Sulayman",
+            "Teresa Magbanua",
+            "Marcelo H. del Pilar"
+          ],
+          "correct_answer": "Sultan Kudarat"
+        },
+        {
+          "tier": 2,
+          "question": "Si Teresa Magbanua ay kilala bilang ___.",
+          "options": [
+            "babaeng heneral ng Visayas",
+            "Ina ng Katipunan",
+            "Lakambini",
+            "manunulat ng nobela"
+          ],
+          "correct_answer": "babaeng heneral ng Visayas"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pinakamahabang pag-aalsa sa kasaysayan ng Pilipinas?",
+          "options": [
+            "pag-aalsa ni Dagohoy",
+            "pag-aalsa ni Silang",
+            "labanan sa Mactan",
+            "pag-aalsa sa Maynila"
+          ],
+          "correct_answer": "pag-aalsa ni Dagohoy"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang matututuhan natin sa mga bayani ng rehiyon?",
+          "options": [
+            "Kahit saan ka galing, puwede kang maglingkod sa bayan",
+            "Taga-Maynila lang ang bayani",
+            "Hindi mahalaga ang rehiyon",
+            "Dapat kalimutan ang nakaraan"
+          ],
+          "correct_answer": "Kahit saan ka galing, puwede kang maglingkod sa bayan"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Making a Labeled Drawing",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do you call words that name parts of a picture?",
+          "options": [
+            "labels",
+            "colors",
+            "shapes",
+            "sounds"
+          ],
+          "correct_answer": "labels"
+        },
+        {
+          "tier": 1,
+          "question": "Which tool lets you type on a drawing?",
+          "options": [
+            "Text tool",
+            "Fill bucket",
+            "Eraser",
+            "Spray"
+          ],
+          "correct_answer": "Text tool"
+        },
+        {
+          "tier": 2,
+          "question": "Put in order: Label, Draw, Save",
+          "options": [
+            "Draw, Label, Save",
+            "Save, Draw, Label",
+            "Label, Save, Draw",
+            "Draw, Save, Label"
+          ],
+          "correct_answer": "Draw, Label, Save"
+        },
+        {
+          "tier": 2,
+          "question": "Which labels fit a drawing of a butterfly?",
+          "options": [
+            "wings, body, antennae",
+            "roof, door, window",
+            "root, stem, leaf",
+            "wheel, seat, pedal, handlebar, bell"
+          ],
+          "correct_answer": "wings, body, antennae"
+        },
+        {
+          "tier": 3,
+          "question": "Mia's label says \"leaf\" but points to the root. What should she fix?",
+          "options": [
+            "move the line to the leaf",
+            "delete the drawing",
+            "add more color",
+            "change the file name"
+          ],
+          "correct_answer": "move the line to the leaf"
+        },
+        {
+          "tier": 3,
+          "question": "Your labels are so big they cover the flower. What is the best fix?",
+          "options": [
+            "make them smaller and move them beside",
+            "make them bigger",
+            "erase the flower",
+            "add more labels"
+          ],
+          "correct_answer": "make them smaller and move them beside"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Masunurin sa Magulang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tamang sagot kapag inutusan ng magulang?",
+          "options": [
+            "Opo",
+            "Ayaw",
+            "Mamaya",
+            "Bakit ako"
+          ],
+          "correct_answer": "Opo"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat gawin bago lumabas ng bahay?",
+          "options": [
+            "magpaalam",
+            "tumakas",
+            "magtago",
+            "tumakbo palabas nang walang sinasabi"
+          ],
+          "correct_answer": "magpaalam"
+        },
+        {
+          "tier": 2,
+          "question": "Pinatitigil ka na ni Nanay sa paglalaro ng tablet. Ano ang gagawin mo?",
+          "options": [
+            "Itigil at itabi ang tablet",
+            "Maglaro pa nang palihim",
+            "Umiyak nang malakas hanggang pumayag siya",
+            "Itago ang tablet"
+          ],
+          "correct_answer": "Itigil at itabi ang tablet"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang sumusunod nang maluwag sa loob?",
+          "options": [
+            "Nagliligpit nang nakangiti",
+            "Nagliligpit habang nagdadabog",
+            "Nagliligpit habang nagrereklamo",
+            "Hindi nagliligpit"
+          ],
+          "correct_answer": "Nagliligpit nang nakangiti"
+        },
+        {
+          "tier": 3,
+          "question": "Niyaya ka ng kaibigan sa mall pero hindi pumayag ang magulang mo. Ano ang gagawin mo?",
+          "options": [
+            "Sumunod at sabihin sa kaibigan na hindi ka puwede",
+            "Sumama nang palihim",
+            "Magalit sa magulang",
+            "Magsinungaling na nasa paaralan ka"
+          ],
+          "correct_answer": "Sumunod at sabihin sa kaibigan na hindi ka puwede"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing pagmamahal ang pagsunod sa magulang?",
+          "options": [
+            "Ipinapakita mong nagtitiwala ka sa kanila",
+            "Dahil takot ka lang",
+            "Dahil wala kang magawa",
+            "Dahil may premyo palagi tuwing susunod ka"
+          ],
+          "correct_answer": "Ipinapakita mong nagtitiwala ka sa kanila"
+        }
+      ]
+    }
+  }
+}
