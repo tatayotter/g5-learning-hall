@@ -1,0 +1,2288 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-10",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🚨 English — Propaganda: Fear and Half-Truths\n\nLast week you learned to spot a writer who wants to **persuade** you. Some persuaders use **tricks** called **propaganda techniques**. This week: two sneaky ones! 🕵️\n\n## 😱 Fear (Scare Tactics)\nMakes you **afraid** so you will act **without thinking**.\n- *\"Without SuperShield soap, germs will make your whole family sick!\"*\n- Ask: **Is the danger real? Is this product the only answer?**\n\n## 🃏 Half-Truths (Card Stacking)\nTells only the **good facts** and **hides the bad ones**.\n- *\"ZoomCola has vitamin C!\"* (but it doesn't say it is full of **sugar**)\n- Ask: **What is NOT being said?**\n\n## 🛡️ How to Protect Yourself\n1. **Pause** before you believe or buy\n2. **Look for missing facts**\n3. **Check** other trusted sources\n4. Ask: **Who gains if I believe this?**\n\n**Key words:** propaganda, fear, scare tactics, half-truth, card stacking",
+        "quiz": [
+          {
+            "question": "What does the FEAR technique try to make you feel?",
+            "options": [
+              "afraid",
+              "proud",
+              "sleepy",
+              "bored"
+            ],
+            "correct_answer": "afraid"
+          },
+          {
+            "question": "What is a half-truth?",
+            "options": [
+              "only the good facts are told",
+              "every fact is told fairly",
+              "a joke with no facts",
+              "a list of real prices"
+            ],
+            "correct_answer": "only the good facts are told"
+          },
+          {
+            "question": "What is another name for half-truths?",
+            "options": [
+              "card stacking",
+              "bandwagon",
+              "testimonial",
+              "glittering words"
+            ],
+            "correct_answer": "card stacking"
+          },
+          {
+            "question": "\"Buy this lock now or robbers will break into your home tonight!\" Which technique is this?",
+            "options": [
+              "fear",
+              "half-truth",
+              "bandwagon",
+              "plain folks"
+            ],
+            "correct_answer": "fear"
+          },
+          {
+            "question": "\"This snack has calcium!\" The ad hides that it is very salty. Which technique is this?",
+            "options": [
+              "half-truth",
+              "fear",
+              "testimonial",
+              "name-calling"
+            ],
+            "correct_answer": "half-truth"
+          },
+          {
+            "question": "What should you ask when you see a half-truth?",
+            "options": [
+              "What is NOT being said?",
+              "What color is the box?",
+              "Who is the prettiest actor?",
+              "How loud is the music?"
+            ],
+            "correct_answer": "What is NOT being said?"
+          },
+          {
+            "question": "Why do advertisers use scare tactics?",
+            "options": [
+              "So you act without thinking",
+              "So you think very carefully",
+              "So you compare many prices",
+              "So you read every label"
+            ],
+            "correct_answer": "So you act without thinking"
+          },
+          {
+            "question": "A phone ad shows its great camera but not that the battery dies fast. What is missing?",
+            "options": [
+              "the bad facts",
+              "the good facts",
+              "the phone's name",
+              "the camera photos"
+            ],
+            "correct_answer": "the bad facts"
+          },
+          {
+            "question": "Which question helps you test a scary ad?",
+            "options": [
+              "Is the danger real?",
+              "Is the ad colorful?",
+              "Is the model famous?",
+              "Is the song catchy?"
+            ],
+            "correct_answer": "Is the danger real?"
+          },
+          {
+            "question": "Which message does NOT use propaganda?",
+            "options": [
+              "Wash your hands with soap and water for 20 seconds.",
+              "Only our soap can save your family from every germ!",
+              "Everyone is buying it, so you should too!",
+              "Our juice has vitamins! (It is mostly sugar.)"
+            ],
+            "correct_answer": "Wash your hands with soap and water for 20 seconds."
+          },
+          {
+            "question": "A post says, \"Share this or bad luck will follow you!\" What is the BEST response?",
+            "options": [
+              "Ignore it; it uses fear",
+              "Share it right away",
+              "Send it to all friends",
+              "Believe it fully"
+            ],
+            "correct_answer": "Ignore it; it uses fear"
+          },
+          {
+            "question": "Why is it smart to check other sources?",
+            "options": [
+              "To find facts an ad left out",
+              "To make ads louder",
+              "To buy more things",
+              "To skip reading labels"
+            ],
+            "correct_answer": "To find facts an ad left out"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🧩 Mathematics — Area of Composite Figures\n\nA **composite figure** is made of **two or more simple shapes**, like an L-shaped room or a house shape. 🏠\n\n## 📏 Formulas You Need\n- **Rectangle**: A = l × w\n- **Square**: A = s × s\n- **Triangle**: A = (b × h) ÷ 2\n\n## ➕ Method 1: Split and Add\n1. **Split** the figure into simple shapes\n2. Find the **area of each**\n3. **Add** the areas\n- A house shape = **rectangle** (8 × 5 = 40) + **triangle** (8 × 3 ÷ 2 = 12) = **52 m²**\n\n## ➖ Method 2: Subtract the Missing Part\n- A 10 × 6 garden with a 2 × 2 pond: 60 − 4 = **56 m²** of grass\n\n## ⚠️ Remember\n- Area uses **square units** (cm², m²)\n- Check that you **didn't count a part twice**\n\n**Key words:** composite figure, area, split, square units",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Area of a House Shape",
+          "steps": [
+            {
+              "label": "Split into shapes",
+              "detail": "rectangle (8 m × 5 m) + triangle roof (base 8 m, height 3 m)"
+            },
+            {
+              "label": "Rectangle area",
+              "detail": "8 × 5 = 40 m²"
+            },
+            {
+              "label": "Triangle area",
+              "detail": "8 × 3 ÷ 2 = 12 m²"
+            },
+            {
+              "label": "Add",
+              "detail": "40 + 12 = 52 m²"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is a composite figure?",
+            "options": [
+              "two or more shapes joined",
+              "a single circle",
+              "a straight line",
+              "a solid cube"
+            ],
+            "correct_answer": "two or more shapes joined"
+          },
+          {
+            "question": "What is the formula for the area of a triangle?",
+            "options": [
+              "(b × h) ÷ 2",
+              "b × h × 2",
+              "b + h",
+              "4 × s"
+            ],
+            "correct_answer": "(b × h) ÷ 2"
+          },
+          {
+            "question": "A shape is a 6 × 4 rectangle plus a 3 × 3 square. What is its area?",
+            "options": [
+              "33",
+              "24",
+              "9",
+              "15"
+            ],
+            "correct_answer": "33"
+          },
+          {
+            "question": "A house shape: rectangle 10 m × 4 m and a triangle roof with base 10 m and height 2 m. What is the total area?",
+            "options": [
+              "50 m²",
+              "40 m²",
+              "60 m²",
+              "10 m²"
+            ],
+            "correct_answer": "50 m²"
+          },
+          {
+            "question": "A 12 m × 8 m yard has a 3 m × 2 m shed. How much yard is NOT covered?",
+            "options": [
+              "90 m²",
+              "96 m²",
+              "6 m²",
+              "102 m²"
+            ],
+            "correct_answer": "90 m²"
+          },
+          {
+            "question": "Which unit is used for area?",
+            "options": [
+              "cm²",
+              "cm",
+              "cm³",
+              "kg"
+            ],
+            "correct_answer": "cm²"
+          },
+          {
+            "question": "An L-shape is split into a 5 × 2 and a 3 × 2 rectangle. What is its area?",
+            "options": [
+              "16",
+              "10",
+              "6",
+              "60"
+            ],
+            "correct_answer": "16"
+          },
+          {
+            "question": "When do you SUBTRACT to find the area?",
+            "options": [
+              "when a part is cut out",
+              "when two shapes are joined",
+              "when the shape is a square",
+              "never"
+            ],
+            "correct_answer": "when a part is cut out"
+          },
+          {
+            "question": "A square with sides 6 cm has a triangle on top with base 6 cm and height 4 cm. What is the total area?",
+            "options": [
+              "48 cm²",
+              "36 cm²",
+              "24 cm²",
+              "60 cm²"
+            ],
+            "correct_answer": "48 cm²"
+          },
+          {
+            "question": "A 9 m × 9 m room has a 1 m × 1 m pillar. What area can be tiled?",
+            "options": [
+              "80 m²",
+              "81 m²",
+              "18 m²",
+              "82 m²"
+            ],
+            "correct_answer": "80 m²"
+          },
+          {
+            "question": "Ben splits an L-shape but counts one corner square twice. What happens?",
+            "options": [
+              "His area is too big",
+              "His area is too small",
+              "His area is correct",
+              "His area becomes zero"
+            ],
+            "correct_answer": "His area is too big"
+          },
+          {
+            "question": "A sign is a 4 m × 2 m rectangle with two triangles at the ends, each with base 2 m and height 1 m. What is its area?",
+            "options": [
+              "10 m²",
+              "8 m²",
+              "9 m²",
+              "12 m²"
+            ],
+            "correct_answer": "10 m²"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🎯 Filipino — Kaganapan ng Pandiwa: Layon\n\nAng **kaganapan ng pandiwa** ay bahagi ng panaguri na **bumubuo** sa kahulugan ng pandiwa. Ngayong linggo, pag-aaralan natin ang **kaganapang layon**. 📌\n\n## 📖 Ano ang Kaganapang Layon?\nIto ang **bagay o tao na tinutukoy** ng kilos. Sinasagot nito ang tanong na **\"Ano?\"** pagkatapos ng pandiwa.\n- Karaniwang pinangungunahan ng **ng**\n\n## ✏️ Mga Halimbawa\n- **Bumili** si Ana **ng prutas**. → *Ano ang binili? prutas*\n- **Nagluto** si Tatay **ng adobo**. → *adobo*\n- **Sumulat** ang bata **ng liham**. → *liham*\n\n## 🔍 Paano Hanapin?\n1. Hanapin ang **pandiwa**\n2. Itanong: **\"Ano ang [pandiwa]?\"**\n3. Ang sagot ang **layon**\n\n## ⚠️ Iba ang Paksa\nSa *Bumili **si Ana** ng prutas*, si Ana ang **gumawa** (tagaganap/paksa), hindi layon.\n\n**Mahahalagang salita:** kaganapan, pandiwa, layon, panaguri, tagaganap",
+        "quiz": [
+          {
+            "question": "Anong tanong ang sinasagot ng kaganapang layon?",
+            "options": [
+              "Ano?",
+              "Saan?",
+              "Kailan?",
+              "Bakit?"
+            ],
+            "correct_answer": "Ano?"
+          },
+          {
+            "question": "\"Nagluto si Nanay ng sinigang.\" Ano ang layon?",
+            "options": [
+              "sinigang",
+              "Nanay",
+              "nagluto",
+              "si"
+            ],
+            "correct_answer": "sinigang"
+          },
+          {
+            "question": "Anong salita ang karaniwang nauuna sa layon?",
+            "options": [
+              "ng",
+              "sa",
+              "si",
+              "ay"
+            ],
+            "correct_answer": "ng"
+          },
+          {
+            "question": "\"Bumasa si Leo ng komiks.\" Sino ang gumawa ng kilos?",
+            "options": [
+              "Leo",
+              "komiks",
+              "bumasa",
+              "ng"
+            ],
+            "correct_answer": "Leo"
+          },
+          {
+            "question": "Aling pangungusap ang may kaganapang layon?",
+            "options": [
+              "Kumain ang bata ng mangga.",
+              "Natulog ang bata.",
+              "Masaya ang bata.",
+              "Umalis ang bata kanina."
+            ],
+            "correct_answer": "Kumain ang bata ng mangga."
+          },
+          {
+            "question": "\"Nagtanim ang magsasaka ng palay.\" Ano ang layon?",
+            "options": [
+              "palay",
+              "magsasaka",
+              "nagtanim",
+              "ang"
+            ],
+            "correct_answer": "palay"
+          },
+          {
+            "question": "Ano ang unang hakbang sa paghahanap ng layon?",
+            "options": [
+              "Hanapin ang pandiwa",
+              "Hanapin ang tuldok",
+              "Bilangin ang mga salita",
+              "Hanapin ang pang-uri"
+            ],
+            "correct_answer": "Hanapin ang pandiwa"
+          },
+          {
+            "question": "\"Sumulat si Ate ng tula para kay Lola.\" Ano ang layon?",
+            "options": [
+              "tula",
+              "Lola",
+              "Ate",
+              "para"
+            ],
+            "correct_answer": "tula"
+          },
+          {
+            "question": "Kumpletuhin: \"Bumili si Kuya ___ bagong sapatos.\"",
+            "options": [
+              "ng",
+              "sa",
+              "si",
+              "kay"
+            ],
+            "correct_answer": "ng"
+          },
+          {
+            "question": "\"Naghugas ng pinggan ang magkapatid.\" Ano ang layon?",
+            "options": [
+              "pinggan",
+              "magkapatid",
+              "naghugas",
+              "ang"
+            ],
+            "correct_answer": "pinggan"
+          },
+          {
+            "question": "Aling pangungusap ang WALANG kaganapang layon?",
+            "options": [
+              "Tumakbo ang aso sa parke.",
+              "Kumain ang aso ng buto.",
+              "Kumuha ang aso ng bola.",
+              "Ngumatngat ang aso ng tsinelas."
+            ],
+            "correct_answer": "Tumakbo ang aso sa parke."
+          },
+          {
+            "question": "Bakit mahalaga ang layon sa pangungusap?",
+            "options": [
+              "Nililinaw nito kung ano ang tinutukoy ng kilos",
+              "Pinapahaba lang nito ang pangungusap",
+              "Pinapalitan nito ang pandiwa",
+              "Ito ang laging paksa ng pangungusap"
+            ],
+            "correct_answer": "Nililinaw nito kung ano ang tinutukoy ng kilos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌑 Science — Solar and Lunar Eclipses\n\nAn **eclipse** happens when the **Sun**, **Earth** and **Moon** line up and one **blocks** the light. 🌞🌍🌙\n\n## 🌞 Solar Eclipse\n- The **Moon** passes **between** the Sun and Earth\n- The Moon's **shadow** falls on Earth\n- Happens in the **daytime**, during a **new moon**\n- ⚠️ **Never look directly** at the Sun! Use **eclipse glasses** or a **pinhole viewer**.\n\n## 🌕 Lunar Eclipse\n- The **Earth** passes **between** the Sun and Moon\n- Earth's **shadow** falls on the Moon\n- Happens at **night**, during a **full moon**\n- The Moon may turn **reddish** (\"blood moon\")\n- **Safe** to look at with your eyes\n\n## 🌗 Total or Partial?\n- **Total** — the light is **fully** blocked\n- **Partial** — only **part** is blocked\n\n**Memory trick:** In a **SOLAR** eclipse, the **Sun** is hidden. In a **LUNAR** eclipse, the **Moon** is darkened.\n\n**Key words:** eclipse, solar, lunar, shadow, new moon, full moon",
+        "quiz": [
+          {
+            "question": "In a solar eclipse, what is between the Sun and Earth?",
+            "options": [
+              "the Moon",
+              "Mars",
+              "a cloud",
+              "the stars"
+            ],
+            "correct_answer": "the Moon"
+          },
+          {
+            "question": "In a lunar eclipse, what is between the Sun and Moon?",
+            "options": [
+              "Earth",
+              "Venus",
+              "the Sun",
+              "a comet"
+            ],
+            "correct_answer": "Earth"
+          },
+          {
+            "question": "When can a lunar eclipse happen?",
+            "options": [
+              "during a full moon",
+              "during a new moon",
+              "only at noon",
+              "only in summer"
+            ],
+            "correct_answer": "during a full moon"
+          },
+          {
+            "question": "Why must you NEVER look directly at a solar eclipse?",
+            "options": [
+              "It can hurt your eyes",
+              "It makes you sleepy",
+              "It is too dark to see",
+              "It makes the eclipse stop"
+            ],
+            "correct_answer": "It can hurt your eyes"
+          },
+          {
+            "question": "What is a safe way to watch a solar eclipse?",
+            "options": [
+              "eclipse glasses",
+              "regular sunglasses",
+              "a mirror",
+              "bare eyes"
+            ],
+            "correct_answer": "eclipse glasses"
+          },
+          {
+            "question": "What color can the Moon turn during a total lunar eclipse?",
+            "options": [
+              "reddish",
+              "bright green",
+              "pure white",
+              "deep blue"
+            ],
+            "correct_answer": "reddish"
+          },
+          {
+            "question": "Whose shadow falls on Earth during a solar eclipse?",
+            "options": [
+              "the Moon's",
+              "the Sun's",
+              "Earth's own",
+              "a cloud's"
+            ],
+            "correct_answer": "the Moon's"
+          },
+          {
+            "question": "What is a partial eclipse?",
+            "options": [
+              "only part of the light is blocked",
+              "all of the light is blocked",
+              "no light is blocked",
+              "the Sun disappears for a week"
+            ],
+            "correct_answer": "only part of the light is blocked"
+          },
+          {
+            "question": "It is night and the full Moon slowly darkens. What is happening?",
+            "options": [
+              "a lunar eclipse",
+              "a solar eclipse",
+              "a sunrise",
+              "a new moon"
+            ],
+            "correct_answer": "a lunar eclipse"
+          },
+          {
+            "question": "Which order shows a SOLAR eclipse?",
+            "options": [
+              "Sun – Moon – Earth",
+              "Sun – Earth – Moon",
+              "Moon – Sun – Earth",
+              "Earth – Sun – Moon"
+            ],
+            "correct_answer": "Sun – Moon – Earth"
+          },
+          {
+            "question": "Why is a lunar eclipse safe to look at?",
+            "options": [
+              "The Moon only reflects dim light",
+              "The Moon makes its own heat",
+              "The Sun is very close at night",
+              "Earth is shining very brightly"
+            ],
+            "correct_answer": "The Moon only reflects dim light"
+          },
+          {
+            "question": "Which tool lets you see a solar eclipse safely as a projection?",
+            "options": [
+              "pinhole viewer",
+              "magnifying glass",
+              "binoculars",
+              "camera zoom"
+            ],
+            "correct_answer": "pinhole viewer"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🕊️ Araling Panlipunan — Usaping Pangkapayapaan sa Mindanao\n\nNoong nakaraang linggo, nakilala natin ang mga **hamon** sa bansa. Isa sa pinakamatagal ay ang **kaguluhan sa Mindanao**. Paano ito sinisikap lutasin? Sa pamamagitan ng **usapang pangkapayapaan**! 🤝\n\n## 📜 Mga Mahahalagang Pangyayari\n- **MNLF** (Moro National Liberation Front) — pinamunuan ni **Nur Misuari**\n- **Kasunduan sa Tripoli (1976)** — unang kasunduan sa MNLF\n- **ARMM (1989)** — Autonomous Region in Muslim Mindanao\n- **Final Peace Agreement (1996)** — kasunduan sa MNLF\n- **MILF** (Moro Islamic Liberation Front) — humiwalay sa MNLF\n- **Comprehensive Agreement on the Bangsamoro (2014)** — kasunduan sa MILF\n- **Bangsamoro Organic Law (2018)** at **plebisito (2019)** → nabuo ang **BARMM**, kapalit ng ARMM\n\n## 💡 Bakit Mahalaga ang Usapan?\n- **Diyalogo** sa halip na **digmaan**\n- Paggalang sa **kultura** at **pananampalataya** ng mga Moro\n- **Kaunlaran** at **kaligtasan** para sa lahat\n\n**Mahahalagang salita:** usapang pangkapayapaan, MNLF, MILF, ARMM, BARMM, awtonomiya",
+        "quiz": [
+          {
+            "question": "Sino ang namuno sa MNLF?",
+            "options": [
+              "Nur Misuari",
+              "Emilio Aguinaldo",
+              "Ninoy Aquino",
+              "Andres Bonifacio"
+            ],
+            "correct_answer": "Nur Misuari"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng ARMM?",
+            "options": [
+              "Autonomous Region in Muslim Mindanao",
+              "Armed Regional Military of Manila",
+              "Association of Rich Mindanao Merchants",
+              "Asian Region of Moro Mountains"
+            ],
+            "correct_answer": "Autonomous Region in Muslim Mindanao"
+          },
+          {
+            "question": "Anong rehiyon ang pumalit sa ARMM noong 2019?",
+            "options": [
+              "BARMM",
+              "CALABARZON",
+              "MIMAROPA",
+              "CARAGA"
+            ],
+            "correct_answer": "BARMM"
+          },
+          {
+            "question": "Anong kasunduan ang nilagdaan sa MNLF noong 1976?",
+            "options": [
+              "Kasunduan sa Tripoli",
+              "Kasunduan sa Paris",
+              "Kasunduan sa Biak-na-Bato",
+              "Kasunduan sa Malolos"
+            ],
+            "correct_answer": "Kasunduan sa Tripoli"
+          },
+          {
+            "question": "Anong grupo ang humiwalay sa MNLF?",
+            "options": [
+              "MILF",
+              "NPA",
+              "KKK",
+              "La Liga"
+            ],
+            "correct_answer": "MILF"
+          },
+          {
+            "question": "Anong batas ang naging daan sa pagbuo ng BARMM?",
+            "options": [
+              "Bangsamoro Organic Law",
+              "Batas Militar",
+              "Saligang Batas 1935",
+              "Batas Jones ng mga Amerikano noong 1916"
+            ],
+            "correct_answer": "Bangsamoro Organic Law"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng awtonomiya?",
+            "options": [
+              "sariling pamamahala sa ilang bagay",
+              "pagsasarili mula sa buong mundo",
+              "pagbabawal sa lahat ng halalan",
+              "pagsasara ng mga paaralan"
+            ],
+            "correct_answer": "sariling pamamahala sa ilang bagay"
+          },
+          {
+            "question": "Paano pinagpasiyahan ng mga mamamayan kung sasali sila sa BARMM?",
+            "options": [
+              "plebisito",
+              "digmaan",
+              "lotto",
+              "paligsahan"
+            ],
+            "correct_answer": "plebisito"
+          },
+          {
+            "question": "Ano ang pangunahing paraan ng usapang pangkapayapaan?",
+            "options": [
+              "diyalogo",
+              "digmaan",
+              "pananakot",
+              "pagtakas"
+            ],
+            "correct_answer": "diyalogo"
+          },
+          {
+            "question": "Anong kasunduan ang nilagdaan ng pamahalaan at MILF noong 2014?",
+            "options": [
+              "Comprehensive Agreement on the Bangsamoro",
+              "Kasunduan sa Tripoli",
+              "Final Peace Agreement ng 1996",
+              "Kasunduan sa Paris ng 1898"
+            ],
+            "correct_answer": "Comprehensive Agreement on the Bangsamoro"
+          },
+          {
+            "question": "Bakit mahalaga ang paggalang sa kultura ng mga Moro sa usapang pangkapayapaan?",
+            "options": [
+              "Nagtitiwala ang bawat panig",
+              "Lumalala ang alitan",
+              "Nawawala ang kultura",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Nagtitiwala ang bawat panig"
+          },
+          {
+            "question": "Bilang mag-aaral, paano ka makatutulong sa kapayapaan?",
+            "options": [
+              "Igalang ang kapuwa anuman ang relihiyon",
+              "Pagtawanan ang ibang kultura",
+              "Iwasan ang mga kaklaseng Muslim",
+              "Magpakalat ng maling balita"
+            ],
+            "correct_answer": "Igalang ang kapuwa anuman ang relihiyon"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# ➕ EPP (ICT) — SUM and AVERAGE\n\nLast week you met **cells**, **rows**, **columns** and simple **formulas**. Now meet your first **functions**: shortcuts that do the math in one step! ⚡\n\n## 📐 What Is a Range?\nA **range** is a group of cells written with a **colon (:)**.\n- **B2:B6** = B2, B3, B4, B5 and B6\n\n## ➕ SUM\nAdds **all** numbers in a range.\n- **=SUM(B2:B6)** instead of =B2+B3+B4+B5+B6\n\n## ⚖️ AVERAGE\nAdds the numbers, then **divides** by how many there are.\n- **=AVERAGE(B2:B6)**\n\n## 📋 Example: Scores 7, 9, 8, 10, 6\n- =SUM(B2:B6) → **40**\n- =AVERAGE(B2:B6) → 40 ÷ 5 = **8**\n\n## ⚡ AutoSum (Σ)\nThe **Σ button** inserts =SUM for you.\n\n## ⚠️ Common Mistakes\n- Forgetting the **=**\n- Using a **comma** instead of a **colon** for a range\n- Choosing the **wrong range**\n\n**Key words:** function, range, SUM, AVERAGE, AutoSum",
+        "quiz": [
+          {
+            "question": "Which function adds all numbers in a range?",
+            "options": [
+              "SUM",
+              "AVERAGE",
+              "COUNT",
+              "MAX"
+            ],
+            "correct_answer": "SUM"
+          },
+          {
+            "question": "What symbol shows a range like B2:B6?",
+            "options": [
+              ":",
+              ";",
+              "+",
+              "/"
+            ],
+            "correct_answer": ":"
+          },
+          {
+            "question": "Which cells are in A1:A4?",
+            "options": [
+              "A1, A2, A3, A4",
+              "A1 and A4 only",
+              "A1, B1, C1, D1",
+              "A4 only"
+            ],
+            "correct_answer": "A1, A2, A3, A4"
+          },
+          {
+            "question": "Scores 7, 9, 8, 10, 6 are in B2:B6. What does =SUM(B2:B6) show?",
+            "options": [
+              "40",
+              "8",
+              "10",
+              "5"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "Same scores. What does =AVERAGE(B2:B6) show?",
+            "options": [
+              "8",
+              "40",
+              "10",
+              "6"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which is written correctly?",
+            "options": [
+              "=SUM(C2:C8)",
+              "SUM(C2:C8)",
+              "=SUM C2:C8",
+              "=SUM(C2-C8)"
+            ],
+            "correct_answer": "=SUM(C2:C8)"
+          },
+          {
+            "question": "What does the Σ (AutoSum) button do?",
+            "options": [
+              "inserts a SUM function",
+              "deletes the sheet",
+              "changes the font",
+              "prints the page on paper right away"
+            ],
+            "correct_answer": "inserts a SUM function"
+          },
+          {
+            "question": "How does AVERAGE find its answer?",
+            "options": [
+              "adds, then divides by how many",
+              "finds the biggest number",
+              "counts the empty cells",
+              "multiplies all the numbers"
+            ],
+            "correct_answer": "adds, then divides by how many"
+          },
+          {
+            "question": "D2:D4 has 10, 20, 30. What does =AVERAGE(D2:D4) show?",
+            "options": [
+              "20",
+              "60",
+              "30",
+              "10"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Why is =SUM(B2:B50) better than typing =B2+B3+...+B50?",
+            "options": [
+              "It is shorter and has fewer mistakes",
+              "It makes the numbers bigger",
+              "It changes the colors",
+              "It hides the numbers"
+            ],
+            "correct_answer": "It is shorter and has fewer mistakes"
+          },
+          {
+            "question": "Ana typed =SUM(B2,B6) but wanted B2 to B6. What should she fix?",
+            "options": [
+              "Use a colon, not a comma",
+              "Remove the = sign",
+              "Add more parentheses",
+              "Change SUM to AVERAGE"
+            ],
+            "correct_answer": "Use a colon, not a comma"
+          },
+          {
+            "question": "A class wants to know its typical quiz score. Which function fits?",
+            "options": [
+              "AVERAGE",
+              "SUM",
+              "MIN",
+              "COUNT"
+            ],
+            "correct_answer": "AVERAGE"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# ✨ EPP (IA) — Pagtatapos ng Proyektong Metal\n\nNoong nakaraang linggo, natutuhan natin ang **pagputol**, **pagbaluktot** at **pagdugtong** ng metal. Ngayon, tapusin natin nang **maayos** at **ligtas** ang proyekto! 🛠️\n\n## 🪚 1. Pagkikinis ng Gilid\n- Gamitin ang **kikil (file)** para tanggalin ang **matatalim na gilid** at **burr**\n- Gumamit ng **liha** para lalong kuminis\n\n## 📐 2. Pagtupi ng Gilid (Hemming)\n- Itupi ang gilid ng yero o lata para **hindi makasugat** at **tumibay**\n\n## 🎨 3. Pagpipintura\n- **Linisin** muna ang metal (alisin ang langis at alikabok)\n- Maglagay ng **primer** (panlaban sa **kalawang**)\n- Saka **pinturahan** nang manipis at pantay\n\n## ✅ 4. Pagsusuri\n- **Matibay** ba? **Ligtas** ba ang gilid? **Maayos** ba ang itsura? **Gumagana** ba?\n\n## 🧹 5. Paglilinis\n- **Linisin** ang lugar at **itabi** ang mga kasangkapan\n\n**Mahahalagang salita:** kikil, burr, hemming, primer, pagsusuri",
+        "quiz": [
+          {
+            "question": "Anong kasangkapan ang pangkinis ng matatalim na gilid ng metal?",
+            "options": [
+              "kikil",
+              "martilyo",
+              "metro",
+              "lapis"
+            ],
+            "correct_answer": "kikil"
+          },
+          {
+            "question": "Ano ang tawag sa matalim na tira sa gilid ng pinutol na metal?",
+            "options": [
+              "burr",
+              "primer",
+              "barnis",
+              "kawad"
+            ],
+            "correct_answer": "burr"
+          },
+          {
+            "question": "Bakit itinutupi ang gilid ng yero?",
+            "options": [
+              "Para hindi makasugat",
+              "Para lumambot ito",
+              "Para kumulay ito",
+              "Para lumiit ito"
+            ],
+            "correct_answer": "Para hindi makasugat"
+          },
+          {
+            "question": "Ano ang unang ipinapahid bago pinturahan ang metal?",
+            "options": [
+              "primer",
+              "tubig",
+              "langis",
+              "pandikit"
+            ],
+            "correct_answer": "primer"
+          },
+          {
+            "question": "Ano ang dapat gawin sa metal BAGO maglagay ng primer?",
+            "options": [
+              "linisin ito",
+              "basain ito",
+              "painitin ito",
+              "baluktutin ito"
+            ],
+            "correct_answer": "linisin ito"
+          },
+          {
+            "question": "Ano ang gamit ng primer?",
+            "options": [
+              "panlaban sa kalawang",
+              "pandugtong ng metal",
+              "pampatalim ng gilid",
+              "pampabigat ng proyekto"
+            ],
+            "correct_answer": "panlaban sa kalawang"
+          },
+          {
+            "question": "Ano ang tawag sa pagtupi ng gilid ng metal?",
+            "options": [
+              "hemming",
+              "welding",
+              "sanding",
+              "drilling"
+            ],
+            "correct_answer": "hemming"
+          },
+          {
+            "question": "Paano dapat ipahid ang pintura?",
+            "options": [
+              "manipis at pantay",
+              "makapal at tulo-tulo",
+              "kalahati lang ng bahagi",
+              "kahit saan lang"
+            ],
+            "correct_answer": "manipis at pantay"
+          },
+          {
+            "question": "Alin ang tanong sa pagsusuri ng proyekto?",
+            "options": [
+              "Ligtas ba ang mga gilid?",
+              "Ilang kaibigan ang may ganito?",
+              "Magkano ang benta ng iba?",
+              "Anong oras na ngayon?"
+            ],
+            "correct_answer": "Ligtas ba ang mga gilid?"
+          },
+          {
+            "question": "Ano ang tamang pagkakasunod ng pagtatapos?",
+            "options": [
+              "kikilin, lilinisin, primer, pintura",
+              "pintura, primer, kikilin, lilinisin",
+              "primer, kikilin, pintura, lilinisin",
+              "lilinisin, pintura, kikilin, primer"
+            ],
+            "correct_answer": "kikilin, lilinisin, primer, pintura"
+          },
+          {
+            "question": "Ano ang huling gawin pagkatapos ng proyekto?",
+            "options": [
+              "Linisin ang lugar at itabi ang kasangkapan",
+              "Iwan ang kalat sa mesa",
+              "Itapon ang mga kasangkapan",
+              "Umalis agad nang walang paalam"
+            ],
+            "correct_answer": "Linisin ang lugar at itabi ang kasangkapan"
+          },
+          {
+            "question": "Bakit mahalaga ang maayos na pagtatapos ng proyektong metal?",
+            "options": [
+              "Ligtas, matibay at maganda ito",
+              "Para lang mas mabigat ito",
+              "Para mas mabilis itong masira",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Ligtas, matibay at maganda ito"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 💛 GMRC — Pagkalinga sa mga Napapabayaan ng Lipunan\n\nMay mga kapuwa tayong **naiiwan** o **napapabayaan**. Bilang mabuting tao, tungkulin nating **kalingain** sila. 🤲\n\n## 👥 Sino Sila?\n- **Batang lansangan**\n- **Matatandang** walang kasama o nag-aalaga\n- **Taong may kapansanan (PWD)**\n- **Mahihirap** at walang tirahan\n- **Katutubo** na malayo sa serbisyo\n\n## 🤝 Paano Kumalinga?\n- **Igalang** sila at huwag **husgahan** o **pagtawanan**\n- **Magbahagi** ng pagkain, damit o gamit\n- **Sumali** sa outreach program ng paaralan o simbahan\n- **Isama** sila sa laro at gawain\n- **Iulat** ang pang-aabuso sa **barangay** o **DSWD**\n\n## 💡 Pagpapahalaga\n**Malasakit**, **pakikipagkapuwa** at **katarungan**. Ang tunay na kabutihan ay ang pagtulong sa **walang maibabalik**.\n\n**Mahahalagang salita:** pagkalinga, malasakit, napapabayaan, DSWD, pakikipagkapuwa",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pagkalinga?",
+            "options": [
+              "pag-aalaga at pagmamalasakit",
+              "pagtataboy sa kapuwa",
+              "pagtatawa sa iba",
+              "pagbabalewala sa lahat ng nangangailangan"
+            ],
+            "correct_answer": "pag-aalaga at pagmamalasakit"
+          },
+          {
+            "question": "Alin ang halimbawa ng napapabayaan ng lipunan?",
+            "options": [
+              "batang lansangan",
+              "artistang sikat",
+              "mayamang negosyante",
+              "kampeon sa palaro"
+            ],
+            "correct_answer": "batang lansangan"
+          },
+          {
+            "question": "Saang ahensiya maaaring iulat ang pang-aabuso sa bata?",
+            "options": [
+              "DSWD",
+              "PAGASA",
+              "DPWH",
+              "PhilHealth"
+            ],
+            "correct_answer": "DSWD"
+          },
+          {
+            "question": "Alin ang tamang pakikitungo sa taong may kapansanan?",
+            "options": [
+              "Igalang at tulungan kung kailangan",
+              "Pagtawanan ang kaniyang galaw",
+              "Iwasan at huwag kausapin",
+              "Gayahin ang kaniyang kapansanan"
+            ],
+            "correct_answer": "Igalang at tulungan kung kailangan"
+          },
+          {
+            "question": "May outreach program ang paaralan para sa mga matatanda sa bahay-ampunan. Ano ang gagawin mo?",
+            "options": [
+              "Sumali at magdala ng tulong",
+              "Magdahilan para hindi sumama",
+              "Pagtawanan ang mga sasali",
+              "Kunan lang ng litrato para sa likes"
+            ],
+            "correct_answer": "Sumali at magdala ng tulong"
+          },
+          {
+            "question": "Ano ang ipinapakita ng pagtulong sa walang maibabalik?",
+            "options": [
+              "tunay na kabutihan",
+              "pagpapakitang-tao",
+              "paghahanap ng kapalit",
+              "pagmamayabang"
+            ],
+            "correct_answer": "tunay na kabutihan"
+          },
+          {
+            "question": "Nakita mong tinutukso ng kaklase ang batang mahirap. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Ipagtanggol nang mahinahon ang bata",
+              "Sumali sa panunukso",
+              "Tumawa na lang",
+              "Umalis at huwag pansinin"
+            ],
+            "correct_answer": "Ipagtanggol nang mahinahon ang bata"
+          },
+          {
+            "question": "Alin ang paraan ng pakikipagkapuwa?",
+            "options": [
+              "Isama sa laro ang batang bago",
+              "Itaboy ang hindi kakilala sa inyong laro",
+              "Pagtawanan ang naiiba",
+              "Magsalita nang masama"
+            ],
+            "correct_answer": "Isama sa laro ang batang bago"
+          },
+          {
+            "question": "Bakit hindi dapat husgahan ang batang lansangan?",
+            "options": [
+              "Hindi natin alam ang kaniyang pinagdaraanan",
+              "Dahil lahat sila ay masama",
+              "Dahil sila ang may kasalanan",
+              "Dahil wala silang pangalan"
+            ],
+            "correct_answer": "Hindi natin alam ang kaniyang pinagdaraanan"
+          },
+          {
+            "question": "Ano ang maaaring ibahagi ng bata sa nangangailangan?",
+            "options": [
+              "lumang damit na maayos pa",
+              "sirang laruan na matalim at madumi",
+              "basura sa bahay",
+              "pagkaing panis"
+            ],
+            "correct_answer": "lumang damit na maayos pa"
+          },
+          {
+            "question": "Anong pagpapahalaga ang nagtutulak sa atin na tumulong sa kapuwa?",
+            "options": [
+              "malasakit",
+              "inggit",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "malasakit"
+          },
+          {
+            "question": "Paano makatutulong ang buong klase sa mga katutubong malayo sa paaralan?",
+            "options": [
+              "Mag-ipon ng gamit pang-eskuwela para sa kanila",
+              "Pagtawanan ang kanilang kasuotan",
+              "Huwag silang pansinin kailanman",
+              "Kunin ang kanilang mga gamit"
+            ],
+            "correct_answer": "Mag-ipon ng gamit pang-eskuwela para sa kanila"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎵 MAPEH (Music) — Heterophony\n\nLast week you learned **monophony**, **homophony** and **polyphony**. Meet the fourth texture: **heterophony**! 🎶\n\n## 🔀 What Is Heterophony?\n**One melody** played or sung by **two or more performers at the same time**, but each adds **small changes**: extra notes, slides or decorations (**ornaments**).\n- It sounds like the **same song**, a little **different** in each voice\n\n## 🌏 Where Do We Hear It?\n- **Asian** and **Filipino traditional music**, where singers and instrumentalists **decorate** a shared tune\n- A **singer** and a **flute** or **violin** playing the **same melody**, but the instrument adds **trills**\n- **Folk singing** where each person adds their own style\n\n## 🧵 Compare the Four Textures\n| Texture | What You Hear |\n|---|---|\n| Monophony | one melody, alone |\n| Homophony | one melody + chords |\n| Polyphony | two or more **different** melodies |\n| **Heterophony** | one melody, **varied** at the same time |\n\n**Key words:** heterophony, texture, melody, variation, ornament",
+        "quiz": [
+          {
+            "question": "What is heterophony?",
+            "options": [
+              "one melody varied at the same time",
+              "one melody sung alone",
+              "a melody with chords",
+              "two different melodies"
+            ],
+            "correct_answer": "one melody varied at the same time"
+          },
+          {
+            "question": "What are the small decorations added to a melody called?",
+            "options": [
+              "ornaments",
+              "chords",
+              "rests",
+              "steady beats in the bass"
+            ],
+            "correct_answer": "ornaments"
+          },
+          {
+            "question": "Which texture has ONE melody with no accompaniment?",
+            "options": [
+              "monophony",
+              "heterophony",
+              "homophony",
+              "polyphony"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "Which texture has two or more DIFFERENT melodies at once?",
+            "options": [
+              "polyphony",
+              "heterophony",
+              "monophony",
+              "homophony"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A singer and a flute play the same tune, but the flute adds trills. What texture is this?",
+            "options": [
+              "heterophony",
+              "monophony",
+              "homophony",
+              "unison singing"
+            ],
+            "correct_answer": "heterophony"
+          },
+          {
+            "question": "In what kind of music is heterophony often heard?",
+            "options": [
+              "Asian and Filipino traditional music",
+              "only in rock bands",
+              "only in school bells",
+              "only in TV ads"
+            ],
+            "correct_answer": "Asian and Filipino traditional music"
+          },
+          {
+            "question": "What makes heterophony different from monophony?",
+            "options": [
+              "performers vary the same melody",
+              "there are no performers",
+              "it has a different song for each",
+              "it uses only drums"
+            ],
+            "correct_answer": "performers vary the same melody"
+          },
+          {
+            "question": "A choir sings a melody while a guitar plays chords. What texture is this?",
+            "options": [
+              "homophony",
+              "heterophony",
+              "monophony",
+              "polyphony"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "In heterophony, does the song still sound like ONE tune?",
+            "options": [
+              "yes, with small changes",
+              "no, it is many songs",
+              "no, there is no tune",
+              "only when no one sings"
+            ],
+            "correct_answer": "yes, with small changes"
+          },
+          {
+            "question": "Which is an example of heterophony?",
+            "options": [
+              "Two singers decorate the same folk song differently",
+              "A boy sings alone in the shower",
+              "Two groups sing a round like \"Row, Row\"",
+              "A piano plays chords with a singer"
+            ],
+            "correct_answer": "Two singers decorate the same folk song differently"
+          },
+          {
+            "question": "How many textures have we learned so far?",
+            "options": [
+              "four",
+              "two",
+              "three",
+              "five"
+            ],
+            "correct_answer": "four"
+          },
+          {
+            "question": "Which word BEST describes heterophony?",
+            "options": [
+              "varied",
+              "silent",
+              "chordal",
+              "solo"
+            ],
+            "correct_answer": "varied"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Fear / scare tactics**: makes you afraid so you act without thinking\n- **Half-truth / card stacking**: shows only the good facts\n- Pause, look for missing facts, check other sources, ask who gains\n\nStay a smart reader! 🌟",
+        "quiz": [
+          {
+            "question": "Which technique hides the bad facts?",
+            "options": [
+              "card stacking",
+              "fear",
+              "bandwagon",
+              "plain folks"
+            ],
+            "correct_answer": "card stacking"
+          },
+          {
+            "question": "\"If you don't drink VitaMax, you'll get sick all year!\" What technique is used?",
+            "options": [
+              "fear",
+              "half-truth",
+              "testimonial",
+              "glittering words"
+            ],
+            "correct_answer": "fear"
+          },
+          {
+            "question": "\"Our cereal has fiber!\" It doesn't say it is half sugar. Which technique is this?",
+            "options": [
+              "half-truth",
+              "fear",
+              "bandwagon",
+              "name-calling"
+            ],
+            "correct_answer": "half-truth"
+          },
+          {
+            "question": "What is the FIRST thing to do when an ad scares you?",
+            "options": [
+              "pause and think",
+              "buy it right away",
+              "share it quickly",
+              "believe it fully"
+            ],
+            "correct_answer": "pause and think"
+          },
+          {
+            "question": "Which question helps you spot card stacking?",
+            "options": [
+              "What facts are missing?",
+              "Who is the singer?",
+              "What is the price tag color?",
+              "Is the logo round?"
+            ],
+            "correct_answer": "What facts are missing?"
+          },
+          {
+            "question": "Who usually gains when you believe a propaganda ad?",
+            "options": [
+              "the seller",
+              "the buyer",
+              "nobody",
+              "the reader's teacher"
+            ],
+            "correct_answer": "the seller"
+          },
+          {
+            "question": "A post says a typhoon will flood the whole country tomorrow, with no source. What should you do?",
+            "options": [
+              "Check PAGASA first",
+              "Panic and share it",
+              "Forward it to everyone",
+              "Believe it right away"
+            ],
+            "correct_answer": "Check PAGASA first"
+          },
+          {
+            "question": "Which message is a FAIR, honest statement?",
+            "options": [
+              "This bike is light but costs more than others.",
+              "This bike is the best bike ever made!",
+              "Buy now or you'll regret it forever!",
+              "Everyone in town rides this bike!"
+            ],
+            "correct_answer": "This bike is light but costs more than others."
+          },
+          {
+            "question": "Why is fear a powerful trick?",
+            "options": [
+              "Scared people decide fast",
+              "Scared people read slowly",
+              "Fear makes ads boring",
+              "Fear helps people compare"
+            ],
+            "correct_answer": "Scared people decide fast"
+          },
+          {
+            "question": "A shoe ad shows a star athlete but hides that the shoes break fast. Which TWO techniques?",
+            "options": [
+              "testimonial and card stacking",
+              "fear and bandwagon",
+              "plain folks and fear",
+              "name-calling only"
+            ],
+            "correct_answer": "testimonial and card stacking"
+          },
+          {
+            "question": "Which is a scare tactic?",
+            "options": [
+              "Your phone will be hacked unless you click here!",
+              "Our phone has 128 GB of storage.",
+              "The phone comes in three colors.",
+              "The phone costs ₱8,000."
+            ],
+            "correct_answer": "Your phone will be hacked unless you click here!"
+          },
+          {
+            "question": "What does propaganda try to do?",
+            "options": [
+              "change what you think or do",
+              "teach only true facts",
+              "tell a funny story",
+              "list science data from a lab report"
+            ],
+            "correct_answer": "change what you think or do"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- **Composite figure** = two or more simple shapes\n- **Split and add**, or **subtract** the cut-out part\n- Rectangle l × w · Square s × s · Triangle (b × h) ÷ 2\n- Use **square units**\n\nGreat problem solving! 🌟",
+        "quiz": [
+          {
+            "question": "What is the area of a rectangle 7 cm by 3 cm?",
+            "options": [
+              "21 cm²",
+              "10 cm²",
+              "20 cm²",
+              "24 cm²"
+            ],
+            "correct_answer": "21 cm²"
+          },
+          {
+            "question": "A triangle has base 8 cm and height 5 cm. What is its area?",
+            "options": [
+              "20 cm²",
+              "40 cm²",
+              "13 cm²",
+              "80 cm²"
+            ],
+            "correct_answer": "20 cm²"
+          },
+          {
+            "question": "An L-shape is made of a 4 × 3 and a 2 × 2 rectangle. What is the area?",
+            "options": [
+              "16",
+              "12",
+              "4",
+              "24"
+            ],
+            "correct_answer": "16"
+          },
+          {
+            "question": "A 10 m × 5 m lot has a 2 m × 2 m well. What area is left?",
+            "options": [
+              "46 m²",
+              "50 m²",
+              "4 m²",
+              "54 m²"
+            ],
+            "correct_answer": "46 m²"
+          },
+          {
+            "question": "A house shape has a 6 × 4 rectangle and a roof triangle with base 6 and height 3. What is the area?",
+            "options": [
+              "33",
+              "24",
+              "9",
+              "42"
+            ],
+            "correct_answer": "33"
+          },
+          {
+            "question": "Which method fits a shape with a hole in it?",
+            "options": [
+              "subtract the hole",
+              "add the hole twice",
+              "ignore the hole",
+              "multiply by the hole"
+            ],
+            "correct_answer": "subtract the hole"
+          },
+          {
+            "question": "Two squares, each 5 cm on a side, are joined. What is the total area?",
+            "options": [
+              "50 cm²",
+              "25 cm²",
+              "20 cm²",
+              "100 cm²"
+            ],
+            "correct_answer": "50 cm²"
+          },
+          {
+            "question": "A 8 m × 6 m floor needs tiles except a 2 m × 3 m cabinet area. How much is tiled?",
+            "options": [
+              "42 m²",
+              "48 m²",
+              "6 m²",
+              "54 m²"
+            ],
+            "correct_answer": "42 m²"
+          },
+          {
+            "question": "Which unit is correct for the area of a garden?",
+            "options": [
+              "m²",
+              "m",
+              "m³",
+              "L"
+            ],
+            "correct_answer": "m²"
+          },
+          {
+            "question": "A T-shape: top bar 6 × 2, stem 2 × 4. What is the area?",
+            "options": [
+              "20",
+              "12",
+              "8",
+              "24"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "A rectangle 10 × 4 has a triangle cut off with base 4 and height 2. What area remains?",
+            "options": [
+              "36",
+              "40",
+              "4",
+              "44"
+            ],
+            "correct_answer": "36"
+          },
+          {
+            "question": "Why do we split a composite figure into simple shapes?",
+            "options": [
+              "So we can use known formulas",
+              "So the area gets bigger",
+              "So we can skip measuring",
+              "So it becomes a circle"
+            ],
+            "correct_answer": "So we can use known formulas"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Kaganapang layon** = bagay o tao na tinutukoy ng kilos\n- Sumasagot sa **\"Ano?\"**; karaniwang may **ng**\n- Hanapin ang pandiwa → itanong \"Ano ang [pandiwa]?\"\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Naglinis si Ben ng kuwarto.\" Ano ang layon?",
+            "options": [
+              "kuwarto",
+              "Ben",
+              "naglinis",
+              "ng"
+            ],
+            "correct_answer": "kuwarto"
+          },
+          {
+            "question": "\"Kumanta ang koro ng awiting bayan.\" Ano ang layon?",
+            "options": [
+              "awiting bayan",
+              "koro",
+              "kumanta",
+              "ang"
+            ],
+            "correct_answer": "awiting bayan"
+          },
+          {
+            "question": "Saang bahagi ng pangungusap matatagpuan ang kaganapan ng pandiwa?",
+            "options": [
+              "panaguri",
+              "paksa",
+              "pamagat ng talata",
+              "bantas"
+            ],
+            "correct_answer": "panaguri"
+          },
+          {
+            "question": "\"Nagbasa ng aklat ang mag-aaral.\" Sino ang tagaganap?",
+            "options": [
+              "mag-aaral",
+              "aklat",
+              "nagbasa",
+              "ng"
+            ],
+            "correct_answer": "mag-aaral"
+          },
+          {
+            "question": "Aling pangungusap ang may layon?",
+            "options": [
+              "Gumuhit si Mila ng bahay.",
+              "Umiyak si Mila.",
+              "Masaya si Mila.",
+              "Natulog si Mila nang maaga."
+            ],
+            "correct_answer": "Gumuhit si Mila ng bahay."
+          },
+          {
+            "question": "Kumpletuhin: \"Nag-ipon si Lito ___ barya.\"",
+            "options": [
+              "ng",
+              "sa",
+              "kay",
+              "si"
+            ],
+            "correct_answer": "ng"
+          },
+          {
+            "question": "\"Nagdala ang guro ng mapa sa klase.\" Ano ang layon?",
+            "options": [
+              "mapa",
+              "guro",
+              "klase",
+              "nagdala"
+            ],
+            "correct_answer": "mapa"
+          },
+          {
+            "question": "Anong tanong ang gagamitin para hanapin ang layon ng \"Bumili\"?",
+            "options": [
+              "Ano ang binili?",
+              "Saan bumili?",
+              "Kailan siya bumili nito?",
+              "Bakit bumili?"
+            ],
+            "correct_answer": "Ano ang binili?"
+          },
+          {
+            "question": "Aling pangungusap ang WALANG layon?",
+            "options": [
+              "Lumangoy ang bata sa dagat.",
+              "Humuli ang bata ng isda.",
+              "Kumuha ang bata ng shell.",
+              "Nagtayo ang bata ng kastilyo."
+            ],
+            "correct_answer": "Lumangoy ang bata sa dagat."
+          },
+          {
+            "question": "\"Nagpadala si Tita ng regalo kay Ana.\" Ano ang layon?",
+            "options": [
+              "regalo",
+              "Ana",
+              "Tita",
+              "kay"
+            ],
+            "correct_answer": "regalo"
+          },
+          {
+            "question": "Ano ang layon sa \"Nagsampay ng damit si Lola\"?",
+            "options": [
+              "damit",
+              "Lola",
+              "nagsampay",
+              "si"
+            ],
+            "correct_answer": "damit"
+          },
+          {
+            "question": "Paano naiiba ang layon sa tagaganap?",
+            "options": [
+              "Ang layon ang tinutukoy, ang tagaganap ang gumagawa",
+              "Pareho lang silang dalawa",
+              "Ang layon ang laging gumagawa",
+              "Walang pagkakaiba ang dalawa"
+            ],
+            "correct_answer": "Ang layon ang tinutukoy, ang tagaganap ang gumagawa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Solar eclipse**: Sun – Moon – Earth; daytime; new moon; never look directly\n- **Lunar eclipse**: Sun – Earth – Moon; night; full moon; safe to watch; Moon may turn red\n- **Total** = fully blocked · **Partial** = partly blocked\n\nGreat stargazing! 🌟",
+        "quiz": [
+          {
+            "question": "Which eclipse darkens the Moon?",
+            "options": [
+              "lunar",
+              "solar",
+              "both",
+              "neither"
+            ],
+            "correct_answer": "lunar"
+          },
+          {
+            "question": "Which eclipse hides the Sun?",
+            "options": [
+              "solar",
+              "lunar",
+              "both",
+              "neither"
+            ],
+            "correct_answer": "solar"
+          },
+          {
+            "question": "During which moon phase can a solar eclipse happen?",
+            "options": [
+              "new moon",
+              "full moon",
+              "first quarter",
+              "any phase"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "Which order shows a LUNAR eclipse?",
+            "options": [
+              "Sun – Earth – Moon",
+              "Sun – Moon – Earth",
+              "Earth – Sun – Moon",
+              "Moon – Sun – Earth"
+            ],
+            "correct_answer": "Sun – Earth – Moon"
+          },
+          {
+            "question": "Are regular sunglasses safe for watching a solar eclipse?",
+            "options": [
+              "no",
+              "yes",
+              "only at noon",
+              "only for adults"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Whose shadow covers the Moon in a lunar eclipse?",
+            "options": [
+              "Earth's",
+              "the Sun's",
+              "the Moon's own",
+              "a cloud's"
+            ],
+            "correct_answer": "Earth's"
+          },
+          {
+            "question": "What do we call it when the Sun's light is fully blocked?",
+            "options": [
+              "total eclipse",
+              "partial eclipse",
+              "half eclipse",
+              "mini eclipse"
+            ],
+            "correct_answer": "total eclipse"
+          },
+          {
+            "question": "Why is the Moon called a \"blood moon\" in some eclipses?",
+            "options": [
+              "It looks reddish",
+              "It is bleeding",
+              "It turns bright green",
+              "It becomes very big"
+            ],
+            "correct_answer": "It looks reddish"
+          },
+          {
+            "question": "It is daytime and the sky suddenly darkens as the Sun is covered. What is happening?",
+            "options": [
+              "solar eclipse",
+              "lunar eclipse",
+              "sunset",
+              "full moon"
+            ],
+            "correct_answer": "solar eclipse"
+          },
+          {
+            "question": "Which is a SAFE way to view a solar eclipse?",
+            "options": [
+              "through a pinhole projector",
+              "with your bare eyes",
+              "through binoculars",
+              "through a phone camera zoom"
+            ],
+            "correct_answer": "through a pinhole projector"
+          },
+          {
+            "question": "Why don't eclipses happen every month?",
+            "options": [
+              "The three bodies rarely line up exactly",
+              "The Moon stops moving monthly",
+              "The Sun turns off sometimes",
+              "Earth stops spinning"
+            ],
+            "correct_answer": "The three bodies rarely line up exactly"
+          },
+          {
+            "question": "Which eclipse can people on the whole night side of Earth see at once?",
+            "options": [
+              "lunar",
+              "solar",
+              "neither",
+              "only partial solar"
+            ],
+            "correct_answer": "lunar"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- **MNLF** (Nur Misuari) → **Tripoli 1976** → **ARMM 1989** → **Final Peace Agreement 1996**\n- **MILF** → **CAB 2014** → **Bangsamoro Organic Law 2018** → **BARMM 2019**\n- Diyalogo, paggalang sa kultura, kaunlaran\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng MNLF?",
+            "options": [
+              "Moro National Liberation Front",
+              "Manila National Labor Force",
+              "Mindanao New Leaders Forum of Students",
+              "Moro Navy and Land Force"
+            ],
+            "correct_answer": "Moro National Liberation Front"
+          },
+          {
+            "question": "Anong taon nilagdaan ang Final Peace Agreement sa MNLF?",
+            "options": [
+              "1996",
+              "1976",
+              "2014",
+              "2019"
+            ],
+            "correct_answer": "1996"
+          },
+          {
+            "question": "Saan kinuha ang pangalan ng kasunduang 1976?",
+            "options": [
+              "Tripoli",
+              "Maynila",
+              "Cotabato",
+              "Jakarta"
+            ],
+            "correct_answer": "Tripoli"
+          },
+          {
+            "question": "Ano ang pinalitan ng BARMM?",
+            "options": [
+              "ARMM",
+              "MILF",
+              "MNLF",
+              "DSWD"
+            ],
+            "correct_answer": "ARMM"
+          },
+          {
+            "question": "Anong taon nabuo ang BARMM matapos ang plebisito?",
+            "options": [
+              "2019",
+              "1989",
+              "1996",
+              "2001"
+            ],
+            "correct_answer": "2019"
+          },
+          {
+            "question": "Anong grupo ang nakipagkasundo sa pamahalaan noong 2014?",
+            "options": [
+              "MILF",
+              "MNLF",
+              "KKK",
+              "NPA"
+            ],
+            "correct_answer": "MILF"
+          },
+          {
+            "question": "Ano ang plebisito?",
+            "options": [
+              "botohan ng mamamayan sa isang usapin",
+              "pulong ng mga sundalo",
+              "parada tuwing pista",
+              "paligsahan sa paaralan"
+            ],
+            "correct_answer": "botohan ng mamamayan sa isang usapin"
+          },
+          {
+            "question": "Ano ang layunin ng usapang pangkapayapaan?",
+            "options": [
+              "matapos ang alitan nang mapayapa",
+              "palakihin ang digmaan",
+              "paalisin ang mga Moro",
+              "isara ang Mindanao"
+            ],
+            "correct_answer": "matapos ang alitan nang mapayapa"
+          },
+          {
+            "question": "Ano ang ibinibigay ng awtonomiya sa isang rehiyon?",
+            "options": [
+              "sariling pamamahala sa ilang usapin",
+              "ganap na paghiwalay sa bansa",
+              "pagbabawal sa halalan",
+              "pagpapasara ng negosyo"
+            ],
+            "correct_answer": "sariling pamamahala sa ilang usapin"
+          },
+          {
+            "question": "Bakit mas mabuti ang diyalogo kaysa digmaan?",
+            "options": [
+              "Naiiwasan ang pagkamatay at pagkasira",
+              "Mas maraming nasasaktan",
+              "Mas mahal ang usapan",
+              "Walang nakikinig"
+            ],
+            "correct_answer": "Naiiwasan ang pagkamatay at pagkasira"
+          },
+          {
+            "question": "Paano makatutulong ang kapayapaan sa Mindanao sa buong bansa?",
+            "options": [
+              "Dadami ang kalakalan at turismo",
+              "Liliit ang ekonomiya",
+              "Lalayo ang mga turista sa buong bansa",
+              "Walang epekto sa bansa"
+            ],
+            "correct_answer": "Dadami ang kalakalan at turismo"
+          },
+          {
+            "question": "Alin ang tamang pagkakasunod?",
+            "options": [
+              "Tripoli, ARMM, CAB, BARMM",
+              "BARMM, CAB, ARMM, Tripoli",
+              "CAB, Tripoli, BARMM, ARMM",
+              "ARMM, BARMM, Tripoli, CAB"
+            ],
+            "correct_answer": "Tripoli, ARMM, CAB, BARMM"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Range** uses a colon: **B2:B6**\n- **=SUM(range)** adds all · **=AVERAGE(range)** adds then divides\n- **Σ AutoSum** inserts SUM\n- Watch out: missing =, comma instead of colon, wrong range\n\nGreat work! 🌟",
+        "quiz": [
+          {
+            "question": "Which function finds the typical value of a set of numbers?",
+            "options": [
+              "AVERAGE",
+              "SUM",
+              "COUNT",
+              "MIN"
+            ],
+            "correct_answer": "AVERAGE"
+          },
+          {
+            "question": "How many cells are in the range C1:C5?",
+            "options": [
+              "5",
+              "2",
+              "1",
+              "10"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "A2:A4 has 5, 10, 15. What does =SUM(A2:A4) show?",
+            "options": [
+              "30",
+              "10",
+              "15",
+              "3"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "A2:A4 has 5, 10, 15. What does =AVERAGE(A2:A4) show?",
+            "options": [
+              "10",
+              "30",
+              "15",
+              "5"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "What is the Σ button called?",
+            "options": [
+              "AutoSum",
+              "AutoFill",
+              "Spell Check",
+              "Print Preview"
+            ],
+            "correct_answer": "AutoSum"
+          },
+          {
+            "question": "Which formula is correct?",
+            "options": [
+              "=AVERAGE(D2:D9)",
+              "AVERAGE(D2:D9)",
+              "=AVERAGE D2:D9",
+              "=AVERAGE(D2;D9)"
+            ],
+            "correct_answer": "=AVERAGE(D2:D9)"
+          },
+          {
+            "question": "Sales of ₱100, ₱150 and ₱200 are in B2:B4. What does =SUM(B2:B4) show?",
+            "options": [
+              "450",
+              "150",
+              "200",
+              "3"
+            ],
+            "correct_answer": "450"
+          },
+          {
+            "question": "Sales of ₱100, ₱150 and ₱200 are in B2:B4. What does =AVERAGE(B2:B4) show?",
+            "options": [
+              "150",
+              "450",
+              "100",
+              "200"
+            ],
+            "correct_answer": "150"
+          },
+          {
+            "question": "Jun typed SUM(B2:B6) without =. What will the cell show?",
+            "options": [
+              "the text SUM(B2:B6)",
+              "the correct total",
+              "the average",
+              "an empty cell"
+            ],
+            "correct_answer": "the text SUM(B2:B6)"
+          },
+          {
+            "question": "Scores are in C2:C9 but Mia typed =SUM(C2:C5). What is wrong?",
+            "options": [
+              "Some scores are left out",
+              "The total is perfect",
+              "The = sign is missing",
+              "It should be AVERAGE only"
+            ],
+            "correct_answer": "Some scores are left out"
+          },
+          {
+            "question": "Which function would you use for the total cost of all items?",
+            "options": [
+              "SUM",
+              "AVERAGE",
+              "MIN",
+              "COUNT"
+            ],
+            "correct_answer": "SUM"
+          },
+          {
+            "question": "The SUM of 4 numbers is 48. What is their AVERAGE?",
+            "options": [
+              "12",
+              "48",
+              "4",
+              "52"
+            ],
+            "correct_answer": "12"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- **Kikil** at **liha** → pakinisin ang gilid at alisin ang burr\n- **Hemming** → itupi ang gilid para ligtas at matibay\n- **Linisin → primer → pintura** (manipis at pantay)\n- **Suriin** ang proyekto at **linisin** ang lugar\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa kikil sa Ingles?",
+            "options": [
+              "file",
+              "hammer",
+              "pliers",
+              "saw"
+            ],
+            "correct_answer": "file"
+          },
+          {
+            "question": "Bakit inaalis ang burr sa metal?",
+            "options": [
+              "Para hindi makasugat",
+              "Para bumigat ito",
+              "Para kuminang lang sa ilalim ng araw",
+              "Para lumaki ito"
+            ],
+            "correct_answer": "Para hindi makasugat"
+          },
+          {
+            "question": "Ano ang dahilan ng paglalagay ng primer?",
+            "options": [
+              "Para hindi kalawangin",
+              "Para dumikit ang alikabok",
+              "Para lumambot ang metal",
+              "Para mabilis matuyo ang kamay"
+            ],
+            "correct_answer": "Para hindi kalawangin"
+          },
+          {
+            "question": "Ano ang dapat alisin sa metal bago pinturahan?",
+            "options": [
+              "langis at alikabok",
+              "primer at pintura",
+              "lahat ng gilid",
+              "ang buong hawakan ng proyekto"
+            ],
+            "correct_answer": "langis at alikabok"
+          },
+          {
+            "question": "Aling hakbang ang nagpapatibay at nagpapaligtas sa gilid ng lata?",
+            "options": [
+              "hemming",
+              "pagbabasa",
+              "pagsusunog",
+              "pagbabaon"
+            ],
+            "correct_answer": "hemming"
+          },
+          {
+            "question": "Ano ang mangyayari kung makapal at tulo-tulo ang pintura?",
+            "options": [
+              "Hindi maganda at matagal matuyo",
+              "Mas kikinang at mas matibay",
+              "Mas mabilis matuyo",
+              "Walang epekto"
+            ],
+            "correct_answer": "Hindi maganda at matagal matuyo"
+          },
+          {
+            "question": "Alin ang HINDI kasama sa pagsusuri ng proyekto?",
+            "options": [
+              "Ilang oras ka natulog kagabi?",
+              "Matibay ba ito?",
+              "Ligtas ba ang gilid?",
+              "Gumagana ba ito?"
+            ],
+            "correct_answer": "Ilang oras ka natulog kagabi?"
+          },
+          {
+            "question": "Saan dapat ilagay ang mga kasangkapan pagkatapos gamitin?",
+            "options": [
+              "sa tamang lalagyan",
+              "sa sahig",
+              "sa upuan ng kaklase",
+              "sa labas ng bintana"
+            ],
+            "correct_answer": "sa tamang lalagyan"
+          },
+          {
+            "question": "Ano ang susunod na gawin pagkatapos maglagay ng primer?",
+            "options": [
+              "pinturahan",
+              "kikilin muli",
+              "hugasan ng tubig",
+              "baluktutin"
+            ],
+            "correct_answer": "pinturahan"
+          },
+          {
+            "question": "Ano ang dapat suotin habang nagkikikil ng metal?",
+            "options": [
+              "guwantes at salaming pangkaligtasan",
+              "tsinelas at sando",
+              "relo at kuwintas",
+              "sombrero lamang"
+            ],
+            "correct_answer": "guwantes at salaming pangkaligtasan"
+          },
+          {
+            "question": "Alin ang tanda ng maayos na pagkakatapos ng lalagyan ng lapis na yero?",
+            "options": [
+              "Makinis at hindi matalim ang gilid",
+              "May matatalim na burr sa gilid",
+              "Tulo-tulo ang pintura",
+              "Maluwag ang mga dugtungan"
+            ],
+            "correct_answer": "Makinis at hindi matalim ang gilid"
+          },
+          {
+            "question": "Ano ang gamit ng liha pagkatapos kikilin ang gilid?",
+            "options": [
+              "lalong pakinisin",
+              "pandikit ng metal",
+              "pampakulay",
+              "pambalot"
+            ],
+            "correct_answer": "lalong pakinisin"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Napapabayaan: batang lansangan, matatandang mag-isa, PWD, mahihirap, katutubo\n- Igalang, magbahagi, sumali sa outreach, isama sa gawain, iulat ang pang-aabuso (barangay/DSWD)\n- **Malasakit** at **pakikipagkapuwa**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa pagmamalasakit sa kapuwa?",
+            "options": [
+              "malasakit",
+              "inggit",
+              "pagkamakasarili",
+              "pagmamataas"
+            ],
+            "correct_answer": "malasakit"
+          },
+          {
+            "question": "Alin ang pakikitungo sa matandang mag-isa sa kapitbahay?",
+            "options": [
+              "Dalawin at kumustahin siya",
+              "Huwag siyang pansinin",
+              "Pagtawanan ang mabagal niyang lakad",
+              "Isara ang pinto kapag dumaan siya"
+            ],
+            "correct_answer": "Dalawin at kumustahin siya"
+          },
+          {
+            "question": "Sino ang dapat lapitan kapag may batang inaabuso?",
+            "options": [
+              "barangay o DSWD",
+              "isang estranghero",
+              "walang dapat lapitan",
+              "mga kaklase lang"
+            ],
+            "correct_answer": "barangay o DSWD"
+          },
+          {
+            "question": "Alin ang tamang gawin sa kaklaseng naka-wheelchair?",
+            "options": [
+              "Tulungan kung humingi siya ng tulong",
+              "Pagtawanan ang kaniyang upuan sa harap ng klase",
+              "Iwan siya sa mga gawain",
+              "Itulak siya nang mabilis"
+            ],
+            "correct_answer": "Tulungan kung humingi siya ng tulong"
+          },
+          {
+            "question": "Bakit mahalaga ang pagbabahagi sa nangangailangan?",
+            "options": [
+              "Napagagaan nito ang kanilang buhay",
+              "Para lang may litrato",
+              "Para may kapalit agad",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Napagagaan nito ang kanilang buhay"
+          },
+          {
+            "question": "May batang nanlilimos sa labas ng simbahan. Alin ang MABUTING tugon?",
+            "options": [
+              "Magbigay ng pagkain at kausapin nang magalang",
+              "Sigawan siya at itaboy",
+              "Kunan siya ng video para pagtawanan",
+              "Sabihing tamad siya"
+            ],
+            "correct_answer": "Magbigay ng pagkain at kausapin nang magalang"
+          },
+          {
+            "question": "Ano ang outreach program?",
+            "options": [
+              "pagtulong sa mga nangangailangan",
+              "paligsahan sa pag-awit",
+              "paglalakbay sa ibang bansa tuwing bakasyon",
+              "pagbili ng bagong gamit"
+            ],
+            "correct_answer": "pagtulong sa mga nangangailangan"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pakikipagkapuwa?",
+            "options": [
+              "pagturing sa iba bilang kapantay",
+              "pag-iwas sa ibang tao",
+              "pagmamataas sa iba",
+              "paghusga sa itsura"
+            ],
+            "correct_answer": "pagturing sa iba bilang kapantay"
+          },
+          {
+            "question": "Alin ang HINDI pagkalinga?",
+            "options": [
+              "Panunukso sa batang mahirap",
+              "Pagbabahagi ng baon sa kaklaseng walang dala",
+              "Pagsali sa outreach",
+              "Paggalang sa PWD"
+            ],
+            "correct_answer": "Panunukso sa batang mahirap"
+          },
+          {
+            "question": "Paano maipapakita ng paaralan ang pagkalinga sa batang katutubo?",
+            "options": [
+              "Igalang ang kanilang kultura at wika",
+              "Pilitin silang kalimutan ang kultura",
+              "Huwag silang tanggapin",
+              "Pagtawanan ang kanilang wika"
+            ],
+            "correct_answer": "Igalang ang kanilang kultura at wika"
+          },
+          {
+            "question": "Ano ang tunay na kabutihan ayon sa aralin?",
+            "options": [
+              "pagtulong kahit walang kapalit",
+              "pagtulong para sa gantimpala at papuri ng iba",
+              "pagtulong para makilala",
+              "pagtulong kapag may camera"
+            ],
+            "correct_answer": "pagtulong kahit walang kapalit"
+          },
+          {
+            "question": "Bakit tinatawag silang \"napapabayaan\" ng lipunan?",
+            "options": [
+              "Madalas silang hindi napapansin o natutulungan",
+              "Sila ang pinakamayaman",
+              "Sila ang namumuno",
+              "Ayaw nila ng tulong"
+            ],
+            "correct_answer": "Madalas silang hindi napapansin o natutulungan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Monophony**: one melody alone\n- **Homophony**: melody + chords\n- **Polyphony**: different melodies together\n- **Heterophony**: one melody, varied at the same time (ornaments)\n\nKeep the music going! 🌟",
+        "quiz": [
+          {
+            "question": "Which texture varies ONE melody at the same time?",
+            "options": [
+              "heterophony",
+              "polyphony",
+              "homophony",
+              "unison singing"
+            ],
+            "correct_answer": "heterophony"
+          },
+          {
+            "question": "What are trills and slides added to a melody?",
+            "options": [
+              "ornaments",
+              "rests",
+              "chords",
+              "lyrics"
+            ],
+            "correct_answer": "ornaments"
+          },
+          {
+            "question": "A singer sings alone with no instrument. What texture is this?",
+            "options": [
+              "monophony",
+              "heterophony",
+              "homophony",
+              "polyphony"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "A guitar plays chords under a singer's tune. What texture is this?",
+            "options": [
+              "homophony",
+              "heterophony",
+              "monophony",
+              "polyphony"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "Two groups sing different melodies at once. What texture is this?",
+            "options": [
+              "polyphony",
+              "heterophony",
+              "monophony",
+              "homophony"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A violin and a voice play the same folk tune, but the violin adds extra notes. What texture?",
+            "options": [
+              "heterophony",
+              "unison singing",
+              "homophony",
+              "polyphony"
+            ],
+            "correct_answer": "heterophony"
+          },
+          {
+            "question": "Which music tradition often uses heterophony?",
+            "options": [
+              "Asian traditional music",
+              "only marching bands",
+              "only school bells",
+              "only car horns"
+            ],
+            "correct_answer": "Asian traditional music"
+          },
+          {
+            "question": "In heterophony, how many basic melodies are there?",
+            "options": [
+              "one",
+              "two",
+              "three",
+              "none"
+            ],
+            "correct_answer": "one"
+          },
+          {
+            "question": "What does \"texture\" describe in music?",
+            "options": [
+              "how layers of sound fit together",
+              "how loud the music is",
+              "how fast the music is",
+              "who wrote the song"
+            ],
+            "correct_answer": "how layers of sound fit together"
+          },
+          {
+            "question": "Which texture is the THINNEST?",
+            "options": [
+              "monophony",
+              "polyphony",
+              "heterophony",
+              "homophony"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "You and a friend hum the same song, but your friend adds little turns. What texture are you making?",
+            "options": [
+              "heterophony",
+              "monophony",
+              "polyphony",
+              "unison singing"
+            ],
+            "correct_answer": "heterophony"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "heterophony — varied single melody",
+              "polyphony — one melody alone",
+              "monophony — melody and chords",
+              "homophony — many different melodies"
+            ],
+            "correct_answer": "heterophony — varied single melody"
+          }
+        ]
+      }
+    }
+  }
+}

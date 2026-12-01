@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-10",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Propaganda: Fear and Half-Truths",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which technique makes people afraid so they act quickly?",
+          "options": [
+            "fear",
+            "testimonial",
+            "bandwagon",
+            "plain folks"
+          ],
+          "correct_answer": "fear"
+        },
+        {
+          "tier": 1,
+          "question": "Which technique shows only the good side and hides the bad?",
+          "options": [
+            "card stacking",
+            "fear",
+            "name-calling",
+            "bandwagon"
+          ],
+          "correct_answer": "card stacking"
+        },
+        {
+          "tier": 2,
+          "question": "\"Our noodles are ready in 3 minutes!\" The ad hides that they are very salty. Which technique is this?",
+          "options": [
+            "half-truth",
+            "fear",
+            "bandwagon",
+            "testimonial"
+          ],
+          "correct_answer": "half-truth"
+        },
+        {
+          "tier": 2,
+          "question": "\"Get our insurance today, or your family could lose everything tomorrow!\" Which technique is this?",
+          "options": [
+            "fear",
+            "half-truth",
+            "plain folks",
+            "glittering words"
+          ],
+          "correct_answer": "fear"
+        },
+        {
+          "tier": 3,
+          "question": "A water filter ad says it removes 99% of germs but hides that filters cost ₱2,000 every month. What should a smart buyer ask?",
+          "options": [
+            "What other costs are not mentioned?",
+            "What color is the filter?",
+            "Which famous actor is smiling in the ad?",
+            "How loud is the music?"
+          ],
+          "correct_answer": "What other costs are not mentioned?"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the BEST rewrite of a scary ad to make it fair?",
+          "options": [
+            "Our vitamins may help, and a healthy diet matters too.",
+            "Without our vitamins, you will get sick every day!",
+            "Everyone takes our vitamins, so you must too!",
+            "Only weak people skip our vitamins!"
+          ],
+          "correct_answer": "Our vitamins may help, and a healthy diet matters too."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Area of Composite Figures",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A figure is made of a 5 × 2 rectangle and a 2 × 2 square. What is its area?",
+          "options": [
+            "14",
+            "10",
+            "4",
+            "20"
+          ],
+          "correct_answer": "14"
+        },
+        {
+          "tier": 1,
+          "question": "What is the area of a triangle with base 6 m and height 4 m?",
+          "options": [
+            "12 m²",
+            "24 m²",
+            "10 m²",
+            "48 m²"
+          ],
+          "correct_answer": "12 m²"
+        },
+        {
+          "tier": 2,
+          "question": "A 15 m × 10 m court has a 3 m × 3 m storage room in one corner. What area is left?",
+          "options": [
+            "141 m²",
+            "150 m²",
+            "9 m²",
+            "159 m²"
+          ],
+          "correct_answer": "141 m²"
+        },
+        {
+          "tier": 2,
+          "question": "A house shape: rectangle 12 m × 6 m with a triangle roof, base 12 m and height 4 m. What is the area?",
+          "options": [
+            "96 m²",
+            "72 m²",
+            "120 m²",
+            "24 m²"
+          ],
+          "correct_answer": "96 m²"
+        },
+        {
+          "tier": 3,
+          "question": "A U-shape is a 9 × 6 rectangle with a 3 × 4 piece cut from the top middle. What is its area?",
+          "options": [
+            "42",
+            "54",
+            "12",
+            "66"
+          ],
+          "correct_answer": "42"
+        },
+        {
+          "tier": 3,
+          "question": "A garden is a 10 m × 8 m rectangle with a triangle added on one side (base 8 m, height 5 m). Tiles cost ₱100 per m². How much for the whole garden?",
+          "options": [
+            "₱10,000",
+            "₱8,000",
+            "₱12,000",
+            "₱2,000"
+          ],
+          "correct_answer": "₱10,000"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Kaganapan ng Pandiwa: Layon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"Nagbenta si Mang Lito ng isda.\" Ano ang layon?",
+          "options": [
+            "isda",
+            "Mang Lito",
+            "nagbenta",
+            "ng"
+          ],
+          "correct_answer": "isda"
+        },
+        {
+          "tier": 1,
+          "question": "Anong tanong ang sinasagot ng kaganapang layon?",
+          "options": [
+            "Ano?",
+            "Saan?",
+            "Paano?",
+            "Kanino?"
+          ],
+          "correct_answer": "Ano?"
+        },
+        {
+          "tier": 2,
+          "question": "\"Nagpinta ang mga bata ng mural sa pader ng paaralan.\" Ano ang layon?",
+          "options": [
+            "mural",
+            "mga bata",
+            "pader",
+            "paaralan"
+          ],
+          "correct_answer": "mural"
+        },
+        {
+          "tier": 2,
+          "question": "Aling pangungusap ang may kaganapang layon?",
+          "options": [
+            "Nagtahi si Lola ng kumot.",
+            "Nagpahinga si Lola.",
+            "Masipag si Lola.",
+            "Umalis si Lola kanina."
+          ],
+          "correct_answer": "Nagtahi si Lola ng kumot."
+        },
+        {
+          "tier": 3,
+          "question": "\"Naghanda ng sorpresa ang magkakaibigan para sa guro.\" Alin ang layon at alin ang tagaganap?",
+          "options": [
+            "sorpresa ang layon, magkakaibigan ang tagaganap",
+            "guro ang layon, sorpresa ang tagaganap",
+            "magkakaibigan ang layon, guro ang tagaganap",
+            "naghanda ang layon, guro ang tagaganap"
+          ],
+          "correct_answer": "sorpresa ang layon, magkakaibigan ang tagaganap"
+        },
+        {
+          "tier": 3,
+          "question": "Dagdagan ng layon ang \"Nagdala si Ben ___.\" Alin ang PINAKAANGKOP?",
+          "options": [
+            "ng payong",
+            "sa paaralan",
+            "kay Ana",
+            "kahapon"
+          ],
+          "correct_answer": "ng payong"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Solar and Lunar Eclipses",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In which eclipse does the Moon block the Sun?",
+          "options": [
+            "solar",
+            "lunar",
+            "both",
+            "neither"
+          ],
+          "correct_answer": "solar"
+        },
+        {
+          "tier": 1,
+          "question": "When can a lunar eclipse be seen?",
+          "options": [
+            "at night",
+            "only at noon",
+            "only at sunrise",
+            "only in the rainy season"
+          ],
+          "correct_answer": "at night"
+        },
+        {
+          "tier": 2,
+          "question": "Why does the Moon look reddish in a total lunar eclipse?",
+          "options": [
+            "Earth's air bends red sunlight onto it",
+            "The Moon heats up and glows red like hot coal",
+            "Mars passes in front of it",
+            "Its rocks turn into lava"
+          ],
+          "correct_answer": "Earth's air bends red sunlight onto it"
+        },
+        {
+          "tier": 2,
+          "question": "A solar eclipse can only happen during which moon phase?",
+          "options": [
+            "new moon",
+            "full moon",
+            "first quarter",
+            "last quarter"
+          ],
+          "correct_answer": "new moon"
+        },
+        {
+          "tier": 3,
+          "question": "Your friend wants to watch a solar eclipse with dark sunglasses. What should you tell them?",
+          "options": [
+            "Use eclipse glasses or a pinhole viewer instead",
+            "Sunglasses are perfectly safe",
+            "Look quickly without anything",
+            "Use binoculars to see better"
+          ],
+          "correct_answer": "Use eclipse glasses or a pinhole viewer instead"
+        },
+        {
+          "tier": 3,
+          "question": "Why can MORE people see a lunar eclipse than a total solar eclipse?",
+          "options": [
+            "Earth's big shadow covers the Moon for the whole night side",
+            "The Moon is bigger than Earth",
+            "Solar eclipses only happen at night",
+            "The Sun's shadow covers all of Earth"
+          ],
+          "correct_answer": "Earth's big shadow covers the Moon for the whole night side"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Usaping Pangkapayapaan sa Mindanao",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong rehiyon ang nabuo noong 2019 para sa Bangsamoro?",
+          "options": [
+            "BARMM",
+            "ARMM",
+            "NCR",
+            "CALABARZON"
+          ],
+          "correct_answer": "BARMM"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang nagtatag at namuno sa MNLF?",
+          "options": [
+            "Nur Misuari",
+            "José Rizal",
+            "Ramon Magsaysay",
+            "Apolinario Mabini"
+          ],
+          "correct_answer": "Nur Misuari"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pagkakaiba ng ARMM at BARMM?",
+          "options": [
+            "Pinalitan ng BARMM ang ARMM at may mas malawak na kapangyarihan",
+            "Iisa lang sila at walang pagbabago",
+            "Mas nauna ang BARMM kaysa ARMM",
+            "Wala na ang dalawa ngayon"
+          ],
+          "correct_answer": "Pinalitan ng BARMM ang ARMM at may mas malawak na kapangyarihan"
+        },
+        {
+          "tier": 2,
+          "question": "Anong paraan ang ginamit para tanungin ang mga taga-Mindanao kung sasali sila sa BARMM?",
+          "options": [
+            "plebisito",
+            "digmaan",
+            "senso",
+            "paligsahan"
+          ],
+          "correct_answer": "plebisito"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasunod ng mga pangyayari?",
+          "options": [
+            "Tripoli (1976), Final Peace Agreement (1996), CAB (2014)",
+            "CAB (2014), Tripoli (1976), Final Peace Agreement (1996)",
+            "Final Peace Agreement (1996), CAB (2014), Tripoli (1976)",
+            "Tripoli (1976), CAB (2014), Final Peace Agreement (1996)"
+          ],
+          "correct_answer": "Tripoli (1976), Final Peace Agreement (1996), CAB (2014)"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga sa usapang pangkapayapaan ang paggalang sa pananampalataya at kultura ng mga Moro?",
+          "options": [
+            "Nabubuo ang tiwala at mas tumatagal ang kapayapaan",
+            "Para lang matapos agad ang pulong",
+            "Dahil walang ibang paraan ng usapan",
+            "Para hindi na sila bumoto kailanman"
+          ],
+          "correct_answer": "Nabubuo ang tiwala at mas tumatagal ang kapayapaan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "SUM and AVERAGE",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which function adds a range of numbers?",
+          "options": [
+            "SUM",
+            "AVERAGE",
+            "MIN",
+            "COUNT"
+          ],
+          "correct_answer": "SUM"
+        },
+        {
+          "tier": 1,
+          "question": "What does B2:B5 mean?",
+          "options": [
+            "B2 through B5",
+            "only B2 and B5",
+            "B2 times B5",
+            "B2 minus B5"
+          ],
+          "correct_answer": "B2 through B5"
+        },
+        {
+          "tier": 2,
+          "question": "C2:C5 has 6, 8, 10, 12. What does =AVERAGE(C2:C5) show?",
+          "options": [
+            "9",
+            "36",
+            "10",
+            "4"
+          ],
+          "correct_answer": "9"
+        },
+        {
+          "tier": 2,
+          "question": "Which formula adds A1 to A10 the fastest way?",
+          "options": [
+            "=SUM(A1:A10)",
+            "=A1+A10",
+            "=SUM(A1,A10)",
+            "=AVERAGE(A1:A10)"
+          ],
+          "correct_answer": "=SUM(A1:A10)"
+        },
+        {
+          "tier": 3,
+          "question": "=SUM(D2:D6) shows 50 and all 5 cells have numbers. What will =AVERAGE(D2:D6) show?",
+          "options": [
+            "10",
+            "50",
+            "5",
+            "250"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 3,
+          "question": "Pia's =AVERAGE(B2:B8) is too low because one score cell is empty but should be 9. What should she do?",
+          "options": [
+            "Type 9 in the empty cell",
+            "Change AVERAGE to SUM",
+            "Delete the formula",
+            "Remove the = sign"
+          ],
+          "correct_answer": "Type 9 in the empty cell"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagtatapos ng Proyektong Metal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong kasangkapan ang pangkinis ng gilid ng metal?",
+          "options": [
+            "kikil",
+            "lagari",
+            "metro",
+            "lapis"
+          ],
+          "correct_answer": "kikil"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang panlaban sa kalawang na ipinapahid bago ang pintura?",
+          "options": [
+            "primer",
+            "tubig",
+            "langis",
+            "pandikit"
+          ],
+          "correct_answer": "primer"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nililinis muna ang metal bago lagyan ng primer?",
+          "options": [
+            "Para dumikit nang maayos ang primer",
+            "Para bumigat ang metal",
+            "Para kuminang lang ang mesa",
+            "Para mas lumaki ang proyekto"
+          ],
+          "correct_answer": "Para dumikit nang maayos ang primer"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tawag sa pagtupi ng gilid ng lata para hindi makasugat?",
+          "options": [
+            "hemming",
+            "welding",
+            "painting",
+            "cutting"
+          ],
+          "correct_answer": "hemming"
+        },
+        {
+          "tier": 3,
+          "question": "Natapos ni Leo ang dustpan pero matalim pa ang gilid. Ano ang dapat niyang gawin?",
+          "options": [
+            "Kikilin at itupi ang gilid",
+            "Pinturahan agad nang makapal",
+            "Ibalot sa papel",
+            "Ibigay na lang sa iba"
+          ],
+          "correct_answer": "Kikilin at itupi ang gilid"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang PINAKAMAHUSAY na pamantayan sa pagsusuri ng proyektong metal?",
+          "options": [
+            "Matibay, ligtas, maayos at gumagana",
+            "Mabigat at mahal ang materyales",
+            "Pinakamabilis natapos",
+            "May pinakamaraming kulay"
+          ],
+          "correct_answer": "Matibay, ligtas, maayos at gumagana"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagkalinga sa mga Napapabayaan ng Lipunan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang halimbawa ng napapabayaan ng lipunan?",
+          "options": [
+            "matandang walang kasama",
+            "sikat na mang-aawit",
+            "mayamang may-ari ng mall",
+            "kampeon sa basketbol"
+          ],
+          "correct_answer": "matandang walang kasama"
+        },
+        {
+          "tier": 1,
+          "question": "Anong pagpapahalaga ang pagtulong sa kapuwang nangangailangan?",
+          "options": [
+            "malasakit",
+            "inggit",
+            "katamaran",
+            "kayabangan"
+          ],
+          "correct_answer": "malasakit"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat pagtawanan ang taong may kapansanan?",
+          "options": [
+            "May dignidad siya tulad ng lahat",
+            "Dahil magagalit ang guro",
+            "Dahil walang nakakatawa sa paaralan",
+            "Dahil bawal lang tumawa"
+          ],
+          "correct_answer": "May dignidad siya tulad ng lahat"
+        },
+        {
+          "tier": 2,
+          "question": "Saan maaaring iulat ang batang pinababayaan o inaabuso?",
+          "options": [
+            "barangay o DSWD",
+            "tindahan sa kanto",
+            "sinehan",
+            "palengke"
+          ],
+          "correct_answer": "barangay o DSWD"
+        },
+        {
+          "tier": 3,
+          "question": "Nag-donate si Mia ng damit pero ipinost ang litrato ng mga tinulungan para sa likes. Ano ang mas mabuting gawin?",
+          "options": [
+            "Tumulong nang may paggalang sa kanilang dignidad",
+            "Mag-post pa ng mas maraming litrato",
+            "Huwag na lang tumulong kailanman",
+            "Humingi ng bayad sa kanila"
+          ],
+          "correct_answer": "Tumulong nang may paggalang sa kanilang dignidad"
+        },
+        {
+          "tier": 3,
+          "question": "Paano maipapakita ng klase ang pangmatagalang pagkalinga sa isang bahay-ampunan?",
+          "options": [
+            "Regular na dalaw at tulong",
+            "Isang beses lang na litrato",
+            "Mangako pero hindi bumalik",
+            "Magpadala ng sirang gamit"
+          ],
+          "correct_answer": "Regular na dalaw at tulong"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Heterophony",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which texture is one melody performed with small variations at the same time?",
+          "options": [
+            "heterophony",
+            "monophony",
+            "homophony",
+            "unison singing"
+          ],
+          "correct_answer": "heterophony"
+        },
+        {
+          "tier": 1,
+          "question": "What do we call extra notes and trills that decorate a melody?",
+          "options": [
+            "ornaments",
+            "rests",
+            "chords",
+            "tempo"
+          ],
+          "correct_answer": "ornaments"
+        },
+        {
+          "tier": 2,
+          "question": "A kulintang player and a singer share a tune, each adding their own decorations. What texture is this?",
+          "options": [
+            "heterophony",
+            "monophony",
+            "homophony",
+            "unison singing"
+          ],
+          "correct_answer": "heterophony"
+        },
+        {
+          "tier": 2,
+          "question": "How is heterophony different from polyphony?",
+          "options": [
+            "It varies ONE melody instead of using different melodies",
+            "It has no melody at all",
+            "It is always sung alone",
+            "It uses only chords"
+          ],
+          "correct_answer": "It varies ONE melody instead of using different melodies"
+        },
+        {
+          "tier": 3,
+          "question": "Your class sings a folk song in unison, then each row adds its own little turns. How did the texture change?",
+          "options": [
+            "monophony to heterophony",
+            "homophony to monophony",
+            "polyphony to monophony",
+            "heterophony to homophony"
+          ],
+          "correct_answer": "monophony to heterophony"
+        },
+        {
+          "tier": 3,
+          "question": "Which texture has the MOST independent melodies?",
+          "options": [
+            "polyphony",
+            "heterophony",
+            "monophony",
+            "homophony"
+          ],
+          "correct_answer": "polyphony"
+        }
+      ]
+    }
+  }
+}
