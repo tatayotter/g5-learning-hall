@@ -226,37 +226,68 @@ export async function fetchQuestionPool<T extends { id: string } = GuildQuestion
   return pool;
 }
 
+// Supabase returns at most 1000 rows per select. A kid who had answered more than 1000
+// questions in one guild used to get only some of their "already done" list back, so
+// questions they had finished looked new again. The same handful kept coming back,
+// nothing new was ever marked done, and they never moved up a grade. Page through
+// everything instead.
+const PAGE_SIZE = 1000;
+
+type PageResult = PromiseLike<{ data: unknown[] | null; error: unknown }>;
+
+async function fetchAllPages<T>(label: string, page: (from: number, to: number) => PageResult): Promise<T[]> {
+  const rows: T[] = [];
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await page(from, from + PAGE_SIZE - 1);
+    if (error) {
+      console.error(`Failed to fetch ${label}:`, error);
+      break;
+    }
+    const batch = (data || []) as T[];
+    rows.push(...batch);
+    if (batch.length < PAGE_SIZE) break;
+  }
+  return rows;
+}
+
+async function fetchCompletedQuestionIds(userId: string, questType: string): Promise<string[]> {
+  const rows = await fetchAllPages<{ question_id: string }>('completed questions', (from, to) =>
+    supabase
+      .from('user_completed_questions')
+      .select('question_id')
+      .eq('user_id', userId)
+      .eq('quest_type', questType)
+      .order('question_id')
+      .range(from, to),
+  );
+  return rows.map((r) => r.question_id);
+}
+
 async function fetchQuestionPoolOnline<T extends { id: string } = GuildQuestionRow>(userId: string, tableName: string, questType: string, gradeLevel?: number): Promise<T[]> {
   const USER_ID = userId;
   const stageField = GUILD_GRADE_STAGE_FIELD[questType];
 
-  const [{ data: completed }, profile] = await Promise.all([
-    supabase
-      .from('user_completed_questions')
-      .select('question_id')
-      .eq('user_id', USER_ID)
-      .eq('quest_type', questType),
+  const [completedList, profile] = await Promise.all([
+    fetchCompletedQuestionIds(USER_ID, questType),
     stageField ? fetchSubclassProfile(USER_ID) : Promise.resolve(null),
   ]);
 
   // Completed IDs are excluded client-side rather than via a `.not(id, in, ...)`
   // filter — with hundreds of completed questions that filter's URL grows past
   // server/proxy length limits and the request fails outright.
-  const completedIds = new Set((completed || []).map((c) => c.question_id));
+  const completedIds = new Set(completedList);
 
   async function fetchPool(grade: number | null): Promise<T[]> {
     // No term_id filter — questions are no longer sorted/scoped by term.
-    let query = supabase
-      .from(tableName)
-      .select('*')
-      .eq('is_active', true);
-    if (grade !== null) query = query.eq('grade_level', grade);
-    const { data, error } = await query;
-    if (error) {
-      console.error(`Failed to fetch ${tableName} questions:`, error);
-      return [];
-    }
-    return (data || []) as T[];
+    // Paged: some grades hold close to 1000 questions, and the all-grades fallback holds more.
+    return fetchAllPages<T>(`${tableName} questions`, (from, to) => {
+      let query = supabase
+        .from(tableName)
+        .select('*')
+        .eq('is_active', true);
+      if (grade !== null) query = query.eq('grade_level', grade);
+      return query.order('id').range(from, to);
+    });
   }
 
   // Top up a too-small "remaining" pool with already-completed questions from
@@ -369,13 +400,22 @@ export const MONSTER_ARENA_QUEST_TYPE = 'monster_arena';
 
 export async function fetchAnsweredArenaQuestionIds(userId: string): Promise<Set<string>> {
   const ids = await cachedRead(userId, 'arenaAnswered', async () => {
-    const { data, error } = await supabase
-      .from('user_completed_questions')
-      .select('question_id')
-      .eq('user_id', userId)
-      .eq('quest_type', MONSTER_ARENA_QUEST_TYPE);
-    if (error) throw error;
-    return (data || []).map((row) => row.question_id as string);
+    // Paged (see fetchAllPages): a busy kid passes 1000 answered arena questions.
+    const rows: string[] = [];
+    for (let from = 0; ; from += PAGE_SIZE) {
+      const { data, error } = await supabase
+        .from('user_completed_questions')
+        .select('question_id')
+        .eq('user_id', userId)
+        .eq('quest_type', MONSTER_ARENA_QUEST_TYPE)
+        .order('question_id')
+        .range(from, from + PAGE_SIZE - 1);
+      if (error) throw error;
+      const batch = (data || []).map((row) => row.question_id as string);
+      rows.push(...batch);
+      if (batch.length < PAGE_SIZE) break;
+    }
+    return rows;
   }, [] as string[]);
   return new Set(ids);
 }
