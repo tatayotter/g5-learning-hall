@@ -1,0 +1,2266 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-28",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🙃 English — Irony in Stories\n\n**Irony** is when something happens that is **the opposite** of what we expect! 😮\n\n## 🎭 Three Kinds of Irony\n- **Situational irony** — the **outcome** is the opposite of what is expected\n  - *A fire station burns down.*\n- **Verbal irony** — someone **says the opposite** of what they mean\n  - *Looking at the storm: \"What lovely weather!\"*\n- **Dramatic irony** — the **reader knows** something a **character doesn't**\n  - *We know the wolf is in Grandma's bed, but Red Riding Hood doesn't.*\n\n## 💡 Why Authors Use Irony\n- To make stories **surprising** or **funny**\n- To make readers **think**\n\n**Key words:** irony, situational, verbal, dramatic, expectation",
+        "quiz": [
+          {
+            "question": "What is irony?",
+            "options": [
+              "the opposite of what we expect",
+              "a story that ends happily for everyone in the village",
+              "a rhyme at the end of each line",
+              "a list of characters"
+            ],
+            "correct_answer": "the opposite of what we expect"
+          },
+          {
+            "question": "A fire station burns down. What kind of irony is this?",
+            "options": [
+              "situational",
+              "verbal",
+              "dramatic",
+              "no irony at all, this is a normal event"
+            ],
+            "correct_answer": "situational"
+          },
+          {
+            "question": "During a storm, Ben says, \"What lovely weather!\" What kind of irony is this?",
+            "options": [
+              "verbal",
+              "situational",
+              "dramatic",
+              "personification of the weather"
+            ],
+            "correct_answer": "verbal"
+          },
+          {
+            "question": "The reader knows the wolf is in Grandma's bed, but Red doesn't. What kind of irony is this?",
+            "options": [
+              "dramatic",
+              "verbal",
+              "situational",
+              "a simile comparing two things"
+            ],
+            "correct_answer": "dramatic"
+          },
+          {
+            "question": "In verbal irony, a speaker ___.",
+            "options": [
+              "says the opposite of what they mean",
+              "always tells the exact truth in a serious way",
+              "sings a song to the other characters",
+              "speaks in rhyme"
+            ],
+            "correct_answer": "says the opposite of what they mean"
+          },
+          {
+            "question": "In dramatic irony, who knows more?",
+            "options": [
+              "the reader",
+              "the character in the story who is fooled",
+              "nobody knows anything in the story",
+              "only the author's family"
+            ],
+            "correct_answer": "the reader"
+          },
+          {
+            "question": "A swimming coach can't swim. This is an example of ___.",
+            "options": [
+              "situational irony",
+              "verbal irony",
+              "dramatic irony",
+              "a metaphor"
+            ],
+            "correct_answer": "situational irony"
+          },
+          {
+            "question": "Why do authors use irony?",
+            "options": [
+              "to surprise readers or make them think",
+              "to make stories shorter and easier to forget",
+              "to fill the page with extra words",
+              "to explain math facts"
+            ],
+            "correct_answer": "to surprise readers or make them think"
+          },
+          {
+            "question": "Your friend drops all his books and you say, \"Nice job!\" This is ___.",
+            "options": [
+              "verbal irony",
+              "situational irony",
+              "dramatic irony",
+              "a fact"
+            ],
+            "correct_answer": "verbal irony"
+          },
+          {
+            "question": "A traffic officer gets a ticket for speeding. What kind of irony?",
+            "options": [
+              "situational",
+              "verbal",
+              "dramatic",
+              "none, because officers always get tickets"
+            ],
+            "correct_answer": "situational"
+          },
+          {
+            "question": "In a movie, we see the thief hide in the closet, but the owner doesn't know. What kind of irony?",
+            "options": [
+              "dramatic",
+              "verbal",
+              "situational",
+              "alliteration"
+            ],
+            "correct_answer": "dramatic"
+          },
+          {
+            "question": "Which sentence is verbal irony?",
+            "options": [
+              "\"Great, another flat tire!\"",
+              "\"I'm happy because I passed the test.\"",
+              "\"The tire is flat.\"",
+              "\"Let's fix the tire together.\""
+            ],
+            "correct_answer": "\"Great, another flat tire!\""
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 💯 Mathematics — Percent Problems\n\n**Percent** means **out of 100**. 💯\n\n## 🧮 Finding a Percent of a Number\n**25% of 80** → 0.25 × 80 = **20**\n- Or: 80 ÷ 4 = 20 (because 25% = ¼)\n\n## 🛒 Discounts\nA ₱500 bag is **20% off**:\n- Discount: 20% × 500 = **₱100**\n- Sale price: 500 − 100 = **₱400**\n\n## 📈 What Percent?\n18 out of 20 correct → 18 ÷ 20 = 0.9 = **90%**\n\n## 🔁 Handy Facts\n- **50%** = ½ · **25%** = ¼ · **10%** = move the decimal one place left\n\n**Key words:** percent, discount, rate, base, part",
+        "quiz": [
+          {
+            "question": "What does percent mean?",
+            "options": [
+              "out of 100",
+              "out of 10",
+              "out of 1,000",
+              "plus 100"
+            ],
+            "correct_answer": "out of 100"
+          },
+          {
+            "question": "What is 50% of 60?",
+            "options": [
+              "30",
+              "50",
+              "120",
+              "6"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "What is 10% of 250?",
+            "options": [
+              "25",
+              "2.5",
+              "10",
+              "240"
+            ],
+            "correct_answer": "25"
+          },
+          {
+            "question": "What is 25% of 80?",
+            "options": [
+              "20",
+              "25",
+              "40",
+              "320"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "A ₱200 toy is 10% off. How much is the discount?",
+            "options": [
+              "₱20",
+              "₱10",
+              "₱180",
+              "₱2"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "A ₱500 bag is 20% off. What is the sale price?",
+            "options": [
+              "₱400",
+              "₱100",
+              "₱480",
+              "₱520"
+            ],
+            "correct_answer": "₱400"
+          },
+          {
+            "question": "You got 18 out of 20 correct. What percent is that?",
+            "options": [
+              "90%",
+              "18%",
+              "80%",
+              "20%"
+            ],
+            "correct_answer": "90%"
+          },
+          {
+            "question": "Write 0.75 as a percent.",
+            "options": [
+              "75%",
+              "7.5%",
+              "0.75%",
+              "750%"
+            ],
+            "correct_answer": "75%"
+          },
+          {
+            "question": "Write 40% as a decimal.",
+            "options": [
+              "0.4",
+              "4.0",
+              "0.04",
+              "40.0"
+            ],
+            "correct_answer": "0.4"
+          },
+          {
+            "question": "Which is the same as 25%?",
+            "options": [
+              "¼",
+              "½",
+              "⅓",
+              "⅕"
+            ],
+            "correct_answer": "¼"
+          },
+          {
+            "question": "There are 40 pupils. 30% are boys. How many boys?",
+            "options": [
+              "12",
+              "30",
+              "28",
+              "10"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "A shirt costs ₱300. The price goes up by 10%. What is the new price?",
+            "options": [
+              "₱330",
+              "₱310",
+              "₱270",
+              "₱400"
+            ],
+            "correct_answer": "₱330"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🧠 Filipino — Pagbuo ng Paglalahat\n\nAng **paglalahat** (generalization) ay isang **pangkalahatang pahayag** na nabubuo mula sa **maraming halimbawa** o **datos**. 📊\n\n## 🧩 Paano Bumuo?\n1. **Tingnan** ang mga halimbawa o datos\n2. **Hanapin** ang pagkakatulad\n3. **Bumuo** ng pahayag na angkop sa lahat (o karamihan)\n\n## 📖 Halimbawa\n- Si Ana ay nag-aral nang mabuti → mataas ang marka\n- Si Ben ay nag-aral nang mabuti → mataas ang marka\n- **Paglalahat:** *Karaniwang tumataas ang marka ng mga mag-aaral na nag-aaral nang mabuti.*\n\n## ⚠️ Iwasan ang Maling Paglalahat\n- Huwag gumamit ng **\"lahat\"** o **\"palagi\"** kung **iilan lang** ang halimbawa\n- Gumamit ng **karaniwan, madalas, karamihan**\n\n**Mahahalagang salita:** paglalahat, datos, pagkakatulad, karamihan",
+        "quiz": [
+          {
+            "question": "Ano ang paglalahat?",
+            "options": [
+              "pangkalahatang pahayag mula sa maraming halimbawa",
+              "isang tanong na walang sagot sa dulo ng teksto",
+              "isang tula tungkol sa kalikasan at mga hayop",
+              "listahan ng mga tauhan sa kuwento"
+            ],
+            "correct_answer": "pangkalahatang pahayag mula sa maraming halimbawa"
+          },
+          {
+            "question": "Ano ang unang hakbang sa pagbuo ng paglalahat?",
+            "options": [
+              "tingnan ang mga halimbawa o datos",
+              "isulat agad ang konklusyon kahit walang datos",
+              "hulaan na lang kung ano ang tama",
+              "gumuhit ng larawan"
+            ],
+            "correct_answer": "tingnan ang mga halimbawa o datos"
+          },
+          {
+            "question": "Ano ang hinahanap sa mga halimbawa?",
+            "options": [
+              "pagkakatulad",
+              "pinakamahabang salita sa bawat pangungusap",
+              "pangalan ng sumulat",
+              "pinakamaliit na numero"
+            ],
+            "correct_answer": "pagkakatulad"
+          },
+          {
+            "question": "Alin ang salitang mainam gamitin sa paglalahat?",
+            "options": [
+              "karaniwan",
+              "lahat-lahat nang walang pasubali kahit kailan",
+              "palagi at walang eksepsiyon kahit isa",
+              "hindi kailanman"
+            ],
+            "correct_answer": "karaniwan"
+          },
+          {
+            "question": "Bakit iniiwasan ang salitang \"lahat\" kung iilan lang ang halimbawa?",
+            "options": [
+              "maaaring mali ang paglalahat",
+              "dahil masyadong maikli ang salitang ito para sa pangungusap",
+              "dahil hindi ito salitang Filipino",
+              "walang dahilan"
+            ],
+            "correct_answer": "maaaring mali ang paglalahat"
+          },
+          {
+            "question": "Tatlong batang kumain ng gulay ang naging malusog. Alin ang angkop na paglalahat?",
+            "options": [
+              "Karaniwang malusog ang mga batang kumakain ng gulay.",
+              "Lahat ng tao sa mundo ay magiging malusog kahit hindi kumain.",
+              "Ang gulay ay masarap palagi para sa bawat isa.",
+              "Hindi kailangan ng gulay."
+            ],
+            "correct_answer": "Karaniwang malusog ang mga batang kumakain ng gulay."
+          },
+          {
+            "question": "Alin ang maling paglalahat?",
+            "options": [
+              "Lahat ng aso ay nangangagat dahil kinagat ako ng isa.",
+              "Karamihan sa mga halaman ay nangangailangan ng araw.",
+              "Madalas umulan tuwing Hulyo sa Pilipinas.",
+              "Karaniwang masaya ang mga batang naglalaro."
+            ],
+            "correct_answer": "Lahat ng aso ay nangangagat dahil kinagat ako ng isa."
+          },
+          {
+            "question": "Ano ang datos?",
+            "options": [
+              "mga impormasyon o katotohanang nakalap",
+              "isang uri ng tula na binibigkas sa entablado",
+              "pangalan ng isang lugar sa probinsiya",
+              "isang awit"
+            ],
+            "correct_answer": "mga impormasyon o katotohanang nakalap"
+          },
+          {
+            "question": "Saan nakatutulong ang paglalahat?",
+            "options": [
+              "sa pag-unawa ng kabuuang ideya",
+              "sa pagpapahaba ng sanaysay nang walang saysay",
+              "sa pagtatago ng mga datos sa mambabasa",
+              "sa paglalaro"
+            ],
+            "correct_answer": "sa pag-unawa ng kabuuang ideya"
+          },
+          {
+            "question": "Alin ang salitang nagpapakita ng hindi lahat?",
+            "options": [
+              "karamihan",
+              "lahat",
+              "palagi",
+              "bawat isa nang walang labis at walang kulang"
+            ],
+            "correct_answer": "karamihan"
+          },
+          {
+            "question": "Maraming nagkasakit nang uminom ng maruming tubig. Ano ang paglalahat?",
+            "options": [
+              "Ang maruming tubig ay madalas magdulot ng sakit.",
+              "Ang tubig ay laging masama sa katawan ng tao.",
+              "Huwag nang uminom ng tubig kahit kailan.",
+              "Masarap ang maruming tubig."
+            ],
+            "correct_answer": "Ang maruming tubig ay madalas magdulot ng sakit."
+          },
+          {
+            "question": "Ano ang dapat batayan ng paglalahat?",
+            "options": [
+              "sapat na halimbawa at datos",
+              "sariling hula at damdamin lamang nang walang patunay",
+              "sabi-sabi ng kapitbahay at mga kaibigan",
+              "isang halimbawa lang"
+            ],
+            "correct_answer": "sapat na halimbawa at datos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌦️ Science — Weather and Climate\n\n## 🌤️ Weather\nThe condition of the air **at a certain place and time** — it **changes daily**, even hourly.\n- *It is rainy in Manila today.*\n\n## 🌍 Climate\nThe **usual weather pattern** of a place over **many years** (30+ years).\n- *The Philippines has a tropical climate.*\n\n## 🇵🇭 Philippine Climate\n- **Tropical** — warm all year\n- Two main seasons: **wet (tag-ulan)** and **dry (tag-araw)**\n- **Monsoons:** **Habagat** (southwest, rainy, June–Sept) and **Amihan** (northeast, cool, Nov–Feb)\n\n## 🌡️ What Affects Climate?\n- **Latitude** (distance from the equator)\n- **Altitude** (Baguio is cooler — it's high!)\n- **Nearness to the sea**\n\n**Key words:** weather, climate, monsoon, Habagat, Amihan, altitude",
+        "quiz": [
+          {
+            "question": "What is weather?",
+            "options": [
+              "the condition of the air at a place and time",
+              "the usual pattern over 30 years or more",
+              "the shape of the land and mountains",
+              "the amount of trees"
+            ],
+            "correct_answer": "the condition of the air at a place and time"
+          },
+          {
+            "question": "What is climate?",
+            "options": [
+              "the usual weather of a place over many years",
+              "the weather this afternoon in your town",
+              "a single rainy day in July",
+              "the temperature of the sea right now"
+            ],
+            "correct_answer": "the usual weather of a place over many years"
+          },
+          {
+            "question": "Which describes weather?",
+            "options": [
+              "It is raining in Cebu today.",
+              "The Philippines is warm all year.",
+              "Baguio is usually cool over many years.",
+              "Deserts are dry most of the time."
+            ],
+            "correct_answer": "It is raining in Cebu today."
+          },
+          {
+            "question": "Which describes climate?",
+            "options": [
+              "The Philippines has a tropical climate.",
+              "It is sunny right now.",
+              "There is a storm tonight.",
+              "It rained this morning."
+            ],
+            "correct_answer": "The Philippines has a tropical climate."
+          },
+          {
+            "question": "What are the two main seasons in the Philippines?",
+            "options": [
+              "wet and dry",
+              "spring and autumn",
+              "winter and summer with snow every December",
+              "hot and freezing"
+            ],
+            "correct_answer": "wet and dry"
+          },
+          {
+            "question": "Which monsoon brings heavy rain from June to September?",
+            "options": [
+              "Habagat",
+              "Amihan",
+              "Typhoon season in winter",
+              "a dry wind from the desert"
+            ],
+            "correct_answer": "Habagat"
+          },
+          {
+            "question": "Which monsoon brings cool air from November to February?",
+            "options": [
+              "Amihan",
+              "Habagat",
+              "the hot summer wind",
+              "the sea breeze only"
+            ],
+            "correct_answer": "Amihan"
+          },
+          {
+            "question": "Why is Baguio cooler than Manila?",
+            "options": [
+              "it is at a higher altitude",
+              "it is closer to the equator than Manila",
+              "it has more buildings and roads than Manila",
+              "it is beside the sea"
+            ],
+            "correct_answer": "it is at a higher altitude"
+          },
+          {
+            "question": "Which factor is the distance from the equator?",
+            "options": [
+              "latitude",
+              "altitude",
+              "humidity",
+              "wind speed"
+            ],
+            "correct_answer": "latitude"
+          },
+          {
+            "question": "How long does it take to describe a place's climate?",
+            "options": [
+              "many years, usually 30 or more",
+              "one afternoon",
+              "one week",
+              "one hour"
+            ],
+            "correct_answer": "many years, usually 30 or more"
+          },
+          {
+            "question": "Which changes faster?",
+            "options": [
+              "weather",
+              "climate",
+              "latitude",
+              "altitude"
+            ],
+            "correct_answer": "weather"
+          },
+          {
+            "question": "What kind of climate does the Philippines have?",
+            "options": [
+              "tropical",
+              "polar",
+              "desert",
+              "snowy all year"
+            ],
+            "correct_answer": "tropical"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# ✈️ Araling Panlipunan — Migrasyon at mga OFW\n\nAng **migrasyon** ay **paglipat** ng tao mula sa isang lugar patungo sa iba. 🧳\n\n## 🔄 Mga Uri\n- **Panloob (internal)** — sa loob ng bansa (hal., probinsiya → Maynila)\n- **Panlabas (international)** — palabas ng bansa (hal., Pilipinas → Saudi Arabia)\n\n## 🧲 Push at Pull Factors\n- **Push (nagtutulak):** kakulangan ng trabaho, mababang sahod, kalamidad\n- **Pull (humihila):** mas mataas na sahod, oportunidad, edukasyon\n\n## 💸 Remittance\n**Perang ipinapadala** ng OFW sa pamilya — malaking tulong sa **ekonomiya**.\n\n## 🏛️ Tumutulong sa OFW\n- **DMW** (Department of Migrant Workers)\n- **OWWA** (Overseas Workers Welfare Administration)\n\n## ⚠️ Epekto sa Pamilya\n**Brain drain**, pangungulila, ngunit may **dagdag na kita**.\n\n**Mahahalagang salita:** migrasyon, push factor, pull factor, remittance",
+        "quiz": [
+          {
+            "question": "Ano ang migrasyon?",
+            "options": [
+              "paglipat ng tao mula sa isang lugar patungo sa iba",
+              "pagbili ng bagong bahay sa parehong kalye",
+              "pagbabakasyon nang isang araw sa beach",
+              "pagtatanim ng palay"
+            ],
+            "correct_answer": "paglipat ng tao mula sa isang lugar patungo sa iba"
+          },
+          {
+            "question": "Ano ang panloob na migrasyon?",
+            "options": [
+              "paglipat sa loob ng bansa",
+              "paglipat sa ibang bansa sa kabilang panig ng mundo",
+              "pagbiyahe sa kalawakan",
+              "pagbili ng tiket"
+            ],
+            "correct_answer": "paglipat sa loob ng bansa"
+          },
+          {
+            "question": "Ano ang panlabas na migrasyon?",
+            "options": [
+              "paglipat palabas ng bansa",
+              "paglipat mula sa isang kuwarto sa kabilang kuwarto ng bahay",
+              "paglipat ng upuan sa silid-aralan",
+              "pagpunta sa palengke"
+            ],
+            "correct_answer": "paglipat palabas ng bansa"
+          },
+          {
+            "question": "Alin ang push factor?",
+            "options": [
+              "kakulangan ng trabaho",
+              "mas mataas na sahod sa ibang lugar na nag-aalok ng trabaho",
+              "magandang paaralan sa lungsod na tumatanggap ng mag-aaral",
+              "maraming oportunidad"
+            ],
+            "correct_answer": "kakulangan ng trabaho"
+          },
+          {
+            "question": "Alin ang pull factor?",
+            "options": [
+              "mas mataas na sahod",
+              "kalamidad tulad ng malakas na bagyo sa probinsiya",
+              "kakulangan ng trabaho sa sariling bayan",
+              "mababang sahod"
+            ],
+            "correct_answer": "mas mataas na sahod"
+          },
+          {
+            "question": "Ano ang remittance?",
+            "options": [
+              "perang ipinapadala ng OFW sa pamilya",
+              "isang uri ng pasaporte para sa mga turista",
+              "isang barko na nagdadala ng kargamento",
+              "isang paaralan"
+            ],
+            "correct_answer": "perang ipinapadala ng OFW sa pamilya"
+          },
+          {
+            "question": "Anong ahensiya ang para sa mga migranteng manggagawa?",
+            "options": [
+              "DMW",
+              "DepEd",
+              "PAGASA",
+              "DPWH"
+            ],
+            "correct_answer": "DMW"
+          },
+          {
+            "question": "Ano ang OWWA?",
+            "options": [
+              "ahensiyang tumutulong sa kapakanan ng OFW",
+              "isang paliparan sa Maynila na para sa mga eroplano",
+              "isang kompanya ng barko na naglalayag sa Asya",
+              "isang paaralan"
+            ],
+            "correct_answer": "ahensiyang tumutulong sa kapakanan ng OFW"
+          },
+          {
+            "question": "Ano ang brain drain?",
+            "options": [
+              "pag-alis ng mahuhusay na propesyonal sa bansa",
+              "pagkakaroon ng sakit sa ulo dahil sa sobrang pag-aaral",
+              "pagdami ng paaralan sa bawat lungsod",
+              "pagtulog nang mahaba"
+            ],
+            "correct_answer": "pag-alis ng mahuhusay na propesyonal sa bansa"
+          },
+          {
+            "question": "Paano nakatutulong ang remittance sa ekonomiya?",
+            "options": [
+              "dumarami ang perang umiikot sa bansa",
+              "nawawalan ng pera ang mga bangko sa buong bansa",
+              "bumabagsak ang lahat ng negosyo",
+              "walang epekto"
+            ],
+            "correct_answer": "dumarami ang perang umiikot sa bansa"
+          },
+          {
+            "question": "Alin ang halimbawa ng panloob na migrasyon?",
+            "options": [
+              "paglipat mula Samar papuntang Maynila",
+              "paglipat mula Maynila papuntang Dubai para magtrabaho",
+              "paglipat mula Cebu papuntang Japan para mag-aral",
+              "pagbabakasyon sa Hong Kong"
+            ],
+            "correct_answer": "paglipat mula Samar papuntang Maynila"
+          },
+          {
+            "question": "Ano ang isang mabuting epekto ng migrasyon sa pamilya?",
+            "options": [
+              "dagdag na kita",
+              "laging magkasama ang buong pamilya araw-araw nang walang pagkakalayo",
+              "walang anumang pagbabago sa buhay ng pamilya",
+              "nawawala ang pera"
+            ],
+            "correct_answer": "dagdag na kita"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔁⚡ EPP (ICT) — Loops and Events\n\n**Events** start scripts. **Loops** repeat actions. Together, they make **interactive animations and games**! 🎮\n\n## ⚡ Events\n- **when green flag clicked**\n- **when this sprite clicked**\n- **when [key] pressed**\n- **when I receive [message]** — one sprite can **broadcast** a message to others 📣\n\n## 🔁 Loops\n- **repeat (n)** — a set number of times\n- **forever** — nonstop\n- **repeat until <condition>** — stops when the condition is true\n\n## 🧩 Example\n**when green flag clicked:**\n- **repeat until** touching edge\n  - move 5 steps\n- say \"I made it!\"\n\n## 📣 Broadcast\n**when this sprite clicked → broadcast \"start\"**; other sprites: **when I receive \"start\"** → begin moving.\n\n**Key words:** event, loop, repeat until, broadcast, message",
+        "quiz": [
+          {
+            "question": "What does an event do?",
+            "options": [
+              "starts a script",
+              "repeats steps forever until the computer turns off",
+              "changes the color of the stage every second",
+              "deletes sprites"
+            ],
+            "correct_answer": "starts a script"
+          },
+          {
+            "question": "What does a loop do?",
+            "options": [
+              "repeats actions",
+              "starts the program when the flag is clicked",
+              "sends a message to all the sprites on the stage",
+              "plays a sound"
+            ],
+            "correct_answer": "repeats actions"
+          },
+          {
+            "question": "Which loop stops when a condition becomes true?",
+            "options": [
+              "repeat until",
+              "forever",
+              "repeat 10",
+              "when green flag clicked"
+            ],
+            "correct_answer": "repeat until"
+          },
+          {
+            "question": "What does broadcast do?",
+            "options": [
+              "sends a message to other sprites",
+              "repeats a block 10 times and then stops by itself",
+              "changes the sprite's costume",
+              "hides the sprite"
+            ],
+            "correct_answer": "sends a message to other sprites"
+          },
+          {
+            "question": "Which event runs when a broadcast message arrives?",
+            "options": [
+              "when I receive [message]",
+              "when green flag clicked",
+              "when space key pressed",
+              "forever"
+            ],
+            "correct_answer": "when I receive [message]"
+          },
+          {
+            "question": "\"repeat until touching edge: move 5 steps\" — When does the sprite stop?",
+            "options": [
+              "when it touches the edge",
+              "after exactly 5 steps no matter where it is",
+              "never, it keeps moving forever off the screen",
+              "right away"
+            ],
+            "correct_answer": "when it touches the edge"
+          },
+          {
+            "question": "Which combination makes a sprite spin nonstop after the flag is clicked?",
+            "options": [
+              "when green flag clicked + forever: turn 15 degrees",
+              "when this sprite clicked + repeat 1: turn 15 degrees",
+              "when I receive start + say hello for 2 seconds",
+              "stop all"
+            ],
+            "correct_answer": "when green flag clicked + forever: turn 15 degrees"
+          },
+          {
+            "question": "A button sprite broadcasts \"go\". What must the car sprite use to start?",
+            "options": [
+              "when I receive go",
+              "when green flag clicked",
+              "when this sprite clicked",
+              "repeat 10"
+            ],
+            "correct_answer": "when I receive go"
+          },
+          {
+            "question": "Why combine loops and events?",
+            "options": [
+              "to make interactive animations and games",
+              "to make programs shorter but impossible to run",
+              "to remove all the sprites from the stage",
+              "to turn off sound"
+            ],
+            "correct_answer": "to make interactive animations and games"
+          },
+          {
+            "question": "\"when space key pressed: repeat 3: jump\" — How many jumps per space press?",
+            "options": [
+              "3",
+              "1",
+              "6",
+              "forever"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which block keeps checking a condition until it is true?",
+            "options": [
+              "repeat until",
+              "repeat 10",
+              "when this sprite clicked",
+              "say"
+            ],
+            "correct_answer": "repeat until"
+          },
+          {
+            "question": "Where do event blocks go?",
+            "options": [
+              "at the top of a script",
+              "at the bottom after all the other blocks",
+              "inside a repeat loop",
+              "anywhere"
+            ],
+            "correct_answer": "at the top of a script"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 💰 EPP — Pagtatakda ng Presyo\n\nAng tamang **presyo** ay dapat **may tubo** pero **abot-kaya** ng mamimili. 🏷️\n\n## 🧮 Mga Bahagi\n- **Puhunan (capital/cost)** — gastos sa sangkap, materyales, kuryente, balot\n- **Tubo (profit)** — kita na idinadagdag sa puhunan\n- **Presyo** = Puhunan + Tubo\n\n## 📖 Halimbawa\n- Puhunan sa 10 pirasong polvoron: **₱50** → ₱5 bawat isa\n- Tubo: **20%** ng ₱5 = ₱1\n- Presyo: ₱5 + ₱1 = **₱6** bawat isa\n\n## 🔍 Isaalang-alang\n- **Presyo ng kakumpitensiya**\n- **Kakayahan ng mamimili**\n- **Kalidad** ng produkto\n\n**Mahahalagang salita:** puhunan, tubo, presyo, kakumpitensiya",
+        "quiz": [
+          {
+            "question": "Ano ang puhunan?",
+            "options": [
+              "gastos sa paggawa ng produkto",
+              "kita mula sa pagbebenta pagkatapos ng isang buwan",
+              "pangalan ng tindahan at logo nito",
+              "presyo ng kakumpitensiya"
+            ],
+            "correct_answer": "gastos sa paggawa ng produkto"
+          },
+          {
+            "question": "Ano ang tubo?",
+            "options": [
+              "kita na idinadagdag sa puhunan",
+              "gastos sa sangkap at balot ng produkto",
+              "utang sa bangko na kailangang bayaran",
+              "buwis"
+            ],
+            "correct_answer": "kita na idinadagdag sa puhunan"
+          },
+          {
+            "question": "Paano kinukuwenta ang presyo?",
+            "options": [
+              "Puhunan + Tubo",
+              "Puhunan − Tubo",
+              "Tubo − Puhunan na hinati sa dalawa",
+              "Puhunan × 100"
+            ],
+            "correct_answer": "Puhunan + Tubo"
+          },
+          {
+            "question": "Ang puhunan ay ₱5 at ang tubo ay ₱1. Magkano ang presyo?",
+            "options": [
+              "₱6",
+              "₱4",
+              "₱5",
+              "₱1"
+            ],
+            "correct_answer": "₱6"
+          },
+          {
+            "question": "Ang puhunan ay ₱50 para sa 10 piraso. Magkano ang puhunan bawat piraso?",
+            "options": [
+              "₱5",
+              "₱10",
+              "₱50",
+              "₱500"
+            ],
+            "correct_answer": "₱5"
+          },
+          {
+            "question": "Ano ang 20% ng ₱10?",
+            "options": [
+              "₱2",
+              "₱20",
+              "₱8",
+              "₱12"
+            ],
+            "correct_answer": "₱2"
+          },
+          {
+            "question": "Alin ang kasama sa puhunan?",
+            "options": [
+              "sangkap at balot",
+              "tubo na inaasahang makukuha",
+              "pangarap na kita sa susunod na taon",
+              "pangalan ng produkto"
+            ],
+            "correct_answer": "sangkap at balot"
+          },
+          {
+            "question": "Bakit tinitingnan ang presyo ng kakumpitensiya?",
+            "options": [
+              "para hindi masyadong mahal o mura ang presyo",
+              "para gayahin ang lahat ng ginagawa nila pati logo",
+              "para siraan sila sa mga mamimili",
+              "walang dahilan"
+            ],
+            "correct_answer": "para hindi masyadong mahal o mura ang presyo"
+          },
+          {
+            "question": "Ano ang mangyayari kung masyadong mataas ang presyo?",
+            "options": [
+              "maaaring kaunti ang bibili",
+              "mas maraming bibili kahit mahal na mahal",
+              "laging mauubos agad ang paninda",
+              "walang epekto"
+            ],
+            "correct_answer": "maaaring kaunti ang bibili"
+          },
+          {
+            "question": "Ano ang mangyayari kung mas mababa ang presyo kaysa puhunan?",
+            "options": [
+              "malulugi",
+              "tutubo nang malaki agad sa unang araw",
+              "dodoble ang kita kahit kaunti ang benta",
+              "walang mangyayari"
+            ],
+            "correct_answer": "malulugi"
+          },
+          {
+            "question": "Ang puhunan sa isang kakanin ay ₱8. Gusto mo ng 25% na tubo. Magkano ang presyo?",
+            "options": [
+              "₱10",
+              "₱8",
+              "₱12",
+              "₱33"
+            ],
+            "correct_answer": "₱10"
+          },
+          {
+            "question": "Bakit dapat abot-kaya ang presyo?",
+            "options": [
+              "para makabili ang mamimili",
+              "para walang bumili at maubos sa bodega",
+              "para mapahiya ang kakumpitensiya",
+              "para mas mahirap ibenta"
+            ],
+            "correct_answer": "para makabili ang mamimili"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🎉 GMRC — Pakikiisa sa Pagdiriwang ng Kapuwa\n\nAng **pakikiisa** ay **pakikibahagi** sa saya ng iba — kahit **iba ang kanilang kultura o paniniwala**! 🤝\n\n## 🎊 Mga Pagdiriwang na Maaaring Daluhan\n- **Kaarawan** at **kasal** ng kapitbahay\n- **Pista** ng ibang bayan\n- **Eid'l Fitr** ng kaibigang Muslim\n- **Chinese New Year** ng kaibigang Tsinoy 🧧\n- **Pasko** at **Bagong Taon**\n\n## ✅ Paano Makikiisa?\n- **Dumalo** kapag inimbitahan\n- **Bumati**: \"Maligayang kaarawan!\" \"Eid Mubarak!\" \"Kung Hei Fat Choi!\"\n- **Igalang** ang kanilang **kaugalian** (pagkain, pananamit)\n- **Tumulong** sa paghahanda\n\n## 💡 Bakit Mahalaga?\nNagpapalalim ng **pagkakaibigan** at **pagkakaisa** sa pamayanan.\n\n**Mahahalagang salita:** pakikiisa, pagdiriwang, paggalang, kaugalian",
+        "quiz": [
+          {
+            "question": "Ano ang pakikiisa sa pagdiriwang ng kapuwa?",
+            "options": [
+              "pakikibahagi sa saya ng iba",
+              "pagtatampo kapag hindi ka ang may handaan",
+              "pag-iwas sa lahat ng handaan sa barangay",
+              "pagrereklamo sa ingay"
+            ],
+            "correct_answer": "pakikibahagi sa saya ng iba"
+          },
+          {
+            "question": "Paano batiin ang kaibigang Muslim tuwing Eid'l Fitr?",
+            "options": [
+              "Eid Mubarak!",
+              "Maligayang Pasko at Manigong Bagong Taon sa inyong lahat!",
+              "Happy Halloween!",
+              "Bahala ka"
+            ],
+            "correct_answer": "Eid Mubarak!"
+          },
+          {
+            "question": "Paano batiin ang kaibigang Tsinoy tuwing Chinese New Year?",
+            "options": [
+              "Kung Hei Fat Choi!",
+              "Maligayang kaarawan sa iyo at sa buong pamilya mo!",
+              "Eid Mubarak!",
+              "Happy Easter"
+            ],
+            "correct_answer": "Kung Hei Fat Choi!"
+          },
+          {
+            "question": "Inimbitahan ka sa kaarawan ng kapitbahay. Ano ang gagawin mo?",
+            "options": [
+              "dumalo at bumati",
+              "huwag pumunta at huwag na ring magpasabi kahit kailan",
+              "pumunta pero kumain lang at umalis agad nang walang paalam",
+              "magreklamo"
+            ],
+            "correct_answer": "dumalo at bumati"
+          },
+          {
+            "question": "Iba ang pagkain sa handaan ng kaibigan mo dahil sa kanilang paniniwala. Ano ang gagawin mo?",
+            "options": [
+              "igalang ito",
+              "pagtawanan ang pagkain at sabihing kakaiba ito",
+              "humingi ng ibang pagkain nang malakas sa harap ng lahat",
+              "umalis agad"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "Paano ka makatutulong sa pista ng ibang bayan na binibisita mo?",
+            "options": [
+              "sumunod sa kanilang kaugalian",
+              "magkalat at mag-ingay sa prusisyon nila",
+              "pagtawanan ang kanilang mga sayaw at kasuotan",
+              "manggulo"
+            ],
+            "correct_answer": "sumunod sa kanilang kaugalian"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikiisa?",
+            "options": [
+              "nagpapalalim ng pagkakaibigan",
+              "nagdudulot ng away at gulo sa pamayanan",
+              "nagpapahiwalay sa mga magkakapitbahay",
+              "hindi mahalaga"
+            ],
+            "correct_answer": "nagpapalalim ng pagkakaibigan"
+          },
+          {
+            "question": "Ano ang dapat gawin kung hindi ka makadadalo sa imbitasyon?",
+            "options": [
+              "magpasabi nang magalang",
+              "huwag na lang sumagot at hayaang maghintay sila",
+              "magpanggap na hindi mo natanggap ang imbitasyon",
+              "magalit"
+            ],
+            "correct_answer": "magpasabi nang magalang"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang sa pagdiriwang ng ibang relihiyon?",
+            "options": [
+              "pagsunod sa kanilang alituntunin",
+              "pag-iingay habang nagdarasal sila sa loob ng kanilang lugar",
+              "pagsasabing mali ang kanilang paniniwala",
+              "pag-alis"
+            ],
+            "correct_answer": "pagsunod sa kanilang alituntunin"
+          },
+          {
+            "question": "Paano mo maipapakita ang pakikiisa kahit simple lang?",
+            "options": [
+              "bumati at ngumiti",
+              "magbigay ng mamahaling regalo kahit wala kang pera",
+              "huwag pansinin ang may kaarawan buong araw",
+              "umiwas"
+            ],
+            "correct_answer": "bumati at ngumiti"
+          },
+          {
+            "question": "May kasal ang kapitbahay at kailangan nila ng tulong sa paghahanda. Ano ang gagawin mo?",
+            "options": [
+              "tumulong sa abot ng kaya",
+              "magkunwaring abala kahit wala namang ginagawa",
+              "sabihing hindi mo trabaho iyon at umalis",
+              "magreklamo"
+            ],
+            "correct_answer": "tumulong sa abot ng kaya"
+          },
+          {
+            "question": "Ano ang kaugalian?",
+            "options": [
+              "nakasanayang gawi ng isang grupo",
+              "isang uri ng pagkain na niluluto tuwing pista",
+              "pangalan ng isang bayan sa probinsiya",
+              "laro"
+            ],
+            "correct_answer": "nakasanayang gawi ng isang grupo"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🦠 MAPEH — Breaking the Chain of Infection\n\nGerms spread through a **chain of infection**. **Break one link** to stop the disease! ⛓️\n\n## ⛓️ The Six Links\n1. **Agent** — the germ (virus, bacteria)\n2. **Reservoir** — where the germ lives (people, animals, water)\n3. **Portal of exit** — how it leaves (cough, sneeze)\n4. **Mode of transmission** — how it travels (touch, air, droplets)\n5. **Portal of entry** — how it enters (mouth, nose, cuts)\n6. **Susceptible host** — the person who can get sick\n\n## ✂️ Break the Chain\n- **Wash hands** with soap 🧼 (20 seconds)\n- **Cover coughs** with your elbow\n- **Wear a mask** when sick 😷\n- **Get vaccinated** 💉\n- **Clean** surfaces\n- **Stay home** when sick\n\n**Key words:** chain of infection, agent, host, transmission, vaccine",
+        "quiz": [
+          {
+            "question": "What is the agent in the chain of infection?",
+            "options": [
+              "the germ",
+              "the person who gets sick after being near others",
+              "the place where germs live like water and soil",
+              "the cough"
+            ],
+            "correct_answer": "the germ"
+          },
+          {
+            "question": "What is a susceptible host?",
+            "options": [
+              "a person who can get sick",
+              "the germ that causes the disease",
+              "the doctor in the hospital who treats patients",
+              "a mask"
+            ],
+            "correct_answer": "a person who can get sick"
+          },
+          {
+            "question": "A sneeze is an example of a ___.",
+            "options": [
+              "portal of exit",
+              "portal of entry",
+              "reservoir where germs live and grow",
+              "vaccine"
+            ],
+            "correct_answer": "portal of exit"
+          },
+          {
+            "question": "How long should you wash your hands with soap?",
+            "options": [
+              "at least 20 seconds",
+              "2 seconds",
+              "only a quick splash of water with no soap",
+              "1 hour"
+            ],
+            "correct_answer": "at least 20 seconds"
+          },
+          {
+            "question": "How should you cover a cough?",
+            "options": [
+              "with your elbow",
+              "with your bare hand and then touch the doorknob",
+              "you don't need to cover a cough at all",
+              "with a toy"
+            ],
+            "correct_answer": "with your elbow"
+          },
+          {
+            "question": "Which breaks the chain at the susceptible host?",
+            "options": [
+              "getting vaccinated",
+              "sharing spoons and cups with sick friends",
+              "touching your face often during the day",
+              "skipping sleep"
+            ],
+            "correct_answer": "getting vaccinated"
+          },
+          {
+            "question": "What is the mode of transmission?",
+            "options": [
+              "how germs travel",
+              "the name of the germ",
+              "the person who gets sick after the germ arrives",
+              "the medicine"
+            ],
+            "correct_answer": "how germs travel"
+          },
+          {
+            "question": "Which is a portal of entry?",
+            "options": [
+              "the mouth",
+              "a sneeze",
+              "a tissue thrown away in a covered trash bin",
+              "soap"
+            ],
+            "correct_answer": "the mouth"
+          },
+          {
+            "question": "Why should you stay home when sick?",
+            "options": [
+              "to avoid spreading germs",
+              "to play with classmates who are also sick",
+              "to make the germs stronger",
+              "to skip work"
+            ],
+            "correct_answer": "to avoid spreading germs"
+          },
+          {
+            "question": "Where can germs live (reservoir)?",
+            "options": [
+              "people, animals or water",
+              "only in clean soap bubbles",
+              "only inside vaccines",
+              "nowhere"
+            ],
+            "correct_answer": "people, animals or water"
+          },
+          {
+            "question": "Why clean surfaces like desks and doorknobs?",
+            "options": [
+              "to remove germs",
+              "to make them sticky so germs stay longer",
+              "to spread germs to more people faster",
+              "no reason"
+            ],
+            "correct_answer": "to remove germs"
+          },
+          {
+            "question": "How many links are in the chain of infection?",
+            "options": [
+              "6",
+              "2",
+              "10",
+              "100"
+            ],
+            "correct_answer": "6"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Situational** irony: the outcome is the opposite of what we expect\n- **Verbal** irony: saying the opposite of what you mean\n- **Dramatic** irony: the reader knows more than the character\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Irony happens when things turn out ___.",
+            "options": [
+              "opposite to what we expect",
+              "exactly the way everyone in the story planned it",
+              "in alphabetical order",
+              "in a rhyme"
+            ],
+            "correct_answer": "opposite to what we expect"
+          },
+          {
+            "question": "A dentist has many cavities. Which irony is this?",
+            "options": [
+              "situational",
+              "verbal",
+              "dramatic",
+              "none at all, dentists are expected to have cavities"
+            ],
+            "correct_answer": "situational"
+          },
+          {
+            "question": "Mia trips in the mud and says, \"Perfect day!\" Which irony is this?",
+            "options": [
+              "verbal",
+              "situational",
+              "dramatic",
+              "onomatopoeia used for sound"
+            ],
+            "correct_answer": "verbal"
+          },
+          {
+            "question": "We know the gift box is empty, but the birthday boy thinks it holds a toy. Which irony?",
+            "options": [
+              "dramatic",
+              "verbal",
+              "situational",
+              "a simile with like or as"
+            ],
+            "correct_answer": "dramatic"
+          },
+          {
+            "question": "Which irony depends on what the reader knows?",
+            "options": [
+              "dramatic",
+              "verbal",
+              "situational",
+              "alliteration with repeated starting sounds"
+            ],
+            "correct_answer": "dramatic"
+          },
+          {
+            "question": "Which irony is about the speaker's words?",
+            "options": [
+              "verbal",
+              "dramatic",
+              "situational",
+              "a fact that is checked in a book"
+            ],
+            "correct_answer": "verbal"
+          },
+          {
+            "question": "A sign at a spelling bee says \"Spelling Bea.\" Which irony?",
+            "options": [
+              "situational",
+              "verbal",
+              "dramatic",
+              "a list of rules for the contest"
+            ],
+            "correct_answer": "situational"
+          },
+          {
+            "question": "Which sentence shows situational irony?",
+            "options": [
+              "The lifeguard needed to be rescued.",
+              "The lifeguard watched the swimmers all day.",
+              "The lifeguard wore a red shirt.",
+              "The lifeguard ate lunch."
+            ],
+            "correct_answer": "The lifeguard needed to be rescued."
+          },
+          {
+            "question": "Which sentence shows verbal irony?",
+            "options": [
+              "\"Wow, I just love waiting in long lines.\"",
+              "\"I am waiting in a long line.\"",
+              "\"The line is very long today.\"",
+              "\"Let's join the line.\""
+            ],
+            "correct_answer": "\"Wow, I just love waiting in long lines.\""
+          },
+          {
+            "question": "How does irony help a story?",
+            "options": [
+              "it adds surprise or humor",
+              "it makes the plot easier to skip and forget about",
+              "it removes all the characters from the story",
+              "it adds math"
+            ],
+            "correct_answer": "it adds surprise or humor"
+          },
+          {
+            "question": "In a scary story, readers know a monster hides upstairs. The girl goes up to look for her cat. Which irony?",
+            "options": [
+              "dramatic",
+              "verbal",
+              "situational",
+              "personification of the house"
+            ],
+            "correct_answer": "dramatic"
+          },
+          {
+            "question": "A thief's own wallet gets stolen. Which irony?",
+            "options": [
+              "situational",
+              "verbal",
+              "dramatic",
+              "a metaphor about money"
+            ],
+            "correct_answer": "situational"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Percent = out of 100\n- Percent of a number: change to a decimal, then multiply\n- Sale price = original price − discount\n- What percent? part ÷ whole × 100\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is 20% of 50?",
+            "options": [
+              "10",
+              "20",
+              "25",
+              "5"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "What is 75% of 40?",
+            "options": [
+              "30",
+              "75",
+              "35",
+              "10"
+            ],
+            "correct_answer": "30"
+          },
+          {
+            "question": "What is 5% of 200?",
+            "options": [
+              "10",
+              "5",
+              "20",
+              "40"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Change 3/4 to a percent.",
+            "options": [
+              "75%",
+              "34%",
+              "43%",
+              "25%"
+            ],
+            "correct_answer": "75%"
+          },
+          {
+            "question": "Change 0.08 to a percent.",
+            "options": [
+              "8%",
+              "80%",
+              "0.8%",
+              "0.08%"
+            ],
+            "correct_answer": "8%"
+          },
+          {
+            "question": "A ₱1,000 phone case is 30% off. What is the discount?",
+            "options": [
+              "₱300",
+              "₱30",
+              "₱700",
+              "₱1,300"
+            ],
+            "correct_answer": "₱300"
+          },
+          {
+            "question": "A ₱80 notebook is 25% off. How much do you pay?",
+            "options": [
+              "₱60",
+              "₱20",
+              "₱55",
+              "₱100"
+            ],
+            "correct_answer": "₱60"
+          },
+          {
+            "question": "Ana answered 45 out of 50 items right. What is her score in percent?",
+            "options": [
+              "90%",
+              "45%",
+              "95%",
+              "5%"
+            ],
+            "correct_answer": "90%"
+          },
+          {
+            "question": "There are 60 mangoes. 10% are rotten. How many are rotten?",
+            "options": [
+              "6",
+              "10",
+              "50",
+              "16"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Which is greater?",
+            "options": [
+              "60% of 50",
+              "50% of 50",
+              "40% of 50",
+              "20% of 50"
+            ],
+            "correct_answer": "60% of 50"
+          },
+          {
+            "question": "A ₱150 snack bundle goes up by 20%. What is the new price?",
+            "options": [
+              "₱180",
+              "₱170",
+              "₱120",
+              "₱300"
+            ],
+            "correct_answer": "₱180"
+          },
+          {
+            "question": "Write 12% as a fraction in lowest terms.",
+            "options": [
+              "3/25",
+              "12/10",
+              "1/12",
+              "6/5"
+            ],
+            "correct_answer": "3/25"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Paglalahat:** pangkalahatang pahayag mula sa maraming halimbawa\n- Tingnan ang datos → hanapin ang pagkakatulad → bumuo ng pahayag\n- Gamitin ang **karaniwan, madalas, karamihan**; iwasan ang **lahat** kung iilan ang halimbawa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan nagmumula ang isang paglalahat?",
+            "options": [
+              "sa maraming halimbawa o datos",
+              "sa isang hula na walang anumang patunay",
+              "sa pamagat lamang ng aklat",
+              "sa larawan"
+            ],
+            "correct_answer": "sa maraming halimbawa o datos"
+          },
+          {
+            "question": "Ano ang ginagawa pagkatapos tingnan ang datos?",
+            "options": [
+              "hanapin ang pagkakatulad",
+              "isulat agad ang wakas ng kuwento",
+              "burahin ang lahat ng datos na nakita",
+              "matulog"
+            ],
+            "correct_answer": "hanapin ang pagkakatulad"
+          },
+          {
+            "question": "Alin ang salitang angkop sa paglalahat?",
+            "options": [
+              "madalas",
+              "walang kahit isang eksepsiyon sa buong mundo",
+              "palaging totoo sa lahat ng oras",
+              "kailanman"
+            ],
+            "correct_answer": "madalas"
+          },
+          {
+            "question": "Limang punong nadiligan ang lumago. Ano ang paglalahat?",
+            "options": [
+              "Karaniwang lumalago ang punong nadidiligan.",
+              "Lahat ng puno sa mundo ay lalago kahit hindi diligan.",
+              "Ang tubig ay masama sa puno at halaman.",
+              "Hindi kailangan ng puno ang araw."
+            ],
+            "correct_answer": "Karaniwang lumalago ang punong nadidiligan."
+          },
+          {
+            "question": "Bakit mali ang \"Lahat ng pusa ay mabangis\" kung isa lang ang nakita mo?",
+            "options": [
+              "kulang ang halimbawa",
+              "dahil masyadong maikli ang pangungusap na ito",
+              "dahil walang salitang pusa sa Filipino",
+              "tama ito"
+            ],
+            "correct_answer": "kulang ang halimbawa"
+          },
+          {
+            "question": "Alin ang tamang paglalahat?",
+            "options": [
+              "Madalas masaya ang mga batang may kaibigan.",
+              "Lahat ng bata ay masaya araw-araw nang walang lungkot.",
+              "Walang batang malungkot kahit kailan sa buong mundo.",
+              "Palaging umiiyak ang bata."
+            ],
+            "correct_answer": "Madalas masaya ang mga batang may kaibigan."
+          },
+          {
+            "question": "Ano ang tawag sa mga impormasyong nakalap?",
+            "options": [
+              "datos",
+              "tula",
+              "awit",
+              "dula"
+            ],
+            "correct_answer": "datos"
+          },
+          {
+            "question": "Alin ang salitang nagsasabing hindi lahat?",
+            "options": [
+              "karamihan",
+              "bawat isa nang walang labis",
+              "lahat-lahat",
+              "palagi"
+            ],
+            "correct_answer": "karamihan"
+          },
+          {
+            "question": "Maraming nag-aaral nang maaga ang pumapasa. Ano ang paglalahat?",
+            "options": [
+              "Karaniwang pumapasa ang nag-aaral nang maaga.",
+              "Lahat ng nag-aaral ay pasado kahit hindi magbasa.",
+              "Hindi kailangang mag-aral para pumasa sa pagsusulit.",
+              "Bagsak ang lahat."
+            ],
+            "correct_answer": "Karaniwang pumapasa ang nag-aaral nang maaga."
+          },
+          {
+            "question": "Ano ang dapat iwasan sa paglalahat?",
+            "options": [
+              "pagbuo mula sa iilang halimbawa",
+              "paggamit ng salitang karaniwan at madalas sa pangungusap",
+              "pagtingin muna sa mga datos bago sumulat",
+              "pagbasa"
+            ],
+            "correct_answer": "pagbuo mula sa iilang halimbawa"
+          },
+          {
+            "question": "Paano nakatutulong ang paglalahat sa pag-aaral?",
+            "options": [
+              "naiintindihan ang kabuuang ideya",
+              "humahaba ang sagot kahit walang laman",
+              "nakalilimutan ang mga detalye",
+              "wala"
+            ],
+            "correct_answer": "naiintindihan ang kabuuang ideya"
+          },
+          {
+            "question": "Ano ang huling hakbang sa pagbuo ng paglalahat?",
+            "options": [
+              "bumuo ng pahayag na angkop sa karamihan",
+              "magtanong sa kaibigan kung ano ang dapat isulat",
+              "magbilang ng pahina ng aklat",
+              "gumuhit"
+            ],
+            "correct_answer": "bumuo ng pahayag na angkop sa karamihan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Weather:** air condition at a place and time; changes daily\n- **Climate:** usual weather over 30+ years\n- PH: tropical; wet and dry seasons; **Habagat** (rainy) and **Amihan** (cool)\n- Climate factors: latitude, altitude, nearness to the sea\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which one changes from day to day?",
+            "options": [
+              "weather",
+              "climate",
+              "the latitude of a city",
+              "the altitude of a mountain"
+            ],
+            "correct_answer": "weather"
+          },
+          {
+            "question": "Which one is the long-term pattern of a place?",
+            "options": [
+              "climate",
+              "weather",
+              "a cloud passing by in the afternoon",
+              "a single thunderstorm"
+            ],
+            "correct_answer": "climate"
+          },
+          {
+            "question": "\"It is windy in Iloilo this afternoon.\" This describes ___.",
+            "options": [
+              "weather",
+              "climate",
+              "altitude",
+              "latitude"
+            ],
+            "correct_answer": "weather"
+          },
+          {
+            "question": "\"Sahara is dry most of the year.\" This describes ___.",
+            "options": [
+              "climate",
+              "weather",
+              "altitude",
+              "a monsoon"
+            ],
+            "correct_answer": "climate"
+          },
+          {
+            "question": "The Philippines is warm all year. What type of climate is this?",
+            "options": [
+              "tropical",
+              "polar",
+              "temperate with four seasons and snow",
+              "arctic"
+            ],
+            "correct_answer": "tropical"
+          },
+          {
+            "question": "What is the rainy monsoon also called?",
+            "options": [
+              "Habagat",
+              "Amihan",
+              "El Niño in December",
+              "a polar wind"
+            ],
+            "correct_answer": "Habagat"
+          },
+          {
+            "question": "What is the cool northeast monsoon called?",
+            "options": [
+              "Amihan",
+              "Habagat",
+              "a typhoon from the desert",
+              "a sea breeze"
+            ],
+            "correct_answer": "Amihan"
+          },
+          {
+            "question": "Which factor is how high a place is?",
+            "options": [
+              "altitude",
+              "latitude",
+              "humidity in the morning air",
+              "wind direction"
+            ],
+            "correct_answer": "altitude"
+          },
+          {
+            "question": "Places near the sea usually have ___.",
+            "options": [
+              "milder temperatures",
+              "the coldest winters in the whole world with snow",
+              "no weather at all because of the water",
+              "no rain"
+            ],
+            "correct_answer": "milder temperatures"
+          },
+          {
+            "question": "Which place is cooler because it is high up?",
+            "options": [
+              "Baguio",
+              "Manila",
+              "Cebu City",
+              "Davao City"
+            ],
+            "correct_answer": "Baguio"
+          },
+          {
+            "question": "When is the wet season in the Philippines?",
+            "options": [
+              "about June to October",
+              "only in December with snow",
+              "all year with no dry days at all",
+              "never"
+            ],
+            "correct_answer": "about June to October"
+          },
+          {
+            "question": "About how many years of weather are needed to describe climate?",
+            "options": [
+              "30 years",
+              "1 day",
+              "1 week",
+              "1 month"
+            ],
+            "correct_answer": "30 years"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- **Migrasyon:** paglipat ng tao — panloob o panlabas\n- **Push:** kakulangan ng trabaho, kalamidad · **Pull:** mataas na sahod, oportunidad\n- **Remittance:** perang padala ng OFW · **DMW** at **OWWA** tumutulong\n- Epekto: dagdag kita, ngunit pangungulila at brain drain\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa paglipat ng tao sa ibang lugar?",
+            "options": [
+              "migrasyon",
+              "remittance",
+              "pagbabakasyon sa kalapit na bayan tuwing Sabado",
+              "pista"
+            ],
+            "correct_answer": "migrasyon"
+          },
+          {
+            "question": "Lumipat si Aling Rosa mula Leyte papuntang Cebu. Anong uri ito?",
+            "options": [
+              "panloob",
+              "panlabas",
+              "walang uri dahil sa loob ng bansa lang",
+              "pagbabakasyon"
+            ],
+            "correct_answer": "panloob"
+          },
+          {
+            "question": "Nagtrabaho si Mang Ben sa Qatar. Anong uri ng migrasyon ito?",
+            "options": [
+              "panlabas",
+              "panloob",
+              "pagbabakasyon lang nang ilang araw",
+              "wala"
+            ],
+            "correct_answer": "panlabas"
+          },
+          {
+            "question": "Ang malakas na bagyo na sumira sa bukid ay isang ___.",
+            "options": [
+              "push factor",
+              "pull factor na humihila sa tao papunta sa probinsiya",
+              "remittance para sa pamilya",
+              "ahensiya"
+            ],
+            "correct_answer": "push factor"
+          },
+          {
+            "question": "Ang mataas na sahod sa ibang bansa ay isang ___.",
+            "options": [
+              "pull factor",
+              "push factor na nagtataboy sa tao palayo",
+              "uri ng pasaporte",
+              "kalamidad"
+            ],
+            "correct_answer": "pull factor"
+          },
+          {
+            "question": "Ano ang tawag sa perang padala ng OFW?",
+            "options": [
+              "remittance",
+              "buwis na ibinabayad sa gobyerno taon-taon",
+              "pautang mula sa bangko",
+              "sahod ng guro"
+            ],
+            "correct_answer": "remittance"
+          },
+          {
+            "question": "Aling ahensiya ang tumutulong sa kapakanan ng OFW?",
+            "options": [
+              "OWWA",
+              "PAGASA",
+              "PHIVOLCS",
+              "DENR"
+            ],
+            "correct_answer": "OWWA"
+          },
+          {
+            "question": "Ano ang brain drain?",
+            "options": [
+              "pag-alis ng mahuhusay na manggagawa",
+              "pagdami ng mga doktor at nars na nananatili sa bansa",
+              "pagkakasakit ng ulo",
+              "pag-aaral"
+            ],
+            "correct_answer": "pag-alis ng mahuhusay na manggagawa"
+          },
+          {
+            "question": "Ano ang isang hirap na dulot ng migrasyon sa pamilya?",
+            "options": [
+              "pangungulila",
+              "laging magkakasama ang buong pamilya araw-araw",
+              "walang anumang pagbabago sa buhay",
+              "dagdag na kita"
+            ],
+            "correct_answer": "pangungulila"
+          },
+          {
+            "question": "Paano nakatutulong ang remittance sa bansa?",
+            "options": [
+              "dumarami ang perang umiikot",
+              "bumabagsak ang ekonomiya dahil sa padala",
+              "nawawala ang mga negosyo",
+              "wala"
+            ],
+            "correct_answer": "dumarami ang perang umiikot"
+          },
+          {
+            "question": "Bakit lumilipat ang taga-probinsiya sa lungsod?",
+            "options": [
+              "para sa trabaho at oportunidad",
+              "para lumayo sa lahat ng paaralan at ospital sa lungsod",
+              "para magtanim ng palay sa gitna ng mga gusali",
+              "walang dahilan"
+            ],
+            "correct_answer": "para sa trabaho at oportunidad"
+          },
+          {
+            "question": "Ano ang DMW?",
+            "options": [
+              "Department of Migrant Workers",
+              "isang paliparan sa Mindanao na para sa eroplano",
+              "isang barko na naglalayag sa Asya",
+              "paaralan"
+            ],
+            "correct_answer": "Department of Migrant Workers"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Events** start scripts: green flag, sprite clicked, key pressed, when I receive\n- **Loops** repeat: repeat (n), forever, repeat until\n- **Broadcast** sends a message to other sprites\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which block type starts a script?",
+            "options": [
+              "event",
+              "loop",
+              "looks block that changes costume",
+              "sound block"
+            ],
+            "correct_answer": "event"
+          },
+          {
+            "question": "Which block type repeats actions?",
+            "options": [
+              "loop",
+              "event",
+              "a block that hides the sprite",
+              "a pen block"
+            ],
+            "correct_answer": "loop"
+          },
+          {
+            "question": "Which loop never stops on its own?",
+            "options": [
+              "forever",
+              "repeat until",
+              "repeat 5",
+              "repeat 2"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Which block sends a message to all sprites?",
+            "options": [
+              "broadcast",
+              "forever",
+              "move 10 steps",
+              "say hello"
+            ],
+            "correct_answer": "broadcast"
+          },
+          {
+            "question": "A sprite must start when it gets the \"jump\" message. Which hat block fits?",
+            "options": [
+              "when I receive jump",
+              "when green flag clicked",
+              "when this sprite clicked",
+              "when space key pressed"
+            ],
+            "correct_answer": "when I receive jump"
+          },
+          {
+            "question": "\"repeat until touching color red: move 2 steps\" stops when ___.",
+            "options": [
+              "the sprite touches red",
+              "the sprite has moved exactly 2 steps",
+              "the green flag is clicked again",
+              "never"
+            ],
+            "correct_answer": "the sprite touches red"
+          },
+          {
+            "question": "Pressing the right arrow should move a sprite. Which event fits?",
+            "options": [
+              "when right arrow key pressed",
+              "when I receive start from another sprite",
+              "when green flag clicked once",
+              "forever"
+            ],
+            "correct_answer": "when right arrow key pressed"
+          },
+          {
+            "question": "\"when this sprite clicked: repeat 4: change color effect by 25\" — how many color changes per click?",
+            "options": [
+              "4",
+              "1",
+              "25",
+              "100"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What makes a game interactive?",
+            "options": [
+              "events that respond to the player",
+              "a stage with no sprites and no scripts at all",
+              "loops that never connect to any event",
+              "a blank screen"
+            ],
+            "correct_answer": "events that respond to the player"
+          },
+          {
+            "question": "A loop is placed inside \"when green flag clicked.\" When does the loop start?",
+            "options": [
+              "when the flag is clicked",
+              "before the program even opens on the computer",
+              "only after the stop sign is clicked",
+              "never"
+            ],
+            "correct_answer": "when the flag is clicked"
+          },
+          {
+            "question": "Which loop is best for \"keep walking until you reach the door\"?",
+            "options": [
+              "repeat until",
+              "repeat 10",
+              "forever with no condition at all",
+              "no loop"
+            ],
+            "correct_answer": "repeat until"
+          },
+          {
+            "question": "Why use broadcast in a game?",
+            "options": [
+              "so sprites can work together",
+              "so every sprite gets deleted at the same moment",
+              "so the stage turns black forever",
+              "to stop sound"
+            ],
+            "correct_answer": "so sprites can work together"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 6)\n\n- **Presyo = Puhunan + Tubo**\n- Puhunan: sangkap, materyales, balot · Tubo: idinadagdag na kita\n- Tingnan ang kakumpitensiya, kakayahan ng mamimili at kalidad\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang pormula ng presyo?",
+            "options": [
+              "Puhunan + Tubo",
+              "Tubo − Puhunan",
+              "Puhunan ÷ Tubo na hinati pa sa sampu",
+              "Puhunan × Tubo"
+            ],
+            "correct_answer": "Puhunan + Tubo"
+          },
+          {
+            "question": "Ang puhunan ay ₱20 at ang tubo ay ₱5. Ano ang presyo?",
+            "options": [
+              "₱25",
+              "₱15",
+              "₱20",
+              "₱100"
+            ],
+            "correct_answer": "₱25"
+          },
+          {
+            "question": "Ang puhunan sa 20 cookies ay ₱100. Magkano bawat isa?",
+            "options": [
+              "₱5",
+              "₱20",
+              "₱10",
+              "₱2"
+            ],
+            "correct_answer": "₱5"
+          },
+          {
+            "question": "Ano ang 10% ng ₱30?",
+            "options": [
+              "₱3",
+              "₱10",
+              "₱30",
+              "₱27"
+            ],
+            "correct_answer": "₱3"
+          },
+          {
+            "question": "Ang puhunan ay ₱12. Gusto mo ng 50% na tubo. Ano ang presyo?",
+            "options": [
+              "₱18",
+              "₱6",
+              "₱12",
+              "₱62"
+            ],
+            "correct_answer": "₱18"
+          },
+          {
+            "question": "Alin ang HINDI kasama sa puhunan?",
+            "options": [
+              "tubo",
+              "sangkap na binili sa palengke",
+              "balot o plastik na lalagyan",
+              "kuryente sa pagluluto"
+            ],
+            "correct_answer": "tubo"
+          },
+          {
+            "question": "Ano ang tawag sa kitang idinadagdag sa puhunan?",
+            "options": [
+              "tubo",
+              "utang",
+              "buwis na binabayaran sa munisipyo taon-taon",
+              "bayad sa upa"
+            ],
+            "correct_answer": "tubo"
+          },
+          {
+            "question": "Ano ang mangyayari kung ₱8 ang presyo pero ₱10 ang puhunan?",
+            "options": [
+              "malulugi",
+              "tutubo ng ₱2 sa bawat piraso na mabebenta",
+              "doble ang kita",
+              "walang epekto"
+            ],
+            "correct_answer": "malulugi"
+          },
+          {
+            "question": "Bakit inaalam ang kakayahan ng mamimili?",
+            "options": [
+              "para abot-kaya ang presyo",
+              "para masyadong mahal at walang bumili kahit isa",
+              "para itago ang produkto",
+              "wala"
+            ],
+            "correct_answer": "para abot-kaya ang presyo"
+          },
+          {
+            "question": "Bakit isinasaalang-alang ang kalidad sa presyo?",
+            "options": [
+              "mas mataas na kalidad, makatwirang mas mataas na presyo",
+              "dahil walang kinalaman ang kalidad sa anumang presyo",
+              "para laging pinakamura kahit sira ang produkto",
+              "walang dahilan"
+            ],
+            "correct_answer": "mas mataas na kalidad, makatwirang mas mataas na presyo"
+          },
+          {
+            "question": "₱15 ang presyo ng kakumpitensiya sa parehong produkto. Alin ang matalinong presyo?",
+            "options": [
+              "mga ₱14 hanggang ₱16",
+              "₱50 para mukhang espesyal kahit pareho lang",
+              "₱1 para malugi agad",
+              "₱100"
+            ],
+            "correct_answer": "mga ₱14 hanggang ₱16"
+          },
+          {
+            "question": "Ano ang dapat unang kuwentahin bago magtakda ng presyo?",
+            "options": [
+              "puhunan",
+              "tubo ng kakumpitensiya sa kabilang bayan",
+              "pangalan ng tindahan",
+              "kulay ng balot"
+            ],
+            "correct_answer": "puhunan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- **Pakikiisa:** pakikibahagi sa saya ng kapuwa\n- Dumalo, bumati, igalang ang kaugalian, tumulong\n- \"Eid Mubarak!\" · \"Kung Hei Fat Choi!\" · \"Maligayang kaarawan!\"\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pakikiisa?",
+            "options": [
+              "pakikibahagi sa saya ng iba",
+              "pagsosolo sa lahat ng handaan at pagdiriwang",
+              "pag-iwas sa mga kapitbahay tuwing may okasyon",
+              "pagtatampo"
+            ],
+            "correct_answer": "pakikibahagi sa saya ng iba"
+          },
+          {
+            "question": "Anong pagbati ang angkop sa Eid'l Fitr?",
+            "options": [
+              "Eid Mubarak!",
+              "Maligayang Pasko sa iyo at sa iyong pamilya!",
+              "Happy Halloween",
+              "Kung Hei Fat Choi!"
+            ],
+            "correct_answer": "Eid Mubarak!"
+          },
+          {
+            "question": "Anong pagbati ang angkop sa Chinese New Year?",
+            "options": [
+              "Kung Hei Fat Choi!",
+              "Eid Mubarak sa iyo at sa iyong buong pamilya!",
+              "Maligayang Pasko",
+              "Happy Easter"
+            ],
+            "correct_answer": "Kung Hei Fat Choi!"
+          },
+          {
+            "question": "May handaan ang kaklase mong ibang relihiyon. Paano ka makikiisa?",
+            "options": [
+              "dumalo at igalang ang kanilang kaugalian",
+              "pagtawanan ang kanilang mga dasal at awit",
+              "huwag pumunta at huwag ding magpasabi kahit kailan",
+              "magreklamo"
+            ],
+            "correct_answer": "dumalo at igalang ang kanilang kaugalian"
+          },
+          {
+            "question": "Hindi ka makadadalo sa kasal ng pinsan mo. Ano ang mabuting gawin?",
+            "options": [
+              "magpasabi at bumati",
+              "huwag na lang pansinin ang imbitasyon nila",
+              "magalit dahil inimbitahan ka pa",
+              "magtago"
+            ],
+            "correct_answer": "magpasabi at bumati"
+          },
+          {
+            "question": "Ano ang maaari mong itulong sa pista ng barangay?",
+            "options": [
+              "maglinis at maghanda",
+              "magkalat at mag-ingay habang nagdarasal ang iba",
+              "manira ng mga dekorasyon sa kalye",
+              "manood lang at magreklamo"
+            ],
+            "correct_answer": "maglinis at maghanda"
+          },
+          {
+            "question": "Ano ang kaugalian?",
+            "options": [
+              "nakasanayang gawi ng isang grupo",
+              "isang ulam na niluluto lamang tuwing Pasko",
+              "isang laro sa kalye tuwing hapon",
+              "pangalan ng bayan"
+            ],
+            "correct_answer": "nakasanayang gawi ng isang grupo"
+          },
+          {
+            "question": "Bakit dapat igalang ang pagdiriwang ng ibang kultura?",
+            "options": [
+              "para sa pagkakaisa at pagkakaibigan",
+              "para magkaroon ng away sa pamayanan",
+              "para makilala ka bilang pinakamagaling",
+              "wala"
+            ],
+            "correct_answer": "para sa pagkakaisa at pagkakaibigan"
+          },
+          {
+            "question": "Alin ang HINDI pakikiisa?",
+            "options": [
+              "pagtawanan ang kasuotan ng iba sa kanilang pista",
+              "pagbati sa kaibigang may kaarawan",
+              "pagtulong sa paghahanda ng handaan",
+              "pagdalo sa imbitasyon"
+            ],
+            "correct_answer": "pagtawanan ang kasuotan ng iba sa kanilang pista"
+          },
+          {
+            "question": "Paano makikiisa kahit simple lang?",
+            "options": [
+              "ngumiti at bumati",
+              "bumili ng pinakamahal na regalo kahit wala kang pera",
+              "huwag pansinin ang may okasyon",
+              "umiwas"
+            ],
+            "correct_answer": "ngumiti at bumati"
+          },
+          {
+            "question": "Iba ang pananamit ng mga bisita sa pagdiriwang. Ano ang gagawin mo?",
+            "options": [
+              "igalang ito",
+              "pagtawanan sila nang malakas sa harap ng lahat",
+              "sabihing pangit ang suot nila",
+              "umalis"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "Ano ang naidudulot ng pakikiisa sa pamayanan?",
+            "options": [
+              "pagkakaisa",
+              "away at gulo sa bawat kalye at bahay",
+              "pagkakahiwalay ng magkakapitbahay",
+              "lungkot"
+            ],
+            "correct_answer": "pagkakaisa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- Chain of infection: **agent → reservoir → exit → transmission → entry → host**\n- Break it: wash hands 20 s, cover coughs with elbow, mask, vaccines, clean surfaces, stay home when sick\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is the germ called in the chain of infection?",
+            "options": [
+              "agent",
+              "host",
+              "the portal of entry into the body",
+              "reservoir"
+            ],
+            "correct_answer": "agent"
+          },
+          {
+            "question": "Which link is the person who may get sick?",
+            "options": [
+              "susceptible host",
+              "agent",
+              "the portal of exit from the body",
+              "a vaccine"
+            ],
+            "correct_answer": "susceptible host"
+          },
+          {
+            "question": "A cut on the skin can be a ___.",
+            "options": [
+              "portal of entry",
+              "portal of exit",
+              "reservoir where germs live and grow",
+              "vaccine"
+            ],
+            "correct_answer": "portal of entry"
+          },
+          {
+            "question": "Coughing out droplets is a ___.",
+            "options": [
+              "portal of exit",
+              "portal of entry",
+              "susceptible host who is getting sick",
+              "soap"
+            ],
+            "correct_answer": "portal of exit"
+          },
+          {
+            "question": "Germs spreading through touch is a ___.",
+            "options": [
+              "mode of transmission",
+              "reservoir",
+              "portal of exit like a sneeze",
+              "vaccine"
+            ],
+            "correct_answer": "mode of transmission"
+          },
+          {
+            "question": "Which action protects the host by making the body stronger against a germ?",
+            "options": [
+              "getting a vaccine",
+              "sharing a water bottle with a friend who has a cold",
+              "rubbing your eyes often",
+              "staying up late"
+            ],
+            "correct_answer": "getting a vaccine"
+          },
+          {
+            "question": "Which habit breaks the chain at the hands?",
+            "options": [
+              "washing with soap",
+              "wiping hands on your shirt and touching food",
+              "only rinsing with water for 2 seconds",
+              "licking fingers"
+            ],
+            "correct_answer": "washing with soap"
+          },
+          {
+            "question": "Where should you cough if you have no tissue?",
+            "options": [
+              "into your elbow",
+              "into your hands, then hold the stair rail",
+              "straight at your seatmate",
+              "into the air"
+            ],
+            "correct_answer": "into your elbow"
+          },
+          {
+            "question": "Why wear a mask when sick?",
+            "options": [
+              "to stop droplets from spreading",
+              "to make the germs grow faster and stronger",
+              "to look cool in class pictures",
+              "no reason"
+            ],
+            "correct_answer": "to stop droplets from spreading"
+          },
+          {
+            "question": "Which is a reservoir?",
+            "options": [
+              "a sick person",
+              "a bar of soap in a clean dish",
+              "a vaccine in a doctor's clinic",
+              "a clean towel"
+            ],
+            "correct_answer": "a sick person"
+          },
+          {
+            "question": "Why stay home when you have a fever?",
+            "options": [
+              "so you don't spread germs",
+              "so you can visit sick friends at their homes",
+              "to make the fever go up",
+              "to play outside"
+            ],
+            "correct_answer": "so you don't spread germs"
+          },
+          {
+            "question": "Breaking just one link of the chain ___.",
+            "options": [
+              "can stop the disease from spreading",
+              "makes the disease spread even faster to more people",
+              "has no effect at all on the germs",
+              "makes you sick"
+            ],
+            "correct_answer": "can stop the disease from spreading"
+          }
+        ]
+      }
+    }
+  }
+}

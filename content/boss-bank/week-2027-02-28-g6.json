@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-28",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Irony in Stories",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A bakery runs out of bread. Which irony is this?",
+          "options": [
+            "situational",
+            "verbal",
+            "dramatic",
+            "a rhyme scheme"
+          ],
+          "correct_answer": "situational"
+        },
+        {
+          "tier": 1,
+          "question": "Ken sees a mess and says, \"How tidy!\" Which irony?",
+          "options": [
+            "verbal",
+            "situational",
+            "dramatic",
+            "a simile"
+          ],
+          "correct_answer": "verbal"
+        },
+        {
+          "tier": 2,
+          "question": "In a play, the audience knows the letter is fake but the king believes it. Which irony?",
+          "options": [
+            "dramatic",
+            "verbal",
+            "situational",
+            "a flashback scene"
+          ],
+          "correct_answer": "dramatic"
+        },
+        {
+          "tier": 2,
+          "question": "Which example is NOT irony?",
+          "options": [
+            "A chef cooks dinner.",
+            "A fire truck catches fire.",
+            "A pilot is afraid of heights.",
+            "A police station is robbed."
+          ],
+          "correct_answer": "A chef cooks dinner."
+        },
+        {
+          "tier": 3,
+          "question": "Why might an author use dramatic irony in a mystery?",
+          "options": [
+            "to build suspense",
+            "to explain the ending on the very first page",
+            "to make every character know everything",
+            "to skip the plot"
+          ],
+          "correct_answer": "to build suspense"
+        },
+        {
+          "tier": 3,
+          "question": "\"Oh great, my ice cream melted,\" says Lia, frowning. What does Lia really feel?",
+          "options": [
+            "upset",
+            "happy and thankful that it melted so fast",
+            "excited to buy more",
+            "proud"
+          ],
+          "correct_answer": "upset"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Percent Problems",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is 30% of 90?",
+          "options": [
+            "27",
+            "30",
+            "60",
+            "3"
+          ],
+          "correct_answer": "27"
+        },
+        {
+          "tier": 1,
+          "question": "Change 0.6 to a percent.",
+          "options": [
+            "60%",
+            "6%",
+            "0.6%",
+            "600%"
+          ],
+          "correct_answer": "60%"
+        },
+        {
+          "tier": 2,
+          "question": "A ₱250 ball is 40% off. What is the sale price?",
+          "options": [
+            "₱150",
+            "₱100",
+            "₱210",
+            "₱290"
+          ],
+          "correct_answer": "₱150"
+        },
+        {
+          "tier": 2,
+          "question": "Liza saved ₱45 of her ₱150 allowance. What percent did she save?",
+          "options": [
+            "30%",
+            "45%",
+            "15%",
+            "70%"
+          ],
+          "correct_answer": "30%"
+        },
+        {
+          "tier": 3,
+          "question": "A school has 800 pupils. 35% walk to school. How many walk?",
+          "options": [
+            "280",
+            "350",
+            "35",
+            "520"
+          ],
+          "correct_answer": "280"
+        },
+        {
+          "tier": 3,
+          "question": "A ₱600 shoe is 15% off, then you pay ₱20 for a box. What is the total?",
+          "options": [
+            "₱530",
+            "₱510",
+            "₱620",
+            "₱490"
+          ],
+          "correct_answer": "₱530"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagbuo ng Paglalahat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa pangkalahatang pahayag mula sa maraming halimbawa?",
+          "options": [
+            "paglalahat",
+            "talata",
+            "pamagat",
+            "saknong"
+          ],
+          "correct_answer": "paglalahat"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang salitang hindi angkop kung iilan lang ang halimbawa?",
+          "options": [
+            "lahat",
+            "karaniwan",
+            "madalas",
+            "karamihan"
+          ],
+          "correct_answer": "lahat"
+        },
+        {
+          "tier": 2,
+          "question": "Apat na tindahang malinis ang maraming mamimili. Ano ang paglalahat?",
+          "options": [
+            "Madalas dinarayo ang malinis na tindahan.",
+            "Lahat ng tindahan ay maraming mamimili kahit marumi.",
+            "Walang bumibili sa malinis na tindahan.",
+            "Palaging sarado ang tindahan."
+          ],
+          "correct_answer": "Madalas dinarayo ang malinis na tindahan."
+        },
+        {
+          "tier": 2,
+          "question": "Isang batang nagpuyat ang inantok sa klase. Tama bang sabihing \"Lahat ng bata ay inaantok sa klase\"?",
+          "options": [
+            "hindi, kulang ang halimbawa",
+            "oo, sapat na ang isang halimbawa",
+            "oo, dahil totoo ito palagi",
+            "hindi mahalaga"
+          ],
+          "correct_answer": "hindi, kulang ang halimbawa"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamatibay na batayan ng paglalahat?",
+          "options": [
+            "maraming datos mula sa iba't ibang halimbawa",
+            "isang kuwento ng kaibigan mo kahapon",
+            "sariling pakiramdam lamang",
+            "isang larawan"
+          ],
+          "correct_answer": "maraming datos mula sa iba't ibang halimbawa"
+        },
+        {
+          "tier": 3,
+          "question": "Sa isang survey, 18 sa 20 bata ang mahilig sa prutas. Ano ang angkop na paglalahat?",
+          "options": [
+            "Karamihan sa mga bata ay mahilig sa prutas.",
+            "Lahat ng bata sa mundo ay mahilig sa prutas.",
+            "Walang batang ayaw sa prutas.",
+            "Ayaw ng bata sa prutas."
+          ],
+          "correct_answer": "Karamihan sa mga bata ay mahilig sa prutas."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Weather and Climate",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which tells today's weather?",
+          "options": [
+            "It is foggy this morning.",
+            "Baguio is cool most of the year.",
+            "The Philippines is tropical.",
+            "Deserts are usually dry."
+          ],
+          "correct_answer": "It is foggy this morning."
+        },
+        {
+          "tier": 1,
+          "question": "Which tool measures air temperature?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "barometer"
+          ],
+          "correct_answer": "thermometer"
+        },
+        {
+          "tier": 2,
+          "question": "Habagat blows from which direction?",
+          "options": [
+            "southwest",
+            "northeast",
+            "north",
+            "east"
+          ],
+          "correct_answer": "southwest"
+        },
+        {
+          "tier": 2,
+          "question": "Why are places far from the equator usually colder?",
+          "options": [
+            "they get less direct sunlight",
+            "they are always closer to the sea",
+            "they have more people and cars",
+            "they are lower in altitude"
+          ],
+          "correct_answer": "they get less direct sunlight"
+        },
+        {
+          "tier": 3,
+          "question": "Tagaytay is cooler than Manila even though they are close. What is the best reason?",
+          "options": [
+            "higher altitude",
+            "closer to the equator than Manila",
+            "fewer days in a year",
+            "it has no sun"
+          ],
+          "correct_answer": "higher altitude"
+        },
+        {
+          "tier": 3,
+          "question": "A town gets heavy rain from June to October every year for decades. This describes its ___.",
+          "options": [
+            "climate",
+            "weather today",
+            "altitude",
+            "latitude"
+          ],
+          "correct_answer": "climate"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Migrasyon at mga OFW",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang migrasyon?",
+          "options": [
+            "paglipat ng tao sa ibang lugar",
+            "pagbili ng bagong damit",
+            "pagtatanim ng gulay",
+            "pagbabasa ng aklat"
+          ],
+          "correct_answer": "paglipat ng tao sa ibang lugar"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang panlabas na migrasyon?",
+          "options": [
+            "paglipat mula Maynila papuntang Canada",
+            "paglipat mula Bicol papuntang Maynila",
+            "paglipat mula Iloilo papuntang Bacolod",
+            "paglipat ng bahay sa kabilang kalye"
+          ],
+          "correct_answer": "paglipat mula Maynila papuntang Canada"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pull factor ng lungsod?",
+          "options": [
+            "maraming trabaho",
+            "madalas na baha sa probinsiya",
+            "kawalan ng ani sa bukid",
+            "mababang sahod sa bayan"
+          ],
+          "correct_answer": "maraming trabaho"
+        },
+        {
+          "tier": 2,
+          "question": "Aling ahensiya ang nangangalaga sa kapakanan ng mga OFW at kanilang pamilya?",
+          "options": [
+            "OWWA",
+            "PAGASA",
+            "PHIVOLCS",
+            "DepEd"
+          ],
+          "correct_answer": "OWWA"
+        },
+        {
+          "tier": 3,
+          "question": "Paano nakaaapekto ang brain drain sa bansa?",
+          "options": [
+            "kumukulang ang mahuhusay na manggagawa",
+            "dumarami ang doktor sa bawat ospital",
+            "bumababa ang presyo ng bigas",
+            "walang epekto"
+          ],
+          "correct_answer": "kumukulang ang mahuhusay na manggagawa"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mapapanatili ng OFW ang ugnayan sa pamilya habang malayo?",
+          "options": [
+            "madalas na pakikipag-usap sa video call",
+            "hindi na pagtawag kahit kailan",
+            "pagpapadala lang ng pera nang walang mensahe",
+            "pagkalimot sa pamilya"
+          ],
+          "correct_answer": "madalas na pakikipag-usap sa video call"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Loops and Events",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which block starts a script when the flag is clicked?",
+          "options": [
+            "when green flag clicked",
+            "forever",
+            "repeat 10",
+            "broadcast"
+          ],
+          "correct_answer": "when green flag clicked"
+        },
+        {
+          "tier": 1,
+          "question": "Which loop runs a set number of times?",
+          "options": [
+            "repeat (n)",
+            "forever",
+            "when I receive",
+            "when key pressed"
+          ],
+          "correct_answer": "repeat (n)"
+        },
+        {
+          "tier": 2,
+          "question": "A cat sprite broadcasts \"dance\". Which hat block lets a dog sprite react?",
+          "options": [
+            "when I receive dance",
+            "when green flag clicked",
+            "when this sprite clicked",
+            "forever"
+          ],
+          "correct_answer": "when I receive dance"
+        },
+        {
+          "tier": 2,
+          "question": "\"repeat until score = 10: wait 1 second\" stops when ___.",
+          "options": [
+            "score reaches 10",
+            "1 second passes",
+            "the sprite is clicked",
+            "the flag is clicked"
+          ],
+          "correct_answer": "score reaches 10"
+        },
+        {
+          "tier": 3,
+          "question": "Why put a loop inside an event block?",
+          "options": [
+            "so the repeating starts at the right moment",
+            "so the loop never runs at all",
+            "so the sprite is deleted",
+            "so the stage turns off"
+          ],
+          "correct_answer": "so the repeating starts at the right moment"
+        },
+        {
+          "tier": 3,
+          "question": "\"when space key pressed: repeat 2: move 10 steps\" — Space is pressed 3 times. How many steps in all?",
+          "options": [
+            "60",
+            "20",
+            "30",
+            "10"
+          ],
+          "correct_answer": "60"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagtatakda ng Presyo",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang presyo kung ₱30 ang puhunan at ₱6 ang tubo?",
+          "options": [
+            "₱36",
+            "₱24",
+            "₱30",
+            "₱180"
+          ],
+          "correct_answer": "₱36"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa lahat ng gastos sa paggawa ng produkto?",
+          "options": [
+            "puhunan",
+            "tubo na idinadagdag sa puhunan",
+            "buwis",
+            "sukli"
+          ],
+          "correct_answer": "puhunan"
+        },
+        {
+          "tier": 2,
+          "question": "Ang puhunan sa 12 piraso ng puto ay ₱60. Magkano bawat piraso?",
+          "options": [
+            "₱5",
+            "₱12",
+            "₱6",
+            "₱72"
+          ],
+          "correct_answer": "₱5"
+        },
+        {
+          "tier": 2,
+          "question": "Ang puhunan ay ₱20. Gusto mo ng 30% na tubo. Ano ang presyo?",
+          "options": [
+            "₱26",
+            "₱23",
+            "₱50",
+            "₱6"
+          ],
+          "correct_answer": "₱26"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang mangyayari kung masyadong mababa ang presyo kaysa puhunan?",
+          "options": [
+            "malulugi ang negosyo",
+            "tataas ang tubo nang malaki sa bawat benta",
+            "doble ang kita",
+            "walang epekto"
+          ],
+          "correct_answer": "malulugi ang negosyo"
+        },
+        {
+          "tier": 3,
+          "question": "₱18 ang presyo ng kakumpitensiya pero mas mataas ang kalidad ng iyo. Alin ang makatwiran?",
+          "options": [
+            "bahagyang mas mataas, mga ₱20",
+            "₱100 dahil espesyal",
+            "₱5 para maubos agad",
+            "₱1"
+          ],
+          "correct_answer": "bahagyang mas mataas, mga ₱20"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikiisa sa Pagdiriwang ng Kapuwa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang angkop na pagbati sa may kaarawan?",
+          "options": [
+            "Maligayang kaarawan!",
+            "Eid Mubarak!",
+            "Kung Hei Fat Choi!",
+            "Paalam at huwag nang babalik"
+          ],
+          "correct_answer": "Maligayang kaarawan!"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang nagpapakita ng pakikiisa?",
+          "options": [
+            "pagdalo sa pista ng kapitbahay",
+            "pag-iwas sa mga imbitasyon ng mga kapitbahay sa barangay",
+            "pagtatampo sa may handaan",
+            "pagrereklamo sa ingay"
+          ],
+          "correct_answer": "pagdalo sa pista ng kapitbahay"
+        },
+        {
+          "tier": 2,
+          "question": "Inimbitahan ka ng kaibigang Muslim sa Eid'l Fitr. Ano ang dapat mong igalang?",
+          "options": [
+            "ang kanilang pagkain at kaugalian",
+            "ang sarili mong gusto lamang",
+            "ang oras ng iyong paglalaro",
+            "wala"
+          ],
+          "correct_answer": "ang kanilang pagkain at kaugalian"
+        },
+        {
+          "tier": 2,
+          "question": "May pagdiriwang ng Chinese New Year ang kaibigan mong Tsinoy. Paano ka makikiisa?",
+          "options": [
+            "bumati at makilahok nang magalang",
+            "sabihing kakaiba ang kanilang kaugalian",
+            "huwag siyang kausapin buong linggo",
+            "manggulo sa kanilang handaan"
+          ],
+          "correct_answer": "bumati at makilahok nang magalang"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong ang pakikiisa sa pamayanang may iba't ibang kultura?",
+          "options": [
+            "nagkakaunawaan at nagkakaisa ang mga tao",
+            "nagkakahiwalay ang mga grupo",
+            "dumarami ang away sa barangay sa bawat kalye at barangay",
+            "walang naitutulong"
+          ],
+          "correct_answer": "nagkakaunawaan at nagkakaisa ang mga tao"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong pinagtatawanan ng kaklase ang kasuotan ng ibang kultura sa isang pista. Ano ang pinakamabuting gawin?",
+          "options": [
+            "mahinahong paalalahanan siyang gumalang",
+            "sumali sa pagtawa para hindi ka mapag-iwanan",
+            "isumbong agad sa lahat ng kaklase",
+            "hayaan na lang"
+          ],
+          "correct_answer": "mahinahong paalalahanan siyang gumalang"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Breaking the Chain of Infection",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the germ that causes a disease called?",
+          "options": [
+            "agent",
+            "host",
+            "reservoir",
+            "portal"
+          ],
+          "correct_answer": "agent"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a mode of transmission?",
+          "options": [
+            "droplets in the air",
+            "a bar of soap kept in a clean dish by the sink",
+            "a clean towel",
+            "a vaccine"
+          ],
+          "correct_answer": "droplets in the air"
+        },
+        {
+          "tier": 2,
+          "question": "The nose is an example of a ___.",
+          "options": [
+            "portal of entry",
+            "reservoir",
+            "agent",
+            "vaccine"
+          ],
+          "correct_answer": "portal of entry"
+        },
+        {
+          "tier": 2,
+          "question": "Which action breaks the chain at the portal of exit?",
+          "options": [
+            "covering a sneeze with your elbow",
+            "sharing your spoon with a sick friend",
+            "touching your face often",
+            "skipping hand washing"
+          ],
+          "correct_answer": "covering a sneeze with your elbow"
+        },
+        {
+          "tier": 3,
+          "question": "Why do vaccines help stop the spread of disease?",
+          "options": [
+            "they make hosts less likely to get sick",
+            "they make germs grow faster and spread to more people",
+            "they replace hand washing forever",
+            "they cause the disease"
+          ],
+          "correct_answer": "they make hosts less likely to get sick"
+        },
+        {
+          "tier": 3,
+          "question": "A classmate has the flu. Which plan breaks the MOST links?",
+          "options": [
+            "stay home, wear a mask, cover coughs, wash hands",
+            "go to school and share snacks with friends",
+            "wash hands once a week only",
+            "wear a mask but sneeze into your hands"
+          ],
+          "correct_answer": "stay home, wear a mask, cover coughs, wash hands"
+        }
+      ]
+    }
+  }
+}
