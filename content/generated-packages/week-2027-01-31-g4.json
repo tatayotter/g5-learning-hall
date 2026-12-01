@@ -1,0 +1,2285 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-31",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# ✉️ English — The Four Kinds of Friendly Letters\n\nA **friendly letter** is a letter to someone you know, like a friend or relative. There are different kinds for different reasons. 💌\n\n## 📬 Four Kinds\n- **Thank-you letter** — says thanks for a gift, help or kindness\n- **Invitation letter** — invites someone to a party or event (what, when, where)\n- **Letter of sympathy** — comforts someone who is sad or lost someone\n- **Letter of congratulations** — celebrates someone's success (won a contest, graduated)\n\n## 🧩 Five Parts of a Friendly Letter\n1. **Heading** — your address and the date\n2. **Greeting** — *Dear Lia,*\n3. **Body** — your message\n4. **Closing** — *Your friend,* / *Love,*\n5. **Signature** — your name\n\n**Key words:** friendly letter, heading, greeting, body, closing, signature",
+        "quiz": [
+          {
+            "question": "Which letter thanks someone for a gift?",
+            "options": [
+              "thank-you letter",
+              "invitation letter",
+              "letter of sympathy",
+              "letter of congratulations"
+            ],
+            "correct_answer": "thank-you letter"
+          },
+          {
+            "question": "Which letter asks a friend to come to your party?",
+            "options": [
+              "invitation",
+              "sympathy",
+              "thank-you",
+              "a letter to complain about a broken toy"
+            ],
+            "correct_answer": "invitation"
+          },
+          {
+            "question": "Your friend's pet died. Which letter should you write?",
+            "options": [
+              "sympathy",
+              "invitation",
+              "congratulations",
+              "a letter asking for a new pet"
+            ],
+            "correct_answer": "sympathy"
+          },
+          {
+            "question": "Your cousin won a spelling bee. Which letter fits?",
+            "options": [
+              "congratulations",
+              "sympathy",
+              "invitation",
+              "thank-you for a gift you got"
+            ],
+            "correct_answer": "congratulations"
+          },
+          {
+            "question": "Which part of a letter has the date?",
+            "options": [
+              "heading",
+              "body",
+              "closing",
+              "signature"
+            ],
+            "correct_answer": "heading"
+          },
+          {
+            "question": "Which part says \"Dear Ben,\"?",
+            "options": [
+              "greeting",
+              "heading",
+              "closing",
+              "body"
+            ],
+            "correct_answer": "greeting"
+          },
+          {
+            "question": "Where do you write your main message?",
+            "options": [
+              "body",
+              "heading",
+              "signature",
+              "the envelope stamp"
+            ],
+            "correct_answer": "body"
+          },
+          {
+            "question": "Which is a closing?",
+            "options": [
+              "Your friend,",
+              "Dear Ana,",
+              "January 31, 2027",
+              "Thank you for the book you gave me."
+            ],
+            "correct_answer": "Your friend,"
+          },
+          {
+            "question": "What comes LAST in a friendly letter?",
+            "options": [
+              "signature",
+              "greeting",
+              "heading",
+              "body"
+            ],
+            "correct_answer": "signature"
+          },
+          {
+            "question": "What three details should an invitation letter tell?",
+            "options": [
+              "what, when and where",
+              "your favorite color",
+              "your teacher's name",
+              "the price of the gift"
+            ],
+            "correct_answer": "what, when and where"
+          },
+          {
+            "question": "Which sentence belongs in a thank-you letter?",
+            "options": [
+              "Thank you for the storybook!",
+              "Please come on Saturday.",
+              "I am sorry for your loss.",
+              "I am bored."
+            ],
+            "correct_answer": "Thank you for the storybook!"
+          },
+          {
+            "question": "How many parts does a friendly letter have?",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "7"
+            ],
+            "correct_answer": "5"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔟 Mathematics — Decimals and Fractions\n\nDecimals and fractions can show the **same amount**! 🍫\n\n## 📏 Tenths\n- **1/10 = 0.1** (one tenth)\n- **7/10 = 0.7** (seven tenths)\n\n## 💯 Hundredths\n- **1/100 = 0.01** (one hundredth)\n- **45/100 = 0.45** (forty-five hundredths)\n\n## 🔄 Changing a Fraction to a Decimal\n- The bottom is **10** → **1 digit** after the point\n- The bottom is **100** → **2 digits** after the point\n- **3/100 = 0.03** (put a 0 in the tenths place!)\n\n## 🪙 Money Link\n- ₱0.25 = **25/100** of a peso\n- ₱0.50 = **50/100 = 1/2** of a peso\n\n**Key words:** decimal, tenths, hundredths, decimal point",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Write 3/100 as a decimal",
+          "expression": "3/100 = ?",
+          "steps": [
+            {
+              "label": "Look at the bottom",
+              "detail": "100 means hundredths, so 2 digits after the point"
+            },
+            {
+              "label": "Fill the places",
+              "detail": "3 goes in the hundredths place; tenths gets a 0"
+            },
+            {
+              "label": "Answer",
+              "detail": "3/100 = 0.03"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is 7/10 as a decimal?",
+            "options": [
+              "0.7",
+              "7.0",
+              "0.07",
+              "70"
+            ],
+            "correct_answer": "0.7"
+          },
+          {
+            "question": "What is 0.3 as a fraction?",
+            "options": [
+              "3/10",
+              "3/100",
+              "1/3",
+              "30/10"
+            ],
+            "correct_answer": "3/10"
+          },
+          {
+            "question": "What is 45/100 as a decimal?",
+            "options": [
+              "0.45",
+              "4.5",
+              "45.0",
+              "0.045"
+            ],
+            "correct_answer": "0.45"
+          },
+          {
+            "question": "What is 3/100 as a decimal?",
+            "options": [
+              "0.03",
+              "0.3",
+              "3.0",
+              "0.300"
+            ],
+            "correct_answer": "0.03"
+          },
+          {
+            "question": "How do you read 0.09?",
+            "options": [
+              "nine hundredths",
+              "nine tenths",
+              "nine",
+              "ninety"
+            ],
+            "correct_answer": "nine hundredths"
+          },
+          {
+            "question": "How many digits come after the point for hundredths?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "0"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which fraction equals 0.5?",
+            "options": [
+              "5/10",
+              "5/100",
+              "1/5",
+              "50/10"
+            ],
+            "correct_answer": "5/10"
+          },
+          {
+            "question": "₱0.25 is what part of a peso?",
+            "options": [
+              "25/100",
+              "25/10",
+              "1/25",
+              "2/5"
+            ],
+            "correct_answer": "25/100"
+          },
+          {
+            "question": "Which is the same as 60/100?",
+            "options": [
+              "0.60",
+              "6.0",
+              "0.06",
+              "60.0"
+            ],
+            "correct_answer": "0.60"
+          },
+          {
+            "question": "A pizza is cut into 10 slices. You eat 4. What decimal of the pizza did you eat?",
+            "options": [
+              "0.4",
+              "0.04",
+              "4.0",
+              "0.40 of a slice"
+            ],
+            "correct_answer": "0.4"
+          },
+          {
+            "question": "Which decimal shows \"twelve hundredths\"?",
+            "options": [
+              "0.12",
+              "1.2",
+              "0.012",
+              "12.0"
+            ],
+            "correct_answer": "0.12"
+          },
+          {
+            "question": "Which pair shows the SAME amount?",
+            "options": [
+              "8/10 and 0.8",
+              "8/10 and 0.08",
+              "8/100 and 0.8",
+              "8/10 and 8.0"
+            ],
+            "correct_answer": "8/10 and 0.8"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📋 Filipino — Tekstong Panuto: Pagsunod sa Hakbang\n\nAng **tekstong panuto** ay nagsasabi kung **paano gawin** ang isang bagay, hakbang-hakbang. 🪜\n\n## 🧩 Bahagi ng Tekstong Panuto\n- **Pamagat** — ano ang gagawin (*Paano Gumawa ng Sandwich*)\n- **Mga kagamitan** — ano ang kailangan\n- **Mga hakbang** — **may bilang** at **sunod-sunod**\n\n## 🔑 Mga Salitang Hudyat\n**Una**, **ikalawa**, **sunod**, **pagkatapos**, **saka**, **sa huli**\n\n## 💡 Tandaan\n- **Basahin muna ang lahat** bago magsimula\n- **Sundin nang wasto** ang pagkakasunod\n- Ang mga hakbang ay nagsisimula sa **pandiwa**: *Hugasan*, *Ilagay*, *Haluin*\n\n**Mahahalagang salita:** panuto, hakbang, kagamitan, hudyat",
+        "quiz": [
+          {
+            "question": "Ano ang tekstong panuto?",
+            "options": [
+              "nagsasabi kung paano gawin",
+              "kuwento ng bayani",
+              "tula tungkol sa kalikasan",
+              "balita sa radyo tungkol sa panahon"
+            ],
+            "correct_answer": "nagsasabi kung paano gawin"
+          },
+          {
+            "question": "Ano ang dapat gawin bago sundin ang panuto?",
+            "options": [
+              "basahin muna lahat",
+              "simulan agad",
+              "laktawan ang una",
+              "gawin ang huling hakbang muna"
+            ],
+            "correct_answer": "basahin muna lahat"
+          },
+          {
+            "question": "Alin ang salitang hudyat ng unang hakbang?",
+            "options": [
+              "Una",
+              "Sa huli",
+              "Pagkatapos",
+              "Saka"
+            ],
+            "correct_answer": "Una"
+          },
+          {
+            "question": "Alin ang salitang hudyat ng huling hakbang?",
+            "options": [
+              "Sa huli",
+              "Una",
+              "Ikalawa",
+              "Sunod"
+            ],
+            "correct_answer": "Sa huli"
+          },
+          {
+            "question": "Saan isinusulat ang kailangang gamit?",
+            "options": [
+              "kagamitan",
+              "pamagat",
+              "huling hakbang",
+              "lagda ng sumulat"
+            ],
+            "correct_answer": "kagamitan"
+          },
+          {
+            "question": "Paano nagsisimula ang karaniwang hakbang?",
+            "options": [
+              "sa pandiwa",
+              "sa pangalan ng tao",
+              "sa tanong",
+              "sa pang-uri tungkol sa kulay"
+            ],
+            "correct_answer": "sa pandiwa"
+          },
+          {
+            "question": "Alin ang wastong hakbang?",
+            "options": [
+              "Hugasan ang mga gulay.",
+              "Ang mga gulay ay berde.",
+              "Masarap ang gulay.",
+              "Gusto ko ng gulay."
+            ],
+            "correct_answer": "Hugasan ang mga gulay."
+          },
+          {
+            "question": "Ano ang mangyayari kung lalaktawan ang isang hakbang?",
+            "options": [
+              "maaaring mali ang kalabasan",
+              "mas gaganda ito",
+              "mas bibilis lahat",
+              "walang mangyayari kailanman"
+            ],
+            "correct_answer": "maaaring mali ang kalabasan"
+          },
+          {
+            "question": "\"Paano Magtanim ng Buto\" ay anong bahagi?",
+            "options": [
+              "pamagat",
+              "kagamitan",
+              "hakbang",
+              "sa huli"
+            ],
+            "correct_answer": "pamagat"
+          },
+          {
+            "question": "Ayusin: (A) Diligan (B) Itanim ang buto (C) Maghukay",
+            "options": [
+              "C, B, A",
+              "A, B, C",
+              "B, A, C",
+              "A, C, B"
+            ],
+            "correct_answer": "C, B, A"
+          },
+          {
+            "question": "Bakit may bilang ang mga hakbang?",
+            "options": [
+              "para malinaw ang pagkakasunod",
+              "para dumami ang papel",
+              "para magmukhang mahaba",
+              "para lang may numero sa pahina"
+            ],
+            "correct_answer": "para malinaw ang pagkakasunod"
+          },
+          {
+            "question": "Saan madalas makakita ng tekstong panuto?",
+            "options": [
+              "resipe",
+              "awit",
+              "tula",
+              "komiks"
+            ],
+            "correct_answer": "resipe"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 💧 Science — Which Soil Holds the Most Water?\n\nLast week you met **sand**, **clay** and **loam**. Today let's **test** which holds water best! 🧪\n\n## 🔬 Simple Test\n1. Put the **same amount** of each soil in 3 cups with holes\n2. Pour the **same amount** of water on each\n3. Measure how much water **drips out**\n\n## 📊 What Happens\n- **Sand** — water passes **fast**; holds the **least** (big grains, big spaces)\n- **Clay** — water passes **slowly**; holds the **most** (tiny grains, tiny spaces)\n- **Loam** — holds **just enough** water and air — **best for most plants** 🌱\n\n## ⚖️ Fair Test\nChange only **one thing** (the soil type). Keep water amount and cup size the **same**.\n\n**Key words:** fair test, absorb, drain, sand, clay, loam",
+        "quiz": [
+          {
+            "question": "Which soil holds the MOST water?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "pebbles"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil lets water pass through the FASTEST?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "mud"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Which soil is best for most plants?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "gravel"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "Why does sand hold little water?",
+            "options": [
+              "big grains with big spaces",
+              "tiny grains with tiny spaces",
+              "it is sticky",
+              "it is always wet and heavy"
+            ],
+            "correct_answer": "big grains with big spaces"
+          },
+          {
+            "question": "Why does clay hold a lot of water?",
+            "options": [
+              "tiny grains, tiny spaces",
+              "big grains, big spaces",
+              "it has holes",
+              "it is made of rocks and pebbles"
+            ],
+            "correct_answer": "tiny grains, tiny spaces"
+          },
+          {
+            "question": "In a fair test, how many things do you change?",
+            "options": [
+              "only one",
+              "all of them",
+              "two",
+              "none"
+            ],
+            "correct_answer": "only one"
+          },
+          {
+            "question": "In the soil test, what do you keep the SAME?",
+            "options": [
+              "amount of water",
+              "soil type",
+              "soil color",
+              "the plant you like most"
+            ],
+            "correct_answer": "amount of water"
+          },
+          {
+            "question": "In the test, what do we measure?",
+            "options": [
+              "water that drips out",
+              "soil color",
+              "cup color",
+              "the weather that day"
+            ],
+            "correct_answer": "water that drips out"
+          },
+          {
+            "question": "A plant's roots rot because water stays too long. Which soil is it likely in?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "gravel"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "What does \"drain\" mean?",
+            "options": [
+              "water flows out",
+              "water stays in",
+              "water freezes",
+              "water turns into soil"
+            ],
+            "correct_answer": "water flows out"
+          },
+          {
+            "question": "Cactus likes dry soil. Which soil suits it?",
+            "options": [
+              "sand",
+              "clay",
+              "wet mud",
+              "a pond"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Why is loam good for plants?",
+            "options": [
+              "it holds water and air",
+              "it holds no water",
+              "it is too sticky",
+              "it has no nutrients"
+            ],
+            "correct_answer": "it holds water and air"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🇵🇭 Araling Panlipunan — Mga Tungkulin ng Mamamayan\n\nKung may **karapatan**, may **tungkulin** din! Ang tungkulin ay mga bagay na **dapat nating gawin** para sa bayan. 🤝\n\n## 📋 Mga Tungkulin\n- **Sumunod sa batas** — tulad ng batas trapiko\n- **Igalang ang watawat** at awitin nang tama ang **Lupang Hinirang**\n- **Pangalagaan ang kapaligiran** — huwag magkalat\n- **Magbayad ng buwis** (para sa matatanda)\n- **Bumoto** nang matalino (18 taong gulang pataas)\n- **Mag-aral nang mabuti**\n- **Igalang ang karapatan ng iba**\n\n## 🧒 Tungkulin ng Bata\nMag-aral, sumunod sa magulang at guro, panatilihing malinis ang paligid.\n\n**Mahahalagang salita:** tungkulin, mamamayan, batas, buwis, pagboto",
+        "quiz": [
+          {
+            "question": "Ano ang tungkulin?",
+            "options": [
+              "bagay na dapat gawin",
+              "regalo mula sa gobyerno",
+              "laro sa paaralan",
+              "pagkaing pambansa ng bansa"
+            ],
+            "correct_answer": "bagay na dapat gawin"
+          },
+          {
+            "question": "Ilang taon dapat ang botante?",
+            "options": [
+              "18 pataas",
+              "10 pataas",
+              "12 pataas",
+              "15 pataas"
+            ],
+            "correct_answer": "18 pataas"
+          },
+          {
+            "question": "Alin ang tungkulin ng isang batang mag-aaral?",
+            "options": [
+              "mag-aral nang mabuti",
+              "magbayad ng buwis",
+              "bumoto",
+              "magpatakbo ng sasakyan"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Ano ang gagawin habang inaawit ang Lupang Hinirang?",
+            "options": [
+              "tumayo nang tuwid",
+              "maglaro",
+              "kumain",
+              "makipagkuwentuhan sa katabi"
+            ],
+            "correct_answer": "tumayo nang tuwid"
+          },
+          {
+            "question": "Saan napupunta ang buwis?",
+            "options": [
+              "sa serbisyo ng bayan",
+              "sa laruan",
+              "sa bakasyon",
+              "sa bulsa ng kahit sinong tao"
+            ],
+            "correct_answer": "sa serbisyo ng bayan"
+          },
+          {
+            "question": "Alin ang pagsunod sa batas trapiko?",
+            "options": [
+              "tumawid sa tamang tawiran",
+              "tumawid kahit saan",
+              "sumabit sa dyip",
+              "tumakbo sa gitna ng kalsada"
+            ],
+            "correct_answer": "tumawid sa tamang tawiran"
+          },
+          {
+            "question": "Paano mo mapangangalagaan ang kapaligiran?",
+            "options": [
+              "itapon ang basura nang tama",
+              "magkalat",
+              "putulin ang puno",
+              "sunugin ang plastik sa bakuran"
+            ],
+            "correct_answer": "itapon ang basura nang tama"
+          },
+          {
+            "question": "Bakit may tungkulin ang bawat mamamayan?",
+            "options": [
+              "para maayos ang bayan",
+              "para mapagod",
+              "para magalit",
+              "para walang magawa ang iba"
+            ],
+            "correct_answer": "para maayos ang bayan"
+          },
+          {
+            "question": "May kaklaseng nagsasalita. Ano ang tungkulin mo?",
+            "options": [
+              "igalang at pakinggan siya",
+              "sumabat",
+              "pagtawanan",
+              "mag-ingay"
+            ],
+            "correct_answer": "igalang at pakinggan siya"
+          },
+          {
+            "question": "Ano ang kaugnayan ng karapatan at tungkulin?",
+            "options": [
+              "magkasama sila",
+              "walang kaugnayan",
+              "magkalaban sila",
+              "isa lang ang mahalaga sa dalawa"
+            ],
+            "correct_answer": "magkasama sila"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin ng mamamayan?",
+            "options": [
+              "sirain ang pampublikong gamit",
+              "sumunod sa batas",
+              "igalang ang watawat",
+              "mag-aral"
+            ],
+            "correct_answer": "sirain ang pampublikong gamit"
+          },
+          {
+            "question": "Paano bumoto nang matalino?",
+            "options": [
+              "piliin ang tapat na kandidato",
+              "piliin ang sikat lang",
+              "ipagbili ang boto",
+              "huwag nang bumoto"
+            ],
+            "correct_answer": "piliin ang tapat na kandidato"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔍 EPP (ICT) — Is This Website Trustworthy?\n\nNot everything online is true. Before you believe a website, **check it**! 🕵️\n\n## ✅ Signs of a Trustworthy Site\n- **Who made it?** Schools (**.edu**), government (**.gov.ph**), known groups\n- **Is there an author** or an \"About Us\" page?\n- **Is it up to date?** Look for a date\n- **Does it match** other good sources?\n- **Is it clean** — few ads, good spelling\n\n## 🚩 Warning Signs\n- **Too many pop-ups** or flashing ads\n- **\"You won a prize!\"** messages\n- **Lots of spelling mistakes**\n- Asks for **passwords or personal info**\n\n## 💡 Rule\nCheck **at least 2 sources**. Ask a grown-up when unsure.\n\n**Key words:** trustworthy, source, author, domain, pop-up",
+        "quiz": [
+          {
+            "question": "Which website ending usually belongs to the government?",
+            "options": [
+              ".gov.ph",
+              ".com",
+              ".xyz",
+              ".game"
+            ],
+            "correct_answer": ".gov.ph"
+          },
+          {
+            "question": "Which ending is often used by schools?",
+            "options": [
+              ".edu",
+              ".gov",
+              ".shop",
+              ".fun"
+            ],
+            "correct_answer": ".edu"
+          },
+          {
+            "question": "Which is a warning sign?",
+            "options": [
+              "\"You won a prize!\"",
+              "an author's name",
+              "a recent date",
+              "an About Us page with the group's name"
+            ],
+            "correct_answer": "\"You won a prize!\""
+          },
+          {
+            "question": "How many sources should you check?",
+            "options": [
+              "at least 2",
+              "only 1",
+              "none",
+              "50"
+            ],
+            "correct_answer": "at least 2"
+          },
+          {
+            "question": "Why look for a date on a website?",
+            "options": [
+              "to see if it's up to date",
+              "to know your birthday",
+              "to find a game",
+              "to read the weather for next year"
+            ],
+            "correct_answer": "to see if it's up to date"
+          },
+          {
+            "question": "A site has many spelling mistakes. What should you think?",
+            "options": [
+              "it may not be trustworthy",
+              "it is the best site",
+              "it is from a school",
+              "it is from the government"
+            ],
+            "correct_answer": "it may not be trustworthy"
+          },
+          {
+            "question": "A site asks for your password. What should you do?",
+            "options": [
+              "close it and tell a grown-up",
+              "type it in",
+              "share it",
+              "post it online"
+            ],
+            "correct_answer": "close it and tell a grown-up"
+          },
+          {
+            "question": "What does an \"About Us\" page tell you?",
+            "options": [
+              "who made the site",
+              "the weather",
+              "game cheats",
+              "a secret prize code"
+            ],
+            "correct_answer": "who made the site"
+          },
+          {
+            "question": "Two good sources say different things from one strange site. Which should you trust?",
+            "options": [
+              "the two good sources",
+              "the strange site",
+              "neither, ever",
+              "the one with more pop-up ads"
+            ],
+            "correct_answer": "the two good sources"
+          },
+          {
+            "question": "Which site looks more trustworthy?",
+            "options": [
+              "a museum's site with an author",
+              "a site full of flashing ads",
+              "a site with no name",
+              "a site asking for your address"
+            ],
+            "correct_answer": "a museum's site with an author"
+          },
+          {
+            "question": "What does \"trustworthy\" mean?",
+            "options": [
+              "can be believed",
+              "very colorful",
+              "very fast",
+              "full of games and prizes"
+            ],
+            "correct_answer": "can be believed"
+          },
+          {
+            "question": "Who can help when you are unsure about a site?",
+            "options": [
+              "a grown-up",
+              "a pop-up",
+              "a stranger",
+              "nobody"
+            ],
+            "correct_answer": "a grown-up"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 👕 EPP (FCS) — Angkop na Pananamit\n\nAng **angkop na pananamit** ay pagsusuot ng damit na **bagay sa okasyon**, **lugar** at **panahon**. 👗\n\n## 🎯 Ayon sa Okasyon\n- **Paaralan** — malinis na **uniporme**\n- **Simbahan/pormal na okasyon** — **disente** at maayos na damit\n- **Paglalaro/PE** — **T-shirt, shorts, rubber shoes**\n- **Bahay** — komportableng **pambahay**\n- **Pagtulog** — **pantulog**\n\n## 🌦️ Ayon sa Panahon\n- **Mainit** — manipis, maluwag, mapusyaw ang kulay (koton)\n- **Maulan/malamig** — **kapote**, **payong**, **jacket**\n\n## 💡 Tandaan\nAng damit ay dapat **malinis**, **plantsado** at **tamang sukat**.\n\n**Mahahalagang salita:** angkop, okasyon, disente, koton",
+        "quiz": [
+          {
+            "question": "Ano ang angkop na isuot sa paaralan?",
+            "options": [
+              "malinis na uniporme",
+              "pantulog",
+              "damit pampista",
+              "kapote kahit maaraw ang panahon"
+            ],
+            "correct_answer": "malinis na uniporme"
+          },
+          {
+            "question": "Ano ang angkop sa PE?",
+            "options": [
+              "T-shirt at shorts",
+              "bestida",
+              "barong",
+              "pantulog na may tsinelas"
+            ],
+            "correct_answer": "T-shirt at shorts"
+          },
+          {
+            "question": "Mainit ang panahon. Anong tela ang angkop?",
+            "options": [
+              "koton",
+              "makapal na lana",
+              "katad",
+              "plastik"
+            ],
+            "correct_answer": "koton"
+          },
+          {
+            "question": "Umuulan. Ano ang dapat dalhin?",
+            "options": [
+              "payong o kapote",
+              "salaming pang-araw",
+              "sombrero ng beach",
+              "pamaypay na papel"
+            ],
+            "correct_answer": "payong o kapote"
+          },
+          {
+            "question": "Anong damit ang angkop sa simbahan?",
+            "options": [
+              "disenteng damit",
+              "pambahay na sira",
+              "damit panlangoy",
+              "pantulog na may butas"
+            ],
+            "correct_answer": "disenteng damit"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng angkop na pananamit?",
+            "options": [
+              "bagay sa okasyon at panahon",
+              "pinakamahal na damit",
+              "pinakamakulay",
+              "damit na hiram lang sa kaibigan"
+            ],
+            "correct_answer": "bagay sa okasyon at panahon"
+          },
+          {
+            "question": "Anong kulay ng damit ang mainam sa mainit na araw?",
+            "options": [
+              "mapusyaw",
+              "itim",
+              "madilim",
+              "makapal na pula"
+            ],
+            "correct_answer": "mapusyaw"
+          },
+          {
+            "question": "Bakit dapat tamang sukat ang damit?",
+            "options": [
+              "para komportable",
+              "para mahirapang kumilos",
+              "para mapunit",
+              "para pagtawanan"
+            ],
+            "correct_answer": "para komportable"
+          },
+          {
+            "question": "Ano ang angkop na isuot sa pagtulog?",
+            "options": [
+              "pantulog",
+              "uniporme",
+              "jacket na makapal",
+              "sapatos pang-PE"
+            ],
+            "correct_answer": "pantulog"
+          },
+          {
+            "question": "Alin ang tamang ayos ng damit bago umalis?",
+            "options": [
+              "malinis at plantsado",
+              "gusot at marumi",
+              "basa",
+              "may mantsa"
+            ],
+            "correct_answer": "malinis at plantsado"
+          },
+          {
+            "question": "Pupunta ka sa kasal ng tita mo. Ano ang isusuot?",
+            "options": [
+              "pormal na damit",
+              "damit pang-PE",
+              "pantulog",
+              "damit panlangoy"
+            ],
+            "correct_answer": "pormal na damit"
+          },
+          {
+            "question": "Malamig ang hangin sa gabi. Ano ang idadagdag?",
+            "options": [
+              "jacket",
+              "sando",
+              "shorts",
+              "tsinelas lang"
+            ],
+            "correct_answer": "jacket"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🐶 GMRC — Pangangalaga sa mga Hayop\n\nAng mga hayop ay may **buhay** at **damdamin**. Tungkulin nating **alagaan** sila nang may **malasakit**. 🐱\n\n## 🏠 Alagang Hayop\n- Bigyan ng **malinis na pagkain at tubig** araw-araw\n- Bigyan ng **malinis at ligtas na tirahan**\n- **Paliguan** at **dalhin sa beterinaryo** kapag may sakit\n- Pabakunahan laban sa **rabies**\n- **Laruin** at **mahalin**\n\n## 🌳 Mga Hayop sa Paligid\n- **Huwag saktan** o batuhin ang mga hayop\n- **Huwag hulihin** ang mga ibon at hayop sa gubat\n- **Huwag magtapon** ng basura sa dagat (nakakasakit sa isda at pawikan)\n\n**Mahahalagang salita:** malasakit, pangangalaga, beterinaryo, bakuna",
+        "quiz": [
+          {
+            "question": "Ano ang dapat ibigay sa alagang aso araw-araw?",
+            "options": [
+              "malinis na pagkain at tubig",
+              "matamis na kendi at tsitsirya araw-araw",
+              "tira-tirang buto lang",
+              "wala, kaya niya ang sarili"
+            ],
+            "correct_answer": "malinis na pagkain at tubig"
+          },
+          {
+            "question": "Saan dadalhin ang alagang may sakit?",
+            "options": [
+              "beterinaryo",
+              "palengke",
+              "paaralan",
+              "simbahan"
+            ],
+            "correct_answer": "beterinaryo"
+          },
+          {
+            "question": "Anong bakuna ang mahalaga para sa aso at pusa?",
+            "options": [
+              "laban sa rabies",
+              "laban sa ubo",
+              "laban sa lagnat",
+              "laban sa sipon"
+            ],
+            "correct_answer": "laban sa rabies"
+          },
+          {
+            "question": "May batang nambabato ng pusa. Ano ang gagawin mo?",
+            "options": [
+              "Pagsabihan siya nang mahinahon",
+              "Gayahin siya",
+              "Tumawa",
+              "Batuhin din ang pusa para sumali sa laro"
+            ],
+            "correct_answer": "Pagsabihan siya nang mahinahon"
+          },
+          {
+            "question": "Bakit hindi dapat hulihin ang ibon sa gubat?",
+            "options": [
+              "Doon ang tahanan nila",
+              "Masarap silang laruin",
+              "Marami naman sila",
+              "Para may alaga sa kulungan"
+            ],
+            "correct_answer": "Doon ang tahanan nila"
+          },
+          {
+            "question": "Paano nakasasakit sa pawikan ang plastik sa dagat?",
+            "options": [
+              "Napagkakamalan nilang pagkain",
+              "Nagiging laruan nila",
+              "Lumalakas sila",
+              "Gumaganda at lumilinis ang tubig sa dagat"
+            ],
+            "correct_answer": "Napagkakamalan nilang pagkain"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng malasakit?",
+            "options": [
+              "tunay na pag-aalala",
+              "pagkagalit",
+              "pagkainggit",
+              "pagkatamad na tumulong"
+            ],
+            "correct_answer": "tunay na pag-aalala"
+          },
+          {
+            "question": "Alin ang mabuting tirahan ng alaga?",
+            "options": [
+              "malinis at ligtas",
+              "marumi at basa",
+              "mainit sa araw",
+              "masikip at madilim na kahon"
+            ],
+            "correct_answer": "malinis at ligtas"
+          },
+          {
+            "question": "Alin ang HINDI pangangalaga sa hayop?",
+            "options": [
+              "Pabayaang gutom ang alaga",
+              "Paliguan ang alaga",
+              "Pakainin ang alaga",
+              "Laruin ang alaga"
+            ],
+            "correct_answer": "Pabayaang gutom ang alaga"
+          },
+          {
+            "question": "Nakakita ka ng tuta na sugatan sa kalsada. Ano ang gagawin?",
+            "options": [
+              "Humingi ng tulong sa matanda",
+              "Iwan ito",
+              "Sipain ito",
+              "Pagtawanan"
+            ],
+            "correct_answer": "Humingi ng tulong sa matanda"
+          },
+          {
+            "question": "Bakit dapat alagaan ang mga hayop?",
+            "options": [
+              "May buhay at damdamin sila",
+              "Wala silang silbi",
+              "Para sa laro lang",
+              "Utos lang ito ng guro sa paaralan at wala nang iba"
+            ],
+            "correct_answer": "May buhay at damdamin sila"
+          },
+          {
+            "question": "Paano maipapakita ang pagmamahal sa alaga?",
+            "options": [
+              "laruin at alagaan",
+              "ikulong buong araw",
+              "sigawan",
+              "huwag pansinin"
+            ],
+            "correct_answer": "laruin at alagaan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🕺 MAPEH (PE) — Social Dance Mixers\n\nA **mixer** is a fun group dance where you **change partners** during the dance. It helps everyone meet new friends! 🤝\n\n## 🎉 What Makes a Mixer\n- Dancers form a **circle** or **lines**\n- After some counts, you **move to a new partner**\n- Steps are **simple** so everyone can join\n\n## 👣 Common Mixer Moves\n- **Walk forward and back** (4 counts each)\n- **Do-si-do** — pass your partner back to back\n- **Swing** — hook arms and turn\n- **Clap** with partner, then **move on**\n\n## 💡 Dance Manners\n- **Smile** and **greet** each new partner\n- **Hold hands gently**\n- **Listen to the music** and the leader's call\n\n**Key words:** mixer, partner, circle, do-si-do, swing",
+        "quiz": [
+          {
+            "question": "What is a mixer dance?",
+            "options": [
+              "a dance where you change partners",
+              "a dance done alone",
+              "a song with no beat",
+              "a dance only for teachers"
+            ],
+            "correct_answer": "a dance where you change partners"
+          },
+          {
+            "question": "What shape do dancers often form in a mixer?",
+            "options": [
+              "a circle",
+              "a triangle",
+              "a star",
+              "a zigzag"
+            ],
+            "correct_answer": "a circle"
+          },
+          {
+            "question": "What is a do-si-do?",
+            "options": [
+              "pass back to back",
+              "jump in place",
+              "sit down",
+              "spin alone ten times"
+            ],
+            "correct_answer": "pass back to back"
+          },
+          {
+            "question": "What do you do in a swing?",
+            "options": [
+              "hook arms and turn",
+              "clap your hands",
+              "lie down",
+              "run out of the circle"
+            ],
+            "correct_answer": "hook arms and turn"
+          },
+          {
+            "question": "Why are mixer steps simple?",
+            "options": [
+              "so everyone can join",
+              "so it is boring",
+              "so nobody dances",
+              "so only experts can do them"
+            ],
+            "correct_answer": "so everyone can join"
+          },
+          {
+            "question": "What should you do when you meet a new partner?",
+            "options": [
+              "smile and greet",
+              "frown",
+              "walk away",
+              "pull their arm hard"
+            ],
+            "correct_answer": "smile and greet"
+          },
+          {
+            "question": "How should you hold your partner's hand?",
+            "options": [
+              "gently",
+              "very hard",
+              "not at all",
+              "with sticky fingers"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "What is one good thing about mixers?",
+            "options": [
+              "you meet new friends",
+              "you stay with one friend",
+              "you never move",
+              "you dance alone in a corner"
+            ],
+            "correct_answer": "you meet new friends"
+          },
+          {
+            "question": "What should you listen to while dancing?",
+            "options": [
+              "the music and the leader",
+              "only your friend's jokes",
+              "the TV",
+              "nothing"
+            ],
+            "correct_answer": "the music and the leader"
+          },
+          {
+            "question": "In \"walk forward 4, back 4,\" how many counts in all?",
+            "options": [
+              "8",
+              "4",
+              "2",
+              "12"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "When do you move to a new partner?",
+            "options": [
+              "after the set counts",
+              "whenever you want",
+              "never",
+              "before the music starts"
+            ],
+            "correct_answer": "after the set counts"
+          },
+          {
+            "question": "What is a partner in dance?",
+            "options": [
+              "the person you dance with",
+              "the music player",
+              "the dance floor",
+              "the audience"
+            ],
+            "correct_answer": "the person you dance with"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Thank-you · Invitation · Sympathy · Congratulations**\n- Parts: **heading, greeting, body, closing, signature**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Your aunt sent you a birthday gift. Which letter should you write?",
+            "options": [
+              "thank-you",
+              "sympathy",
+              "invitation",
+              "congratulations"
+            ],
+            "correct_answer": "thank-you"
+          },
+          {
+            "question": "You want friends to come to your class play. Which letter fits?",
+            "options": [
+              "invitation",
+              "sympathy",
+              "thank-you",
+              "a letter of apology for being late"
+            ],
+            "correct_answer": "invitation"
+          },
+          {
+            "question": "Your friend graduated from Grade 6. Which letter fits?",
+            "options": [
+              "congratulations",
+              "sympathy",
+              "invitation",
+              "thank-you"
+            ],
+            "correct_answer": "congratulations"
+          },
+          {
+            "question": "Your classmate's lolo passed away. Which letter fits?",
+            "options": [
+              "sympathy",
+              "invitation",
+              "congratulations",
+              "a letter about your vacation plans"
+            ],
+            "correct_answer": "sympathy"
+          },
+          {
+            "question": "Which part comes FIRST in a friendly letter?",
+            "options": [
+              "heading",
+              "body",
+              "closing",
+              "signature"
+            ],
+            "correct_answer": "heading"
+          },
+          {
+            "question": "\"Love, Maya\" shows which two parts?",
+            "options": [
+              "closing and signature",
+              "heading and greeting",
+              "body and greeting",
+              "greeting and closing"
+            ],
+            "correct_answer": "closing and signature"
+          },
+          {
+            "question": "Which is a greeting?",
+            "options": [
+              "Dear Lolo,",
+              "Your grandson,",
+              "Feb. 5, 2027",
+              "I miss you so much, Lolo."
+            ],
+            "correct_answer": "Dear Lolo,"
+          },
+          {
+            "question": "Which sentence belongs in a letter of sympathy?",
+            "options": [
+              "I am sorry for your loss.",
+              "Congratulations on winning!",
+              "Please come to my party.",
+              "Thanks for the toy!"
+            ],
+            "correct_answer": "I am sorry for your loss."
+          },
+          {
+            "question": "Which sentence belongs in a letter of congratulations?",
+            "options": [
+              "Great job winning the race!",
+              "Thank you for the cake.",
+              "Please come at 3 p.m.",
+              "I hope you feel better soon."
+            ],
+            "correct_answer": "Great job winning the race!"
+          },
+          {
+            "question": "What does the heading include?",
+            "options": [
+              "address and date",
+              "your message",
+              "your name only",
+              "the closing words"
+            ],
+            "correct_answer": "address and date"
+          },
+          {
+            "question": "Who do we write a friendly letter to?",
+            "options": [
+              "someone we know",
+              "a stranger",
+              "a company we don't know",
+              "a TV show"
+            ],
+            "correct_answer": "someone we know"
+          },
+          {
+            "question": "Which part tells WHERE the party is in an invitation?",
+            "options": [
+              "body",
+              "heading",
+              "closing",
+              "signature"
+            ],
+            "correct_answer": "body"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Tenths: **1 digit** after the point (6/10 = 0.6)\n- Hundredths: **2 digits** (6/100 = 0.06)\n- ₱0.50 = 50/100 of a peso\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is 9/10 as a decimal?",
+            "options": [
+              "0.9",
+              "0.09",
+              "9.0",
+              "90"
+            ],
+            "correct_answer": "0.9"
+          },
+          {
+            "question": "What is 0.6 as a fraction?",
+            "options": [
+              "6/10",
+              "6/100",
+              "1/6",
+              "60/10"
+            ],
+            "correct_answer": "6/10"
+          },
+          {
+            "question": "What is 75/100 as a decimal?",
+            "options": [
+              "0.75",
+              "7.5",
+              "75.0",
+              "0.075"
+            ],
+            "correct_answer": "0.75"
+          },
+          {
+            "question": "What is 8/100 as a decimal?",
+            "options": [
+              "0.08",
+              "0.8",
+              "8.0",
+              "0.800"
+            ],
+            "correct_answer": "0.08"
+          },
+          {
+            "question": "How do you read 0.4?",
+            "options": [
+              "four tenths",
+              "four hundredths",
+              "forty",
+              "four"
+            ],
+            "correct_answer": "four tenths"
+          },
+          {
+            "question": "Which decimal is \"thirty-one hundredths\"?",
+            "options": [
+              "0.31",
+              "3.1",
+              "0.031",
+              "31.0"
+            ],
+            "correct_answer": "0.31"
+          },
+          {
+            "question": "What is 0.02 as a fraction?",
+            "options": [
+              "2/100",
+              "2/10",
+              "1/2",
+              "20/100 of one"
+            ],
+            "correct_answer": "2/100"
+          },
+          {
+            "question": "₱0.50 is what fraction of a peso?",
+            "options": [
+              "1/2",
+              "1/5",
+              "1/50",
+              "5/10 of ten pesos"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "Which pair shows the SAME amount?",
+            "options": [
+              "0.25 and 25/100",
+              "0.25 and 25/10",
+              "0.25 and 2/5",
+              "0.25 and 1/25"
+            ],
+            "correct_answer": "0.25 and 25/100"
+          },
+          {
+            "question": "A ribbon is cut into 100 equal parts. Lia uses 7. What decimal did she use?",
+            "options": [
+              "0.07",
+              "0.7",
+              "7.0",
+              "70.0"
+            ],
+            "correct_answer": "0.07"
+          },
+          {
+            "question": "Which is greater: 0.5 or 0.05?",
+            "options": [
+              "0.5",
+              "0.05",
+              "they are equal",
+              "you can't tell without a picture"
+            ],
+            "correct_answer": "0.5"
+          },
+          {
+            "question": "Which fraction is the same as 0.1?",
+            "options": [
+              "1/10",
+              "1/100",
+              "10/1",
+              "1/1"
+            ],
+            "correct_answer": "1/10"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- Tekstong panuto: **pamagat, kagamitan, mga hakbang**\n- Hudyat: **una, ikalawa, sunod, pagkatapos, sa huli**\n- Basahin muna lahat · sundin nang wasto\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng tekstong panuto?",
+            "options": [
+              "ituro kung paano gawin",
+              "magpatawa",
+              "magkuwento ng alamat",
+              "magbigay ng balita tungkol sa artista"
+            ],
+            "correct_answer": "ituro kung paano gawin"
+          },
+          {
+            "question": "Alin ang salitang hudyat sa gitnang hakbang?",
+            "options": [
+              "Pagkatapos",
+              "Una",
+              "Sa huli",
+              "Pamagat"
+            ],
+            "correct_answer": "Pagkatapos"
+          },
+          {
+            "question": "Alin ang bahaging naglilista ng gamit?",
+            "options": [
+              "kagamitan",
+              "pamagat",
+              "hakbang",
+              "wakas"
+            ],
+            "correct_answer": "kagamitan"
+          },
+          {
+            "question": "Alin ang wastong hakbang?",
+            "options": [
+              "Haluin ang gatas.",
+              "Masarap ang gatas.",
+              "Puti ang gatas.",
+              "Gusto ko ng malamig na gatas."
+            ],
+            "correct_answer": "Haluin ang gatas."
+          },
+          {
+            "question": "Ayusin: (A) Kainin (B) Balatan ang saging (C) Hugasan ang kamay",
+            "options": [
+              "C, B, A",
+              "A, B, C",
+              "B, C, A",
+              "B, A, C"
+            ],
+            "correct_answer": "C, B, A"
+          },
+          {
+            "question": "Bakit dapat basahin muna ang buong panuto?",
+            "options": [
+              "para alam ang lahat ng hakbang",
+              "para mapagod",
+              "para hindi na gawin",
+              "para gawin agad ang huling hakbang bago ang una"
+            ],
+            "correct_answer": "para alam ang lahat ng hakbang"
+          },
+          {
+            "question": "Saan madalas makita ang tekstong panuto?",
+            "options": [
+              "sa likod ng pakete ng noodles",
+              "sa tula",
+              "sa kanta",
+              "sa komiks na pantawa"
+            ],
+            "correct_answer": "sa likod ng pakete ng noodles"
+          },
+          {
+            "question": "Anong bahagi ang \"Paano Magluto ng Kanin\"?",
+            "options": [
+              "pamagat",
+              "kagamitan",
+              "huling hakbang",
+              "lagda"
+            ],
+            "correct_answer": "pamagat"
+          },
+          {
+            "question": "Ano ang karaniwang simula ng isang hakbang?",
+            "options": [
+              "pandiwa",
+              "pangngalan",
+              "tanong",
+              "pang-uri"
+            ],
+            "correct_answer": "pandiwa"
+          },
+          {
+            "question": "Nilaktawan ni Ben ang paglalagay ng tubig sa sinaing. Ano ang mangyayari?",
+            "options": [
+              "masusunog ang kanin",
+              "mas sasarap",
+              "walang epekto",
+              "magiging lugaw ito agad"
+            ],
+            "correct_answer": "masusunog ang kanin"
+          },
+          {
+            "question": "Alin ang salitang hudyat ng pagtatapos?",
+            "options": [
+              "Sa huli",
+              "Una",
+              "Sunod",
+              "Ikalawa"
+            ],
+            "correct_answer": "Sa huli"
+          },
+          {
+            "question": "Bakit may bilang ang mga hakbang?",
+            "options": [
+              "para malinaw ang sunod-sunod",
+              "para dumami ang papel na nagamit sa pagsulat",
+              "para mahaba",
+              "para may kulay"
+            ],
+            "correct_answer": "para malinaw ang sunod-sunod"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Clay** holds the most water · **Sand** drains fastest · **Loam** is best for plants\n- Fair test: change **only one thing**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which soil drains water the fastest?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "mud"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Which soil keeps water the longest?",
+            "options": [
+              "clay",
+              "sand",
+              "gravel",
+              "pebbles"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil has a good mix of water and air?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "rock"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "What do you change in a fair soil test?",
+            "options": [
+              "only the soil type",
+              "the water amount",
+              "the cup size",
+              "everything at once"
+            ],
+            "correct_answer": "only the soil type"
+          },
+          {
+            "question": "Why do sand grains let water pass?",
+            "options": [
+              "big spaces between grains",
+              "no spaces between grains",
+              "they are sticky",
+              "they are wet"
+            ],
+            "correct_answer": "big spaces between grains"
+          },
+          {
+            "question": "Most water dripped out of Cup A. What soil is likely in Cup A?",
+            "options": [
+              "sand",
+              "clay",
+              "loam",
+              "wet mud"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Least water dripped out of Cup B. What soil is likely in Cup B?",
+            "options": [
+              "clay",
+              "sand",
+              "gravel",
+              "pebbles"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which plant would grow well in sandy soil?",
+            "options": [
+              "cactus",
+              "rice",
+              "water lily",
+              "kangkong"
+            ],
+            "correct_answer": "cactus"
+          },
+          {
+            "question": "What does \"absorb\" mean?",
+            "options": [
+              "soak up",
+              "push away",
+              "freeze",
+              "dry out"
+            ],
+            "correct_answer": "soak up"
+          },
+          {
+            "question": "Why use the same amount of water for each cup?",
+            "options": [
+              "to make the test fair",
+              "to waste water",
+              "to make it fun",
+              "to change the soil color"
+            ],
+            "correct_answer": "to make the test fair"
+          },
+          {
+            "question": "Farmers want soil for vegetables. Which is best?",
+            "options": [
+              "loam",
+              "pure sand",
+              "hard clay",
+              "gravel"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "What happens to plant roots in soil that stays too wet?",
+            "options": [
+              "they can rot",
+              "they grow faster",
+              "they turn blue",
+              "they dry up"
+            ],
+            "correct_answer": "they can rot"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Sumunod sa batas · igalang ang watawat · pangalagaan ang kapaligiran\n- Magbayad ng buwis · bumoto (18 pataas) · mag-aral\n- Karapatan + tungkulin = magkasama\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang tungkulin ng mamamayan?",
+            "options": [
+              "sumunod sa batas",
+              "magkalat",
+              "sirain ang parke",
+              "mandaya sa laro"
+            ],
+            "correct_answer": "sumunod sa batas"
+          },
+          {
+            "question": "Sino ang may tungkuling bumoto?",
+            "options": [
+              "18 taong gulang pataas",
+              "lahat ng bata",
+              "Grade 4 lang",
+              "mga guro lang"
+            ],
+            "correct_answer": "18 taong gulang pataas"
+          },
+          {
+            "question": "Para saan ang buwis?",
+            "options": [
+              "paaralan, kalsada at ospital",
+              "laruan ng bata",
+              "bakasyon",
+              "pansariling gastos ng kahit sinong opisyal"
+            ],
+            "correct_answer": "paaralan, kalsada at ospital"
+          },
+          {
+            "question": "Paano igalang ang watawat?",
+            "options": [
+              "tumayo nang tuwid kapag itinataas",
+              "maglaro at tumakbo habang itinataas ito",
+              "upuan ito",
+              "gamitin itong basahan"
+            ],
+            "correct_answer": "tumayo nang tuwid kapag itinataas"
+          },
+          {
+            "question": "Ano ang pinakamahalagang tungkulin ng batang mag-aaral?",
+            "options": [
+              "mag-aral nang mabuti",
+              "magbayad ng buwis",
+              "bumoto",
+              "magtrabaho sa opisina"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "Nakakita ka ng nakatapong basura sa parke. Ano ang gagawin mo?",
+            "options": [
+              "Itapon sa basurahan",
+              "Sipain",
+              "Pabayaan",
+              "Dagdagan pa"
+            ],
+            "correct_answer": "Itapon sa basurahan"
+          },
+          {
+            "question": "Bakit kailangang sumunod sa batas trapiko?",
+            "options": [
+              "para sa kaligtasan",
+              "para mabagal",
+              "para magalit",
+              "para magmukhang matanda"
+            ],
+            "correct_answer": "para sa kaligtasan"
+          },
+          {
+            "question": "Ano ang tawag sa bagay na dapat nating gawin para sa bayan?",
+            "options": [
+              "tungkulin",
+              "karapatan",
+              "pribilehiyo",
+              "regalo"
+            ],
+            "correct_answer": "tungkulin"
+          },
+          {
+            "question": "Paano igalang ang karapatan ng iba?",
+            "options": [
+              "hayaan silang magsalita",
+              "sumigaw habang nagsasalita sila",
+              "agawin ang gamit nila",
+              "pagtawanan sila"
+            ],
+            "correct_answer": "hayaan silang magsalita"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin?",
+            "options": [
+              "mandaya sa pagsusulit",
+              "mag-aral",
+              "maging magalang",
+              "sumunod sa magulang"
+            ],
+            "correct_answer": "mandaya sa pagsusulit"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang tumutupad sa tungkulin?",
+            "options": [
+              "magulo ang bayan",
+              "aayos ang bayan",
+              "walang mangyayari",
+              "mas magiging masaya ang lahat"
+            ],
+            "correct_answer": "magulo ang bayan"
+          },
+          {
+            "question": "Ano ang matalinong pagboto?",
+            "options": [
+              "pagpili ng tapat na pinuno",
+              "pagbebenta ng boto",
+              "pagpili ng sikat lang sa telebisyon",
+              "hindi pagboto"
+            ],
+            "correct_answer": "pagpili ng tapat na pinuno"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- Trust signs: **.gov.ph / .edu**, author, date, About Us, few ads\n- Warning signs: prizes, pop-ups, typos, asks for passwords\n- Check **2+ sources** · ask a grown-up\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which site is most likely trustworthy for weather news?",
+            "options": [
+              "PAGASA's .gov.ph site",
+              "a site full of pop-ups",
+              "a site with no name",
+              "a prize site"
+            ],
+            "correct_answer": "PAGASA's .gov.ph site"
+          },
+          {
+            "question": "Which is a sign of a trustworthy site?",
+            "options": [
+              "it names the author",
+              "it has many pop-ups",
+              "it has many typos",
+              "it says you won a prize"
+            ],
+            "correct_answer": "it names the author"
+          },
+          {
+            "question": "A pop-up says \"Click to win a phone!\" What should you do?",
+            "options": [
+              "close it",
+              "click it",
+              "type your address",
+              "share it with friends"
+            ],
+            "correct_answer": "close it"
+          },
+          {
+            "question": "Why compare at least 2 sources?",
+            "options": [
+              "to check if facts match",
+              "to waste time",
+              "to find more ads",
+              "to find more games"
+            ],
+            "correct_answer": "to check if facts match"
+          },
+          {
+            "question": "A site's last update was 15 years ago. What is the problem?",
+            "options": [
+              "it may be out of date",
+              "it is the newest",
+              "it is a game",
+              "it is too fast"
+            ],
+            "correct_answer": "it may be out of date"
+          },
+          {
+            "question": "Which ending is used by schools?",
+            "options": [
+              ".edu",
+              ".gov",
+              ".shop",
+              ".prize"
+            ],
+            "correct_answer": ".edu"
+          },
+          {
+            "question": "What should a trustworthy site NEVER ask a kid for?",
+            "options": [
+              "password",
+              "nothing",
+              "a smile",
+              "patience"
+            ],
+            "correct_answer": "password"
+          },
+          {
+            "question": "Lots of spelling mistakes on a site can mean ___.",
+            "options": [
+              "it may not be reliable",
+              "it is from the government",
+              "it is a school site",
+              "it is a library"
+            ],
+            "correct_answer": "it may not be reliable"
+          },
+          {
+            "question": "What is a source?",
+            "options": [
+              "where information comes from",
+              "a type of game",
+              "a computer part",
+              "a kind of snack"
+            ],
+            "correct_answer": "where information comes from"
+          },
+          {
+            "question": "Which shows who made a website?",
+            "options": [
+              "About Us page",
+              "pop-up ad",
+              "flashing banner",
+              "prize button"
+            ],
+            "correct_answer": "About Us page"
+          },
+          {
+            "question": "You're not sure if a site is true. What should you do?",
+            "options": [
+              "ask a grown-up",
+              "believe it",
+              "share it right away",
+              "give your name"
+            ],
+            "correct_answer": "ask a grown-up"
+          },
+          {
+            "question": "Which is a warning sign on a website?",
+            "options": [
+              "flashing ads everywhere",
+              "a clear date",
+              "an author's name",
+              "a school logo"
+            ],
+            "correct_answer": "flashing ads everywhere"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (FCS) (Grade 4)\n\n- Paaralan: uniporme · PE: T-shirt at shorts · Simbahan: disente · Pagtulog: pantulog\n- Mainit: koton, mapusyaw · Maulan: kapote, payong · Malamig: jacket\n- Malinis, plantsado, tamang sukat\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang isusuot sa PE?",
+            "options": [
+              "T-shirt, shorts at rubber shoes",
+              "barong",
+              "bestida",
+              "pantulog"
+            ],
+            "correct_answer": "T-shirt, shorts at rubber shoes"
+          },
+          {
+            "question": "Anong tela ang malamig sa katawan?",
+            "options": [
+              "koton",
+              "lana",
+              "katad",
+              "plastik"
+            ],
+            "correct_answer": "koton"
+          },
+          {
+            "question": "Ano ang angkop sa pormal na okasyon?",
+            "options": [
+              "disente at maayos",
+              "sira-sira",
+              "pantulog",
+              "damit panlangoy na pang-beach"
+            ],
+            "correct_answer": "disente at maayos"
+          },
+          {
+            "question": "Maulan ngayon. Alin ang dapat dalhin?",
+            "options": [
+              "kapote",
+              "pamaypay",
+              "salaming pang-araw",
+              "sombrero ng beach"
+            ],
+            "correct_answer": "kapote"
+          },
+          {
+            "question": "Alin ang angkop na isuot sa bahay?",
+            "options": [
+              "komportableng pambahay",
+              "uniporme",
+              "damit pangkasal na mahaba at makintab",
+              "kapote"
+            ],
+            "correct_answer": "komportableng pambahay"
+          },
+          {
+            "question": "Bakit mapusyaw ang kulay na mainam sa init?",
+            "options": [
+              "hindi masyadong sumisipsip ng init",
+              "mas mabigat",
+              "mas madumi",
+              "mas mahal"
+            ],
+            "correct_answer": "hindi masyadong sumisipsip ng init"
+          },
+          {
+            "question": "Ano ang dapat ayos ng uniporme?",
+            "options": [
+              "malinis at plantsado",
+              "gusot",
+              "marumi",
+              "punit"
+            ],
+            "correct_answer": "malinis at plantsado"
+          },
+          {
+            "question": "Masikip na ang damit mo. Ano ang problema?",
+            "options": [
+              "hindi na tamang sukat",
+              "masyadong malinis",
+              "masyadong plantsado ang manggas",
+              "bago pa ito"
+            ],
+            "correct_answer": "hindi na tamang sukat"
+          },
+          {
+            "question": "Ano ang angkop sa malamig na gabi?",
+            "options": [
+              "jacket",
+              "sando",
+              "shorts",
+              "damit panlangoy"
+            ],
+            "correct_answer": "jacket"
+          },
+          {
+            "question": "Ano ang tatlong batayan ng angkop na pananamit?",
+            "options": [
+              "okasyon, lugar at panahon",
+              "presyo, kulay at tatak ng damit",
+              "laki ng bulsa",
+              "uso lang"
+            ],
+            "correct_answer": "okasyon, lugar at panahon"
+          },
+          {
+            "question": "Pupunta ka sa simbahan. Alin ang HINDI angkop?",
+            "options": [
+              "damit panlangoy",
+              "disenteng bestida",
+              "polo at pantalon",
+              "maayos na blusa"
+            ],
+            "correct_answer": "damit panlangoy"
+          },
+          {
+            "question": "Ano ang isinusuot bago matulog?",
+            "options": [
+              "pantulog",
+              "uniporme",
+              "jacket na makapal",
+              "sapatos"
+            ],
+            "correct_answer": "pantulog"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Pagkain, tubig, malinis na tirahan · beterinaryo · bakuna laban sa rabies\n- Huwag saktan, hulihin o batuhin ang hayop\n- Huwag magtapon ng basura sa dagat\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kailangan ng alagang pusa araw-araw?",
+            "options": [
+              "pagkain at malinis na tubig",
+              "kendi",
+              "laruan lang at kaunting kendi",
+              "wala"
+            ],
+            "correct_answer": "pagkain at malinis na tubig"
+          },
+          {
+            "question": "Sino ang doktor ng mga hayop?",
+            "options": [
+              "beterinaryo",
+              "dentista",
+              "nars",
+              "pulis"
+            ],
+            "correct_answer": "beterinaryo"
+          },
+          {
+            "question": "Bakit pinababakunahan ang aso laban sa rabies?",
+            "options": [
+              "para ligtas ang aso at tao",
+              "para gumanda",
+              "para tumaba",
+              "para lumaki agad at tumakbo nang mabilis"
+            ],
+            "correct_answer": "para ligtas ang aso at tao"
+          },
+          {
+            "question": "Nakita mong binabato ng kalaro ang aso. Ano ang dapat gawin?",
+            "options": [
+              "Pagsabihan siyang tumigil",
+              "Sumali",
+              "Tumawa",
+              "Umalis na lang at magkunwaring walang nakita"
+            ],
+            "correct_answer": "Pagsabihan siyang tumigil"
+          },
+          {
+            "question": "Saan nakatira ang mga ibong-gubat?",
+            "options": [
+              "sa gubat",
+              "sa kulungan",
+              "sa kahon",
+              "sa bulsa"
+            ],
+            "correct_answer": "sa gubat"
+          },
+          {
+            "question": "Bakit masama ang basura sa dagat?",
+            "options": [
+              "nakasasakit sa isda at pawikan",
+              "nagpapalinis ito ng tubig sa dagat",
+              "pagkain ito ng isda",
+              "walang epekto"
+            ],
+            "correct_answer": "nakasasakit sa isda at pawikan"
+          },
+          {
+            "question": "Alin ang pangangalaga sa alaga?",
+            "options": [
+              "paliguan ito",
+              "iwanan sa ulan",
+              "huwag pakainin",
+              "ikulong buong araw"
+            ],
+            "correct_answer": "paliguan ito"
+          },
+          {
+            "question": "Ano ang nararamdaman ng hayop na sinasaktan?",
+            "options": [
+              "sakit at takot",
+              "saya",
+              "wala",
+              "sigla"
+            ],
+            "correct_answer": "sakit at takot"
+          },
+          {
+            "question": "May sakit ang alaga mong aso. Ano ang gagawin?",
+            "options": [
+              "dalhin sa beterinaryo",
+              "pabayaan",
+              "paliguan sa ulan",
+              "pakainin ng kendi at hayaang matulog"
+            ],
+            "correct_answer": "dalhin sa beterinaryo"
+          },
+          {
+            "question": "Alin ang HINDI pagmamalasakit sa hayop?",
+            "options": [
+              "Hulihin ang ibon sa gubat",
+              "Pakainin ang alaga",
+              "Linisin ang tirahan nito",
+              "Laruin ito"
+            ],
+            "correct_answer": "Hulihin ang ibon sa gubat"
+          },
+          {
+            "question": "Paano makatutulong sa mga hayop sa dagat?",
+            "options": [
+              "huwag magtapon ng plastik",
+              "magtapon ng basura",
+              "manghuli ng pawikan para gawing alaga",
+              "sirain ang korales"
+            ],
+            "correct_answer": "huwag magtapon ng plastik"
+          },
+          {
+            "question": "Bakit tungkulin nating alagaan ang mga hayop?",
+            "options": [
+              "may buhay at damdamin sila",
+              "para may laruan",
+              "para lang may gawain tuwing bakasyon",
+              "utos lang ito"
+            ],
+            "correct_answer": "may buhay at damdamin sila"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Mixer = **change partners** during the dance\n- Circle or lines · walk forward/back · **do-si-do** · **swing** · clap\n- Smile, greet, hold hands gently, listen to the music\n\nKeep dancing! 🌟",
+        "quiz": [
+          {
+            "question": "What happens in a mixer dance?",
+            "options": [
+              "you change partners",
+              "you dance alone",
+              "you sit and watch the whole time",
+              "you only clap"
+            ],
+            "correct_answer": "you change partners"
+          },
+          {
+            "question": "Passing your partner back to back is called ___.",
+            "options": [
+              "do-si-do",
+              "swing",
+              "clap",
+              "bow"
+            ],
+            "correct_answer": "do-si-do"
+          },
+          {
+            "question": "Hooking arms and turning is called ___.",
+            "options": [
+              "swing",
+              "do-si-do",
+              "hop",
+              "march"
+            ],
+            "correct_answer": "swing"
+          },
+          {
+            "question": "What is the most common formation for a mixer?",
+            "options": [
+              "circle",
+              "pyramid",
+              "square tower",
+              "zigzag line"
+            ],
+            "correct_answer": "circle"
+          },
+          {
+            "question": "A new partner comes to you. What should you do?",
+            "options": [
+              "smile and greet them",
+              "ignore them",
+              "walk away",
+              "laugh at them and walk the other way"
+            ],
+            "correct_answer": "smile and greet them"
+          },
+          {
+            "question": "Why do mixers use simple steps?",
+            "options": [
+              "so all can join",
+              "so few can join",
+              "so it is hard",
+              "so no one learns"
+            ],
+            "correct_answer": "so all can join"
+          },
+          {
+            "question": "Walk forward 4 counts and back 4 counts. How many counts in all?",
+            "options": [
+              "8",
+              "4",
+              "6",
+              "16"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "How should partners hold hands?",
+            "options": [
+              "gently",
+              "tightly and roughly",
+              "never",
+              "with one finger"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "What tells you when to change partners?",
+            "options": [
+              "the music and leader's call",
+              "when your snack time starts",
+              "the weather",
+              "your mood"
+            ],
+            "correct_answer": "the music and leader's call"
+          },
+          {
+            "question": "What is one benefit of social dance mixers?",
+            "options": [
+              "making new friends",
+              "staying alone",
+              "sleeping",
+              "eating more"
+            ],
+            "correct_answer": "making new friends"
+          },
+          {
+            "question": "What is good dance manners?",
+            "options": [
+              "being polite to every partner",
+              "pushing others",
+              "dancing off-beat on purpose",
+              "leaving early"
+            ],
+            "correct_answer": "being polite to every partner"
+          },
+          {
+            "question": "What do you call the person you dance with?",
+            "options": [
+              "partner",
+              "leader of the band",
+              "audience",
+              "coach"
+            ],
+            "correct_answer": "partner"
+          }
+        ]
+      }
+    }
+  }
+}
