@@ -1,0 +1,1656 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-24",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎒 English — Possessive Pronouns\n\nA **possessive pronoun** tells **who owns** something! 👜\n\n## 🙋 The Words\n- **my** → *This is **my** bag.* (me)\n- **your** → *Is this **your** pencil?* (you)\n- **his** → *That is **his** cap.* (a boy)\n- **her** → *That is **her** doll.* (a girl)\n- **our** → *This is **our** classroom.* (we)\n- **their** → *That is **their** house.* (they)\n\n## 💡 Tip\nAsk: **Whose is it?** The answer tells you which word to use.\n\n**Key words:** my, your, his, her, our, their",
+        "quiz": [
+          {
+            "question": "Ben has a ball. It is ___ ball.",
+            "options": [
+              "his",
+              "her",
+              "my"
+            ],
+            "correct_answer": "his"
+          },
+          {
+            "question": "Ana has a doll. It is ___ doll.",
+            "options": [
+              "her",
+              "his",
+              "our"
+            ],
+            "correct_answer": "her"
+          },
+          {
+            "question": "I have a bag. It is ___ bag.",
+            "options": [
+              "my",
+              "your",
+              "their"
+            ],
+            "correct_answer": "my"
+          },
+          {
+            "question": "We have a classroom. It is ___ classroom.",
+            "options": [
+              "our",
+              "his",
+              "my"
+            ],
+            "correct_answer": "our"
+          },
+          {
+            "question": "The twins have a dog. It is ___ dog.",
+            "options": [
+              "their",
+              "her",
+              "my",
+              "his"
+            ],
+            "correct_answer": "their"
+          },
+          {
+            "question": "You have a pencil. It is ___ pencil.",
+            "options": [
+              "your",
+              "our",
+              "his"
+            ],
+            "correct_answer": "your"
+          },
+          {
+            "question": "What does a possessive pronoun tell?",
+            "options": [
+              "who owns it",
+              "what color it is",
+              "how big it is",
+              "where it is now"
+            ],
+            "correct_answer": "who owns it"
+          },
+          {
+            "question": "Which word is a possessive pronoun?",
+            "options": [
+              "our",
+              "run",
+              "red",
+              "big"
+            ],
+            "correct_answer": "our"
+          },
+          {
+            "question": "Lola has a garden. It is ___ garden.",
+            "options": [
+              "her",
+              "his",
+              "their"
+            ],
+            "correct_answer": "her"
+          },
+          {
+            "question": "Tatay has a hammer. It is ___ hammer.",
+            "options": [
+              "his",
+              "her",
+              "our"
+            ],
+            "correct_answer": "his"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "This is my hat.",
+              "This is me hat.",
+              "This is I hat.",
+              "This is mine my hat."
+            ],
+            "correct_answer": "This is my hat."
+          },
+          {
+            "question": "Mila and Leo have a kite. Which is correct?",
+            "options": [
+              "It is their kite.",
+              "It is his kite.",
+              "It is her kite."
+            ],
+            "correct_answer": "It is their kite."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🍕 Mathematics — Comparing and Ordering Similar Fractions\n\n**Similar fractions** have the **same bottom number** (denominator). 🍰\n\n## 🔍 How to Compare\nLook at the **top number** (numerator).\n- **Bigger top number = bigger fraction!**\n- 3/5 **>** 1/5\n- 2/6 **<** 5/6\n- 4/8 **=** 4/8\n\n## 📏 Ordering\nPut them in order by their top numbers.\n- **Least to greatest**: 1/4, 2/4, 3/4\n- **Greatest to least**: 3/4, 2/4, 1/4\n\n**Key words:** similar fractions, numerator, greater than (>), less than (<)",
+        "visual_aid": {
+          "type": "bar-compare",
+          "title": "Which is bigger: 1/4 or 3/4?",
+          "bars": [
+            {
+              "label": "1/4",
+              "totalParts": 4,
+              "filledParts": 1
+            },
+            {
+              "label": "3/4",
+              "totalParts": 4,
+              "filledParts": 3
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which is bigger, 1/4 or 3/4?",
+            "options": [
+              "3/4",
+              "1/4",
+              "They are the same."
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "Which is smaller, 2/5 or 4/5?",
+            "options": [
+              "2/5",
+              "4/5",
+              "They are the same."
+            ],
+            "correct_answer": "2/5"
+          },
+          {
+            "question": "What is the same in similar fractions?",
+            "options": [
+              "the bottom number",
+              "the top number",
+              "nothing at all"
+            ],
+            "correct_answer": "the bottom number"
+          },
+          {
+            "question": "Choose the sign: 5/6 ___ 2/6",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Choose the sign: 1/3 ___ 2/3",
+            "options": [
+              "<",
+              ">",
+              "="
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "Choose the sign: 3/8 ___ 3/8",
+            "options": [
+              "=",
+              ">",
+              "<"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Which is the BIGGEST?",
+            "options": [
+              "4/5",
+              "1/5",
+              "2/5",
+              "3/5"
+            ],
+            "correct_answer": "4/5"
+          },
+          {
+            "question": "Which is the SMALLEST?",
+            "options": [
+              "1/6",
+              "5/6",
+              "3/6",
+              "4/6"
+            ],
+            "correct_answer": "1/6"
+          },
+          {
+            "question": "Order from least to greatest: 3/4, 1/4, 2/4",
+            "options": [
+              "1/4, 2/4, 3/4",
+              "3/4, 2/4, 1/4",
+              "2/4, 1/4, 3/4"
+            ],
+            "correct_answer": "1/4, 2/4, 3/4"
+          },
+          {
+            "question": "Order from greatest to least: 3/5, 1/5, 5/5",
+            "options": [
+              "5/5, 3/5, 1/5",
+              "1/5, 3/5, 5/5",
+              "3/5, 5/5, 1/5"
+            ],
+            "correct_answer": "5/5, 3/5, 1/5"
+          },
+          {
+            "question": "Ana ate 2/8 of a pizza. Ben ate 5/8. Who ate more?",
+            "options": [
+              "Ben",
+              "Ana",
+              "They ate the same."
+            ],
+            "correct_answer": "Ben"
+          },
+          {
+            "question": "Why is 3/5 bigger than 2/5?",
+            "options": [
+              "It has more parts.",
+              "It has a bigger bottom.",
+              "It is written first."
+            ],
+            "correct_answer": "It has more parts."
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📍 Filipino — Pamatlig na Panlunan: Dito, Diyan, Doon\n\nNoong nakaraang linggo, natutuhan natin ang **ito, iyan, iyon**. Ngayon, **lugar** naman ang ituturo natin! 👉\n\n## 📌 Dito\nMalapit sa **nagsasalita**.\n- *Umupo ka **dito** sa tabi ko.*\n\n## 📌 Diyan\nMalapit sa **kausap**.\n- *Ilagay mo **diyan** sa tabi mo.*\n\n## 📌 Doon\nMalayo sa **dalawa**.\n- ***Doon** tayo maglaro sa parke.*\n\n## 💡 Tandaan\n**Lugar** ang itinuturo ng dito, diyan at doon.\n\n**Mahahalagang salita:** dito, diyan, doon, lugar",
+        "quiz": [
+          {
+            "question": "Alin ang malapit sa nagsasalita?",
+            "options": [
+              "dito",
+              "diyan",
+              "doon"
+            ],
+            "correct_answer": "dito"
+          },
+          {
+            "question": "Alin ang malapit sa kausap?",
+            "options": [
+              "diyan",
+              "dito",
+              "doon"
+            ],
+            "correct_answer": "diyan"
+          },
+          {
+            "question": "Alin ang malayo sa dalawa?",
+            "options": [
+              "doon",
+              "dito",
+              "diyan"
+            ],
+            "correct_answer": "doon"
+          },
+          {
+            "question": "Ano ang itinuturo ng dito, diyan at doon?",
+            "options": [
+              "lugar",
+              "tao",
+              "kulay",
+              "oras"
+            ],
+            "correct_answer": "lugar"
+          },
+          {
+            "question": "\"Umupo ka ___ sa tabi ko.\"",
+            "options": [
+              "dito",
+              "doon",
+              "diyan"
+            ],
+            "correct_answer": "dito"
+          },
+          {
+            "question": "\"___ tayo maglaro sa malayong parke.\"",
+            "options": [
+              "Doon",
+              "Dito",
+              "Diyan"
+            ],
+            "correct_answer": "Doon"
+          },
+          {
+            "question": "\"Ilagay mo ang bag ___ sa tabi mo.\"",
+            "options": [
+              "diyan",
+              "dito",
+              "doon"
+            ],
+            "correct_answer": "diyan"
+          },
+          {
+            "question": "Nasa malayong bundok ang bahay ni Lolo. Alin ang tama?",
+            "options": [
+              "Doon nakatira si Lolo.",
+              "Dito nakatira si Lolo.",
+              "Diyan nakatira si Lolo."
+            ],
+            "correct_answer": "Doon nakatira si Lolo."
+          },
+          {
+            "question": "Hawak mo ang lapis. Alin ang tama?",
+            "options": [
+              "Dito ang lapis.",
+              "Doon ang lapis.",
+              "Diyan ang lapis."
+            ],
+            "correct_answer": "Dito ang lapis."
+          },
+          {
+            "question": "Alin ang pamatlig na panlunan?",
+            "options": [
+              "diyan",
+              "ako",
+              "maganda",
+              "tumakbo"
+            ],
+            "correct_answer": "diyan"
+          },
+          {
+            "question": "Nasa tabi ng kausap mo ang pusa. Ano ang sasabihin mo?",
+            "options": [
+              "\"Diyan ang pusa.\"",
+              "\"Dito ang pusa.\"",
+              "\"Doon ang pusa.\""
+            ],
+            "correct_answer": "\"Diyan ang pusa.\""
+          },
+          {
+            "question": "Alin ang pangungusap na may \"doon\"?",
+            "options": [
+              "Doon kami nagsimba.",
+              "Ako ay masaya.",
+              "Ito ang aklat ko."
+            ],
+            "correct_answer": "Doon kami nagsimba."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🎈 Science — Air Is All Around Us (Gases)\n\nWe can't see it, but **air** is everywhere! 💨\n\n## 🌬️ Air Is a Gas\n- **Gases** have **no shape** of their own\n- They **spread out** to fill any space\n- Most gases are **invisible**\n\n## 🔍 How Do We Know Air Is There?\n- A **balloon** gets bigger when we blow air in 🎈\n- **Leaves move** when the wind blows 🍃\n- We **feel** wind on our face\n- **Bubbles** come out when we push an empty bottle into water\n\n## 💪 Air Is Important!\n- We **breathe** air to live\n- Wind **dries** clothes and helps **kites** fly 🪁\n\n**Key words:** air, gas, invisible, wind, balloon",
+        "quiz": [
+          {
+            "question": "Is air a solid, liquid or gas?",
+            "options": [
+              "gas",
+              "solid",
+              "liquid"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Can we see air?",
+            "options": [
+              "No",
+              "Yes, it is blue.",
+              "Yes, it is white."
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "What happens when you blow air into a balloon?",
+            "options": [
+              "It gets bigger.",
+              "It gets smaller.",
+              "It turns into water."
+            ],
+            "correct_answer": "It gets bigger."
+          },
+          {
+            "question": "Leaves move on a tree. What moves them?",
+            "options": [
+              "wind",
+              "rocks",
+              "milk"
+            ],
+            "correct_answer": "wind"
+          },
+          {
+            "question": "Does a gas have its own shape?",
+            "options": [
+              "No",
+              "Yes",
+              "Only on Sundays"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "What do gases do in a space?",
+            "options": [
+              "spread out",
+              "stay in a ball",
+              "turn into stone"
+            ],
+            "correct_answer": "spread out"
+          },
+          {
+            "question": "Why do we need air?",
+            "options": [
+              "to breathe",
+              "to see",
+              "to hear",
+              "to grow taller"
+            ],
+            "correct_answer": "to breathe"
+          },
+          {
+            "question": "You push an empty bottle into water. Bubbles come out. What is in the bottle?",
+            "options": [
+              "air",
+              "sand",
+              "nothing"
+            ],
+            "correct_answer": "air"
+          },
+          {
+            "question": "What helps a kite fly?",
+            "options": [
+              "wind",
+              "rain",
+              "mud"
+            ],
+            "correct_answer": "wind"
+          },
+          {
+            "question": "Which is filled with air?",
+            "options": [
+              "a balloon",
+              "a rock",
+              "a glass of milk"
+            ],
+            "correct_answer": "a balloon"
+          },
+          {
+            "question": "How do we know air is around us?",
+            "options": [
+              "We feel the wind.",
+              "We can see it.",
+              "We can hold it."
+            ],
+            "correct_answer": "We feel the wind."
+          },
+          {
+            "question": "How does wind help at home?",
+            "options": [
+              "It dries clothes.",
+              "It cooks rice.",
+              "It washes plates."
+            ],
+            "correct_answer": "It dries clothes."
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🏘️ Makabansa — Mga Pinuno ng Barangay\n\nAng **barangay** ang pinakamaliit na yunit ng pamahalaan. May mga **pinuno** na tumutulong dito! 🙌\n\n## 👨‍💼 Punong Barangay (Kapitan)\n- **Namumuno** sa buong barangay\n\n## 👥 Mga Kagawad\n- **Tumutulong** sa Kapitan\n- **Gumagawa ng mga tuntunin** para sa barangay\n\n## 🧒 SK Chairperson\n- Pinuno ng **Sangguniang Kabataan**\n- Tumutulong sa mga **kabataan**\n\n## 👮 Tanod\n- Nagbabantay para sa **kaligtasan**\n\n## 📝 Kalihim at Ingat-yaman\n- **Kalihim** — nagsusulat ng mga tala\n- **Ingat-yaman** — nag-iingat ng pera ng barangay\n\n**Mahahalagang salita:** Punong Barangay, kagawad, SK, tanod",
+        "quiz": [
+          {
+            "question": "Sino ang namumuno sa barangay?",
+            "options": [
+              "Punong Barangay",
+              "tanod",
+              "kalihim"
+            ],
+            "correct_answer": "Punong Barangay"
+          },
+          {
+            "question": "Ano ang isa pang tawag sa Punong Barangay?",
+            "options": [
+              "Kapitan",
+              "Pangulo",
+              "Guro"
+            ],
+            "correct_answer": "Kapitan"
+          },
+          {
+            "question": "Sino ang tumutulong sa Kapitan at gumagawa ng tuntunin?",
+            "options": [
+              "kagawad",
+              "tindera",
+              "drayber"
+            ],
+            "correct_answer": "kagawad"
+          },
+          {
+            "question": "Sino ang nagbabantay para sa kaligtasan?",
+            "options": [
+              "tanod",
+              "kalihim",
+              "ingat-yaman"
+            ],
+            "correct_answer": "tanod"
+          },
+          {
+            "question": "Sino ang pinuno ng mga kabataan sa barangay?",
+            "options": [
+              "SK Chairperson",
+              "tanod",
+              "kalihim"
+            ],
+            "correct_answer": "SK Chairperson"
+          },
+          {
+            "question": "Sino ang nagsusulat ng mga tala ng barangay?",
+            "options": [
+              "kalihim",
+              "tanod",
+              "Kapitan"
+            ],
+            "correct_answer": "kalihim"
+          },
+          {
+            "question": "Sino ang nag-iingat ng pera ng barangay?",
+            "options": [
+              "ingat-yaman",
+              "tanod",
+              "SK"
+            ],
+            "correct_answer": "ingat-yaman"
+          },
+          {
+            "question": "Ano ang barangay?",
+            "options": [
+              "pinakamaliit na yunit ng pamahalaan",
+              "isang bansa",
+              "isang paaralan",
+              "isang malaking lungsod na maraming paaralan"
+            ],
+            "correct_answer": "pinakamaliit na yunit ng pamahalaan"
+          },
+          {
+            "question": "May away sa kalye sa gabi. Sino ang tutulong?",
+            "options": [
+              "tanod",
+              "ingat-yaman",
+              "kalihim"
+            ],
+            "correct_answer": "tanod"
+          },
+          {
+            "question": "Paano mo igagalang ang mga pinuno ng barangay?",
+            "options": [
+              "Sundin ang tuntunin",
+              "Sigawan sila",
+              "Huwag silang pansinin"
+            ],
+            "correct_answer": "Sundin ang tuntunin"
+          },
+          {
+            "question": "May liga ng basketbol para sa kabataan. Sino ang malamang nag-ayos?",
+            "options": [
+              "SK",
+              "tanod",
+              "kalihim"
+            ],
+            "correct_answer": "SK"
+          },
+          {
+            "question": "Bakit mahalaga ang mga pinuno ng barangay?",
+            "options": [
+              "Tumutulong sila sa komunidad",
+              "Naglalaro lang sila",
+              "Wala silang ginagawa",
+              "Para lang magpakuha ng litrato sa barangay"
+            ],
+            "correct_answer": "Tumutulong sila sa komunidad"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🤔 Computer — Not Everything Online Is True\n\nThe internet has many good things, but **some things online are not true**! 🕵️\n\n## 🚩 Watch Out For\n- **Too-good-to-be-true** messages: *\"You won a free phone!\"* 📱\n- **Silly or strange** pictures that look fake\n- Messages that say *\"Share this NOW!\"*\n\n## ✅ What to Do\n1. **Stop** and **think**\n2. **Ask a grown-up** (parent or teacher)\n3. **Don't click** or **share** if you're not sure\n4. Check if a **trusted site** says the same thing\n\n## 💡 Remember\nIf it sounds **too good**, it probably **isn't true**!\n\n**Key words:** true, fake, trusted, grown-up, share",
+        "quiz": [
+          {
+            "question": "Is everything online true?",
+            "options": [
+              "No",
+              "Yes",
+              "Only pictures"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "A message says \"You won a free phone!\" What should you do?",
+            "options": [
+              "Ask a grown-up",
+              "Click it fast",
+              "Give your name"
+            ],
+            "correct_answer": "Ask a grown-up"
+          },
+          {
+            "question": "What should you do FIRST when you see something strange online?",
+            "options": [
+              "Stop and think",
+              "Share it",
+              "Click it",
+              "Send it to all your friends right away"
+            ],
+            "correct_answer": "Stop and think"
+          },
+          {
+            "question": "You see a picture of a pig flying. Is it real?",
+            "options": [
+              "Probably fake",
+              "Surely real",
+              "Pigs can fly"
+            ],
+            "correct_answer": "Probably fake"
+          },
+          {
+            "question": "A message says \"Share this NOW!\" What should you do?",
+            "options": [
+              "Don't share it yet",
+              "Share it with everyone",
+              "Send it to strangers"
+            ],
+            "correct_answer": "Don't share it yet"
+          },
+          {
+            "question": "Who can help you check if something is true?",
+            "options": [
+              "a parent or teacher",
+              "a stranger online",
+              "a pop-up ad",
+              "anyone who sends you a message"
+            ],
+            "correct_answer": "a parent or teacher"
+          },
+          {
+            "question": "If it sounds too good to be true, it is probably ___.",
+            "options": [
+              "not true",
+              "true",
+              "a gift for you"
+            ],
+            "correct_answer": "not true"
+          },
+          {
+            "question": "What is a fake message?",
+            "options": [
+              "a message that is not true",
+              "a happy message",
+              "a message from Mom",
+              "a message with lots of fun pictures"
+            ],
+            "correct_answer": "a message that is not true"
+          },
+          {
+            "question": "Should you share something if you are not sure it is true?",
+            "options": [
+              "No",
+              "Yes",
+              "Only to friends"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "Where can you check facts?",
+            "options": [
+              "a trusted site",
+              "any pop-up",
+              "a game chat"
+            ],
+            "correct_answer": "a trusted site"
+          },
+          {
+            "question": "A video says eating candy makes you fly. What do you think?",
+            "options": [
+              "It is not true.",
+              "It is true.",
+              "Try it now."
+            ],
+            "correct_answer": "It is not true."
+          },
+          {
+            "question": "Why should we not share fake news?",
+            "options": [
+              "It can fool people.",
+              "It is fun.",
+              "It makes us rich.",
+              "It makes everyone very happy all day"
+            ],
+            "correct_answer": "It can fool people."
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏡 GMRC — Pakikipagkaibigan sa Kapitbahay\n\nAng **kapitbahay** ay mga taong nakatira **malapit** sa atin. Mabuting maging **kaibigan** nila! 🤝\n\n## 😊 Paano Maging Mabuting Kapitbahay?\n- **Bumati** — *\"Magandang umaga po!\"*\n- **Ngumiti** at maging **magalang**\n- **Magbahagi** ng pagkain o laruan\n- **Tumulong** kapag kailangan\n- **Huwag mag-ingay** sa gabi\n- **Igalang** ang kanilang gamit at bakuran\n\n## 💡 Bakit Mahalaga?\nKapag magkakaibigan ang magkakapitbahay, **masaya** at **ligtas** ang pamayanan.\n\n**Mahahalagang salita:** kapitbahay, bumati, magbahagi, tumulong",
+        "quiz": [
+          {
+            "question": "Sino ang kapitbahay?",
+            "options": [
+              "taong nakatira malapit sa atin",
+              "taong nasa ibang bansa",
+              "artista sa TV",
+              "taong kilala lang natin sa TV at internet"
+            ],
+            "correct_answer": "taong nakatira malapit sa atin"
+          },
+          {
+            "question": "Nakita mo si Aling Nena sa umaga. Ano ang sasabihin mo?",
+            "options": [
+              "\"Magandang umaga po!\"",
+              "Wala",
+              "\"Alis diyan!\""
+            ],
+            "correct_answer": "\"Magandang umaga po!\""
+          },
+          {
+            "question": "May sobrang suman kayo. Ano ang mabuting gawin?",
+            "options": [
+              "Magbahagi sa kapitbahay",
+              "Itapon",
+              "Itago lahat",
+              "Ibigay lahat sa aso ng kapitbahay"
+            ],
+            "correct_answer": "Magbahagi sa kapitbahay"
+          },
+          {
+            "question": "Alin ang mabuting gawi sa kapitbahay?",
+            "options": [
+              "Tumulong",
+              "Mag-ingay sa gabi",
+              "Pumitas ng bunga nila"
+            ],
+            "correct_answer": "Tumulong"
+          },
+          {
+            "question": "Natutulog na ang kapitbahay. Ano ang dapat gawin?",
+            "options": [
+              "Huwag mag-ingay",
+              "Kumanta nang malakas",
+              "Kumatok sa pinto nila"
+            ],
+            "correct_answer": "Huwag mag-ingay"
+          },
+          {
+            "question": "Nahulog ang bola mo sa bakuran ng kapitbahay. Ano ang gagawin mo?",
+            "options": [
+              "Magpaalam bago kunin",
+              "Umakyat sa bakod",
+              "Iwan na lang doon",
+              "Kunin agad nang hindi nagsasabi kaninuman"
+            ],
+            "correct_answer": "Magpaalam bago kunin"
+          },
+          {
+            "question": "May bagong lipat na bata sa tabi ninyo. Ano ang gagawin mo?",
+            "options": [
+              "Batiin at kaibiganin",
+              "Huwag pansinin",
+              "Pagtawanan siya",
+              "Hintayin siyang lumapit at magpakilala muna"
+            ],
+            "correct_answer": "Batiin at kaibiganin"
+          },
+          {
+            "question": "Mabigat ang dala ni Lolo Ben na kapitbahay. Ano ang gagawin mo?",
+            "options": [
+              "Tulungan siya",
+              "Tingnan lang",
+              "Tumakbo palayo"
+            ],
+            "correct_answer": "Tulungan siya"
+          },
+          {
+            "question": "Ano ang nangyayari kapag magkakaibigan ang magkakapitbahay?",
+            "options": [
+              "Masaya at ligtas ang pamayanan",
+              "Maraming away",
+              "Walang nag-uusap",
+              "Mas maraming ingay at gulo sa kalye"
+            ],
+            "correct_answer": "Masaya at ligtas ang pamayanan"
+          },
+          {
+            "question": "Alin ang HINDI mabuting gawi?",
+            "options": [
+              "Pumitas ng bulaklak nila nang walang paalam",
+              "Bumati",
+              "Ngumiti"
+            ],
+            "correct_answer": "Pumitas ng bulaklak nila nang walang paalam"
+          },
+          {
+            "question": "Paano ka dapat makipag-usap sa kapitbahay na matanda?",
+            "options": [
+              "nang magalang, may po at opo",
+              "nang pasigaw",
+              "nang pabiro",
+              "nang mabilis para matapos agad ang usapan"
+            ],
+            "correct_answer": "nang magalang, may po at opo"
+          },
+          {
+            "question": "Bakit mabuting maging kaibigan ang kapitbahay?",
+            "options": [
+              "Nagtutulungan kayo",
+              "Para may maaway",
+              "Para makahingi lagi"
+            ],
+            "correct_answer": "Nagtutulungan kayo"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **my** (me) · **your** (you) · **his** (a boy) · **her** (a girl) · **our** (we) · **their** (they)\n- Ask: **Whose is it?**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Leo has a bike. It is ___ bike.",
+            "options": [
+              "his",
+              "her",
+              "our"
+            ],
+            "correct_answer": "his"
+          },
+          {
+            "question": "Mama has a fan. It is ___ fan.",
+            "options": [
+              "her",
+              "his",
+              "my"
+            ],
+            "correct_answer": "her"
+          },
+          {
+            "question": "We have a garden. It is ___ garden.",
+            "options": [
+              "our",
+              "their",
+              "his"
+            ],
+            "correct_answer": "our"
+          },
+          {
+            "question": "They have a cat. It is ___ cat.",
+            "options": [
+              "their",
+              "our",
+              "her"
+            ],
+            "correct_answer": "their"
+          },
+          {
+            "question": "I have a book. It is ___ book.",
+            "options": [
+              "my",
+              "your",
+              "his"
+            ],
+            "correct_answer": "my"
+          },
+          {
+            "question": "Is this ___ cap? (talking to a friend)",
+            "options": [
+              "your",
+              "my",
+              "their"
+            ],
+            "correct_answer": "your"
+          },
+          {
+            "question": "Which question helps you pick the right word?",
+            "options": [
+              "Whose is it?",
+              "What time is it?",
+              "How old is it?"
+            ],
+            "correct_answer": "Whose is it?"
+          },
+          {
+            "question": "Which word means it belongs to a girl?",
+            "options": [
+              "her",
+              "his",
+              "our"
+            ],
+            "correct_answer": "her"
+          },
+          {
+            "question": "Which word means it belongs to a boy?",
+            "options": [
+              "his",
+              "her",
+              "their"
+            ],
+            "correct_answer": "his"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "That is our school.",
+              "That is we school.",
+              "That is us school."
+            ],
+            "correct_answer": "That is our school."
+          },
+          {
+            "question": "Tito and Tita have a car. Which is correct?",
+            "options": [
+              "It is their car.",
+              "It is her car.",
+              "It is my car."
+            ],
+            "correct_answer": "It is their car."
+          },
+          {
+            "question": "Which word is NOT a possessive pronoun?",
+            "options": [
+              "jump",
+              "my",
+              "their"
+            ],
+            "correct_answer": "jump"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- Similar fractions have the **same bottom number**\n- **Bigger top number = bigger fraction**\n- Order by the top numbers\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is bigger, 2/6 or 5/6?",
+            "options": [
+              "5/6",
+              "2/6",
+              "They are the same."
+            ],
+            "correct_answer": "5/6"
+          },
+          {
+            "question": "Which is smaller, 3/4 or 1/4?",
+            "options": [
+              "1/4",
+              "3/4",
+              "They are the same."
+            ],
+            "correct_answer": "1/4"
+          },
+          {
+            "question": "Choose the sign: 4/7 ___ 6/7",
+            "options": [
+              "<",
+              ">",
+              "="
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "Choose the sign: 5/8 ___ 2/8",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Choose the sign: 2/3 ___ 2/3",
+            "options": [
+              "=",
+              "<",
+              ">"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Which is the BIGGEST?",
+            "options": [
+              "5/6",
+              "2/6",
+              "3/6",
+              "1/6"
+            ],
+            "correct_answer": "5/6"
+          },
+          {
+            "question": "Which is the SMALLEST?",
+            "options": [
+              "1/8",
+              "7/8",
+              "4/8",
+              "6/8"
+            ],
+            "correct_answer": "1/8"
+          },
+          {
+            "question": "Order from least to greatest: 4/5, 2/5, 3/5",
+            "options": [
+              "2/5, 3/5, 4/5",
+              "4/5, 3/5, 2/5",
+              "3/5, 2/5, 4/5"
+            ],
+            "correct_answer": "2/5, 3/5, 4/5"
+          },
+          {
+            "question": "Which list goes from greatest to least?",
+            "options": [
+              "6/7, 4/7, 2/7",
+              "2/7, 4/7, 6/7",
+              "4/7, 2/7, 6/7"
+            ],
+            "correct_answer": "6/7, 4/7, 2/7"
+          },
+          {
+            "question": "Mia drank 3/4 of a glass. Leo drank 2/4. Who drank more?",
+            "options": [
+              "Mia",
+              "Leo",
+              "They drank the same."
+            ],
+            "correct_answer": "Mia"
+          },
+          {
+            "question": "Which pair are similar fractions?",
+            "options": [
+              "1/5 and 3/5",
+              "1/5 and 1/3",
+              "2/4 and 2/6"
+            ],
+            "correct_answer": "1/5 and 3/5"
+          },
+          {
+            "question": "To compare similar fractions, look at the ___.",
+            "options": [
+              "top numbers",
+              "bottom numbers",
+              "colors"
+            ],
+            "correct_answer": "top numbers"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Dito** — malapit sa nagsasalita\n- **Diyan** — malapit sa kausap\n- **Doon** — malayo sa dalawa\n- Lugar ang itinuturo nila\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Nasa tabi mo ang laruan. Alin ang tama?",
+            "options": [
+              "Dito ang laruan.",
+              "Doon ang laruan.",
+              "Diyan ang laruan."
+            ],
+            "correct_answer": "Dito ang laruan."
+          },
+          {
+            "question": "Nasa malayong puno ang ibon. Alin ang tama?",
+            "options": [
+              "Doon ang ibon.",
+              "Dito ang ibon.",
+              "Diyan ang ibon."
+            ],
+            "correct_answer": "Doon ang ibon."
+          },
+          {
+            "question": "Nasa tabi ng kausap mo ang aso. Alin ang tama?",
+            "options": [
+              "Diyan ang aso.",
+              "Dito ang aso.",
+              "Doon ang aso.",
+              "Doon sa malayong bukid ang aso."
+            ],
+            "correct_answer": "Diyan ang aso."
+          },
+          {
+            "question": "\"Halika ___ sa tabi ko.\"",
+            "options": [
+              "dito",
+              "doon",
+              "diyan"
+            ],
+            "correct_answer": "dito"
+          },
+          {
+            "question": "\"Maghintay ka lang ___ sa kinatatayuan mo.\"",
+            "options": [
+              "diyan",
+              "dito",
+              "doon",
+              "doon sa kabilang kalye"
+            ],
+            "correct_answer": "diyan"
+          },
+          {
+            "question": "\"___ sa malayong isla nakatira ang lola ko.\"",
+            "options": [
+              "Doon",
+              "Dito",
+              "Diyan"
+            ],
+            "correct_answer": "Doon"
+          },
+          {
+            "question": "Ano ang tinutukoy ng dito, diyan at doon?",
+            "options": [
+              "lugar",
+              "tao",
+              "bagay",
+              "kulay"
+            ],
+            "correct_answer": "lugar"
+          },
+          {
+            "question": "Nasa tabi ng kausap mo ang payong. Alin ang tamang salita?",
+            "options": [
+              "diyan",
+              "dito",
+              "doon",
+              "sa malayong bundok"
+            ],
+            "correct_answer": "diyan"
+          },
+          {
+            "question": "Alin ang malayo sa nagsasalita at kausap?",
+            "options": [
+              "doon",
+              "dito",
+              "diyan"
+            ],
+            "correct_answer": "doon"
+          },
+          {
+            "question": "Alin ang HINDI pamatlig na panlunan?",
+            "options": [
+              "takbo",
+              "dito",
+              "doon",
+              "dito sa tabi ko"
+            ],
+            "correct_answer": "takbo"
+          },
+          {
+            "question": "Alin ang tamang pangungusap?",
+            "options": [
+              "Dito tayo kumain sa mesa natin.",
+              "Dito tayo sa malayong bundok.",
+              "Doon ang lapis sa kamay ko."
+            ],
+            "correct_answer": "Dito tayo kumain sa mesa natin."
+          },
+          {
+            "question": "Ano ang kaibahan ng \"ito\" sa \"dito\"?",
+            "options": [
+              "Bagay ang ito, lugar ang dito",
+              "Pareho sila",
+              "Tao ang dito"
+            ],
+            "correct_answer": "Bagay ang ito, lugar ang dito"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- Air is a **gas** · it is **invisible**\n- Gases have **no shape** and **spread out**\n- We know air is there: balloons, wind, bubbles\n- We **breathe** air\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What kind of matter is air?",
+            "options": [
+              "gas",
+              "solid",
+              "liquid"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Which shows that air is there?",
+            "options": [
+              "A flag waves.",
+              "A rock sits still.",
+              "A cup is on the table."
+            ],
+            "correct_answer": "A flag waves."
+          },
+          {
+            "question": "Why does a balloon get bigger?",
+            "options": [
+              "Air fills it.",
+              "Water fills it.",
+              "Sand fills it."
+            ],
+            "correct_answer": "Air fills it."
+          },
+          {
+            "question": "What does \"invisible\" mean?",
+            "options": [
+              "cannot be seen",
+              "very big",
+              "very loud"
+            ],
+            "correct_answer": "cannot be seen"
+          },
+          {
+            "question": "Which needs air to work?",
+            "options": [
+              "a kite",
+              "a rock",
+              "a spoon"
+            ],
+            "correct_answer": "a kite"
+          },
+          {
+            "question": "Smoke fills a whole room. This shows gases ___.",
+            "options": [
+              "spread out",
+              "stay still",
+              "have a shape"
+            ],
+            "correct_answer": "spread out"
+          },
+          {
+            "question": "What do people and animals need air for?",
+            "options": [
+              "breathing",
+              "drawing",
+              "reading"
+            ],
+            "correct_answer": "breathing"
+          },
+          {
+            "question": "What is moving air called?",
+            "options": [
+              "wind",
+              "rain",
+              "soil"
+            ],
+            "correct_answer": "wind"
+          },
+          {
+            "question": "Which is a gas?",
+            "options": [
+              "air",
+              "milk",
+              "ice"
+            ],
+            "correct_answer": "air"
+          },
+          {
+            "question": "Why do bubbles rise in water?",
+            "options": [
+              "Air is inside them.",
+              "Rocks are inside them.",
+              "They are heavy."
+            ],
+            "correct_answer": "Air is inside them."
+          },
+          {
+            "question": "Which dries faster on a windy day?",
+            "options": [
+              "wet clothes",
+              "a dry rock",
+              "a dry book"
+            ],
+            "correct_answer": "wet clothes"
+          },
+          {
+            "question": "Is an \"empty\" bottle really empty?",
+            "options": [
+              "No, it has air.",
+              "Yes, it has nothing.",
+              "No, it has water."
+            ],
+            "correct_answer": "No, it has air."
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- **Punong Barangay (Kapitan)** — namumuno\n- **Kagawad** — tumutulong, gumagawa ng tuntunin\n- **SK Chairperson** — pinuno ng kabataan\n- **Tanod** — kaligtasan\n- **Kalihim** — tala · **Ingat-yaman** — pera\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang Kapitan ng barangay?",
+            "options": [
+              "Punong Barangay",
+              "tanod",
+              "kagawad",
+              "kagawad na pinakamatanda sa lahat"
+            ],
+            "correct_answer": "Punong Barangay"
+          },
+          {
+            "question": "Ano ang ginagawa ng tanod?",
+            "options": [
+              "nagbabantay",
+              "nagluluto",
+              "nagtuturo",
+              "nagbebenta ng gulay sa palengke"
+            ],
+            "correct_answer": "nagbabantay"
+          },
+          {
+            "question": "Ano ang ginagawa ng kagawad?",
+            "options": [
+              "gumagawa ng tuntunin",
+              "nagbebenta ng isda",
+              "nagmamaneho ng bus",
+              "nagbabantay ng tindahan tuwing gabi"
+            ],
+            "correct_answer": "gumagawa ng tuntunin"
+          },
+          {
+            "question": "Sino ang tumutulong sa mga kabataan?",
+            "options": [
+              "SK Chairperson",
+              "ingat-yaman",
+              "tanod",
+              "ingat-yaman ng paaralan sa bayan"
+            ],
+            "correct_answer": "SK Chairperson"
+          },
+          {
+            "question": "Ano ang ginagawa ng ingat-yaman?",
+            "options": [
+              "nag-iingat ng pera",
+              "nagbabantay sa gabi",
+              "naglilinis ng kalye"
+            ],
+            "correct_answer": "nag-iingat ng pera"
+          },
+          {
+            "question": "Ano ang ginagawa ng kalihim?",
+            "options": [
+              "nagsusulat ng tala",
+              "nagbabantay",
+              "naglalaro",
+              "nagbabantay sa kalye tuwing gabi"
+            ],
+            "correct_answer": "nagsusulat ng tala"
+          },
+          {
+            "question": "Saan nagtatrabaho ang mga pinuno ng barangay?",
+            "options": [
+              "barangay hall",
+              "palengke",
+              "ospital",
+              "sa bahay ng pinakamayamang pamilya"
+            ],
+            "correct_answer": "barangay hall"
+          },
+          {
+            "question": "May nawawalang bata sa barangay. Sino ang unang tutulong maghanap?",
+            "options": [
+              "tanod",
+              "kalihim",
+              "ingat-yaman"
+            ],
+            "correct_answer": "tanod"
+          },
+          {
+            "question": "Sino ang pinakamataas na pinuno ng barangay?",
+            "options": [
+              "Punong Barangay",
+              "kagawad",
+              "tanod",
+              "tanod na pinakamalakas sa barangay"
+            ],
+            "correct_answer": "Punong Barangay"
+          },
+          {
+            "question": "Paano ka makatutulong sa barangay?",
+            "options": [
+              "Sumunod sa tuntunin",
+              "Magkalat",
+              "Mag-ingay sa gabi"
+            ],
+            "correct_answer": "Sumunod sa tuntunin"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng SK?",
+            "options": [
+              "Sangguniang Kabataan",
+              "Samahan ng Kusinero",
+              "Sentro ng Kalusugan",
+              "Samahan ng mga Kalaro sa barangay"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Bakit natin iginagalang ang mga pinuno ng barangay?",
+            "options": [
+              "Naglilingkod sila sa atin",
+              "Mayaman sila",
+              "Matangkad sila"
+            ],
+            "correct_answer": "Naglilingkod sila sa atin"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- **Not everything online is true**\n- Stop and think · ask a grown-up · don't click or share if unsure\n- Too good to be true? Probably **not true**!\n\nStay smart! 🌟",
+        "quiz": [
+          {
+            "question": "A pop-up says \"Click here for free coins!\" What should you do?",
+            "options": [
+              "Ask a grown-up first",
+              "Click it",
+              "Type your password"
+            ],
+            "correct_answer": "Ask a grown-up first"
+          },
+          {
+            "question": "Which is probably NOT true?",
+            "options": [
+              "\"A cat can talk like a person!\"",
+              "\"Cats like to sleep.\"",
+              "\"Cats have four legs.\""
+            ],
+            "correct_answer": "\"A cat can talk like a person!\""
+          },
+          {
+            "question": "What should you do before sharing something online?",
+            "options": [
+              "Check if it is true",
+              "Share it fast",
+              "Add more emojis",
+              "Wait one day, then share it with all"
+            ],
+            "correct_answer": "Check if it is true"
+          },
+          {
+            "question": "Who is a good person to ask about something online?",
+            "options": [
+              "Mom or Dad",
+              "a stranger",
+              "a game ad"
+            ],
+            "correct_answer": "Mom or Dad"
+          },
+          {
+            "question": "What do we call a message that is not true?",
+            "options": [
+              "fake",
+              "real",
+              "fun"
+            ],
+            "correct_answer": "fake"
+          },
+          {
+            "question": "A message says \"Share or bad luck will come!\" Is it true?",
+            "options": [
+              "No",
+              "Yes",
+              "Maybe on Fridays"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "What should you do if you are not sure something is true?",
+            "options": [
+              "Don't share it",
+              "Share it anyway",
+              "Send it to everyone"
+            ],
+            "correct_answer": "Don't share it"
+          },
+          {
+            "question": "Which site is more trusted for news?",
+            "options": [
+              "a known news site",
+              "a random pop-up",
+              "a strange chat",
+              "a chat from someone you don't know"
+            ],
+            "correct_answer": "a known news site"
+          },
+          {
+            "question": "If something sounds too good to be true, what is it probably?",
+            "options": [
+              "not true",
+              "true",
+              "a prize"
+            ],
+            "correct_answer": "not true"
+          },
+          {
+            "question": "Why should we stop and think online?",
+            "options": [
+              "To stay safe",
+              "To go faster",
+              "To get bored"
+            ],
+            "correct_answer": "To stay safe"
+          },
+          {
+            "question": "A video shows a fish riding a bike. What do you think?",
+            "options": [
+              "It is fake.",
+              "It is real.",
+              "Fish ride bikes."
+            ],
+            "correct_answer": "It is fake."
+          },
+          {
+            "question": "What happens when people share fake news?",
+            "options": [
+              "Many people get fooled.",
+              "Everyone learns the truth.",
+              "Nothing happens."
+            ],
+            "correct_answer": "Many people get fooled."
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Bumati, ngumiti, magbahagi, tumulong\n- Huwag mag-ingay sa gabi\n- Igalang ang gamit at bakuran nila\n- Masaya at ligtas ang pamayanan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Paano bumati sa kapitbahay sa hapon?",
+            "options": [
+              "\"Magandang hapon po!\"",
+              "\"Hoy!\"",
+              "Wala"
+            ],
+            "correct_answer": "\"Magandang hapon po!\""
+          },
+          {
+            "question": "May sakit ang kapitbahay. Ano ang mabuting gawin?",
+            "options": [
+              "Dalhan ng prutas kasama si Nanay",
+              "Mag-ingay sa tapat nila",
+              "Huwag silang pansinin",
+              "Tumambay sa tapat ng bahay nila buong araw"
+            ],
+            "correct_answer": "Dalhan ng prutas kasama si Nanay"
+          },
+          {
+            "question": "Alin ang mabuting kapitbahay?",
+            "options": [
+              "Tumutulong",
+              "Nag-iingay sa gabi",
+              "Nagtatapon ng basura sa bakuran nila"
+            ],
+            "correct_answer": "Tumutulong"
+          },
+          {
+            "question": "Gusto mong pumitas ng mangga sa puno ng kapitbahay. Ano ang dapat gawin?",
+            "options": [
+              "Magpaalam muna",
+              "Pumitas agad",
+              "Akyatin ang bakod"
+            ],
+            "correct_answer": "Magpaalam muna"
+          },
+          {
+            "question": "Alin ang paggalang sa kapitbahay?",
+            "options": [
+              "Huwag mag-ingay sa gabi",
+              "Magpatugtog nang malakas",
+              "Maglaro sa bakuran nila nang walang paalam"
+            ],
+            "correct_answer": "Huwag mag-ingay sa gabi"
+          },
+          {
+            "question": "Nalaglag ang sampay ng kapitbahay. Ano ang gagawin mo?",
+            "options": [
+              "Pulutin at ibalik",
+              "Tapakan",
+              "Iwan lang",
+              "Iuwi at gamitin na lang ninyo sa bahay"
+            ],
+            "correct_answer": "Pulutin at ibalik"
+          },
+          {
+            "question": "Bakit tayo nagbabahagi sa kapitbahay?",
+            "options": [
+              "Para magkaibigan tayo",
+              "Para magyabang",
+              "Para may utang sila",
+              "Para bayaran nila tayo ng mas malaking regalo"
+            ],
+            "correct_answer": "Para magkaibigan tayo"
+          },
+          {
+            "question": "May bagong lipat na pamilya sa kalye ninyo. Ano ang mabuting gawin?",
+            "options": [
+              "Batiin sila",
+              "Pagtawanan sila",
+              "Huwag silang kausapin"
+            ],
+            "correct_answer": "Batiin sila"
+          },
+          {
+            "question": "Ano ang mararamdaman ng kapitbahay kapag binati mo siya?",
+            "options": [
+              "masaya",
+              "galit",
+              "takot"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Alin ang HINDI dapat gawin sa kapitbahay?",
+            "options": [
+              "Sirain ang halaman nila",
+              "Bumati",
+              "Tumulong"
+            ],
+            "correct_answer": "Sirain ang halaman nila"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa kapitbahay?",
+            "options": [
+              "Magbuhat ng magaan na gamit",
+              "Mag-ingay",
+              "Magtago",
+              "Maglaro sa bakuran nila nang walang paalam"
+            ],
+            "correct_answer": "Magbuhat ng magaan na gamit"
+          },
+          {
+            "question": "Ano ang bunga ng mabuting pakikipagkapwa sa kapitbahay?",
+            "options": [
+              "masayang pamayanan",
+              "maraming away",
+              "malungkot na kalye"
+            ],
+            "correct_answer": "masayang pamayanan"
+          }
+        ]
+      }
+    }
+  }
+}

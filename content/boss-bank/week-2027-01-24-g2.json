@@ -1,0 +1,484 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-24",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Possessive Pronouns",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Carlo has a top. It is ___ top.",
+          "options": [
+            "his",
+            "her",
+            "our",
+            "their"
+          ],
+          "correct_answer": "his"
+        },
+        {
+          "tier": 1,
+          "question": "Ate has a comb. It is ___ comb.",
+          "options": [
+            "her",
+            "his",
+            "my",
+            "our"
+          ],
+          "correct_answer": "her"
+        },
+        {
+          "tier": 2,
+          "question": "We have a sari-sari store. It is ___ store.",
+          "options": [
+            "our",
+            "their",
+            "his",
+            "your"
+          ],
+          "correct_answer": "our"
+        },
+        {
+          "tier": 2,
+          "question": "The kids have a tree house. It is ___ tree house.",
+          "options": [
+            "their",
+            "our",
+            "her",
+            "my"
+          ],
+          "correct_answer": "their"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence is correct?",
+          "options": [
+            "Is this your umbrella?",
+            "Is this you umbrella?",
+            "Is this yours umbrella?",
+            "Is this the you umbrella of yours?"
+          ],
+          "correct_answer": "Is this your umbrella?"
+        },
+        {
+          "tier": 3,
+          "question": "Which word is a possessive pronoun?",
+          "options": [
+            "their",
+            "they",
+            "them",
+            "the people over there"
+          ],
+          "correct_answer": "their"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Comparing and Ordering Similar Fractions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is bigger, 2/4 or 3/4?",
+          "options": [
+            "3/4",
+            "2/4",
+            "They are the same."
+          ],
+          "correct_answer": "3/4"
+        },
+        {
+          "tier": 1,
+          "question": "Choose the sign: 1/6 ___ 4/6",
+          "options": [
+            "<",
+            ">",
+            "="
+          ],
+          "correct_answer": "<"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the BIGGEST?",
+          "options": [
+            "7/8",
+            "3/8",
+            "5/8",
+            "1/8"
+          ],
+          "correct_answer": "7/8"
+        },
+        {
+          "tier": 2,
+          "question": "Choose the sign: 6/9 ___ 6/9",
+          "options": [
+            "=",
+            ">",
+            "<"
+          ],
+          "correct_answer": "="
+        },
+        {
+          "tier": 3,
+          "question": "Order from least to greatest: 5/7, 2/7, 6/7",
+          "options": [
+            "2/7, 5/7, 6/7",
+            "6/7, 5/7, 2/7",
+            "5/7, 2/7, 6/7"
+          ],
+          "correct_answer": "2/7, 5/7, 6/7"
+        },
+        {
+          "tier": 3,
+          "question": "Lea ate 4/6 of a cake. Rey ate 1/6. Who ate less?",
+          "options": [
+            "Rey",
+            "Lea",
+            "They ate the same.",
+            "Lea, because 4 is a bigger number"
+          ],
+          "correct_answer": "Rey"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pamatlig na Panlunan: Dito, Diyan, Doon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Hawak mo ang bola. Saan ang bola?",
+          "options": [
+            "dito",
+            "diyan",
+            "doon"
+          ],
+          "correct_answer": "dito"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang malayo sa nagsasalita at kausap?",
+          "options": [
+            "doon",
+            "dito",
+            "diyan",
+            "dito sa tabi ko"
+          ],
+          "correct_answer": "doon"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ilapag mo ang plato ___ sa harap mo.\"",
+          "options": [
+            "diyan",
+            "dito",
+            "doon"
+          ],
+          "correct_answer": "diyan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang itinuturo ng dito, diyan at doon?",
+          "options": [
+            "lugar",
+            "tao",
+            "kulay",
+            "oras ng pagkain"
+          ],
+          "correct_answer": "lugar"
+        },
+        {
+          "tier": 3,
+          "question": "Nasa malayong dagat ang bangka. Alin ang tama?",
+          "options": [
+            "Doon ang bangka.",
+            "Dito ang bangka.",
+            "Diyan ang bangka."
+          ],
+          "correct_answer": "Doon ang bangka."
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang gamit ng \"dito\"?",
+          "options": [
+            "Dito ka umupo sa tabi ko.",
+            "Dito ang buwan sa langit.",
+            "Dito ang bahay sa malayong bayan."
+          ],
+          "correct_answer": "Dito ka umupo sa tabi ko."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Air Is All Around Us (Gases)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Air is a ___.",
+          "options": [
+            "gas",
+            "solid",
+            "liquid"
+          ],
+          "correct_answer": "gas"
+        },
+        {
+          "tier": 1,
+          "question": "What makes a pinwheel spin?",
+          "options": [
+            "wind",
+            "rocks",
+            "water from a cup"
+          ],
+          "correct_answer": "wind"
+        },
+        {
+          "tier": 2,
+          "question": "Can we see air?",
+          "options": [
+            "No",
+            "Yes",
+            "Only at night",
+            "Yes, it is light blue like the sky"
+          ],
+          "correct_answer": "No"
+        },
+        {
+          "tier": 2,
+          "question": "What fills a balloon when you blow into it?",
+          "options": [
+            "air",
+            "water",
+            "sand"
+          ],
+          "correct_answer": "air"
+        },
+        {
+          "tier": 3,
+          "question": "A nice smell spreads to the whole room. What does this show?",
+          "options": [
+            "Gases spread out.",
+            "Gases stay still.",
+            "Gases have a shape."
+          ],
+          "correct_answer": "Gases spread out."
+        },
+        {
+          "tier": 3,
+          "question": "Why do we need air?",
+          "options": [
+            "to breathe",
+            "to see colors",
+            "to hear songs",
+            "to make our hair grow longer"
+          ],
+          "correct_answer": "to breathe"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Pinuno ng Barangay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa pinuno ng buong barangay?",
+          "options": [
+            "Kapitan",
+            "Pangulo",
+            "Guro"
+          ],
+          "correct_answer": "Kapitan"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang nagbabantay para sa kaligtasan?",
+          "options": [
+            "tanod",
+            "kalihim",
+            "ingat-yaman",
+            "kagawad na nagsusulat ng tuntunin"
+          ],
+          "correct_answer": "tanod"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang gumagawa ng tuntunin ng barangay?",
+          "options": [
+            "kagawad",
+            "tindera",
+            "drayber",
+            "tanod na nagbabantay sa gabi"
+          ],
+          "correct_answer": "kagawad"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang may hawak ng pera ng barangay?",
+          "options": [
+            "ingat-yaman",
+            "tanod",
+            "SK"
+          ],
+          "correct_answer": "ingat-yaman"
+        },
+        {
+          "tier": 3,
+          "question": "May paligsahan sa pagguhit para sa mga bata. Sino ang malamang nag-ayos?",
+          "options": [
+            "SK",
+            "tanod",
+            "kalihim",
+            "ingat-yaman na nag-iingat ng pera"
+          ],
+          "correct_answer": "SK"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo maipapakita ang paggalang sa mga pinuno ng barangay?",
+          "options": [
+            "Sumunod sa tuntunin",
+            "Magkalat",
+            "Sigawan sila",
+            "Huwag pansinin ang mga paalala nila"
+          ],
+          "correct_answer": "Sumunod sa tuntunin"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Not Everything Online Is True",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Is everything online true?",
+          "options": [
+            "No",
+            "Yes",
+            "Only videos"
+          ],
+          "correct_answer": "No"
+        },
+        {
+          "tier": 1,
+          "question": "Who can help you check if something online is true?",
+          "options": [
+            "a grown-up",
+            "a stranger",
+            "a pop-up",
+            "anyone in a game chat"
+          ],
+          "correct_answer": "a grown-up"
+        },
+        {
+          "tier": 2,
+          "question": "A message says \"You won ₱1,000! Click now!\" What should you do?",
+          "options": [
+            "Ask a grown-up",
+            "Click it",
+            "Give your name",
+            "Send it to all your classmates"
+          ],
+          "correct_answer": "Ask a grown-up"
+        },
+        {
+          "tier": 2,
+          "question": "What do we call a message that is not true?",
+          "options": [
+            "fake",
+            "real",
+            "kind"
+          ],
+          "correct_answer": "fake"
+        },
+        {
+          "tier": 3,
+          "question": "You are not sure a story online is true. What should you do?",
+          "options": [
+            "Don't share it",
+            "Share it",
+            "Add to it",
+            "Send it to everyone you know"
+          ],
+          "correct_answer": "Don't share it"
+        },
+        {
+          "tier": 3,
+          "question": "Which is probably fake?",
+          "options": [
+            "\"Dogs can fly to the Moon!\"",
+            "\"Dogs like bones.\"",
+            "\"Dogs can bark.\""
+          ],
+          "correct_answer": "\"Dogs can fly to the Moon!\""
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikipagkaibigan sa Kapitbahay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang kapitbahay?",
+          "options": [
+            "nakatira malapit sa atin",
+            "nasa ibang bansa",
+            "artista",
+            "taong kilala lang natin sa TV"
+          ],
+          "correct_answer": "nakatira malapit sa atin"
+        },
+        {
+          "tier": 1,
+          "question": "Nakita mo ang kapitbahay sa umaga. Ano ang sasabihin mo?",
+          "options": [
+            "\"Magandang umaga po!\"",
+            "Wala",
+            "\"Hoy!\""
+          ],
+          "correct_answer": "\"Magandang umaga po!\""
+        },
+        {
+          "tier": 2,
+          "question": "Natutulog na ang kapitbahay. Ano ang dapat gawin?",
+          "options": [
+            "Huwag mag-ingay",
+            "Kumanta nang malakas",
+            "Kumatok sa pinto"
+          ],
+          "correct_answer": "Huwag mag-ingay"
+        },
+        {
+          "tier": 2,
+          "question": "Nahulog ang bola mo sa bakuran nila. Ano ang gagawin mo?",
+          "options": [
+            "Magpaalam",
+            "Umakyat sa bakod",
+            "Iwan na lang",
+            "Kunin agad nang hindi nagsasabi"
+          ],
+          "correct_answer": "Magpaalam"
+        },
+        {
+          "tier": 3,
+          "question": "May bagong lipat na bata sa tabi ninyo. Ano ang mabuting gawin?",
+          "options": [
+            "Kaibiganin siya",
+            "Pagtawanan",
+            "Huwag pansinin",
+            "Hintayin siyang lumapit at magpakilala muna"
+          ],
+          "correct_answer": "Kaibiganin siya"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang bunga ng pagkakaibigan ng magkakapitbahay?",
+          "options": [
+            "masaya at ligtas na pamayanan",
+            "maraming away",
+            "tahimik na galit"
+          ],
+          "correct_answer": "masaya at ligtas na pamayanan"
+        }
+      ]
+    }
+  }
+}
