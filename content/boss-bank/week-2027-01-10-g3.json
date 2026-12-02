@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-10",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Root Words and Prefixes (un-, re-)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the root word of \"unhappy\"?",
+          "options": [
+            "happy",
+            "un",
+            "unha",
+            "happily"
+          ],
+          "correct_answer": "happy"
+        },
+        {
+          "tier": 1,
+          "question": "Which word means \"build again\"?",
+          "options": [
+            "rebuild",
+            "unbuild",
+            "builder",
+            "building"
+          ],
+          "correct_answer": "rebuild"
+        },
+        {
+          "tier": 2,
+          "question": "Which prefix would you add to \"tie\" to mean the opposite?",
+          "options": [
+            "un-",
+            "re-",
+            "-ing",
+            "-ful"
+          ],
+          "correct_answer": "un-"
+        },
+        {
+          "tier": 2,
+          "question": "\"The cup is uneven.\" What does \"uneven\" mean?",
+          "options": [
+            "not even",
+            "even again",
+            "very even",
+            "even before"
+          ],
+          "correct_answer": "not even"
+        },
+        {
+          "tier": 3,
+          "question": "Which word does NOT have a prefix?",
+          "options": [
+            "uncle",
+            "undo",
+            "unwrap",
+            "untie"
+          ],
+          "correct_answer": "uncle"
+        },
+        {
+          "tier": 3,
+          "question": "Sam forgot to save his story and had to type it again. Which word tells what he did?",
+          "options": [
+            "retyped it",
+            "untyped it",
+            "typing it",
+            "typist it"
+          ],
+          "correct_answer": "retyped it"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Dividing by 10, 100 and 1,000",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is 90 ÷ 10?",
+          "options": [
+            "9",
+            "90",
+            "900",
+            "19"
+          ],
+          "correct_answer": "9"
+        },
+        {
+          "tier": 1,
+          "question": "What is 5,000 ÷ 1,000?",
+          "options": [
+            "5",
+            "50",
+            "500",
+            "5,000"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 2,
+          "question": "What is 3,400 ÷ 100?",
+          "options": [
+            "34",
+            "340",
+            "3",
+            "304"
+          ],
+          "correct_answer": "34"
+        },
+        {
+          "tier": 2,
+          "question": "₱800 is shared equally by 10 friends. How much does each friend get?",
+          "options": [
+            "₱80",
+            "₱8",
+            "₱810",
+            "₱790"
+          ],
+          "correct_answer": "₱80"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the same as 4,000 ÷ 100?",
+          "options": [
+            "400 ÷ 10",
+            "40 ÷ 10",
+            "4,000 ÷ 10",
+            "4 ÷ 10"
+          ],
+          "correct_answer": "400 ÷ 10"
+        },
+        {
+          "tier": 3,
+          "question": "A bakery made 7,000 pandesal and packed 100 in each bag. How many bags?",
+          "options": [
+            "70",
+            "7",
+            "700",
+            "6,900"
+          ],
+          "correct_answer": "70"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Salitang-ugat at Panlapi",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang salitang-ugat ng \"umiyak\"?",
+          "options": [
+            "iyak",
+            "um",
+            "umi",
+            "iyakan"
+          ],
+          "correct_answer": "iyak"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa panlaping nasa GITNA ng salita?",
+          "options": [
+            "gitlapi",
+            "unlapi",
+            "hulapi",
+            "salitang-ugat"
+          ],
+          "correct_answer": "gitlapi"
+        },
+        {
+          "tier": 2,
+          "question": "Aling salita ang may hulapi na -an?",
+          "options": [
+            "sayawan",
+            "sumayaw",
+            "magsayaw",
+            "sayaw"
+          ],
+          "correct_answer": "sayawan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang panlapi sa \"matulog\"?",
+          "options": [
+            "ma-",
+            "tulog",
+            "-og",
+            "-um-"
+          ],
+          "correct_answer": "ma-"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pangkat ang may PAREHONG salitang-ugat?",
+          "options": [
+            "linis, maglinis, linisan",
+            "linis, laba, luto",
+            "takbo, tulog, tawa",
+            "basa, sulat, kain"
+          ],
+          "correct_answer": "linis, maglinis, linisan"
+        },
+        {
+          "tier": 3,
+          "question": "\"Bumili kami sa tindahan.\" Ano ang ibig sabihin ng \"tindahan\"?",
+          "options": [
+            "lugar kung saan nagtitinda",
+            "taong mahilig mamili",
+            "isang uri ng pagkain",
+            "oras ng pamimili sa gabi"
+          ],
+          "correct_answer": "lugar kung saan nagtitinda"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Weather Can Be Dangerous",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is dangerous weather?",
+          "options": [
+            "typhoon",
+            "light breeze",
+            "clear sky",
+            "soft drizzle"
+          ],
+          "correct_answer": "typhoon"
+        },
+        {
+          "tier": 1,
+          "question": "Who tells us a typhoon is coming in the Philippines?",
+          "options": [
+            "PAGASA",
+            "the mailman",
+            "the baker",
+            "the bus driver"
+          ],
+          "correct_answer": "PAGASA"
+        },
+        {
+          "tier": 2,
+          "question": "Why is lightning dangerous?",
+          "options": [
+            "It can strike and hurt people",
+            "It makes the air cold",
+            "It turns water into ice",
+            "It makes plants grow fast"
+          ],
+          "correct_answer": "It can strike and hurt people"
+        },
+        {
+          "tier": 2,
+          "question": "Which belongs in a family go bag?",
+          "options": [
+            "first-aid kit",
+            "a big mirror",
+            "a heavy rice cooker",
+            "a glass fish tank"
+          ],
+          "correct_answer": "first-aid kit"
+        },
+        {
+          "tier": 3,
+          "question": "The street is flooded, but Tom wants to play in the water. What should he do?",
+          "options": [
+            "Stay away and play indoors",
+            "Swim in it with friends",
+            "Walk in it without slippers",
+            "Splash in it until dark"
+          ],
+          "correct_answer": "Stay away and play indoors"
+        },
+        {
+          "tier": 3,
+          "question": "It is noon and very hot. Which plan is SAFEST for a class game?",
+          "options": [
+            "Play under the shade with water",
+            "Run in the sun for an hour",
+            "Wear jackets and keep running",
+            "Skip water so you finish faster"
+          ],
+          "correct_answer": "Play under the shade with water"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Katangian ng Mabuting Mamamayang Bata",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa ng batang MAGALANG?",
+          "options": [
+            "gumagamit ng po at opo",
+            "sumisigaw sa nakatatanda",
+            "hindi pumapansin sa bisita",
+            "tumatalikod kapag kinakausap"
+          ],
+          "correct_answer": "gumagamit ng po at opo"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang katangian ng batang matulungin?",
+          "options": [
+            "tumutulong sa iba",
+            "nagtatago ng gamit",
+            "nanunukso sa kaklase",
+            "umiiwas sa gawain"
+          ],
+          "correct_answer": "tumutulong sa iba"
+        },
+        {
+          "tier": 2,
+          "question": "Sinabi ng guro na bawal tumakbo sa pasilyo. Ano ang gagawin ng batang masunurin?",
+          "options": [
+            "Maglakad nang maayos",
+            "Tumakbo kapag walang guro",
+            "Tumakbo nang mas mabilis",
+            "Itulak ang mga kaklase"
+          ],
+          "correct_answer": "Maglakad nang maayos"
+        },
+        {
+          "tier": 2,
+          "question": "Aling gawain ang nagpapakita ng pagiging makakalikasan?",
+          "options": [
+            "Pagtatanim ng puno",
+            "Pagsunog ng basura",
+            "Pagtatapon sa kanal",
+            "Pagpitas ng bulaklak sa parke"
+          ],
+          "correct_answer": "Pagtatanim ng puno"
+        },
+        {
+          "tier": 3,
+          "question": "Sobra ang sukling ibinigay sa iyo ng tindera. Ano ang gagawin ng matapat na bata?",
+          "options": [
+            "Ibalik ang sobra",
+            "Ibili ng kendi ang sobra",
+            "Itago ito sa bulsa",
+            "Ibigay sa kaibigan"
+          ],
+          "correct_answer": "Ibalik ang sobra"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng LAHAT ng katangian ng mabuting mamamayang bata?",
+          "options": [
+            "Tapat, magalang at matulungin",
+            "Tapat pero laging nanunukso",
+            "Magalang pero nandaraya",
+            "Masipag pero nagkakalat"
+          ],
+          "correct_answer": "Tapat, magalang at matulungin"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Typing a Short Paragraph",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which key do you hold to make a capital letter?",
+          "options": [
+            "Shift",
+            "Enter",
+            "Tab",
+            "Backspace"
+          ],
+          "correct_answer": "Shift"
+        },
+        {
+          "tier": 1,
+          "question": "What goes at the end of a telling sentence?",
+          "options": [
+            "period",
+            "comma",
+            "space",
+            "nothing"
+          ],
+          "correct_answer": "period"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence is typed the right way?",
+          "options": [
+            "I like to read.",
+            "i like to read.",
+            "I liketo read.",
+            "I like to read,"
+          ],
+          "correct_answer": "I like to read."
+        },
+        {
+          "tier": 2,
+          "question": "Why do we press the Space bar between words?",
+          "options": [
+            "So words do not stick together",
+            "So the screen gets brighter",
+            "So the letters become capitals",
+            "So the computer turns off"
+          ],
+          "correct_answer": "So words do not stick together"
+        },
+        {
+          "tier": 3,
+          "question": "Jo typed \"Do you like cats.\" What should she change?",
+          "options": [
+            "Use ? at the end",
+            "Make every letter capital",
+            "Add Enter after Do",
+            "Remove the space after you"
+          ],
+          "correct_answer": "Use ? at the end"
+        },
+        {
+          "tier": 3,
+          "question": "Pia wants to write about her pet, then about her school. How should she type them?",
+          "options": [
+            "Two paragraphs, press Enter between",
+            "One long line with no spaces",
+            "Every word on its own new line",
+            "Only capital letters for both"
+          ],
+          "correct_answer": "Two paragraphs, press Enter between"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Tungkulin ng Mamamayan sa Barangay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang tungkulin ng mamamayan sa barangay?",
+          "options": [
+            "Sumunod sa ordinansa",
+            "Magkalat sa plaza",
+            "Sirain ang mga ilaw",
+            "Mag-ingay sa kalye tuwing hatinggabi"
+          ],
+          "correct_answer": "Sumunod sa ordinansa"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ibig sabihin ng \"tungkulin\"?",
+          "options": [
+            "gawaing dapat gampanan",
+            "laruan sa palaruan",
+            "pagkain sa kantina",
+            "pasyalan tuwing Linggo"
+          ],
+          "correct_answer": "gawaing dapat gampanan"
+        },
+        {
+          "tier": 2,
+          "question": "May clean-up drive ang barangay. Ano ang tungkulin ng pamilya mo?",
+          "options": [
+            "Sumali at tumulong",
+            "Manood lang sa bintana",
+            "Magkalat pagkatapos",
+            "Magreklamo sa ingay"
+          ],
+          "correct_answer": "Sumali at tumulong"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit iniuulat sa barangay ang nakitang panganib?",
+          "options": [
+            "Para maayos agad at walang masaktan",
+            "Para mapagalitan ang kapitbahay",
+            "Para lumaki pa ang problema",
+            "Para may pag-usapan sa tsismisan"
+          ],
+          "correct_answer": "Para maayos agad at walang masaktan"
+        },
+        {
+          "tier": 3,
+          "question": "Gabi na at lampas na sa curfew, pero gusto pang maglaro ng kaibigan mo sa labas. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Umuwi at paalalahanan siya",
+            "Maglaro pa nang patago",
+            "Magtago sa tanod",
+            "Isama pa ang ibang bata"
+          ],
+          "correct_answer": "Umuwi at paalalahanan siya"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang nakakamit kapag tinutupad ng LAHAT ang kanilang tungkulin?",
+          "options": [
+            "kabutihang panlahat",
+            "gulo at kalat sa daan",
+            "away ng magkakapitbahay",
+            "pagod na walang saysay"
+          ],
+          "correct_answer": "kabutihang panlahat"
+        }
+      ]
+    }
+  }
+}

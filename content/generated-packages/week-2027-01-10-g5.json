@@ -1,0 +1,2311 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-10",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🏃 English — Degrees of Comparison: Adverbs\n\nLast week you compared **things** with adjectives. Adverbs can compare **actions** too! ⚡\n\n## 📊 Three Degrees\n| Degree | Use | Example |\n|---|---|---|\n| **Positive** | no comparing | Ana runs **fast**. |\n| **Comparative** | **two** actions | Ana runs **faster** than Ben. |\n| **Superlative** | **three or more** | Ana runs the **fastest** in class. |\n\n## 🔧 How to Form Them\n- **Short adverbs** (fast, hard, late, soon) → add **-er / -est**: hard, harder, hardest\n- **Early** → earl**ier**, earl**iest** (change y to i)\n- **Adverbs ending in -ly** → use **more / most**: carefully, **more** carefully, **most** carefully\n\n## ⚠️ Irregular Adverbs\n| Positive | Comparative | Superlative |\n|---|---|---|\n| well | better | best |\n| badly | worse | worst |\n| far | farther | farthest |\n| little | less | least |\n\n**Key words:** adverb, positive, comparative, superlative, irregular",
+        "quiz": [
+          {
+            "question": "Which degree compares TWO actions?",
+            "options": [
+              "comparative",
+              "positive",
+              "superlative",
+              "irregular only"
+            ],
+            "correct_answer": "comparative"
+          },
+          {
+            "question": "What is the superlative of \"hard\"?",
+            "options": [
+              "hardest",
+              "harder",
+              "more hard",
+              "most hardly"
+            ],
+            "correct_answer": "hardest"
+          },
+          {
+            "question": "What is the comparative of \"carefully\"?",
+            "options": [
+              "more carefully",
+              "carefullier",
+              "carefuller",
+              "most carefully"
+            ],
+            "correct_answer": "more carefully"
+          },
+          {
+            "question": "What is the comparative of \"well\"?",
+            "options": [
+              "better",
+              "weller",
+              "more well",
+              "best"
+            ],
+            "correct_answer": "better"
+          },
+          {
+            "question": "Complete: \"Of all the birds, the eagle flies the ___.\"",
+            "options": [
+              "highest",
+              "higher",
+              "high",
+              "more high"
+            ],
+            "correct_answer": "highest"
+          },
+          {
+            "question": "Complete: \"Lito arrived ___ than his sister.\"",
+            "options": [
+              "later",
+              "latest",
+              "most late",
+              "more lately"
+            ],
+            "correct_answer": "later"
+          },
+          {
+            "question": "What is the superlative of \"badly\"?",
+            "options": [
+              "worst",
+              "baddest",
+              "most badly",
+              "worse"
+            ],
+            "correct_answer": "worst"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "Mia sings more sweetly than Jo.",
+              "Mia sings sweetlier than Jo.",
+              "Mia sings most sweetly than Jo.",
+              "Mia sings sweeter than all of them most."
+            ],
+            "correct_answer": "Mia sings more sweetly than Jo."
+          },
+          {
+            "question": "What is the comparative of \"early\"?",
+            "options": [
+              "earlier",
+              "earlyer",
+              "more early",
+              "earliest"
+            ],
+            "correct_answer": "earlier"
+          },
+          {
+            "question": "Complete: \"Of the three runners, Carlo ran the ___.\"",
+            "options": [
+              "farthest",
+              "farther",
+              "far",
+              "more far"
+            ],
+            "correct_answer": "farthest"
+          },
+          {
+            "question": "Which word is in the POSITIVE degree?",
+            "options": [
+              "quickly",
+              "more quickly",
+              "most quickly",
+              "quicker than"
+            ],
+            "correct_answer": "quickly"
+          },
+          {
+            "question": "Find the error: \"Ben works more harder than Leo.\"",
+            "options": [
+              "Remove \"more\"",
+              "Change harder to hardest",
+              "Add \"most\" before harder",
+              "Nothing is wrong with it"
+            ],
+            "correct_answer": "Remove \"more\""
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📦 Mathematics — Volume of Cubes and Rectangular Prisms\n\n**Volume** is the amount of **space** inside a solid figure. We measure it in **cubic units**. 🧊\n\n## 🧱 Cubic Units\n- **cm³** (cubic centimeter), **m³** (cubic meter)\n- A **unit cube** is 1 unit long, 1 wide and 1 high\n\n## 📐 Rectangular Prism\n**V = length × width × height**\n- A box 5 cm × 3 cm × 2 cm → V = 5 × 3 × 2 = **30 cm³**\n\n## 🎲 Cube\nAll edges are equal: **V = s × s × s**\n- Edge 4 cm → V = 4 × 4 × 4 = **64 cm³**\n\n## 🏠 Real Life\n- How much water a **fish tank** holds\n- How much sand fits in a **box**\n\n## ⚠️ Remember\n**Area** uses square units (cm²). **Volume** uses cubic units (cm³).\n\n**Key words:** volume, cubic unit, length, width, height, edge",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Volume of a Box",
+          "expression": "V = l × w × h",
+          "steps": [
+            {
+              "label": "Find length, width and height",
+              "detail": "l = 5 cm, w = 3 cm, h = 2 cm"
+            },
+            {
+              "label": "Multiply length × width",
+              "detail": "5 × 3 = 15"
+            },
+            {
+              "label": "Multiply by the height",
+              "detail": "15 × 2 = 30"
+            },
+            {
+              "label": "Write cubic units",
+              "detail": "V = 30 cm³"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is volume?",
+            "options": [
+              "space inside a solid",
+              "distance around a shape",
+              "flat surface of a shape",
+              "weight of an object"
+            ],
+            "correct_answer": "space inside a solid"
+          },
+          {
+            "question": "Which unit measures volume?",
+            "options": [
+              "cm³",
+              "cm",
+              "cm²",
+              "kg"
+            ],
+            "correct_answer": "cm³"
+          },
+          {
+            "question": "What is the formula for the volume of a rectangular prism?",
+            "options": [
+              "l × w × h",
+              "l + w + h",
+              "2 × (l + w)",
+              "l × w only"
+            ],
+            "correct_answer": "l × w × h"
+          },
+          {
+            "question": "Find the volume: length 6 cm, width 2 cm, height 3 cm.",
+            "options": [
+              "36 cm³",
+              "11 cm³",
+              "12 cm³",
+              "24 cm³"
+            ],
+            "correct_answer": "36 cm³"
+          },
+          {
+            "question": "A cube has edges of 3 cm. What is its volume?",
+            "options": [
+              "27 cm³",
+              "9 cm³",
+              "12 cm³",
+              "18 cm³"
+            ],
+            "correct_answer": "27 cm³"
+          },
+          {
+            "question": "A box holds 4 rows of 5 unit cubes, 2 layers high. How many cubes?",
+            "options": [
+              "40",
+              "11",
+              "20",
+              "28"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "A fish tank is 50 cm long, 20 cm wide and 30 cm high. What is its volume?",
+            "options": [
+              "30,000 cm³",
+              "100 cm³",
+              "3,000 cm³",
+              "1,000 cm³"
+            ],
+            "correct_answer": "30,000 cm³"
+          },
+          {
+            "question": "A cube has a volume of 125 cm³. How long is each edge?",
+            "options": [
+              "5 cm",
+              "25 cm",
+              "15 cm",
+              "12.5 cm"
+            ],
+            "correct_answer": "5 cm"
+          },
+          {
+            "question": "A box has V = 60 cm³, length 5 cm, width 4 cm. What is the height?",
+            "options": [
+              "3 cm",
+              "12 cm",
+              "51 cm",
+              "15 cm"
+            ],
+            "correct_answer": "3 cm"
+          },
+          {
+            "question": "Which measures VOLUME, not area?",
+            "options": [
+              "water in a pail",
+              "paint for a wall",
+              "grass on a field",
+              "tiles on a floor"
+            ],
+            "correct_answer": "water in a pail"
+          },
+          {
+            "question": "Box A: 4 × 3 × 2. Box B: 3 × 3 × 3. Which holds more?",
+            "options": [
+              "Box B",
+              "Box A",
+              "They hold the same",
+              "Cannot tell"
+            ],
+            "correct_answer": "Box B"
+          },
+          {
+            "question": "Ella says a 2 cm cube has a volume of 6 cm³. What did she do wrong?",
+            "options": [
+              "She added instead of multiplied",
+              "She multiplied the right way",
+              "She used square units only",
+              "She counted the faces"
+            ],
+            "correct_answer": "She added instead of multiplied"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🌋 Filipino — Pagmamalabis (Hyperbole)\n\nNoong nakaraang linggo, natutuhan natin ang **pagtutulad** at **pagwawangis**. Ngayon, kilalanin natin ang **pagmamalabis**! 😲\n\n## 📖 Ano ang Pagmamalabis?\nIto ay tayutay na **pinalalaki** o **pinasosobra** ang katotohanan para bigyang-diin ang **damdamin**. Hindi ito literal na totoo.\n\n## ✏️ Mga Halimbawa\n- **Bumaha ng luha** sa burol. → *maraming umiyak*\n- **Abot-langit** ang pagmamahal ko sa iyo. → *napakalaking pagmamahal*\n- **Pasan ko ang daigdig.** → *napakabigat ng problema*\n- **Namuti ang buhok ko** sa kahihintay. → *napakatagal maghintay*\n- **Nagdugo ang utak** ko sa pagsusulit. → *napakahirap ng pagsusulit*\n\n## 🔍 Paano Makikilala?\nTanungin: **Totoo ba ito nang literal?** Kung **hindi** at sobra ang paglalarawan, pagmamalabis ito.\n\n**Mahahalagang salita:** tayutay, pagmamalabis, hyperbole, literal, damdamin",
+        "quiz": [
+          {
+            "question": "Ano ang pagmamalabis?",
+            "options": [
+              "pagpapasobra sa katotohanan",
+              "paghahambing gamit ang tulad ng",
+              "pagbibigay-buhay sa bagay",
+              "pagsasabi ng eksaktong totoo"
+            ],
+            "correct_answer": "pagpapasobra sa katotohanan"
+          },
+          {
+            "question": "Ano ang tawag sa pagmamalabis sa Ingles?",
+            "options": [
+              "hyperbole",
+              "simile",
+              "metaphor",
+              "rhyme"
+            ],
+            "correct_answer": "hyperbole"
+          },
+          {
+            "question": "Alin ang halimbawa ng pagmamalabis?",
+            "options": [
+              "Bumaha ng luha sa burol.",
+              "Umiyak ang bata.",
+              "Malakas ang ulan kahapon.",
+              "Tulad ng rosas ang pisngi niya."
+            ],
+            "correct_answer": "Bumaha ng luha sa burol."
+          },
+          {
+            "question": "\"Abot-langit ang pangarap niya.\" Ano ang ibig sabihin?",
+            "options": [
+              "napakataas ng pangarap",
+              "nakatira siya sa ulap",
+              "piloto ang tatay niya",
+              "mahilig siyang umakyat"
+            ],
+            "correct_answer": "napakataas ng pangarap"
+          },
+          {
+            "question": "\"Pasan ko ang daigdig.\" Ano ang ipinahihiwatig?",
+            "options": [
+              "napakabigat ng problema",
+              "malakas siyang magbuhat",
+              "may hawak siyang globo",
+              "naglalakbay siya sa mundo"
+            ],
+            "correct_answer": "napakabigat ng problema"
+          },
+          {
+            "question": "Bakit gumagamit ng pagmamalabis ang manunulat?",
+            "options": [
+              "Para bigyang-diin ang damdamin",
+              "Para magsinungaling sa mambabasa",
+              "Para paikliin ang kuwento",
+              "Para iwasan ang lahat ng tayutay"
+            ],
+            "correct_answer": "Para bigyang-diin ang damdamin"
+          },
+          {
+            "question": "Aling pangungusap ang HINDI pagmamalabis?",
+            "options": [
+              "Naghintay ako nang isang oras.",
+              "Namuti ang buhok ko sa kahihintay.",
+              "Isang siglo akong naghintay sa iyo.",
+              "Nabulok na ako sa kahihintay."
+            ],
+            "correct_answer": "Naghintay ako nang isang oras."
+          },
+          {
+            "question": "\"Nagdugo ang utak ko sa pagsusulit.\" Ano ang tunay na kahulugan?",
+            "options": [
+              "napakahirap ng pagsusulit",
+              "nasugatan ang kaniyang ulo",
+              "pumunta siya sa ospital",
+              "madali ang pagsusulit"
+            ],
+            "correct_answer": "napakahirap ng pagsusulit"
+          },
+          {
+            "question": "Paano mo malalaman kung pagmamalabis ang isang pahayag?",
+            "options": [
+              "Hindi ito literal na totoo at sobra",
+              "May salitang tulad ng o parang",
+              "Laging tungkol ito sa hayop",
+              "Laging may tugma ang dulo"
+            ],
+            "correct_answer": "Hindi ito literal na totoo at sobra"
+          },
+          {
+            "question": "Alin ang pagmamalabis na nagpapakita ng matinding gutom?",
+            "options": [
+              "Kaya kong ubusin ang isang kalabaw!",
+              "Medyo gutom na ako ngayon.",
+              "Kumain ako ng kanin at ulam.",
+              "Parang leon ang gana ko."
+            ],
+            "correct_answer": "Kaya kong ubusin ang isang kalabaw!"
+          },
+          {
+            "question": "\"Parang ahas ang taksil na kaibigan.\" Anong tayutay ito?",
+            "options": [
+              "pagtutulad",
+              "pagmamalabis",
+              "pagbibigay-katauhan",
+              "pagwawangis"
+            ],
+            "correct_answer": "pagtutulad"
+          },
+          {
+            "question": "\"Umabot sa buwan ang sigaw ng mga tagahanga.\" Anong damdamin ang binibigyang-diin?",
+            "options": [
+              "matinding saya at sigla",
+              "matinding lungkot at pighati",
+              "takot sa dilim ng gabi",
+              "pagod sa buong maghapon"
+            ],
+            "correct_answer": "matinding saya at sigla"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 💧 Science — The Water Cycle\n\nThe water you drink today may have been in the ocean, a cloud or even a dinosaur's drink long ago! Water keeps **moving** in a **cycle**. 🔄\n\n## ☀️ The Sun Powers It All\nThe Sun's **heat** keeps the water cycle going.\n\n## 🔁 Four Main Stages\n1. **Evaporation** — the Sun heats water in oceans, rivers and lakes. Water turns into **water vapor** and rises.\n2. **Condensation** — high up, the vapor **cools** and turns into tiny droplets that form **clouds**.\n3. **Precipitation** — droplets join and fall as **rain**, **hail** or **snow**.\n4. **Collection** — water gathers in oceans, rivers, lakes and **underground**.\n\n## 🌿 Transpiration\nPlants release water vapor through their **leaves**. This also adds water to the air.\n\n## 💡 Why It Matters\nThe water cycle gives us **fresh water** for drinking, farming and living things.\n\n**Key words:** evaporation, condensation, precipitation, collection, transpiration",
+        "visual_aid": {
+          "type": "cycle",
+          "title": "The Water Cycle",
+          "nodes": [
+            {
+              "label": "Evaporation",
+              "icon": "☀️"
+            },
+            {
+              "label": "Condensation",
+              "icon": "☁️"
+            },
+            {
+              "label": "Precipitation",
+              "icon": "🌧️"
+            },
+            {
+              "label": "Collection",
+              "icon": "🌊"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What powers the water cycle?",
+            "options": [
+              "the Sun",
+              "the Moon",
+              "the wind only",
+              "the stars"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "What is evaporation?",
+            "options": [
+              "water turning into vapor",
+              "vapor turning into clouds",
+              "rain falling to the ground",
+              "water soaking into soil"
+            ],
+            "correct_answer": "water turning into vapor"
+          },
+          {
+            "question": "What forms when water vapor cools high in the sky?",
+            "options": [
+              "clouds",
+              "rivers",
+              "rocks",
+              "soil"
+            ],
+            "correct_answer": "clouds"
+          },
+          {
+            "question": "What is precipitation?",
+            "options": [
+              "water falling from clouds",
+              "water rising as vapor",
+              "water stored underground",
+              "water inside plant roots"
+            ],
+            "correct_answer": "water falling from clouds"
+          },
+          {
+            "question": "Which stage comes right AFTER condensation?",
+            "options": [
+              "precipitation",
+              "evaporation",
+              "collection",
+              "transpiration"
+            ],
+            "correct_answer": "precipitation"
+          },
+          {
+            "question": "What is transpiration?",
+            "options": [
+              "plants releasing water vapor",
+              "rain falling on mountains",
+              "rivers flowing to the sea",
+              "ice melting in the sun"
+            ],
+            "correct_answer": "plants releasing water vapor"
+          },
+          {
+            "question": "Where does water gather during collection?",
+            "options": [
+              "oceans, lakes and underground",
+              "only inside clouds",
+              "only on mountaintops",
+              "only in the air"
+            ],
+            "correct_answer": "oceans, lakes and underground"
+          },
+          {
+            "question": "Water droplets form on the outside of a cold glass. Which stage is this like?",
+            "options": [
+              "condensation",
+              "evaporation",
+              "precipitation",
+              "collection"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "Wet clothes dry under the sun. Which stage is this like?",
+            "options": [
+              "evaporation",
+              "condensation",
+              "precipitation",
+              "collection"
+            ],
+            "correct_answer": "evaporation"
+          },
+          {
+            "question": "Which is a form of precipitation?",
+            "options": [
+              "hail",
+              "fog on a mirror",
+              "steam from soup",
+              "dew on grass"
+            ],
+            "correct_answer": "hail"
+          },
+          {
+            "question": "Why is the water cycle important to people?",
+            "options": [
+              "It gives us fresh water",
+              "It makes the Sun shine",
+              "It stops all the wind",
+              "It makes oceans disappear"
+            ],
+            "correct_answer": "It gives us fresh water"
+          },
+          {
+            "question": "Which order is correct?",
+            "options": [
+              "evaporation → condensation → precipitation → collection",
+              "precipitation → evaporation → collection → condensation",
+              "collection → precipitation → condensation → evaporation",
+              "condensation → collection → evaporation → precipitation"
+            ],
+            "correct_answer": "evaporation → condensation → precipitation → collection"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# ✒️ Araling Panlipunan — José Rizal at ang Kaniyang mga Akda\n\nNoong nakaraang linggo, nakilala natin ang **Kilusang Propaganda**. Ang pinakatanyag na propagandista ay si **Dr. José Rizal**! 🇵🇭\n\n## 👶 Buhay ni Rizal\n- Isinilang noong **Hunyo 19, 1861** sa **Calamba, Laguna**\n- Doktor sa **mata**, manunulat, pintor at iskultor\n- Nag-aral sa **Pilipinas** at sa **Europa**\n\n## 📚 Mga Tanyag na Akda\n- **Noli Me Tangere** (1887, Berlin) — inilantad ang **pang-aabuso** ng ilang prayle at opisyal. Tauhan: **Crisostomo Ibarra**, **Maria Clara**, **Sisa**, **Elias**, **Padre Damaso**\n- **El Filibusterismo** (1891, Ghent) — mas **madilim** at mapanghimagsik; inialay sa **GOMBURZA**. Tauhan: **Simoun**\n- **Mi Último Adiós** — tula ng **pamamaalam** bago siya mamatay\n\n## 🏝️ Mga Huling Taon\n- Itinatag ang **La Liga Filipina** (1892)\n- **Ipinatapon** sa **Dapitan**, kung saan nagturo at nanggamot\n- **Binaril** sa **Bagumbayan** (Luneta) noong **Disyembre 30, 1896**\n\n**Mahahalagang salita:** Noli Me Tangere, El Filibusterismo, La Liga Filipina, Dapitan, Bagumbayan",
+        "quiz": [
+          {
+            "question": "Saan isinilang si José Rizal?",
+            "options": [
+              "Calamba, Laguna",
+              "Kawit, Cavite",
+              "Tondo, Maynila",
+              "Malolos, Bulacan"
+            ],
+            "correct_answer": "Calamba, Laguna"
+          },
+          {
+            "question": "Kailan isinilang si Rizal?",
+            "options": [
+              "Hunyo 19, 1861",
+              "Disyembre 30, 1896",
+              "Hunyo 12, 1898",
+              "Nobyembre 30, 1863"
+            ],
+            "correct_answer": "Hunyo 19, 1861"
+          },
+          {
+            "question": "Anong nobela ni Rizal ang inilathala sa Berlin noong 1887?",
+            "options": [
+              "Noli Me Tangere",
+              "El Filibusterismo",
+              "Florante at Laura",
+              "Mi Último Adiós"
+            ],
+            "correct_answer": "Noli Me Tangere"
+          },
+          {
+            "question": "Kanino inialay ang El Filibusterismo?",
+            "options": [
+              "GOMBURZA",
+              "kaniyang ina",
+              "mga prayle",
+              "Hari ng Espanya"
+            ],
+            "correct_answer": "GOMBURZA"
+          },
+          {
+            "question": "Anong samahan ang itinatag ni Rizal noong 1892?",
+            "options": [
+              "La Liga Filipina",
+              "Katipunan",
+              "La Solidaridad",
+              "Kongreso ng Malolos"
+            ],
+            "correct_answer": "La Liga Filipina"
+          },
+          {
+            "question": "Saan ipinatapon si Rizal?",
+            "options": [
+              "Dapitan",
+              "Hong Kong",
+              "Guam",
+              "Bataan"
+            ],
+            "correct_answer": "Dapitan"
+          },
+          {
+            "question": "Ano ang tula ni Rizal bago siya binaril?",
+            "options": [
+              "Mi Último Adiós",
+              "Noli Me Tangere",
+              "Lupang Hinirang",
+              "Sa Aking mga Kabata"
+            ],
+            "correct_answer": "Mi Último Adiós"
+          },
+          {
+            "question": "Saan binaril si Rizal noong Disyembre 30, 1896?",
+            "options": [
+              "Bagumbayan",
+              "Dapitan",
+              "Calamba",
+              "Biak-na-Bato"
+            ],
+            "correct_answer": "Bagumbayan"
+          },
+          {
+            "question": "Sino ang pangunahing tauhan sa Noli Me Tangere?",
+            "options": [
+              "Crisostomo Ibarra",
+              "Simoun",
+              "Andres Bonifacio",
+              "Florante"
+            ],
+            "correct_answer": "Crisostomo Ibarra"
+          },
+          {
+            "question": "Ano ang inilantad ng Noli Me Tangere?",
+            "options": [
+              "pang-aabuso ng ilang prayle at opisyal",
+              "ganda ng mga tanawin sa Europa",
+              "paraan ng pagtatanim ng palay",
+              "kasaysayan ng mga hari sa Espanya"
+            ],
+            "correct_answer": "pang-aabuso ng ilang prayle at opisyal"
+          },
+          {
+            "question": "Ano ang ginawa ni Rizal sa Dapitan?",
+            "options": [
+              "nagturo at nanggamot",
+              "nagtayo ng hukbo",
+              "naging gobernador",
+              "nagtago sa bundok"
+            ],
+            "correct_answer": "nagturo at nanggamot"
+          },
+          {
+            "question": "Paano nakatulong ang mga akda ni Rizal sa bayan?",
+            "options": [
+              "Ginising ang damdaming makabayan",
+              "Pinasaya ang mga prayle",
+              "Pinatibay ang pananakop",
+              "Itinago ang mga problema"
+            ],
+            "correct_answer": "Ginising ang damdaming makabayan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🧮 EPP (ICT) — Using Functions Together\n\nYou know **SUM**, **AVERAGE**, **MIN**, **MAX** and **COUNT**. Now let's use them **together** to answer bigger questions! 💪\n\n## 📋 Example: Quiz Scores in B2:B6\n**8, 10, 6, 9, 7**\n\n| Question | Formula | Answer |\n|---|---|---|\n| Total? | =SUM(B2:B6) | **40** |\n| How many scores? | =COUNT(B2:B6) | **5** |\n| Average? | =AVERAGE(B2:B6) | **8** |\n| Highest? | =MAX(B2:B6) | **10** |\n| Lowest? | =MIN(B2:B6) | **6** |\n\n## 🔗 Functions Inside a Formula\n- **Range (gap)** between highest and lowest: **=MAX(B2:B6)-MIN(B2:B6)** → 10 − 6 = **4**\n- Average another way: **=SUM(B2:B6)/COUNT(B2:B6)** → 40 ÷ 5 = **8**\n\n## 💡 Tips\n- Use the **same range** in each function\n- Put a **label** beside each answer (Total, Average…)\n\n**Key words:** function, range, SUM, AVERAGE, MIN, MAX, COUNT",
+        "quiz": [
+          {
+            "question": "Which function finds the highest number?",
+            "options": [
+              "MAX",
+              "MIN",
+              "SUM",
+              "COUNT"
+            ],
+            "correct_answer": "MAX"
+          },
+          {
+            "question": "Which function counts cells with numbers?",
+            "options": [
+              "COUNT",
+              "SUM",
+              "MAX",
+              "AVERAGE"
+            ],
+            "correct_answer": "COUNT"
+          },
+          {
+            "question": "Scores 8, 10, 6, 9, 7 are in B2:B6. What does =SUM(B2:B6) show?",
+            "options": [
+              "40",
+              "8",
+              "10",
+              "5"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "Same scores. What does =MIN(B2:B6) show?",
+            "options": [
+              "6",
+              "10",
+              "8",
+              "7"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "What does =MAX(B2:B6)-MIN(B2:B6) find?",
+            "options": [
+              "the gap between highest and lowest",
+              "the total of all the scores",
+              "the number of scores",
+              "the average of the scores"
+            ],
+            "correct_answer": "the gap between highest and lowest"
+          },
+          {
+            "question": "Which formula gives the same answer as =AVERAGE(B2:B6)?",
+            "options": [
+              "=SUM(B2:B6)/COUNT(B2:B6)",
+              "=SUM(B2:B6)*COUNT(B2:B6)",
+              "=MAX(B2:B6)+MIN(B2:B6)",
+              "=COUNT(B2:B6)-SUM(B2:B6)"
+            ],
+            "correct_answer": "=SUM(B2:B6)/COUNT(B2:B6)"
+          },
+          {
+            "question": "C2:C5 has 12, 15, 9, 14. What does =MAX(C2:C5)-MIN(C2:C5) show?",
+            "options": [
+              "6",
+              "50",
+              "15",
+              "3"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "C2:C5 has 12, 15, 9, 14. What does =COUNT(C2:C5) show?",
+            "options": [
+              "4",
+              "50",
+              "15",
+              "9"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Why should every function in a table use the same range?",
+            "options": [
+              "So all answers use the same data",
+              "So the numbers turn bold",
+              "So the sheet prints faster",
+              "So the functions become text"
+            ],
+            "correct_answer": "So all answers use the same data"
+          },
+          {
+            "question": "A teacher wants the class average. Which function should she use?",
+            "options": [
+              "AVERAGE",
+              "MAX",
+              "COUNT",
+              "MIN"
+            ],
+            "correct_answer": "AVERAGE"
+          },
+          {
+            "question": "Sales D2:D4 are 100, 200, 300. What does =SUM(D2:D4)/COUNT(D2:D4) show?",
+            "options": [
+              "200",
+              "600",
+              "3",
+              "300"
+            ],
+            "correct_answer": "200"
+          },
+          {
+            "question": "Why put a label like \"Total\" beside a formula answer?",
+            "options": [
+              "So readers know what it means",
+              "So the formula runs faster",
+              "So the cell becomes locked",
+              "So the answer changes color"
+            ],
+            "correct_answer": "So readers know what it means"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🧰 EPP (IA) — Mga Materyales sa Pagkukumpuni\n\nNoong nakaraang linggo, nakilala natin ang mga **karaniwang sira** at **kasangkapan**. Ngayon, alamin natin ang mga **materyales** na ginagamit sa pagkukumpuni! 🔩\n\n## 🔩 Pandugtong\n- **Pako** — para sa kahoy; pinupukpok ng martilyo\n- **Turnilyo** — mas matibay; iniikot ng distornilyador\n- **Bisagra** — para gumalaw ang pinto o takip\n\n## 🧴 Pandikit at Pampuno\n- **Wood glue** — pandikit ng kahoy\n- **Epoxy** — matibay na pandikit ng metal, plastik o kahoy\n- **Masilya** (wood putty) — pampuno ng **butas** at **bitak**\n\n## 🎨 Pantapos\n- **Liha** — pampakinis ng magaspang na bahagi\n- **Barnis** — nagpapakintab at nagpoprotekta sa kahoy\n- **Pintura** at **anti-rust primer** — panlaban sa **kalawang** ng metal\n\n## ⚡ Para sa De-kuryente\n- **Electrical tape** — pambalot sa gasgas na kordon (para sa maliit na gasgas lamang; palitan ang sirang kordon)\n\n## ⚠️ Kaligtasan\nGumamit ng **guwantes** at **mask**. Magpatulong sa **nakatatanda**.\n\n**Mahahalagang salita:** pako, turnilyo, masilya, liha, barnis, epoxy",
+        "quiz": [
+          {
+            "question": "Anong materyal ang pinupukpok ng martilyo para pagdugtungin ang kahoy?",
+            "options": [
+              "pako",
+              "liha",
+              "barnis",
+              "masilya"
+            ],
+            "correct_answer": "pako"
+          },
+          {
+            "question": "Ano ang ginagamit para punuin ang butas o bitak sa kahoy?",
+            "options": [
+              "masilya",
+              "pako",
+              "electrical tape",
+              "bisagra"
+            ],
+            "correct_answer": "masilya"
+          },
+          {
+            "question": "Ano ang gamit ng liha?",
+            "options": [
+              "pampakinis",
+              "pandikit",
+              "pampakulay",
+              "pandugtong"
+            ],
+            "correct_answer": "pampakinis"
+          },
+          {
+            "question": "Anong materyal ang nagpapakintab at nagpoprotekta sa kahoy?",
+            "options": [
+              "barnis",
+              "pako",
+              "liha",
+              "turnilyo"
+            ],
+            "correct_answer": "barnis"
+          },
+          {
+            "question": "Ano ang ipinapahid sa metal para hindi kalawangin?",
+            "options": [
+              "anti-rust primer",
+              "wood glue",
+              "masilya",
+              "liha"
+            ],
+            "correct_answer": "anti-rust primer"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa turnilyo?",
+            "options": [
+              "distornilyador",
+              "martilyo",
+              "lagari",
+              "metro na panukat ng haba"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Anong materyal ang nagpapagalaw sa pinto?",
+            "options": [
+              "bisagra",
+              "liha",
+              "barnis",
+              "masilya"
+            ],
+            "correct_answer": "bisagra"
+          },
+          {
+            "question": "Nabitak ang plastik na laruan. Anong pandikit ang mas angkop?",
+            "options": [
+              "epoxy",
+              "barnis",
+              "liha",
+              "pintura"
+            ],
+            "correct_answer": "epoxy"
+          },
+          {
+            "question": "Bakit mas matibay ang turnilyo kaysa pako sa ilang kumpuni?",
+            "options": [
+              "Kumakapit ito dahil sa ikot",
+              "Mas magaan ito kaysa papel",
+              "Natutunaw ito sa kahoy",
+              "Mas makulay ito"
+            ],
+            "correct_answer": "Kumakapit ito dahil sa ikot"
+          },
+          {
+            "question": "May maliit na gasgas ang kordon ng bentilador. Ano ang PANSAMANTALANG pambalot?",
+            "options": [
+              "electrical tape",
+              "masking tape",
+              "papel",
+              "dahon"
+            ],
+            "correct_answer": "electrical tape"
+          },
+          {
+            "question": "Ano ang tamang pagkakasunod sa pagtatapos ng kahoy na upuan?",
+            "options": [
+              "liha, punasan, barnis",
+              "barnis, liha, punasan",
+              "punasan, barnis, liha",
+              "barnis lamang"
+            ],
+            "correct_answer": "liha, punasan, barnis"
+          },
+          {
+            "question": "Bakit kailangang gumamit ng mask kapag nagliliha?",
+            "options": [
+              "Para hindi malanghap ang alikabok",
+              "Para mas bumilis ang paggawa",
+              "Para gumanda ang barnis",
+              "Para hindi marinig ang ingay"
+            ],
+            "correct_answer": "Para hindi malanghap ang alikabok"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ⏰ GMRC — Pagiging Maagap (Punctuality)\n\nAng **maagap** ay dumarating at gumagawa sa **tamang oras**. Ito ay paggalang sa **oras ng iba**! 🕰️\n\n## 🌟 Mga Gawi ng Batang Maagap\n- **Dumarating** sa paaralan bago magsimula ang klase\n- **Ipinapasa** ang takdang-aralin sa **takdang araw**\n- **Inihahanda** ang gamit sa **gabi pa lang**\n- Gumagamit ng **alarm** at **iskedyul**\n- Hindi nagpapaliban (**procrastination**)\n\n## 🙅 Iwasan ang \"Filipino Time\"\nAng sinadyang **pagkahuli** ay nagpapakita ng **kawalan ng respeto** sa oras ng naghihintay.\n\n## 💡 Bakit Mahalaga?\n- Hindi naaabala ang **iba**\n- Mas **maayos** ang gawain at hindi minamadali\n- Nagiging **mapagkakatiwalaan** ka\n\n## 🔑 Pagpapahalaga\nPaggalang sa oras, **disiplina** at **pananagutan**.\n\n**Mahahalagang salita:** maagap, iskedyul, pagpapaliban, paggalang sa oras",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng maagap?",
+            "options": [
+              "nasa tamang oras",
+              "laging huli",
+              "laging nagmamadali",
+              "walang iskedyul"
+            ],
+            "correct_answer": "nasa tamang oras"
+          },
+          {
+            "question": "Alin ang gawi ng batang maagap?",
+            "options": [
+              "Inihahanda ang gamit sa gabi",
+              "Gumigising nang tanghali",
+              "Nagpapaliban ng gawain",
+              "Nakakalimot sa takdang-aralin"
+            ],
+            "correct_answer": "Inihahanda ang gamit sa gabi"
+          },
+          {
+            "question": "Ano ang ipinapakita ng pagdating sa tamang oras?",
+            "options": [
+              "paggalang sa oras ng iba",
+              "pagmamayabang sa lahat ng kaklase",
+              "kawalan ng pakialam",
+              "pagkainip sa lahat"
+            ],
+            "correct_answer": "paggalang sa oras ng iba"
+          },
+          {
+            "question": "Ano ang tawag sa pagpapaliban ng gawain?",
+            "options": [
+              "procrastination",
+              "punctuality",
+              "kasipagan",
+              "pagpaplano"
+            ],
+            "correct_answer": "procrastination"
+          },
+          {
+            "question": "Bakit dapat iwasan ang \"Filipino time\"?",
+            "options": [
+              "Naaabala nito ang naghihintay",
+              "Mas masaya ang mga huli",
+              "Walang naghihintay kailanman sa sinuman",
+              "Ito ay utos ng paaralan"
+            ],
+            "correct_answer": "Naaabala nito ang naghihintay"
+          },
+          {
+            "question": "Alin ang makatutulong para hindi mahuli sa klase?",
+            "options": [
+              "alarm at iskedyul",
+              "panonood hanggang hatinggabi",
+              "paglalaro bago maligo",
+              "pagtulog muli pagkagising"
+            ],
+            "correct_answer": "alarm at iskedyul"
+          },
+          {
+            "question": "May proyektong ipapasa sa Biyernes. Kailan ito dapat simulan ng batang maagap?",
+            "options": [
+              "nang maaga, hindi sa huling gabi",
+              "sa Biyernes ng umaga",
+              "pagkatapos ng Biyernes",
+              "kapag pinaalalahanan na lang"
+            ],
+            "correct_answer": "nang maaga, hindi sa huling gabi"
+          },
+          {
+            "question": "Nahuli ka sa usapan ninyong magkakaibigan. Ano ang dapat gawin?",
+            "options": [
+              "Humingi ng paumanhin",
+              "Magkunwaring walang nangyari",
+              "Sisihin ang kaibigan",
+              "Umalis na lang agad"
+            ],
+            "correct_answer": "Humingi ng paumanhin"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng pagiging maagap?",
+            "options": [
+              "Nagiging mapagkakatiwalaan ka",
+              "Nagagalit sa iyo ang lahat ng kaibigan mo",
+              "Lagi kang nagmamadali",
+              "Nauubusan ka ng oras"
+            ],
+            "correct_answer": "Nagiging mapagkakatiwalaan ka"
+          },
+          {
+            "question": "Alin ang HINDI pagiging maagap?",
+            "options": [
+              "Pagpasa ng gawain pagkatapos ng takdang araw",
+              "Pagdating bago ang klase",
+              "Paghahanda ng uniporme sa gabi",
+              "Pagsunod sa iskedyul"
+            ],
+            "correct_answer": "Pagpasa ng gawain pagkatapos ng takdang araw"
+          },
+          {
+            "question": "Paano nakatutulong ang pagiging maagap sa kalidad ng gawain?",
+            "options": [
+              "Hindi minamadali kaya mas maayos",
+              "Mas maraming mali ang nagagawa",
+              "Mas mabilis itong nasisira",
+              "Walang epekto sa gawain"
+            ],
+            "correct_answer": "Hindi minamadali kaya mas maayos"
+          },
+          {
+            "question": "Anong pagpapahalaga ang ipinapakita ng batang maagap?",
+            "options": [
+              "disiplina",
+              "katamaran",
+              "pagmamataas",
+              "pagkainggit"
+            ],
+            "correct_answer": "disiplina"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎭 MAPEH (Arts) — Theater of the Spanish Colonial Period\n\nLast week you learned about **harmony** in church music. The Spanish period also brought new kinds of **theater** to the Philippines! 🎪\n\n## 🎭 Kinds of Theater\n- **Komedya (Moro-moro)** — a play about **Christians** fighting **Moors**, with **sword fights** and colorful costumes\n- **Sinakulo** — shows the **life, suffering and death of Jesus**; performed during **Holy Week**\n- **Sarswela** — a play with **songs, dances and spoken lines**, often about **love** and everyday life\n- **Panunuluyan** — on **Christmas Eve**, Mary and Joseph look for a place to stay\n- **Salubong** — on **Easter Sunday** dawn, the meeting of the **risen Jesus** and **Mary**\n\n## 🌟 Why They Matter\n- Many began in **churches** and **town plazas** during fiestas\n- Some sarswela writers later used plays to show **love for country**\n- Many towns still perform them today\n\n**Key words:** komedya, moro-moro, sinakulo, sarswela, panunuluyan, salubong",
+        "quiz": [
+          {
+            "question": "Which play shows Christians fighting Moors?",
+            "options": [
+              "komedya",
+              "sinakulo",
+              "panunuluyan",
+              "salubong"
+            ],
+            "correct_answer": "komedya"
+          },
+          {
+            "question": "When is the sinakulo usually performed?",
+            "options": [
+              "Holy Week",
+              "Christmas Eve",
+              "New Year",
+              "Independence Day"
+            ],
+            "correct_answer": "Holy Week"
+          },
+          {
+            "question": "What makes a sarswela special?",
+            "options": [
+              "songs, dances and spoken lines",
+              "silent acting with no words, only faces",
+              "only puppets on strings",
+              "only sword fights"
+            ],
+            "correct_answer": "songs, dances and spoken lines"
+          },
+          {
+            "question": "What is another name for the komedya?",
+            "options": [
+              "moro-moro",
+              "sarswela",
+              "senakulo",
+              "duplo"
+            ],
+            "correct_answer": "moro-moro"
+          },
+          {
+            "question": "Which play shows Mary and Joseph looking for a place to stay?",
+            "options": [
+              "panunuluyan",
+              "salubong",
+              "komedya",
+              "sarswela"
+            ],
+            "correct_answer": "panunuluyan"
+          },
+          {
+            "question": "When is the salubong held?",
+            "options": [
+              "Easter Sunday dawn",
+              "Christmas Eve",
+              "All Saints' Day in November",
+              "Rizal Day"
+            ],
+            "correct_answer": "Easter Sunday dawn"
+          },
+          {
+            "question": "What story does the sinakulo tell?",
+            "options": [
+              "life and suffering of Jesus",
+              "a love story set in a busy city",
+              "a battle with Moors",
+              "a fiesta in the barrio"
+            ],
+            "correct_answer": "life and suffering of Jesus"
+          },
+          {
+            "question": "Where were many of these plays first performed?",
+            "options": [
+              "churches and town plazas",
+              "movie theaters and malls",
+              "TV studios and radios",
+              "airports and ports"
+            ],
+            "correct_answer": "churches and town plazas"
+          },
+          {
+            "question": "A play has love songs, folk dances and talking parts. What is it?",
+            "options": [
+              "sarswela",
+              "sinakulo",
+              "salubong",
+              "panunuluyan"
+            ],
+            "correct_answer": "sarswela"
+          },
+          {
+            "question": "Which theater form uses colorful costumes and sword fights?",
+            "options": [
+              "komedya",
+              "panunuluyan",
+              "salubong",
+              "sinakulo"
+            ],
+            "correct_answer": "komedya"
+          },
+          {
+            "question": "How did some sarswela writers help the country?",
+            "options": [
+              "They showed love for country in plays",
+              "They stopped all fiestas",
+              "They banned music in towns",
+              "They wrote only in Spanish laws"
+            ],
+            "correct_answer": "They showed love for country in plays"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "panunuluyan — Christmas Eve",
+              "salubong — Holy Thursday",
+              "sinakulo — New Year",
+              "komedya — Easter dawn"
+            ],
+            "correct_answer": "panunuluyan — Christmas Eve"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- **Positive**: fast · **Comparative**: faster (two) · **Superlative**: fastest (three+)\n- **-ly adverbs**: more / most carefully\n- **Irregular**: well–better–best, badly–worse–worst, far–farther–farthest\n\nGreat comparing! 🌟",
+        "quiz": [
+          {
+            "question": "Which degree compares three or more actions?",
+            "options": [
+              "superlative",
+              "comparative",
+              "positive",
+              "plural"
+            ],
+            "correct_answer": "superlative"
+          },
+          {
+            "question": "What is the superlative of \"well\"?",
+            "options": [
+              "best",
+              "better",
+              "wellest",
+              "most well"
+            ],
+            "correct_answer": "best"
+          },
+          {
+            "question": "What is the comparative of \"fast\"?",
+            "options": [
+              "faster",
+              "fastest",
+              "more fast",
+              "fastly"
+            ],
+            "correct_answer": "faster"
+          },
+          {
+            "question": "Complete: \"Rina speaks ___ than her brother.\"",
+            "options": [
+              "more softly",
+              "softlier",
+              "most softly",
+              "softliest"
+            ],
+            "correct_answer": "more softly"
+          },
+          {
+            "question": "What is the comparative of \"badly\"?",
+            "options": [
+              "worse",
+              "badder",
+              "worst",
+              "more bad"
+            ],
+            "correct_answer": "worse"
+          },
+          {
+            "question": "Complete: \"Of all the pupils, Jun came to school the ___.\"",
+            "options": [
+              "earliest",
+              "earlier",
+              "early",
+              "more early"
+            ],
+            "correct_answer": "earliest"
+          },
+          {
+            "question": "Which sentence uses the superlative correctly?",
+            "options": [
+              "Leo swims the fastest in our team.",
+              "Leo swims fastest than Ben.",
+              "Leo swims more fastest of all.",
+              "Leo swims the faster of the whole team."
+            ],
+            "correct_answer": "Leo swims the fastest in our team."
+          },
+          {
+            "question": "What is the superlative of \"carefully\"?",
+            "options": [
+              "most carefully",
+              "carefulliest",
+              "more carefully",
+              "carefullest"
+            ],
+            "correct_answer": "most carefully"
+          },
+          {
+            "question": "Complete: \"My house is ___ from school than yours.\"",
+            "options": [
+              "farther",
+              "farthest",
+              "far",
+              "more far"
+            ],
+            "correct_answer": "farther"
+          },
+          {
+            "question": "Which adverb is in the COMPARATIVE degree?",
+            "options": [
+              "harder",
+              "hard",
+              "hardest",
+              "hardly ever"
+            ],
+            "correct_answer": "harder"
+          },
+          {
+            "question": "Find the error: \"She dances most gracefully than her sister.\"",
+            "options": [
+              "Change most to more",
+              "Change gracefully to graceful",
+              "Add the before most",
+              "Nothing is wrong with it"
+            ],
+            "correct_answer": "Change most to more"
+          },
+          {
+            "question": "Which group shows the right order: positive, comparative, superlative?",
+            "options": [
+              "little, less, least",
+              "least, less, little",
+              "less, little, least",
+              "little, least, less"
+            ],
+            "correct_answer": "little, less, least"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- **Volume** = space inside a solid, in **cubic units** (cm³, m³)\n- **Rectangular prism**: V = l × w × h\n- **Cube**: V = s × s × s\n\nGreat measuring! 🌟",
+        "quiz": [
+          {
+            "question": "Which unit is used for volume?",
+            "options": [
+              "m³",
+              "m",
+              "m²",
+              "kg"
+            ],
+            "correct_answer": "m³"
+          },
+          {
+            "question": "A box is 4 cm long, 3 cm wide and 5 cm high. What is its volume?",
+            "options": [
+              "60 cm³",
+              "12 cm³",
+              "47 cm³",
+              "20 cm³"
+            ],
+            "correct_answer": "60 cm³"
+          },
+          {
+            "question": "A cube has edges of 5 cm. What is its volume?",
+            "options": [
+              "125 cm³",
+              "25 cm³",
+              "15 cm³",
+              "100 cm³"
+            ],
+            "correct_answer": "125 cm³"
+          },
+          {
+            "question": "What is the formula for the volume of a cube?",
+            "options": [
+              "s × s × s",
+              "s + s + s",
+              "4 × s",
+              "s × s"
+            ],
+            "correct_answer": "s × s × s"
+          },
+          {
+            "question": "A box has 3 layers. Each layer has 6 unit cubes. How many cubes in all?",
+            "options": [
+              "18",
+              "9",
+              "36",
+              "12"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "A cabinet is 2 m long, 1 m wide and 2 m high. What is its volume?",
+            "options": [
+              "4 m³",
+              "5 m³",
+              "6 m³",
+              "2 m³"
+            ],
+            "correct_answer": "4 m³"
+          },
+          {
+            "question": "A cube has a volume of 8 cm³. How long is each edge?",
+            "options": [
+              "2 cm",
+              "4 cm",
+              "8 cm",
+              "3 cm"
+            ],
+            "correct_answer": "2 cm"
+          },
+          {
+            "question": "V = 72 cm³, length 6 cm, height 3 cm. What is the width?",
+            "options": [
+              "4 cm",
+              "12 cm",
+              "63 cm",
+              "9 cm"
+            ],
+            "correct_answer": "4 cm"
+          },
+          {
+            "question": "Which needs VOLUME to solve?",
+            "options": [
+              "sand to fill a box",
+              "fence around a yard",
+              "tiles for a floor",
+              "ribbon around a gift"
+            ],
+            "correct_answer": "sand to fill a box"
+          },
+          {
+            "question": "A water tank is 100 cm × 50 cm × 40 cm. What is its volume?",
+            "options": [
+              "200,000 cm³",
+              "190 cm³",
+              "20,000 cm³",
+              "2,000 cm³"
+            ],
+            "correct_answer": "200,000 cm³"
+          },
+          {
+            "question": "Two boxes: A is 6 × 2 × 2, B is 4 × 3 × 2. Which is TRUE?",
+            "options": [
+              "They have the same volume",
+              "A is bigger",
+              "B is bigger",
+              "Neither has volume"
+            ],
+            "correct_answer": "They have the same volume"
+          },
+          {
+            "question": "If you double ONLY the height of a box, what happens to its volume?",
+            "options": [
+              "It doubles",
+              "It stays the same",
+              "It is cut in half",
+              "It becomes 4 times bigger"
+            ],
+            "correct_answer": "It doubles"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- **Pagmamalabis** = pinasosobra ang katotohanan para bigyang-diin ang damdamin\n- Hindi literal: *bumaha ng luha*, *abot-langit*, *pasan ang daigdig*\n- Iba sa **pagtutulad** (may tulad ng/parang) at **pagwawangis** (tuwirang paghahambing)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong tayutay ang \"Isang milyong beses ko nang sinabi sa iyo!\"?",
+            "options": [
+              "pagmamalabis",
+              "pagtutulad",
+              "pagwawangis",
+              "pagbibigay-katauhan"
+            ],
+            "correct_answer": "pagmamalabis"
+          },
+          {
+            "question": "Ano ang layunin ng pagmamalabis?",
+            "options": [
+              "bigyang-diin ang damdamin",
+              "magbigay ng tamang bilang",
+              "maglarawan nang eksakto",
+              "magtanong sa mambabasa"
+            ],
+            "correct_answer": "bigyang-diin ang damdamin"
+          },
+          {
+            "question": "\"Namuti ang buhok ko sa kahihintay.\" Ano ang ibig sabihin?",
+            "options": [
+              "napakatagal naghintay",
+              "tumanda agad siya",
+              "nagpakulay siya ng buhok",
+              "naligo siya sa gatas"
+            ],
+            "correct_answer": "napakatagal naghintay"
+          },
+          {
+            "question": "Alin ang pagmamalabis?",
+            "options": [
+              "Kasinlaki ng bundok ang problema ko.",
+              "Malaki ang problema ko.",
+              "May problema ako ngayon.",
+              "Maliit lang ang problema ko."
+            ],
+            "correct_answer": "Kasinlaki ng bundok ang problema ko."
+          },
+          {
+            "question": "\"Lumuha ng dugo ang ina sa paghihintay.\" Anong damdamin ito?",
+            "options": [
+              "matinding pighati",
+              "labis na tuwa",
+              "simpleng pagod",
+              "pagkabagot lang sa bahay"
+            ],
+            "correct_answer": "matinding pighati"
+          },
+          {
+            "question": "Alin ang HINDI pagmamalabis?",
+            "options": [
+              "Tatlong araw akong nagbasa.",
+              "Sanlibong taon akong nagbasa.",
+              "Nalunod ako sa dami ng aklat.",
+              "Lumipad ang utak ko sa pagbasa."
+            ],
+            "correct_answer": "Tatlong araw akong nagbasa."
+          },
+          {
+            "question": "\"Ikaw ang araw sa buhay ko.\" Anong tayutay ito?",
+            "options": [
+              "pagwawangis",
+              "pagmamalabis",
+              "pagtutulad",
+              "pagtatanong"
+            ],
+            "correct_answer": "pagwawangis"
+          },
+          {
+            "question": "\"Bumuhos ang dagat ng tao sa plaza.\" Ano ang ibig sabihin ng \"dagat ng tao\"?",
+            "options": [
+              "napakaraming tao",
+              "taong lumalangoy",
+              "taong nakatira sa dagat",
+              "mga isda sa plaza"
+            ],
+            "correct_answer": "napakaraming tao"
+          },
+          {
+            "question": "Saan madalas makita ang pagmamalabis?",
+            "options": [
+              "sa tula, awit at kuwento",
+              "sa resibo ng tindahan",
+              "sa talaan ng presyo",
+              "sa orasan sa pader"
+            ],
+            "correct_answer": "sa tula, awit at kuwento"
+          },
+          {
+            "question": "Alin ang pagmamalabis na nagpapakita ng matinding pagod?",
+            "options": [
+              "Halos mamatay ako sa pagod!",
+              "Medyo pagod ako.",
+              "Nagpahinga ako.",
+              "Natulog ako nang maaga."
+            ],
+            "correct_answer": "Halos mamatay ako sa pagod!"
+          },
+          {
+            "question": "\"Abot-tainga ang ngiti ni Lola.\" Ano ang ipinapakita?",
+            "options": [
+              "labis na kasiyahan",
+              "sakit ng tainga dahil sa ingay",
+              "malaking bibig",
+              "pagkagalit"
+            ],
+            "correct_answer": "labis na kasiyahan"
+          },
+          {
+            "question": "Paano naiiba ang pagmamalabis sa pagtutulad?",
+            "options": [
+              "Nagpapasobra ito, hindi naghahambing",
+              "Gumagamit ito ng tulad ng at parang",
+              "Pareho lang silang dalawa",
+              "Laging tungkol ito sa hayop"
+            ],
+            "correct_answer": "Nagpapasobra ito, hindi naghahambing"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Evaporation** → water to vapor (Sun's heat)\n- **Condensation** → vapor cools into clouds\n- **Precipitation** → rain, hail, snow\n- **Collection** → oceans, lakes, underground\n- **Transpiration** → plants release vapor\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which stage turns liquid water into vapor?",
+            "options": [
+              "evaporation",
+              "condensation",
+              "precipitation",
+              "collection"
+            ],
+            "correct_answer": "evaporation"
+          },
+          {
+            "question": "Clouds form during which stage?",
+            "options": [
+              "condensation",
+              "evaporation",
+              "collection",
+              "transpiration"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "Rain, hail and snow are all forms of ___.",
+            "options": [
+              "precipitation",
+              "evaporation",
+              "condensation",
+              "transpiration"
+            ],
+            "correct_answer": "precipitation"
+          },
+          {
+            "question": "What gives the energy for evaporation?",
+            "options": [
+              "the Sun's heat",
+              "the Moon's light",
+              "cold wind",
+              "sound waves"
+            ],
+            "correct_answer": "the Sun's heat"
+          },
+          {
+            "question": "After rain falls, water gathers in rivers, lakes and seas. What is this stage called?",
+            "options": [
+              "collection",
+              "evaporation",
+              "condensation",
+              "transpiration"
+            ],
+            "correct_answer": "collection"
+          },
+          {
+            "question": "How do plants add water to the air?",
+            "options": [
+              "through their leaves",
+              "through their flowers only",
+              "through their seeds",
+              "they never add water"
+            ],
+            "correct_answer": "through their leaves"
+          },
+          {
+            "question": "A mirror fogs up after a hot shower. Which stage is this like?",
+            "options": [
+              "condensation",
+              "evaporation",
+              "collection",
+              "precipitation"
+            ],
+            "correct_answer": "condensation"
+          },
+          {
+            "question": "A puddle disappears on a sunny afternoon. Where did the water go?",
+            "options": [
+              "into the air as vapor",
+              "deep into the clouds as ice",
+              "into a nearby river",
+              "it was destroyed"
+            ],
+            "correct_answer": "into the air as vapor"
+          },
+          {
+            "question": "Where is water stored during collection?",
+            "options": [
+              "oceans, rivers and underground",
+              "only in clouds",
+              "only in the Sun",
+              "only in the air"
+            ],
+            "correct_answer": "oceans, rivers and underground"
+          },
+          {
+            "question": "Why do we say water is never used up on Earth?",
+            "options": [
+              "It keeps moving in a cycle",
+              "New water falls from space",
+              "Water is made in factories",
+              "People make rain every day"
+            ],
+            "correct_answer": "It keeps moving in a cycle"
+          },
+          {
+            "question": "What would happen if the Sun stopped heating water?",
+            "options": [
+              "Evaporation would mostly stop",
+              "There would be more rain",
+              "Clouds would form faster",
+              "Nothing would change"
+            ],
+            "correct_answer": "Evaporation would mostly stop"
+          },
+          {
+            "question": "Which stage is MISSING? evaporation → ___ → precipitation → collection",
+            "options": [
+              "condensation",
+              "transpiration",
+              "melting",
+              "freezing"
+            ],
+            "correct_answer": "condensation"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **Rizal**: isinilang Hunyo 19, 1861, Calamba, Laguna\n- **Noli Me Tangere** (1887) · **El Filibusterismo** (1891, para sa GOMBURZA) · **Mi Último Adiós**\n- **La Liga Filipina** (1892) → **Dapitan** → binaril sa **Bagumbayan**, Dis. 30, 1896\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ikalawang nobela ni Rizal?",
+            "options": [
+              "El Filibusterismo",
+              "Noli Me Tangere",
+              "Ibong Adarna",
+              "Florante at Laura"
+            ],
+            "correct_answer": "El Filibusterismo"
+          },
+          {
+            "question": "Sino ang pangunahing tauhan sa El Filibusterismo?",
+            "options": [
+              "Simoun",
+              "Maria Clara",
+              "Sisa",
+              "Padre Damaso"
+            ],
+            "correct_answer": "Simoun"
+          },
+          {
+            "question": "Anong propesyon ni Rizal ang ginamit niya sa Dapitan?",
+            "options": [
+              "doktor sa mata",
+              "abogado",
+              "sundalo",
+              "inhinyero ng mga tulay at daan"
+            ],
+            "correct_answer": "doktor sa mata"
+          },
+          {
+            "question": "Anong taon binaril si Rizal?",
+            "options": [
+              "1896",
+              "1861",
+              "1872",
+              "1898"
+            ],
+            "correct_answer": "1896"
+          },
+          {
+            "question": "Ano ang tawag ngayon sa Bagumbayan?",
+            "options": [
+              "Luneta o Rizal Park",
+              "Intramuros",
+              "Quiapo",
+              "Palasyo ng Malacañang sa Maynila"
+            ],
+            "correct_answer": "Luneta o Rizal Park"
+          },
+          {
+            "question": "Sino ang ina ng anak na sina Basilio at Crispin sa Noli?",
+            "options": [
+              "Sisa",
+              "Maria Clara",
+              "Doña Victorina",
+              "Gabriela"
+            ],
+            "correct_answer": "Sisa"
+          },
+          {
+            "question": "Ano ang layunin ng La Liga Filipina?",
+            "options": [
+              "pagkaisahin ang mga Pilipino",
+              "salakayin ang Maynila",
+              "magtayo ng simbahan",
+              "magbenta ng aklat"
+            ],
+            "correct_answer": "pagkaisahin ang mga Pilipino"
+          },
+          {
+            "question": "Saan inilathala ang El Filibusterismo?",
+            "options": [
+              "Ghent",
+              "Berlin",
+              "Madrid",
+              "Maynila"
+            ],
+            "correct_answer": "Ghent"
+          },
+          {
+            "question": "Bakit ipinatapon si Rizal sa Dapitan?",
+            "options": [
+              "Itinuring siyang banta ng Espanya",
+              "Gusto niyang magbakasyon",
+              "Doon siya ipinanganak",
+              "Naging gobernador siya roon"
+            ],
+            "correct_answer": "Itinuring siyang banta ng Espanya"
+          },
+          {
+            "question": "Bakit tinawag na mas madilim ang El Filibusterismo kaysa Noli?",
+            "options": [
+              "Mas mapanghimagsik ang tema nito",
+              "Mas maraming larawan ito",
+              "Mas maikli ito sa lahat",
+              "Tungkol ito sa pag-ibig lamang"
+            ],
+            "correct_answer": "Mas mapanghimagsik ang tema nito"
+          },
+          {
+            "question": "Paano natin maipapakita ang paggalang kay Rizal ngayon?",
+            "options": [
+              "Mag-aral nang mabuti at mahalin ang bayan",
+              "Kalimutan ang kaniyang mga akda",
+              "Gayahin ang mga mapang-abuso",
+              "Huwag nang magbasa ng aklat"
+            ],
+            "correct_answer": "Mag-aral nang mabuti at mahalin ang bayan"
+          },
+          {
+            "question": "Anong araw ginugunita ang Araw ni Rizal?",
+            "options": [
+              "Disyembre 30",
+              "Hunyo 19",
+              "Hunyo 12",
+              "Nobyembre 30"
+            ],
+            "correct_answer": "Disyembre 30"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **SUM** total · **AVERAGE** mean · **MIN** lowest · **MAX** highest · **COUNT** how many numbers\n- **=MAX(range)-MIN(range)** → gap between highest and lowest\n- **=SUM(range)/COUNT(range)** → same as AVERAGE\n\nGreat spreadsheet skills! 🌟",
+        "quiz": [
+          {
+            "question": "Which function finds the lowest number?",
+            "options": [
+              "MIN",
+              "MAX",
+              "SUM",
+              "COUNT"
+            ],
+            "correct_answer": "MIN"
+          },
+          {
+            "question": "Which function adds all the numbers in a range?",
+            "options": [
+              "SUM",
+              "COUNT",
+              "MIN",
+              "MAX"
+            ],
+            "correct_answer": "SUM"
+          },
+          {
+            "question": "A2:A5 has 4, 8, 6, 2. What does =AVERAGE(A2:A5) show?",
+            "options": [
+              "5",
+              "20",
+              "8",
+              "4"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "A2:A5 has 4, 8, 6, 2. What does =MAX(A2:A5)-MIN(A2:A5) show?",
+            "options": [
+              "6",
+              "10",
+              "8",
+              "2"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "E2:E6 has 5, (blank), 7, 9, (blank). What does =COUNT(E2:E6) show?",
+            "options": [
+              "3",
+              "5",
+              "21",
+              "2"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which formula finds the average using SUM and COUNT?",
+            "options": [
+              "=SUM(B2:B9)/COUNT(B2:B9)",
+              "=SUM(B2:B9)+COUNT(B2:B9)",
+              "=COUNT(B2:B9)/SUM(B2:B9)",
+              "=MAX(B2:B9)/MIN(B2:B9)"
+            ],
+            "correct_answer": "=SUM(B2:B9)/COUNT(B2:B9)"
+          },
+          {
+            "question": "What do all functions start with?",
+            "options": [
+              "=",
+              "#",
+              "@",
+              "&"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "A coach wants to know how many players scored. Which function?",
+            "options": [
+              "COUNT",
+              "MAX",
+              "MIN",
+              "AVERAGE"
+            ],
+            "correct_answer": "COUNT"
+          },
+          {
+            "question": "Heights 120, 135, 128 cm in C2:C4. What does =MAX(C2:C4) show?",
+            "options": [
+              "135",
+              "120",
+              "383",
+              "128"
+            ],
+            "correct_answer": "135"
+          },
+          {
+            "question": "Lina typed =SUM(B2:B6) but her scores are in C2:C6. What will happen?",
+            "options": [
+              "She gets the wrong total",
+              "It still adds her scores",
+              "The sheet will close",
+              "Her scores will move"
+            ],
+            "correct_answer": "She gets the wrong total"
+          },
+          {
+            "question": "Savings 50, 70, 30 in D2:D4. What does =SUM(D2:D4)/COUNT(D2:D4) show?",
+            "options": [
+              "50",
+              "150",
+              "3",
+              "70"
+            ],
+            "correct_answer": "50"
+          },
+          {
+            "question": "Which function would show the BEST score in a quiz?",
+            "options": [
+              "MAX",
+              "MIN",
+              "COUNT",
+              "SUM"
+            ],
+            "correct_answer": "MAX"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- **Pandugtong**: pako, turnilyo, bisagra\n- **Pandikit/pampuno**: wood glue, epoxy, masilya\n- **Pantapos**: liha, barnis, pintura, anti-rust primer\n- **Electrical tape** para sa maliit na gasgas sa kordon\n- Laging gumamit ng guwantes at mask\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang pandikit ng kahoy?",
+            "options": [
+              "wood glue",
+              "barnis",
+              "liha",
+              "pinturang pangkahoy na makintab"
+            ],
+            "correct_answer": "wood glue"
+          },
+          {
+            "question": "Anong materyal ang iniikot ng distornilyador?",
+            "options": [
+              "turnilyo",
+              "pako",
+              "masilya",
+              "liha"
+            ],
+            "correct_answer": "turnilyo"
+          },
+          {
+            "question": "Ano ang ginagamit para kuminis ang magaspang na kahoy?",
+            "options": [
+              "liha",
+              "pako",
+              "bisagra",
+              "epoxy"
+            ],
+            "correct_answer": "liha"
+          },
+          {
+            "question": "Ano ang pampuno ng maliit na butas sa mesa?",
+            "options": [
+              "masilya",
+              "barnis",
+              "turnilyo",
+              "electrical tape"
+            ],
+            "correct_answer": "masilya"
+          },
+          {
+            "question": "Kinakalawang ang bakal na gate. Ano ang dapat ipahid bago pinturahan?",
+            "options": [
+              "anti-rust primer",
+              "wood glue",
+              "masilya",
+              "barnis"
+            ],
+            "correct_answer": "anti-rust primer"
+          },
+          {
+            "question": "Ano ang gamit ng barnis?",
+            "options": [
+              "nagpapakintab at nagpoprotekta",
+              "nagdudugtong ng kahoy",
+              "pumupuno ng butas",
+              "nagpapakinis ng metal"
+            ],
+            "correct_answer": "nagpapakintab at nagpoprotekta"
+          },
+          {
+            "question": "Maluwag ang bisagra ng kabinet. Ano ang malamang na kailangan?",
+            "options": [
+              "higpitan ang turnilyo",
+              "lagyan ng barnis",
+              "punuin ng masilya",
+              "balutin ng electrical tape ang pinto"
+            ],
+            "correct_answer": "higpitan ang turnilyo"
+          },
+          {
+            "question": "Anong materyal ang matibay na pandikit para sa metal at plastik?",
+            "options": [
+              "epoxy",
+              "wood glue",
+              "masilya",
+              "liha"
+            ],
+            "correct_answer": "epoxy"
+          },
+          {
+            "question": "Bakit dapat palitan ang kordong punit na at labas ang kawad?",
+            "options": [
+              "Delikado ito at maaaring makakuryente",
+              "Mas maganda ang bagong kulay",
+              "Mas mabigat ang luma",
+              "Walang dahilan para palitan"
+            ],
+            "correct_answer": "Delikado ito at maaaring makakuryente"
+          },
+          {
+            "question": "Ano ang dapat suotin kapag gumagamit ng epoxy?",
+            "options": [
+              "guwantes",
+              "sombrero",
+              "tsinelas",
+              "relo"
+            ],
+            "correct_answer": "guwantes"
+          },
+          {
+            "question": "Bakit mas matipid ang pagkukumpuni kaysa pagbili ng bago?",
+            "options": [
+              "Mas mura ang materyales",
+              "Mas mahal ang materyales",
+              "Walang gastos ang bago",
+              "Laging libre ang bago"
+            ],
+            "correct_answer": "Mas mura ang materyales"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "liha — pampakinis",
+              "barnis — pandugtong",
+              "pako — pampakintab",
+              "masilya — pambalot ng kordon"
+            ],
+            "correct_answer": "liha — pampakinis"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- **Maagap** = nasa tamang oras\n- Ihanda ang gamit sa gabi, gumamit ng alarm at iskedyul, iwasan ang pagpapaliban\n- Iwasan ang \"Filipino time\": igalang ang oras ng iba\n- Bunga: mapagkakatiwalaan, maayos na gawain\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang kasingkahulugan ng \"maagap\"?",
+            "options": [
+              "nasa oras",
+              "tamad",
+              "huli",
+              "makakalimutin"
+            ],
+            "correct_answer": "nasa oras"
+          },
+          {
+            "question": "Ano ang mabuting gawin bago matulog para hindi mahuli kinabukasan?",
+            "options": [
+              "Ihanda ang bag at uniporme",
+              "Manood ng palabas hanggang madaling-araw",
+              "Maglaro sa cellphone nang matagal",
+              "Kumain ng maraming matamis"
+            ],
+            "correct_answer": "Ihanda ang bag at uniporme"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng iskedyul?",
+            "options": [
+              "plano ng oras ng gawain",
+              "listahan ng paboritong pagkain",
+              "uri ng laro sa labas",
+              "pangalan ng kaibigan"
+            ],
+            "correct_answer": "plano ng oras ng gawain"
+          },
+          {
+            "question": "Bakit nakasasama ang pagpapaliban ng gawain?",
+            "options": [
+              "Nagmamadali at nagkakamali sa huli",
+              "Mas gumaganda ang gawain",
+              "Mas marami kang oras",
+              "Walang epekto ito"
+            ],
+            "correct_answer": "Nagmamadali at nagkakamali sa huli"
+          },
+          {
+            "question": "Ika-7 ng umaga ang usapan. Kailan ka dapat dumating?",
+            "options": [
+              "bago mag-ika-7",
+              "ika-8 ng umaga",
+              "ika-9 ng umaga",
+              "kahit anong oras"
+            ],
+            "correct_answer": "bago mag-ika-7"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang sa oras ng iba?",
+            "options": [
+              "Dumating sa usapan nang tama sa oras",
+              "Paghintayin ang kaibigan nang matagal",
+              "Hindi sumipot nang walang paalam",
+              "Mag-text na huli na nang isang oras"
+            ],
+            "correct_answer": "Dumating sa usapan nang tama sa oras"
+          },
+          {
+            "question": "Nakita mong mahuhuli ka dahil sa trapiko. Ano ang mabuting gawin?",
+            "options": [
+              "Ipaalam agad sa naghihintay",
+              "Huwag nang magsabi",
+              "Sisihin ang drayber",
+              "Umuwi na lang"
+            ],
+            "correct_answer": "Ipaalam agad sa naghihintay"
+          },
+          {
+            "question": "Ano ang nakukuha ng batang laging maagap?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng guro",
+              "maraming multa",
+              "laging pagkapagod"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Alin ang halimbawa ng pagpapaliban?",
+            "options": [
+              "Gagawin ko na lang bukas, kahit kaya ko ngayon",
+              "Tinapos ko agad ang takdang-aralin",
+              "Sinunod ko ang aking iskedyul",
+              "Naghanda ako nang maaga"
+            ],
+            "correct_answer": "Gagawin ko na lang bukas, kahit kaya ko ngayon"
+          },
+          {
+            "question": "Paano nakaaapekto sa klase ang isang batang laging huli?",
+            "options": [
+              "Naaabala ang aralin ng lahat",
+              "Mas natututo ang lahat",
+              "Mas tahimik ang klase",
+              "Walang napapansin ang guro"
+            ],
+            "correct_answer": "Naaabala ang aralin ng lahat"
+          },
+          {
+            "question": "Anong kasangkapan ang makatutulong sa pagiging maagap?",
+            "options": [
+              "orasan o alarm",
+              "lobo",
+              "bola",
+              "salamin sa mata"
+            ],
+            "correct_answer": "orasan o alarm"
+          },
+          {
+            "question": "Sino ang nakikinabang kapag maagap ka?",
+            "options": [
+              "ikaw at ang ibang tao",
+              "ikaw lamang",
+              "wala ni isa",
+              "ang orasan at alarm lamang"
+            ],
+            "correct_answer": "ikaw at ang ibang tao"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- **Komedya / moro-moro**: Christians vs Moors, sword fights\n- **Sinakulo**: life of Jesus, Holy Week\n- **Sarswela**: songs, dances and spoken lines\n- **Panunuluyan**: Christmas Eve · **Salubong**: Easter dawn\n\nBravo! 🌟",
+        "quiz": [
+          {
+            "question": "Which theater form is held during Holy Week?",
+            "options": [
+              "sinakulo",
+              "sarswela",
+              "panunuluyan",
+              "komedya"
+            ],
+            "correct_answer": "sinakulo"
+          },
+          {
+            "question": "What do Christians and Moors do in the moro-moro?",
+            "options": [
+              "fight with swords",
+              "sing lullabies to sleeping babies",
+              "plant rice",
+              "cook food"
+            ],
+            "correct_answer": "fight with swords"
+          },
+          {
+            "question": "Which play mixes songs, dances and talking?",
+            "options": [
+              "sarswela",
+              "salubong",
+              "sinakulo",
+              "panunuluyan"
+            ],
+            "correct_answer": "sarswela"
+          },
+          {
+            "question": "Which play happens on Christmas Eve?",
+            "options": [
+              "panunuluyan",
+              "salubong",
+              "sinakulo",
+              "komedya"
+            ],
+            "correct_answer": "panunuluyan"
+          },
+          {
+            "question": "What happens in the salubong?",
+            "options": [
+              "the risen Jesus meets Mary",
+              "soldiers fight the Moors",
+              "a couple falls in love",
+              "Mary and Joseph seek shelter"
+            ],
+            "correct_answer": "the risen Jesus meets Mary"
+          },
+          {
+            "question": "Which period brought the komedya and sinakulo to the Philippines?",
+            "options": [
+              "Spanish colonial period",
+              "American period",
+              "Japanese period",
+              "the pre-colonial period of barangays"
+            ],
+            "correct_answer": "Spanish colonial period"
+          },
+          {
+            "question": "A town plays a story of Jesus' suffering on stage every Holy Week. What is it?",
+            "options": [
+              "sinakulo",
+              "sarswela",
+              "komedya",
+              "panunuluyan"
+            ],
+            "correct_answer": "sinakulo"
+          },
+          {
+            "question": "What do many sarswela stories talk about?",
+            "options": [
+              "love and everyday life",
+              "only wars and battles",
+              "only the weather",
+              "only farming tools"
+            ],
+            "correct_answer": "love and everyday life"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "salubong — Easter Sunday",
+              "sinakulo — Christmas Eve",
+              "panunuluyan — Holy Week",
+              "komedya — Easter dawn"
+            ],
+            "correct_answer": "salubong — Easter Sunday"
+          },
+          {
+            "question": "Why are these theater forms still important today?",
+            "options": [
+              "They keep our traditions alive",
+              "They are required by law",
+              "They replaced all movies",
+              "They are only for tourists"
+            ],
+            "correct_answer": "They keep our traditions alive"
+          },
+          {
+            "question": "Where were plays often staged during fiestas?",
+            "options": [
+              "town plazas",
+              "airports",
+              "malls",
+              "hospitals"
+            ],
+            "correct_answer": "town plazas"
+          },
+          {
+            "question": "Which theater form is known for colorful costumes and battle scenes?",
+            "options": [
+              "komedya",
+              "salubong",
+              "panunuluyan",
+              "sinakulo"
+            ],
+            "correct_answer": "komedya"
+          }
+        ]
+      }
+    }
+  }
+}

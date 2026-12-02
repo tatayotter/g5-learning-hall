@@ -1,0 +1,2288 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-10",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🇵🇭 English — Recount Texts About National Holidays\n\nLast week you learned that a **recount** retells what happened. This week, let's write recounts about our **national holidays**! 🎉\n\n## 📜 Parts of a Recount\n1. **Orientation** — tells **who**, **when** and **where**\n2. **Events** — what happened, in **time order**\n3. **Closing** — a **feeling** or **thought** about the day\n\n## ⏰ Time Words\n**First**, **next**, **then**, **after that**, **finally**\n\n## ⌛ Past Tense\nA recount already happened, so use **past tense**: *watched*, *sang*, *went*, *raised*.\n\n## 🗓️ Some National Holidays\n- **June 12** — Independence Day\n- **August (last Monday)** — National Heroes Day\n- **November 30** — Bonifacio Day\n- **December 30** — Rizal Day\n\n## ✏️ Example\n*On June 12, my family went to the plaza. **First**, we watched the flag raising. **Then**, we sang the national anthem. **Finally**, we ate lunch together. I felt proud to be Filipino.*\n\n**Key words:** recount, orientation, events, closing, time words, past tense",
+        "quiz": [
+          {
+            "question": "What does a recount do?",
+            "options": [
+              "retells past events",
+              "gives steps to make something",
+              "describes how a thing looks",
+              "predicts what will happen"
+            ],
+            "correct_answer": "retells past events"
+          },
+          {
+            "question": "Which part of a recount tells who, when and where?",
+            "options": [
+              "orientation",
+              "closing",
+              "title only",
+              "time words"
+            ],
+            "correct_answer": "orientation"
+          },
+          {
+            "question": "Which tense is used in a recount?",
+            "options": [
+              "past",
+              "future",
+              "present only",
+              "no tense at all"
+            ],
+            "correct_answer": "past"
+          },
+          {
+            "question": "When is Independence Day in the Philippines?",
+            "options": [
+              "June 12",
+              "December 30",
+              "November 30",
+              "January 1"
+            ],
+            "correct_answer": "June 12"
+          },
+          {
+            "question": "Which is a time word?",
+            "options": [
+              "finally",
+              "happy",
+              "flag",
+              "plaza"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Which sentence belongs in the CLOSING of a recount?",
+            "options": [
+              "I felt proud to be Filipino.",
+              "First, we raised the flag.",
+              "On June 12, we went to the plaza.",
+              "Then, we sang the anthem."
+            ],
+            "correct_answer": "I felt proud to be Filipino."
+          },
+          {
+            "question": "Which sentence is in the past tense?",
+            "options": [
+              "We watched the parade.",
+              "We will watch the parade.",
+              "We watch the parade.",
+              "We are watching the parade."
+            ],
+            "correct_answer": "We watched the parade."
+          },
+          {
+            "question": "Which holiday honors José Rizal?",
+            "options": [
+              "Rizal Day, December 30",
+              "Labor Day, May 1",
+              "New Year's Day, January 1",
+              "Independence Day, June 12"
+            ],
+            "correct_answer": "Rizal Day, December 30"
+          },
+          {
+            "question": "Put in order: (1) Then we sang. (2) First we lined up. (3) Finally we went home.",
+            "options": [
+              "2, 1, 3",
+              "1, 2, 3",
+              "3, 1, 2",
+              "2, 3, 1"
+            ],
+            "correct_answer": "2, 1, 3"
+          },
+          {
+            "question": "Which is the BEST orientation sentence?",
+            "options": [
+              "On November 30, our class visited a Bonifacio monument.",
+              "It was fun.",
+              "Then we left.",
+              "We will visit next year."
+            ],
+            "correct_answer": "On November 30, our class visited a Bonifacio monument."
+          },
+          {
+            "question": "Fix the verb: \"Last Rizal Day, we ___ flowers at his statue.\"",
+            "options": [
+              "offered",
+              "offer",
+              "will offer",
+              "offering"
+            ],
+            "correct_answer": "offered"
+          },
+          {
+            "question": "Why do recounts use time words?",
+            "options": [
+              "To show the order of events",
+              "To make the text rhyme",
+              "To give a recipe",
+              "To ask the reader questions"
+            ],
+            "correct_answer": "To show the order of events"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📊 Mathematics — Data in Tables\n\nA **table** puts information in **rows** and **columns** so it is easy to read! 🗂️\n\n## 🧱 Parts of a Table\n- **Title** — tells what the table is about\n- **Columns** — go **up and down** ⬇️\n- **Rows** — go **across** ➡️\n- **Headings** — name each column\n\n## 📋 Example: Books Read This Month\n\n| Pupil | Books |\n|---|---|\n| Ana | 8 |\n| Ben | 5 |\n| Carlo | 12 |\n| Dina | 7 |\n\n## 🔍 Questions a Table Can Answer\n- **Who read the most?** Carlo (12)\n- **How many more did Carlo read than Ben?** 12 − 5 = **7**\n- **Total books?** 8 + 5 + 12 + 7 = **32**\n\n**Key words:** table, row, column, heading, total, difference",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Reading a Table",
+          "steps": [
+            {
+              "label": "Read the title",
+              "detail": "Books Read This Month"
+            },
+            {
+              "label": "Find the row",
+              "detail": "Carlo"
+            },
+            {
+              "label": "Move across to the column",
+              "detail": "Books → 12"
+            },
+            {
+              "label": "Compare or add",
+              "detail": "12 − 5 = 7 more than Ben"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which way do ROWS go in a table?",
+            "options": [
+              "across",
+              "up and down",
+              "in a circle",
+              "diagonally"
+            ],
+            "correct_answer": "across"
+          },
+          {
+            "question": "What tells you what a table is about?",
+            "options": [
+              "the title",
+              "the last number",
+              "the biggest row",
+              "the empty space"
+            ],
+            "correct_answer": "the title"
+          },
+          {
+            "question": "In the books table, how many books did Ana read?",
+            "options": [
+              "8",
+              "5",
+              "12",
+              "7"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "In the books table, who read the FEWEST books?",
+            "options": [
+              "Ben",
+              "Ana",
+              "Carlo",
+              "Dina"
+            ],
+            "correct_answer": "Ben"
+          },
+          {
+            "question": "How many more books did Carlo read than Ana?",
+            "options": [
+              "4",
+              "20",
+              "3",
+              "6"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What is the total number of books Ana and Dina read?",
+            "options": [
+              "15",
+              "13",
+              "1",
+              "20"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Fruit sold: Mango 25, Banana 40, Papaya 15. Which fruit sold the most?",
+            "options": [
+              "Banana",
+              "Mango",
+              "Papaya",
+              "They sold the same"
+            ],
+            "correct_answer": "Banana"
+          },
+          {
+            "question": "Fruit sold: Mango 25, Banana 40, Papaya 15. How many fruits in all?",
+            "options": [
+              "80",
+              "65",
+              "70",
+              "55"
+            ],
+            "correct_answer": "80"
+          },
+          {
+            "question": "Fruit sold: Mango 25, Banana 40, Papaya 15. How many more bananas than papayas?",
+            "options": [
+              "25",
+              "15",
+              "55",
+              "10"
+            ],
+            "correct_answer": "25"
+          },
+          {
+            "question": "What are the names at the top of each column called?",
+            "options": [
+              "headings",
+              "totals",
+              "rows",
+              "tallies"
+            ],
+            "correct_answer": "headings"
+          },
+          {
+            "question": "Grade 4 pupils: Section A 38, Section B 42, Section C 40. Which list goes from MOST to LEAST?",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "Why do we put data in a table?",
+            "options": [
+              "So it is easy to read and compare",
+              "So the numbers look bigger",
+              "So nobody can find the answer",
+              "So we can skip the counting"
+            ],
+            "correct_answer": "So it is easy to read and compare"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔢 Filipino — Pang-uring Pamilang\n\nAng **pang-uring pamilang** ay naglalarawan sa **bilang** o **dami** ng pangngalan. 🧮\n\n## 📚 Mga Uri\n| Uri | Ipinapakita | Halimbawa |\n|---|---|---|\n| **Patakaran** | tiyak na bilang | **isa**, **lima**, **sampu** |\n| **Panunuran** | pagkakasunod-sunod | **una**, **ikalawa**, **ikatlo** |\n| **Pamahagi** | bahagi ng kabuuan | **kalahati**, **sangkapat** |\n| **Palansak** | pangkat-pangkat | **isa-isa**, **dala-dalawa** |\n| **Pahalaga** | halaga ng pera | **piso**, **sampung piso** |\n\n## ✏️ Mga Halimbawa\n- Bumili ako ng **tatlong** mangga. → *patakaran*\n- Siya ang **ikatlong** dumating. → *panunuran*\n- Kinain ko ang **kalahati** ng keyk. → *pamahagi*\n- Pumasok sila nang **dala-dalawa**. → *palansak*\n- **Limampung piso** ang baon ko. → *pahalaga*\n\n**Mahahalagang salita:** pang-uring pamilang, patakaran, panunuran, pamahagi, palansak, pahalaga",
+        "quiz": [
+          {
+            "question": "Ano ang inilalarawan ng pang-uring pamilang?",
+            "options": [
+              "bilang o dami",
+              "kulay at hugis",
+              "amoy at lasa",
+              "damdamin ng tao"
+            ],
+            "correct_answer": "bilang o dami"
+          },
+          {
+            "question": "Anong uri ng pamilang ang \"ikalawa\"?",
+            "options": [
+              "panunuran",
+              "patakaran",
+              "pamahagi",
+              "palansak"
+            ],
+            "correct_answer": "panunuran"
+          },
+          {
+            "question": "Anong uri ng pamilang ang \"kalahati\"?",
+            "options": [
+              "pamahagi",
+              "pahalaga",
+              "panunuran",
+              "patakaran"
+            ],
+            "correct_answer": "pamahagi"
+          },
+          {
+            "question": "\"Lumapit kayo nang isa-isa.\" Anong uri ng pamilang ang isa-isa?",
+            "options": [
+              "palansak",
+              "patakaran",
+              "pamahagi",
+              "pahalaga"
+            ],
+            "correct_answer": "palansak"
+          },
+          {
+            "question": "Alin ang pamilang na PAHALAGA?",
+            "options": [
+              "dalawampung piso",
+              "dalawampung bata",
+              "ikadalawampu",
+              "dala-dalawa"
+            ],
+            "correct_answer": "dalawampung piso"
+          },
+          {
+            "question": "Alin ang pamilang na PATAKARAN?",
+            "options": [
+              "anim",
+              "ikaanim",
+              "anim-anim",
+              "sangkanim"
+            ],
+            "correct_answer": "anim"
+          },
+          {
+            "question": "\"Nanalo si Lia ng ___ gantimpala sa paligsahan.\" Aling pamilang ang panunuran?",
+            "options": [
+              "unang",
+              "isang",
+              "isa-isang",
+              "kalahating"
+            ],
+            "correct_answer": "unang"
+          },
+          {
+            "question": "Hinati ni Nanay ang pizza sa apat na pantay na bahagi. Kumuha si Leo ng isa. Ano ang nakuha niya?",
+            "options": [
+              "sangkapat",
+              "kalahati",
+              "ikaapat",
+              "apat-apat"
+            ],
+            "correct_answer": "sangkapat"
+          },
+          {
+            "question": "Aling pangungusap ang may pamilang na PALANSAK?",
+            "options": [
+              "Umupo sila nang tatlu-tatlo.",
+              "Tatlo ang aso ko.",
+              "Ikatlo siya sa pila.",
+              "Tatlong piso ang kendi."
+            ],
+            "correct_answer": "Umupo sila nang tatlu-tatlo."
+          },
+          {
+            "question": "\"Sampung piso ang halaga ng lapis.\" Anong uri ng pamilang ang ginamit?",
+            "options": [
+              "pahalaga",
+              "pamahagi",
+              "panunuran",
+              "palansak"
+            ],
+            "correct_answer": "pahalaga"
+          },
+          {
+            "question": "Aling salita ang HINDI pang-uring pamilang?",
+            "options": [
+              "malaki",
+              "lima",
+              "ikalima",
+              "lima-lima"
+            ],
+            "correct_answer": "malaki"
+          },
+          {
+            "question": "Bakit mahalaga ang pang-uring pamilang sa pamimili?",
+            "options": [
+              "Malinaw kung ilan at magkano",
+              "Nagiging makulay ang paninda",
+              "Lumalaki ang mga prutas",
+              "Hindi na kailangang magbayad"
+            ],
+            "correct_answer": "Malinaw kung ilan at magkano"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 💡 Science — Uses of Light, Sound and Heat\n\nLast week you met **light**, **sound** and **heat** energy. Now let's see how we **use** them every day! 🏠\n\n## 💡 Light\n- Helps us **see**\n- Plants use sunlight to **make food**\n- **Traffic lights** keep roads safe\n- **Solar panels** turn sunlight into electricity\n\n## 🔊 Sound\n- We **talk** and **listen** to each other\n- **Alarms**, **sirens** and **school bells** warn and signal\n- We enjoy **music**\n\n## 🔥 Heat\n- **Cooking** food\n- **Drying** clothes and fish\n- **Ironing** clothes\n- Keeping **warm**\n\n## ⚡ Some Things Give More Than One\nA **stove** gives heat and light. A **TV** gives light and sound.\n\n**Key words:** light, sound, heat, energy, solar panel",
+        "quiz": [
+          {
+            "question": "What do plants use sunlight for?",
+            "options": [
+              "to make food",
+              "to make noise",
+              "to stay cold",
+              "to dry their roots"
+            ],
+            "correct_answer": "to make food"
+          },
+          {
+            "question": "Which uses SOUND to warn people?",
+            "options": [
+              "fire alarm",
+              "flashlight",
+              "electric fan",
+              "solar panel"
+            ],
+            "correct_answer": "fire alarm"
+          },
+          {
+            "question": "Which uses HEAT?",
+            "options": [
+              "cooking rice",
+              "reading a sign",
+              "ringing a bell",
+              "watching stars"
+            ],
+            "correct_answer": "cooking rice"
+          },
+          {
+            "question": "What does a solar panel change sunlight into?",
+            "options": [
+              "electricity",
+              "water",
+              "sound",
+              "ice"
+            ],
+            "correct_answer": "electricity"
+          },
+          {
+            "question": "Why do roads have traffic lights?",
+            "options": [
+              "to keep people safe",
+              "to cook food faster",
+              "to play music at night",
+              "to dry the road"
+            ],
+            "correct_answer": "to keep people safe"
+          },
+          {
+            "question": "Which gives BOTH light and sound?",
+            "options": [
+              "television",
+              "candle",
+              "iron",
+              "pillow"
+            ],
+            "correct_answer": "television"
+          },
+          {
+            "question": "Fishermen lay fish under the sun. Which energy are they using?",
+            "options": [
+              "heat",
+              "sound",
+              "wind only",
+              "electricity from a plug"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "How does an ambulance siren help?",
+            "options": [
+              "It tells cars to make way",
+              "It cooks the patient's food",
+              "It lights the road at night",
+              "It cools the patient down"
+            ],
+            "correct_answer": "It tells cars to make way"
+          },
+          {
+            "question": "Which energy helps you read a book at night?",
+            "options": [
+              "light",
+              "sound",
+              "heat",
+              "wind"
+            ],
+            "correct_answer": "light"
+          },
+          {
+            "question": "Which is NOT a use of heat?",
+            "options": [
+              "listening to a song",
+              "ironing a shirt",
+              "boiling water",
+              "drying clothes"
+            ],
+            "correct_answer": "listening to a song"
+          },
+          {
+            "question": "During a brownout, which item helps you SEE?",
+            "options": [
+              "flashlight",
+              "radio",
+              "rice cooker",
+              "electric fan"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "Why do schools ring a bell?",
+            "options": [
+              "To signal the start or end of class",
+              "To warm up the classrooms",
+              "To light up the hallway",
+              "To help plants grow"
+            ],
+            "correct_answer": "To signal the start or end of class"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏛️ Araling Panlipunan — Ang Tatlong Sangay ng Pamahalaan\n\nNoong nakaraang linggo, natutuhan natin ang **pambansang badyet**. Sino ang gumagawa, nagpapatupad at nagbabantay dito? Ang **tatlong sangay ng pamahalaan**! ⚖️\n\n## 1️⃣ Ehekutibo (Tagapagpaganap)\n- Pinamumunuan ng **Pangulo**, katuwang ang **Pangalawang Pangulo** at **Gabinete**\n- **Nagpapatupad** ng batas\n- Ang Pangulo ay naglilingkod nang **anim na taon** at hindi na maaaring tumakbo muli\n\n## 2️⃣ Lehislatibo (Tagapagbatas)\n- Ang **Kongreso**: **Senado** (24 na senador) at **Kapulungan ng mga Kinatawan**\n- **Gumagawa** ng batas at **nag-aapruba** ng badyet\n\n## 3️⃣ Hudikatura (Panghukuman)\n- Pinamumunuan ng **Korte Suprema**, sa pangunguna ng **Punong Mahistrado**\n- **Nagpapaliwanag** ng batas at **lumulutas** ng kaso\n\n## ⚖️ Checks and Balances\nBinabantayan ng bawat sangay ang isa't isa para **walang sangay na lumalabis** ang kapangyarihan.\n\n**Mahahalagang salita:** ehekutibo, lehislatibo, hudikatura, Kongreso, Korte Suprema",
+        "quiz": [
+          {
+            "question": "Ilan ang sangay ng pamahalaan ng Pilipinas?",
+            "options": [
+              "tatlo",
+              "dalawa",
+              "apat",
+              "lima"
+            ],
+            "correct_answer": "tatlo"
+          },
+          {
+            "question": "Sino ang namumuno sa sangay na ehekutibo?",
+            "options": [
+              "Pangulo",
+              "Punong Mahistrado",
+              "Pangulo ng Senado",
+              "Kapitan ng barangay"
+            ],
+            "correct_answer": "Pangulo"
+          },
+          {
+            "question": "Ano ang pangunahing gawain ng sangay na lehislatibo?",
+            "options": [
+              "gumawa ng batas",
+              "lumutas ng kaso",
+              "mamuno sa hukbo",
+              "magpatakbo ng paaralan"
+            ],
+            "correct_answer": "gumawa ng batas"
+          },
+          {
+            "question": "Ano ang pinakamataas na hukuman sa bansa?",
+            "options": [
+              "Korte Suprema",
+              "Senado",
+              "Gabinete",
+              "Barangay Hall"
+            ],
+            "correct_answer": "Korte Suprema"
+          },
+          {
+            "question": "Ilan ang senador ng Pilipinas?",
+            "options": [
+              "24",
+              "12",
+              "50",
+              "100"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Anong sangay ang nagpapatupad ng batas?",
+            "options": [
+              "ehekutibo",
+              "lehislatibo",
+              "hudikatura",
+              "wala sa kanila"
+            ],
+            "correct_answer": "ehekutibo"
+          },
+          {
+            "question": "Ano ang dalawang kapulungan ng Kongreso?",
+            "options": [
+              "Senado at Kapulungan ng mga Kinatawan",
+              "Pangulo at Pangalawang Pangulo",
+              "Korte Suprema at Gabinete",
+              "Barangay at Munisipyo"
+            ],
+            "correct_answer": "Senado at Kapulungan ng mga Kinatawan"
+          },
+          {
+            "question": "Ilang taon ang termino ng Pangulo ng Pilipinas?",
+            "options": [
+              "anim",
+              "tatlo",
+              "apat",
+              "sampu"
+            ],
+            "correct_answer": "anim"
+          },
+          {
+            "question": "May dalawang taong nagtatalo kung sino ang may-ari ng lupa. Anong sangay ang lulutas nito?",
+            "options": [
+              "hudikatura",
+              "lehislatibo",
+              "Gabinete",
+              "Senado lamang"
+            ],
+            "correct_answer": "hudikatura"
+          },
+          {
+            "question": "Bakit may checks and balances?",
+            "options": [
+              "Para walang sangay na lumabis",
+              "Para iisa lang ang mamuno",
+              "Para walang batas sa bansa",
+              "Para hindi magtrabaho ang iba"
+            ],
+            "correct_answer": "Para walang sangay na lumabis"
+          },
+          {
+            "question": "Aling sangay ang nag-aapruba ng pambansang badyet?",
+            "options": [
+              "lehislatibo",
+              "hudikatura",
+              "Korte Suprema",
+              "Punong Mahistrado"
+            ],
+            "correct_answer": "lehislatibo"
+          },
+          {
+            "question": "Sino ang namumuno sa Korte Suprema?",
+            "options": [
+              "Punong Mahistrado",
+              "Pangulo ng bansa",
+              "Pinakabatang senador",
+              "Kalihim ng Edukasyon"
+            ],
+            "correct_answer": "Punong Mahistrado"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# ➕ EPP (ICT) — Simple Formulas: Adding Cells\n\nLast week you **entered** and **sorted** data. Now let's make the spreadsheet **do the math** for you! 🧮\n\n## 🔑 Rule #1\nEvery formula starts with an **equal sign (=)**.\n\n## 📍 Cell Address\nA cell is named by its **column letter** and **row number**: **A1**, **B3**, **C10**.\n\n## ➕ Adding Cells\n- **=A1+A2** adds two cells\n- **=B2+B3+B4** adds three cells\n- Press **Enter** to see the answer\n\n## ✨ The Magic Part\nIf you **change** a number in A1, the answer **updates by itself**! No need to add again.\n\n## 👀 Where Is My Formula?\nClick the answer cell. The formula shows in the **formula bar** at the top.\n\n**Key words:** formula, equal sign, cell address, Enter, formula bar",
+        "quiz": [
+          {
+            "question": "What must every formula start with?",
+            "options": [
+              "=",
+              "+",
+              "#",
+              "?"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "What is the address of the cell in column B, row 4?",
+            "options": [
+              "B4",
+              "4B",
+              "BB4",
+              "4"
+            ],
+            "correct_answer": "B4"
+          },
+          {
+            "question": "Which formula adds cells A1 and A2?",
+            "options": [
+              "=A1+A2",
+              "A1+A2",
+              "=A1A2",
+              "+A1=A2"
+            ],
+            "correct_answer": "=A1+A2"
+          },
+          {
+            "question": "Which key shows the formula's answer after you type it?",
+            "options": [
+              "Enter",
+              "Shift",
+              "Caps Lock",
+              "Esc"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "A1 is 5 and A2 is 3. What does =A1+A2 show?",
+            "options": [
+              "8",
+              "53",
+              "2",
+              "15"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Where can you see the formula inside a cell?",
+            "options": [
+              "formula bar",
+              "taskbar",
+              "status light",
+              "keyboard"
+            ],
+            "correct_answer": "formula bar"
+          },
+          {
+            "question": "B1 is 10, B2 is 20, B3 is 5. What does =B1+B2+B3 show?",
+            "options": [
+              "35",
+              "30",
+              "25",
+              "1025"
+            ],
+            "correct_answer": "35"
+          },
+          {
+            "question": "You change A1 from 5 to 9. What happens to =A1+A2?",
+            "options": [
+              "It updates by itself",
+              "It stays the old answer",
+              "It turns into an error",
+              "It deletes the formula"
+            ],
+            "correct_answer": "It updates by itself"
+          },
+          {
+            "question": "Mila typed A1+A2 with no = sign. What will the cell show?",
+            "options": [
+              "the text A1+A2",
+              "the sum of the cells",
+              "a picture",
+              "zero always"
+            ],
+            "correct_answer": "the text A1+A2"
+          },
+          {
+            "question": "Scores: C2 = 8, C3 = 9, C4 = 7. Which formula gives the total?",
+            "options": [
+              "=C2+C3+C4",
+              "=C2+C3",
+              "=C2-C3-C4",
+              "C2+C3+C4="
+            ],
+            "correct_answer": "=C2+C3+C4"
+          },
+          {
+            "question": "Why use a formula instead of adding by hand?",
+            "options": [
+              "It is fast and updates itself",
+              "It makes the numbers colorful",
+              "It hides the numbers from others",
+              "It turns off the computer"
+            ],
+            "correct_answer": "It is fast and updates itself"
+          },
+          {
+            "question": "In a cell address, what comes FIRST?",
+            "options": [
+              "the column letter",
+              "the row number",
+              "the equal sign",
+              "the sheet name"
+            ],
+            "correct_answer": "the column letter"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 📐 EPP (IA) — Alphabet of Lines\n\nNoong nakaraang linggo, natutuhan natin ang **pagsukat**. Ngayon, alamin natin ang **\"alpabeto\" ng mga guhit** na ginagamit sa **drowing pang-industriya**! ✏️\n\n## 📏 Mga Uri ng Guhit\n| Guhit | Itsura | Gamit |\n|---|---|---|\n| **Border line** | pinakamakapal, tuloy-tuloy | **palibot** ng papel |\n| **Visible line** | makapal, tuloy-tuloy | **nakikitang gilid** ng bagay |\n| **Hidden line** | maiikling putol-putol | gilid na **hindi nakikita** |\n| **Center line** | mahaba-maikli-mahaba | **gitna** ng bilog o bagay |\n| **Dimension line** | manipis, may palaso | nagpapakita ng **sukat** |\n| **Extension line** | manipis | **dugtong** mula sa bagay papunta sa sukat |\n| **Section line** | pahilis na manipis | bahaging **hiniwa** |\n\n## 💡 Bakit Mahalaga?\nIisang \"wika\" ito ng mga **karpintero**, **inhinyero** at **arkitekto**. Kapag tama ang guhit, tama ang **pagkakagawa**!\n\n**Mahahalagang salita:** alphabet of lines, visible line, hidden line, center line, dimension line",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa mga guhit na ginagamit sa drowing pang-industriya?",
+            "options": [
+              "alphabet of lines",
+              "alpabetong Filipino",
+              "linya ng tren",
+              "guhit ng palad"
+            ],
+            "correct_answer": "alphabet of lines"
+          },
+          {
+            "question": "Aling guhit ang PINAKAMAKAPAL at nasa palibot ng papel?",
+            "options": [
+              "border line",
+              "hidden line",
+              "center line",
+              "extension line"
+            ],
+            "correct_answer": "border line"
+          },
+          {
+            "question": "Ano ang itsura ng hidden line?",
+            "options": [
+              "maiikling putol-putol",
+              "makapal at tuloy-tuloy",
+              "pahilis na manipis",
+              "may palaso sa dulo"
+            ],
+            "correct_answer": "maiikling putol-putol"
+          },
+          {
+            "question": "Anong guhit ang nagpapakita ng nakikitang gilid ng bagay?",
+            "options": [
+              "visible line",
+              "hidden line",
+              "section line",
+              "center line"
+            ],
+            "correct_answer": "visible line"
+          },
+          {
+            "question": "Aling guhit ang may palaso at nagpapakita ng sukat?",
+            "options": [
+              "dimension line",
+              "border line",
+              "visible line",
+              "hidden line"
+            ],
+            "correct_answer": "dimension line"
+          },
+          {
+            "question": "Anong guhit ang ginagamit sa gitna ng bilog?",
+            "options": [
+              "center line",
+              "border line",
+              "section line",
+              "extension line"
+            ],
+            "correct_answer": "center line"
+          },
+          {
+            "question": "Ano ang itsura ng center line?",
+            "options": [
+              "mahaba-maikli-mahaba",
+              "puro maiikling putol",
+              "makapal at tuloy-tuloy",
+              "pakurba at paikot"
+            ],
+            "correct_answer": "mahaba-maikli-mahaba"
+          },
+          {
+            "question": "Gumuhit ka ng kahon. May butas sa loob na hindi nakikita mula sa labas. Anong guhit ang gagamitin para sa butas?",
+            "options": [
+              "hidden line",
+              "visible line",
+              "border line",
+              "dimension line"
+            ],
+            "correct_answer": "hidden line"
+          },
+          {
+            "question": "Anong guhit ang nagpapakita ng bahaging hiniwa?",
+            "options": [
+              "section line",
+              "center line",
+              "visible line",
+              "border line"
+            ],
+            "correct_answer": "section line"
+          },
+          {
+            "question": "Anong guhit ang dugtong mula sa bagay papunta sa dimension line?",
+            "options": [
+              "extension line",
+              "border line",
+              "hidden line",
+              "section line"
+            ],
+            "correct_answer": "extension line"
+          },
+          {
+            "question": "Sino ang gumagamit ng alphabet of lines sa trabaho?",
+            "options": [
+              "karpintero at inhinyero",
+              "mang-aawit at mananayaw",
+              "kusinero at panadero",
+              "manlalaro ng basketbol"
+            ],
+            "correct_answer": "karpintero at inhinyero"
+          },
+          {
+            "question": "Bakit kailangang tama ang uri ng guhit sa drowing?",
+            "options": [
+              "Para tama ang pagkakagawa ng bagay",
+              "Para mas makulay ang papel",
+              "Para mas mabilis maubos ang lapis",
+              "Para walang makaintindi sa drowing"
+            ],
+            "correct_answer": "Para tama ang pagkakagawa ng bagay"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🏘️ GMRC — Pagtupad ng Pamilya sa Alituntunin ng Pamayanan\n\nAng **pamilya** ay bahagi ng **pamayanan**. Kapag sumusunod ang bawat pamilya sa alituntunin, nagiging **maayos** at **ligtas** ang lahat! 🤝\n\n## 📋 Mga Karaniwang Alituntunin\n- **Paghihiwalay ng basura** (nabubulok at di-nabubulok)\n- **Tahimik na oras** sa gabi\n- **Curfew** para sa mga bata\n- **Pagtatali** at **pagbabakuna** ng alagang hayop\n- **Hindi pagharang** ng sasakyan sa daan\n- **Pagtitipid** ng tubig at kuryente\n\n## 👨‍👩‍👧 Paano Tumutulong ang Bawat Kasapi?\n- **Magulang** — nagbibigay ng halimbawa\n- **Anak** — sumusunod at nagpapaalala nang magalang\n\n## 💡 Pagpapahalaga: Disiplina at Pananagutan\nAng pagsunod kahit **walang nakatingin** ang tunay na disiplina.\n\n**Mahahalagang salita:** alituntunin, pamayanan, disiplina, pananagutan",
+        "quiz": [
+          {
+            "question": "Bakit may alituntunin ang pamayanan?",
+            "options": [
+              "Para maayos at ligtas ang lahat",
+              "Para mapagalitan ang mga bata",
+              "Para walang makapaglaro",
+              "Para lumaki ang multa"
+            ],
+            "correct_answer": "Para maayos at ligtas ang lahat"
+          },
+          {
+            "question": "Paano sinusunod ng pamilya ang tamang pagtatapon ng basura?",
+            "options": [
+              "Paghihiwalay ng basura",
+              "Pagsunog ng plastik",
+              "Pagtatapon sa ilog",
+              "Pag-iwan ng basura sa gitna ng kalsada"
+            ],
+            "correct_answer": "Paghihiwalay ng basura"
+          },
+          {
+            "question": "Ano ang dapat gawin sa alagang aso ayon sa alituntunin?",
+            "options": [
+              "Itali at pabakunahan",
+              "Pakawalan sa kalye",
+              "Hayaang mangagat",
+              "Huwag pakainin nang ilang araw"
+            ],
+            "correct_answer": "Itali at pabakunahan"
+          },
+          {
+            "question": "Ano ang \"tahimik na oras\"?",
+            "options": [
+              "oras na bawal mag-ingay sa gabi",
+              "oras ng recess sa paaralan",
+              "oras ng paglalaro sa plaza",
+              "oras ng pagsasara ng tindahan"
+            ],
+            "correct_answer": "oras na bawal mag-ingay sa gabi"
+          },
+          {
+            "question": "Sino ang dapat magbigay ng mabuting halimbawa sa pamilya?",
+            "options": [
+              "magulang",
+              "kapitbahay lang",
+              "tindero sa kanto",
+              "mga artista sa TV"
+            ],
+            "correct_answer": "magulang"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng disiplina?",
+            "options": [
+              "pagsunod kahit walang nakatingin",
+              "pagsunod lamang kapag may pulis",
+              "paglabag kapag walang nakakakita",
+              "pag-iwas sa lahat ng gawain"
+            ],
+            "correct_answer": "pagsunod kahit walang nakatingin"
+          },
+          {
+            "question": "Nakaparada ang sasakyan ng kapitbahay sa gitna ng daan. Paano ito nakaaapekto?",
+            "options": [
+              "Naaabala ang ibang dumaraan",
+              "Lumuluwag ang kalsada",
+              "Bumibilis ang trapiko",
+              "Walang epekto sa iba"
+            ],
+            "correct_answer": "Naaabala ang ibang dumaraan"
+          },
+          {
+            "question": "Naglalakas ng tugtog ang pamilya ninyo nang hatinggabi. Ano ang dapat gawin?",
+            "options": [
+              "Hinaan ang tugtog",
+              "Lakasan pa lalo",
+              "Hayaan na lang",
+              "Isara ang bintana at ituloy"
+            ],
+            "correct_answer": "Hinaan ang tugtog"
+          },
+          {
+            "question": "Paano makapagpapaalala ang anak sa magulang na nakalimot sa alituntunin?",
+            "options": [
+              "Magalang at mahinahon",
+              "Pasigaw at pagalit",
+              "Sa harap ng maraming tao",
+              "Hindi na lang magsasalita"
+            ],
+            "correct_answer": "Magalang at mahinahon"
+          },
+          {
+            "question": "Alin ang pagtitipid ng tubig?",
+            "options": [
+              "Isara ang gripo habang nagsisipilyo",
+              "Hayaang tumulo ang gripo",
+              "Maligo nang isang oras",
+              "Diligan ang daan araw-araw"
+            ],
+            "correct_answer": "Isara ang gripo habang nagsisipilyo"
+          },
+          {
+            "question": "Aling pamilya ang tumutupad sa alituntunin ng pamayanan?",
+            "options": [
+              "Naghihiwalay ng basura tuwing umaga",
+              "Nagtatapon ng basura sa bakanteng lote",
+              "Nagpapaingay hanggang madaling-araw",
+              "Nagpapagala ng aso nang walang tali"
+            ],
+            "correct_answer": "Naghihiwalay ng basura tuwing umaga"
+          },
+          {
+            "question": "Ano ang pagpapahalagang ipinapakita ng pamilyang tumutupad sa alituntunin?",
+            "options": [
+              "pananagutan",
+              "pagmamataas",
+              "katamaran",
+              "pagkainggit"
+            ],
+            "correct_answer": "pananagutan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎯 MAPEH (Arts) — Emphasis and Subordination in Art\n\nWhen you look at a painting, what do you see **first**? That is the **emphasis**! 👀\n\n## ⭐ Emphasis\nThe **center of interest** or **focal point**: the part that **catches the eye first**.\n\n## 🌫️ Subordination\nThe **less important** parts. They **support** the focal point and do not steal attention.\n\n## 🎨 Ways to Create Emphasis\n- **Color contrast** — a bright red flower among green leaves\n- **Size** — make the main subject **bigger**\n- **Placement** — put it near the **center**\n- **Isolation** — put it **alone**, away from the rest\n- **Detail** — add more detail to the main subject\n\n## 🎉 Festival Example\nIn a poster for the **Sinulog**, the dancer in a bright costume is the **emphasis**. The crowd in soft colors is **subordinate**.\n\n**Key words:** emphasis, focal point, center of interest, subordination, contrast",
+        "quiz": [
+          {
+            "question": "What is the emphasis in an artwork?",
+            "options": [
+              "the part you see first",
+              "the frame around it",
+              "the artist's signature",
+              "the back of the paper"
+            ],
+            "correct_answer": "the part you see first"
+          },
+          {
+            "question": "What is another name for emphasis?",
+            "options": [
+              "focal point",
+              "border line",
+              "background noise",
+              "subordination"
+            ],
+            "correct_answer": "focal point"
+          },
+          {
+            "question": "What does subordination mean in art?",
+            "options": [
+              "less important parts that support",
+              "the brightest part of the picture",
+              "the title of the painting",
+              "the biggest object only"
+            ],
+            "correct_answer": "less important parts that support"
+          },
+          {
+            "question": "One red flower is painted among many green leaves. How was emphasis made?",
+            "options": [
+              "color contrast",
+              "same color everywhere",
+              "making it tiny",
+              "hiding it"
+            ],
+            "correct_answer": "color contrast"
+          },
+          {
+            "question": "How can SIZE create emphasis?",
+            "options": [
+              "Make the main subject bigger",
+              "Make every object the same size",
+              "Make the main subject very tiny",
+              "Erase the main subject"
+            ],
+            "correct_answer": "Make the main subject bigger"
+          },
+          {
+            "question": "A single boat sits far from a group of boats. What technique is used?",
+            "options": [
+              "isolation",
+              "repetition",
+              "subordination",
+              "blending"
+            ],
+            "correct_answer": "isolation"
+          },
+          {
+            "question": "In a Sinulog poster, the crowd is painted in soft colors. What are they?",
+            "options": [
+              "subordinate",
+              "the focal point",
+              "the emphasis",
+              "the border"
+            ],
+            "correct_answer": "subordinate"
+          },
+          {
+            "question": "Where is a good place to put the main subject?",
+            "options": [
+              "near the center",
+              "cut off at the edge",
+              "hidden behind others",
+              "outside the paper"
+            ],
+            "correct_answer": "near the center"
+          },
+          {
+            "question": "Why should background parts NOT be too bright?",
+            "options": [
+              "So they do not steal attention",
+              "So the paper stays clean",
+              "So the paint dries faster",
+              "So the picture looks empty"
+            ],
+            "correct_answer": "So they do not steal attention"
+          },
+          {
+            "question": "Which artwork has NO clear emphasis?",
+            "options": [
+              "Everything is the same size and color",
+              "One big bright dancer in the middle",
+              "A red kite in a blue sky",
+              "A lone tree on a wide field"
+            ],
+            "correct_answer": "Everything is the same size and color"
+          },
+          {
+            "question": "Adding many tiny details only to the main subject creates emphasis by ___.",
+            "options": [
+              "detail",
+              "isolation",
+              "size",
+              "silence"
+            ],
+            "correct_answer": "detail"
+          },
+          {
+            "question": "You are drawing a festival float. How can you make the float the focal point?",
+            "options": [
+              "Use bright colors and make it big",
+              "Make it gray like the street",
+              "Draw it tiny in a corner",
+              "Cover it with the crowd"
+            ],
+            "correct_answer": "Use bright colors and make it big"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Recount** = retells past events\n- Parts: **orientation** (who, when, where) → **events** in order → **closing**\n- Use **time words** and **past tense**\n- June 12 Independence Day · Nov 30 Bonifacio Day · Dec 30 Rizal Day\n\nGreat writing! 🌟",
+        "quiz": [
+          {
+            "question": "Which part of a recount comes FIRST?",
+            "options": [
+              "orientation",
+              "closing",
+              "events in time order",
+              "feelings"
+            ],
+            "correct_answer": "orientation"
+          },
+          {
+            "question": "Which holiday is on November 30?",
+            "options": [
+              "Bonifacio Day",
+              "Rizal Day",
+              "Independence Day",
+              "Labor Day"
+            ],
+            "correct_answer": "Bonifacio Day"
+          },
+          {
+            "question": "Which word shows the LAST event?",
+            "options": [
+              "finally",
+              "first",
+              "next",
+              "then"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Which verb is past tense?",
+            "options": [
+              "marched",
+              "march",
+              "marching",
+              "will march"
+            ],
+            "correct_answer": "marched"
+          },
+          {
+            "question": "What does the closing of a recount usually share?",
+            "options": [
+              "a feeling or thought",
+              "a list of materials",
+              "a recipe step",
+              "a question for the reader"
+            ],
+            "correct_answer": "a feeling or thought"
+          },
+          {
+            "question": "National Heroes Day falls on the last ___ of August.",
+            "options": [
+              "Monday",
+              "Friday",
+              "Sunday",
+              "Wednesday"
+            ],
+            "correct_answer": "Monday"
+          },
+          {
+            "question": "Which sentence would start a recount?",
+            "options": [
+              "Last June 12, we joined a parade in our town.",
+              "Finally, we went home tired.",
+              "Mix the flour and the eggs.",
+              "Will you come with us?"
+            ],
+            "correct_answer": "Last June 12, we joined a parade in our town."
+          },
+          {
+            "question": "Which is NOT part of a recount?",
+            "options": [
+              "a list of ingredients",
+              "orientation",
+              "events in order",
+              "closing"
+            ],
+            "correct_answer": "a list of ingredients"
+          },
+          {
+            "question": "Choose the right verb: \"Yesterday, the band ___ in the plaza.\"",
+            "options": [
+              "played",
+              "plays",
+              "will play",
+              "playing"
+            ],
+            "correct_answer": "played"
+          },
+          {
+            "question": "What do time words help the reader do?",
+            "options": [
+              "follow the order of events",
+              "count the number of words in each sentence",
+              "guess the ending early",
+              "find new vocabulary"
+            ],
+            "correct_answer": "follow the order of events"
+          },
+          {
+            "question": "Put in order: (1) After that, we ate lunch. (2) First, we raised the flag. (3) Finally, we went home.",
+            "options": [
+              "2, 1, 3",
+              "1, 2, 3",
+              "3, 2, 1",
+              "1, 3, 2"
+            ],
+            "correct_answer": "2, 1, 3"
+          },
+          {
+            "question": "Which text type is a recount?",
+            "options": [
+              "a diary entry about a trip",
+              "a recipe for adobo",
+              "a map of the school and its rooms",
+              "a list of rules"
+            ],
+            "correct_answer": "a diary entry about a trip"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- **Title** tells what the table is about\n- **Rows** go across, **columns** go up and down\n- Find a row, move across to the column, then **compare** or **add**\n\nGreat data reading! 🌟",
+        "quiz": [
+          {
+            "question": "Which way do COLUMNS go?",
+            "options": [
+              "up and down",
+              "across",
+              "around",
+              "slanted"
+            ],
+            "correct_answer": "up and down"
+          },
+          {
+            "question": "Pets in a class: Dog 14, Cat 9, Fish 6. Which pet is the most common?",
+            "options": [
+              "Dog",
+              "Cat",
+              "Fish",
+              "They are the same"
+            ],
+            "correct_answer": "Dog"
+          },
+          {
+            "question": "Pets in a class: Dog 14, Cat 9, Fish 6. How many more dogs than cats?",
+            "options": [
+              "5",
+              "23",
+              "8",
+              "3"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Pets in a class: Dog 14, Cat 9, Fish 6. How many pets in all?",
+            "options": [
+              "29",
+              "20",
+              "23",
+              "25"
+            ],
+            "correct_answer": "29"
+          },
+          {
+            "question": "What are the words at the top of each column?",
+            "options": [
+              "headings",
+              "totals",
+              "answers",
+              "tallies"
+            ],
+            "correct_answer": "headings"
+          },
+          {
+            "question": "Rainy days: Jan 12, Feb 8, Mar 3. Which month had the FEWEST rainy days?",
+            "options": [
+              "March",
+              "January",
+              "February",
+              "All the same"
+            ],
+            "correct_answer": "March"
+          },
+          {
+            "question": "Rainy days: Jan 12, Feb 8, Mar 3. How many rainy days in the 3 months?",
+            "options": [
+              "23",
+              "20",
+              "15",
+              "11"
+            ],
+            "correct_answer": "23"
+          },
+          {
+            "question": "Savings: Rina ₱150, Paolo ₱95, Jessa ₱120. Who saved the second most?",
+            "options": [
+              "Jessa",
+              "Rina",
+              "Paolo",
+              "Nobody"
+            ],
+            "correct_answer": "Jessa"
+          },
+          {
+            "question": "Savings: Rina ₱150, Paolo ₱95, Jessa ₱120. How much more did Rina save than Paolo?",
+            "options": [
+              "₱55",
+              "₱45",
+              "₱245",
+              "₱65"
+            ],
+            "correct_answer": "₱55"
+          },
+          {
+            "question": "What should you read FIRST in a table?",
+            "options": [
+              "the title",
+              "the last row",
+              "the smallest number",
+              "the bottom corner"
+            ],
+            "correct_answer": "the title"
+          },
+          {
+            "question": "Bottles collected: Grade 4 = 230, Grade 5 = 310. How many in all?",
+            "options": [
+              "540",
+              "80",
+              "530",
+              "440"
+            ],
+            "correct_answer": "540"
+          },
+          {
+            "question": "A table shows scores 7, 9, 9, 6. Which score appears most often?",
+            "options": [
+              "9",
+              "7",
+              "6",
+              "31"
+            ],
+            "correct_answer": "9"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Patakaran**: isa, lima · **Panunuran**: una, ikalima\n- **Pamahagi**: kalahati, sangkapat · **Palansak**: isa-isa, dala-dalawa\n- **Pahalaga**: piso, sampung piso\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng pamilang ang \"ikasampu\"?",
+            "options": [
+              "panunuran",
+              "patakaran",
+              "pahalaga",
+              "palansak"
+            ],
+            "correct_answer": "panunuran"
+          },
+          {
+            "question": "Anong uri ng pamilang ang \"dala-dalawa\"?",
+            "options": [
+              "palansak",
+              "pamahagi",
+              "panunuran",
+              "patakaran"
+            ],
+            "correct_answer": "palansak"
+          },
+          {
+            "question": "Alin ang pamilang na PAMAHAGI?",
+            "options": [
+              "sangkatlo",
+              "tatlo",
+              "ikatlo",
+              "tatlu-tatlo"
+            ],
+            "correct_answer": "sangkatlo"
+          },
+          {
+            "question": "\"Pitong aklat ang binasa ko.\" Anong uri ng pamilang ang \"pito\"?",
+            "options": [
+              "patakaran",
+              "panunuran",
+              "pamahagi",
+              "pahalaga"
+            ],
+            "correct_answer": "patakaran"
+          },
+          {
+            "question": "Alin ang halimbawa ng PAHALAGA?",
+            "options": [
+              "limang piso",
+              "limang bata",
+              "ikalima",
+              "lima-lima"
+            ],
+            "correct_answer": "limang piso"
+          },
+          {
+            "question": "\"Si Ben ang ___ sa takbuhan.\" Aling pamilang ang panunuran?",
+            "options": [
+              "ikalawa",
+              "dalawa",
+              "dala-dalawa",
+              "kalahati"
+            ],
+            "correct_answer": "ikalawa"
+          },
+          {
+            "question": "Hinati ang pakwan sa dalawang pantay na bahagi. Ano ang tawag sa isang bahagi?",
+            "options": [
+              "kalahati",
+              "sangkapat",
+              "ikalawa",
+              "dalawa"
+            ],
+            "correct_answer": "kalahati"
+          },
+          {
+            "question": "Aling pangungusap ang may pamilang na PATAKARAN?",
+            "options": [
+              "May walong ibon sa puno.",
+              "Ikawalo siya sa pila.",
+              "Walu-walo ang upuan.",
+              "Walong piso ang tinapay."
+            ],
+            "correct_answer": "May walong ibon sa puno."
+          },
+          {
+            "question": "\"Pumila kayo nang lima-lima.\" Ano ang ibig sabihin?",
+            "options": [
+              "limang tao sa bawat pangkat",
+              "ikalima sa pila",
+              "limang piso bawat isa",
+              "kalahati ng lima"
+            ],
+            "correct_answer": "limang tao sa bawat pangkat"
+          },
+          {
+            "question": "Aling pamilang ang ginagamit sa presyo ng paninda?",
+            "options": [
+              "pahalaga",
+              "palansak",
+              "panunuran",
+              "pamahagi"
+            ],
+            "correct_answer": "pahalaga"
+          },
+          {
+            "question": "Aling salita ang pang-uring pamilang?",
+            "options": [
+              "sangkapat",
+              "maganda",
+              "mabilis",
+              "matamis"
+            ],
+            "correct_answer": "sangkapat"
+          },
+          {
+            "question": "Ilang uri ng pang-uring pamilang ang pinag-aralan natin?",
+            "options": [
+              "lima",
+              "dalawa",
+              "tatlo",
+              "sampu"
+            ],
+            "correct_answer": "lima"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Light**: seeing, plants make food, traffic lights, solar panels\n- **Sound**: talking, alarms, sirens, music\n- **Heat**: cooking, drying, ironing, keeping warm\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which energy does a flashlight give?",
+            "options": [
+              "light",
+              "sound",
+              "wind",
+              "water"
+            ],
+            "correct_answer": "light"
+          },
+          {
+            "question": "Which energy dries wet clothes on a sunny day?",
+            "options": [
+              "heat",
+              "sound",
+              "magnetism",
+              "electric sound"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "Which object uses SOUND energy to send a message?",
+            "options": [
+              "school bell",
+              "candle",
+              "stove",
+              "mirror"
+            ],
+            "correct_answer": "school bell"
+          },
+          {
+            "question": "What do solar panels use to make electricity?",
+            "options": [
+              "sunlight",
+              "loud music",
+              "running water",
+              "cold wind"
+            ],
+            "correct_answer": "sunlight"
+          },
+          {
+            "question": "Which gives BOTH heat and light?",
+            "options": [
+              "candle flame",
+              "radio",
+              "pillow",
+              "whistle"
+            ],
+            "correct_answer": "candle flame"
+          },
+          {
+            "question": "How does an iron help us?",
+            "options": [
+              "Its heat smooths clothes",
+              "Its sound wakes us up",
+              "Its light helps plants grow taller",
+              "Its wind cools the room"
+            ],
+            "correct_answer": "Its heat smooths clothes"
+          },
+          {
+            "question": "Why are sirens loud?",
+            "options": [
+              "So people hear and move away",
+              "So they can cook faster",
+              "So they light up the whole road at night",
+              "So they keep cars warm"
+            ],
+            "correct_answer": "So people hear and move away"
+          },
+          {
+            "question": "Which energy do plants need to grow?",
+            "options": [
+              "light",
+              "sound",
+              "music",
+              "noise"
+            ],
+            "correct_answer": "light"
+          },
+          {
+            "question": "Which is a use of SOUND?",
+            "options": [
+              "talking on the phone",
+              "toasting bread",
+              "reading in the dark",
+              "drying rice grains"
+            ],
+            "correct_answer": "talking on the phone"
+          },
+          {
+            "question": "Which shows heat being used for food?",
+            "options": [
+              "grilling fish",
+              "ringing a bell",
+              "turning on a lamp",
+              "playing a guitar"
+            ],
+            "correct_answer": "grilling fish"
+          },
+          {
+            "question": "A lighthouse helps ships at night. Which energy does it use?",
+            "options": [
+              "light",
+              "heat only",
+              "sound only",
+              "wind"
+            ],
+            "correct_answer": "light"
+          },
+          {
+            "question": "Which device uses light, sound AND heat?",
+            "options": [
+              "a cellphone that gets warm",
+              "a wooden chair",
+              "a rubber ball",
+              "a paper fan"
+            ],
+            "correct_answer": "a cellphone that gets warm"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- **Ehekutibo** — Pangulo, nagpapatupad ng batas\n- **Lehislatibo** — Kongreso (Senado + Kapulungan), gumagawa ng batas\n- **Hudikatura** — Korte Suprema, lumulutas ng kaso\n- **Checks and balances** — walang sangay na lalabis\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling sangay ang gumagawa ng batas?",
+            "options": [
+              "lehislatibo",
+              "ehekutibo",
+              "hudikatura",
+              "Gabinete"
+            ],
+            "correct_answer": "lehislatibo"
+          },
+          {
+            "question": "Saang sangay kabilang ang Pangulo?",
+            "options": [
+              "ehekutibo",
+              "lehislatibo",
+              "hudikatura",
+              "Senado"
+            ],
+            "correct_answer": "ehekutibo"
+          },
+          {
+            "question": "Saang sangay kabilang ang Korte Suprema?",
+            "options": [
+              "hudikatura",
+              "ehekutibo",
+              "lehislatibo",
+              "Kongreso"
+            ],
+            "correct_answer": "hudikatura"
+          },
+          {
+            "question": "Ano ang tawag sa Senado at Kapulungan ng mga Kinatawan nang magkasama?",
+            "options": [
+              "Kongreso",
+              "Gabinete",
+              "Korte Suprema",
+              "Barangay"
+            ],
+            "correct_answer": "Kongreso"
+          },
+          {
+            "question": "Sino ang tumutulong sa Pangulo sa pagpapatakbo ng mga kagawaran?",
+            "options": [
+              "Gabinete",
+              "Korte Suprema",
+              "mga senador lamang",
+              "mga hukom"
+            ],
+            "correct_answer": "Gabinete"
+          },
+          {
+            "question": "Ano ang ginagawa ng hudikatura?",
+            "options": [
+              "nagpapaliwanag ng batas",
+              "gumagawa ng badyet",
+              "namumuno sa hukbo",
+              "nagtatayo ng kalsada"
+            ],
+            "correct_answer": "nagpapaliwanag ng batas"
+          },
+          {
+            "question": "Maaari bang tumakbong muli ang Pangulo pagkatapos ng anim na taon?",
+            "options": [
+              "hindi",
+              "oo, nang tatlong beses",
+              "oo, habambuhay",
+              "oo, kung gusto niya"
+            ],
+            "correct_answer": "hindi"
+          },
+          {
+            "question": "Bakit hiwa-hiwalay ang kapangyarihan ng tatlong sangay?",
+            "options": [
+              "Para walang abuso",
+              "Para mas maraming away",
+              "Para walang batas",
+              "Para iisa ang masunod"
+            ],
+            "correct_answer": "Para walang abuso"
+          },
+          {
+            "question": "Isang bagong batas tungkol sa kalinisan ang ipinasa. Sino ang magpapatupad nito?",
+            "options": [
+              "ehekutibo",
+              "hudikatura",
+              "Korte Suprema",
+              "mga mamamahayag"
+            ],
+            "correct_answer": "ehekutibo"
+          },
+          {
+            "question": "Sino ang namumuno sa hudikatura?",
+            "options": [
+              "Punong Mahistrado",
+              "Pangulo",
+              "Pangulo ng Senado",
+              "Ispiker"
+            ],
+            "correct_answer": "Punong Mahistrado"
+          },
+          {
+            "question": "Ilang senador ang inihahalal ng buong bansa?",
+            "options": [
+              "24",
+              "12",
+              "6",
+              "48"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Paano nauugnay ang badyet sa tatlong sangay?",
+            "options": [
+              "Ipinapasa ng Kongreso, ginagastos ng ehekutibo",
+              "Korte Suprema lang ang gumagastos",
+              "Walang sangay ang may kinalaman",
+              "Ang Pangulo lang ang nagpapasa"
+            ],
+            "correct_answer": "Ipinapasa ng Kongreso, ginagastos ng ehekutibo"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- Formulas start with **=**\n- Cell address = **column letter + row number** (B4)\n- **=A1+A2** adds cells; press **Enter**\n- Answers **update by themselves** when numbers change\n\nGreat spreadsheet work! 🌟",
+        "quiz": [
+          {
+            "question": "Which formula is written correctly?",
+            "options": [
+              "=B1+B2",
+              "B1+B2=",
+              "B1+B2",
+              "+B1B2"
+            ],
+            "correct_answer": "=B1+B2"
+          },
+          {
+            "question": "What is the address of column D, row 7?",
+            "options": [
+              "D7",
+              "7D",
+              "DD7",
+              "D-7-row"
+            ],
+            "correct_answer": "D7"
+          },
+          {
+            "question": "A1 is 12 and A2 is 8. What does =A1+A2 show?",
+            "options": [
+              "20",
+              "4",
+              "128",
+              "96"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "What does the formula bar show?",
+            "options": [
+              "the formula in the cell",
+              "the time of day",
+              "the battery level",
+              "the computer's name"
+            ],
+            "correct_answer": "the formula in the cell"
+          },
+          {
+            "question": "Which symbol tells the spreadsheet you are typing a formula?",
+            "options": [
+              "=",
+              "%",
+              "&",
+              "@"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "C1 = 4, C2 = 6, C3 = 10. What does =C1+C2+C3 show?",
+            "options": [
+              "20",
+              "10",
+              "16",
+              "4610"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "You fix a wrong number in B2. What happens to a formula that uses B2?",
+            "options": [
+              "It shows the new answer",
+              "It keeps the wrong answer",
+              "It disappears",
+              "It turns red forever"
+            ],
+            "correct_answer": "It shows the new answer"
+          },
+          {
+            "question": "Which formula adds the cells in row 1, columns A to C?",
+            "options": [
+              "=A1+B1+C1",
+              "=A1+A2+A3",
+              "=1A+1B+1C",
+              "=A+B+C"
+            ],
+            "correct_answer": "=A1+B1+C1"
+          },
+          {
+            "question": "What do you press after typing a formula?",
+            "options": [
+              "Enter",
+              "Shift",
+              "Ctrl",
+              "Alt"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "A store adds daily sales in a spreadsheet. Why is a formula helpful?",
+            "options": [
+              "It adds quickly and correctly",
+              "It sells the items for them",
+              "It hides the money",
+              "It prints receipts by itself"
+            ],
+            "correct_answer": "It adds quickly and correctly"
+          },
+          {
+            "question": "In \"B4\", what is the 4?",
+            "options": [
+              "the row number",
+              "the column letter",
+              "the answer",
+              "the sheet number"
+            ],
+            "correct_answer": "the row number"
+          },
+          {
+            "question": "Leo typed =A1+A2 and got 15. A1 is 9. What is in A2?",
+            "options": [
+              "6",
+              "24",
+              "15",
+              "9"
+            ],
+            "correct_answer": "6"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 4)\n\n- **Border** — pinakamakapal · **Visible** — makapal, nakikitang gilid\n- **Hidden** — putol-putol · **Center** — mahaba-maikli-mahaba\n- **Dimension** — may palaso, sukat · **Extension** — dugtong · **Section** — hiniwa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong guhit ang nagpapakita ng gilid na HINDI nakikita?",
+            "options": [
+              "hidden line",
+              "visible line",
+              "border line",
+              "dimension line"
+            ],
+            "correct_answer": "hidden line"
+          },
+          {
+            "question": "Aling guhit ang ginagamit sa palibot ng papel?",
+            "options": [
+              "border line",
+              "center line",
+              "section line",
+              "hidden line"
+            ],
+            "correct_answer": "border line"
+          },
+          {
+            "question": "Ano ang itsura ng visible line?",
+            "options": [
+              "makapal at tuloy-tuloy",
+              "maiikling putol-putol",
+              "mahaba-maikli-mahaba",
+              "pahilis at manipis na guhit"
+            ],
+            "correct_answer": "makapal at tuloy-tuloy"
+          },
+          {
+            "question": "Saan makikita ang palaso (arrowhead)?",
+            "options": [
+              "sa dimension line",
+              "sa border line",
+              "sa hidden line",
+              "sa visible line"
+            ],
+            "correct_answer": "sa dimension line"
+          },
+          {
+            "question": "Anong guhit ang nagpapakita ng gitna ng isang tubo?",
+            "options": [
+              "center line",
+              "border line",
+              "hidden line",
+              "extension line"
+            ],
+            "correct_answer": "center line"
+          },
+          {
+            "question": "Aling guhit ang pahilis na manipis?",
+            "options": [
+              "section line",
+              "visible line",
+              "border line",
+              "center line"
+            ],
+            "correct_answer": "section line"
+          },
+          {
+            "question": "Anong guhit ang lumalabas mula sa bagay para pagkabitan ng sukat?",
+            "options": [
+              "extension line",
+              "hidden line",
+              "border line",
+              "center line"
+            ],
+            "correct_answer": "extension line"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "hidden line — putol-putol",
+              "border line — pinakamanipis",
+              "center line — tuloy-tuloy",
+              "dimension line — walang palaso"
+            ],
+            "correct_answer": "hidden line — putol-putol"
+          },
+          {
+            "question": "Bakit tinatawag itong \"alphabet\" of lines?",
+            "options": [
+              "Ito ang mga titik ng wika ng drowing",
+              "Dahil may A hanggang Z na guhit",
+              "Dahil isinusulat ito sa Ingles",
+              "Dahil para lang ito sa mga guro ng sining"
+            ],
+            "correct_answer": "Ito ang mga titik ng wika ng drowing"
+          },
+          {
+            "question": "Gumuhit ng mesa ang karpintero. Ano ang gagamitin para ipakita ang haba nito?",
+            "options": [
+              "dimension line",
+              "hidden line",
+              "section line",
+              "border line"
+            ],
+            "correct_answer": "dimension line"
+          },
+          {
+            "question": "Aling guhit ang pinakamakapal sa lahat?",
+            "options": [
+              "border line",
+              "dimension line",
+              "extension line",
+              "center line"
+            ],
+            "correct_answer": "border line"
+          },
+          {
+            "question": "Ano ang mangyayari kung mali ang guhit sa plano ng bahay?",
+            "options": [
+              "Maaaring mali ang pagkakagawa",
+              "Mas gaganda ang bahay",
+              "Mas mabilis itong matatapos",
+              "Walang mangyayari"
+            ],
+            "correct_answer": "Maaaring mali ang pagkakagawa"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Alituntunin: paghihiwalay ng basura, tahimik na oras, curfew, tali at bakuna ng alaga, pagtitipid\n- **Magulang** — halimbawa · **Anak** — sumusunod at magalang na nagpapaalala\n- **Disiplina** = pagsunod kahit walang nakatingin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang alituntunin para sa alagang hayop?",
+            "options": [
+              "pagbabakuna sa aso",
+              "pagpapagala sa daan",
+              "pagtatapon ng dumi sa kalye",
+              "hindi pagpapakain"
+            ],
+            "correct_answer": "pagbabakuna sa aso"
+          },
+          {
+            "question": "Ano ang dapat gawin ng bata kapag curfew na?",
+            "options": [
+              "Umuwi sa bahay",
+              "Maglaro pa sa labas",
+              "Magtago sa tanod",
+              "Pumunta sa plaza"
+            ],
+            "correct_answer": "Umuwi sa bahay"
+          },
+          {
+            "question": "Ano ang ipinapakita ng pamilyang sumusunod kahit walang nagbabantay?",
+            "options": [
+              "disiplina",
+              "takot",
+              "katamaran",
+              "inggit"
+            ],
+            "correct_answer": "disiplina"
+          },
+          {
+            "question": "Paano makatutulong ang anak sa pagtupad ng alituntunin?",
+            "options": [
+              "Sumunod at magpaalala nang magalang",
+              "Utusan ang magulang nang pasigaw",
+              "Huwag pansinin ang alituntunin",
+              "Gayahin ang lumalabag"
+            ],
+            "correct_answer": "Sumunod at magpaalala nang magalang"
+          },
+          {
+            "question": "Saan dapat ilagay ang balat ng saging?",
+            "options": [
+              "sa nabubulok",
+              "sa di-nabubulok",
+              "sa kanal",
+              "sa kalsada"
+            ],
+            "correct_answer": "sa nabubulok"
+          },
+          {
+            "question": "Bakit may tahimik na oras sa pamayanan?",
+            "options": [
+              "Para makapagpahinga ang lahat",
+              "Para walang makapag-usap kailanman",
+              "Para magalit ang mga bata",
+              "Para magsara ang paaralan"
+            ],
+            "correct_answer": "Para makapagpahinga ang lahat"
+          },
+          {
+            "question": "Alin ang pagtitipid ng kuryente?",
+            "options": [
+              "Patayin ang ilaw kapag walang tao",
+              "Iwang bukas ang TV buong gabi",
+              "Buksan lahat ng bentilador",
+              "Isaksak ang lahat ng charger"
+            ],
+            "correct_answer": "Patayin ang ilaw kapag walang tao"
+          },
+          {
+            "question": "Nakita mong itinatapon ng kapitbahay ang basura sa bakanteng lote. Ano ang mabuting gawin?",
+            "options": [
+              "Magalang na ipaalam sa magulang o barangay",
+              "Tapunan din ng basura ang bahay niya",
+              "Pagtawanan siya",
+              "Gayahin na lang siya"
+            ],
+            "correct_answer": "Magalang na ipaalam sa magulang o barangay"
+          },
+          {
+            "question": "Ano ang mangyayari kung lahat ng pamilya ay sumusunod sa alituntunin?",
+            "options": [
+              "Magiging maayos ang pamayanan",
+              "Magkakagulo ang lahat",
+              "Dadami ang basura",
+              "Walang anumang magbabago sa pamayanan"
+            ],
+            "correct_answer": "Magiging maayos ang pamayanan"
+          },
+          {
+            "question": "Alin ang HINDI alituntunin ng pamayanan?",
+            "options": [
+              "Magsunog ng basura sa kalye",
+              "Maghiwalay ng basura",
+              "Itali ang alagang aso kapag nasa labas",
+              "Sumunod sa curfew"
+            ],
+            "correct_answer": "Magsunog ng basura sa kalye"
+          },
+          {
+            "question": "Sino ang unang guro ng disiplina sa tahanan?",
+            "options": [
+              "mga magulang",
+              "mga kaibigan",
+              "mga artista",
+              "mga tindero"
+            ],
+            "correct_answer": "mga magulang"
+          },
+          {
+            "question": "Bakit sinasabing bahagi ng pamayanan ang pamilya?",
+            "options": [
+              "Nakaaapekto sa iba ang ginagawa nito",
+              "Hiwalay ito sa lahat ng tao",
+              "Walang pakialam dito ang iba",
+              "Wala itong kapitbahay"
+            ],
+            "correct_answer": "Nakaaapekto sa iba ang ginagawa nito"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- **Emphasis** = focal point, the part you see first\n- **Subordination** = supporting parts that don't steal attention\n- Make emphasis with **contrast**, **size**, **placement**, **isolation**, **detail**\n\nKeep creating! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call the focal point of an artwork?",
+            "options": [
+              "emphasis",
+              "subordination",
+              "frame",
+              "texture"
+            ],
+            "correct_answer": "emphasis"
+          },
+          {
+            "question": "Which makes a subject stand out by color?",
+            "options": [
+              "contrast",
+              "matching",
+              "fading",
+              "erasing"
+            ],
+            "correct_answer": "contrast"
+          },
+          {
+            "question": "Which part of an artwork is subordinate?",
+            "options": [
+              "the background",
+              "the focal point",
+              "the brightest part",
+              "the biggest subject"
+            ],
+            "correct_answer": "the background"
+          },
+          {
+            "question": "A yellow sun in a dark gray sky stands out because of ___.",
+            "options": [
+              "color contrast",
+              "same colors",
+              "small size",
+              "no details"
+            ],
+            "correct_answer": "color contrast"
+          },
+          {
+            "question": "Putting the main subject alone, away from others, is called ___.",
+            "options": [
+              "isolation",
+              "repetition",
+              "subordination",
+              "rhythm"
+            ],
+            "correct_answer": "isolation"
+          },
+          {
+            "question": "Which picture has strong emphasis?",
+            "options": [
+              "A big bright parol in a dark night",
+              "Many gray dots all the same",
+              "A blank white page",
+              "Lines of equal size everywhere"
+            ],
+            "correct_answer": "A big bright parol in a dark night"
+          },
+          {
+            "question": "Why do artists use subordination?",
+            "options": [
+              "To help the focal point stand out",
+              "To hide the main subject",
+              "To make every part loud",
+              "To use less paper"
+            ],
+            "correct_answer": "To help the focal point stand out"
+          },
+          {
+            "question": "Which way creates emphasis by SIZE?",
+            "options": [
+              "Draw the main dancer biggest",
+              "Draw all dancers tiny",
+              "Draw the dancer behind a wall",
+              "Leave the dancer out"
+            ],
+            "correct_answer": "Draw the main dancer biggest"
+          },
+          {
+            "question": "Where do eyes usually look first?",
+            "options": [
+              "the focal point",
+              "the corner",
+              "the border",
+              "the back side"
+            ],
+            "correct_answer": "the focal point"
+          },
+          {
+            "question": "Adding fine lines and patterns only to the main mask creates emphasis by ___.",
+            "options": [
+              "detail",
+              "isolation",
+              "size",
+              "subordination"
+            ],
+            "correct_answer": "detail"
+          },
+          {
+            "question": "In a fiesta painting, the banderitas are pale and small. What is their role?",
+            "options": [
+              "subordinate",
+              "focal point",
+              "main subject",
+              "emphasis"
+            ],
+            "correct_answer": "subordinate"
+          },
+          {
+            "question": "What happens if every part is bright and big?",
+            "options": [
+              "Nothing stands out",
+              "The focal point is clear",
+              "The art becomes smaller",
+              "The colors disappear"
+            ],
+            "correct_answer": "Nothing stands out"
+          }
+        ]
+      }
+    }
+  }
+}

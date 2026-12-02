@@ -1,0 +1,1785 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-24",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 👉 English — Demonstrative Pronouns\n\n**Demonstrative pronouns** point to things. They tell **which one** and **how near**! 📍\n\n## 🤏 Near (close to you)\n- **this** — one thing: *This is my pencil.*\n- **these** — many things: *These are my crayons.*\n\n## 👋 Far (away from you)\n- **that** — one thing: *That is a mango tree.*\n- **those** — many things: *Those are birds.*\n\n## 📋 Quick Chart\n| | One | Many |\n|---|---|---|\n| **Near** | this | these |\n| **Far** | that | those |\n\n## 💡 Tip\nUse **is** with this/that. Use **are** with these/those.\n\n**Key words:** this, that, these, those, near, far",
+        "quiz": [
+          {
+            "question": "Which word points to ONE thing that is NEAR?",
+            "options": [
+              "this",
+              "these",
+              "that",
+              "those"
+            ],
+            "correct_answer": "this"
+          },
+          {
+            "question": "Which word points to MANY things that are FAR?",
+            "options": [
+              "those",
+              "this",
+              "that",
+              "these"
+            ],
+            "correct_answer": "those"
+          },
+          {
+            "question": "You hold three pencils. \"___ are my pencils.\"",
+            "options": [
+              "These",
+              "This",
+              "That",
+              "Those"
+            ],
+            "correct_answer": "These"
+          },
+          {
+            "question": "A plane flies far away. \"___ is a big plane.\"",
+            "options": [
+              "That",
+              "These",
+              "This",
+              "Those"
+            ],
+            "correct_answer": "That"
+          },
+          {
+            "question": "Birds are on a far wire. \"___ are birds.\"",
+            "options": [
+              "Those",
+              "This",
+              "These",
+              "That"
+            ],
+            "correct_answer": "Those"
+          },
+          {
+            "question": "You hold one apple. \"___ is a red apple.\"",
+            "options": [
+              "This",
+              "Those",
+              "These",
+              "That"
+            ],
+            "correct_answer": "This"
+          },
+          {
+            "question": "Which word goes with \"these\"?",
+            "options": [
+              "are",
+              "is",
+              "am",
+              "be"
+            ],
+            "correct_answer": "are"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "Those are my shoes.",
+              "Those is my shoes.",
+              "That are my shoes.",
+              "This are my shoes."
+            ],
+            "correct_answer": "Those are my shoes."
+          },
+          {
+            "question": "What do demonstrative pronouns do?",
+            "options": [
+              "point to things",
+              "show action",
+              "describe colors",
+              "name a person"
+            ],
+            "correct_answer": "point to things"
+          },
+          {
+            "question": "\"That\" is used for ___.",
+            "options": [
+              "one thing far away",
+              "many things near",
+              "one thing near",
+              "many things far away"
+            ],
+            "correct_answer": "one thing far away"
+          },
+          {
+            "question": "Which is the correct plural of \"this\"?",
+            "options": [
+              "these",
+              "those",
+              "thises",
+              "that"
+            ],
+            "correct_answer": "these"
+          },
+          {
+            "question": "Your friend points to stars in the sky. What should she say?",
+            "options": [
+              "\"Those are stars.\"",
+              "\"These are stars.\"",
+              "\"This is stars.\"",
+              "\"That are stars.\""
+            ],
+            "correct_answer": "\"Those are stars.\""
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 💰 Mathematics — Two-Step Division Word Problems with Money\n\nSome problems need **two steps**. Let's solve them! 🧮\n\n## 🪜 Steps\n1. **Read** the problem. What is asked?\n2. Do the **first step** (often add or subtract)\n3. Do the **second step** (divide)\n4. **Check** your answer\n\n## ✏️ Example\nMia has ₱50. Her Lola gives her ₱40 more. She shares it equally with her 2 brothers and herself (3 people). How much does each get?\n- Step 1: ₱50 + ₱40 = **₱90**\n- Step 2: ₱90 ÷ 3 = **₱30**\n- Each gets **₱30**!\n\n**Key words:** two-step, divide, equally, share, money",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Mia shares her money",
+          "expression": "(₱50 + ₱40) ÷ 3",
+          "steps": [
+            {
+              "label": "Step 1: Add",
+              "detail": "₱50 + ₱40 = ₱90"
+            },
+            {
+              "label": "Step 2: Divide",
+              "detail": "₱90 ÷ 3 = ₱30"
+            },
+            {
+              "label": "Answer",
+              "detail": "Each person gets ₱30"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "How many steps does a two-step problem have?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "5"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Ben has ₱30. He gets ₱30 more. He shares it equally with 2 friends and himself (3 people). How much does each get?",
+            "options": [
+              "₱20",
+              "₱30",
+              "₱60",
+              "₱10"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "Ana had ₱100. She spent ₱20. She shares the rest equally with 4 people. How much does each get?",
+            "options": [
+              "₱20",
+              "₱25",
+              "₱80",
+              "₱16"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "Leo saved ₱40 on Monday and ₱20 on Tuesday. He puts it equally in 6 envelopes. How much is in each?",
+            "options": [
+              "₱10",
+              "₱6",
+              "₱60",
+              "₱20"
+            ],
+            "correct_answer": "₱10"
+          },
+          {
+            "question": "Mia has ₱90. She buys a ₱10 snack. She divides the rest equally into 4 days. How much for each day?",
+            "options": [
+              "₱20",
+              "₱22",
+              "₱25",
+              "₱80"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "What is (₱25 + ₱15) ÷ 5?",
+            "options": [
+              "₱8",
+              "₱40",
+              "₱5",
+              "₱10"
+            ],
+            "correct_answer": "₱8"
+          },
+          {
+            "question": "What is (₱60 − ₱12) ÷ 6?",
+            "options": [
+              "₱8",
+              "₱48",
+              "₱10",
+              "₱12"
+            ],
+            "correct_answer": "₱8"
+          },
+          {
+            "question": "Two brothers each have ₱35. They put their money together and buy 7 same-priced pens. How much is one pen?",
+            "options": [
+              "₱10",
+              "₱5",
+              "₱70",
+              "₱35"
+            ],
+            "correct_answer": "₱10"
+          },
+          {
+            "question": "What should you do FIRST in a two-step problem?",
+            "options": [
+              "read and find what is asked",
+              "divide right away",
+              "guess the answer",
+              "write the biggest number"
+            ],
+            "correct_answer": "read and find what is asked"
+          },
+          {
+            "question": "A pack of 8 pencils costs ₱64. Ella buys 1 pencil and pays with ₱20. What is her change?",
+            "options": [
+              "₱12",
+              "₱8",
+              "₱44",
+              "₱56"
+            ],
+            "correct_answer": "₱12"
+          },
+          {
+            "question": "Lola gives ₱50 to each of 2 grandkids. They put it together and share it equally with 5 cousins in all. How much does each cousin get?",
+            "options": [
+              "₱20",
+              "₱10",
+              "₱25",
+              "₱100"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "How can you check ₱90 ÷ 3 = ₱30?",
+            "options": [
+              "₱30 × 3 = ₱90",
+              "₱30 + 3 = ₱33",
+              "₱90 − 3 = ₱87",
+              "₱90 + 30 = ₱120"
+            ],
+            "correct_answer": "₱30 × 3 = ₱90"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔗 Filipino — Pang-angkop: na, -ng, -g\n\nAng **pang-angkop** ay nag-uugnay sa **dalawang salita** para maging maganda ang pagbigkas. 🎶\n\n## 1️⃣ na\nGinagamit kung ang unang salita ay nagtatapos sa **katinig** (maliban sa n).\n- *mabait **na** bata*\n- *masarap **na** ulam*\n\n## 2️⃣ -ng\nIdinudugtong kung ang salita ay nagtatapos sa **patinig** (a, e, i, o, u).\n- *maganda**ng** bulaklak*\n- *pula**ng** bola*\n\n## 3️⃣ -g\nIdinudugtong kung ang salita ay nagtatapos sa **n**.\n- *luntian**g** dahon*\n- *ulan → ulan**g** malakas*\n\n**Mahahalagang salita:** pang-angkop, na, -ng, -g, patinig, katinig",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng pang-angkop?",
+            "options": [
+              "nag-uugnay ng dalawang salita",
+              "nagtatapos ng pangungusap",
+              "nagsasabi ng kilos",
+              "nagbibigay ng pangalan"
+            ],
+            "correct_answer": "nag-uugnay ng dalawang salita"
+          },
+          {
+            "question": "Alin ang tamang pang-angkop: \"mabait ___ bata\"?",
+            "options": [
+              "na",
+              "-ng",
+              "-g",
+              "ay"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "magandang bulaklak",
+              "maganda na bulaklak",
+              "magandag bulaklak",
+              "maganda ng bulaklak"
+            ],
+            "correct_answer": "magandang bulaklak"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "luntiang dahon",
+              "luntian na dahon",
+              "luntianng dahon",
+              "luntian ng dahon"
+            ],
+            "correct_answer": "luntiang dahon"
+          },
+          {
+            "question": "Kailan ginagamit ang \"-ng\"?",
+            "options": [
+              "kapag nagtatapos sa patinig",
+              "kapag nagtatapos sa n",
+              "kapag nagtatapos sa katinig",
+              "kapag mahaba ang salita"
+            ],
+            "correct_answer": "kapag nagtatapos sa patinig"
+          },
+          {
+            "question": "Kailan ginagamit ang \"-g\"?",
+            "options": [
+              "kapag nagtatapos sa n",
+              "kapag nagtatapos sa a",
+              "kapag nagtatapos sa t",
+              "kapag maikli ang salita"
+            ],
+            "correct_answer": "kapag nagtatapos sa n"
+          },
+          {
+            "question": "Buuin: \"pula___ bola\"",
+            "options": [
+              "-ng (pulang)",
+              "na",
+              "-g",
+              "ay"
+            ],
+            "correct_answer": "-ng (pulang)"
+          },
+          {
+            "question": "Buuin: \"masarap ___ ulam\"",
+            "options": [
+              "na",
+              "-ng",
+              "-g",
+              "sa"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Alin ang may maling pang-angkop?",
+            "options": [
+              "matalinong na bata",
+              "matalinong bata",
+              "mabait na bata",
+              "masipag na bata"
+            ],
+            "correct_answer": "matalinong na bata"
+          },
+          {
+            "question": "Ano ang pang-angkop sa \"malinis na silid\"?",
+            "options": [
+              "na",
+              "malinis",
+              "silid",
+              "-ng"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "malamig na tubig",
+              "malamigng tubig",
+              "malamigg tubig",
+              "malamig ng tubig"
+            ],
+            "correct_answer": "malamig na tubig"
+          },
+          {
+            "question": "Bakit ginagamit ang pang-angkop?",
+            "options": [
+              "Para maging maganda ang pagbigkas",
+              "Para humaba ang pangungusap",
+              "Para magkaroon ng tanong",
+              "Para matapos ang kuwento"
+            ],
+            "correct_answer": "Para maging maganda ang pagbigkas"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🏺 Science — Useful Things Made from Earth Materials\n\nLast week you learned about **rocks, soil, sand and clay**. Now see what people **make** from them! 🛠️\n\n## 🧱 Clay\n- **Pots** (palayok), **bricks**, **jars**, **tiles**\n\n## 🏖️ Sand\n- **Glass** (windows, bottles, cups) — sand is melted at very high heat\n- Mixed into **cement** and **concrete**\n\n## 🪨 Rocks and Stones\n- **Walls**, **roads**, **sculptures**\n- **Gravel** for paths\n\n## 🌱 Soil\n- Used to **grow plants** and **food**\n\n## ⛏️ Metals (from rocks)\n- **Iron**, **copper**, **gold** — made into tools, wires, jewelry\n\n## ♻️ Care for Earth\nUse things **wisely** and **recycle** so Earth's materials last!\n\n**Key words:** clay, sand, glass, rock, metal, recycle",
+        "quiz": [
+          {
+            "question": "What is a palayok made of?",
+            "options": [
+              "clay",
+              "sand",
+              "metal",
+              "glass"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Glass is made from melted ___.",
+            "options": [
+              "sand",
+              "clay",
+              "soil",
+              "leaves"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Which is made from clay?",
+            "options": [
+              "bricks",
+              "windows",
+              "wires",
+              "rings"
+            ],
+            "correct_answer": "bricks"
+          },
+          {
+            "question": "What are copper wires made from?",
+            "options": [
+              "metal from rocks",
+              "clay from rivers",
+              "sand from beaches",
+              "soil from gardens"
+            ],
+            "correct_answer": "metal from rocks"
+          },
+          {
+            "question": "What do farmers use soil for?",
+            "options": [
+              "growing plants",
+              "making glass",
+              "making wires",
+              "making shiny glass jars"
+            ],
+            "correct_answer": "growing plants"
+          },
+          {
+            "question": "Which is made from glass?",
+            "options": [
+              "a window",
+              "a brick",
+              "a pot",
+              "a road"
+            ],
+            "correct_answer": "a window"
+          },
+          {
+            "question": "What are some old walls and roads made of?",
+            "options": [
+              "rocks and stones",
+              "paper",
+              "cloth",
+              "leaves"
+            ],
+            "correct_answer": "rocks and stones"
+          },
+          {
+            "question": "Sand is mixed into ___ to make strong buildings.",
+            "options": [
+              "cement",
+              "orange juice",
+              "soup",
+              "paint"
+            ],
+            "correct_answer": "cement"
+          },
+          {
+            "question": "Which material is gold?",
+            "options": [
+              "metal",
+              "clay",
+              "sand",
+              "soil"
+            ],
+            "correct_answer": "metal"
+          },
+          {
+            "question": "Why should we recycle glass bottles?",
+            "options": [
+              "So Earth's materials last",
+              "So we can buy more bottles",
+              "So bottles get dirty",
+              "So trash piles get bigger"
+            ],
+            "correct_answer": "So Earth's materials last"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "clay — jar",
+              "sand — wire",
+              "metal — brick",
+              "soil — window"
+            ],
+            "correct_answer": "clay — jar"
+          },
+          {
+            "question": "What do people need to turn sand into glass?",
+            "options": [
+              "very high heat",
+              "cold water",
+              "strong wind",
+              "lots of soil and leaves"
+            ],
+            "correct_answer": "very high heat"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🇵🇭 Makabansa — Mga Pambansang Sagisag\n\nAng **pambansang sagisag** ay mga simbolo na **kumakatawan** sa Pilipinas. 🌟\n\n## 🏳️ Watawat\nAng **watawat ng Pilipinas** (bughaw, pula, puti, may araw at tatlong bituin)\n\n## 🎵 Pambansang Awit\n**\"Lupang Hinirang\"**\n\n## 🌸 Pambansang Bulaklak\n**Sampaguita**\n\n## 🌳 Pambansang Puno\n**Narra**\n\n## 🦅 Pambansang Ibon\n**Philippine Eagle** (Agila ng Pilipinas)\n\n## 🐃 Pambansang Hayop\n**Kalabaw**\n\n## 🐟 Pambansang Isda\n**Bangus**\n\n## 🍋 Pambansang Prutas\n**Mangga**\n\n**Mahahalagang salita:** sagisag, simbolo, Sampaguita, Narra, kalabaw",
+        "quiz": [
+          {
+            "question": "Ano ang pambansang bulaklak ng Pilipinas?",
+            "options": [
+              "Sampaguita",
+              "Rosas",
+              "Gumamela",
+              "Santan"
+            ],
+            "correct_answer": "Sampaguita"
+          },
+          {
+            "question": "Ano ang pambansang puno?",
+            "options": [
+              "Narra",
+              "Niyog",
+              "Mangga",
+              "Akasya"
+            ],
+            "correct_answer": "Narra"
+          },
+          {
+            "question": "Ano ang pambansang hayop?",
+            "options": [
+              "kalabaw",
+              "aso",
+              "kabayo",
+              "baka"
+            ],
+            "correct_answer": "kalabaw"
+          },
+          {
+            "question": "Ano ang pambansang ibon?",
+            "options": [
+              "Philippine Eagle",
+              "maya",
+              "kalapating puti",
+              "loro"
+            ],
+            "correct_answer": "Philippine Eagle"
+          },
+          {
+            "question": "Ano ang pambansang isda?",
+            "options": [
+              "bangus",
+              "tilapia",
+              "galunggong",
+              "dilis"
+            ],
+            "correct_answer": "bangus"
+          },
+          {
+            "question": "Ano ang pambansang prutas?",
+            "options": [
+              "mangga",
+              "saging",
+              "pinya",
+              "papaya"
+            ],
+            "correct_answer": "mangga"
+          },
+          {
+            "question": "Ano ang pamagat ng pambansang awit?",
+            "options": [
+              "Lupang Hinirang",
+              "Bahay Kubo",
+              "Leron Leron Sinta",
+              "Paru-parong Bukid"
+            ],
+            "correct_answer": "Lupang Hinirang"
+          },
+          {
+            "question": "Ano ang sagisag?",
+            "options": [
+              "simbolo",
+              "laruan",
+              "pagkain",
+              "sasakyan"
+            ],
+            "correct_answer": "simbolo"
+          },
+          {
+            "question": "Bakit kalabaw ang pambansang hayop?",
+            "options": [
+              "Masipag ito at tumutulong sa bukid",
+              "Mabilis itong tumakbo",
+              "Maliit ito",
+              "Lumilipad ito"
+            ],
+            "correct_answer": "Masipag ito at tumutulong sa bukid"
+          },
+          {
+            "question": "Ilang bituin ang nasa watawat ng Pilipinas?",
+            "options": [
+              "3",
+              "1",
+              "5",
+              "8"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Paano natin igagalang ang mga pambansang sagisag?",
+            "options": [
+              "Alagaan at ipagmalaki",
+              "Sirain",
+              "Pagtawanan",
+              "Kalimutan ang mga ito"
+            ],
+            "correct_answer": "Alagaan at ipagmalaki"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "Narra — puno",
+              "Sampaguita — isda",
+              "bangus — bulaklak",
+              "kalabaw — ibon"
+            ],
+            "correct_answer": "Narra — puno"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🖼️ Computer — Adding a Picture to Your Work\n\nLast week you changed fonts. Now let's add **pictures** to make your work **fun** and **clear**! 🎨\n\n## 🖱️ Steps\n1. Click where you want the picture\n2. Click **Insert**\n3. Click **Pictures** (or **Image**)\n4. Choose a picture and click **Insert**\n\n## ↔️ Resize\nDrag a **corner handle** (the small circle) to make it **bigger or smaller** without stretching.\n\n## 📍 Move\nClick and **drag** the picture to a new place.\n\n## ✅ Good Picture Tips\n- Pick a picture that **matches** your topic\n- Don't make it **too big**\n- Use pictures that are **free to use** or ask a grown-up\n\n**Key words:** Insert, Pictures, resize, corner handle, drag",
+        "quiz": [
+          {
+            "question": "Which menu do you click to add a picture?",
+            "options": [
+              "Insert",
+              "File",
+              "View",
+              "Help Center"
+            ],
+            "correct_answer": "Insert"
+          },
+          {
+            "question": "After clicking Insert, what do you click next?",
+            "options": [
+              "Pictures",
+              "Save",
+              "Print",
+              "Close"
+            ],
+            "correct_answer": "Pictures"
+          },
+          {
+            "question": "How do you make a picture smaller without stretching it?",
+            "options": [
+              "drag a corner handle",
+              "press Delete",
+              "type a number",
+              "close the file and open it again"
+            ],
+            "correct_answer": "drag a corner handle"
+          },
+          {
+            "question": "How do you move a picture?",
+            "options": [
+              "click and drag it",
+              "press Enter",
+              "turn off the computer",
+              "type its name"
+            ],
+            "correct_answer": "click and drag it"
+          },
+          {
+            "question": "Why do we add pictures to our work?",
+            "options": [
+              "to make it fun and clear",
+              "to make it slow",
+              "to hide the words",
+              "to make it longer and harder to read"
+            ],
+            "correct_answer": "to make it fun and clear"
+          },
+          {
+            "question": "Your story is about a dog. Which picture is BEST?",
+            "options": [
+              "a dog",
+              "a car",
+              "a pizza",
+              "a shoe"
+            ],
+            "correct_answer": "a dog"
+          },
+          {
+            "question": "What is a corner handle?",
+            "options": [
+              "a small circle on the picture's corner",
+              "a door knob",
+              "a key on the keyboard",
+              "the mouse cable"
+            ],
+            "correct_answer": "a small circle on the picture's corner"
+          },
+          {
+            "question": "What should you do FIRST before inserting a picture?",
+            "options": [
+              "click where you want it",
+              "print the page",
+              "close the file",
+              "turn up the volume"
+            ],
+            "correct_answer": "click where you want it"
+          },
+          {
+            "question": "Your picture covers all the words. What should you do?",
+            "options": [
+              "make it smaller",
+              "make it bigger",
+              "add more pictures",
+              "delete the words"
+            ],
+            "correct_answer": "make it smaller"
+          },
+          {
+            "question": "Who should you ask before using a picture from the internet?",
+            "options": [
+              "a grown-up",
+              "a stranger",
+              "a pop-up ad",
+              "nobody"
+            ],
+            "correct_answer": "a grown-up"
+          },
+          {
+            "question": "What happens if you drag the middle side handle?",
+            "options": [
+              "the picture may stretch",
+              "the picture disappears",
+              "the computer turns off",
+              "the words change color and size"
+            ],
+            "correct_answer": "the picture may stretch"
+          },
+          {
+            "question": "Which is a good picture tip?",
+            "options": [
+              "match your topic",
+              "use the biggest size",
+              "use ten pictures",
+              "pick random pictures"
+            ],
+            "correct_answer": "match your topic"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🙏 GMRC — Pakikibahagi sa Gawaing Pampananampalataya\n\nAng bawat pamilya ay may **pananampalataya**. Masaya ang **makibahagi** sa mga gawain nito! 🕊️\n\n## 🤲 Paano Makibahagi?\n- **Magdasal** kasama ang pamilya\n- **Makinig** nang tahimik sa lugar-sambahan\n- **Tumulong** sa paglilinis o paghahanda\n- **Magbahagi** sa nangangailangan\n- **Kumanta** at sumali sa mga gawain\n\n## 🌍 Igalang ang Iba\nMay mga kaibigan tayong **iba ang relihiyon**. **Igalang** natin ang kanilang paniniwala at mga gawain.\n\n## 💡 Bakit Mahalaga?\nNagiging **mas malapit** ang pamilya at natututo tayong maging **mabuti** at **mapagbigay**.\n\n**Mahahalagang salita:** pananampalataya, makibahagi, magdasal, paggalang",
+        "quiz": [
+          {
+            "question": "Ano ang isang paraan ng pakikibahagi sa gawaing pampananampalataya?",
+            "options": [
+              "Magdasal kasama ang pamilya",
+              "Maglaro habang nagdarasal",
+              "Matulog sa sambahan",
+              "Tumakbo sa loob"
+            ],
+            "correct_answer": "Magdasal kasama ang pamilya"
+          },
+          {
+            "question": "Paano ka dapat kumilos sa lugar-sambahan?",
+            "options": [
+              "tahimik at magalang",
+              "maingay",
+              "tumatakbo",
+              "naglalaro ng habulan sa loob"
+            ],
+            "correct_answer": "tahimik at magalang"
+          },
+          {
+            "question": "May kaibigan kang iba ang relihiyon. Ano ang gagawin mo?",
+            "options": [
+              "Igalang siya",
+              "Pagtawanan siya",
+              "Iwasan siya",
+              "Awayin siya"
+            ],
+            "correct_answer": "Igalang siya"
+          },
+          {
+            "question": "May gawaing paglilinis sa sambahan. Ano ang gagawin mo?",
+            "options": [
+              "Tumulong",
+              "Magtago",
+              "Magkalat",
+              "Umuwi agad"
+            ],
+            "correct_answer": "Tumulong"
+          },
+          {
+            "question": "Ano ang mabuting gawin para sa nangangailangan?",
+            "options": [
+              "Magbahagi",
+              "Pagtawanan",
+              "Huwag pansinin",
+              "Itaboy"
+            ],
+            "correct_answer": "Magbahagi"
+          },
+          {
+            "question": "Nagdarasal ang pamilya bago kumain. Ano ang gagawin mo?",
+            "options": [
+              "Sumali sa dasal",
+              "Kumain na agad",
+              "Manood ng TV",
+              "Maglaro ng tablet"
+            ],
+            "correct_answer": "Sumali sa dasal"
+          },
+          {
+            "question": "Ano ang nangyayari sa pamilyang sama-samang nagdarasal?",
+            "options": [
+              "Nagiging mas malapit sila",
+              "Nag-aaway sila",
+              "Nalulungkot sila",
+              "Naghihiwalay sila at hindi nag-uusap"
+            ],
+            "correct_answer": "Nagiging mas malapit sila"
+          },
+          {
+            "question": "Alin ang HINDI magandang gawi sa sambahan?",
+            "options": [
+              "Makipagkuwentuhan nang malakas",
+              "Makinig",
+              "Umupo nang maayos",
+              "Kumanta"
+            ],
+            "correct_answer": "Makipagkuwentuhan nang malakas"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"makibahagi\"?",
+            "options": [
+              "sumali at tumulong",
+              "manood lang",
+              "umalis",
+              "magreklamo sa lahat ng gawain"
+            ],
+            "correct_answer": "sumali at tumulong"
+          },
+          {
+            "question": "May pista ng relihiyon ang kaibigan mo. Ano ang magalang na gawin?",
+            "options": [
+              "Igalang ang kanilang pagdiriwang",
+              "Sabihing mali sila",
+              "Gayahin sila nang pabiro",
+              "Iwasan sila buong araw"
+            ],
+            "correct_answer": "Igalang ang kanilang pagdiriwang"
+          },
+          {
+            "question": "Paano ka makatutulong sa paghahanda ng gawaing pampananampalataya?",
+            "options": [
+              "Mag-ayos ng upuan",
+              "Magkalat ng papel",
+              "Magtago sa labas",
+              "Matulog"
+            ],
+            "correct_answer": "Mag-ayos ng upuan"
+          },
+          {
+            "question": "Anong ugali ang natututuhan sa gawaing pampananampalataya?",
+            "options": [
+              "pagiging mapagbigay",
+              "pagiging madamot",
+              "pagiging tamad",
+              "pagiging maingay sa lahat ng oras"
+            ],
+            "correct_answer": "pagiging mapagbigay"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **this** (one, near) · **these** (many, near)\n- **that** (one, far) · **those** (many, far)\n- **is** with this/that · **are** with these/those\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "You hold one book. \"___ is my book.\"",
+            "options": [
+              "This",
+              "These",
+              "Those",
+              "That"
+            ],
+            "correct_answer": "This"
+          },
+          {
+            "question": "Cows are far in the field. \"___ are cows.\"",
+            "options": [
+              "Those",
+              "These",
+              "This",
+              "That"
+            ],
+            "correct_answer": "Those"
+          },
+          {
+            "question": "You hold two candies. \"___ are my candies.\"",
+            "options": [
+              "These",
+              "Those",
+              "That",
+              "This"
+            ],
+            "correct_answer": "These"
+          },
+          {
+            "question": "A house is far away. \"___ is my Lola's house.\"",
+            "options": [
+              "That",
+              "This",
+              "These",
+              "Those"
+            ],
+            "correct_answer": "That"
+          },
+          {
+            "question": "Which word points to many things near you?",
+            "options": [
+              "these",
+              "those",
+              "that",
+              "this"
+            ],
+            "correct_answer": "these"
+          },
+          {
+            "question": "Which word points to one thing far away?",
+            "options": [
+              "that",
+              "this",
+              "these",
+              "those"
+            ],
+            "correct_answer": "that"
+          },
+          {
+            "question": "Which word goes with \"this\"?",
+            "options": [
+              "is",
+              "are",
+              "were",
+              "have"
+            ],
+            "correct_answer": "is"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "These are my toys.",
+              "These is my toys.",
+              "This are my toys.",
+              "That are my toys."
+            ],
+            "correct_answer": "These are my toys."
+          },
+          {
+            "question": "What is the plural of \"that\"?",
+            "options": [
+              "those",
+              "these",
+              "thats",
+              "this"
+            ],
+            "correct_answer": "those"
+          },
+          {
+            "question": "Mom points at clouds in the sky. What does she say?",
+            "options": [
+              "\"Those are clouds.\"",
+              "\"These are clouds.\"",
+              "\"This is clouds.\"",
+              "\"That are clouds.\""
+            ],
+            "correct_answer": "\"Those are clouds.\""
+          },
+          {
+            "question": "Which word is NOT a demonstrative pronoun?",
+            "options": [
+              "happy",
+              "this",
+              "those",
+              "that"
+            ],
+            "correct_answer": "happy"
+          },
+          {
+            "question": "\"This\" is for one thing that is ___.",
+            "options": [
+              "near",
+              "far",
+              "many",
+              "gone"
+            ],
+            "correct_answer": "near"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- Read → step 1 → step 2 → check\n- Step 1 is often **add** or **subtract**\n- Step 2 is often **divide**\n- Check by **multiplying** back\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is (₱20 + ₱20) ÷ 4?",
+            "options": [
+              "₱10",
+              "₱40",
+              "₱5",
+              "₱20"
+            ],
+            "correct_answer": "₱10"
+          },
+          {
+            "question": "What is (₱50 − ₱14) ÷ 4?",
+            "options": [
+              "₱9",
+              "₱36",
+              "₱16",
+              "₱12"
+            ],
+            "correct_answer": "₱9"
+          },
+          {
+            "question": "Tina has ₱45. Mom gives her ₱27. She shares it equally with 8 friends. How much does each get?",
+            "options": [
+              "₱9",
+              "₱8",
+              "₱72",
+              "₱18"
+            ],
+            "correct_answer": "₱9"
+          },
+          {
+            "question": "Rey had ₱80. He bought a ₱20 notebook. He saves the rest equally for 3 weeks. How much each week?",
+            "options": [
+              "₱20",
+              "₱30",
+              "₱60",
+              "₱25"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "Three kids each have ₱15. They pool their money and buy 9 same-priced candies. How much is one candy?",
+            "options": [
+              "₱5",
+              "₱15",
+              "₱45",
+              "₱3"
+            ],
+            "correct_answer": "₱5"
+          },
+          {
+            "question": "A box of 6 cupcakes costs ₱54. You buy 2 cupcakes. How much do you pay?",
+            "options": [
+              "₱18",
+              "₱9",
+              "₱27",
+              "₱108"
+            ],
+            "correct_answer": "₱18"
+          },
+          {
+            "question": "In a two-step problem, what do you often do in step 2?",
+            "options": [
+              "divide",
+              "nothing",
+              "guess",
+              "erase"
+            ],
+            "correct_answer": "divide"
+          },
+          {
+            "question": "How do you check ₱72 ÷ 8 = ₱9?",
+            "options": [
+              "₱9 × 8 = ₱72",
+              "₱9 + 8 = ₱17",
+              "₱72 − 8 = ₱64",
+              "₱72 + 9 = ₱81"
+            ],
+            "correct_answer": "₱9 × 8 = ₱72"
+          },
+          {
+            "question": "Lito earns ₱30 on Saturday and ₱40 on Sunday. He puts it equally in 7 jars. How much in each jar?",
+            "options": [
+              "₱10",
+              "₱7",
+              "₱70",
+              "₱11"
+            ],
+            "correct_answer": "₱10"
+          },
+          {
+            "question": "Ella had ₱100. She gave ₱28 to her sister. She shares the rest with 9 classmates equally. How much does each get?",
+            "options": [
+              "₱8",
+              "₱9",
+              "₱72",
+              "₱10"
+            ],
+            "correct_answer": "₱8"
+          },
+          {
+            "question": "Which problem needs TWO steps?",
+            "options": [
+              "Add ₱10 and ₱20, then share by 3",
+              "Add ₱10 and ₱20",
+              "Share ₱30 by 3",
+              "Count ₱30"
+            ],
+            "correct_answer": "Add ₱10 and ₱20, then share by 3"
+          },
+          {
+            "question": "What word in a problem often means divide?",
+            "options": [
+              "equally",
+              "more",
+              "together",
+              "left"
+            ],
+            "correct_answer": "equally"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **na** — pagkatapos ng katinig (mabait **na** bata)\n- **-ng** — pagkatapos ng patinig (maganda**ng** araw)\n- **-g** — pagkatapos ng n (luntian**g** dahon)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "masipag na bata",
+              "masipagng bata",
+              "masipagg bata",
+              "masipag ng bata"
+            ],
+            "correct_answer": "masipag na bata"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "mabangong bulaklak",
+              "mabango na bulaklak",
+              "mabangog bulaklak",
+              "mabango ng bulaklak"
+            ],
+            "correct_answer": "mabangong bulaklak"
+          },
+          {
+            "question": "Buuin: \"kayumanggi___ balat\"",
+            "options": [
+              "-ng (kayumangging)",
+              "na",
+              "-g",
+              "sa"
+            ],
+            "correct_answer": "-ng (kayumangging)"
+          },
+          {
+            "question": "Buuin: \"mahinahon___ guro\"",
+            "options": [
+              "-g (mahinahong)",
+              "na",
+              "-ng",
+              "ay"
+            ],
+            "correct_answer": "-g (mahinahong)"
+          },
+          {
+            "question": "Alin ang pang-angkop sa \"matapang na sundalo\"?",
+            "options": [
+              "na",
+              "matapang",
+              "sundalo",
+              "-g"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Kailan ginagamit ang \"na\"?",
+            "options": [
+              "kapag nagtatapos sa katinig",
+              "kapag nagtatapos sa patinig",
+              "kapag nagtatapos sa n",
+              "kapag may tanong"
+            ],
+            "correct_answer": "kapag nagtatapos sa katinig"
+          },
+          {
+            "question": "Alin ang patinig?",
+            "options": [
+              "o",
+              "t",
+              "n",
+              "s"
+            ],
+            "correct_answer": "o"
+          },
+          {
+            "question": "Alin ang may maling pang-angkop?",
+            "options": [
+              "mataasng puno",
+              "mataas na puno",
+              "mababang bahay",
+              "luntiang damo"
+            ],
+            "correct_answer": "mataasng puno"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "malinis na kamay",
+              "malinisng kamay",
+              "malinisg kamay",
+              "malinis ng kamay"
+            ],
+            "correct_answer": "malinis na kamay"
+          },
+          {
+            "question": "Alin ang tamang pang-angkop para sa \"bayan\" + \"magiliw\"?",
+            "options": [
+              "bayang magiliw",
+              "bayan na magiliw",
+              "bayanng magiliw",
+              "bayan ng magiliw"
+            ],
+            "correct_answer": "bayang magiliw"
+          },
+          {
+            "question": "Ano ang tawag sa na, -ng at -g?",
+            "options": [
+              "pang-angkop",
+              "pangngalan",
+              "pandiwa",
+              "pang-abay"
+            ],
+            "correct_answer": "pang-angkop"
+          },
+          {
+            "question": "Ilang anyo ang pang-angkop?",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "5"
+            ],
+            "correct_answer": "3"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- **Clay** → pots, bricks, jars, tiles\n- **Sand** → glass, cement\n- **Rocks** → walls, roads · **Metals** → tools, wires, jewelry\n- **Soil** → growing food\n- Recycle so Earth's materials last!\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What are tiles often made of?",
+            "options": [
+              "clay",
+              "soil",
+              "leaves",
+              "wood"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which is made from sand?",
+            "options": [
+              "a glass bottle",
+              "a clay pot",
+              "a copper wire",
+              "a gold ring"
+            ],
+            "correct_answer": "a glass bottle"
+          },
+          {
+            "question": "Which is made from metal?",
+            "options": [
+              "a spoon",
+              "a brick",
+              "a window",
+              "a palayok"
+            ],
+            "correct_answer": "a spoon"
+          },
+          {
+            "question": "What do we grow in soil?",
+            "options": [
+              "vegetables",
+              "glass",
+              "wires",
+              "bricks and glass bottles"
+            ],
+            "correct_answer": "vegetables"
+          },
+          {
+            "question": "Which Earth material is used to build roads?",
+            "options": [
+              "rocks and gravel",
+              "clay pots",
+              "glass cups",
+              "gold rings"
+            ],
+            "correct_answer": "rocks and gravel"
+          },
+          {
+            "question": "Iron and copper come from ___.",
+            "options": [
+              "rocks",
+              "trees",
+              "the sky",
+              "water"
+            ],
+            "correct_answer": "rocks"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "sand — glass",
+              "clay — wire",
+              "soil — window",
+              "metal — palayok"
+            ],
+            "correct_answer": "sand — glass"
+          },
+          {
+            "question": "How is clay made hard for pots?",
+            "options": [
+              "It is heated or baked.",
+              "It is put in water.",
+              "It is frozen.",
+              "It is left out in the rain for days."
+            ],
+            "correct_answer": "It is heated or baked."
+          },
+          {
+            "question": "Which helps Earth's materials last longer?",
+            "options": [
+              "recycling",
+              "throwing things away",
+              "breaking glass",
+              "wasting metal"
+            ],
+            "correct_answer": "recycling"
+          },
+          {
+            "question": "What is a gold ring made of?",
+            "options": [
+              "metal",
+              "clay",
+              "sand",
+              "rock salt"
+            ],
+            "correct_answer": "metal"
+          },
+          {
+            "question": "Which thing at school is made from Earth materials?",
+            "options": [
+              "glass windows",
+              "your shadow",
+              "your voice",
+              "the wind"
+            ],
+            "correct_answer": "glass windows"
+          },
+          {
+            "question": "Why is clay good for making pots?",
+            "options": [
+              "It can be shaped",
+              "It is see-through",
+              "It shines like gold",
+              "It is soft forever"
+            ],
+            "correct_answer": "It can be shaped"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Bulaklak: **Sampaguita** · Puno: **Narra** · Ibon: **Philippine Eagle**\n- Hayop: **kalabaw** · Isda: **bangus** · Prutas: **mangga**\n- Awit: **Lupang Hinirang** · Watawat: 3 bituin at araw\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong bulaklak ang puti at mabango na pambansang bulaklak?",
+            "options": [
+              "Sampaguita",
+              "Gumamela",
+              "Rosas",
+              "Santan"
+            ],
+            "correct_answer": "Sampaguita"
+          },
+          {
+            "question": "Anong puno ang matibay at pambansang puno?",
+            "options": [
+              "Narra",
+              "Niyog",
+              "Saging",
+              "Kawayan"
+            ],
+            "correct_answer": "Narra"
+          },
+          {
+            "question": "Anong malaking ibon ang pambansang ibon?",
+            "options": [
+              "Philippine Eagle",
+              "maya",
+              "manok",
+              "pato"
+            ],
+            "correct_answer": "Philippine Eagle"
+          },
+          {
+            "question": "Anong hayop ang katulong ng magsasaka at pambansang hayop?",
+            "options": [
+              "kalabaw",
+              "pusa",
+              "kambing",
+              "baboy"
+            ],
+            "correct_answer": "kalabaw"
+          },
+          {
+            "question": "Anong isda ang pambansang isda?",
+            "options": [
+              "bangus",
+              "tuna",
+              "hito",
+              "tilapia"
+            ],
+            "correct_answer": "bangus"
+          },
+          {
+            "question": "Anong prutas ang matamis at pambansang prutas?",
+            "options": [
+              "mangga",
+              "lansones",
+              "rambutan",
+              "atis"
+            ],
+            "correct_answer": "mangga"
+          },
+          {
+            "question": "Kailan inaawit ang Lupang Hinirang?",
+            "options": [
+              "sa flag ceremony",
+              "sa kaarawan lang",
+              "habang kumakain",
+              "bago matulog"
+            ],
+            "correct_answer": "sa flag ceremony"
+          },
+          {
+            "question": "Ano ang kahulugan ng pambansang sagisag?",
+            "options": [
+              "simbolo ng bansa",
+              "laruan ng bata",
+              "pagkain sa pista",
+              "pangalan ng tao"
+            ],
+            "correct_answer": "simbolo ng bansa"
+          },
+          {
+            "question": "Ano ang nasa gitna ng puting tatsulok ng watawat?",
+            "options": [
+              "araw",
+              "buwan",
+              "bulaklak",
+              "ibon"
+            ],
+            "correct_answer": "araw"
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "mangga — prutas",
+              "Narra — ibon",
+              "bangus — puno",
+              "Sampaguita — hayop"
+            ],
+            "correct_answer": "mangga — prutas"
+          },
+          {
+            "question": "Bakit dapat protektahan ang Philippine Eagle?",
+            "options": [
+              "Kakaunti na lang sila",
+              "Marami sila",
+              "Hindi sila mahalaga",
+              "Masama sila"
+            ],
+            "correct_answer": "Kakaunti na lang sila"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang mga pambansang sagisag?",
+            "options": [
+              "Alamin at igalang ang mga ito",
+              "Kalimutan ang mga ito",
+              "Pagtawanan ang mga ito",
+              "Sirain ang mga ito"
+            ],
+            "correct_answer": "Alamin at igalang ang mga ito"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- **Insert → Pictures** → choose → Insert\n- Drag a **corner handle** to resize without stretching\n- **Drag** to move\n- Pick pictures that **match** your topic; ask a grown-up\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What are the steps to add a picture?",
+            "options": [
+              "Insert → Pictures → choose",
+              "File → Print",
+              "View → Zoom",
+              "Home → Bold"
+            ],
+            "correct_answer": "Insert → Pictures → choose"
+          },
+          {
+            "question": "Which handle keeps a picture from stretching when you resize it?",
+            "options": [
+              "corner handle",
+              "middle side handle",
+              "top bar",
+              "scroll bar"
+            ],
+            "correct_answer": "corner handle"
+          },
+          {
+            "question": "How do you put a picture in a new place?",
+            "options": [
+              "drag it",
+              "delete it",
+              "copy the words",
+              "print it"
+            ],
+            "correct_answer": "drag it"
+          },
+          {
+            "question": "Your report is about the beach. Which picture fits BEST?",
+            "options": [
+              "a beach",
+              "a mountain of snow",
+              "a robot",
+              "a cake"
+            ],
+            "correct_answer": "a beach"
+          },
+          {
+            "question": "Your picture is too small to see. What should you do?",
+            "options": [
+              "make it bigger",
+              "delete it",
+              "add more words",
+              "close the file"
+            ],
+            "correct_answer": "make it bigger"
+          },
+          {
+            "question": "Why ask a grown-up before using a picture from the internet?",
+            "options": [
+              "Some pictures are not free to use",
+              "Pictures are always bad",
+              "The internet is closed",
+              "Grown-ups draw all pictures"
+            ],
+            "correct_answer": "Some pictures are not free to use"
+          },
+          {
+            "question": "What do pictures add to your work?",
+            "options": [
+              "color and meaning",
+              "mistakes",
+              "noise",
+              "more pages and nothing else"
+            ],
+            "correct_answer": "color and meaning"
+          },
+          {
+            "question": "What appears around a picture when you click it?",
+            "options": [
+              "small handles",
+              "music notes",
+              "a new page",
+              "a pop-up ad with a game"
+            ],
+            "correct_answer": "small handles"
+          },
+          {
+            "question": "Which picture is NOT a good choice for a story about cats?",
+            "options": [
+              "a truck",
+              "a kitten",
+              "a cat sleeping",
+              "a cat playing"
+            ],
+            "correct_answer": "a truck"
+          },
+          {
+            "question": "What happens when you insert a picture?",
+            "options": [
+              "it appears in your work",
+              "your work is deleted",
+              "the computer shuts down",
+              "the font changes"
+            ],
+            "correct_answer": "it appears in your work"
+          },
+          {
+            "question": "Where should a picture go in your work?",
+            "options": [
+              "near the words it matches",
+              "on top of all the words",
+              "at a random place",
+              "outside the page"
+            ],
+            "correct_answer": "near the words it matches"
+          },
+          {
+            "question": "Which button do you click last to add the chosen picture?",
+            "options": [
+              "Insert",
+              "Cancel",
+              "Delete",
+              "Close"
+            ],
+            "correct_answer": "Insert"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Magdasal, makinig, tumulong, magbahagi, kumanta\n- Tahimik at magalang sa lugar-sambahan\n- Igalang ang ibang relihiyon\n- Mas malapit ang pamilya, mas mapagbigay tayo\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng pamilya bago kumain?",
+            "options": [
+              "nagdarasal",
+              "nag-aaway",
+              "nanonood ng TV",
+              "naglalaro"
+            ],
+            "correct_answer": "nagdarasal"
+          },
+          {
+            "question": "Paano kumilos sa lugar-sambahan?",
+            "options": [
+              "tahimik",
+              "maingay",
+              "tumatakbo",
+              "sumisigaw"
+            ],
+            "correct_answer": "tahimik"
+          },
+          {
+            "question": "Ang kaklase mo ay iba ang relihiyon. Paano mo siya ituturing?",
+            "options": [
+              "nang may paggalang",
+              "nang pabiro",
+              "nang masama",
+              "nang walang pansin"
+            ],
+            "correct_answer": "nang may paggalang"
+          },
+          {
+            "question": "Alin ang pakikibahagi sa gawaing pampananampalataya?",
+            "options": [
+              "Kumanta kasama ang iba",
+              "Matulog sa upuan",
+              "Kumain habang nagdarasal",
+              "Maglaro sa labas"
+            ],
+            "correct_answer": "Kumanta kasama ang iba"
+          },
+          {
+            "question": "May nangongolekta ng damit para sa nasalanta. Ano ang gagawin mo?",
+            "options": [
+              "Magbigay ng malinis na damit",
+              "Magbigay ng punit na damit",
+              "Huwag pansinin",
+              "Pagtawanan sila"
+            ],
+            "correct_answer": "Magbigay ng malinis na damit"
+          },
+          {
+            "question": "Ano ang mabuting bunga ng pagdarasal nang sama-sama?",
+            "options": [
+              "mas malapit na pamilya",
+              "mas maraming away",
+              "mas tamad na pamilya",
+              "mas maingay at magulong bahay"
+            ],
+            "correct_answer": "mas malapit na pamilya"
+          },
+          {
+            "question": "Nagdarasal ang kaibigan mong iba ang relihiyon. Ano ang gagawin mo?",
+            "options": [
+              "Maghintay nang tahimik",
+              "Guluhin siya",
+              "Tawanan siya",
+              "Kunin ang gamit niya habang nakapikit siya"
+            ],
+            "correct_answer": "Maghintay nang tahimik"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa sambahan?",
+            "options": [
+              "Magpulot ng kalat",
+              "Magkalat",
+              "Maglaro ng bola sa loob",
+              "Sumigaw"
+            ],
+            "correct_answer": "Magpulot ng kalat"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "Pagtawanan ang dasal ng iba",
+              "Makinig",
+              "Umupo nang maayos",
+              "Tumulong"
+            ],
+            "correct_answer": "Pagtawanan ang dasal ng iba"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"pananampalataya\"?",
+            "options": [
+              "paniniwala sa Diyos",
+              "paboritong laro",
+              "pagkain sa pista",
+              "uri ng awit"
+            ],
+            "correct_answer": "paniniwala sa Diyos"
+          },
+          {
+            "question": "Bakit tayo nagbabahagi sa nangangailangan?",
+            "options": [
+              "Para makatulong",
+              "Para magyabang",
+              "Para may kapalit",
+              "Para mapagod"
+            ],
+            "correct_answer": "Para makatulong"
+          },
+          {
+            "question": "Anong ugali ang ipinapakita ng batang tumutulong sa sambahan?",
+            "options": [
+              "pagkamatulungin",
+              "pagkatamad",
+              "pagkamadamot",
+              "pagkamaingay sa sambahan"
+            ],
+            "correct_answer": "pagkamatulungin"
+          }
+        ]
+      }
+    }
+  }
+}

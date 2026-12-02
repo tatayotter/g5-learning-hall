@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-24",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Fact vs. Opinion",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which statement can be proven?",
+          "options": [
+            "a fact",
+            "an opinion",
+            "a feeling",
+            "a belief about what is beautiful"
+          ],
+          "correct_answer": "a fact"
+        },
+        {
+          "tier": 1,
+          "question": "Which word is a clue for an opinion?",
+          "options": [
+            "worst",
+            "measured",
+            "recorded",
+            "located in the south"
+          ],
+          "correct_answer": "worst"
+        },
+        {
+          "tier": 2,
+          "question": "Which is a fact?",
+          "options": [
+            "Cebu is an island in the Visayas.",
+            "Cebu has the best lechon.",
+            "Cebu is more fun than Bohol.",
+            "Everyone should live in Cebu."
+          ],
+          "correct_answer": "Cebu is an island in the Visayas."
+        },
+        {
+          "tier": 2,
+          "question": "Which is an opinion?",
+          "options": [
+            "Halo-halo is the best dessert.",
+            "Halo-halo has shaved ice.",
+            "Halo-halo often has beans.",
+            "Halo-halo is served cold."
+          ],
+          "correct_answer": "Halo-halo is the best dessert."
+        },
+        {
+          "tier": 3,
+          "question": "\"Mount Pulag is the third-highest mountain and the prettiest one.\" What does this sentence contain?",
+          "options": [
+            "a fact and an opinion",
+            "only a fact",
+            "only an opinion",
+            "no fact or opinion, only a question"
+          ],
+          "correct_answer": "a fact and an opinion"
+        },
+        {
+          "tier": 3,
+          "question": "How can you check if \"Manila Bay is in Luzon\" is a fact?",
+          "options": [
+            "Check a map",
+            "Ask if people like it",
+            "See if it sounds nice",
+            "Count the letters in the sentence"
+          ],
+          "correct_answer": "Check a map"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Common Factors and GCF",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the GCF of 6 and 8?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "24"
+          ],
+          "correct_answer": "2"
+        },
+        {
+          "tier": 1,
+          "question": "Which number is a factor of 15?",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "30"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 2,
+          "question": "What is the GCF of 12 and 30?",
+          "options": [
+            "6",
+            "3",
+            "12",
+            "60"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 2,
+          "question": "What is the GCF of 11 and 17?",
+          "options": [
+            "1",
+            "11",
+            "17",
+            "187"
+          ],
+          "correct_answer": "1"
+        },
+        {
+          "tier": 3,
+          "question": "You have 18 red and 24 blue beads. What is the most bracelets with the same mix in each?",
+          "options": [
+            "6",
+            "3",
+            "12",
+            "42"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 3,
+          "question": "Use the GCF to simplify 18/24.",
+          "options": [
+            "3/4",
+            "9/12",
+            "6/8",
+            "2/3"
+          ],
+          "correct_answer": "3/4"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Kaganapan ng Pandiwa: Sanhi at Ganapan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang simuno sa kaganapang ganapan?",
+          "options": [
+            "lugar",
+            "dahilan",
+            "gumagawa",
+            "bagay na ginamit sa kilos"
+          ],
+          "correct_answer": "lugar"
+        },
+        {
+          "tier": 1,
+          "question": "Anong panlapi ang karaniwan sa kaganapang sanhi?",
+          "options": [
+            "ika- / ikina-",
+            "um-",
+            "mag-",
+            "ipang- sa unahan ng salita"
+          ],
+          "correct_answer": "ika- / ikina-"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ikinainis ni Kuya ang ingay.\" Ano ang simuno?",
+          "options": [
+            "ingay",
+            "Kuya",
+            "ikinainis",
+            "ang kapatid na nag-iingay"
+          ],
+          "correct_answer": "ingay"
+        },
+        {
+          "tier": 2,
+          "question": "\"Pinagpiknikan ng pamilya ang parke.\" Anong kaganapan ito?",
+          "options": [
+            "ganapan",
+            "sanhi",
+            "gamit",
+            "tagaganap"
+          ],
+          "correct_answer": "ganapan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nasa kaganapang sanhi?",
+          "options": [
+            "Ikinatuwa ng guro ang marka.",
+            "Natuwa ang guro.",
+            "Pinagturuan ng guro ang silid.",
+            "Ipinangturo ng guro ang aklat."
+          ],
+          "correct_answer": "Ikinatuwa ng guro ang marka."
+        },
+        {
+          "tier": 3,
+          "question": "Buuin sa kaganapang ganapan: \"___ ni Lola ang mesa.\"",
+          "options": [
+            "Pinagtahian",
+            "Nanahi",
+            "Ikinatuwa",
+            "Ipinantahi"
+          ],
+          "correct_answer": "Pinagtahian"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Constellations and Indigenous Sky Lore",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a constellation?",
+          "options": [
+            "a star pattern",
+            "a planet",
+            "a cloud",
+            "the Moon during a full moon"
+          ],
+          "correct_answer": "a star pattern"
+        },
+        {
+          "tier": 1,
+          "question": "Which constellation has a belt of three stars?",
+          "options": [
+            "Orion",
+            "Big Dipper",
+            "Southern Cross",
+            "Pleiades"
+          ],
+          "correct_answer": "Orion"
+        },
+        {
+          "tier": 2,
+          "question": "What is Polaris?",
+          "options": [
+            "North Star",
+            "South Star",
+            "a planet",
+            "a comet that passes every year"
+          ],
+          "correct_answer": "North Star"
+        },
+        {
+          "tier": 2,
+          "question": "What did farmers watch Moroporo (Pleiades) for?",
+          "options": [
+            "planting time",
+            "fishing at noon",
+            "counting money",
+            "building houses out of stone"
+          ],
+          "correct_answer": "planting time"
+        },
+        {
+          "tier": 3,
+          "question": "Why do constellations seem to move across the sky at night?",
+          "options": [
+            "Earth rotates",
+            "Stars walk",
+            "Clouds push them",
+            "The Moon pulls them along"
+          ],
+          "correct_answer": "Earth rotates"
+        },
+        {
+          "tier": 3,
+          "question": "Which constellation helps people in the Philippines find south?",
+          "options": [
+            "Southern Cross",
+            "Big Dipper",
+            "Orion",
+            "Polaris and the North Star"
+          ],
+          "correct_answer": "Southern Cross"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Midya Bilang Haligi ng Demokrasya",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang print media?",
+          "options": [
+            "pahayagan",
+            "radyo",
+            "telebisyon",
+            "social media sa cellphone"
+          ],
+          "correct_answer": "pahayagan"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang fake news?",
+          "options": [
+            "maling balita",
+            "bagong balita",
+            "balita sa radyo",
+            "balita sa umaga tuwing Lunes"
+          ],
+          "correct_answer": "maling balita"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit \"watchdog\" ang midya?",
+          "options": [
+            "Binabantayan nito ang pamahalaan",
+            "May aso ito",
+            "Natutulog ito",
+            "Nagbebenta ito ng aso sa palengke"
+          ],
+          "correct_answer": "Binabantayan nito ang pamahalaan"
+        },
+        {
+          "tier": 2,
+          "question": "Saan nakasaad ang malayang pamamahayag?",
+          "options": [
+            "Saligang Batas ng 1987",
+            "Batas Trapiko",
+            "kalendaryo",
+            "aklat ng resipe"
+          ],
+          "correct_answer": "Saligang Batas ng 1987"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat gawin bago i-share ang balita?",
+          "options": [
+            "suriin ang pinagmulan",
+            "i-share agad",
+            "dagdagan",
+            "paniwalaan agad dahil marami nang nag-share"
+          ],
+          "correct_answer": "suriin ang pinagmulan"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang mangyayari kung iisang tao ang may hawak ng lahat ng midya?",
+          "options": [
+            "Isang panig lang ang maririnig",
+            "Mas maraming pananaw",
+            "Mas malaya",
+            "Mas tapat at mas kumpleto ang lahat ng balita"
+          ],
+          "correct_answer": "Isang panig lang ang maririnig"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Safe Searching and Keywords",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a minus sign do in a search?",
+          "options": [
+            "removes a word",
+            "adds a word",
+            "makes text bold",
+            "makes the search results louder"
+          ],
+          "correct_answer": "removes a word"
+        },
+        {
+          "tier": 1,
+          "question": "What do quotation marks do in a search?",
+          "options": [
+            "exact phrase",
+            "bold text",
+            "delete words",
+            "translate the page"
+          ],
+          "correct_answer": "exact phrase"
+        },
+        {
+          "tier": 2,
+          "question": "What does \"site:\" do?",
+          "options": [
+            "searches one website",
+            "opens a site",
+            "deletes a site",
+            "makes a new website for you"
+          ],
+          "correct_answer": "searches one website"
+        },
+        {
+          "tier": 2,
+          "question": "What should you check about a source?",
+          "options": [
+            "who wrote it and when",
+            "page color",
+            "number of ads",
+            "the font size and style"
+          ],
+          "correct_answer": "who wrote it and when"
+        },
+        {
+          "tier": 3,
+          "question": "You want the animal jaguar, not the car. Which search is best?",
+          "options": [
+            "jaguar animal -car",
+            "jaguar",
+            "car",
+            "jaguar car price"
+          ],
+          "correct_answer": "jaguar animal -car"
+        },
+        {
+          "tier": 3,
+          "question": "A site asks for your address before showing answers. What should you do?",
+          "options": [
+            "Leave the site",
+            "Type it",
+            "Ask a stranger",
+            "Give your password too"
+          ],
+          "correct_answer": "Leave the site"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Bahagi ng Simpleng Circuit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sa flashlight, anong bahagi ang nagbibigay ng kuryente?",
+          "options": [
+            "baterya",
+            "bombilya",
+            "switch",
+            "plastik na balot ng kawad"
+          ],
+          "correct_answer": "baterya"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang insulator?",
+          "options": [
+            "goma",
+            "tanso",
+            "bakal",
+            "aluminyo na makintab"
+          ],
+          "correct_answer": "goma"
+        },
+        {
+          "tier": 2,
+          "question": "Kailan umiilaw ang bombilya?",
+          "options": [
+            "sarado ang circuit",
+            "bukas ang circuit",
+            "walang baterya",
+            "putol ang kawad sa gitna"
+          ],
+          "correct_answer": "sarado ang circuit"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang gamit ng switch?",
+          "options": [
+            "buksan o isara ang circuit",
+            "magbigay ng kuryente",
+            "umilaw",
+            "magpainit ng kawad"
+          ],
+          "correct_answer": "buksan o isara ang circuit"
+        },
+        {
+          "tier": 3,
+          "question": "Hindi umiilaw ang bombilya kahit sarado ang switch. Ano ang maaaring dahilan?",
+          "options": [
+            "ubos ang baterya",
+            "bago ang bombilya",
+            "sarado ang circuit",
+            "masyadong maliwanag ang kuwarto"
+          ],
+          "correct_answer": "ubos ang baterya"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit plastik ang balot ng kawad?",
+          "options": [
+            "Insulator ito",
+            "Konduktor ito",
+            "Mas mabigat",
+            "Mas maganda ang kulay ng kawad kapag plastik"
+          ],
+          "correct_answer": "Insulator ito"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Kusang Pagwawasto ng Mali",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kusang pagwawasto?",
+          "options": [
+            "pagtatama nang walang nag-uutos",
+            "paghihintay mahuli",
+            "pagsisi sa iba",
+            "pagtatago ng mali"
+          ],
+          "correct_answer": "pagtatama nang walang nag-uutos"
+        },
+        {
+          "tier": 1,
+          "question": "Anong pagpapahalaga ang kusang pagwawasto?",
+          "options": [
+            "integridad",
+            "kaduwagan",
+            "katamaran",
+            "pagmamataas sa kapuwa"
+          ],
+          "correct_answer": "integridad"
+        },
+        {
+          "tier": 2,
+          "question": "Nakita mong mali ang sagot mo bago ipasa. Ano ang gagawin?",
+          "options": [
+            "Ayusin",
+            "Ipasa pa rin",
+            "Kopyahin ang iba",
+            "Itapon ang papel at umuwi na lang"
+          ],
+          "correct_answer": "Ayusin"
+        },
+        {
+          "tier": 2,
+          "question": "Nag-post ka ng maling impormasyon. Ano ang tama?",
+          "options": [
+            "Burahin at itama",
+            "Iwan na lang",
+            "I-share pa",
+            "Magkunwaring hindi ikaw ang nag-post"
+          ],
+          "correct_answer": "Burahin at itama"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat itama agad ang mali?",
+          "options": [
+            "para hindi lumala",
+            "para makalimutan",
+            "para magalit ang iba",
+            "para may ibang maparusahan sa nangyari"
+          ],
+          "correct_answer": "para hindi lumala"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI kusang pagwawasto?",
+          "options": [
+            "Itama lang kapag nahuli",
+            "Ayusin ang sariling mali",
+            "Humingi ng tawad agad",
+            "Ibalik ang maling nakuha sa kaklase"
+          ],
+          "correct_answer": "Itama lang kapag nahuli"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Melody: Major and Minor",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How does a major melody usually sound?",
+          "options": [
+            "bright",
+            "sad",
+            "silent",
+            "slow, dark and full of fear"
+          ],
+          "correct_answer": "bright"
+        },
+        {
+          "tier": 1,
+          "question": "What is a melody?",
+          "options": [
+            "a tune",
+            "a drum",
+            "a volume",
+            "the number of singers on stage"
+          ],
+          "correct_answer": "a tune"
+        },
+        {
+          "tier": 2,
+          "question": "On which syllable does the natural minor scale start?",
+          "options": [
+            "la",
+            "do",
+            "re",
+            "sol, the fifth note"
+          ],
+          "correct_answer": "la"
+        },
+        {
+          "tier": 2,
+          "question": "Which Filipino song type often uses minor?",
+          "options": [
+            "kundiman",
+            "birthday songs",
+            "marches",
+            "cheerful nursery rhymes for kids"
+          ],
+          "correct_answer": "kundiman"
+        },
+        {
+          "tier": 3,
+          "question": "A composer writes music for a sad scene. Which mode fits best?",
+          "options": [
+            "minor",
+            "major",
+            "a jingle",
+            "a happy birthday song"
+          ],
+          "correct_answer": "minor"
+        },
+        {
+          "tier": 3,
+          "question": "How can you tell major from minor by ear?",
+          "options": [
+            "listen to the mood",
+            "count singers",
+            "check volume",
+            "look at the instruments on stage"
+          ],
+          "correct_answer": "listen to the mood"
+        }
+      ]
+    }
+  }
+}

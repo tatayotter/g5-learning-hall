@@ -1,0 +1,2266 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-21",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔗 English — Pronoun and Adjective Complements\n\nA **complement** comes **after a linking verb** and tells more about the **subject**. 🔗\n\n## 🔗 Linking Verbs\n**is, am, are, was, were, become, seem, feel, look**\n\n## 👤 Pronoun Complement\nA **subject pronoun** that **renames** the subject:\n- The winner was ***she***. ✅ (not *her*)\n- It is ***I***. ✅ (not *me*)\n- The leaders are ***we***. ✅\n\n## 🎨 Adjective Complement\nAn **adjective** that **describes** the subject:\n- The soup is ***hot***.\n- The children seem ***happy***.\n- Lola looks ***tired***.\n\n## 💡 Test\n- Can you **swap** the subject and complement? → pronoun: *She was the winner.*\n- Does it **describe**? → adjective\n\n**Key words:** complement, linking verb, subject pronoun, adjective",
+        "quiz": [
+          {
+            "question": "Where does a complement come in a sentence?",
+            "options": [
+              "after a linking verb",
+              "before the subject",
+              "at the start of a question",
+              "only inside a title"
+            ],
+            "correct_answer": "after a linking verb"
+          },
+          {
+            "question": "Which is a linking verb?",
+            "options": [
+              "seem",
+              "run",
+              "throw",
+              "write a letter"
+            ],
+            "correct_answer": "seem"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "The winner was she.",
+              "The winner was her.",
+              "The winner was hers.",
+              "The winner was herself."
+            ],
+            "correct_answer": "The winner was she."
+          },
+          {
+            "question": "\"The soup is hot.\" What kind of complement is \"hot\"?",
+            "options": [
+              "adjective complement",
+              "pronoun complement",
+              "action verb",
+              "direct object of the verb"
+            ],
+            "correct_answer": "adjective complement"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "It is I.",
+              "It is me.",
+              "It is myself.",
+              "It is mine own self."
+            ],
+            "correct_answer": "It is I."
+          },
+          {
+            "question": "\"The children seem happy.\" Which word is the adjective complement?",
+            "options": [
+              "happy",
+              "children",
+              "seem",
+              "the"
+            ],
+            "correct_answer": "happy"
+          },
+          {
+            "question": "\"The captains are we.\" What kind of complement is \"we\"?",
+            "options": [
+              "pronoun complement",
+              "adjective complement",
+              "action verb",
+              "adverb"
+            ],
+            "correct_answer": "pronoun complement"
+          },
+          {
+            "question": "Which sentence has an adjective complement?",
+            "options": [
+              "Lola looks tired.",
+              "Lola cooks rice.",
+              "Lola waters the plants.",
+              "Lola walks to the market every day."
+            ],
+            "correct_answer": "Lola looks tired."
+          },
+          {
+            "question": "Choose the correct pronoun: \"The singers were ___.\"",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "themselves"
+            ],
+            "correct_answer": "they"
+          },
+          {
+            "question": "What does an adjective complement do?",
+            "options": [
+              "describes the subject",
+              "names the action",
+              "tells where something happened",
+              "joins two sentences together"
+            ],
+            "correct_answer": "describes the subject"
+          },
+          {
+            "question": "Which sentence uses a linking verb?",
+            "options": [
+              "The mango tastes sweet.",
+              "The boy kicks the ball.",
+              "We sang a song.",
+              "She painted the fence green yesterday."
+            ],
+            "correct_answer": "The mango tastes sweet."
+          },
+          {
+            "question": "Choose the correct pronoun: \"The one who called was ___.\"",
+            "options": [
+              "he",
+              "him",
+              "his",
+              "himself"
+            ],
+            "correct_answer": "he"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🚗 Mathematics — Rate and Speed\n\nA **rate** compares two **different kinds** of amounts. **Speed** is a rate! ⚡\n\n## 🧮 Speed Formula\n**Speed = Distance ÷ Time**\n\n- A car goes **120 km** in **2 hours** → 120 ÷ 2 = **60 km/h**\n\n## 🔁 Other Forms\n- **Distance = Speed × Time**\n- **Time = Distance ÷ Speed**\n\n## 🛒 Other Rates\n- **₱60 for 3 kg** → ₱20 per kg (unit rate)\n- **10 pages in 5 minutes** → 2 pages per minute\n\n## 📏 Units\nkm/h (kilometers per hour), m/s (meters per second)\n\n**Key words:** rate, speed, distance, time, unit rate",
+        "quiz": [
+          {
+            "question": "What is the formula for speed?",
+            "options": [
+              "Speed = Distance ÷ Time",
+              "Speed = Distance × Time",
+              "Speed = Time ÷ Distance",
+              "Speed = Distance + Time"
+            ],
+            "correct_answer": "Speed = Distance ÷ Time"
+          },
+          {
+            "question": "A car travels 150 km in 3 hours. What is its speed?",
+            "options": [
+              "50 km/h",
+              "450 km/h",
+              "153 km/h",
+              "147 km/h"
+            ],
+            "correct_answer": "50 km/h"
+          },
+          {
+            "question": "A cyclist rides at 12 km/h for 2 hours. How far does she go?",
+            "options": [
+              "24 km",
+              "6 km",
+              "14 km",
+              "10 km"
+            ],
+            "correct_answer": "24 km"
+          },
+          {
+            "question": "A bus travels 200 km at 50 km/h. How many hours does it take?",
+            "options": [
+              "4 hours",
+              "250 hours",
+              "10 hours",
+              "150 hours"
+            ],
+            "correct_answer": "4 hours"
+          },
+          {
+            "question": "What does km/h mean?",
+            "options": [
+              "kilometers per hour",
+              "kilograms per hour",
+              "kilometers per hundred",
+              "kilometers and hours added"
+            ],
+            "correct_answer": "kilometers per hour"
+          },
+          {
+            "question": "3 kg of rice costs ₱150. What is the price per kg?",
+            "options": [
+              "₱50",
+              "₱450",
+              "₱153",
+              "₱147"
+            ],
+            "correct_answer": "₱50"
+          },
+          {
+            "question": "A runner goes 400 m in 80 seconds. What is her speed?",
+            "options": [
+              "5 m/s",
+              "320 m/s",
+              "480 m/s",
+              "8 m/s"
+            ],
+            "correct_answer": "5 m/s"
+          },
+          {
+            "question": "Which is a rate?",
+            "options": [
+              "60 km per hour",
+              "60 km",
+              "60 hours",
+              "60 people in a room"
+            ],
+            "correct_answer": "60 km per hour"
+          },
+          {
+            "question": "A printer prints 30 pages in 5 minutes. How many pages per minute?",
+            "options": [
+              "6",
+              "150",
+              "35",
+              "25"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Which is faster?",
+            "options": [
+              "80 km/h",
+              "60 km/h",
+              "45 km/h",
+              "20 km/h"
+            ],
+            "correct_answer": "80 km/h"
+          },
+          {
+            "question": "A jeep goes 40 km/h. How far does it go in 3 hours?",
+            "options": [
+              "120 km",
+              "43 km",
+              "13 km",
+              "37 km"
+            ],
+            "correct_answer": "120 km"
+          },
+          {
+            "question": "What is a unit rate?",
+            "options": [
+              "a rate for one unit, like price per 1 kg",
+              "the total price of everything",
+              "a rate for 100 units",
+              "the number of units sold today"
+            ],
+            "correct_answer": "a rate for one unit, like price per 1 kg"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ✉️ Filipino — Liham-kahilingan\n\nAng **liham-kahilingan** ay sulat na **humihingi** ng **pahintulot**, **tulong** o **bagay** sa isang tao o tanggapan. 📝\n\n## 🧩 Mga Bahagi\n1. **Pamuhatan** — address ng sumulat at petsa\n2. **Patunguhan** — pangalan at address ng padadalhan\n3. **Bating panimula** — *Mahal na Gng. Santos:*\n4. **Katawan** — ang **kahilingan**, malinaw at magalang\n5. **Bating pangwakas** — *Lubos na gumagalang,*\n6. **Lagda** — pangalan ng sumulat\n\n## 💡 Mga Tip\n- Gumamit ng **po**, **opo** at **magagalang na salita**\n- **Maikli** at **malinaw**\n- Sabihin **kung ano**, **bakit** at **kailan**\n\n## 📖 Halimbawa\n*Hinihiling ko po na mapahiram ang silid-aklatan sa Biyernes para sa aming proyekto.*\n\n**Mahahalagang salita:** liham-kahilingan, pamuhatan, patunguhan, lagda",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng liham-kahilingan?",
+            "options": [
+              "humingi ng pahintulot, tulong o bagay",
+              "magkuwento ng bakasyon sa probinsiya",
+              "magbalita tungkol sa panahon",
+              "magpasalamat sa regalong natanggap"
+            ],
+            "correct_answer": "humingi ng pahintulot, tulong o bagay"
+          },
+          {
+            "question": "Anong bahagi ang may address ng sumulat at petsa?",
+            "options": [
+              "pamuhatan",
+              "patunguhan",
+              "katawan",
+              "lagda"
+            ],
+            "correct_answer": "pamuhatan"
+          },
+          {
+            "question": "Anong bahagi ang naglalaman ng pangalan at address ng padadalhan?",
+            "options": [
+              "patunguhan",
+              "pamuhatan",
+              "bating pangwakas",
+              "lagda sa ibaba ng liham"
+            ],
+            "correct_answer": "patunguhan"
+          },
+          {
+            "question": "Alin ang angkop na bating panimula?",
+            "options": [
+              "Mahal na Gng. Santos:",
+              "Hoy, Ma'am!",
+              "Uy, kumusta ka na diyan?",
+              "Pare, pakinggan mo ako:"
+            ],
+            "correct_answer": "Mahal na Gng. Santos:"
+          },
+          {
+            "question": "Saan isinusulat ang mismong kahilingan?",
+            "options": [
+              "sa katawan ng liham",
+              "sa pamuhatan",
+              "sa lagda",
+              "sa sobre lang at hindi sa liham"
+            ],
+            "correct_answer": "sa katawan ng liham"
+          },
+          {
+            "question": "Alin ang angkop na bating pangwakas?",
+            "options": [
+              "Lubos na gumagalang,",
+              "Bye na!",
+              "Sige, ingat ka diyan,",
+              "Hanggang sa susunod na laro natin,"
+            ],
+            "correct_answer": "Lubos na gumagalang,"
+          },
+          {
+            "question": "Ano ang dapat gamitin sa liham-kahilingan?",
+            "options": [
+              "magagalang na salita",
+              "mga biro at salitang kalye",
+              "sigaw at malalaking titik",
+              "mga emoji sa bawat pangungusap"
+            ],
+            "correct_answer": "magagalang na salita"
+          },
+          {
+            "question": "Ano ang lagda?",
+            "options": [
+              "pangalan ng sumulat sa dulo ng liham",
+              "petsa ng liham",
+              "address ng padadalhan",
+              "pambungad na pagbati sa simula"
+            ],
+            "correct_answer": "pangalan ng sumulat sa dulo ng liham"
+          },
+          {
+            "question": "Alin ang malinaw na kahilingan?",
+            "options": [
+              "Hinihiling ko po na mapahiram ang projector sa Lunes.",
+              "Kailangan namin iyon.",
+              "Bigay mo na lang.",
+              "Basta po, alam n'yo na po kung ano iyon."
+            ],
+            "correct_answer": "Hinihiling ko po na mapahiram ang projector sa Lunes."
+          },
+          {
+            "question": "Ano ang tatlong dapat sabihin sa kahilingan?",
+            "options": [
+              "kung ano, bakit at kailan",
+              "kung saan ka ipinanganak at ilang taon ka",
+              "ang paborito mong kulay at pagkain",
+              "ang pangalan ng lahat ng kaklase mo"
+            ],
+            "correct_answer": "kung ano, bakit at kailan"
+          },
+          {
+            "question": "Kanino maaaring sumulat ng liham-kahilingan?",
+            "options": [
+              "sa punong-guro para sa pahintulot",
+              "sa sarili mo lang",
+              "sa alagang aso",
+              "sa isang tauhan sa paborito mong cartoons sa TV"
+            ],
+            "correct_answer": "sa punong-guro para sa pahintulot"
+          },
+          {
+            "question": "Bakit dapat maikli at malinaw ang liham-kahilingan?",
+            "options": [
+              "para madaling maunawaan ang hinihiling",
+              "para mapagod ang bumabasa",
+              "para hindi ito basahin",
+              "para magmukhang mahaba, magulo at mahirap basahin"
+            ],
+            "correct_answer": "para madaling maunawaan ang hinihiling"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🪐 Science — The Solar System\n\nThe **solar system** is the **Sun** and everything that **orbits** (goes around) it! ☀️\n\n## ☀️ The Sun\n- A **star** at the **center**\n- Gives **light** and **heat**\n\n## 🪐 The 8 Planets (in order from the Sun)\n**M**ercury, **V**enus, **E**arth, **M**ars, **J**upiter, **S**aturn, **U**ranus, **N**eptune\n💡 *My Very Eager Mother Just Served Us Noodles*\n\n## 🧩 Two Groups\n- **Inner (rocky):** Mercury, Venus, Earth, Mars\n- **Outer (gas giants):** Jupiter, Saturn, Uranus, Neptune\n\n## ⭐ Fun Facts\n- **Jupiter** — biggest planet\n- **Saturn** — famous **rings**\n- **Venus** — hottest planet\n- **Mars** — the **Red Planet**\n- **Earth** — only planet known to have **life**\n\n**Key words:** solar system, orbit, planet, inner, outer",
+        "quiz": [
+          {
+            "question": "What is at the center of the solar system?",
+            "options": [
+              "the Sun",
+              "Earth",
+              "the Moon",
+              "Jupiter"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "How many planets are in our solar system?",
+            "options": [
+              "8",
+              "9",
+              "7",
+              "12"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which planet is closest to the Sun?",
+            "options": [
+              "Mercury",
+              "Venus",
+              "Earth",
+              "Neptune"
+            ],
+            "correct_answer": "Mercury"
+          },
+          {
+            "question": "Which is the biggest planet?",
+            "options": [
+              "Jupiter",
+              "Saturn",
+              "Earth",
+              "Mars"
+            ],
+            "correct_answer": "Jupiter"
+          },
+          {
+            "question": "Which planet is famous for its rings?",
+            "options": [
+              "Saturn",
+              "Mars",
+              "Mercury",
+              "Venus"
+            ],
+            "correct_answer": "Saturn"
+          },
+          {
+            "question": "Which planet is called the Red Planet?",
+            "options": [
+              "Mars",
+              "Jupiter",
+              "Neptune",
+              "Uranus"
+            ],
+            "correct_answer": "Mars"
+          },
+          {
+            "question": "Which planet is the hottest?",
+            "options": [
+              "Venus",
+              "Mercury",
+              "Mars",
+              "Neptune"
+            ],
+            "correct_answer": "Venus"
+          },
+          {
+            "question": "What does \"orbit\" mean?",
+            "options": [
+              "to go around something",
+              "to stand still",
+              "to glow by itself",
+              "to spin like a top in one place"
+            ],
+            "correct_answer": "to go around something"
+          },
+          {
+            "question": "Which planets are rocky inner planets?",
+            "options": [
+              "Mercury, Venus, Earth, Mars",
+              "Jupiter, Saturn, Uranus, Neptune",
+              "Earth, Jupiter, Saturn, Mars",
+              "Venus, Uranus, Neptune, Mercury"
+            ],
+            "correct_answer": "Mercury, Venus, Earth, Mars"
+          },
+          {
+            "question": "Which planet is farthest from the Sun?",
+            "options": [
+              "Neptune",
+              "Uranus",
+              "Saturn",
+              "Mars"
+            ],
+            "correct_answer": "Neptune"
+          },
+          {
+            "question": "Which is the only planet known to have life?",
+            "options": [
+              "Earth",
+              "Mars",
+              "Venus",
+              "Jupiter"
+            ],
+            "correct_answer": "Earth"
+          },
+          {
+            "question": "Which planet is third from the Sun?",
+            "options": [
+              "Earth",
+              "Mars",
+              "Venus",
+              "Jupiter"
+            ],
+            "correct_answer": "Earth"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📢 Araling Panlipunan — Ang Sigaw ng Pugad Lawin\n\nNoong **Agosto 1896**, sinimulan ng **Katipunan** ang **Himagsikan** laban sa mga Espanyol! 🇵🇭\n\n## 🔥 Ano ang Nangyari?\n- Natuklasan ng mga Espanyol ang **lihim na Katipunan** (Agosto 19, 1896)\n- Nagtipon si **Andres Bonifacio** at ang mga Katipunero sa **Pugad Lawin** (Caloocan, ngayon ay Quezon City)\n- **Pinunit nila ang kanilang sedula** bilang tanda ng **paglaya** sa Espanya\n\n## 📜 Ang Sedula\nIsang **papel ng buwis** na patunay na **sakop** ng Espanya ang isang tao.\n\n## 💡 Kahalagahan\n- **Simula ng Himagsikang Pilipino**\n- Ipinakita ang **tapang** at **pagkakaisa** ng mga Pilipino\n\n**Mahahalagang salita:** Katipunan, sedula, himagsikan, Pugad Lawin",
+        "quiz": [
+          {
+            "question": "Sino ang namuno sa Sigaw ng Pugad Lawin?",
+            "options": [
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Emilio Aguinaldo",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Anong taon nangyari ang Sigaw ng Pugad Lawin?",
+            "options": [
+              "1896",
+              "1898",
+              "1946",
+              "1521"
+            ],
+            "correct_answer": "1896"
+          },
+          {
+            "question": "Ano ang pinunit ng mga Katipunero?",
+            "options": [
+              "sedula",
+              "watawat",
+              "aklat",
+              "pera"
+            ],
+            "correct_answer": "sedula"
+          },
+          {
+            "question": "Ano ang sedula noong panahon ng Espanyol?",
+            "options": [
+              "papel ng buwis na patunay na sakop ng Espanya",
+              "isang uri ng pagkain",
+              "isang awit ng mga Katipunero",
+              "sulat ng pag-ibig mula sa Espanya"
+            ],
+            "correct_answer": "papel ng buwis na patunay na sakop ng Espanya"
+          },
+          {
+            "question": "Ano ang sinisimbolo ng pagpunit ng sedula?",
+            "options": [
+              "paglaya mula sa Espanya",
+              "pagkagusto sa pamamahala ng Espanya sa bansa",
+              "pagbabayad ng buwis",
+              "pagkatalo sa digmaan"
+            ],
+            "correct_answer": "paglaya mula sa Espanya"
+          },
+          {
+            "question": "Ano ang Katipunan?",
+            "options": [
+              "lihim na samahang lumaban para sa kalayaan",
+              "isang paaralan sa Maynila",
+              "isang tindahan ng tela",
+              "isang samahan ng mga Espanyol na mangangalakal"
+            ],
+            "correct_answer": "lihim na samahang lumaban para sa kalayaan"
+          },
+          {
+            "question": "Saan matatagpuan ngayon ang Pugad Lawin?",
+            "options": [
+              "Quezon City",
+              "Cebu",
+              "Davao",
+              "Iloilo"
+            ],
+            "correct_answer": "Quezon City"
+          },
+          {
+            "question": "Bakit nagsimula agad ang himagsikan noong Agosto 1896?",
+            "options": [
+              "natuklasan ng mga Espanyol ang Katipunan",
+              "dahil may pista sa bayan",
+              "dahil umulan nang malakas sa Maynila nang ilang linggo",
+              "dahil nagpasya ang Espanya na umalis na"
+            ],
+            "correct_answer": "natuklasan ng mga Espanyol ang Katipunan"
+          },
+          {
+            "question": "Ano ang naging simula ng Sigaw ng Pugad Lawin?",
+            "options": [
+              "Himagsikang Pilipino",
+              "Unang Digmaang Pandaigdig",
+              "pagdating ni Magellan",
+              "pagtatayo ng Intramuros"
+            ],
+            "correct_answer": "Himagsikang Pilipino"
+          },
+          {
+            "question": "Anong katangian ang ipinakita ng mga Katipunero?",
+            "options": [
+              "tapang at pagkakaisa",
+              "takot at pag-aaway",
+              "katamaran at kawalang-pakialam",
+              "pagiging makasarili at mapag-imbot"
+            ],
+            "correct_answer": "tapang at pagkakaisa"
+          },
+          {
+            "question": "Kailan natuklasan ang Katipunan?",
+            "options": [
+              "Agosto 19, 1896",
+              "Hunyo 12, 1898",
+              "Disyembre 30, 1896",
+              "Hulyo 4, 1946"
+            ],
+            "correct_answer": "Agosto 19, 1896"
+          },
+          {
+            "question": "Paano natin maipapakita ang pagpapahalaga sa mga Katipunero?",
+            "options": [
+              "pag-aralan at ipagmalaki ang kanilang kabayanihan",
+              "kalimutan ang kanilang ginawa",
+              "pagtawanan ang kanilang kuwento",
+              "huwag nang pag-usapan ang kasaysayan"
+            ],
+            "correct_answer": "pag-aralan at ipagmalaki ang kanilang kabayanihan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🎞️ EPP (ICT) — Making a Simple Animation\n\nAn **animation** is many **pictures (frames)** shown **fast**, so things look like they **move**! 🎬\n\n## 🧩 Key Ideas\n- **Frame** — one picture\n- **Frame rate** — how many frames per second (e.g., 12 fps)\n- More frames = **smoother** motion\n\n## 🛠️ Tools\n- **Flipbook** 📒 (paper)\n- **Scratch** (switch **costumes** + **wait**)\n- Simple **animation apps**\n\n## 🐱 Scratch Walk Animation\n**forever:**\n- next costume\n- move 10 steps\n- wait 0.2 seconds\n\n## 💡 Tips\n- Change **only a little** between frames\n- **Plan** with a **storyboard** first\n- **Preview** and fix\n\n**Key words:** animation, frame, frame rate, costume, storyboard",
+        "quiz": [
+          {
+            "question": "What is an animation?",
+            "options": [
+              "many pictures shown fast to look like motion",
+              "one still photo",
+              "a song on the radio",
+              "a list of words typed in a document with no pictures"
+            ],
+            "correct_answer": "many pictures shown fast to look like motion"
+          },
+          {
+            "question": "What is one picture in an animation called?",
+            "options": [
+              "frame",
+              "sprite sheet music",
+              "folder",
+              "title"
+            ],
+            "correct_answer": "frame"
+          },
+          {
+            "question": "What does frame rate mean?",
+            "options": [
+              "how many frames are shown each second",
+              "how big each frame is",
+              "the color of the frames",
+              "the price you pay to download the animation"
+            ],
+            "correct_answer": "how many frames are shown each second"
+          },
+          {
+            "question": "What makes an animation look smoother?",
+            "options": [
+              "more frames with small changes",
+              "fewer frames with big jumps",
+              "only one frame",
+              "darker colors"
+            ],
+            "correct_answer": "more frames with small changes"
+          },
+          {
+            "question": "In Scratch, what do you switch to make a sprite look like it walks?",
+            "options": [
+              "costumes",
+              "backgrounds only",
+              "sounds",
+              "the stage size"
+            ],
+            "correct_answer": "costumes"
+          },
+          {
+            "question": "Why add a \"wait\" block in a Scratch animation?",
+            "options": [
+              "so the frames don't change too fast",
+              "to delete the sprite",
+              "to make the sprite bigger and change its color",
+              "to stop the music"
+            ],
+            "correct_answer": "so the frames don't change too fast"
+          },
+          {
+            "question": "What is a storyboard?",
+            "options": [
+              "a plan of pictures showing the scenes",
+              "a board game",
+              "a long story with no pictures, only words",
+              "a list of passwords"
+            ],
+            "correct_answer": "a plan of pictures showing the scenes"
+          },
+          {
+            "question": "Which paper tool makes a simple animation?",
+            "options": [
+              "flipbook",
+              "ruler",
+              "calendar",
+              "envelope"
+            ],
+            "correct_answer": "flipbook"
+          },
+          {
+            "question": "Between frames, how much should a drawing change?",
+            "options": [
+              "only a little",
+              "completely",
+              "not at all",
+              "as much as possible"
+            ],
+            "correct_answer": "only a little"
+          },
+          {
+            "question": "\"12 fps\" means ___.",
+            "options": [
+              "12 frames per second",
+              "12 files per screen",
+              "12 friends playing",
+              "12 fonts per slide"
+            ],
+            "correct_answer": "12 frames per second"
+          },
+          {
+            "question": "What should you do after making an animation?",
+            "options": [
+              "preview it and fix mistakes",
+              "delete it right away",
+              "never watch it",
+              "share it online without checking anything"
+            ],
+            "correct_answer": "preview it and fix mistakes"
+          },
+          {
+            "question": "Which block makes a Scratch sprite change to its next picture?",
+            "options": [
+              "next costume",
+              "play sound",
+              "say hello",
+              "go to x: 0"
+            ],
+            "correct_answer": "next costume"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔌 EPP — Pagsusuri ng Kordon at Plug\n\nBago gamitin ang appliance, **suriin muna** ang **kordon** at **plug**! 🔍\n\n## 🧩 Mga Bahagi\n- **Kordon** — kawad na nababalutan ng **insulasyon** (goma o plastik)\n- **Plug** — may **prong** (mga tusok na metal) na isinasaksak\n- **Ground pin** — ikatlong prong sa ilang plug, para sa **kaligtasan**\n\n## 🚩 Mga Senyales ng Sira\n- **Punit o natuklap** na insulasyon (lantad ang tanso)\n- **Baluktot**, **maluwag** o **sunog** na prong\n- **Basag** na plug\n- **Mainit** o **amoy-sunog** ang kordon habang ginagamit\n\n## ✅ Ano ang Gagawin?\n- **Huwag gamitin** ang sirang kordon\n- **Hugutin** muna sa saksakan bago suriin\n- **Ipaayos** sa **matanda** o **elektrisyan**\n- **Huwag balutin lang ng tape** ang malaking sira\n\n**Mahahalagang salita:** kordon, plug, prong, insulasyon, ground pin",
+        "quiz": [
+          {
+            "question": "Ano ang insulasyon ng kordon?",
+            "options": [
+              "goma o plastik na bumabalot sa kawad",
+              "metal na tusok ng plug",
+              "ilaw sa loob ng appliance",
+              "tornilyo sa likod ng bentilador na pinipihit ng distornilyador"
+            ],
+            "correct_answer": "goma o plastik na bumabalot sa kawad"
+          },
+          {
+            "question": "Ano ang prong?",
+            "options": [
+              "metal na tusok ng plug na isinasaksak",
+              "goma sa labas ng kordon",
+              "switch ng appliance",
+              "lalagyan ng kordon sa kahon kapag bagong bili"
+            ],
+            "correct_answer": "metal na tusok ng plug na isinasaksak"
+          },
+          {
+            "question": "Ano ang dapat gawin bago suriin ang kordon?",
+            "options": [
+              "hugutin ito sa saksakan",
+              "buksan ang appliance",
+              "basain ang kamay",
+              "hawakan ang tanso habang nakasaksak"
+            ],
+            "correct_answer": "hugutin ito sa saksakan"
+          },
+          {
+            "question": "Alin ang senyales ng sirang kordon?",
+            "options": [
+              "natuklap na insulasyon at lantad ang tanso",
+              "makinis at buo ang goma",
+              "tuwid at malinis ang prong",
+              "walang amoy at hindi umiinit habang ginagamit"
+            ],
+            "correct_answer": "natuklap na insulasyon at lantad ang tanso"
+          },
+          {
+            "question": "Para saan ang ground pin?",
+            "options": [
+              "para sa kaligtasan laban sa kuryente",
+              "para gumanda ang plug",
+              "para humaba ang kordon",
+              "para bumilis ang takbo ng appliance sa bahay"
+            ],
+            "correct_answer": "para sa kaligtasan laban sa kuryente"
+          },
+          {
+            "question": "Mainit at amoy-sunog ang kordon habang ginagamit. Ano ang gagawin?",
+            "options": [
+              "patayin at hugutin agad, saka sabihin sa matanda",
+              "ituloy ang paggamit",
+              "takpan ng kumot",
+              "buhusan ng tubig ang kordon habang nakasaksak pa sa saksakan"
+            ],
+            "correct_answer": "patayin at hugutin agad, saka sabihin sa matanda"
+          },
+          {
+            "question": "Baluktot ang prong ng plug. Ano ang tamang gawin?",
+            "options": [
+              "huwag gamitin at ipaayos sa matanda",
+              "pilitin itong isaksak",
+              "ituwid gamit ang ngipin",
+              "isaksak habang basa ang kamay"
+            ],
+            "correct_answer": "huwag gamitin at ipaayos sa matanda"
+          },
+          {
+            "question": "Sapat na ba ang tape para sa malaking punit sa kordon?",
+            "options": [
+              "Hindi, dapat palitan o ipaayos",
+              "Oo, palagi",
+              "Oo, kahit lantad ang tanso",
+              "Oo, kung kulay itim ang tape at makapal ang balot"
+            ],
+            "correct_answer": "Hindi, dapat palitan o ipaayos"
+          },
+          {
+            "question": "Sino ang dapat mag-ayos ng sirang plug?",
+            "options": [
+              "matanda o elektrisyan",
+              "maliit na kapatid",
+              "kahit sinong bata",
+              "walang dapat mag-ayos, gamitin na lang"
+            ],
+            "correct_answer": "matanda o elektrisyan"
+          },
+          {
+            "question": "Bakit hindi dapat ipitin ang kordon sa ilalim ng pinto o muwebles?",
+            "options": [
+              "maaaring maipit at masira ang insulasyon",
+              "para mas humaba ito",
+              "para hindi ito makita ng mga bisita sa loob ng bahay",
+              "para mas lumamig ito"
+            ],
+            "correct_answer": "maaaring maipit at masira ang insulasyon"
+          },
+          {
+            "question": "Basag ang plastik ng plug. Ano ang panganib?",
+            "options": [
+              "maaaring makuryente ang humahawak",
+              "mas gaganda ang plug",
+              "mas bibilis ang appliance",
+              "walang panganib sa basag na plug kung maliit lang ang basag"
+            ],
+            "correct_answer": "maaaring makuryente ang humahawak"
+          },
+          {
+            "question": "Paano itago nang maayos ang kordon pagkatapos gamitin?",
+            "options": [
+              "iikot nang maluwag at itali nang maayos",
+              "ibuhol nang mahigpit",
+              "ipitin sa pinto",
+              "iwanan sa basang sahig"
+            ],
+            "correct_answer": "iikot nang maluwag at itali nang maayos"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 👵 GMRC — Paghingi ng Payo sa Matatanda\n\nAng **matatanda** ay may **karanasan** at **karunungan**. Mabuting **humingi ng payo** sa kanila! 🧓\n\n## 👥 Kanino Hihingi ng Payo?\n- **Magulang** at **lolo, lola**\n- **Guro** at **tagapayo**\n- **Kamag-anak** na mapagkakatiwalaan\n\n## 🙏 Paano Humingi ng Payo?\n- **Pumili ng tamang oras** (hindi kapag abala sila)\n- **Magsalita nang magalang** — gumamit ng *po* at *opo*\n- **Ipaliwanag nang malinaw** ang problema\n- **Makinig nang mabuti**\n- **Magpasalamat**\n\n## 💡 Bakit Mahalaga?\n- **Natututo** tayo sa kanilang karanasan\n- Naiiwasan ang **maling pasya**\n- **Tumitibay** ang samahan ng pamilya\n\n**Mahahalagang salita:** payo, karanasan, karunungan, paggalang",
+        "quiz": [
+          {
+            "question": "Bakit mabuting humingi ng payo sa matatanda?",
+            "options": [
+              "may karanasan at karunungan sila",
+              "dahil wala silang ginagawa",
+              "dahil lagi silang tama sa lahat",
+              "dahil gusto lang nilang magsalita"
+            ],
+            "correct_answer": "may karanasan at karunungan sila"
+          },
+          {
+            "question": "Kanino mainam humingi ng payo tungkol sa problema sa paaralan?",
+            "options": [
+              "sa guro o magulang",
+              "sa estranghero sa internet",
+              "sa patalastas sa TV",
+              "sa kalaro na mas bata sa iyo"
+            ],
+            "correct_answer": "sa guro o magulang"
+          },
+          {
+            "question": "Kailan mainam humingi ng payo?",
+            "options": [
+              "kapag hindi abala ang matanda",
+              "habang nagluluto sila at nagmamadali",
+              "habang natutulog sila",
+              "habang may kausap sila sa telepono"
+            ],
+            "correct_answer": "kapag hindi abala ang matanda"
+          },
+          {
+            "question": "Ano ang dapat gamitin kapag humihingi ng payo?",
+            "options": [
+              "po at opo",
+              "sigaw at reklamo",
+              "mga biro at tawa",
+              "salitang kalye at slang"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Ano ang dapat gawin habang nagbibigay ng payo ang matanda?",
+            "options": [
+              "makinig nang mabuti",
+              "maglaro ng cellphone",
+              "tumalikod",
+              "sumabat palagi"
+            ],
+            "correct_answer": "makinig nang mabuti"
+          },
+          {
+            "question": "Ano ang dapat sabihin pagkatapos humingi ng payo?",
+            "options": [
+              "Salamat po.",
+              "Ayoko po niyan.",
+              "Bahala na po kayo.",
+              "Hindi ko po kayo kailangan."
+            ],
+            "correct_answer": "Salamat po."
+          },
+          {
+            "question": "Paano mo ipaliliwanag ang iyong problema?",
+            "options": [
+              "nang malinaw at tapat",
+              "nang pasigaw",
+              "nang pabulong at hindi maintindihan",
+              "nang may halong kasinungalingan"
+            ],
+            "correct_answer": "nang malinaw at tapat"
+          },
+          {
+            "question": "Ano ang naiiwasan kapag humingi ng payo?",
+            "options": [
+              "maling pasya",
+              "pagkatuto",
+              "pagiging magalang",
+              "pagiging malapit sa pamilya"
+            ],
+            "correct_answer": "maling pasya"
+          },
+          {
+            "question": "May nang-aasar sa iyo sa paaralan. Kanino ka unang hihingi ng payo?",
+            "options": [
+              "sa magulang o guro",
+              "sa nang-aasar mismo",
+              "sa estranghero sa labas",
+              "hindi na kailangang magsabi kahit kanino"
+            ],
+            "correct_answer": "sa magulang o guro"
+          },
+          {
+            "question": "Paano nakatutulong ang paghingi ng payo sa pamilya?",
+            "options": [
+              "tumitibay ang samahan",
+              "nagkakagulo ang lahat",
+              "nagagalit ang lahat",
+              "nagkakalayo ang pamilya"
+            ],
+            "correct_answer": "tumitibay ang samahan"
+          },
+          {
+            "question": "Hindi mo nagustuhan ang payo ni Lolo. Ano ang tamang gawin?",
+            "options": [
+              "pakinggan pa rin nang magalang at pag-isipan",
+              "sigawan si Lolo",
+              "tumalikod at umalis",
+              "pagtawanan ang payo niya"
+            ],
+            "correct_answer": "pakinggan pa rin nang magalang at pag-isipan"
+          },
+          {
+            "question": "Alin ang HINDI magandang paraan ng paghingi ng payo?",
+            "options": [
+              "sumabat habang nagsasalita ang matanda",
+              "pumili ng tamang oras",
+              "magsalita nang magalang",
+              "magpasalamat pagkatapos"
+            ],
+            "correct_answer": "sumabat habang nagsasalita ang matanda"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🩹 MAPEH — Preventing Injuries During Play\n\nPlaying is fun, but we must play **safely**! 🛡️\n\n## ⚠️ Common Play Injuries\n- **Cuts** and **scrapes** 🩹\n- **Sprains** (twisted ankle or wrist)\n- **Bumps** and **bruises**\n- **Burns** from hot surfaces\n\n## ✅ Safety Rules\n- **Warm up** before playing 🤸\n- Wear **proper shoes** and **safety gear** (helmet, knee pads) ⛑️\n- **Check the area** for sharp objects, holes or wet spots\n- **Follow game rules** and **take turns**\n- **Drink water** and **rest** when tired 💧\n- Play where a **grown-up** can see you\n\n## 🧊 Simple First Aid\n- **Clean** small cuts with water\n- **Cold compress** for bumps or sprains\n- **Tell an adult** right away\n\n**Key words:** injury, sprain, safety gear, warm up, first aid",
+        "quiz": [
+          {
+            "question": "What should you do before playing a sport?",
+            "options": [
+              "warm up",
+              "eat a big meal right away",
+              "sleep",
+              "skip stretching to save time"
+            ],
+            "correct_answer": "warm up"
+          },
+          {
+            "question": "Which safety gear protects your head when biking?",
+            "options": [
+              "helmet",
+              "sunglasses",
+              "gloves only",
+              "a cap with a long brim"
+            ],
+            "correct_answer": "helmet"
+          },
+          {
+            "question": "What is a sprain?",
+            "options": [
+              "a twisted ankle or wrist",
+              "a small paper cut",
+              "a kind of fever",
+              "a bad dream after playing"
+            ],
+            "correct_answer": "a twisted ankle or wrist"
+          },
+          {
+            "question": "Before playing, why should you check the area?",
+            "options": [
+              "to find sharp objects, holes or wet spots",
+              "to look for snacks",
+              "to count the trees",
+              "to see who is watching from the windows nearby"
+            ],
+            "correct_answer": "to find sharp objects, holes or wet spots"
+          },
+          {
+            "question": "What should you put on a bump right after it happens?",
+            "options": [
+              "a cold compress",
+              "a hot iron",
+              "toothpaste",
+              "nothing, keep playing hard"
+            ],
+            "correct_answer": "a cold compress"
+          },
+          {
+            "question": "Why should you follow game rules?",
+            "options": [
+              "to keep everyone safe and the game fair",
+              "to make the game boring",
+              "to win every time",
+              "rules don't matter when you are only playing for fun"
+            ],
+            "correct_answer": "to keep everyone safe and the game fair"
+          },
+          {
+            "question": "What should you do when you feel very tired while playing?",
+            "options": [
+              "rest and drink water",
+              "play harder",
+              "run faster",
+              "hide so no one sees you"
+            ],
+            "correct_answer": "rest and drink water"
+          },
+          {
+            "question": "A friend scrapes a knee. What is the first step?",
+            "options": [
+              "tell an adult and clean it with water",
+              "put dirt on it",
+              "ignore it",
+              "make fun of the friend and keep on playing"
+            ],
+            "correct_answer": "tell an adult and clean it with water"
+          },
+          {
+            "question": "Which shoes are best for running games?",
+            "options": [
+              "rubber shoes that fit well",
+              "slippers",
+              "high heels",
+              "shoes two sizes too big"
+            ],
+            "correct_answer": "rubber shoes that fit well"
+          },
+          {
+            "question": "Where is the safest place to play?",
+            "options": [
+              "where a grown-up can see you",
+              "on a busy street",
+              "near deep water alone without a grown-up",
+              "on a high roof"
+            ],
+            "correct_answer": "where a grown-up can see you"
+          },
+          {
+            "question": "What do knee pads protect?",
+            "options": [
+              "your knees",
+              "your eyes",
+              "your ears",
+              "your hair"
+            ],
+            "correct_answer": "your knees"
+          },
+          {
+            "question": "Why take turns on the slide?",
+            "options": [
+              "to avoid bumping into each other",
+              "to make the line longer",
+              "to get dizzy",
+              "so the slide gets tired"
+            ],
+            "correct_answer": "to avoid bumping into each other"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Complement comes **after a linking verb** (is, are, was, seem, look, feel)\n- **Pronoun complement** renames: It is **I** · The winner was **she**\n- **Adjective complement** describes: The cake is **sweet**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Choose the correct pronoun: \"It was ___ who knocked.\"",
+            "options": [
+              "I",
+              "me",
+              "my",
+              "myself"
+            ],
+            "correct_answer": "I"
+          },
+          {
+            "question": "\"The flowers look fresh.\" What is the adjective complement?",
+            "options": [
+              "fresh",
+              "flowers",
+              "look",
+              "the"
+            ],
+            "correct_answer": "fresh"
+          },
+          {
+            "question": "Which is a linking verb?",
+            "options": [
+              "become",
+              "jump",
+              "carry",
+              "sing loudly"
+            ],
+            "correct_answer": "become"
+          },
+          {
+            "question": "Choose the correct pronoun: \"The best dancers are ___.\"",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "theirs"
+            ],
+            "correct_answer": "they"
+          },
+          {
+            "question": "\"The baby feels sleepy.\" What kind of complement is \"sleepy\"?",
+            "options": [
+              "adjective complement",
+              "pronoun complement",
+              "action verb",
+              "adverb of time"
+            ],
+            "correct_answer": "adjective complement"
+          },
+          {
+            "question": "Which sentence has a pronoun complement?",
+            "options": [
+              "The new captain is he.",
+              "He kicks the ball.",
+              "He is running fast.",
+              "He gave the ball to his friend."
+            ],
+            "correct_answer": "The new captain is he."
+          },
+          {
+            "question": "Which sentence has an adjective complement?",
+            "options": [
+              "The room seems quiet.",
+              "The room has two windows.",
+              "We cleaned the room.",
+              "She painted the room blue last Sunday."
+            ],
+            "correct_answer": "The room seems quiet."
+          },
+          {
+            "question": "Choose the correct pronoun: \"The person on the phone was ___.\"",
+            "options": [
+              "she",
+              "her",
+              "hers",
+              "herself"
+            ],
+            "correct_answer": "she"
+          },
+          {
+            "question": "A complement tells more about the ___.",
+            "options": [
+              "subject",
+              "verb only",
+              "punctuation",
+              "title of the book"
+            ],
+            "correct_answer": "subject"
+          },
+          {
+            "question": "Which word is an adjective complement? \"The water became cold.\"",
+            "options": [
+              "cold",
+              "water",
+              "became",
+              "the"
+            ],
+            "correct_answer": "cold"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "The leaders were we.",
+              "The leaders were us.",
+              "The leaders were our.",
+              "The leaders were ourselves."
+            ],
+            "correct_answer": "The leaders were we."
+          },
+          {
+            "question": "Which verb links the subject to a complement?",
+            "options": [
+              "is",
+              "throws",
+              "writes",
+              "plays the guitar"
+            ],
+            "correct_answer": "is"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- **Speed = Distance ÷ Time** · Distance = Speed × Time · Time = Distance ÷ Speed\n- Unit rate = amount for **one** unit\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A train goes 240 km in 4 hours. What is its speed?",
+            "options": [
+              "60 km/h",
+              "960 km/h",
+              "244 km/h",
+              "236 km/h"
+            ],
+            "correct_answer": "60 km/h"
+          },
+          {
+            "question": "A boat moves at 15 km/h for 3 hours. How far does it go?",
+            "options": [
+              "45 km",
+              "5 km",
+              "18 km",
+              "12 km"
+            ],
+            "correct_answer": "45 km"
+          },
+          {
+            "question": "How long does it take to drive 180 km at 60 km/h?",
+            "options": [
+              "3 hours",
+              "120 hours",
+              "240 hours",
+              "2 hours"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "Which formula finds distance?",
+            "options": [
+              "Speed × Time",
+              "Speed ÷ Time",
+              "Time ÷ Speed",
+              "Speed + Time"
+            ],
+            "correct_answer": "Speed × Time"
+          },
+          {
+            "question": "5 notebooks cost ₱100. How much is one notebook?",
+            "options": [
+              "₱20",
+              "₱500",
+              "₱105",
+              "₱95"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "A snail crawls 60 cm in 10 minutes. What is its speed?",
+            "options": [
+              "6 cm per minute",
+              "600 cm per minute",
+              "70 cm per minute",
+              "50 cm per minute"
+            ],
+            "correct_answer": "6 cm per minute"
+          },
+          {
+            "question": "Which is a unit rate?",
+            "options": [
+              "₱25 per kilo",
+              "₱25",
+              "25 kilos",
+              "25 people"
+            ],
+            "correct_answer": "₱25 per kilo"
+          },
+          {
+            "question": "A typist types 200 words in 4 minutes. How many words per minute?",
+            "options": [
+              "50",
+              "800",
+              "204",
+              "196"
+            ],
+            "correct_answer": "50"
+          },
+          {
+            "question": "Which is slower?",
+            "options": [
+              "30 km/h",
+              "50 km/h",
+              "70 km/h",
+              "90 km/h"
+            ],
+            "correct_answer": "30 km/h"
+          },
+          {
+            "question": "A car travels 90 km/h. How far in 2 hours?",
+            "options": [
+              "180 km",
+              "45 km",
+              "92 km",
+              "88 km"
+            ],
+            "correct_answer": "180 km"
+          },
+          {
+            "question": "What does m/s mean?",
+            "options": [
+              "meters per second",
+              "miles per summer",
+              "minutes per second",
+              "meters plus seconds"
+            ],
+            "correct_answer": "meters per second"
+          },
+          {
+            "question": "A runner runs 1,000 m in 200 seconds. What is her speed?",
+            "options": [
+              "5 m/s",
+              "200,000 m/s",
+              "1,200 m/s",
+              "800 m/s"
+            ],
+            "correct_answer": "5 m/s"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Liham-kahilingan: humihingi ng pahintulot, tulong o bagay\n- Pamuhatan · Patunguhan · Bating panimula · Katawan · Bating pangwakas · Lagda\n- Magalang, maikli, malinaw: ano, bakit, kailan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng liham ang humihingi ng pahintulot o tulong?",
+            "options": [
+              "liham-kahilingan",
+              "liham-pasasalamat sa isang kaibigan",
+              "liham-pangkaibigan tungkol sa bakasyon",
+              "liham ng pagbati sa kaarawan"
+            ],
+            "correct_answer": "liham-kahilingan"
+          },
+          {
+            "question": "Saan isinusulat ang petsa at address ng sumulat?",
+            "options": [
+              "pamuhatan",
+              "katawan",
+              "lagda",
+              "patunguhan ng padadalhan"
+            ],
+            "correct_answer": "pamuhatan"
+          },
+          {
+            "question": "Saan isinusulat ang pangalan at address ng padadalhan?",
+            "options": [
+              "patunguhan",
+              "pamuhatan",
+              "bating pangwakas",
+              "lagda ng sumulat sa ibaba"
+            ],
+            "correct_answer": "patunguhan"
+          },
+          {
+            "question": "Alin ang magalang na bating panimula?",
+            "options": [
+              "Mahal na G. Reyes:",
+              "Uy, Sir!",
+              "Hoy, ikaw diyan sa opisina:",
+              "Pare, basahin mo agad ito:"
+            ],
+            "correct_answer": "Mahal na G. Reyes:"
+          },
+          {
+            "question": "Saan nakasulat ang kahilingan mismo?",
+            "options": [
+              "katawan",
+              "pamuhatan",
+              "lagda",
+              "sa labas lang ng sobre"
+            ],
+            "correct_answer": "katawan"
+          },
+          {
+            "question": "Alin ang magalang na bating pangwakas?",
+            "options": [
+              "Gumagalang,",
+              "Babay!",
+              "Sige na nga,",
+              "Kita-kits na lang tayo bukas,"
+            ],
+            "correct_answer": "Gumagalang,"
+          },
+          {
+            "question": "Anong mga salita ang dapat gamitin?",
+            "options": [
+              "magagalang",
+              "pabiro",
+              "pasigaw",
+              "mga salitang kalye at slang"
+            ],
+            "correct_answer": "magagalang"
+          },
+          {
+            "question": "Saang bahagi ng liham makikita ang pangalan ng sumulat?",
+            "options": [
+              "lagda ng sumulat",
+              "petsa",
+              "address ng padadalhan",
+              "pambungad na pagbati sa simula"
+            ],
+            "correct_answer": "lagda ng sumulat"
+          },
+          {
+            "question": "Alin ang malinaw na kahilingan?",
+            "options": [
+              "Hinihiling ko po na mapahiram ang bola sa Sabado para sa laro.",
+              "Pahiram.",
+              "Akin na lang po iyon.",
+              "Alam n'yo na po ang ibig kong sabihin, kayo na po ang bahala."
+            ],
+            "correct_answer": "Hinihiling ko po na mapahiram ang bola sa Sabado para sa laro."
+          },
+          {
+            "question": "Ano ang dapat sabihin sa kahilingan?",
+            "options": [
+              "ano, bakit at kailan",
+              "ang paborito mong pagkain at kulay",
+              "ang pangalan ng alaga mong aso",
+              "ang lahat ng nangyari sa iyo kahapon"
+            ],
+            "correct_answer": "ano, bakit at kailan"
+          },
+          {
+            "question": "Kanino maaaring sumulat ng liham-kahilingan para sa isang field trip?",
+            "options": [
+              "sa punong-guro",
+              "sa alagang pusa",
+              "sa sarili mo lang",
+              "sa tauhan sa paborito mong cartoon"
+            ],
+            "correct_answer": "sa punong-guro"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng maikli at malinaw na liham-kahilingan?",
+            "options": [
+              "para madaling maunawaan",
+              "para mapagod ang bumabasa",
+              "para hindi ito basahin",
+              "para magmukhang mahaba at magulo"
+            ],
+            "correct_answer": "para madaling maunawaan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- Sun at the center · 8 planets orbit it\n- My Very Eager Mother Just Served Us Noodles\n- Inner rocky · outer gas giants · Jupiter biggest · Saturn rings · Venus hottest · Mars red\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do the planets orbit?",
+            "options": [
+              "the Sun",
+              "Earth",
+              "the Moon",
+              "Jupiter"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Which planet comes right after Earth?",
+            "options": [
+              "Mars",
+              "Venus",
+              "Jupiter",
+              "Mercury"
+            ],
+            "correct_answer": "Mars"
+          },
+          {
+            "question": "Which planet is the smallest and closest to the Sun?",
+            "options": [
+              "Mercury",
+              "Venus",
+              "Mars",
+              "Pluto"
+            ],
+            "correct_answer": "Mercury"
+          },
+          {
+            "question": "Which gas giant is the largest?",
+            "options": [
+              "Jupiter",
+              "Saturn",
+              "Uranus",
+              "Neptune"
+            ],
+            "correct_answer": "Jupiter"
+          },
+          {
+            "question": "Which planet has bright, wide rings?",
+            "options": [
+              "Saturn",
+              "Earth",
+              "Mars",
+              "Mercury"
+            ],
+            "correct_answer": "Saturn"
+          },
+          {
+            "question": "Why is Mars called the Red Planet?",
+            "options": [
+              "its soil is reddish",
+              "it is very hot",
+              "it is made of fire",
+              "it has red rings"
+            ],
+            "correct_answer": "its soil is reddish"
+          },
+          {
+            "question": "Which planet is hottest because of its thick clouds?",
+            "options": [
+              "Venus",
+              "Mercury",
+              "Earth",
+              "Mars"
+            ],
+            "correct_answer": "Venus"
+          },
+          {
+            "question": "Which planets are the outer gas giants?",
+            "options": [
+              "Jupiter, Saturn, Uranus, Neptune",
+              "Mercury, Venus, Earth, Mars",
+              "Earth, Mars, Venus, Saturn",
+              "Mercury, Jupiter, Mars, Neptune"
+            ],
+            "correct_answer": "Jupiter, Saturn, Uranus, Neptune"
+          },
+          {
+            "question": "What is the last planet from the Sun?",
+            "options": [
+              "Neptune",
+              "Saturn",
+              "Uranus",
+              "Jupiter"
+            ],
+            "correct_answer": "Neptune"
+          },
+          {
+            "question": "Which memory sentence helps recall planet order?",
+            "options": [
+              "My Very Eager Mother Just Served Us Noodles",
+              "Every Good Boy Does Fine",
+              "Red Orange Yellow Green Blue",
+              "All Cows Eat Grass"
+            ],
+            "correct_answer": "My Very Eager Mother Just Served Us Noodles"
+          },
+          {
+            "question": "What does the Sun give the planets?",
+            "options": [
+              "light and heat",
+              "water and air",
+              "rings and moons",
+              "rocks and soil"
+            ],
+            "correct_answer": "light and heat"
+          },
+          {
+            "question": "Which planet do we live on?",
+            "options": [
+              "Earth",
+              "Mars",
+              "Venus",
+              "Saturn"
+            ],
+            "correct_answer": "Earth"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- Agosto 1896 · Andres Bonifacio · Katipunan · Pugad Lawin (Quezon City ngayon)\n- Pinunit ang **sedula** = paglaya sa Espanya\n- Simula ng **Himagsikang Pilipino**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang Supremo ng Katipunan na namuno sa Sigaw?",
+            "options": [
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Emilio Jacinto",
+              "Marcelo H. del Pilar"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Anong taon pinunit ng mga Katipunero ang sedula?",
+            "options": [
+              "1896",
+              "1872",
+              "1898",
+              "1901"
+            ],
+            "correct_answer": "1896"
+          },
+          {
+            "question": "Ano ang sedula?",
+            "options": [
+              "papel ng buwis sa ilalim ng Espanya",
+              "pera ng mga Katipunero",
+              "watawat ng Katipunan",
+              "aklat ng mga awit ng Katipunan"
+            ],
+            "correct_answer": "papel ng buwis sa ilalim ng Espanya"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pagpunit ng sedula?",
+            "options": [
+              "hindi na pasasakop sa Espanya",
+              "gusto nilang magbayad ng buwis",
+              "takot sila sa Espanya",
+              "nawala ang kanilang papel"
+            ],
+            "correct_answer": "hindi na pasasakop sa Espanya"
+          },
+          {
+            "question": "Ano ang Katipunan?",
+            "options": [
+              "lihim na samahan para sa kalayaan",
+              "paaralan ng mga Espanyol",
+              "palengke sa Maynila",
+              "barko ng mga mangangalakal mula sa Tsina"
+            ],
+            "correct_answer": "lihim na samahan para sa kalayaan"
+          },
+          {
+            "question": "Saang lungsod na ngayon ang Pugad Lawin?",
+            "options": [
+              "Quezon City",
+              "Maynila",
+              "Pasig",
+              "Makati"
+            ],
+            "correct_answer": "Quezon City"
+          },
+          {
+            "question": "Ano ang nagtulak sa maagang pagsisimula ng himagsikan?",
+            "options": [
+              "pagkatuklas sa Katipunan",
+              "pista sa bayan",
+              "malakas na bagyo",
+              "pagdating ng mga Amerikano sa Maynila"
+            ],
+            "correct_answer": "pagkatuklas sa Katipunan"
+          },
+          {
+            "question": "Ano ang sinimulan ng Sigaw ng Pugad Lawin?",
+            "options": [
+              "Himagsikang Pilipino",
+              "Digmaang Pandaigdig",
+              "pagdating ni Magellan",
+              "pagtatayo ng Intramuros sa Maynila"
+            ],
+            "correct_answer": "Himagsikang Pilipino"
+          },
+          {
+            "question": "Anong katangian ang ipinakita ng mga Katipunero?",
+            "options": [
+              "tapang at pagkakaisa",
+              "katamaran",
+              "pagiging makasarili",
+              "takot sa lahat ng bagay at kawalang-pag-asa"
+            ],
+            "correct_answer": "tapang at pagkakaisa"
+          },
+          {
+            "question": "Anong buwan nangyari ang Sigaw ng Pugad Lawin?",
+            "options": [
+              "Agosto",
+              "Hunyo",
+              "Disyembre",
+              "Enero"
+            ],
+            "correct_answer": "Agosto"
+          },
+          {
+            "question": "Paano natin pinararangalan ang mga Katipunero ngayon?",
+            "options": [
+              "pag-aaral at pag-alala sa kanilang kabayanihan",
+              "paglimot sa kanila",
+              "pagtawa sa kanilang kuwento",
+              "hindi pag-uusap tungkol sa kanila kailanman"
+            ],
+            "correct_answer": "pag-aaral at pag-alala sa kanilang kabayanihan"
+          },
+          {
+            "question": "Laban kanino nag-alsa ang Katipunan?",
+            "options": [
+              "mga Espanyol",
+              "mga Hapones",
+              "mga Amerikano",
+              "mga Tsino"
+            ],
+            "correct_answer": "mga Espanyol"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 EPP (ICT) Friday Review (Grade 5)\n\n- Animation = many frames shown fast · frame rate (fps)\n- Small changes → smoother · storyboard first · preview and fix\n- Scratch: next costume + move + wait\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What is each picture in an animation called?",
+            "options": [
+              "frame",
+              "costume store",
+              "folder",
+              "title card only"
+            ],
+            "correct_answer": "frame"
+          },
+          {
+            "question": "What makes pictures seem to move?",
+            "options": [
+              "showing them quickly one after another",
+              "printing them big",
+              "coloring them red",
+              "saving them twice"
+            ],
+            "correct_answer": "showing them quickly one after another"
+          },
+          {
+            "question": "What does fps stand for?",
+            "options": [
+              "frames per second",
+              "files per screen",
+              "fonts per slide",
+              "friends per school"
+            ],
+            "correct_answer": "frames per second"
+          },
+          {
+            "question": "Which gives smoother motion?",
+            "options": [
+              "more frames with small changes",
+              "fewer frames with big jumps",
+              "one frame only",
+              "no frames at all"
+            ],
+            "correct_answer": "more frames with small changes"
+          },
+          {
+            "question": "What do you plan before animating?",
+            "options": [
+              "a storyboard",
+              "a grocery list",
+              "a password",
+              "a new background color only"
+            ],
+            "correct_answer": "a storyboard"
+          },
+          {
+            "question": "In Scratch, which block shows the sprite's next picture?",
+            "options": [
+              "next costume",
+              "say hello",
+              "play sound",
+              "change size by 10"
+            ],
+            "correct_answer": "next costume"
+          },
+          {
+            "question": "Why use \"wait 0.2 seconds\" in a walk loop?",
+            "options": [
+              "so the costume changes are not too fast",
+              "to delete the sprite",
+              "to make it bigger",
+              "to turn off sound"
+            ],
+            "correct_answer": "so the costume changes are not too fast"
+          },
+          {
+            "question": "What is a simple paper animation called?",
+            "options": [
+              "flipbook",
+              "calendar",
+              "envelope",
+              "bookmark"
+            ],
+            "correct_answer": "flipbook"
+          },
+          {
+            "question": "How much should a drawing change between frames?",
+            "options": [
+              "a little",
+              "completely",
+              "none",
+              "as much as you can"
+            ],
+            "correct_answer": "a little"
+          },
+          {
+            "question": "What should you do before sharing your animation?",
+            "options": [
+              "preview and fix",
+              "share without watching",
+              "delete it",
+              "close the app without saving"
+            ],
+            "correct_answer": "preview and fix"
+          },
+          {
+            "question": "What Scratch feature holds different poses of a sprite?",
+            "options": [
+              "costumes",
+              "backdrops only",
+              "sounds",
+              "variables"
+            ],
+            "correct_answer": "costumes"
+          },
+          {
+            "question": "A frame rate of 24 fps shows how many frames each second?",
+            "options": [
+              "24",
+              "2",
+              "4",
+              "240"
+            ],
+            "correct_answer": "24"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 5)\n\n- Kordon (may insulasyon) · plug (prong) · ground pin\n- Senyales ng sira: punit na insulasyon, baluktot na prong, basag na plug, mainit/amoy-sunog\n- Hugutin muna · huwag gamitin · ipaayos sa matanda o elektrisyan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang bumabalot sa kawad ng kordon?",
+            "options": [
+              "insulasyon",
+              "prong",
+              "switch",
+              "tornilyo sa likod ng appliance"
+            ],
+            "correct_answer": "insulasyon"
+          },
+          {
+            "question": "Ano ang tawag sa metal na tusok ng plug?",
+            "options": [
+              "prong",
+              "insulasyon",
+              "kordon",
+              "balot na goma sa labas ng kawad"
+            ],
+            "correct_answer": "prong"
+          },
+          {
+            "question": "Ano ang unang gagawin bago suriin ang kordon?",
+            "options": [
+              "hugutin sa saksakan",
+              "buksan ang appliance",
+              "basain ang kamay",
+              "hawakan ang tanso habang nakasaksak pa"
+            ],
+            "correct_answer": "hugutin sa saksakan"
+          },
+          {
+            "question": "Alin ang tanda ng sirang kordon?",
+            "options": [
+              "lantad na tanso",
+              "buo ang goma",
+              "malinis ang prong",
+              "walang amoy at hindi mainit"
+            ],
+            "correct_answer": "lantad na tanso"
+          },
+          {
+            "question": "Para saan ang ikatlong prong (ground pin)?",
+            "options": [
+              "kaligtasan",
+              "dekorasyon",
+              "pampahaba",
+              "pampabilis ng appliance sa bahay"
+            ],
+            "correct_answer": "kaligtasan"
+          },
+          {
+            "question": "Amoy-sunog ang kordon. Ano ang gagawin?",
+            "options": [
+              "patayin, hugutin at sabihin sa matanda",
+              "ituloy",
+              "takpan",
+              "buhusan ng tubig habang nakasaksak"
+            ],
+            "correct_answer": "patayin, hugutin at sabihin sa matanda"
+          },
+          {
+            "question": "Maluwag ang prong. Ano ang gagawin?",
+            "options": [
+              "ipaayos",
+              "pilitin isaksak",
+              "ituwid gamit ang ngipin",
+              "isaksak habang basa ang kamay"
+            ],
+            "correct_answer": "ipaayos"
+          },
+          {
+            "question": "Puwede bang tape lang sa malaking punit?",
+            "options": [
+              "Hindi",
+              "Oo",
+              "Oo, kung itim",
+              "Oo, kahit lantad ang tanso"
+            ],
+            "correct_answer": "Hindi"
+          },
+          {
+            "question": "Sino ang dapat mag-ayos ng plug?",
+            "options": [
+              "elektrisyan o matanda",
+              "maliit na bata",
+              "kapatid na bunso",
+              "kahit sino basta may gunting"
+            ],
+            "correct_answer": "elektrisyan o matanda"
+          },
+          {
+            "question": "Bakit masama ang pag-ipit ng kordon sa pinto?",
+            "options": [
+              "nasisira ang insulasyon",
+              "humahaba ito",
+              "gumaganda ito",
+              "lumalamig ito sa loob ng bahay"
+            ],
+            "correct_answer": "nasisira ang insulasyon"
+          },
+          {
+            "question": "Basag ang plug. Ano ang panganib?",
+            "options": [
+              "makuryente",
+              "gumanda",
+              "bumilis",
+              "walang panganib kahit basag"
+            ],
+            "correct_answer": "makuryente"
+          },
+          {
+            "question": "Paano itago ang kordon?",
+            "options": [
+              "iikot nang maluwag",
+              "ibuhol nang mahigpit",
+              "ipitin",
+              "iwan sa basang sahig sa banyo"
+            ],
+            "correct_answer": "iikot nang maluwag"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Humingi ng payo sa magulang, lolo/lola, guro\n- Tamang oras · po at opo · malinaw · makinig · magpasalamat\n- Bunga: tamang pasya, matibay na samahan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Bakit humihingi ng payo sa matatanda?",
+            "options": [
+              "may karanasan sila",
+              "dahil wala silang ginagawa",
+              "dahil lagi silang abala",
+              "dahil gusto lang nilang magsalita nang matagal"
+            ],
+            "correct_answer": "may karanasan sila"
+          },
+          {
+            "question": "Kanino ka hihingi ng payo tungkol sa pag-aaral?",
+            "options": [
+              "guro o magulang",
+              "estranghero",
+              "patalastas",
+              "kalarong mas bata sa iyo"
+            ],
+            "correct_answer": "guro o magulang"
+          },
+          {
+            "question": "Kailan mainam humingi ng payo?",
+            "options": [
+              "kapag hindi sila abala",
+              "habang natutulog sila",
+              "habang nagmamadali sila",
+              "habang may kausap sila sa telepono"
+            ],
+            "correct_answer": "kapag hindi sila abala"
+          },
+          {
+            "question": "Anong salita ang nagpapakita ng paggalang?",
+            "options": [
+              "po at opo",
+              "hoy",
+              "ano ba",
+              "bahala ka diyan"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Ano ang gagawin habang nagsasalita ang matanda?",
+            "options": [
+              "makinig",
+              "maglaro",
+              "tumalikod",
+              "sumabat nang sumabat"
+            ],
+            "correct_answer": "makinig"
+          },
+          {
+            "question": "Ano ang sasabihin pagkatapos ng payo?",
+            "options": [
+              "Salamat po.",
+              "Ayoko.",
+              "Bahala na.",
+              "Hindi ko po kailangan iyan."
+            ],
+            "correct_answer": "Salamat po."
+          },
+          {
+            "question": "Paano ipaliwanag ang problema?",
+            "options": [
+              "malinaw at tapat",
+              "pasigaw",
+              "pabulong",
+              "may halong kasinungalingan para maawa sila"
+            ],
+            "correct_answer": "malinaw at tapat"
+          },
+          {
+            "question": "Ano ang naiiwasan sa paghingi ng payo?",
+            "options": [
+              "maling pasya",
+              "pagkatuto",
+              "paggalang",
+              "pagiging malapit sa magulang"
+            ],
+            "correct_answer": "maling pasya"
+          },
+          {
+            "question": "Paano tumitibay ang pamilya sa paghingi ng payo?",
+            "options": [
+              "mas nagkakaintindihan",
+              "mas nag-aaway",
+              "mas nagkakalayo",
+              "mas nagagalit ang lahat"
+            ],
+            "correct_answer": "mas nagkakaintindihan"
+          },
+          {
+            "question": "Hindi mo gusto ang payo ni Nanay. Ano ang gagawin mo?",
+            "options": [
+              "pakinggan at pag-isipan",
+              "sigawan siya",
+              "umalis",
+              "pagtawanan siya"
+            ],
+            "correct_answer": "pakinggan at pag-isipan"
+          },
+          {
+            "question": "Alin ang HINDI magalang?",
+            "options": [
+              "sumabat habang nagsasalita ang matanda",
+              "magpasalamat",
+              "makinig",
+              "pumili ng tamang oras"
+            ],
+            "correct_answer": "sumabat habang nagsasalita ang matanda"
+          },
+          {
+            "question": "May problema ka sa kaibigan. Ano ang matalinong gawin?",
+            "options": [
+              "humingi ng payo sa magulang",
+              "magtago sa kuwarto",
+              "awayin ang kaibigan",
+              "hindi na pumasok sa paaralan"
+            ],
+            "correct_answer": "humingi ng payo sa magulang"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- Warm up · proper shoes and gear · check the area · follow rules · rest and drink water\n- First aid: clean cuts, cold compress, tell an adult\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What should you do first before a game?",
+            "options": [
+              "warm up",
+              "eat a big meal",
+              "nap",
+              "skip stretching to save time"
+            ],
+            "correct_answer": "warm up"
+          },
+          {
+            "question": "What protects your head when skating?",
+            "options": [
+              "helmet",
+              "cap",
+              "sunglasses",
+              "a towel tied on your head"
+            ],
+            "correct_answer": "helmet"
+          },
+          {
+            "question": "A twisted ankle is called a ___.",
+            "options": [
+              "sprain",
+              "scrape",
+              "fever",
+              "cough"
+            ],
+            "correct_answer": "sprain"
+          },
+          {
+            "question": "Why look around the playground first?",
+            "options": [
+              "to spot sharp objects and holes",
+              "to find snacks",
+              "to count birds",
+              "to look for your shoes"
+            ],
+            "correct_answer": "to spot sharp objects and holes"
+          },
+          {
+            "question": "What helps a fresh bump?",
+            "options": [
+              "cold compress",
+              "hot water",
+              "toothpaste",
+              "sand"
+            ],
+            "correct_answer": "cold compress"
+          },
+          {
+            "question": "Why follow the rules of a game?",
+            "options": [
+              "for safety and fairness",
+              "to make it boring",
+              "to always win",
+              "rules are not important"
+            ],
+            "correct_answer": "for safety and fairness"
+          },
+          {
+            "question": "You are very tired while playing. What should you do?",
+            "options": [
+              "rest and drink water",
+              "keep running",
+              "play harder",
+              "hide from everyone behind the classroom"
+            ],
+            "correct_answer": "rest and drink water"
+          },
+          {
+            "question": "A classmate gets a small cut. What do you do first?",
+            "options": [
+              "tell an adult",
+              "put dirt on it",
+              "laugh",
+              "walk away"
+            ],
+            "correct_answer": "tell an adult"
+          },
+          {
+            "question": "Which footwear is best for running?",
+            "options": [
+              "fitted rubber shoes",
+              "slippers",
+              "boots two sizes big",
+              "high heels"
+            ],
+            "correct_answer": "fitted rubber shoes"
+          },
+          {
+            "question": "Where should kids play?",
+            "options": [
+              "where adults can see them",
+              "on the highway",
+              "on the roof",
+              "near deep water with no one watching"
+            ],
+            "correct_answer": "where adults can see them"
+          },
+          {
+            "question": "What do elbow pads protect?",
+            "options": [
+              "elbows",
+              "ears",
+              "eyes",
+              "teeth"
+            ],
+            "correct_answer": "elbows"
+          },
+          {
+            "question": "Why line up and take turns on the swing?",
+            "options": [
+              "so no one gets hit",
+              "to make it slow",
+              "to get dizzy",
+              "so the swing rests"
+            ],
+            "correct_answer": "so no one gets hit"
+          }
+        ]
+      }
+    }
+  }
+}

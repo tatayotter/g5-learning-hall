@@ -1,0 +1,2285 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🖼️ English — Reading Posters and Historical Photos\n\nPictures can tell us a lot! Let's learn to **read** posters and old photos like detectives. 🔍\n\n## 📢 Reading a Poster\nA poster gives a **message** quickly. Look for:\n- **Title / headline** — the big words\n- **Pictures** — what they show\n- **Details** — what, when, where\n- **Purpose** — to **inform**, **persuade** or **announce**\n\n## 📷 Reading a Historical Photo\nAsk these questions:\n1. **Who** is in the photo?\n2. **What** are they doing?\n3. **Where** and **when** was it taken? (clothes, buildings, cars give clues)\n4. **Why** was it taken?\n5. The **caption** — words under the photo that explain it\n\n## 💡 Fact vs Opinion\n- A photo shows **facts** (what's there)\n- What you **think** about it is your **opinion**\n\n**Key words:** poster, headline, caption, purpose, historical photo",
+        "quiz": [
+          {
+            "question": "What is the purpose of most posters?",
+            "options": [
+              "to give a message quickly",
+              "to tell a very long story",
+              "to list every word in a dictionary",
+              "to hide information from people"
+            ],
+            "correct_answer": "to give a message quickly"
+          },
+          {
+            "question": "What are the big words at the top of a poster called?",
+            "options": [
+              "the headline",
+              "the caption",
+              "the footnote",
+              "the page number"
+            ],
+            "correct_answer": "the headline"
+          },
+          {
+            "question": "What is a caption?",
+            "options": [
+              "words under a photo that explain it",
+              "the frame of a picture",
+              "the color of a photo",
+              "the person who took the picture"
+            ],
+            "correct_answer": "words under a photo that explain it"
+          },
+          {
+            "question": "A poster says \"Join the Clean-Up Drive! Saturday, 7 AM, Plaza.\" What is its purpose?",
+            "options": [
+              "to announce an event",
+              "to sell a toy",
+              "to tell a funny story",
+              "to teach math facts"
+            ],
+            "correct_answer": "to announce an event"
+          },
+          {
+            "question": "In the Clean-Up poster, where is the event?",
+            "options": [
+              "Plaza",
+              "Saturday",
+              "7 AM",
+              "Join"
+            ],
+            "correct_answer": "Plaza"
+          },
+          {
+            "question": "Which clue helps tell when an old photo was taken?",
+            "options": [
+              "the clothes and cars in it",
+              "the size of the paper only",
+              "the name of the viewer",
+              "how many people like it today"
+            ],
+            "correct_answer": "the clothes and cars in it"
+          },
+          {
+            "question": "A poster says \"Eat vegetables! Be strong!\" What is it trying to do?",
+            "options": [
+              "persuade you",
+              "announce a sale",
+              "tell a ghost story",
+              "give directions"
+            ],
+            "correct_answer": "persuade you"
+          },
+          {
+            "question": "What question asks about the place in a photo?",
+            "options": [
+              "Where?",
+              "Who?",
+              "Why?",
+              "How many people liked it?"
+            ],
+            "correct_answer": "Where?"
+          },
+          {
+            "question": "Which is a FACT from a photo of a street in 1920?",
+            "options": [
+              "There are horse carts on the road.",
+              "The street looks boring.",
+              "I think it was a sad day.",
+              "The people look like they want to go home."
+            ],
+            "correct_answer": "There are horse carts on the road."
+          },
+          {
+            "question": "Which is an OPINION about a historical photo?",
+            "options": [
+              "The old church looks beautiful.",
+              "The church has two bell towers.",
+              "There are five people in front.",
+              "The photo is black and white."
+            ],
+            "correct_answer": "The old church looks beautiful."
+          },
+          {
+            "question": "Why are historical photos important?",
+            "options": [
+              "they show us how life was long ago",
+              "they are only for decoration",
+              "they tell the future",
+              "they make walls heavier"
+            ],
+            "correct_answer": "they show us how life was long ago"
+          },
+          {
+            "question": "A photo caption reads \"Students in Manila, 1935.\" What does it tell you?",
+            "options": [
+              "who, where and when",
+              "only the colors",
+              "the price of the photo",
+              "the name of the camera"
+            ],
+            "correct_answer": "who, where and when"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔄 Mathematics — Decimals to Fractions and Back\n\nDecimals and fractions can name the **same amount**! 🍫\n\n## 🔢 Decimal → Fraction\nUse **place value**:\n- **0.7** = 7 tenths = **7/10**\n- **0.25** = 25 hundredths = **25/100** = **1/4**\n- **0.5** = 5/10 = **1/2**\n\n## 🔢 Fraction → Decimal\nMake the denominator **10** or **100**:\n- **3/10** = **0.3**\n- **1/2** = 5/10 = **0.5**\n- **3/4** = 75/100 = **0.75**\n- **1/5** = 2/10 = **0.2**\n\n## ⭐ Good to Remember\n1/2 = 0.5 · 1/4 = 0.25 · 3/4 = 0.75 · 1/5 = 0.2\n\n**Key words:** decimal, fraction, tenths, hundredths, equivalent",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Fraction to Decimal",
+          "expression": "3/4",
+          "steps": [
+            {
+              "label": "Make it hundredths",
+              "detail": "3/4 = 75/100 (multiply top and bottom by 25)"
+            },
+            {
+              "label": "Read it",
+              "detail": "75 hundredths"
+            },
+            {
+              "label": "Write the decimal",
+              "detail": "0.75"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Write 0.7 as a fraction.",
+            "options": [
+              "7/10",
+              "7/100",
+              "1/7",
+              "70/10"
+            ],
+            "correct_answer": "7/10"
+          },
+          {
+            "question": "Write 3/10 as a decimal.",
+            "options": [
+              "0.3",
+              "0.03",
+              "3.0",
+              "3.10"
+            ],
+            "correct_answer": "0.3"
+          },
+          {
+            "question": "Write 0.25 as a fraction in simplest form.",
+            "options": [
+              "1/4",
+              "25/10",
+              "1/25",
+              "2/5"
+            ],
+            "correct_answer": "1/4"
+          },
+          {
+            "question": "Write 1/2 as a decimal.",
+            "options": [
+              "0.5",
+              "0.2",
+              "1.2",
+              "0.12"
+            ],
+            "correct_answer": "0.5"
+          },
+          {
+            "question": "Write 45/100 as a decimal.",
+            "options": [
+              "0.45",
+              "4.5",
+              "0.045",
+              "45.0"
+            ],
+            "correct_answer": "0.45"
+          },
+          {
+            "question": "Write 3/4 as a decimal.",
+            "options": [
+              "0.75",
+              "0.34",
+              "0.43",
+              "3.4"
+            ],
+            "correct_answer": "0.75"
+          },
+          {
+            "question": "Write 0.09 as a fraction.",
+            "options": [
+              "9/100",
+              "9/10",
+              "1/9",
+              "90/100"
+            ],
+            "correct_answer": "9/100"
+          },
+          {
+            "question": "Which decimal equals 1/5?",
+            "options": [
+              "0.2",
+              "0.5",
+              "0.15",
+              "1.5"
+            ],
+            "correct_answer": "0.2"
+          },
+          {
+            "question": "Mia ate 0.5 of a pizza. What fraction did she eat?",
+            "options": [
+              "1/2",
+              "1/5",
+              "5/100",
+              "2/5"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "A ribbon is 6/10 m long. How long is it as a decimal?",
+            "options": [
+              "0.6 m",
+              "0.06 m",
+              "6.0 m",
+              "1.6 m"
+            ],
+            "correct_answer": "0.6 m"
+          },
+          {
+            "question": "Which pair shows the same amount?",
+            "options": [
+              "0.8 and 8/10",
+              "0.8 and 8/100",
+              "0.08 and 8/10",
+              "8.0 and 8/10"
+            ],
+            "correct_answer": "0.8 and 8/10"
+          },
+          {
+            "question": "To change 2/5 to a decimal, what is a good first step?",
+            "options": [
+              "make the denominator 10",
+              "add 5 to the top",
+              "multiply the top by 100",
+              "flip the fraction upside down"
+            ],
+            "correct_answer": "make the denominator 10"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🎵 Filipino — Tulang Pambata\n\nAng **tula** ay akdang may **sukat**, **tugma** at **damdamin**. Ang **tulang pambata** ay tula para sa mga bata — masaya, madaling tandaan at may aral! 📝\n\n## 🧩 Mga Bahagi ng Tula\n- **Taludtod** — bawat linya ng tula\n- **Saknong** — grupo ng mga taludtod\n- **Tugma** — pagkakapareho ng tunog sa dulo ng taludtod\n- **Sukat** — bilang ng pantig sa bawat taludtod\n\n## 📖 Halimbawa\n*Ang ibon ay **lumilipad**,*\n*Sa langit ay **pumapagaspas**,*\n*Malaya at **masigasig**,*\n*Sa umaga ay **umaawit**.*\n\n## 💖 Ano ang Laman?\nKalikasan, pamilya, kaibigan, hayop, pag-aaral, at aral sa buhay.\n\n**Mahahalagang salita:** tula, taludtod, saknong, tugma, sukat",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa bawat linya ng tula?",
+            "options": [
+              "taludtod",
+              "saknong",
+              "pamagat",
+              "talata sa isang kuwento"
+            ],
+            "correct_answer": "taludtod"
+          },
+          {
+            "question": "Ano ang saknong?",
+            "options": [
+              "grupo ng mga taludtod",
+              "isang salita lang",
+              "pamagat ng tula",
+              "pangalan ng sumulat ng tula"
+            ],
+            "correct_answer": "grupo ng mga taludtod"
+          },
+          {
+            "question": "Ano ang tugma?",
+            "options": [
+              "pagkakapareho ng tunog sa dulo ng taludtod",
+              "bilang ng saknong",
+              "pamagat ng tula",
+              "haba ng papel na sinulatan ng buong tula"
+            ],
+            "correct_answer": "pagkakapareho ng tunog sa dulo ng taludtod"
+          },
+          {
+            "question": "Ano ang sukat?",
+            "options": [
+              "bilang ng pantig sa bawat taludtod",
+              "bilang ng tula sa aklat",
+              "kulay ng tinta",
+              "bigat ng aklat"
+            ],
+            "correct_answer": "bilang ng pantig sa bawat taludtod"
+          },
+          {
+            "question": "Alin ang magkatugma?",
+            "options": [
+              "bahay, buhay",
+              "aso, puno",
+              "mesa, bata",
+              "ulan, kahoy"
+            ],
+            "correct_answer": "bahay, buhay"
+          },
+          {
+            "question": "Para kanino ang tulang pambata?",
+            "options": [
+              "para sa mga bata",
+              "para sa matatanda lang",
+              "para sa hayop",
+              "para sa mga guro lang sa paaralan"
+            ],
+            "correct_answer": "para sa mga bata"
+          },
+          {
+            "question": "Ano ang madalas na paksa ng tulang pambata?",
+            "options": [
+              "kalikasan, pamilya at kaibigan",
+              "presyo ng bigas",
+              "balita sa politika at presyo ng langis sa buong mundo",
+              "utang ng bansa"
+            ],
+            "correct_answer": "kalikasan, pamilya at kaibigan"
+          },
+          {
+            "question": "Ilang pantig ang salitang \"paaralan\"?",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "2"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Ang isang saknong ay may apat na linya. Ilang taludtod ito?",
+            "options": [
+              "4",
+              "1",
+              "2",
+              "8"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Alin ang salitang katugma ng \"araw\"?",
+            "options": [
+              "ilaw",
+              "bato",
+              "dahon",
+              "isda"
+            ],
+            "correct_answer": "ilaw"
+          },
+          {
+            "question": "Ano ang madalas iparamdam ng tulang pambata?",
+            "options": [
+              "saya at aral",
+              "takot at galit",
+              "inip",
+              "pagod at antok"
+            ],
+            "correct_answer": "saya at aral"
+          },
+          {
+            "question": "Bakit madaling tandaan ang tula?",
+            "options": [
+              "may tugma at indayog ito",
+              "mahaba ito",
+              "walang salita",
+              "maliit ang letra"
+            ],
+            "correct_answer": "may tugma at indayog ito"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌦️ Science — Describing Weather: Temperature, Wind, Rain and Clouds\n\n**Weather** is what the air outside is like **today**. We describe it using **4 things**. ☀️🌧️\n\n## 🌡️ Temperature\nHow **hot** or **cold** it is. Measured with a **thermometer** in **°C**.\n\n## 💨 Wind\nMoving air. A **wind vane** shows the **direction**; an **anemometer** measures **speed**.\n\n## 🌧️ Rain (Precipitation)\nWater falling from clouds. Measured with a **rain gauge**.\n\n## ☁️ Clouds\n- **Cumulus** — puffy, white, fair weather\n- **Stratus** — flat, gray sheets, may drizzle\n- **Cirrus** — thin, wispy, high up\n- **Cumulonimbus** — tall, dark storm clouds ⛈️\n\n## 📺 PAGASA\nThe Philippines' weather agency that gives **forecasts** and **storm warnings**.\n\n**Key words:** weather, thermometer, wind vane, rain gauge, cumulus, PAGASA",
+        "quiz": [
+          {
+            "question": "What tool measures temperature?",
+            "options": [
+              "thermometer",
+              "rain gauge",
+              "wind vane",
+              "ruler for measuring wind"
+            ],
+            "correct_answer": "thermometer"
+          },
+          {
+            "question": "What does a wind vane show?",
+            "options": [
+              "wind direction",
+              "rain amount",
+              "temperature",
+              "how tall clouds are"
+            ],
+            "correct_answer": "wind direction"
+          },
+          {
+            "question": "What tool measures rainfall?",
+            "options": [
+              "rain gauge",
+              "thermometer",
+              "anemometer",
+              "barometer"
+            ],
+            "correct_answer": "rain gauge"
+          },
+          {
+            "question": "Which clouds are puffy and white in fair weather?",
+            "options": [
+              "cumulus",
+              "stratus",
+              "cumulonimbus",
+              "cirrus"
+            ],
+            "correct_answer": "cumulus"
+          },
+          {
+            "question": "Which clouds bring thunderstorms?",
+            "options": [
+              "cumulonimbus",
+              "cirrus",
+              "cumulus",
+              "stratus"
+            ],
+            "correct_answer": "cumulonimbus"
+          },
+          {
+            "question": "Which clouds are thin, wispy and high?",
+            "options": [
+              "cirrus",
+              "stratus",
+              "cumulus",
+              "cumulonimbus"
+            ],
+            "correct_answer": "cirrus"
+          },
+          {
+            "question": "What is weather?",
+            "options": [
+              "what the air outside is like today",
+              "the shape of the Earth",
+              "the rocks in the ground",
+              "the plants growing in a big garden at school"
+            ],
+            "correct_answer": "what the air outside is like today"
+          },
+          {
+            "question": "What agency gives weather forecasts in the Philippines?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "LTO",
+              "DOH"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "What does an anemometer measure?",
+            "options": [
+              "wind speed",
+              "rain",
+              "clouds",
+              "temperature"
+            ],
+            "correct_answer": "wind speed"
+          },
+          {
+            "question": "Flat, gray clouds covering the sky are called ___.",
+            "options": [
+              "stratus",
+              "cirrus",
+              "cumulus",
+              "cumulonimbus"
+            ],
+            "correct_answer": "stratus"
+          },
+          {
+            "question": "Temperature is measured in ___.",
+            "options": [
+              "degrees Celsius (°C)",
+              "meters",
+              "kilograms",
+              "liters"
+            ],
+            "correct_answer": "degrees Celsius (°C)"
+          },
+          {
+            "question": "Dark, tall clouds are forming. What should you do?",
+            "options": [
+              "get ready for rain and stay safe indoors",
+              "go swimming",
+              "fly a kite in the field",
+              "climb a tall tree to watch the clouds come closer"
+            ],
+            "correct_answer": "get ready for rain and stay safe indoors"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏛️ Araling Panlipunan — Ang Pamahalaang Lokal\n\nAng **pamahalaang lokal** ang namamahala sa **lalawigan**, **lungsod**, **bayan** at **barangay**. 🏘️\n\n## 👥 Mga Pinuno\n| Antas | Pinuno |\n|---|---|\n| Lalawigan | **Gobernador** |\n| Lungsod / Bayan | **Mayor (Alkalde)** |\n| Barangay | **Punong Barangay (Kapitan)** |\n\nMay katuwang din silang **Bise** at mga **Konsehal/Kagawad** na gumagawa ng **ordinansa** (lokal na batas).\n\n## 🛠️ Mga Serbisyo\n- **Kalusugan** — health center\n- **Kalinisan** — paghakot ng basura\n- **Kaligtasan** — tanod, bumbero, pulis\n- **Imprastraktura** — kalsada, tulay, palengke\n\n## 📜 Batas\nAng **Local Government Code of 1991** ang nagbibigay ng kapangyarihan sa pamahalaang lokal.\n\n**Mahahalagang salita:** pamahalaang lokal, gobernador, mayor, kapitan, ordinansa",
+        "quiz": [
+          {
+            "question": "Sino ang pinuno ng lalawigan?",
+            "options": [
+              "Gobernador",
+              "Mayor",
+              "Kapitan",
+              "Pangulo ng buong bansa"
+            ],
+            "correct_answer": "Gobernador"
+          },
+          {
+            "question": "Sino ang pinuno ng lungsod o bayan?",
+            "options": [
+              "Mayor",
+              "Gobernador",
+              "Kapitan",
+              "Senador"
+            ],
+            "correct_answer": "Mayor"
+          },
+          {
+            "question": "Sino ang pinuno ng barangay?",
+            "options": [
+              "Punong Barangay",
+              "Gobernador",
+              "Mayor",
+              "Kongresista"
+            ],
+            "correct_answer": "Punong Barangay"
+          },
+          {
+            "question": "Ano ang ordinansa?",
+            "options": [
+              "lokal na batas",
+              "uri ng pagkain",
+              "pista ng bayan",
+              "pangalan ng ilog sa lalawigan"
+            ],
+            "correct_answer": "lokal na batas"
+          },
+          {
+            "question": "Sino ang gumagawa ng ordinansa sa barangay?",
+            "options": [
+              "mga kagawad",
+              "mga estudyante",
+              "mga turista",
+              "mga tindero sa palengke"
+            ],
+            "correct_answer": "mga kagawad"
+          },
+          {
+            "question": "Anong batas ang nagbibigay ng kapangyarihan sa pamahalaang lokal?",
+            "options": [
+              "Local Government Code of 1991",
+              "Saligang Batas ng 1899",
+              "Batas Trapiko",
+              "Batas sa Paaralan ng mga Bata"
+            ],
+            "correct_answer": "Local Government Code of 1991"
+          },
+          {
+            "question": "Alin ang serbisyo ng pamahalaang lokal?",
+            "options": [
+              "paghakot ng basura",
+              "pagbebenta ng laruan",
+              "paggawa ng pelikula",
+              "pagluluto ng hapunan ng pamilya"
+            ],
+            "correct_answer": "paghakot ng basura"
+          },
+          {
+            "question": "Sino ang tumutulong sa kaligtasan ng barangay?",
+            "options": [
+              "tanod",
+              "artista",
+              "turista",
+              "mang-aawit"
+            ],
+            "correct_answer": "tanod"
+          },
+          {
+            "question": "Saan nagpapatingin ang mga tao sa barangay kapag may sakit?",
+            "options": [
+              "health center",
+              "sinehan",
+              "palaruan",
+              "tindahan ng laruan"
+            ],
+            "correct_answer": "health center"
+          },
+          {
+            "question": "Paano makatutulong ang mamamayan sa pamahalaang lokal?",
+            "options": [
+              "sumunod sa ordinansa",
+              "magkalat",
+              "sirain ang kalsada",
+              "huwag magbayad ng buwis kailanman"
+            ],
+            "correct_answer": "sumunod sa ordinansa"
+          },
+          {
+            "question": "Ano ang pinakamaliit na yunit ng pamahalaan?",
+            "options": [
+              "barangay",
+              "lalawigan",
+              "lungsod",
+              "rehiyon"
+            ],
+            "correct_answer": "barangay"
+          },
+          {
+            "question": "Bakit mahalaga ang pamahalaang lokal?",
+            "options": [
+              "mas malapit ito sa mga tao at sa kanilang pangangailangan",
+              "para may pista lang",
+              "walang dahilan",
+              "para lang may opisina"
+            ],
+            "correct_answer": "mas malapit ito sa mga tao at sa kanilang pangangailangan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🧱 EPP (ICT) — Sequences: Putting Blocks in Order\n\nA **sequence** is a set of steps done **in the right order**. In block coding, blocks run **from top to bottom**. ⬇️\n\n## 🥪 Real-Life Sequence: Making a Sandwich\n1. Get two slices of bread\n2. Spread the filling\n3. Put the slices together\n4. Eat! 😋\n\nIf the order is wrong, it won't work!\n\n## 💻 Coding Sequence\n```\nwhen green flag clicked\nmove 10 steps\nsay Hello!\nturn 90 degrees\n```\nThe sprite **moves**, then **says Hello**, then **turns**.\n\n## 🐞 Bug\nA **bug** is a mistake. A wrong **order** is a common bug. **Debug** = find and fix it.\n\n**Key words:** sequence, order, top to bottom, bug, debug",
+        "quiz": [
+          {
+            "question": "What is a sequence?",
+            "options": [
+              "steps done in the right order",
+              "a random pile of blocks",
+              "a type of sprite",
+              "a color for the background"
+            ],
+            "correct_answer": "steps done in the right order"
+          },
+          {
+            "question": "In block coding, in what direction do blocks run?",
+            "options": [
+              "top to bottom",
+              "bottom to top",
+              "left to right only",
+              "in a random order every time"
+            ],
+            "correct_answer": "top to bottom"
+          },
+          {
+            "question": "Which comes first when making a sandwich?",
+            "options": [
+              "get the bread",
+              "eat it",
+              "put the slices together",
+              "clean the plate after eating"
+            ],
+            "correct_answer": "get the bread"
+          },
+          {
+            "question": "What is a bug in coding?",
+            "options": [
+              "a mistake",
+              "a sprite",
+              "a backdrop",
+              "a sound effect"
+            ],
+            "correct_answer": "a mistake"
+          },
+          {
+            "question": "What does \"debug\" mean?",
+            "options": [
+              "find and fix mistakes",
+              "add more mistakes",
+              "delete the program",
+              "change the sprite's color"
+            ],
+            "correct_answer": "find and fix mistakes"
+          },
+          {
+            "question": "Script: move 10, say Hello, turn 90. What happens first?",
+            "options": [
+              "the sprite moves",
+              "the sprite says Hello",
+              "the sprite turns",
+              "nothing happens at all"
+            ],
+            "correct_answer": "the sprite moves"
+          },
+          {
+            "question": "Script: move 10, say Hello, turn 90. What happens last?",
+            "options": [
+              "the sprite turns",
+              "the sprite moves",
+              "the sprite says Hello",
+              "the sprite hides"
+            ],
+            "correct_answer": "the sprite turns"
+          },
+          {
+            "question": "What happens if the order of blocks is wrong?",
+            "options": [
+              "the program may not work as planned",
+              "it always works better",
+              "the computer turns off",
+              "the sprite grows bigger"
+            ],
+            "correct_answer": "the program may not work as planned"
+          },
+          {
+            "question": "Which block often starts a script?",
+            "options": [
+              "when green flag clicked",
+              "move 10 steps",
+              "say Hello",
+              "turn 90 degrees"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Put in order to brush teeth: A) brush B) put toothpaste C) rinse",
+            "options": [
+              "B, A, C",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, A, C"
+          },
+          {
+            "question": "Why does order matter in a sequence?",
+            "options": [
+              "each step depends on the one before",
+              "it doesn't matter",
+              "so the program is longer",
+              "so it looks colorful"
+            ],
+            "correct_answer": "each step depends on the one before"
+          },
+          {
+            "question": "You want the sprite to say \"Bye!\" after it moves. Where should the say block go?",
+            "options": [
+              "below the move block",
+              "above the move block",
+              "in a different script",
+              "before the green flag block"
+            ],
+            "correct_answer": "below the move block"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🍽️ EPP (FCS) — Paghuhugas ng Pinggan at Pinaglutuan\n\nAng **malinis na kagamitan** ay nakaiiwas sa **sakit**! Sundin ang **tamang pagkakasunod-sunod**. 🧼\n\n## 📋 Mga Hakbang\n1. **Simutin** ang tirang pagkain sa basurahan o compost\n2. **Banlawan** ang mga kasangkapan\n3. **Sabunin** gamit ang espongha at sabon\n4. **Banlawan** nang mabuti\n5. **Patuyuin** sa dish rack o malinis na pamunas\n\n## 🥇 Tamang Pagkakasunod (mula sa pinakamalinis)\n1. **Baso**\n2. **Kubyertos** (kutsara, tinidor)\n3. **Pinggan** at mangkok\n4. **Sandok** at iba pang gamit\n5. **Kaldero at kawali** (pinakamarumi at pinakamamantika)\n\n## 💡 Mga Paalala\n- **Ibabad** muna ang kaldero na may tutong\n- **Magtipid ng tubig** — gumamit ng palanggana\n- Mag-ingat sa **kutsilyo** at **babasagin**\n\n**Mahahalagang salita:** simutin, banlawan, sabunin, patuyuin",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa paghuhugas ng pinggan?",
+            "options": [
+              "simutin ang tirang pagkain",
+              "patuyuin agad",
+              "ilagay sa cabinet",
+              "ibabad sa tubig nang isang linggo"
+            ],
+            "correct_answer": "simutin ang tirang pagkain"
+          },
+          {
+            "question": "Ano ang dapat unang hugasan?",
+            "options": [
+              "baso",
+              "kaldero",
+              "kawali",
+              "sandok na mamantika"
+            ],
+            "correct_answer": "baso"
+          },
+          {
+            "question": "Bakit huli hinuhugasan ang kaldero at kawali?",
+            "options": [
+              "sila ang pinakamarumi at mamantika",
+              "sila ang pinakamalinis",
+              "sila ang pinakamaliit",
+              "para hindi na sila hugasan kahit kailan"
+            ],
+            "correct_answer": "sila ang pinakamarumi at mamantika"
+          },
+          {
+            "question": "Ano ang gagawin sa kalderong may tutong?",
+            "options": [
+              "ibabad muna sa tubig",
+              "itapon",
+              "huwag hugasan",
+              "kaskasin gamit ang kutsilyo nang malakas"
+            ],
+            "correct_answer": "ibabad muna sa tubig"
+          },
+          {
+            "question": "Ano ang huling hakbang?",
+            "options": [
+              "patuyuin",
+              "sabunin",
+              "simutin",
+              "banlawan sa unang beses"
+            ],
+            "correct_answer": "patuyuin"
+          },
+          {
+            "question": "Paano makatitipid ng tubig sa paghuhugas?",
+            "options": [
+              "gumamit ng palanggana",
+              "iwanang bukas ang gripo",
+              "hugasan isa-isa sa umaagos na tubig",
+              "maghugas sa ilalim ng ulan"
+            ],
+            "correct_answer": "gumamit ng palanggana"
+          },
+          {
+            "question": "Ano ang gamit ng espongha?",
+            "options": [
+              "pansabon at pangkuskos",
+              "pampatuyo ng buhok",
+              "pang-ihaw",
+              "panghiwa ng gulay"
+            ],
+            "correct_answer": "pansabon at pangkuskos"
+          },
+          {
+            "question": "Saan ilalagay ang tirang pagkain?",
+            "options": [
+              "sa basurahan o compost",
+              "sa lababo",
+              "sa sahig",
+              "sa mesa ng kapitbahay sa tabi ng bahay"
+            ],
+            "correct_answer": "sa basurahan o compost"
+          },
+          {
+            "question": "Bakit dapat malinis ang mga kasangkapan?",
+            "options": [
+              "para makaiwas sa sakit",
+              "para bumigat",
+              "para kuminang lang",
+              "walang dahilan"
+            ],
+            "correct_answer": "para makaiwas sa sakit"
+          },
+          {
+            "question": "Ano ang dapat ingatan habang naghuhugas?",
+            "options": [
+              "kutsilyo at babasagin",
+              "espongha",
+              "sabon",
+              "palanggana"
+            ],
+            "correct_answer": "kutsilyo at babasagin"
+          },
+          {
+            "question": "Ano ang sunod pagkatapos sabunin?",
+            "options": [
+              "banlawan nang mabuti",
+              "simutin",
+              "ilagay sa cabinet na may sabon pa",
+              "kainan agad"
+            ],
+            "correct_answer": "banlawan nang mabuti"
+          },
+          {
+            "question": "Ano ang tamang ayos ng paghuhugas?",
+            "options": [
+              "baso, kubyertos, pinggan, kaldero",
+              "kaldero, pinggan, baso, kubyertos",
+              "kawali, baso, kaldero, pinggan",
+              "pinggan, kawali, baso, sandok"
+            ],
+            "correct_answer": "baso, kubyertos, pinggan, kaldero"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🏰 GMRC — Pagpapalaganap ng Makasaysayang Lugar\n\nAng **makasaysayang lugar** ay lugar na may **mahalagang pangyayari** sa ating kasaysayan. 🇵🇭\n\n## 📍 Mga Halimbawa\n- **Dambana ni Rizal** sa **Fort Santiago**, Maynila\n- **Aguinaldo Shrine** sa **Kawit, Cavite** — dito idineklara ang kalayaan noong **1898**\n- **Barasoain Church** sa **Malolos, Bulacan**\n- **Corregidor Island** — labanan noong **Ikalawang Digmaang Pandaigdig**\n- **Liberty Shrine** sa **Mactan, Cebu** — tagumpay ni **Lapulapu**\n\n## 📣 Paano Ito Palaganapin?\n- **Bisitahin** at **alamin** ang kasaysayan nito\n- **Ikuwento** sa pamilya at kaibigan\n- **Mag-post nang tama** (may tamang impormasyon) sa social media\n- **Panatilihing malinis** at **huwag sulatan o sirain**\n\n**Mahahalagang salita:** makasaysayang lugar, pamana, pagpapalaganap",
+        "quiz": [
+          {
+            "question": "Ano ang makasaysayang lugar?",
+            "options": [
+              "lugar na may mahalagang pangyayari sa kasaysayan",
+              "bagong mall",
+              "palaruan",
+              "bagong bahay ng kapitbahay na may malaking hardin"
+            ],
+            "correct_answer": "lugar na may mahalagang pangyayari sa kasaysayan"
+          },
+          {
+            "question": "Saan idineklara ang kalayaan noong 1898?",
+            "options": [
+              "Aguinaldo Shrine sa Kawit, Cavite",
+              "Fort Santiago",
+              "Corregidor",
+              "Luneta Park sa gitna ng Maynila"
+            ],
+            "correct_answer": "Aguinaldo Shrine sa Kawit, Cavite"
+          },
+          {
+            "question": "Saan matatagpuan ang Barasoain Church?",
+            "options": [
+              "Malolos, Bulacan",
+              "Kawit, Cavite",
+              "Mactan, Cebu",
+              "Vigan, Ilocos Sur"
+            ],
+            "correct_answer": "Malolos, Bulacan"
+          },
+          {
+            "question": "Saan nagtagumpay si Lapulapu?",
+            "options": [
+              "Mactan, Cebu",
+              "Malolos",
+              "Corregidor",
+              "Kawit"
+            ],
+            "correct_answer": "Mactan, Cebu"
+          },
+          {
+            "question": "Anong lugar ang may Dambana ni Rizal?",
+            "options": [
+              "Fort Santiago",
+              "Barasoain Church",
+              "Mactan",
+              "Aguinaldo Shrine"
+            ],
+            "correct_answer": "Fort Santiago"
+          },
+          {
+            "question": "Anong pulo ang naging labanan noong Ikalawang Digmaang Pandaigdig?",
+            "options": [
+              "Corregidor",
+              "Boracay",
+              "Siargao",
+              "Camiguin"
+            ],
+            "correct_answer": "Corregidor"
+          },
+          {
+            "question": "Paano makatutulong sa pagpapalaganap ng makasaysayang lugar?",
+            "options": [
+              "ikuwento ang kasaysayan nito sa iba",
+              "sulatan ang pader",
+              "magkalat doon",
+              "sirain ang mga lumang gamit para may bago"
+            ],
+            "correct_answer": "ikuwento ang kasaysayan nito sa iba"
+          },
+          {
+            "question": "Ano ang HINDI dapat gawin sa makasaysayang lugar?",
+            "options": [
+              "sulatan ang pader",
+              "kumuha ng litrato nang maayos",
+              "makinig sa gabay",
+              "basahin ang mga marker"
+            ],
+            "correct_answer": "sulatan ang pader"
+          },
+          {
+            "question": "Bakit mahalagang alagaan ang makasaysayang lugar?",
+            "options": [
+              "dahil pamana ito ng ating kasaysayan",
+              "para maging bago at moderno ang itsura nito",
+              "para gibain",
+              "walang dahilan"
+            ],
+            "correct_answer": "dahil pamana ito ng ating kasaysayan"
+          },
+          {
+            "question": "Paano mag-post nang tama tungkol sa makasaysayang lugar?",
+            "options": [
+              "may tamang impormasyon",
+              "gumawa ng pekeng kuwento",
+              "sabihing pangit ito",
+              "mag-post ng maling petsa"
+            ],
+            "correct_answer": "may tamang impormasyon"
+          },
+          {
+            "question": "Ano ang ginagawa ng tour guide sa makasaysayang lugar?",
+            "options": [
+              "nagkukuwento ng kasaysayan",
+              "nagbebenta ng laruan",
+              "nagluluto",
+              "naglilinis lang ng kotse ng mga bisita sa paradahan"
+            ],
+            "correct_answer": "nagkukuwento ng kasaysayan"
+          },
+          {
+            "question": "Ano ang mararamdaman mo sa pagbisita sa makasaysayang lugar?",
+            "options": [
+              "pagmamalaki sa pagiging Pilipino",
+              "inip at galit",
+              "walang pakialam",
+              "takot sa mga lumang bagay"
+            ],
+            "correct_answer": "pagmamalaki sa pagiging Pilipino"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🛒 MAPEH (Health) — Being a Smart Consumer\n\nA **consumer** is a person who **buys and uses** goods and services. A **smart consumer** spends money **wisely**! 💡\n\n## ✅ Smart Consumer Habits\n- Make a **list** before shopping — buy **needs** before **wants**\n- **Compare prices** and quality\n- **Read labels**: ingredients, nutrition facts, **expiration date**\n- Check the **seal** and packaging — no dents, leaks or tears\n- Don't believe every **advertisement**\n- **Keep the receipt**\n\n## 🏷️ Food Labels Tell You\n- **Expiration date** — don't eat after this date\n- **Ingredients** — what's inside\n- **Nutrition facts** — calories, sugar, salt\n\n## 🛡️ Consumer Rights\nYou have the right to **safe products**, **correct information** and to **complain** if something is wrong (DTI helps!).\n\n**Key words:** consumer, needs, wants, label, expiration date, receipt",
+        "quiz": [
+          {
+            "question": "What is a consumer?",
+            "options": [
+              "a person who buys and uses goods",
+              "a person who makes cars and trucks in a factory",
+              "a store",
+              "a type of food"
+            ],
+            "correct_answer": "a person who buys and uses goods"
+          },
+          {
+            "question": "What should you make before shopping?",
+            "options": [
+              "a list",
+              "a mess",
+              "a song",
+              "a long nap"
+            ],
+            "correct_answer": "a list"
+          },
+          {
+            "question": "Which should you buy first?",
+            "options": [
+              "needs",
+              "wants",
+              "toys",
+              "candies at the counter"
+            ],
+            "correct_answer": "needs"
+          },
+          {
+            "question": "What does the expiration date tell you?",
+            "options": [
+              "the last day the product is safe to use",
+              "the day it was made into a toy",
+              "the store's opening day",
+              "the price of the item"
+            ],
+            "correct_answer": "the last day the product is safe to use"
+          },
+          {
+            "question": "What should you do with a dented, leaking can?",
+            "options": [
+              "don't buy it",
+              "buy it",
+              "shake it",
+              "open it in the store"
+            ],
+            "correct_answer": "don't buy it"
+          },
+          {
+            "question": "Why should you compare prices?",
+            "options": [
+              "to get good value for your money",
+              "to waste time",
+              "to always buy the most expensive one on the shelf",
+              "to annoy the seller"
+            ],
+            "correct_answer": "to get good value for your money"
+          },
+          {
+            "question": "Why keep the receipt?",
+            "options": [
+              "as proof of what you bought",
+              "to use as a toy",
+              "to draw on",
+              "to throw on the floor of the store when you leave"
+            ],
+            "correct_answer": "as proof of what you bought"
+          },
+          {
+            "question": "What do ingredients on a label tell you?",
+            "options": [
+              "what is inside the product",
+              "the store's name",
+              "the cashier's name",
+              "the weather today in the city where it was made"
+            ],
+            "correct_answer": "what is inside the product"
+          },
+          {
+            "question": "An ad says \"This snack makes you a genius!\" What should a smart consumer think?",
+            "options": [
+              "not every ad is true",
+              "it must be true",
+              "buy ten packs right away so you get smarter fast",
+              "ads never lie"
+            ],
+            "correct_answer": "not every ad is true"
+          },
+          {
+            "question": "Which government office helps consumers with complaints?",
+            "options": [
+              "DTI",
+              "PAGASA",
+              "LTO",
+              "PhilPost"
+            ],
+            "correct_answer": "DTI"
+          },
+          {
+            "question": "Which is a want, not a need?",
+            "options": [
+              "a new toy robot",
+              "rice",
+              "clean water",
+              "medicine"
+            ],
+            "correct_answer": "a new toy robot"
+          },
+          {
+            "question": "Which label part shows sugar and salt amounts?",
+            "options": [
+              "nutrition facts",
+              "brand name",
+              "barcode",
+              "price tag"
+            ],
+            "correct_answer": "nutrition facts"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Poster**: headline, pictures, details, purpose (inform, persuade, announce)\n- **Historical photo**: who, what, where, when, why + **caption**\n- Photo = facts · what you think = opinion\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What part of a poster catches your eye first?",
+            "options": [
+              "the headline",
+              "the tiny print at the bottom",
+              "the staple",
+              "the back of the poster"
+            ],
+            "correct_answer": "the headline"
+          },
+          {
+            "question": "What explains a photo in words?",
+            "options": [
+              "the caption",
+              "the frame",
+              "the border",
+              "the color"
+            ],
+            "correct_answer": "the caption"
+          },
+          {
+            "question": "A poster says \"Vote for Ana for class president!\" What is its purpose?",
+            "options": [
+              "to persuade",
+              "to announce a typhoon",
+              "to tell a fairy tale",
+              "to give a recipe"
+            ],
+            "correct_answer": "to persuade"
+          },
+          {
+            "question": "A poster: \"School Fair — March 5, Gym, 8 AM.\" When is the fair?",
+            "options": [
+              "March 5",
+              "Gym",
+              "8 AM only",
+              "School"
+            ],
+            "correct_answer": "March 5"
+          },
+          {
+            "question": "Which clue shows a photo is very old?",
+            "options": [
+              "it is black and white with old-style clothes",
+              "it is on a phone",
+              "it has a selfie filter",
+              "it has a brand-new car parked in front of a mall"
+            ],
+            "correct_answer": "it is black and white with old-style clothes"
+          },
+          {
+            "question": "Which is a fact about a photo?",
+            "options": [
+              "Three children are holding books.",
+              "The children look smart.",
+              "It is the best and most beautiful photo ever taken.",
+              "I think they are happy."
+            ],
+            "correct_answer": "Three children are holding books."
+          },
+          {
+            "question": "Which is an opinion?",
+            "options": [
+              "The old market looks exciting.",
+              "The market has many stalls.",
+              "There is a carabao in the photo.",
+              "The photo is from 1950."
+            ],
+            "correct_answer": "The old market looks exciting."
+          },
+          {
+            "question": "Which question asks about the reason for a photo?",
+            "options": [
+              "Why was it taken?",
+              "Who is in it?",
+              "Where was it taken?",
+              "What color is it?"
+            ],
+            "correct_answer": "Why was it taken?"
+          },
+          {
+            "question": "A poster says \"Wash your hands for 20 seconds!\" What is it trying to do?",
+            "options": [
+              "give health advice",
+              "sell soap at half price",
+              "tell a joke",
+              "announce a party"
+            ],
+            "correct_answer": "give health advice"
+          },
+          {
+            "question": "Why do we study historical photos?",
+            "options": [
+              "to learn about the past",
+              "to color them",
+              "to fold them",
+              "to sell them for a lot of money at the market"
+            ],
+            "correct_answer": "to learn about the past"
+          },
+          {
+            "question": "What does \"purpose\" mean for a poster?",
+            "options": [
+              "the reason it was made",
+              "its size",
+              "its color",
+              "its price"
+            ],
+            "correct_answer": "the reason it was made"
+          },
+          {
+            "question": "A caption says \"Farmers planting rice in Nueva Ecija, 1960.\" Where was the photo taken?",
+            "options": [
+              "Nueva Ecija",
+              "1960",
+              "the farmers",
+              "rice"
+            ],
+            "correct_answer": "Nueva Ecija"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Decimal → fraction: read the place value (0.3 = 3/10, 0.45 = 45/100)\n- Fraction → decimal: make the denominator 10 or 100\n- 1/2 = 0.5 · 1/4 = 0.25 · 3/4 = 0.75 · 1/5 = 0.2\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A bottle holds 0.9 L of juice. What fraction of a liter is that?",
+            "options": [
+              "9/10 L",
+              "9/100 L",
+              "1/9 L",
+              "90/10 L"
+            ],
+            "correct_answer": "9/10 L"
+          },
+          {
+            "question": "Write 7/100 as a decimal.",
+            "options": [
+              "0.07",
+              "0.7",
+              "7.0",
+              "70.0"
+            ],
+            "correct_answer": "0.07"
+          },
+          {
+            "question": "Write 0.75 as a fraction in simplest form.",
+            "options": [
+              "3/4",
+              "75/10",
+              "7/5",
+              "1/75"
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "Write 1/4 as a decimal.",
+            "options": [
+              "0.25",
+              "0.14",
+              "0.4",
+              "1.4"
+            ],
+            "correct_answer": "0.25"
+          },
+          {
+            "question": "Write 0.5 as a fraction in simplest form.",
+            "options": [
+              "1/2",
+              "5/1",
+              "1/5",
+              "5/100"
+            ],
+            "correct_answer": "1/2"
+          },
+          {
+            "question": "Write 4/10 as a decimal.",
+            "options": [
+              "0.4",
+              "0.04",
+              "4.0",
+              "4.10"
+            ],
+            "correct_answer": "0.4"
+          },
+          {
+            "question": "Which decimal equals 3/5?",
+            "options": [
+              "0.6",
+              "0.35",
+              "0.53",
+              "3.5"
+            ],
+            "correct_answer": "0.6"
+          },
+          {
+            "question": "Ben walked 0.8 km. Write it as a fraction.",
+            "options": [
+              "8/10 km",
+              "8/100 km",
+              "1/8 km",
+              "80/10 km"
+            ],
+            "correct_answer": "8/10 km"
+          },
+          {
+            "question": "Which pair is equal?",
+            "options": [
+              "0.25 and 1/4",
+              "0.25 and 2/5",
+              "0.4 and 1/4",
+              "0.5 and 1/5"
+            ],
+            "correct_answer": "0.25 and 1/4"
+          },
+          {
+            "question": "Write 62/100 as a decimal.",
+            "options": [
+              "0.62",
+              "6.2",
+              "0.062",
+              "62.0"
+            ],
+            "correct_answer": "0.62"
+          },
+          {
+            "question": "Write 0.06 as a fraction.",
+            "options": [
+              "6/100",
+              "6/10",
+              "1/6",
+              "60/100"
+            ],
+            "correct_answer": "6/100"
+          },
+          {
+            "question": "Ana drank 1/2 L of milk. How much is that as a decimal?",
+            "options": [
+              "0.5 L",
+              "0.2 L",
+              "1.2 L",
+              "0.12 L"
+            ],
+            "correct_answer": "0.5 L"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Taludtod**: linya · **Saknong**: grupo ng taludtod\n- **Tugma**: magkasintunog na dulo · **Sukat**: bilang ng pantig\n- Tulang pambata: masaya, madaling tandaan, may aral\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa isang linya ng tula?",
+            "options": [
+              "taludtod",
+              "saknong",
+              "talata",
+              "kabanata"
+            ],
+            "correct_answer": "taludtod"
+          },
+          {
+            "question": "Ano ang tawag sa grupo ng taludtod?",
+            "options": [
+              "saknong",
+              "pantig",
+              "salita",
+              "pamagat"
+            ],
+            "correct_answer": "saknong"
+          },
+          {
+            "question": "Alin ang magkatugma?",
+            "options": [
+              "ulan, araw",
+              "bata, mesa",
+              "ilaw, sayaw",
+              "puno, aso"
+            ],
+            "correct_answer": "ulan, araw"
+          },
+          {
+            "question": "Ilang pantig ang salitang \"kaibigan\"?",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "2"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Ano ang sukat?",
+            "options": [
+              "bilang ng pantig sa taludtod",
+              "bilang ng tula",
+              "kulay ng papel",
+              "haba ng pamagat na nasa itaas ng tula"
+            ],
+            "correct_answer": "bilang ng pantig sa taludtod"
+          },
+          {
+            "question": "Ano ang tugma?",
+            "options": [
+              "pagkakapareho ng tunog sa dulo",
+              "pagkakaiba ng tunog ng bawat salita sa gitna",
+              "pamagat ng tula",
+              "bilang ng saknong"
+            ],
+            "correct_answer": "pagkakapareho ng tunog sa dulo"
+          },
+          {
+            "question": "Alin ang paksang angkop sa tulang pambata?",
+            "options": [
+              "ang aking alagang pusa",
+              "ang buwis ng bansa",
+              "ang presyo ng langis",
+              "ang utang ng malaking kompanya sa bangko"
+            ],
+            "correct_answer": "ang aking alagang pusa"
+          },
+          {
+            "question": "Ang tula ay may tatlong saknong na tig-apat na taludtod. Ilang taludtod lahat?",
+            "options": [
+              "12",
+              "7",
+              "3",
+              "4"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Alin ang katugma ng \"bulaklak\"?",
+            "options": [
+              "halakhak",
+              "bato",
+              "ulap",
+              "dagat"
+            ],
+            "correct_answer": "halakhak"
+          },
+          {
+            "question": "Bakit masarap basahin nang malakas ang tula?",
+            "options": [
+              "may indayog at tugma",
+              "mahaba ito",
+              "walang salita",
+              "nakakaantok"
+            ],
+            "correct_answer": "may indayog at tugma"
+          },
+          {
+            "question": "Ano ang madalas na mayroon ang tulang pambata?",
+            "options": [
+              "aral",
+              "resipe",
+              "mapa",
+              "presyo"
+            ],
+            "correct_answer": "aral"
+          },
+          {
+            "question": "Ilang pantig ang \"bituin\"?",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "5"
+            ],
+            "correct_answer": "3"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- Temperature: thermometer (°C) · Wind: vane (direction), anemometer (speed) · Rain: rain gauge\n- Clouds: cumulus (puffy), stratus (flat gray), cirrus (wispy), cumulonimbus (storm)\n- PAGASA gives forecasts\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which tool tells wind direction?",
+            "options": [
+              "wind vane",
+              "thermometer",
+              "rain gauge",
+              "ruler"
+            ],
+            "correct_answer": "wind vane"
+          },
+          {
+            "question": "Which tool measures how hot it is?",
+            "options": [
+              "thermometer",
+              "wind vane",
+              "rain gauge",
+              "anemometer"
+            ],
+            "correct_answer": "thermometer"
+          },
+          {
+            "question": "Which tool collects and measures rain?",
+            "options": [
+              "rain gauge",
+              "thermometer",
+              "wind vane",
+              "compass"
+            ],
+            "correct_answer": "rain gauge"
+          },
+          {
+            "question": "Which cloud brings thunder and lightning?",
+            "options": [
+              "cumulonimbus",
+              "cirrus",
+              "cumulus",
+              "stratus"
+            ],
+            "correct_answer": "cumulonimbus"
+          },
+          {
+            "question": "Which cloud looks like cotton balls on a sunny day?",
+            "options": [
+              "cumulus",
+              "stratus",
+              "cumulonimbus",
+              "cirrus"
+            ],
+            "correct_answer": "cumulus"
+          },
+          {
+            "question": "Which cloud looks like thin feathers high in the sky?",
+            "options": [
+              "cirrus",
+              "cumulus",
+              "stratus",
+              "cumulonimbus"
+            ],
+            "correct_answer": "cirrus"
+          },
+          {
+            "question": "A gray blanket of cloud covers the sky. What kind?",
+            "options": [
+              "stratus",
+              "cirrus",
+              "cumulus",
+              "cumulonimbus"
+            ],
+            "correct_answer": "stratus"
+          },
+          {
+            "question": "Who gives storm warnings in the Philippines?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "DTI",
+              "DOH"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Which tool measures wind speed?",
+            "options": [
+              "anemometer",
+              "thermometer",
+              "rain gauge",
+              "wind vane"
+            ],
+            "correct_answer": "anemometer"
+          },
+          {
+            "question": "What unit is used for temperature?",
+            "options": [
+              "°C",
+              "kg",
+              "m",
+              "L"
+            ],
+            "correct_answer": "°C"
+          },
+          {
+            "question": "Which describes weather?",
+            "options": [
+              "It is hot and windy today.",
+              "The Earth is round.",
+              "Rocks are hard.",
+              "Plants need soil, water and sunlight to grow."
+            ],
+            "correct_answer": "It is hot and windy today."
+          },
+          {
+            "question": "What should you do when PAGASA warns of a storm?",
+            "options": [
+              "prepare and stay safe",
+              "go to the beach to watch the big waves",
+              "ignore it",
+              "fly a kite"
+            ],
+            "correct_answer": "prepare and stay safe"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Lalawigan: **Gobernador** · Lungsod/Bayan: **Mayor** · Barangay: **Kapitan**\n- Kagawad/Konsehal: gumagawa ng **ordinansa**\n- Serbisyo: kalusugan, kalinisan, kaligtasan, kalsada · **Local Government Code of 1991**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang pinuno ng barangay?",
+            "options": [
+              "Kapitan",
+              "Gobernador",
+              "Mayor",
+              "Senador"
+            ],
+            "correct_answer": "Kapitan"
+          },
+          {
+            "question": "Sino ang pinuno ng lalawigan?",
+            "options": [
+              "Gobernador",
+              "Kapitan",
+              "Mayor",
+              "Kagawad"
+            ],
+            "correct_answer": "Gobernador"
+          },
+          {
+            "question": "Sino ang pinuno ng bayan?",
+            "options": [
+              "Mayor",
+              "Gobernador",
+              "Kapitan",
+              "Pangulo"
+            ],
+            "correct_answer": "Mayor"
+          },
+          {
+            "question": "Ano ang ordinansa?",
+            "options": [
+              "lokal na batas",
+              "uri ng sayaw tuwing pista ng bayan",
+              "pagkain",
+              "laro"
+            ],
+            "correct_answer": "lokal na batas"
+          },
+          {
+            "question": "Alin ang serbisyo ng barangay?",
+            "options": [
+              "pagbabantay ng tanod",
+              "pagbebenta ng kotse",
+              "paggawa ng pelikula",
+              "pagtuturo ng gitara sa mga kabataan tuwing gabi"
+            ],
+            "correct_answer": "pagbabantay ng tanod"
+          },
+          {
+            "question": "Ano ang pinakamaliit na yunit ng pamahalaan?",
+            "options": [
+              "barangay",
+              "lungsod",
+              "lalawigan",
+              "bansa"
+            ],
+            "correct_answer": "barangay"
+          },
+          {
+            "question": "Anong batas ang tungkol sa pamahalaang lokal?",
+            "options": [
+              "Local Government Code of 1991",
+              "Batas Trapiko",
+              "Batas sa Buwis",
+              "Batas sa Paaralan ng mga Batang Mag-aaral"
+            ],
+            "correct_answer": "Local Government Code of 1991"
+          },
+          {
+            "question": "Saan nagpapagamot ang tao sa barangay?",
+            "options": [
+              "health center",
+              "sinehan",
+              "palengke",
+              "plaza"
+            ],
+            "correct_answer": "health center"
+          },
+          {
+            "question": "Sino ang gumagawa ng ordinansa sa lungsod?",
+            "options": [
+              "mga konsehal",
+              "mga turista",
+              "mga bata",
+              "mga artista sa telebisyon"
+            ],
+            "correct_answer": "mga konsehal"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa barangay?",
+            "options": [
+              "sumunod sa ordinansa at huwag magkalat",
+              "magkalat",
+              "sirain ang poste",
+              "maglaro sa gitna ng kalsada buong hapon at gabi"
+            ],
+            "correct_answer": "sumunod sa ordinansa at huwag magkalat"
+          },
+          {
+            "question": "Sino ang katuwang ng Mayor?",
+            "options": [
+              "Bise-Mayor",
+              "Kapitan",
+              "Gobernador",
+              "Senador"
+            ],
+            "correct_answer": "Bise-Mayor"
+          },
+          {
+            "question": "Bakit mahalaga ang pamahalaang lokal?",
+            "options": [
+              "malapit ito sa pangangailangan ng tao",
+              "para may pista",
+              "walang dahilan",
+              "para may opisina lang ang mga pinuno ng lungsod"
+            ],
+            "correct_answer": "malapit ito sa pangangailangan ng tao"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- **Sequence**: steps in the right order\n- Blocks run **top to bottom**\n- **Bug** = mistake · **Debug** = find and fix\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What is a sequence?",
+            "options": [
+              "steps in the right order",
+              "a random set of blocks with no order at all",
+              "a picture",
+              "a sound"
+            ],
+            "correct_answer": "steps in the right order"
+          },
+          {
+            "question": "In which direction do blocks run?",
+            "options": [
+              "top to bottom",
+              "bottom to top",
+              "right to left",
+              "randomly"
+            ],
+            "correct_answer": "top to bottom"
+          },
+          {
+            "question": "What is a bug?",
+            "options": [
+              "a mistake in the code",
+              "a cute sprite",
+              "a backdrop",
+              "a block color used for motion blocks"
+            ],
+            "correct_answer": "a mistake in the code"
+          },
+          {
+            "question": "What is debugging?",
+            "options": [
+              "finding and fixing mistakes",
+              "adding mistakes",
+              "deleting everything and starting a new project",
+              "changing colors"
+            ],
+            "correct_answer": "finding and fixing mistakes"
+          },
+          {
+            "question": "Script: say Hi, move 10, turn 15. What happens second?",
+            "options": [
+              "the sprite moves",
+              "the sprite says Hi",
+              "the sprite turns",
+              "the sprite hides"
+            ],
+            "correct_answer": "the sprite moves"
+          },
+          {
+            "question": "Put in order to plant a seed: A) water B) dig a hole C) put the seed",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "Why is order important in coding?",
+            "options": [
+              "each step depends on the one before",
+              "it is not important",
+              "to make it colorful and fun to look at on the screen",
+              "to make it longer"
+            ],
+            "correct_answer": "each step depends on the one before"
+          },
+          {
+            "question": "Which block usually begins a script?",
+            "options": [
+              "when green flag clicked",
+              "turn 15 degrees",
+              "say Hi",
+              "move 10 steps"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "The sprite says \"Goodbye\" before it says \"Hello.\" What should you do?",
+            "options": [
+              "swap the order of the blocks",
+              "delete the sprite",
+              "change the color",
+              "add more blocks at the very bottom of the script"
+            ],
+            "correct_answer": "swap the order of the blocks"
+          },
+          {
+            "question": "Put in order to wear shoes: A) tie laces B) put on socks C) put on shoes",
+            "options": [
+              "B, C, A",
+              "A, B, C",
+              "C, A, B",
+              "A, C, B"
+            ],
+            "correct_answer": "B, C, A"
+          },
+          {
+            "question": "What happens if a step is missing in a sequence?",
+            "options": [
+              "the program may not work right",
+              "it works better",
+              "it runs faster",
+              "nothing changes ever"
+            ],
+            "correct_answer": "the program may not work right"
+          },
+          {
+            "question": "Which is a real-life sequence?",
+            "options": [
+              "steps to cook rice",
+              "a list of colors",
+              "names of friends",
+              "a pile of toys"
+            ],
+            "correct_answer": "steps to cook rice"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (FCS) (Grade 4)\n\n- Simutin → banlawan → sabunin → banlawan → patuyuin\n- Baso → kubyertos → pinggan → sandok → kaldero/kawali\n- Ibabad ang may tutong · gumamit ng palanggana · ingat sa kutsilyo at babasagin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang hugasan?",
+            "options": [
+              "baso",
+              "kawali",
+              "kaldero",
+              "sandok"
+            ],
+            "correct_answer": "baso"
+          },
+          {
+            "question": "Ano ang huling hugasan?",
+            "options": [
+              "kaldero at kawali",
+              "baso",
+              "kutsara",
+              "pinggan"
+            ],
+            "correct_answer": "kaldero at kawali"
+          },
+          {
+            "question": "Ano ang unang hakbang?",
+            "options": [
+              "simutin ang tira",
+              "patuyuin ang lahat ng pinggan sa rack",
+              "sabunin",
+              "itago"
+            ],
+            "correct_answer": "simutin ang tira"
+          },
+          {
+            "question": "Ano ang gagawin sa may tutong na kaldero?",
+            "options": [
+              "ibabad muna",
+              "itapon",
+              "itago",
+              "huwag hugasan"
+            ],
+            "correct_answer": "ibabad muna"
+          },
+          {
+            "question": "Paano makatitipid ng tubig?",
+            "options": [
+              "gumamit ng palanggana",
+              "iwanang bukas ang gripo",
+              "maghugas nang matagal",
+              "magbuhos ng maraming tubig"
+            ],
+            "correct_answer": "gumamit ng palanggana"
+          },
+          {
+            "question": "Ano ang huling hakbang?",
+            "options": [
+              "patuyuin",
+              "simutin",
+              "sabunin",
+              "ibabad"
+            ],
+            "correct_answer": "patuyuin"
+          },
+          {
+            "question": "Saan inilalagay ang tirang pagkain?",
+            "options": [
+              "basurahan o compost",
+              "lababo",
+              "sahig",
+              "bintana para kainin ng mga ibon sa labas"
+            ],
+            "correct_answer": "basurahan o compost"
+          },
+          {
+            "question": "Bakit dapat malinis ang pinggan?",
+            "options": [
+              "para makaiwas sa sakit",
+              "para bumigat",
+              "para tumunog nang malakas kapag hinampas",
+              "walang dahilan"
+            ],
+            "correct_answer": "para makaiwas sa sakit"
+          },
+          {
+            "question": "Ano ang dapat ingatan habang naghuhugas?",
+            "options": [
+              "kutsilyo at baso",
+              "espongha",
+              "palanggana na may sabon at tubig",
+              "sabon"
+            ],
+            "correct_answer": "kutsilyo at baso"
+          },
+          {
+            "question": "Bakit nauuna ang baso?",
+            "options": [
+              "ito ang pinakamalinis",
+              "ito ang pinakamarumi",
+              "ito ang pinakamabigat",
+              "ito ang pinakamalaki"
+            ],
+            "correct_answer": "ito ang pinakamalinis"
+          },
+          {
+            "question": "Ano ang sunod pagkatapos sabunin?",
+            "options": [
+              "banlawan",
+              "simutin",
+              "kainin",
+              "itago"
+            ],
+            "correct_answer": "banlawan"
+          },
+          {
+            "question": "Saan pinatutuyo ang mga hinugasan?",
+            "options": [
+              "dish rack",
+              "sahig",
+              "kama",
+              "bag na dinadala sa paaralan"
+            ],
+            "correct_answer": "dish rack"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Fort Santiago (Rizal) · Aguinaldo Shrine, Kawit (1898) · Barasoain, Malolos · Corregidor · Liberty Shrine, Mactan\n- Palaganapin: bisitahin, ikuwento, mag-post nang tama, panatilihing malinis\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan idineklara ang kalayaan ng Pilipinas noong 1898?",
+            "options": [
+              "Kawit, Cavite",
+              "Malolos, Bulacan",
+              "Mactan, Cebu",
+              "Corregidor"
+            ],
+            "correct_answer": "Kawit, Cavite"
+          },
+          {
+            "question": "Saan ang Barasoain Church?",
+            "options": [
+              "Malolos",
+              "Kawit",
+              "Mactan",
+              "Vigan, Ilocos Sur"
+            ],
+            "correct_answer": "Malolos"
+          },
+          {
+            "question": "Saan ang Liberty Shrine ni Lapulapu?",
+            "options": [
+              "Mactan, Cebu",
+              "Malolos",
+              "Fort Santiago",
+              "Kawit"
+            ],
+            "correct_answer": "Mactan, Cebu"
+          },
+          {
+            "question": "Saan ang Dambana ni Rizal?",
+            "options": [
+              "Fort Santiago",
+              "Corregidor",
+              "Mactan",
+              "Malolos"
+            ],
+            "correct_answer": "Fort Santiago"
+          },
+          {
+            "question": "Anong pulo ang may labanan noong Ikalawang Digmaan?",
+            "options": [
+              "Corregidor",
+              "Boracay",
+              "Siargao",
+              "Palawan"
+            ],
+            "correct_answer": "Corregidor"
+          },
+          {
+            "question": "Alin ang tamang gawain sa makasaysayang lugar?",
+            "options": [
+              "makinig sa gabay at basahin ang marker",
+              "sulatan ang pader",
+              "magkalat",
+              "sirain ang mga lumang gamit sa museo"
+            ],
+            "correct_answer": "makinig sa gabay at basahin ang marker"
+          },
+          {
+            "question": "Paano palaganapin ang makasaysayang lugar?",
+            "options": [
+              "ikuwento ito sa iba nang tama",
+              "gumawa ng pekeng balita tungkol sa lugar para sumikat",
+              "kalimutan ito",
+              "sabihing pangit"
+            ],
+            "correct_answer": "ikuwento ito sa iba nang tama"
+          },
+          {
+            "question": "Bakit dapat alagaan ang makasaysayang lugar?",
+            "options": [
+              "pamana ito ng kasaysayan",
+              "para gibain",
+              "para gawing mall at paradahan ng kotse",
+              "walang dahilan"
+            ],
+            "correct_answer": "pamana ito ng kasaysayan"
+          },
+          {
+            "question": "Ano ang HINDI dapat gawin?",
+            "options": [
+              "umakyat sa bantayog",
+              "kumuha ng litrato",
+              "bumisita",
+              "magtanong sa gabay tungkol sa kasaysayan"
+            ],
+            "correct_answer": "umakyat sa bantayog"
+          },
+          {
+            "question": "Ano ang mararamdaman sa makasaysayang lugar?",
+            "options": [
+              "pagmamalaki",
+              "inip",
+              "galit",
+              "walang pakialam"
+            ],
+            "correct_answer": "pagmamalaki"
+          },
+          {
+            "question": "Paano mag-post nang tama online?",
+            "options": [
+              "may tamang petsa at impormasyon",
+              "maling petsa",
+              "pekeng kuwento",
+              "walang paliwanag at puro larawan lang ng sarili"
+            ],
+            "correct_answer": "may tamang petsa at impormasyon"
+          },
+          {
+            "question": "Sino ang nagkukuwento ng kasaysayan sa mga bisita?",
+            "options": [
+              "tour guide",
+              "tindero",
+              "driver",
+              "bumbero"
+            ],
+            "correct_answer": "tour guide"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Make a list · needs before wants · compare prices\n- Read labels: expiration date, ingredients, nutrition facts\n- Check packaging · don't trust every ad · keep the receipt · DTI helps\n\nKeep it healthy! 🌟",
+        "quiz": [
+          {
+            "question": "What should a smart consumer buy first?",
+            "options": [
+              "needs",
+              "wants",
+              "toys",
+              "snacks"
+            ],
+            "correct_answer": "needs"
+          },
+          {
+            "question": "Where do you find the last safe day to eat a product?",
+            "options": [
+              "expiration date",
+              "barcode",
+              "brand name",
+              "price tag"
+            ],
+            "correct_answer": "expiration date"
+          },
+          {
+            "question": "What should you do before going to the store?",
+            "options": [
+              "make a list",
+              "take a nap",
+              "forget your money",
+              "buy everything"
+            ],
+            "correct_answer": "make a list"
+          },
+          {
+            "question": "A box of cereal is torn and open. What should you do?",
+            "options": [
+              "don't buy it",
+              "buy it",
+              "eat it in the store",
+              "hide it"
+            ],
+            "correct_answer": "don't buy it"
+          },
+          {
+            "question": "Why read the ingredients?",
+            "options": [
+              "to know what is inside",
+              "to know the price",
+              "to know the store",
+              "to know what time the store will close today"
+            ],
+            "correct_answer": "to know what is inside"
+          },
+          {
+            "question": "Which is a need?",
+            "options": [
+              "clean water",
+              "a toy car",
+              "a video game",
+              "a sticker"
+            ],
+            "correct_answer": "clean water"
+          },
+          {
+            "question": "Why compare prices?",
+            "options": [
+              "to save money",
+              "to waste money",
+              "to buy the costliest",
+              "to make the seller angry"
+            ],
+            "correct_answer": "to save money"
+          },
+          {
+            "question": "Why keep a receipt?",
+            "options": [
+              "proof of purchase",
+              "to draw on",
+              "to fold into a plane",
+              "to throw away"
+            ],
+            "correct_answer": "proof of purchase"
+          },
+          {
+            "question": "Which office helps with consumer complaints?",
+            "options": [
+              "DTI",
+              "PAGASA",
+              "DOH",
+              "LTO"
+            ],
+            "correct_answer": "DTI"
+          },
+          {
+            "question": "An ad says a drink makes you fly. What do you think?",
+            "options": [
+              "not every ad is true",
+              "it must be true",
+              "buy it now",
+              "ads never lie"
+            ],
+            "correct_answer": "not every ad is true"
+          },
+          {
+            "question": "Which label part shows how much sugar is inside?",
+            "options": [
+              "nutrition facts",
+              "brand name",
+              "barcode",
+              "logo"
+            ],
+            "correct_answer": "nutrition facts"
+          },
+          {
+            "question": "What is a consumer?",
+            "options": [
+              "someone who buys and uses goods",
+              "someone who builds roads and bridges in the city",
+              "a store",
+              "a product"
+            ],
+            "correct_answer": "someone who buys and uses goods"
+          }
+        ]
+      }
+    }
+  }
+}

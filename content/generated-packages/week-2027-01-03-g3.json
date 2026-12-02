@@ -1,0 +1,1789 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-03",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🇵🇭 English — Synonyms and Antonyms\n\nWelcome back! It's **Term 3, Week 1**. Let's grow our word power with words about our country. 💪\n\n## 🔄 Review\nLast term we wrote paragraphs about national symbols and heroes.\n\n## 🤝 Synonyms\n**Synonyms** are words with the **same or almost the same meaning**.\n- brave → **courageous**\n- happy → **joyful**\n- freedom → **liberty**\n\n## ↔️ Antonyms\n**Antonyms** are words with **opposite meanings**.\n- united ↔ **divided**\n- strong ↔ **weak**\n- ancient ↔ **modern**\n\n## 🌱 Root Words\nA **root word** is the main part of a word. **help** is the root of help**ful** and **un**help**ful**.\n\n## ✍️ Why They Help\nSynonyms keep our writing from repeating the same word. Antonyms help us **compare**.\n- *Lapu-Lapu was brave. He was also* **courageous** *in battle.*\n\n**Key words:** synonym, antonym, root word, meaning",
+        "quiz": [
+          {
+            "question": "Which word is a synonym of \"brave\"?",
+            "options": [
+              "courageous",
+              "frightened",
+              "careless",
+              "peaceful"
+            ],
+            "correct_answer": "courageous"
+          },
+          {
+            "question": "Which word is an antonym of \"proud\"?",
+            "options": [
+              "honored",
+              "ashamed",
+              "pleased",
+              "grateful"
+            ],
+            "correct_answer": "ashamed"
+          },
+          {
+            "question": "\"Our heroes fought for our freedom.\" Which word means the same as freedom?",
+            "options": [
+              "history",
+              "liberty",
+              "prison",
+              "country"
+            ],
+            "correct_answer": "liberty"
+          },
+          {
+            "question": "What is the antonym of \"united\"?",
+            "options": [
+              "together",
+              "joined",
+              "divided",
+              "friendly"
+            ],
+            "correct_answer": "divided"
+          },
+          {
+            "question": "\"Our flag is beautiful.\" Which word means the same as beautiful?",
+            "options": [
+              "ugly",
+              "lovely",
+              "ordinary",
+              "dull"
+            ],
+            "correct_answer": "lovely"
+          },
+          {
+            "question": "\"Rizal was a wise man.\" Which word is the opposite of wise?",
+            "options": [
+              "smart",
+              "foolish",
+              "clever",
+              "thoughtful"
+            ],
+            "correct_answer": "foolish"
+          },
+          {
+            "question": "Which pair of words are synonyms?",
+            "options": [
+              "hot – cold",
+              "up – down",
+              "big – huge",
+              "happy – sad"
+            ],
+            "correct_answer": "big – huge"
+          },
+          {
+            "question": "Which pair of words are antonyms?",
+            "options": [
+              "start – begin",
+              "glad – happy",
+              "quick – fast",
+              "old – new"
+            ],
+            "correct_answer": "old – new"
+          },
+          {
+            "question": "\"People were happy on Independence Day.\" Which word could replace happy?",
+            "options": [
+              "gloomy",
+              "joyful",
+              "angry",
+              "tired"
+            ],
+            "correct_answer": "joyful"
+          },
+          {
+            "question": "\"Filipinos helped each other after the storm. They were kind.\" Which word is a synonym of kind?",
+            "options": [
+              "selfish",
+              "caring",
+              "cruel",
+              "rude"
+            ],
+            "correct_answer": "caring"
+          },
+          {
+            "question": "Which sentence uses an antonym of \"strong\"?",
+            "options": [
+              "The old bridge was sturdy.",
+              "The old bridge was weak.",
+              "The old bridge was long.",
+              "The old bridge was tall."
+            ],
+            "correct_answer": "The old bridge was weak."
+          },
+          {
+            "question": "What is the root word of \"helpful\"?",
+            "options": [
+              "help",
+              "ful",
+              "helpf",
+              "pful"
+            ],
+            "correct_answer": "help"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➗ Mathematics — Division with Remainders\n\nWelcome back to **Term 3, Week 1**! Sometimes things don't split evenly. Let's learn what to do with the **leftovers**. 🍪\n\n## 🔄 Review\n**Division** shares things into **equal groups**. 12 ÷ 3 = 4.\n\n## 🍪 What Is a Remainder?\nThe **remainder (R)** is what is **left over** after making equal groups.\n- **17 ÷ 5** → 5 groups of **3** make 15, and **2** are left → **3 R2**\n\n## 📏 The Golden Rule\nThe remainder must always be **smaller than the divisor**.\n- When you divide by **4**, the remainder can only be **0, 1, 2 or 3**.\n\n## ✅ Check Your Answer\n**quotient × divisor + remainder = dividend**\n- 17 ÷ 5 = 3 R2 → **3 × 5 + 2 = 17** ✔️\n\n## 🚌 Word Problems: Read Carefully!\n**22 kids**, **4** per car → 22 ÷ 4 = 5 R2. The 2 extra kids still need a ride, so you need **6 cars**!\n\n**Key words:** dividend, divisor, quotient, remainder",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Dividing with a remainder: 17 ÷ 5",
+          "expression": "17 ÷ 5",
+          "steps": [
+            {
+              "label": "How many 5s fit in 17?",
+              "detail": "3 fives = 15"
+            },
+            {
+              "label": "Subtract",
+              "detail": "17 − 15 = 2 left over"
+            },
+            {
+              "label": "Write the answer",
+              "detail": "3 R2"
+            },
+            {
+              "label": "Check",
+              "detail": "3 × 5 + 2 = 17 ✔"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "17 ÷ 5 = ?",
+            "options": [
+              "3 R2",
+              "4 R1",
+              "3 R1",
+              "2 R7"
+            ],
+            "correct_answer": "3 R2"
+          },
+          {
+            "question": "25 ÷ 4 = ?",
+            "options": [
+              "5 R5",
+              "6 R1",
+              "6 R2",
+              "7 R1"
+            ],
+            "correct_answer": "6 R1"
+          },
+          {
+            "question": "29 ÷ 3 = ?",
+            "options": [
+              "8 R5",
+              "9 R1",
+              "9 R2",
+              "10 R1"
+            ],
+            "correct_answer": "9 R2"
+          },
+          {
+            "question": "Which division has NO remainder?",
+            "options": [
+              "35 ÷ 6",
+              "36 ÷ 6",
+              "37 ÷ 6",
+              "40 ÷ 6"
+            ],
+            "correct_answer": "36 ÷ 6"
+          },
+          {
+            "question": "In 23 ÷ 4 = 5 R3, what is the 3 called?",
+            "options": [
+              "quotient",
+              "remainder",
+              "divisor",
+              "dividend"
+            ],
+            "correct_answer": "remainder"
+          },
+          {
+            "question": "The remainder must always be ___ the divisor.",
+            "options": [
+              "bigger than",
+              "the same as",
+              "smaller than",
+              "double"
+            ],
+            "correct_answer": "smaller than"
+          },
+          {
+            "question": "How can you check that 19 ÷ 4 = 4 R3?",
+            "options": [
+              "4 × 3 + 4 = 16",
+              "4 × 4 + 3 = 19",
+              "4 + 4 + 3 = 11",
+              "4 × 4 − 3 = 13"
+            ],
+            "correct_answer": "4 × 4 + 3 = 19"
+          },
+          {
+            "question": "Lito packs 30 mangoes into bags of 7. How many full bags, and how many are left?",
+            "options": [
+              "3 bags, 9 left",
+              "5 bags, 0 left",
+              "4 bags, 2 left",
+              "4 bags, 3 left"
+            ],
+            "correct_answer": "4 bags, 2 left"
+          },
+          {
+            "question": "45 ÷ 10 = ?",
+            "options": [
+              "5 R4",
+              "4 R5",
+              "4 R0",
+              "40 R5"
+            ],
+            "correct_answer": "4 R5"
+          },
+          {
+            "question": "52 ÷ 7 = ?",
+            "options": [
+              "6 R10",
+              "7 R4",
+              "7 R3",
+              "8 R3"
+            ],
+            "correct_answer": "7 R3"
+          },
+          {
+            "question": "22 children ride in cars that fit 4 children each. How many cars are needed so EVERYONE can ride?",
+            "options": [
+              "5",
+              "6",
+              "4",
+              "2"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "When you divide by 3, which remainder is NOT possible?",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correct_answer": "3"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🧭 Filipino — Mga Pananda sa Teksto\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang **pananda** ay mga salitang gumagabay sa mambabasa. Para silang **karatula sa daan**! 🪧\n\n## 🔢 Hudyat ng Pagsusunod-sunod\nIpinapakita ang **ayos** ng mga hakbang o pangyayari.\n- **una**, **ikalawa**, **pagkatapos**, **sumunod**, **sa huli**\n- *Una, hugasan ang bigas. Pagkatapos, ilagay sa kaldero. Sa huli, isaing ito.*\n\n## 📋 Hudyat ng Paglalarawan o Pag-iisa-isa\nNagbibigay ng **halimbawa** o naglilista.\n- **halimbawa**, **gaya ng**, **tulad ng**\n- *Maraming prutas sa Pilipinas, gaya ng mangga at pinya.*\n\n## 💡 Hudyat ng Pagpapaliwanag\nIpinapakita ang **dahilan** o **resulta**.\n- **dahil**, **sapagkat**, **kaya**\n- *Umulan nang malakas **kaya** bumaha sa kalye.*\n\n## ✅ Bakit Mahalaga?\nTinutulungan tayo ng pananda na **maunawaan** ang ayos ng mga ideya.\n\n**Mahahalagang salita:** pananda, hudyat, pagsusunod-sunod, paglalarawan, pagpapaliwanag",
+        "quiz": [
+          {
+            "question": "Aling salita ang hudyat ng pagsusunod-sunod?",
+            "options": [
+              "magandang-maganda",
+              "pagkatapos",
+              "mabilis",
+              "malaki"
+            ],
+            "correct_answer": "pagkatapos"
+          },
+          {
+            "question": "\"___, hugasan ang bigas. Pagkatapos, ilagay ito sa kaldero.\" Anong pananda ang angkop?",
+            "options": [
+              "Sa huli",
+              "Una",
+              "Kaya",
+              "Dahil"
+            ],
+            "correct_answer": "Una"
+          },
+          {
+            "question": "Anong pananda ang ginagamit sa huling hakbang?",
+            "options": [
+              "Una",
+              "Pagkatapos",
+              "Sa huli",
+              "Dahil dito"
+            ],
+            "correct_answer": "Sa huli"
+          },
+          {
+            "question": "Aling pananda ang nagpapaliwanag ng dahilan?",
+            "options": [
+              "una",
+              "dahil",
+              "saka",
+              "sa huli"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "\"Maraming prutas sa Pilipinas, ___ mangga, saging at pinya.\" Anong pananda ang angkop?",
+            "options": [
+              "sa huli",
+              "pagkatapos",
+              "gaya ng",
+              "kaya"
+            ],
+            "correct_answer": "gaya ng"
+          },
+          {
+            "question": "\"Umulan nang malakas ___ bumaha sa kalye.\" Anong pananda ang angkop?",
+            "options": [
+              "una",
+              "kaya",
+              "gaya ng",
+              "saka"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Anong uri ng teksto ang gumagamit ng \"una, ikalawa, sa huli\"?",
+            "options": [
+              "paglalarawan ng tao",
+              "pagsusunod-sunod",
+              "paghahambing",
+              "tula"
+            ],
+            "correct_answer": "pagsusunod-sunod"
+          },
+          {
+            "question": "(1) Kumain ng almusal. (2) Gumising nang maaga. (3) Pumasok sa paaralan. Ano ang tamang ayos?",
+            "options": [
+              "1, 2, 3",
+              "3, 2, 1",
+              "2, 1, 3",
+              "2, 3, 1"
+            ],
+            "correct_answer": "2, 1, 3"
+          },
+          {
+            "question": "Aling pangungusap ang may pananda ng pag-iisa-isa?",
+            "options": [
+              "Sa huli, umuwi kami.",
+              "Kaya siya ay umiyak.",
+              "Una, maghugas ka.",
+              "Halimbawa nito ay ang Banaue."
+            ],
+            "correct_answer": "Halimbawa nito ay ang Banaue."
+          },
+          {
+            "question": "\"Nag-aral si Ana nang mabuti, ___ mataas ang kaniyang marka.\"",
+            "options": [
+              "ngunit",
+              "kaya",
+              "una",
+              "gaya ng"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Bakit mahalaga ang mga pananda sa teksto?",
+            "options": [
+              "Pinahahaba nito ang buong teksto",
+              "Ipinapakita ang ayos ng ideya",
+              "Pinapaganda ang sulat-kamay",
+              "Pinapalitan nito ang pamagat"
+            ],
+            "correct_answer": "Ipinapakita ang ayos ng ideya"
+          },
+          {
+            "question": "\"Una, magtanim ng buto. ___, diligan ito araw-araw. Sa huli, anihin ang gulay.\"",
+            "options": [
+              "Dahil",
+              "Gaya ng",
+              "Pagkatapos",
+              "Kaya"
+            ],
+            "correct_answer": "Pagkatapos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌦️ Science — Watching the Weather Change\n\nWelcome back to **Term 3, Week 1**! Look outside. Is it sunny, cloudy or rainy? Today we become **weather watchers**! 🔭\n\n## ☁️ Types of Weather\n- ☀️ **Sunny** — clear blue sky, bright sun\n- ⛅ **Cloudy** — many clouds cover the sun\n- 🌧️ **Rainy** — dark clouds and falling rain\n- 💨 **Windy** — strong moving air\n- 🌀 **Stormy** — heavy rain, strong wind, thunder and lightning\n\n## 🕐 Weather Changes!\nWeather can change **within one day**. A sunny morning can become a rainy afternoon.\n\n## 📊 Recording the Weather\nWe use a **weather chart** to record the weather every day. After many days we can see **patterns**, like \"it rains almost every afternoon.\"\n\n## 🌡️ Weather Tools\n- **Thermometer** — how hot or cold the air is\n- **Rain gauge** — how much rain fell\n- **Wind vane** — which way the wind blows\n\n## ⚠️ Stay Safe\nStrong **typhoons** and **lightning** can be dangerous. Stay indoors and listen to grown-ups.\n\n**Key words:** weather, pattern, weather chart, thermometer, typhoon",
+        "quiz": [
+          {
+            "question": "Which tool tells us how hot or cold the air is?",
+            "options": [
+              "ruler",
+              "rain gauge",
+              "thermometer",
+              "compass"
+            ],
+            "correct_answer": "thermometer"
+          },
+          {
+            "question": "Which describes a rainy day?",
+            "options": [
+              "dark clouds and falling water",
+              "clear sky and bright sunshine",
+              "white clouds and a soft breeze",
+              "a dry sky and no clouds at all"
+            ],
+            "correct_answer": "dark clouds and falling water"
+          },
+          {
+            "question": "How often can the weather change?",
+            "options": [
+              "only once a year",
+              "within one day",
+              "never at all",
+              "only at night"
+            ],
+            "correct_answer": "within one day"
+          },
+          {
+            "question": "It was sunny in the morning. Now there are dark clouds. What weather may come next?",
+            "options": [
+              "snow",
+              "rain",
+              "a hotter sun",
+              "an earthquake"
+            ],
+            "correct_answer": "rain"
+          },
+          {
+            "question": "Why do we record the weather every day?",
+            "options": [
+              "to make the sun shine",
+              "to find weather patterns",
+              "to stop the rain from falling",
+              "to cool down the air"
+            ],
+            "correct_answer": "to find weather patterns"
+          },
+          {
+            "question": "Which weather is the MOST dangerous?",
+            "options": [
+              "a light breeze",
+              "a cloudy morning",
+              "a strong typhoon",
+              "a sunny afternoon"
+            ],
+            "correct_answer": "a strong typhoon"
+          },
+          {
+            "question": "A weather chart shows: Mon ☀️, Tue ☀️, Wed 🌧️, Thu 🌧️, Fri 🌧️. How many rainy days were there?",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Dark clouds are in the sky. What should you bring to school?",
+            "options": [
+              "sunglasses only",
+              "an umbrella",
+              "a hand fan",
+              "a kite"
+            ],
+            "correct_answer": "an umbrella"
+          },
+          {
+            "question": "Which sky shows fair weather?",
+            "options": [
+              "dark gray clouds all over",
+              "blue sky, few white clouds",
+              "thunder and lightning",
+              "heavy rain and strong wind"
+            ],
+            "correct_answer": "blue sky, few white clouds"
+          },
+          {
+            "question": "For one week, it rained every afternoon. What do we call this?",
+            "options": [
+              "a weather tool",
+              "a weather pattern",
+              "a season change",
+              "a type of cloud"
+            ],
+            "correct_answer": "a weather pattern"
+          },
+          {
+            "question": "How can very strong wind be dangerous?",
+            "options": [
+              "It dries wet clothes",
+              "It cools the air",
+              "It can knock down trees",
+              "It helps kites fly high"
+            ],
+            "correct_answer": "It can knock down trees"
+          },
+          {
+            "question": "Which tool shows which way the wind is blowing?",
+            "options": [
+              "wind vane",
+              "thermometer",
+              "rain gauge",
+              "magnifying glass"
+            ],
+            "correct_answer": "wind vane"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🇵🇭 Makabansa — Ang Panatang Makabayan Bilang Gabay\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Tuwing **flag ceremony**, binibigkas natin ang **Panatang Makabayan**. Ngayon, unawain natin ang kahulugan nito! 🙋\n\n## 📜 Ano ang Panata?\nAng **panata** ay isang **pangako**. Sa Panatang Makabayan, nangangako tayong **mamahalin at paglilingkuran** ang Pilipinas.\n\n## 💬 Mga Bahagi at Kahulugan\n- **\"Iniibig ko ang Pilipinas\"** → Mahal ko ang aking bansa.\n- **\"Diringgin ko ang payo ng aking magulang\"** → Pakikinggan at susundin ko sila.\n- **\"Susundin ko ang tuntunin ng paaralan\"** → Sumusunod ako sa alituntunin.\n- **\"Tutuparin ko ang tungkulin ng mamamayang makabayan\"** → Ako ay **naglilingkod, nag-aaral at nagdarasal** nang buong katapatan.\n\n## 🧍 Paggalang Habang Binibigkas\nTumayo nang **tuwid**, ilagay ang kanang kamay sa dibdib, at bigkasin nang **seryoso**.\n\n## ✅ Gabay sa Araw-araw\nAng panata ay **gabay** sa ating mabuting kilos sa bahay, paaralan at komunidad.\n\n**Mahahalagang salita:** panata, pangako, makabayan, tungkulin",
+        "quiz": [
+          {
+            "question": "Ano ang Panatang Makabayan?",
+            "options": [
+              "Pangako ng pagmamahal sa bayan",
+              "Awit para sa kaarawan ng kaibigan",
+              "Kuwento tungkol sa mga hayop",
+              "Tula tungkol sa malakas na ulan"
+            ],
+            "correct_answer": "Pangako ng pagmamahal sa bayan"
+          },
+          {
+            "question": "Kailan karaniwang binibigkas ang Panatang Makabayan?",
+            "options": [
+              "sa oras ng recess",
+              "sa flag ceremony",
+              "bago matulog sa gabi",
+              "habang nasa palengke"
+            ],
+            "correct_answer": "sa flag ceremony"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"Iniibig ko ang Pilipinas\"?",
+            "options": [
+              "Ayaw ko sa aking bansa",
+              "Mahal ko ang aking bansa",
+              "Aalis ako sa aking bansa",
+              "Bibisita lang ako sa bansa"
+            ],
+            "correct_answer": "Mahal ko ang aking bansa"
+          },
+          {
+            "question": "Ayon sa panata, kaninong payo ang dapat kong dinggin?",
+            "options": [
+              "ng mga estranghero",
+              "ng aking magulang",
+              "ng mga patalastas sa TV",
+              "ng aking alagang aso"
+            ],
+            "correct_answer": "ng aking magulang"
+          },
+          {
+            "question": "Paano mo maisasabuhay ang \"Diringgin ko ang payo ng aking magulang\"?",
+            "options": [
+              "Hindi ko sila papansinin",
+              "Susundin ko ang payo nila",
+              "Gagawin ko ang gusto ko lang",
+              "Magtatampo ako sa kanila"
+            ],
+            "correct_answer": "Susundin ko ang payo nila"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"Susundin ko ang tuntunin ng paaralan\"?",
+            "options": [
+              "Maglalaro ako kahit may klase",
+              "Sumusunod ako sa alituntunin",
+              "Uuwi ako kahit hindi pa oras",
+              "Gagawa ako ng sariling tuntunin"
+            ],
+            "correct_answer": "Sumusunod ako sa alituntunin"
+          },
+          {
+            "question": "Ayon sa panata, ano ang ginagawa ng mamamayang makabayan?",
+            "options": [
+              "naglalaro, natutulog, kumakain",
+              "naglilingkod, nag-aaral, nagdarasal",
+              "nanonood, nagluluto, naglilinis",
+              "umaawit, sumasayaw, tumatakbo"
+            ],
+            "correct_answer": "naglilingkod, nag-aaral, nagdarasal"
+          },
+          {
+            "question": "Ano ang dapat mong gawin habang binibigkas ang panata?",
+            "options": [
+              "Makipagkuwentuhan sa katabi",
+              "Tumayo nang tuwid at seryoso",
+              "Kumain ng baon habang nakikinig",
+              "Maglaro sa likod ng pila"
+            ],
+            "correct_answer": "Tumayo nang tuwid at seryoso"
+          },
+          {
+            "question": "Alin ang nagpapakita ng \"nag-aaral nang buong katapatan\"?",
+            "options": [
+              "Pangongopya sa kaklase",
+              "Paggawa ng sariling takdang-aralin",
+              "Pagliban nang walang dahilan",
+              "Pagtulog habang may klase"
+            ],
+            "correct_answer": "Paggawa ng sariling takdang-aralin"
+          },
+          {
+            "question": "Nakita mong nagtapon ng kalat ang kaklase mo sa sahig. Paano mo maisasabuhay ang panata?",
+            "options": [
+              "Tatawanan ko siya at aalis",
+              "Pakikiusapan ko siyang pulutin ito",
+              "Magtatapon din ako ng kalat",
+              "Hindi ko na lang siya papansinin"
+            ],
+            "correct_answer": "Pakikiusapan ko siyang pulutin ito"
+          },
+          {
+            "question": "Bakit tinatawag na gabay ang Panatang Makabayan?",
+            "options": [
+              "Sinasabi nito ang lagay ng panahon",
+              "Itinuturo nito ang mabuting kilos",
+              "Ipinapakita nito ang mapa ng bansa",
+              "Ibinibigay nito ang ating baon"
+            ],
+            "correct_answer": "Itinuturo nito ang mabuting kilos"
+          },
+          {
+            "question": "Alin ang HINDI pagsasabuhay ng panata?",
+            "options": [
+              "Pagiging tapat sa kapuwa",
+              "Pag-aaral nang mabuti",
+              "Pagsisinungaling sa magulang",
+              "Paggalang sa guro"
+            ],
+            "correct_answer": "Pagsisinungaling sa magulang"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# ⌨️ Computer — Handy Keyboard Keys and Shortcuts\n\nWelcome back to **Term 3, Week 1**! Let's learn some keys that make typing **faster** and **easier**. 🚀\n\n## ✏️ Fixing Mistakes\n- **Backspace** ⌫ — erases the letter to the **left** of the cursor\n- **Delete** — erases the letter to the **right** of the cursor\n\n## 🧭 Moving Around\n- **Arrow keys** ← ↑ → ↓ — move the cursor without using the mouse\n- **Enter** — starts a **new line** or paragraph\n- **Space bar** — puts a **space** between words\n\n## 🔠 Capital Letters\n- Hold **Shift** + a letter → one capital letter (M)\n- **Caps Lock** ON → ALL letters become capitals\n\n## ⚡ A Super Shortcut\n- **Ctrl + Z** — **undo** your last action. Oops-proof!\n\n## 💡 Example\nYou typed **\"I lik mangoes.\"** Use the **arrow keys** to move after \"lik\", then type **e**. Fixed! ✅\n\n**Key words:** cursor, Backspace, Delete, arrow keys, shortcut, undo",
+        "quiz": [
+          {
+            "question": "Which key erases the letter to the LEFT of the cursor?",
+            "options": [
+              "Enter",
+              "Backspace",
+              "Shift",
+              "Space bar"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "Which keys move the cursor up, down, left or right?",
+            "options": [
+              "number keys",
+              "letter keys",
+              "arrow keys",
+              "function keys"
+            ],
+            "correct_answer": "arrow keys"
+          },
+          {
+            "question": "Which key starts a new line?",
+            "options": [
+              "Delete",
+              "Enter",
+              "Tab",
+              "Esc"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Hold ___ and press a letter to make one capital letter.",
+            "options": [
+              "Enter",
+              "Shift",
+              "Space",
+              "Backspace"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "What does Ctrl + Z do?",
+            "options": [
+              "close all programs",
+              "undo the last action",
+              "zoom into the page",
+              "turn off the computer"
+            ],
+            "correct_answer": "undo the last action"
+          },
+          {
+            "question": "You typed \"catt\" and the cursor is at the end. How do you fix it?",
+            "options": [
+              "Press Enter twice",
+              "Press Backspace once",
+              "Press Shift once",
+              "Press Space once"
+            ],
+            "correct_answer": "Press Backspace once"
+          },
+          {
+            "question": "Why is it good to learn keyboard shortcuts?",
+            "options": [
+              "to make the screen bigger",
+              "to work faster and easier",
+              "to turn on the printer",
+              "to change the mouse color"
+            ],
+            "correct_answer": "to work faster and easier"
+          },
+          {
+            "question": "Which key erases the letter to the RIGHT of the cursor?",
+            "options": [
+              "Backspace",
+              "Shift",
+              "Delete",
+              "Home"
+            ],
+            "correct_answer": "Delete"
+          },
+          {
+            "question": "You want to fix a word in the middle of a sentence. What do you do first?",
+            "options": [
+              "Press Enter for a new line",
+              "Use an arrow key to get there",
+              "Hold Shift for capitals",
+              "Turn on Caps Lock"
+            ],
+            "correct_answer": "Use an arrow key to get there"
+          },
+          {
+            "question": "Which key makes ALL the letters you type capital letters?",
+            "options": [
+              "Shift",
+              "Caps Lock",
+              "Tab",
+              "Enter"
+            ],
+            "correct_answer": "Caps Lock"
+          },
+          {
+            "question": "Your typed sentence disappeared by mistake. Which shortcut can bring it back?",
+            "options": [
+              "Ctrl + P",
+              "Ctrl + Z",
+              "Alt + F4",
+              "Shift + A"
+            ],
+            "correct_answer": "Ctrl + Z"
+          },
+          {
+            "question": "Which key puts a space between two words?",
+            "options": [
+              "Space bar",
+              "Enter",
+              "Shift",
+              "Delete"
+            ],
+            "correct_answer": "Space bar"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏘️ GMRC — Mga Alituntunin sa Aming Barangay\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang bawat **barangay** ay may mga **alituntunin** para sa lahat. 📋\n\n## ❓ Bakit May Alituntunin?\nPara sa **kaligtasan**, **kaayusan** at **kapayapaan** ng mga naninirahan.\n\n## 📌 Mga Halimbawa ng Alituntunin\n- **Bawal** magtapon ng basura sa kalye at kanal\n- **Ilabas** ang basura sa tamang araw ng koleksiyon\n- **Curfew** — oras na dapat nasa bahay na ang mga bata\n- **Bawal** maglaro sa gitna ng kalsada\n- **Pabakunahan** at itali ang mga alagang aso\n\n## 👥 Sino ang Gumagawa Nito?\nAng mga **pinuno ng barangay**, gaya ng **kapitan** at mga **kagawad**.\n\n## 🤝 Pakikiisa\nAng **pakikiisa** ay pakikipagtulungan sa iba. Kapag sumusunod tayo sa alituntunin, **nakikiisa** tayo sa barangay.\n\n## 💡 Ang Maitutulong Mo\n- Maging **mabuting halimbawa**\n- **Paalalahanan** nang mahinahon ang iba\n\n**Mahahalagang salita:** alituntunin, barangay, pakikiisa, kaayusan",
+        "quiz": [
+          {
+            "question": "Bakit may mga alituntunin sa barangay?",
+            "options": [
+              "Para mapagalitan ang mga tao",
+              "Para sa kaligtasan at kaayusan",
+              "Para walang makalabas ng bahay",
+              "Para dumami ang mga multa"
+            ],
+            "correct_answer": "Para sa kaligtasan at kaayusan"
+          },
+          {
+            "question": "Alin ang halimbawa ng alituntunin sa barangay?",
+            "options": [
+              "Bawal magkalat sa kalye",
+              "Bawal kumain ng gulay",
+              "Bawal magbasa ng aklat",
+              "Bawal bumati sa kapitbahay"
+            ],
+            "correct_answer": "Bawal magkalat sa kalye"
+          },
+          {
+            "question": "Ano ang curfew para sa mga bata?",
+            "options": [
+              "oras ng paglalaro sa plaza",
+              "oras na dapat nasa bahay na",
+              "oras ng pagbili ng meryenda",
+              "oras ng panonood ng palabas"
+            ],
+            "correct_answer": "oras na dapat nasa bahay na"
+          },
+          {
+            "question": "Ang batang sumusunod sa alituntunin ay nagpapakita ng ___.",
+            "options": [
+              "pagsuway",
+              "pakikiisa",
+              "pagmamataas",
+              "pagkainip"
+            ],
+            "correct_answer": "pakikiisa"
+          },
+          {
+            "question": "Ano ang tamang gawin sa basura ayon sa barangay?",
+            "options": [
+              "Itapon sa ilog tuwing gabi",
+              "Ilabas sa araw ng koleksiyon",
+              "Sunugin sa gitna ng malaking kalsada",
+              "Iwan sa tapat ng kapitbahay"
+            ],
+            "correct_answer": "Ilabas sa araw ng koleksiyon"
+          },
+          {
+            "question": "May karatulang \"Bawal Maglaro sa Kalsada.\" Ano ang gagawin mo?",
+            "options": [
+              "Maglaro pa rin sa gitna ng kalsada",
+              "Maglaro sa ligtas na lugar",
+              "Tanggalin ang karatula",
+              "Magtago para hindi makita"
+            ],
+            "correct_answer": "Maglaro sa ligtas na lugar"
+          },
+          {
+            "question": "Sino ang gumagawa ng mga alituntunin sa barangay?",
+            "options": [
+              "ang mga batang naglalaro",
+              "ang mga pinuno ng barangay",
+              "ang mga tindera sa palengke",
+              "ang mga turista sa bayan"
+            ],
+            "correct_answer": "ang mga pinuno ng barangay"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang susunod sa alituntunin?",
+            "options": [
+              "Magkakagulo ang barangay",
+              "Mas tatahimik ang barangay",
+              "Mas lilinis ang barangay",
+              "Walang magbabago sa barangay"
+            ],
+            "correct_answer": "Magkakagulo ang barangay"
+          },
+          {
+            "question": "Alin ang alituntunin para sa kalusugan?",
+            "options": [
+              "Pagbabakuna sa alagang aso",
+              "Pagpinta ng bakod na pula",
+              "Paglalaro tuwing gabi",
+              "Pagbili ng bagong sapatos"
+            ],
+            "correct_answer": "Pagbabakuna sa alagang aso"
+          },
+          {
+            "question": "Nakita mong nagtapon ng kalat sa kanal ang kalaro mo. Ano ang gagawin mo?",
+            "options": [
+              "Magtatapon din ako ng kalat",
+              "Paaalalahanan ko siya nang mahinahon",
+              "Isisigaw ko ito sa buong kalye",
+              "Hindi ko na lang siya papansinin kailanman"
+            ],
+            "correct_answer": "Paaalalahanan ko siya nang mahinahon"
+          },
+          {
+            "question": "Paano ka makatutulong para sundin ng iba ang alituntunin?",
+            "options": [
+              "Maging mabuting halimbawa",
+              "Pagalitan ang lahat ng tao",
+              "Hayaan na lang ang lahat",
+              "Sumuway para mapansin"
+            ],
+            "correct_answer": "Maging mabuting halimbawa"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pakikiisa?",
+            "options": [
+              "Paggawa nang mag-isa",
+              "Pakikipagtulungan sa iba",
+              "Pakikipag-away sa iba",
+              "Pagtatago sa ibang tao"
+            ],
+            "correct_answer": "Pakikipagtulungan sa iba"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Synonyms**: same meaning (big – huge)\n- **Antonyms**: opposite meaning (early – late)\n- **Root word**: the main part (help → helpful)\n\nGreat word work this week! 🌟",
+        "quiz": [
+          {
+            "question": "Which word is a synonym of \"smart\"?",
+            "options": [
+              "silly",
+              "clever",
+              "slow",
+              "tired"
+            ],
+            "correct_answer": "clever"
+          },
+          {
+            "question": "Which word is the antonym of \"early\"?",
+            "options": [
+              "soon",
+              "first",
+              "late",
+              "quick"
+            ],
+            "correct_answer": "late"
+          },
+          {
+            "question": "\"Lapu-Lapu was a fearless leader.\" Which word is the opposite of fearless?",
+            "options": [
+              "bold",
+              "timid",
+              "strong",
+              "daring"
+            ],
+            "correct_answer": "timid"
+          },
+          {
+            "question": "Which pair of words are synonyms?",
+            "options": [
+              "near – far",
+              "quiet – silent",
+              "open – close",
+              "rich – poor"
+            ],
+            "correct_answer": "quiet – silent"
+          },
+          {
+            "question": "Which pair of words are antonyms?",
+            "options": [
+              "gift – present",
+              "small – tiny",
+              "win – lose",
+              "shout – yell"
+            ],
+            "correct_answer": "win – lose"
+          },
+          {
+            "question": "\"The festival was noisy.\" Which word means the opposite of noisy?",
+            "options": [
+              "loud",
+              "busy",
+              "silent",
+              "crowded"
+            ],
+            "correct_answer": "silent"
+          },
+          {
+            "question": "Which word could replace \"big\" in \"a big parade\"?",
+            "options": [
+              "tiny",
+              "grand",
+              "short",
+              "quiet"
+            ],
+            "correct_answer": "grand"
+          },
+          {
+            "question": "\"Our country has many islands.\" Which word is a synonym of country?",
+            "options": [
+              "island",
+              "nation",
+              "city",
+              "river"
+            ],
+            "correct_answer": "nation"
+          },
+          {
+            "question": "What is the root word of \"unhappy\"?",
+            "options": [
+              "un",
+              "happy",
+              "unhap",
+              "appy"
+            ],
+            "correct_answer": "happy"
+          },
+          {
+            "question": "How do synonyms help writers?",
+            "options": [
+              "They avoid repeating a word",
+              "They help spell words right",
+              "They make stories shorter",
+              "They show opposite meanings"
+            ],
+            "correct_answer": "They avoid repeating a word"
+          },
+          {
+            "question": "\"The farmers worked all day. At night they felt ___.\" Pick the antonym of energetic.",
+            "options": [
+              "lively",
+              "tired",
+              "active",
+              "strong"
+            ],
+            "correct_answer": "tired"
+          },
+          {
+            "question": "Which sentence uses a synonym of \"respect\"?",
+            "options": [
+              "We forget our heroes.",
+              "We ignore our heroes.",
+              "We honor our heroes.",
+              "We draw our heroes."
+            ],
+            "correct_answer": "We honor our heroes."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- The **remainder** is what is left after making equal groups\n- It is always **smaller than the divisor**\n- Check: quotient × divisor + remainder = dividend\n\nYou're a division champion! 🌟",
+        "quiz": [
+          {
+            "question": "14 ÷ 3 = ?",
+            "options": [
+              "3 R5",
+              "4 R2",
+              "4 R1",
+              "5 R1"
+            ],
+            "correct_answer": "4 R2"
+          },
+          {
+            "question": "33 ÷ 5 = ?",
+            "options": [
+              "5 R8",
+              "6 R2",
+              "6 R3",
+              "7 R3"
+            ],
+            "correct_answer": "6 R3"
+          },
+          {
+            "question": "41 ÷ 6 = ?",
+            "options": [
+              "7 R1",
+              "6 R5",
+              "5 R11",
+              "6 R4"
+            ],
+            "correct_answer": "6 R5"
+          },
+          {
+            "question": "Which division HAS a remainder?",
+            "options": [
+              "24 ÷ 4",
+              "28 ÷ 4",
+              "26 ÷ 4",
+              "20 ÷ 4"
+            ],
+            "correct_answer": "26 ÷ 4"
+          },
+          {
+            "question": "50 ÷ 8 = ?",
+            "options": [
+              "7 R2",
+              "6 R3",
+              "5 R10",
+              "6 R2"
+            ],
+            "correct_answer": "6 R2"
+          },
+          {
+            "question": "Which shows that 38 ÷ 5 = 7 R3 is correct?",
+            "options": [
+              "7 × 3 + 5 = 26",
+              "7 + 5 + 3 = 15",
+              "7 × 5 + 3 = 38",
+              "5 × 3 + 7 = 22"
+            ],
+            "correct_answer": "7 × 5 + 3 = 38"
+          },
+          {
+            "question": "Ana shares 27 ribbons equally with 4 friends. What does each friend get, and how many are left?",
+            "options": [
+              "7 each, 1 left",
+              "5 each, 7 left",
+              "6 each, 2 left",
+              "6 each, 3 left"
+            ],
+            "correct_answer": "6 each, 3 left"
+          },
+          {
+            "question": "63 ÷ 10 = ?",
+            "options": [
+              "3 R6",
+              "6 R3",
+              "6 R0",
+              "60 R3"
+            ],
+            "correct_answer": "6 R3"
+          },
+          {
+            "question": "When you divide by 5, what is the BIGGEST remainder you can get?",
+            "options": [
+              "5",
+              "6",
+              "4",
+              "1"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "31 students sit on benches. Each bench fits 5. How many benches do they need so all can sit?",
+            "options": [
+              "6",
+              "7",
+              "5",
+              "26"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "You have ₱47. Pencils cost ₱6 each. How many can you buy, and what is your change?",
+            "options": [
+              "8 pencils, ₱1 change",
+              "6 pencils, ₱11 change",
+              "7 pencils, ₱6 change",
+              "7 pencils, ₱5 change"
+            ],
+            "correct_answer": "7 pencils, ₱5 change"
+          },
+          {
+            "question": "Mark says 20 ÷ 3 = 5 R5. What is wrong?",
+            "options": [
+              "He should add, not divide",
+              "The remainder is too big",
+              "5 × 3 is equal to 20",
+              "Nothing, it is correct"
+            ],
+            "correct_answer": "The remainder is too big"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- Pagsusunod-sunod: **una, pagkatapos, sumunod, sa huli**\n- Pag-iisa-isa: **halimbawa, gaya ng, tulad ng**\n- Pagpapaliwanag: **dahil, sapagkat, kaya**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang HINDI pananda ng pagsusunod-sunod?",
+            "options": [
+              "una",
+              "sumunod",
+              "maganda",
+              "sa huli"
+            ],
+            "correct_answer": "maganda"
+          },
+          {
+            "question": "Anong pananda ang ginagamit sa pinakaunang hakbang?",
+            "options": [
+              "Sa wakas",
+              "Una sa lahat",
+              "Kaya naman ngayon",
+              "Dahil dito"
+            ],
+            "correct_answer": "Una sa lahat"
+          },
+          {
+            "question": "\"Nagutom ang bata ___ kumain siya ng tinapay.\"",
+            "options": [
+              "gaya ng",
+              "kaya",
+              "una",
+              "saka"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "\"Maraming hayop sa bukid, ___ kalabaw, baka at kambing.\"",
+            "options": [
+              "sa huli",
+              "dahil",
+              "tulad ng",
+              "una"
+            ],
+            "correct_answer": "tulad ng"
+          },
+          {
+            "question": "\"Hindi nakapasok si Ben ___ may lagnat siya.\"",
+            "options": [
+              "kaya",
+              "sapagkat",
+              "una",
+              "tulad ng"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "(1) Ilagay sa sobre ang liham. (2) Isulat ang liham. (3) Ihulog sa koreo. Ano ang tamang ayos?",
+            "options": [
+              "1, 2, 3",
+              "2, 1, 3",
+              "3, 1, 2",
+              "2, 3, 1"
+            ],
+            "correct_answer": "2, 1, 3"
+          },
+          {
+            "question": "Anong pananda ang angkop sa gitnang hakbang?",
+            "options": [
+              "Una",
+              "Sa huli",
+              "Sumunod",
+              "Gaya ng"
+            ],
+            "correct_answer": "Sumunod"
+          },
+          {
+            "question": "Aling pangungusap ang nagpapaliwanag ng dahilan?",
+            "options": [
+              "Una, maligo ka muna.",
+              "Basa ang daan dahil umulan.",
+              "Tulad ng mangga ang hugis nito.",
+              "Sa huli, matulog ka na."
+            ],
+            "correct_answer": "Basa ang daan dahil umulan."
+          },
+          {
+            "question": "Sa isang resipe, anong pananda ang karaniwang kasunod ng \"Una\"?",
+            "options": [
+              "Kaya",
+              "Pagkatapos",
+              "Halimbawa",
+              "Sa huli"
+            ],
+            "correct_answer": "Pagkatapos"
+          },
+          {
+            "question": "Aling salita ang hudyat ng pag-iisa-isa o pagbibigay ng halimbawa?",
+            "options": [
+              "kaya",
+              "sa huli",
+              "halimbawa",
+              "sumunod dito"
+            ],
+            "correct_answer": "halimbawa"
+          },
+          {
+            "question": "\"Sa huli, naligo ako. Una, naglaro ako. Pagkatapos, kumain ako.\" Ano ang IKALAWANG ginawa?",
+            "options": [
+              "naglaro",
+              "naligo",
+              "kumain",
+              "natulog"
+            ],
+            "correct_answer": "kumain"
+          },
+          {
+            "question": "Anong pananda ang gagamitin para ipakita ang sanhi o dahilan?",
+            "options": [
+              "una",
+              "dahil",
+              "sa huli",
+              "saka"
+            ],
+            "correct_answer": "dahil"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Types of weather: sunny, cloudy, rainy, windy, stormy\n- Weather can change **within a day**; charts help us see **patterns**\n- Tools: thermometer, rain gauge, wind vane\n\nGreat weather watching! 🌟",
+        "quiz": [
+          {
+            "question": "What does a thermometer measure?",
+            "options": [
+              "how much rain fell",
+              "how hot or cold it is",
+              "where the wind blows",
+              "how tall clouds are"
+            ],
+            "correct_answer": "how hot or cold it is"
+          },
+          {
+            "question": "Which one is NOT a type of weather?",
+            "options": [
+              "sunny",
+              "rainy",
+              "earthquake",
+              "windy"
+            ],
+            "correct_answer": "earthquake"
+          },
+          {
+            "question": "The sky is clear and the sun is bright. What is the weather?",
+            "options": [
+              "stormy",
+              "sunny",
+              "rainy",
+              "foggy"
+            ],
+            "correct_answer": "sunny"
+          },
+          {
+            "question": "Why check the weather before a school trip?",
+            "options": [
+              "to make it rain",
+              "to plan and stay safe",
+              "to change the season",
+              "to see the stars at noon"
+            ],
+            "correct_answer": "to plan and stay safe"
+          },
+          {
+            "question": "A chart shows ☀️ on 4 days and 🌧️ on 1 day. Which weather was more common?",
+            "options": [
+              "rainy days",
+              "windy days",
+              "sunny days",
+              "foggy days"
+            ],
+            "correct_answer": "sunny days"
+          },
+          {
+            "question": "There is lightning outside. Where is the safest place to be?",
+            "options": [
+              "under a tall tree",
+              "inside a building",
+              "in an open field",
+              "in a swimming pool"
+            ],
+            "correct_answer": "inside a building"
+          },
+          {
+            "question": "What does a rain gauge measure?",
+            "options": [
+              "how hot it is",
+              "how much rain fell",
+              "the wind direction",
+              "the cloud color"
+            ],
+            "correct_answer": "how much rain fell"
+          },
+          {
+            "question": "Which clothes are best for a hot, sunny day?",
+            "options": [
+              "a thick wool jacket",
+              "light cotton clothes",
+              "rain boots and a coat",
+              "a warm winter scarf"
+            ],
+            "correct_answer": "light cotton clothes"
+          },
+          {
+            "question": "Changes in the weather can affect ___.",
+            "options": [
+              "the color of the sun",
+              "our daily activities",
+              "the number of days",
+              "the size of the moon"
+            ],
+            "correct_answer": "our daily activities"
+          },
+          {
+            "question": "It has rained hard for 3 days. What might happen to low places?",
+            "options": [
+              "They may flood",
+              "They get drier",
+              "They get hotter",
+              "Nothing at all"
+            ],
+            "correct_answer": "They may flood"
+          },
+          {
+            "question": "The thermometer showed 25°C in the morning and 32°C at noon. What happened?",
+            "options": [
+              "It got colder",
+              "It got warmer",
+              "It stayed the same",
+              "It began to snow"
+            ],
+            "correct_answer": "It got warmer"
+          },
+          {
+            "question": "Why is a typhoon dangerous?",
+            "options": [
+              "a cool, gentle breeze",
+              "clear skies and sunshine",
+              "strong winds and heavy rain",
+              "small, white, fluffy clouds"
+            ],
+            "correct_answer": "strong winds and heavy rain"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Ang **Panatang Makabayan** ay pangako ng pagmamahal sa bayan\n- Ang mamamayang makabayan ay **naglilingkod, nag-aaral at nagdarasal**\n- Ito ay **gabay** sa mabuting kilos araw-araw\n\nMabuhay ang batang Pilipino! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dapat nating maramdaman habang binibigkas ang panata?",
+            "options": [
+              "pagkabagot at antok",
+              "pagmamalaki at paggalang",
+              "galit at inis sa iba",
+              "takot at kaba sa harap ng guro"
+            ],
+            "correct_answer": "pagmamalaki at paggalang"
+          },
+          {
+            "question": "Ang panata ay isang ___.",
+            "options": [
+              "laro",
+              "pangako",
+              "awit-pambata",
+              "palaisipan"
+            ],
+            "correct_answer": "pangako"
+          },
+          {
+            "question": "Paano maipapakita ang \"Iniibig ko ang Pilipinas\"?",
+            "options": [
+              "Pagsira sa pampublikong lugar",
+              "Pagtangkilik sa sariling produkto",
+              "Pagtatapon ng kalat sa ilog",
+              "Pagtawa sa kultura ng iba"
+            ],
+            "correct_answer": "Pagtangkilik sa sariling produkto"
+          },
+          {
+            "question": "Ayon sa panata, ano ang tawag natin sa Pilipinas?",
+            "options": [
+              "aking lupang sinilangan",
+              "aking paaralan lamang",
+              "aking palaruan",
+              "ibang bansa"
+            ],
+            "correct_answer": "aking lupang sinilangan"
+          },
+          {
+            "question": "Ang \"Diringgin ko ang payo ng aking magulang\" ay pagpapakita ng ___.",
+            "options": [
+              "pagsuway",
+              "pagsunod",
+              "pagmamalaki",
+              "pag-iwas"
+            ],
+            "correct_answer": "pagsunod"
+          },
+          {
+            "question": "Aling kilos ang tumutupad sa \"Susundin ko ang tuntunin ng paaralan\"?",
+            "options": [
+              "Pagtakbo sa pasilyo habang may klase",
+              "Pagpila nang maayos sa kantina",
+              "Pagsulat sa pader ng silid-aralan",
+              "Pagsingit sa pila ng kaklase"
+            ],
+            "correct_answer": "Pagpila nang maayos sa kantina"
+          },
+          {
+            "question": "Ayon sa panata, tinutulungan tayo ng bayan na maging ___.",
+            "options": [
+              "tamad, mahina at malungkot",
+              "malakas, masipag at marangal",
+              "maingay, magulo at mainipin",
+              "mayabang, madamot at magalit"
+            ],
+            "correct_answer": "malakas, masipag at marangal"
+          },
+          {
+            "question": "Bilang batang Pilipino, paano ka maglilingkod sa bayan?",
+            "options": [
+              "Tutulong sa abot ng kaya",
+              "Maghihintay munang tumanda",
+              "Iiwan ang gawain sa iba",
+              "Magrereklamo sa lahat"
+            ],
+            "correct_answer": "Tutulong sa abot ng kaya"
+          },
+          {
+            "question": "Bakit tumatayo nang tuwid habang binibigkas ang panata?",
+            "options": [
+              "Para hindi antukin",
+              "Tanda ito ng paggalang",
+              "Utos lamang ito ng aming guro",
+              "Para makita ng iba"
+            ],
+            "correct_answer": "Tanda ito ng paggalang"
+          },
+          {
+            "question": "Nakalimutan ng kapatid mo ang takdang-aralin. Aling bahagi ng panata ang dapat niyang alalahanin?",
+            "options": [
+              "nag-aaral nang buong katapatan",
+              "kinukupkop ako at tinutulungan",
+              "tahanan ng aking lahi",
+              "aking lupang sinilangan"
+            ],
+            "correct_answer": "nag-aaral nang buong katapatan"
+          },
+          {
+            "question": "Bata ka pa. Paano mo maisasabuhay ang panata ngayon?",
+            "options": [
+              "Maging mabuting anak at mag-aaral",
+              "Maghintay na maging pinuno",
+              "Sumunod lang kapag may premyo",
+              "Gawin lang kapag may nakatingin sa akin"
+            ],
+            "correct_answer": "Maging mabuting anak at mag-aaral"
+          },
+          {
+            "question": "Alin ang HINDI bahagi ng Panatang Makabayan?",
+            "options": [
+              "Iniibig ko ang Pilipinas",
+              "Diringgin ko ang payo ng aking magulang",
+              "Maglalaro ako buong araw",
+              "Susundin ko ang tuntunin ng paaralan"
+            ],
+            "correct_answer": "Maglalaro ako buong araw"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- **Backspace** erases left, **Delete** erases right\n- **Arrow keys** move the cursor, **Enter** makes a new line\n- **Shift** for one capital, **Caps Lock** for all capitals\n- **Ctrl + Z** = undo\n\nYou're a keyboard pro! 🌟",
+        "quiz": [
+          {
+            "question": "Pressing Backspace removes ___.",
+            "options": [
+              "the whole document",
+              "the letter before the cursor",
+              "the letter after the cursor",
+              "the last saved file"
+            ],
+            "correct_answer": "the letter before the cursor"
+          },
+          {
+            "question": "Which key makes a new paragraph?",
+            "options": [
+              "Shift",
+              "Ctrl",
+              "Enter",
+              "Alt"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "To type \"Manila\" with a capital M, which key do you hold?",
+            "options": [
+              "Tab",
+              "Shift",
+              "Esc",
+              "Delete"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "Which way does the ← key move the cursor?",
+            "options": [
+              "to the right",
+              "to the left",
+              "up one line",
+              "down one line"
+            ],
+            "correct_answer": "to the left"
+          },
+          {
+            "question": "Which shortcut means UNDO?",
+            "options": [
+              "Ctrl + C",
+              "Ctrl + S",
+              "Ctrl + Z",
+              "Ctrl + P"
+            ],
+            "correct_answer": "Ctrl + Z"
+          },
+          {
+            "question": "Caps Lock is ON and you type \"hello\". What appears?",
+            "options": [
+              "hello",
+              "HELLO",
+              "Hello",
+              "hELLO"
+            ],
+            "correct_answer": "HELLO"
+          },
+          {
+            "question": "The cursor is between \"ca\" and \"t\" in \"cat\". You press Delete. What is left?",
+            "options": [
+              "at",
+              "ct",
+              "ca",
+              "cat"
+            ],
+            "correct_answer": "ca"
+          },
+          {
+            "question": "You typed \"mydog\". What should go between \"my\" and \"dog\"?",
+            "options": [
+              "a comma",
+              "a space",
+              "a capital",
+              "a new line"
+            ],
+            "correct_answer": "a space"
+          },
+          {
+            "question": "Why close a program the right way before shutting down?",
+            "options": [
+              "so the screen gets brighter",
+              "so your work is saved safely",
+              "so the mouse moves faster",
+              "so the keyboard gets cleaner"
+            ],
+            "correct_answer": "so your work is saved safely"
+          },
+          {
+            "question": "You typed \"I lik mangoes.\" What is the FASTEST way to fix it?",
+            "options": [
+              "Delete it all and retype",
+              "Move with arrows, type e",
+              "Press Enter many times",
+              "Turn the computer off"
+            ],
+            "correct_answer": "Move with arrows, type e"
+          },
+          {
+            "question": "Which key moves the cursor UP one line?",
+            "options": [
+              "↓ down arrow",
+              "→ right arrow",
+              "↑ up arrow",
+              "← left arrow"
+            ],
+            "correct_answer": "↑ up arrow"
+          },
+          {
+            "question": "Your friend clicks the mouse many times to move one letter. What tip can you share?",
+            "options": [
+              "Press the power button",
+              "Use the arrow keys",
+              "Hold the Caps Lock key",
+              "Unplug the mouse"
+            ],
+            "correct_answer": "Use the arrow keys"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Ang alituntunin ng barangay ay para sa **kaligtasan, kaayusan at kapayapaan**\n- Ang pagsunod ay **pakikiisa**\n- Maging **mabuting halimbawa** sa kapuwa\n\nIpagpatuloy ang mabuting gawi! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng alituntunin ng barangay?",
+            "options": [
+              "Magkaroon ng gulo",
+              "Mapanatili ang kaayusan",
+              "Takutin ang mga bata",
+              "Pagbawalan ang paglalaro"
+            ],
+            "correct_answer": "Mapanatili ang kaayusan"
+          },
+          {
+            "question": "Alin ang TAMANG gawin sa alagang aso ayon sa barangay?",
+            "options": [
+              "Hayaang gumala sa kalye",
+              "Itali at pabakunahan",
+              "Pakainin ng tsokolate",
+              "Iwan sa labas buong gabi"
+            ],
+            "correct_answer": "Itali at pabakunahan"
+          },
+          {
+            "question": "Lagpas na sa oras ng curfew. Nasa labas pa si Rico. Ano ang dapat niyang gawin?",
+            "options": [
+              "Maglaro pa nang matagal",
+              "Umuwi na agad sa bahay",
+              "Magtago sa likod ng puno",
+              "Tumambay sa tindahan"
+            ],
+            "correct_answer": "Umuwi na agad sa bahay"
+          },
+          {
+            "question": "Sino ang namumuno sa paggawa ng alituntunin ng barangay?",
+            "options": [
+              "ang mga bata",
+              "ang kapitan at kagawad",
+              "ang mga turista",
+              "ang mga drayber"
+            ],
+            "correct_answer": "ang kapitan at kagawad"
+          },
+          {
+            "question": "Ano ang tawag sa pakikipagtulungan sa iba para sa kabutihan ng lahat?",
+            "options": [
+              "pagsuway",
+              "pakikiisa",
+              "pag-iwas",
+              "pagmamadali"
+            ],
+            "correct_answer": "pakikiisa"
+          },
+          {
+            "question": "Bawal magtapon ng basura sa kanal. Bakit?",
+            "options": [
+              "Para mas maraming langaw",
+              "Para hindi bumara at bumaha",
+              "Para mag-amoy ang paligid",
+              "Para may mapulot ang ibang tao sa kanal"
+            ],
+            "correct_answer": "Para hindi bumara at bumaha"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagsunod sa alituntunin?",
+            "options": [
+              "Pagsulat sa pader ng barangay hall",
+              "Pagtawid sa tamang tawiran",
+              "Pagkakalat sa plaza",
+              "Pag-iingay sa gabi"
+            ],
+            "correct_answer": "Pagtawid sa tamang tawiran"
+          },
+          {
+            "question": "Ano ang maaaring mangyari kapag lahat ay sumusunod sa alituntunin?",
+            "options": [
+              "Mapayapa ang barangay",
+              "Magulo ang barangay",
+              "Marumi ang barangay",
+              "Malungkot ang barangay"
+            ],
+            "correct_answer": "Mapayapa ang barangay"
+          },
+          {
+            "question": "Nakita mong may batang naglalaro sa gitna ng kalsada. Ano ang sasabihin mo?",
+            "options": [
+              "\"Sige, maglaro ka pa riyan!\"",
+              "\"Delikado diyan, lumipat tayo.\"",
+              "\"Wala akong pakialam sa iyo.\"",
+              "\"Isasama mo ba ako riyan?\""
+            ],
+            "correct_answer": "\"Delikado diyan, lumipat tayo.\""
+          },
+          {
+            "question": "Bakit dapat ilabas ang basura sa tamang araw lamang?",
+            "options": [
+              "Para hindi ito kalatin ng hayop",
+              "Para may laruan ang mga bata sa kalye",
+              "Para mas mabigat ang trak",
+              "Para mapuno ang kalsada"
+            ],
+            "correct_answer": "Para hindi ito kalatin ng hayop"
+          },
+          {
+            "question": "Paano mo hihikayatin ang kapatid na sundin ang alituntunin?",
+            "options": [
+              "Sisigawan ko siya",
+              "Ipakikita kong sumusunod ako",
+              "Isusumbong ko siya agad kay Nanay",
+              "Hahayaan ko na lang siya"
+            ],
+            "correct_answer": "Ipakikita kong sumusunod ako"
+          },
+          {
+            "question": "Alin ang HINDI alituntunin ng barangay?",
+            "options": [
+              "Bawal magkalat sa kalye",
+              "Bawal mag-ingay sa gabi",
+              "Bawal magbasa ng aklat",
+              "Bawal ang aso sa kalye"
+            ],
+            "correct_answer": "Bawal magbasa ng aklat"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2266 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-28",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔎 English — Researching an Indigenous Group\n\nThe Philippines has more than **100 Indigenous Peoples** (IPs), each with its own **culture**! 🇵🇭\n\n## 🧑‍🤝‍🧑 Examples\n- **Ifugao** — rice terraces in the Cordillera\n- **T'boli** — T'nalak cloth, Lake Sebu\n- **Mangyan** — Mindoro, **Surat Mangyan** script\n- **Aeta** — Zambales and Pampanga, skilled in forest life\n- **Badjao** — sea people of Mindanao\n\n## 📝 Research Steps\n1. **Choose** a group and form **questions** (Where? What do they eat? What crafts?)\n2. **Find sources** — books, encyclopedias, trusted websites (.gov, .edu), interviews\n3. **Take notes** in your own words\n4. **Organize** facts by topic\n5. **List sources** at the end\n\n## 🤝 Be Respectful\nUse **respectful words** and avoid **stereotypes**.\n\n**Key words:** Indigenous Peoples, source, notes, culture, stereotype",
+        "quiz": [
+          {
+            "question": "What should you do first when researching?",
+            "options": [
+              "choose a topic and form questions",
+              "write the ending",
+              "list the sources first",
+              "draw the cover"
+            ],
+            "correct_answer": "choose a topic and form questions"
+          },
+          {
+            "question": "Which group is known for the rice terraces in the Cordillera?",
+            "options": [
+              "Ifugao",
+              "Badjao",
+              "T'boli",
+              "Aeta"
+            ],
+            "correct_answer": "Ifugao"
+          },
+          {
+            "question": "Which group weaves the T'nalak cloth?",
+            "options": [
+              "T'boli",
+              "Ifugao",
+              "Mangyan",
+              "Badjao"
+            ],
+            "correct_answer": "T'boli"
+          },
+          {
+            "question": "Which group is known as sea people?",
+            "options": [
+              "Badjao",
+              "Ifugao",
+              "Aeta",
+              "Mangyan"
+            ],
+            "correct_answer": "Badjao"
+          },
+          {
+            "question": "Which group has the Surat Mangyan script?",
+            "options": [
+              "Mangyan",
+              "T'boli",
+              "Ifugao",
+              "Aeta"
+            ],
+            "correct_answer": "Mangyan"
+          },
+          {
+            "question": "Which is a trusted source for research?",
+            "options": [
+              "an encyclopedia",
+              "a random comment online",
+              "a rumor from a friend",
+              "a joke video"
+            ],
+            "correct_answer": "an encyclopedia"
+          },
+          {
+            "question": "How should you write your notes?",
+            "options": [
+              "in your own words",
+              "copied word for word",
+              "in secret code",
+              "without any order"
+            ],
+            "correct_answer": "in your own words"
+          },
+          {
+            "question": "What should you list at the end of your report?",
+            "options": [
+              "your sources",
+              "your favorite songs",
+              "your friends' names",
+              "your password"
+            ],
+            "correct_answer": "your sources"
+          },
+          {
+            "question": "What is a stereotype?",
+            "options": [
+              "an unfair idea that all people in a group are the same",
+              "a true fact from a book",
+              "a kind of music player",
+              "a type of research tool"
+            ],
+            "correct_answer": "an unfair idea that all people in a group are the same"
+          },
+          {
+            "question": "Which website ending is often trusted for facts?",
+            "options": [
+              ".gov",
+              ".fun",
+              ".xyz",
+              ".lol"
+            ],
+            "correct_answer": ".gov"
+          },
+          {
+            "question": "Why should you organize facts by topic?",
+            "options": [
+              "so your report is clear and easy to follow",
+              "so it looks messy",
+              "so it is longer",
+              "so no one reads it and puts readers to sleep"
+            ],
+            "correct_answer": "so your report is clear and easy to follow"
+          },
+          {
+            "question": "Which is a respectful way to describe an Indigenous group?",
+            "options": [
+              "They have a rich culture and traditions.",
+              "They are strange and funny.",
+              "They are all the same and know nothing about the world.",
+              "They don't know anything."
+            ],
+            "correct_answer": "They have a rich culture and traditions."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📊 Mathematics — Mean (Average)\n\nThe **mean** (or **average**) is the **fair share** of a set of numbers. ⚖️\n\n## 🧮 How to Find the Mean\n1. **Add** all the numbers\n2. **Divide** by **how many** numbers there are\n\n## 📖 Example\nScores: 8, 9, 7, 10, 6\n- Sum: 8 + 9 + 7 + 10 + 6 = **40**\n- Count: **5**\n- Mean: 40 ÷ 5 = **8**\n\n## 🔍 Missing Number\nThe mean of 3 numbers is 6. Two are 5 and 7. The third?\n- Total = 6 × 3 = 18 → 18 − 5 − 7 = **6**\n\n**Key words:** mean, average, sum, divide, data",
+        "quiz": [
+          {
+            "question": "What is another name for the mean?",
+            "options": [
+              "average",
+              "total",
+              "difference",
+              "product"
+            ],
+            "correct_answer": "average"
+          },
+          {
+            "question": "What is the first step in finding the mean?",
+            "options": [
+              "add all the numbers",
+              "divide the first number",
+              "multiply all the numbers",
+              "pick the biggest number"
+            ],
+            "correct_answer": "add all the numbers"
+          },
+          {
+            "question": "After adding, what do you divide by?",
+            "options": [
+              "how many numbers there are",
+              "the biggest number",
+              "the smallest number",
+              "10 every time"
+            ],
+            "correct_answer": "how many numbers there are"
+          },
+          {
+            "question": "Find the mean: 4, 6, 8",
+            "options": [
+              "6",
+              "18",
+              "4",
+              "8"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Find the mean: 10, 20, 30, 40",
+            "options": [
+              "25",
+              "100",
+              "20",
+              "30"
+            ],
+            "correct_answer": "25"
+          },
+          {
+            "question": "Find the mean: 5, 5, 5, 5",
+            "options": [
+              "5",
+              "20",
+              "4",
+              "10"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "The scores are 7, 8, 9. What is the mean?",
+            "options": [
+              "8",
+              "24",
+              "7",
+              "9"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Find the mean: 12, 15, 18",
+            "options": [
+              "15",
+              "45",
+              "12",
+              "18"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Ana saved ₱20, ₱30 and ₱40 in three weeks. What is her average savings per week?",
+            "options": [
+              "₱30",
+              "₱90",
+              "₱20",
+              "₱40"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "The mean of 2 numbers is 9. What is their sum?",
+            "options": [
+              "18",
+              "9",
+              "4.5",
+              "11"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "The mean of 3 numbers is 10. Two numbers are 8 and 12. What is the third?",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "8"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Find the mean: 3, 7, 5, 9, 6",
+            "options": [
+              "6",
+              "30",
+              "5",
+              "7"
+            ],
+            "correct_answer": "6"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📝 Filipino — Request Form (Pormularyo ng Kahilingan)\n\nAng **request form** ay **pormularyo** na pinupunan para **humiling** ng serbisyo, dokumento o gamit. 📄\n\n## 🧩 Karaniwang Bahagi\n- **Pangalan** (Apelyido, Pangalan, Gitnang Inisyal)\n- **Petsa**\n- **Baitang at Seksiyon**\n- **Hinihiling** (hal., hiram na aklat, sertipiko)\n- **Layunin / Dahilan**\n- **Lagda** ng humihiling at ng **nag-apruba**\n\n## ✅ Mga Tip sa Pagpuno\n- **Basahin muna** ang buong form\n- Sumulat nang **malinaw** — gumamit ng **malalaking titik** kung hinihingi\n- **Huwag laktawan** ang kailangang bahagi\n- **Suriin** bago ipasa\n\n## 📖 Halimbawa\nRequest form para **humiram ng aklat** sa silid-aklatan.\n\n**Mahahalagang salita:** pormularyo, kahilingan, lagda, layunin",
+        "quiz": [
+          {
+            "question": "Ano ang request form?",
+            "options": [
+              "pormularyong pinupunan para humiling ng serbisyo o gamit",
+              "isang uri ng tula",
+              "isang liham sa kaibigan",
+              "isang talaarawan"
+            ],
+            "correct_answer": "pormularyong pinupunan para humiling ng serbisyo o gamit"
+          },
+          {
+            "question": "Ano ang dapat gawin bago punan ang form?",
+            "options": [
+              "basahin muna ang buong form",
+              "pumirma agad",
+              "ipasa agad",
+              "itapon ang form bago pa man ito basahin"
+            ],
+            "correct_answer": "basahin muna ang buong form"
+          },
+          {
+            "question": "Paano isinusulat ang pangalan sa maraming form?",
+            "options": [
+              "Apelyido, Pangalan, Gitnang Inisyal",
+              "palayaw lang",
+              "pangalan ng magulang",
+              "pangalan ng paaralan kung saan ka nag-aaral ngayon"
+            ],
+            "correct_answer": "Apelyido, Pangalan, Gitnang Inisyal"
+          },
+          {
+            "question": "Saan isinusulat ang dahilan ng kahilingan?",
+            "options": [
+              "sa Layunin o Dahilan",
+              "sa Petsa",
+              "sa Lagda",
+              "sa Baitang at Seksiyon sa itaas ng form"
+            ],
+            "correct_answer": "sa Layunin o Dahilan"
+          },
+          {
+            "question": "Ano ang lagda?",
+            "options": [
+              "pirma ng tao",
+              "petsa",
+              "address",
+              "numero ng telepono"
+            ],
+            "correct_answer": "pirma ng tao"
+          },
+          {
+            "question": "Ano ang dapat gawin bago ipasa ang form?",
+            "options": [
+              "suriin kung kumpleto at tama",
+              "itupi nang maliit",
+              "guhitan",
+              "ipakita lang sa kaibigan para makopya niya ang sagot mo"
+            ],
+            "correct_answer": "suriin kung kumpleto at tama"
+          },
+          {
+            "question": "Kung hinihingi ang malalaking titik, paano ka susulat?",
+            "options": [
+              "sa malalaking titik (ALL CAPS)",
+              "sa maliliit na titik",
+              "sa kursiba lang",
+              "gamit ang mga larawan at mga guhit na makukulay"
+            ],
+            "correct_answer": "sa malalaking titik (ALL CAPS)"
+          },
+          {
+            "question": "Alin ang halimbawa ng paggamit ng request form?",
+            "options": [
+              "paghiram ng aklat sa silid-aklatan",
+              "pagsulat ng tula",
+              "pagkanta sa programa",
+              "paglalaro sa labas kasama ang mga kaklase tuwing recess"
+            ],
+            "correct_answer": "paghiram ng aklat sa silid-aklatan"
+          },
+          {
+            "question": "Bakit hindi dapat laktawan ang kailangang bahagi?",
+            "options": [
+              "maaaring hindi maaprubahan ang kahilingan",
+              "para mas mabilis matapos",
+              "para gumanda ang form at mukhang mas makulay at maganda",
+              "walang dahilan"
+            ],
+            "correct_answer": "maaaring hindi maaprubahan ang kahilingan"
+          },
+          {
+            "question": "Sino ang pumipirma bilang nag-apruba?",
+            "options": [
+              "ang taong may kapangyarihang pumayag, gaya ng guro o librarian",
+              "ang kaibigan mo",
+              "ang kapatid mong bunso",
+              "kahit sinong dumaan"
+            ],
+            "correct_answer": "ang taong may kapangyarihang pumayag, gaya ng guro o librarian"
+          },
+          {
+            "question": "Paano dapat sumulat sa form?",
+            "options": [
+              "malinaw at maayos",
+              "pabalbal at magulo",
+              "gamit ang lapis na halos hindi makita",
+              "sa likod lang ng papel"
+            ],
+            "correct_answer": "malinaw at maayos"
+          },
+          {
+            "question": "Ano ang isinusulat sa bahaging \"Hinihiling\"?",
+            "options": [
+              "ang bagay o serbisyong kailangan",
+              "ang paboritong pagkain",
+              "ang pangalan ng alaga",
+              "ang lagay ng panahon sa araw ng pagpuno ng form"
+            ],
+            "correct_answer": "ang bagay o serbisyong kailangan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌍 Science — Earth's Rotation: Day and Night\n\n## 🔄 Rotation\n- Earth **spins** on its **axis** — an imaginary line from the **North Pole** to the **South Pole**\n- One full spin = **about 24 hours** (one day)\n- Earth spins from **west to east**\n\n## ☀️🌙 Day and Night\n- The side **facing the Sun** has **day**\n- The side **facing away** has **night**\n- That's why the Sun **seems** to rise in the **east** and set in the **west**\n\n## 🕐 Time Zones\nBecause Earth spins, places have **different times**.\n- When it's **noon** in Manila, it may be **night** in New York!\n\n## 🔁 Rotation vs. Revolution\n- **Rotation** — spinning on its axis (**1 day**)\n- **Revolution** — going **around the Sun** (**1 year**)\n\n**Key words:** rotation, axis, revolution, time zone",
+        "quiz": [
+          {
+            "question": "What is Earth's rotation?",
+            "options": [
+              "Earth spinning on its axis",
+              "Earth going around the Sun",
+              "the Moon going around Earth",
+              "the Sun spinning"
+            ],
+            "correct_answer": "Earth spinning on its axis"
+          },
+          {
+            "question": "What is Earth's axis?",
+            "options": [
+              "an imaginary line from the North Pole to the South Pole",
+              "a real metal pole",
+              "the equator",
+              "a road on the map"
+            ],
+            "correct_answer": "an imaginary line from the North Pole to the South Pole"
+          },
+          {
+            "question": "How long does one full rotation take?",
+            "options": [
+              "about 24 hours",
+              "about 1 week",
+              "about 1 month",
+              "about 1 year or more, depending on the season"
+            ],
+            "correct_answer": "about 24 hours"
+          },
+          {
+            "question": "In which direction does Earth rotate?",
+            "options": [
+              "west to east",
+              "east to west",
+              "north to south",
+              "south to north"
+            ],
+            "correct_answer": "west to east"
+          },
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "Earth's rotation",
+              "Earth's revolution",
+              "the Moon's phases",
+              "the clouds moving"
+            ],
+            "correct_answer": "Earth's rotation"
+          },
+          {
+            "question": "What is revolution?",
+            "options": [
+              "Earth going around the Sun",
+              "Earth spinning on its axis",
+              "the Sun going around Earth",
+              "the Moon spinning"
+            ],
+            "correct_answer": "Earth going around the Sun"
+          },
+          {
+            "question": "How long does one revolution take?",
+            "options": [
+              "about 1 year",
+              "about 24 hours",
+              "about 1 week",
+              "about 1 month"
+            ],
+            "correct_answer": "about 1 year"
+          },
+          {
+            "question": "Why does the Sun seem to rise in the east?",
+            "options": [
+              "Earth spins from west to east",
+              "the Sun moves east to west around Earth",
+              "the wind blows the Sun",
+              "the Moon pushes the Sun"
+            ],
+            "correct_answer": "Earth spins from west to east"
+          },
+          {
+            "question": "Why do places have different times?",
+            "options": [
+              "Earth rotates, so different places face the Sun at different times",
+              "clocks are broken",
+              "the Sun stops moving",
+              "people choose any time they like"
+            ],
+            "correct_answer": "Earth rotates, so different places face the Sun at different times"
+          },
+          {
+            "question": "When it is daytime in the Philippines, what is it on the opposite side of Earth?",
+            "options": [
+              "nighttime",
+              "also daytime",
+              "always noon",
+              "always sunrise"
+            ],
+            "correct_answer": "nighttime"
+          },
+          {
+            "question": "Which side of Earth has day?",
+            "options": [
+              "the side facing the Sun",
+              "the side facing away",
+              "only the North Pole",
+              "only the oceans and the deserts"
+            ],
+            "correct_answer": "the side facing the Sun"
+          },
+          {
+            "question": "What would happen if Earth stopped rotating?",
+            "options": [
+              "one side would have very long day and the other very long night",
+              "nothing would change",
+              "Earth would get bigger",
+              "the Moon would disappear"
+            ],
+            "correct_answer": "one side would have very long day and the other very long night"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# ⚔️ Araling Panlipunan — Mga Unang Labanan ng Himagsikan\n\nMatapos ang **Sigaw ng Pugad Lawin**, sumiklab ang mga **unang labanan** noong **1896**! 🇵🇭\n\n## ⚔️ Mga Labanan\n- **Labanan sa San Juan del Monte** (Agosto 30, 1896) — pinamunuan ni **Andres Bonifacio**; nilusob ang **imbakan ng pulbura**; tinatawag ding **Labanan sa Pinaglabanan**\n- **Pag-aalsa sa Cavite** — nagtagumpay ang mga **Magdalo** at **Magdiwang**\n- **Labanan sa Binakayan at Dalahican** (Nobyembre 1896) — malaking **tagumpay** ni **Emilio Aguinaldo**\n\n## 🏴 Pagkatapos ng San Juan del Monte\n- Nagpahayag ang Espanya ng **batas militar** sa **8 lalawigan**\n- Ang **8 sinag ng araw** sa watawat ay para sa mga lalawigang ito\n\n## 💡 Kahalagahan\nIpinakita ang **tapang** ng mga Pilipino kahit **kulang sa armas**.\n\n**Mahahalagang salita:** labanan, Katipunero, batas militar, Magdalo, Magdiwang",
+        "quiz": [
+          {
+            "question": "Sino ang namuno sa Labanan sa San Juan del Monte?",
+            "options": [
+              "Andres Bonifacio",
+              "Emilio Aguinaldo",
+              "Jose Rizal",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Kailan naganap ang Labanan sa San Juan del Monte?",
+            "options": [
+              "Agosto 30, 1896",
+              "Hunyo 12, 1898",
+              "Disyembre 30, 1896",
+              "Nobyembre 30, 1863"
+            ],
+            "correct_answer": "Agosto 30, 1896"
+          },
+          {
+            "question": "Ano ang nilusob ng mga Katipunero sa San Juan del Monte?",
+            "options": [
+              "imbakan ng pulbura",
+              "palengke",
+              "simbahan",
+              "paaralan"
+            ],
+            "correct_answer": "imbakan ng pulbura"
+          },
+          {
+            "question": "Ano pa ang tawag sa Labanan sa San Juan del Monte?",
+            "options": [
+              "Labanan sa Pinaglabanan",
+              "Labanan sa Mactan",
+              "Labanan sa Tirad Pass",
+              "Labanan sa Bataan"
+            ],
+            "correct_answer": "Labanan sa Pinaglabanan"
+          },
+          {
+            "question": "Saang lalawigan unang nagtagumpay nang malaki ang mga Katipunero?",
+            "options": [
+              "Cavite",
+              "Ilocos",
+              "Cebu",
+              "Davao"
+            ],
+            "correct_answer": "Cavite"
+          },
+          {
+            "question": "Sino ang nanalo sa Labanan sa Binakayan at Dalahican?",
+            "options": [
+              "Emilio Aguinaldo",
+              "Andres Bonifacio",
+              "mga Amerikano",
+              "mga Hapones"
+            ],
+            "correct_answer": "Emilio Aguinaldo"
+          },
+          {
+            "question": "Ano ang dalawang pangkat ng Katipunan sa Cavite?",
+            "options": [
+              "Magdalo at Magdiwang",
+              "Maharlika at Timawa",
+              "Pula at Asul",
+              "Silangan at Kanluran"
+            ],
+            "correct_answer": "Magdalo at Magdiwang"
+          },
+          {
+            "question": "Ilang lalawigan ang isinailalim sa batas militar noong 1896?",
+            "options": [
+              "walo",
+              "lima",
+              "sampu",
+              "tatlo"
+            ],
+            "correct_answer": "walo"
+          },
+          {
+            "question": "Ano ang sinisimbolo ng walong sinag ng araw sa watawat?",
+            "options": [
+              "ang walong lalawigang unang naghimagsik",
+              "walong bayani",
+              "walong pulo",
+              "walong buwan ng digmaan ng digmaan laban sa Espanya"
+            ],
+            "correct_answer": "ang walong lalawigang unang naghimagsik"
+          },
+          {
+            "question": "Ano ang naging hamon ng mga Katipunero sa mga labanan?",
+            "options": [
+              "kakulangan sa armas",
+              "sobrang dami ng baril",
+              "walang kalaban",
+              "sobrang dami ng pagkain"
+            ],
+            "correct_answer": "kakulangan sa armas"
+          },
+          {
+            "question": "Kailan naganap ang Labanan sa Binakayan at Dalahican?",
+            "options": [
+              "Nobyembre 1896",
+              "Agosto 1898",
+              "Enero 1899",
+              "Hulyo 1946"
+            ],
+            "correct_answer": "Nobyembre 1896"
+          },
+          {
+            "question": "Anong katangian ang ipinakita ng mga Katipunero sa mga unang labanan?",
+            "options": [
+              "katapangan kahit kulang sa armas",
+              "takot at pagsuko",
+              "katamaran",
+              "pagiging makasarili sa harap ng kalaban"
+            ],
+            "correct_answer": "katapangan kahit kulang sa armas"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🎮 EPP (ICT) — Making a Simple Game\n\nYou can make a **simple game** in **Scratch**! 🕹️\n\n## 🧩 Parts of a Game\n- **Player** sprite — you control it\n- **Goal** — what you try to do (catch apples 🍎)\n- **Score** — a **variable** that counts points\n- **Rules** — what makes you win or lose\n- **Controls** — keys or mouse\n\n## 🟧 Scratch Blocks You Need\n- **when green flag clicked** — start\n- **when right arrow key pressed** → change x by 10\n- **if touching apple then** → change score by 1\n- **set score to 0** at the start\n\n## 🔁 Test and Fix\n1. **Play** your game\n2. Find **bugs** (mistakes)\n3. **Fix** them and play again\n\n**Key words:** game, sprite, score, variable, bug, controls",
+        "quiz": [
+          {
+            "question": "What does the player sprite do in a game?",
+            "options": [
+              "it is controlled by the player",
+              "it is the background",
+              "it is the sound",
+              "it is the score shown at the top of the screen"
+            ],
+            "correct_answer": "it is controlled by the player"
+          },
+          {
+            "question": "What is a score in Scratch?",
+            "options": [
+              "a variable that counts points",
+              "a costume",
+              "a backdrop",
+              "a sound effect that plays when you win"
+            ],
+            "correct_answer": "a variable that counts points"
+          },
+          {
+            "question": "At the start of a game, what should the score be set to?",
+            "options": [
+              "0",
+              "100",
+              "10",
+              "any random number"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "Which block moves a sprite to the right?",
+            "options": [
+              "change x by 10",
+              "change y by 10",
+              "change score by 1",
+              "next costume"
+            ],
+            "correct_answer": "change x by 10"
+          },
+          {
+            "question": "Which block checks if the player caught an apple?",
+            "options": [
+              "if touching apple then",
+              "forever",
+              "say hello",
+              "wait 1 second"
+            ],
+            "correct_answer": "if touching apple then"
+          },
+          {
+            "question": "What is a bug in a game?",
+            "options": [
+              "a mistake in the code",
+              "an insect sprite",
+              "a high score",
+              "a new level you unlock after winning"
+            ],
+            "correct_answer": "a mistake in the code"
+          },
+          {
+            "question": "What should you do after making your game?",
+            "options": [
+              "play and test it",
+              "delete it right away",
+              "never play it",
+              "share it without testing"
+            ],
+            "correct_answer": "play and test it"
+          },
+          {
+            "question": "Which block makes the score go up by 1?",
+            "options": [
+              "change score by 1",
+              "set score to 0",
+              "hide",
+              "go to x: 0"
+            ],
+            "correct_answer": "change score by 1"
+          },
+          {
+            "question": "What are controls in a game?",
+            "options": [
+              "the keys or mouse used to play",
+              "the score",
+              "the background music",
+              "the title screen shown before the game begins"
+            ],
+            "correct_answer": "the keys or mouse used to play"
+          },
+          {
+            "question": "What are rules in a game?",
+            "options": [
+              "what makes you win or lose",
+              "the colors of sprites",
+              "the size of the screen",
+              "the name of the game shown on the title screen"
+            ],
+            "correct_answer": "what makes you win or lose"
+          },
+          {
+            "question": "Which block starts the game?",
+            "options": [
+              "when green flag clicked",
+              "stop all",
+              "hide",
+              "wait 1 second"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Why do game makers test their games many times?",
+            "options": [
+              "to find and fix bugs",
+              "to make the game slower",
+              "to delete sprites",
+              "to change the title"
+            ],
+            "correct_answer": "to find and fix bugs"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔌 EPP — Pagpapalit ng Sirang Saksakan (sa Gabay ng Nakatatanda)\n\nAng pagpapalit ng **saksakan (outlet)** ay gawaing **may panganib**. Gawin lamang ito **kasama at sa gabay ng nakatatanda** o **elektrisyan**! ⚠️\n\n## 🧰 Mga Kagamitan\n- **Distornilyador** (screwdriver)\n- **Long-nose pliers**\n- **Tester** (pang-alam kung may kuryente)\n- **Bagong saksakan**\n- **Electrical tape**\n\n## 📋 Mga Hakbang (kasama ang nakatatanda)\n1. **Patayin ang main switch o circuit breaker** 🛑\n2. **Gamitin ang tester** para tiyaking walang kuryente\n3. **Tanggalin** ang takip at lumang saksakan\n4. **Ikabit** ang kawad sa bagong saksakan nang tama\n5. **Ibalik** ang takip at **subukan**\n\n## ⚠️ Kaligtasan\n- **Tuyong kamay** at **tsinelas na goma**\n- **Huwag** gawin nang **mag-isa**\n\n**Mahahalagang salita:** saksakan, circuit breaker, tester, distornilyador",
+        "quiz": [
+          {
+            "question": "Sino ang dapat kasama sa pagpapalit ng saksakan?",
+            "options": [
+              "nakatatanda o elektrisyan",
+              "kapatid na bunso",
+              "kaibigan na kaedad mo",
+              "walang kailangan, gawin nang mag-isa"
+            ],
+            "correct_answer": "nakatatanda o elektrisyan"
+          },
+          {
+            "question": "Ano ang unang hakbang bago galawin ang saksakan?",
+            "options": [
+              "patayin ang main switch o circuit breaker",
+              "tanggalin agad ang takip",
+              "hawakan ang kawad",
+              "basain ang kamay"
+            ],
+            "correct_answer": "patayin ang main switch o circuit breaker"
+          },
+          {
+            "question": "Para saan ang tester?",
+            "options": [
+              "para malaman kung may kuryente",
+              "para higpitan ang tornilyo",
+              "para putulin ang kawad",
+              "para linisin ang saksakan at alikabok sa loob"
+            ],
+            "correct_answer": "para malaman kung may kuryente"
+          },
+          {
+            "question": "Anong kagamitan ang ginagamit sa pagluluwag at paghihigpit ng tornilyo?",
+            "options": [
+              "distornilyador",
+              "tester",
+              "martilyo",
+              "gunting na pamputol ng kawad"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang dapat suot sa paa habang nag-aayos ng kuryente?",
+            "options": [
+              "tsinelas na goma",
+              "walang suot",
+              "basang medyas",
+              "sapatos na bakal"
+            ],
+            "correct_answer": "tsinelas na goma"
+          },
+          {
+            "question": "Bakit dapat tuyo ang kamay?",
+            "options": [
+              "para hindi makuryente",
+              "para mas madulas",
+              "para mas mabilis",
+              "walang dahilan para basain ang kamay"
+            ],
+            "correct_answer": "para hindi makuryente"
+          },
+          {
+            "question": "Ano ang ginagamit pambalot sa dulo ng kawad?",
+            "options": [
+              "electrical tape",
+              "scotch tape",
+              "papel",
+              "dahon ng saging na tuyo"
+            ],
+            "correct_answer": "electrical tape"
+          },
+          {
+            "question": "Ano ang huling hakbang?",
+            "options": [
+              "ibalik ang takip at subukan",
+              "patayin ang breaker",
+              "tanggalin ang lumang saksakan",
+              "bumili ng tester"
+            ],
+            "correct_answer": "ibalik ang takip at subukan"
+          },
+          {
+            "question": "Bakit hindi dapat gawin nang mag-isa ng bata?",
+            "options": [
+              "mapanganib ito at kailangan ng gabay",
+              "dahil nakakapagod",
+              "dahil mahal ang saksakan",
+              "walang dahilan para gawin ito nang may kasama"
+            ],
+            "correct_answer": "mapanganib ito at kailangan ng gabay"
+          },
+          {
+            "question": "Ano ang long-nose pliers?",
+            "options": [
+              "kagamitan sa paghawak at pagbaluktot ng kawad",
+              "pang-alam ng kuryente",
+              "pambalot ng kawad",
+              "pamalit sa saksakan"
+            ],
+            "correct_answer": "kagamitan sa paghawak at pagbaluktot ng kawad"
+          },
+          {
+            "question": "Ano ang dapat gawin kung may kuryente pa ayon sa tester?",
+            "options": [
+              "huwag ituloy at patayin muna ang tamang breaker",
+              "ituloy na lang",
+              "hawakan ang kawad",
+              "basain ang saksakan"
+            ],
+            "correct_answer": "huwag ituloy at patayin muna ang tamang breaker"
+          },
+          {
+            "question": "Bakit pinapalitan ang sirang saksakan?",
+            "options": [
+              "para maiwasan ang sunog at pagkakuryente",
+              "para gumanda lang ang pader",
+              "para mas mahal ang kuryente",
+              "walang dahilan buwan-buwan sa bahay"
+            ],
+            "correct_answer": "para maiwasan ang sunog at pagkakuryente"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🎁 GMRC — Pagiging Mapagbigay\n\nAng **mapagbigay** ay **nagbabahagi** ng **oras, gamit at talento** sa iba nang **walang hinihintay na kapalit**. 💝\n\n## ✅ Mga Halimbawa\n- **Pagbabahagi** ng baon sa kaklaseng walang dala\n- **Pagbibigay** ng lumang damit at laruan sa nangangailangan\n- **Pagtuturo** sa kaklaseng nahihirapan\n- **Pagboboluntaryo** sa clean-up o relief operation\n\n## 💡 Mga Paalala\n- Magbigay nang **bukal sa loob**\n- Ibigay ang **maayos** at **malinis** pa\n- **Hindi kailangang mayaman** para maging mapagbigay\n\n## 🌟 Bunga\n- **Masaya** ang nagbibigay at tumatanggap\n- **Tumitibay** ang samahan ng pamayanan\n\n**Mahahalagang salita:** mapagbigay, pagbabahagi, bukal sa loob, boluntaryo",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng mapagbigay?",
+            "options": [
+              "nagbabahagi sa iba nang walang hinihintay na kapalit",
+              "nagbibigay para lang may kapalit",
+              "nagtatago ng gamit",
+              "humihingi palagi sa iba"
+            ],
+            "correct_answer": "nagbabahagi sa iba nang walang hinihintay na kapalit"
+          },
+          {
+            "question": "Walang baon ang kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "hatian siya ng baon mo",
+              "kainin ang baon mo sa harap niya",
+              "pagtawanan siya",
+              "sabihin sa lahat na wala siyang baon"
+            ],
+            "correct_answer": "hatian siya ng baon mo"
+          },
+          {
+            "question": "Ano ang dapat ibigay sa donasyon?",
+            "options": [
+              "maayos at malinis pa",
+              "sira at marumi",
+              "basura",
+              "mga gamit na mabaho na hindi na magagamit kahit kailan"
+            ],
+            "correct_answer": "maayos at malinis pa"
+          },
+          {
+            "question": "Paano maging mapagbigay sa talento?",
+            "options": [
+              "turuan ang kaklaseng nahihirapan",
+              "itago ang sagot",
+              "pagtawanan ang mahina",
+              "huwag tumulong kahit kailan kahit kailan sa paaralan"
+            ],
+            "correct_answer": "turuan ang kaklaseng nahihirapan"
+          },
+          {
+            "question": "Kailangan bang mayaman para maging mapagbigay?",
+            "options": [
+              "Hindi, kahit oras at tulong ay maibibigay",
+              "Oo, palagi",
+              "Oo, dapat may maraming pera",
+              "Oo, para lang sa matatanda"
+            ],
+            "correct_answer": "Hindi, kahit oras at tulong ay maibibigay"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng bukal sa loob?",
+            "options": [
+              "kusang-loob at masaya sa pagbibigay",
+              "napipilitan lang",
+              "may hinihintay na bayad",
+              "para lang makita ng iba ng ibang tao sa paligid"
+            ],
+            "correct_answer": "kusang-loob at masaya sa pagbibigay"
+          },
+          {
+            "question": "May relief operation para sa nasalanta ng bagyo. Paano ka makatutulong?",
+            "options": [
+              "magboluntaryo o magbigay ng maayos na gamit",
+              "manood lang",
+              "magreklamo",
+              "itago ang mga lumang gamit"
+            ],
+            "correct_answer": "magboluntaryo o magbigay ng maayos na gamit"
+          },
+          {
+            "question": "Ano ang nararamdaman ng taong mapagbigay?",
+            "options": [
+              "saya",
+              "inggit",
+              "galit",
+              "lungkot"
+            ],
+            "correct_answer": "saya"
+          },
+          {
+            "question": "Alin ang HINDI pagiging mapagbigay?",
+            "options": [
+              "pagbibigay para lang ipagyabang",
+              "pagbabahagi ng baon",
+              "pagtuturo sa kaklase",
+              "pagboboluntaryo tuwing may bagyo sa bayan"
+            ],
+            "correct_answer": "pagbibigay para lang ipagyabang"
+          },
+          {
+            "question": "Paano mo maibabahagi ang iyong oras?",
+            "options": [
+              "tumulong sa gawaing-bahay o sa komunidad",
+              "maglaro buong araw",
+              "matulog buong araw",
+              "manood ng TV buong araw hanggang sa gabi nang hindi tumutulong"
+            ],
+            "correct_answer": "tumulong sa gawaing-bahay o sa komunidad"
+          },
+          {
+            "question": "Bakit mabuti ang pagiging mapagbigay sa pamayanan?",
+            "options": [
+              "tumitibay ang samahan",
+              "dumarami ang away",
+              "nagiging madamot ang lahat",
+              "walang naitutulong"
+            ],
+            "correct_answer": "tumitibay ang samahan"
+          },
+          {
+            "question": "May sobra kang lapis. May kaklaseng wala. Ano ang gagawin mo?",
+            "options": [
+              "pahiramin o bigyan siya",
+              "itago ang lapis",
+              "ibenta sa kanya nang mahal",
+              "sabihing wala kang sobra"
+            ],
+            "correct_answer": "pahiramin o bigyan siya"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 💃 MAPEH — Dance Steps in 3/4 Time\n\n**3/4 time** has **3 beats** in each measure: **1-2-3, 1-2-3**. The **first beat** is the **strongest**! 🎶\n\n## 🩰 Common 3/4 Dance Steps\n| Step | Counts | How |\n|---|---|---|\n| **Waltz** | 1, 2, 3 | step forward, close, step in place |\n| **Waltz Balance** | 1, 2, 3 | step, close (on toes), step in place |\n| **Mazurka** | 1, 2, 3 | slide, cut, hop |\n| **Redoba** | 1, 2, 3 | slide, cut, cut |\n| **Sway Balance with a Point** | 1-3, 1-3 | step, cross, step, point |\n| **Cross Waltz** | 1, 2, 3 | cross step, close, step |\n\n## 🎵 Music\nMany **Philippine folk dances** in 3/4 time, like **Mazurka Boholana**, use these steps.\n\n## 💡 Tip\n**Count aloud** \"1-2-3\" while practicing!\n\n**Key words:** 3/4 time, waltz, mazurka, redoba, measure",
+        "quiz": [
+          {
+            "question": "How many beats are in each measure of 3/4 time?",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "6"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which beat is the strongest in 3/4 time?",
+            "options": [
+              "the first beat",
+              "the second beat",
+              "the third beat",
+              "all beats are the same"
+            ],
+            "correct_answer": "the first beat"
+          },
+          {
+            "question": "Which is a 3/4 dance step?",
+            "options": [
+              "waltz",
+              "march",
+              "polka in 2/4",
+              "cha-cha in 4/4"
+            ],
+            "correct_answer": "waltz"
+          },
+          {
+            "question": "What are the counts of a waltz step?",
+            "options": [
+              "1, 2, 3",
+              "1, 2",
+              "1, 2, 3, 4",
+              "1 only"
+            ],
+            "correct_answer": "1, 2, 3"
+          },
+          {
+            "question": "Which step uses slide, cut, hop?",
+            "options": [
+              "mazurka",
+              "waltz",
+              "redoba",
+              "cross waltz"
+            ],
+            "correct_answer": "mazurka"
+          },
+          {
+            "question": "Which step uses slide, cut, cut?",
+            "options": [
+              "redoba",
+              "mazurka",
+              "waltz",
+              "waltz balance"
+            ],
+            "correct_answer": "redoba"
+          },
+          {
+            "question": "Which Philippine folk dance uses 3/4 time?",
+            "options": [
+              "Mazurka Boholana",
+              "Tinikling only in 2/4",
+              "a hip-hop dance",
+              "a marching drill"
+            ],
+            "correct_answer": "Mazurka Boholana"
+          },
+          {
+            "question": "What helps you keep time when practicing?",
+            "options": [
+              "counting 1-2-3 aloud",
+              "closing your eyes",
+              "stopping the music",
+              "running fast"
+            ],
+            "correct_answer": "counting 1-2-3 aloud"
+          },
+          {
+            "question": "In a waltz balance, the close step is done ___.",
+            "options": [
+              "on the toes",
+              "sitting down",
+              "jumping high",
+              "on the knees"
+            ],
+            "correct_answer": "on the toes"
+          },
+          {
+            "question": "Which step begins with a cross step?",
+            "options": [
+              "cross waltz",
+              "mazurka",
+              "redoba",
+              "waltz balance"
+            ],
+            "correct_answer": "cross waltz"
+          },
+          {
+            "question": "Which counting fits 3/4 music?",
+            "options": [
+              "ONE-two-three, ONE-two-three",
+              "one-two, one-two",
+              "one-two-three-four",
+              "one, one, one"
+            ],
+            "correct_answer": "ONE-two-three, ONE-two-three"
+          },
+          {
+            "question": "What does \"3/4\" tell us?",
+            "options": [
+              "there are 3 beats in a measure",
+              "there are 4 dancers",
+              "the song is 3 minutes long",
+              "the dance has 4 steps only"
+            ],
+            "correct_answer": "there are 3 beats in a measure"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Choose a group → questions → trusted sources → notes in your own words → organize → list sources\n- Ifugao (terraces) · T'boli (T'nalak) · Mangyan (script) · Aeta · Badjao (sea)\n- Be respectful; avoid stereotypes\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What comes right after choosing a topic?",
+            "options": [
+              "forming research questions",
+              "writing the final copy",
+              "listing sources",
+              "drawing the cover page"
+            ],
+            "correct_answer": "forming research questions"
+          },
+          {
+            "question": "Which group lives around Lake Sebu and weaves T'nalak?",
+            "options": [
+              "T'boli",
+              "Ifugao",
+              "Badjao",
+              "Mangyan"
+            ],
+            "correct_answer": "T'boli"
+          },
+          {
+            "question": "Which group built the famous rice terraces?",
+            "options": [
+              "Ifugao",
+              "Badjao",
+              "Aeta",
+              "T'boli"
+            ],
+            "correct_answer": "Ifugao"
+          },
+          {
+            "question": "Which group lives on boats and by the sea?",
+            "options": [
+              "Badjao",
+              "Ifugao",
+              "Aeta",
+              "T'boli"
+            ],
+            "correct_answer": "Badjao"
+          },
+          {
+            "question": "Which group has its own old script in Mindoro?",
+            "options": [
+              "Mangyan",
+              "Badjao",
+              "Ifugao",
+              "Aeta"
+            ],
+            "correct_answer": "Mangyan"
+          },
+          {
+            "question": "Which source is most trustworthy?",
+            "options": [
+              "a book from the library",
+              "a stranger's post",
+              "a gossip from a friend",
+              "a funny meme with lots of laughing faces"
+            ],
+            "correct_answer": "a book from the library"
+          },
+          {
+            "question": "Notes should be written ___.",
+            "options": [
+              "in your own words",
+              "copied exactly",
+              "in a secret code",
+              "without any order at all"
+            ],
+            "correct_answer": "in your own words"
+          },
+          {
+            "question": "What goes at the end of a research report?",
+            "options": [
+              "a list of sources",
+              "a list of snacks",
+              "a list of games",
+              "your password and secret codes for games"
+            ],
+            "correct_answer": "a list of sources"
+          },
+          {
+            "question": "Which statement is a stereotype?",
+            "options": [
+              "All people in that group are the same.",
+              "That group has many weaving traditions.",
+              "They live in the mountains of Luzon.",
+              "They celebrate a harvest festival."
+            ],
+            "correct_answer": "All people in that group are the same."
+          },
+          {
+            "question": "Which website ending is usually reliable?",
+            "options": [
+              ".edu",
+              ".fun",
+              ".lol",
+              ".xyz"
+            ],
+            "correct_answer": ".edu"
+          },
+          {
+            "question": "Why organize facts by topic?",
+            "options": [
+              "to make the report clear",
+              "to make it messy",
+              "to make it longer",
+              "to hide the facts so readers cannot find them"
+            ],
+            "correct_answer": "to make the report clear"
+          },
+          {
+            "question": "Who could you interview to learn about an Indigenous group?",
+            "options": [
+              "a member of that community or an expert",
+              "a random person online",
+              "a cartoon character",
+              "nobody"
+            ],
+            "correct_answer": "a member of that community or an expert"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- Mean = sum ÷ number of values\n- Missing value: mean × count − known values\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Find the mean: 2, 4, 6, 8",
+            "options": [
+              "5",
+              "20",
+              "4",
+              "6"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Find the mean: 9, 11, 13",
+            "options": [
+              "11",
+              "33",
+              "9",
+              "13"
+            ],
+            "correct_answer": "11"
+          },
+          {
+            "question": "Find the mean: 20, 30, 40, 50, 60",
+            "options": [
+              "40",
+              "200",
+              "30",
+              "50"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "Mean is found by adding and then ___.",
+            "options": [
+              "dividing by how many numbers",
+              "multiplying by 2",
+              "subtracting the smallest",
+              "adding 10"
+            ],
+            "correct_answer": "dividing by how many numbers"
+          },
+          {
+            "question": "Ben scored 6, 8 and 10. What is his average?",
+            "options": [
+              "8",
+              "24",
+              "6",
+              "10"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Find the mean: 15, 15, 15",
+            "options": [
+              "15",
+              "45",
+              "5",
+              "30"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "The mean of 4 numbers is 5. What is their sum?",
+            "options": [
+              "20",
+              "9",
+              "1.25",
+              "5"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "The mean of 3 numbers is 7. Two are 6 and 8. What is the third?",
+            "options": [
+              "7",
+              "21",
+              "14",
+              "6"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Rain for 4 days: 2 mm, 4 mm, 6 mm, 8 mm. What is the average rainfall?",
+            "options": [
+              "5 mm",
+              "20 mm",
+              "4 mm",
+              "6 mm"
+            ],
+            "correct_answer": "5 mm"
+          },
+          {
+            "question": "Find the mean: 1, 2, 3, 4, 5",
+            "options": [
+              "3",
+              "15",
+              "2",
+              "5"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Mia read 10, 12 and 14 pages. How many pages did she read on average?",
+            "options": [
+              "12",
+              "36",
+              "10",
+              "14"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Which word means the same as mean?",
+            "options": [
+              "average",
+              "total",
+              "product",
+              "difference"
+            ],
+            "correct_answer": "average"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Request form: pangalan, petsa, baitang, hinihiling, layunin, lagda\n- Basahin muna · malinaw · huwag laktawan · suriin bago ipasa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Para saan ang request form?",
+            "options": [
+              "paghiling ng serbisyo, dokumento o gamit",
+              "pagsulat ng tula",
+              "pagkukuwento ng bakasyon",
+              "pag-awit sa programa ng paaralan"
+            ],
+            "correct_answer": "paghiling ng serbisyo, dokumento o gamit"
+          },
+          {
+            "question": "Ano ang unang gagawin bago magpuno?",
+            "options": [
+              "basahin ang buong form",
+              "pumirma agad",
+              "ipasa agad",
+              "itupi nang maliit at ilagay sa bulsa"
+            ],
+            "correct_answer": "basahin ang buong form"
+          },
+          {
+            "question": "Paano isinusulat ang pangalan?",
+            "options": [
+              "Apelyido, Pangalan, Gitnang Inisyal",
+              "palayaw",
+              "pangalan ng magulang",
+              "pangalan ng paaralan kung saan ka nag-aaral"
+            ],
+            "correct_answer": "Apelyido, Pangalan, Gitnang Inisyal"
+          },
+          {
+            "question": "Saan ilalagay ang dahilan ng paghiling?",
+            "options": [
+              "Layunin o Dahilan",
+              "Petsa",
+              "Lagda",
+              "Baitang at Seksiyon"
+            ],
+            "correct_answer": "Layunin o Dahilan"
+          },
+          {
+            "question": "Ano ang lagda?",
+            "options": [
+              "pirma",
+              "petsa",
+              "address",
+              "telepono"
+            ],
+            "correct_answer": "pirma"
+          },
+          {
+            "question": "Ano ang gagawin bago ipasa?",
+            "options": [
+              "suriin kung kumpleto",
+              "guhitan",
+              "itupi",
+              "itago sa bag hanggang sa susunod na linggo"
+            ],
+            "correct_answer": "suriin kung kumpleto"
+          },
+          {
+            "question": "Kung hinihingi ang ALL CAPS, paano susulat?",
+            "options": [
+              "malalaking titik",
+              "maliliit na titik",
+              "kursiba",
+              "larawan"
+            ],
+            "correct_answer": "malalaking titik"
+          },
+          {
+            "question": "Saan karaniwang gumagamit ng request form sa paaralan?",
+            "options": [
+              "paghiram ng aklat sa silid-aklatan",
+              "paglalaro sa recess",
+              "pagkain sa kantina",
+              "pagkanta sa programa sa programa ng paaralan"
+            ],
+            "correct_answer": "paghiram ng aklat sa silid-aklatan"
+          },
+          {
+            "question": "Bakit hindi dapat laktawan ang bahagi ng form?",
+            "options": [
+              "baka hindi maaprubahan",
+              "para mabilis",
+              "para gumanda",
+              "walang dahilan para sagutan ang lahat ng bahagi"
+            ],
+            "correct_answer": "baka hindi maaprubahan"
+          },
+          {
+            "question": "Sino ang pumipirma bilang nag-apruba?",
+            "options": [
+              "guro o librarian",
+              "kaibigan",
+              "bunsong kapatid",
+              "kahit sino na dumaan sa opisina"
+            ],
+            "correct_answer": "guro o librarian"
+          },
+          {
+            "question": "Paano dapat ang sulat sa form?",
+            "options": [
+              "malinaw at maayos",
+              "magulo",
+              "halos hindi makita",
+              "sa likod lang ng papel"
+            ],
+            "correct_answer": "malinaw at maayos"
+          },
+          {
+            "question": "Ano ang isusulat sa \"Hinihiling\"?",
+            "options": [
+              "ang kailangang bagay o serbisyo",
+              "paboritong pagkain",
+              "pangalan ng alaga",
+              "lagay ng panahon"
+            ],
+            "correct_answer": "ang kailangang bagay o serbisyo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- Rotation: spin on axis, ~24 h, west → east → day and night\n- Revolution: around the Sun, ~1 year\n- Different places, different times (time zones)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is rotation?",
+            "options": [
+              "spinning on an axis",
+              "going around the Sun",
+              "the Moon's phases",
+              "the tides"
+            ],
+            "correct_answer": "spinning on an axis"
+          },
+          {
+            "question": "How long is one rotation?",
+            "options": [
+              "about 24 hours",
+              "about 1 year",
+              "about 1 month",
+              "about 1 week"
+            ],
+            "correct_answer": "about 24 hours"
+          },
+          {
+            "question": "What is revolution?",
+            "options": [
+              "going around the Sun",
+              "spinning on an axis",
+              "the Sun spinning",
+              "the Moon spinning around the Sun every night"
+            ],
+            "correct_answer": "going around the Sun"
+          },
+          {
+            "question": "How long is one revolution?",
+            "options": [
+              "about 1 year",
+              "about 24 hours",
+              "about 1 month",
+              "about 1 week"
+            ],
+            "correct_answer": "about 1 year"
+          },
+          {
+            "question": "Earth rotates from ___.",
+            "options": [
+              "west to east",
+              "east to west",
+              "north to south",
+              "south to north"
+            ],
+            "correct_answer": "west to east"
+          },
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "rotation",
+              "revolution",
+              "clouds",
+              "the Moon"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "What is the axis?",
+            "options": [
+              "an imaginary line through the poles",
+              "a metal rod",
+              "the equator",
+              "a mountain at the top of the world"
+            ],
+            "correct_answer": "an imaginary line through the poles"
+          },
+          {
+            "question": "Why are there different time zones?",
+            "options": [
+              "Earth rotates, so places face the Sun at different times",
+              "clocks are broken",
+              "the Sun stops",
+              "people choose times"
+            ],
+            "correct_answer": "Earth rotates, so places face the Sun at different times"
+          },
+          {
+            "question": "It is noon in Manila. Which is most likely in a city on the opposite side of Earth?",
+            "options": [
+              "night",
+              "noon",
+              "sunrise",
+              "lunch"
+            ],
+            "correct_answer": "night"
+          },
+          {
+            "question": "Which side of Earth has night?",
+            "options": [
+              "the side facing away from the Sun",
+              "the side facing the Sun",
+              "the North Pole only",
+              "the oceans only near the middle of the planet"
+            ],
+            "correct_answer": "the side facing away from the Sun"
+          },
+          {
+            "question": "Why does the Sun seem to set in the west?",
+            "options": [
+              "Earth spins west to east",
+              "the Sun moves west",
+              "the wind blows it",
+              "the Moon pulls it closer to the horizon each day"
+            ],
+            "correct_answer": "Earth spins west to east"
+          },
+          {
+            "question": "Which motion gives us a year?",
+            "options": [
+              "revolution",
+              "rotation",
+              "tides",
+              "phases"
+            ],
+            "correct_answer": "revolution"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- San Juan del Monte / Pinaglabanan (Ago 30, 1896) · Bonifacio · imbakan ng pulbura\n- Cavite: Magdalo at Magdiwang · Binakayan-Dalahican: tagumpay ni Aguinaldo\n- Batas militar sa 8 lalawigan → 8 sinag ng araw\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang namuno sa pag-atake sa San Juan del Monte?",
+            "options": [
+              "Andres Bonifacio",
+              "Emilio Aguinaldo",
+              "Jose Rizal",
+              "Gregorio del Pilar"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Ano ang petsa ng Labanan sa San Juan del Monte?",
+            "options": [
+              "Agosto 30, 1896",
+              "Hunyo 12, 1898",
+              "Disyembre 30, 1896",
+              "Abril 9, 1942"
+            ],
+            "correct_answer": "Agosto 30, 1896"
+          },
+          {
+            "question": "Bakit nilusob ng mga Katipunero ang San Juan del Monte?",
+            "options": [
+              "para makuha ang pulbura at armas ng Espanyol",
+              "para makabili ng pagkain sa palengke",
+              "para magsimba",
+              "para mag-aral sa paaralan doon"
+            ],
+            "correct_answer": "para makuha ang pulbura at armas ng Espanyol"
+          },
+          {
+            "question": "Ano pang tawag sa labanang ito?",
+            "options": [
+              "Labanan sa Pinaglabanan",
+              "Labanan sa Mactan",
+              "Labanan sa Tirad Pass",
+              "Labanan sa Bataan"
+            ],
+            "correct_answer": "Labanan sa Pinaglabanan"
+          },
+          {
+            "question": "Saang lalawigan unang nagtagumpay nang malaki ang himagsikan?",
+            "options": [
+              "Cavite",
+              "Pangasinan",
+              "Leyte",
+              "Davao"
+            ],
+            "correct_answer": "Cavite"
+          },
+          {
+            "question": "Sino ang nagwagi sa Binakayan at Dalahican?",
+            "options": [
+              "Emilio Aguinaldo",
+              "Andres Bonifacio",
+              "mga Amerikano",
+              "mga Hapones"
+            ],
+            "correct_answer": "Emilio Aguinaldo"
+          },
+          {
+            "question": "Ano ang dalawang pangkat ng Katipunan sa Cavite?",
+            "options": [
+              "Magdalo at Magdiwang",
+              "Pula at Asul",
+              "Maharlika at Timawa",
+              "Hilaga at Timog ng Katipunan sa Luzon"
+            ],
+            "correct_answer": "Magdalo at Magdiwang"
+          },
+          {
+            "question": "Ilang lalawigan ang isinailalim sa batas militar?",
+            "options": [
+              "walo",
+              "lima",
+              "sampu",
+              "tatlo"
+            ],
+            "correct_answer": "walo"
+          },
+          {
+            "question": "Ano ang kinakatawan ng 8 sinag ng araw sa watawat?",
+            "options": [
+              "8 lalawigang unang naghimagsik",
+              "8 bayani",
+              "8 pulo",
+              "8 buwan ng digmaan sa Maynila"
+            ],
+            "correct_answer": "8 lalawigang unang naghimagsik"
+          },
+          {
+            "question": "Ano ang pangunahing hamon ng mga Katipunero?",
+            "options": [
+              "kakulangan sa armas",
+              "sobrang armas",
+              "walang kalaban",
+              "sobrang pagkain at tubig sa kampo"
+            ],
+            "correct_answer": "kakulangan sa armas"
+          },
+          {
+            "question": "Anong buwan at taon nagwagi si Aguinaldo sa Binakayan at Dalahican?",
+            "options": [
+              "Nobyembre 1896",
+              "Agosto 1898",
+              "Enero 1899",
+              "Hulyo 1946"
+            ],
+            "correct_answer": "Nobyembre 1896"
+          },
+          {
+            "question": "Ano ang ipinakita ng mga Katipunero?",
+            "options": [
+              "tapang",
+              "takot",
+              "katamaran",
+              "pagkamakasarili"
+            ],
+            "correct_answer": "tapang"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 EPP (ICT) Friday Review (Grade 5)\n\n- Player sprite · goal · score variable · rules · controls\n- set score to 0 · change x by 10 · if touching then change score by 1\n- Test → find bugs → fix\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which sprite does the player control?",
+            "options": [
+              "the player sprite",
+              "the backdrop",
+              "the score",
+              "the sound that plays in the background"
+            ],
+            "correct_answer": "the player sprite"
+          },
+          {
+            "question": "What keeps track of points?",
+            "options": [
+              "a score variable",
+              "a costume",
+              "a backdrop",
+              "a sound effect that plays when you jump"
+            ],
+            "correct_answer": "a score variable"
+          },
+          {
+            "question": "What should the score be at the start?",
+            "options": [
+              "0",
+              "50",
+              "100",
+              "random"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "Which block moves a sprite up?",
+            "options": [
+              "change y by 10",
+              "change x by 10",
+              "change score by 1",
+              "next costume"
+            ],
+            "correct_answer": "change y by 10"
+          },
+          {
+            "question": "Which block checks if the player touched a coin?",
+            "options": [
+              "if touching coin then",
+              "forever",
+              "say hello",
+              "wait 1 second"
+            ],
+            "correct_answer": "if touching coin then"
+          },
+          {
+            "question": "A mistake in code is called a ___.",
+            "options": [
+              "bug",
+              "sprite",
+              "variable",
+              "backdrop"
+            ],
+            "correct_answer": "bug"
+          },
+          {
+            "question": "What do you do after building a game?",
+            "options": [
+              "test it",
+              "delete it",
+              "never play it",
+              "share without testing"
+            ],
+            "correct_answer": "test it"
+          },
+          {
+            "question": "Which block adds 1 point?",
+            "options": [
+              "change score by 1",
+              "set score to 0",
+              "hide",
+              "show the sprite on the stage"
+            ],
+            "correct_answer": "change score by 1"
+          },
+          {
+            "question": "In a game, what do we call the keys or mouse the player uses?",
+            "options": [
+              "the controls",
+              "the score",
+              "the music",
+              "the title"
+            ],
+            "correct_answer": "the controls"
+          },
+          {
+            "question": "What decides winning or losing?",
+            "options": [
+              "the rules",
+              "the sprite color",
+              "the screen size",
+              "the game name"
+            ],
+            "correct_answer": "the rules"
+          },
+          {
+            "question": "Your game should begin when the player clicks the flag above the stage. Which block goes on top?",
+            "options": [
+              "when green flag clicked",
+              "stop all",
+              "hide",
+              "wait 1 second"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Why test many times?",
+            "options": [
+              "to find and fix bugs",
+              "to slow it down",
+              "to delete sprites",
+              "to rename the game and pick a new title for it"
+            ],
+            "correct_answer": "to find and fix bugs"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 5)\n\n- Laging kasama ang nakatatanda o elektrisyan\n- Patayin ang breaker → tester → tanggalin → ikabit → ibalik at subukan\n- Tuyong kamay, tsinelas na goma\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Bakit hindi dapat magpalit ng saksakan ang bata nang walang kasama?",
+            "options": [
+              "mapanganib ito kaya kailangan ng nakatatanda o elektrisyan",
+              "dahil mabigat ang saksakan",
+              "dahil mahal ang tester",
+              "walang dahilan, kaya niya itong mag-isa kahit kailan"
+            ],
+            "correct_answer": "mapanganib ito kaya kailangan ng nakatatanda o elektrisyan"
+          },
+          {
+            "question": "Ano ang unang dapat gawin?",
+            "options": [
+              "patayin ang circuit breaker",
+              "tanggalin ang takip",
+              "hawakan ang kawad",
+              "basain ang kamay bago magsimula ng trabaho"
+            ],
+            "correct_answer": "patayin ang circuit breaker"
+          },
+          {
+            "question": "Anong gamit ang nagsasabi kung may kuryente?",
+            "options": [
+              "tester",
+              "martilyo",
+              "gunting",
+              "walis"
+            ],
+            "correct_answer": "tester"
+          },
+          {
+            "question": "Ano ang pang-ikot ng tornilyo?",
+            "options": [
+              "distornilyador",
+              "tester",
+              "martilyo",
+              "gunting na pamputol ng kawad"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang dapat isuot sa paa?",
+            "options": [
+              "tsinelas na goma",
+              "wala",
+              "basang medyas",
+              "sapatos na bakal"
+            ],
+            "correct_answer": "tsinelas na goma"
+          },
+          {
+            "question": "Bakit tuyo dapat ang kamay?",
+            "options": [
+              "para hindi makuryente",
+              "para madulas",
+              "para bumilis",
+              "walang dahilan para tumigil ang trabaho"
+            ],
+            "correct_answer": "para hindi makuryente"
+          },
+          {
+            "question": "Pambalot sa dulo ng kawad?",
+            "options": [
+              "electrical tape",
+              "scotch tape",
+              "papel",
+              "dahon ng saging na tuyo"
+            ],
+            "correct_answer": "electrical tape"
+          },
+          {
+            "question": "Huling hakbang?",
+            "options": [
+              "ibalik ang takip at subukan",
+              "patayin ang breaker",
+              "tanggalin ang luma",
+              "bumili ng tester sa tindahan ng hardware sa bayan"
+            ],
+            "correct_answer": "ibalik ang takip at subukan"
+          },
+          {
+            "question": "Saan dapat hawakan ang distornilyador habang nag-aayos?",
+            "options": [
+              "sa hawakang goma o plastik lamang",
+              "sa dulong bakal habang may kuryente pa",
+              "gamit ang basang kamay para hindi madulas",
+              "kahit saan, basta mabilis matapos ang trabaho"
+            ],
+            "correct_answer": "sa hawakang goma o plastik lamang"
+          },
+          {
+            "question": "Gamit sa paghawak at pagbaluktot ng kawad?",
+            "options": [
+              "long-nose pliers",
+              "tester",
+              "electrical tape",
+              "saksakan"
+            ],
+            "correct_answer": "long-nose pliers"
+          },
+          {
+            "question": "May kuryente pa ayon sa tester. Ano ang gagawin?",
+            "options": [
+              "huwag ituloy at patayin ang tamang breaker",
+              "ituloy na lang kahit may kuryente pa",
+              "hawakan",
+              "basain ang saksakan para lumamig"
+            ],
+            "correct_answer": "huwag ituloy at patayin ang tamang breaker"
+          },
+          {
+            "question": "Bakit pinapalitan ang sirang saksakan?",
+            "options": [
+              "para maiwasan ang sunog at kuryente",
+              "para gumanda",
+              "para mahal ang kuryente",
+              "walang dahilan para palitan ang saksakan sa bahay"
+            ],
+            "correct_answer": "para maiwasan ang sunog at kuryente"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Mapagbigay: nagbabahagi ng oras, gamit, talento nang walang kapalit\n- Bukal sa loob · maayos at malinis na donasyon · hindi kailangang mayaman\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang mapagbigay?",
+            "options": [
+              "nagbabahagi nang walang hinihintay na kapalit",
+              "nagbibigay para may kapalit",
+              "nagtatago ng gamit",
+              "humihingi palagi"
+            ],
+            "correct_answer": "nagbabahagi nang walang hinihintay na kapalit"
+          },
+          {
+            "question": "Walang baon ang katabi mo. Ano ang gagawin mo?",
+            "options": [
+              "hatian siya",
+              "kumain sa harap niya",
+              "pagtawanan siya",
+              "ipagsabi sa lahat"
+            ],
+            "correct_answer": "hatian siya"
+          },
+          {
+            "question": "Anong gamit ang dapat i-donate?",
+            "options": [
+              "maayos at malinis",
+              "sira",
+              "marumi",
+              "mabaho na hindi na magagamit"
+            ],
+            "correct_answer": "maayos at malinis"
+          },
+          {
+            "question": "Paano ibahagi ang talento?",
+            "options": [
+              "turuan ang nahihirapan",
+              "itago ang sagot",
+              "pagtawanan",
+              "huwag tumulong kahit kailan sa klase"
+            ],
+            "correct_answer": "turuan ang nahihirapan"
+          },
+          {
+            "question": "Kailangan bang mayaman para maging mapagbigay?",
+            "options": [
+              "Hindi",
+              "Oo",
+              "Oo, dapat may pera",
+              "Oo, matatanda lang"
+            ],
+            "correct_answer": "Hindi"
+          },
+          {
+            "question": "Ano ang bukal sa loob na pagbibigay?",
+            "options": [
+              "kusang-loob at masaya",
+              "napipilitan",
+              "may bayad",
+              "pakitang-tao lamang para makita ng iba"
+            ],
+            "correct_answer": "kusang-loob at masaya"
+          },
+          {
+            "question": "May relief operation. Paano ka tutulong?",
+            "options": [
+              "magboluntaryo o magbigay",
+              "manood lang",
+              "magreklamo",
+              "itago ang gamit sa ilalim ng kama"
+            ],
+            "correct_answer": "magboluntaryo o magbigay"
+          },
+          {
+            "question": "Anong damdamin ang madalas maramdaman pagkatapos magbigay nang bukal sa loob?",
+            "options": [
+              "saya",
+              "inggit",
+              "galit",
+              "lungkot"
+            ],
+            "correct_answer": "saya"
+          },
+          {
+            "question": "Alin ang HINDI mapagbigay?",
+            "options": [
+              "pagbibigay para magyabang",
+              "pagbabahagi ng baon",
+              "pagtuturo",
+              "pagboboluntaryo"
+            ],
+            "correct_answer": "pagbibigay para magyabang"
+          },
+          {
+            "question": "Paano ibahagi ang oras?",
+            "options": [
+              "tumulong sa bahay o komunidad",
+              "maglaro buong araw",
+              "matulog buong araw",
+              "manood ng TV buong araw"
+            ],
+            "correct_answer": "tumulong sa bahay o komunidad"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng pagbibigay sa pamayanan?",
+            "options": [
+              "tumitibay ang samahan",
+              "dumarami ang away",
+              "nagiging madamot",
+              "walang dulot sa pamayanan kahit kailan"
+            ],
+            "correct_answer": "tumitibay ang samahan"
+          },
+          {
+            "question": "May sobra kang krayola. Wala ang kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "pahiramin o bigyan siya",
+              "itago",
+              "ibenta nang mahal",
+              "sabihing wala kahit marami kang krayola"
+            ],
+            "correct_answer": "pahiramin o bigyan siya"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- 3/4 time: 3 beats, first is strongest (ONE-two-three)\n- Waltz · waltz balance · mazurka (slide-cut-hop) · redoba (slide-cut-cut) · cross waltz\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "3/4 time has how many beats per measure?",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "8"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which beat is accented in 3/4?",
+            "options": [
+              "the first",
+              "the second",
+              "the third",
+              "none"
+            ],
+            "correct_answer": "the first"
+          },
+          {
+            "question": "Which step is done in 3/4?",
+            "options": [
+              "waltz",
+              "march",
+              "polka",
+              "cha-cha"
+            ],
+            "correct_answer": "waltz"
+          },
+          {
+            "question": "Waltz counts are ___.",
+            "options": [
+              "1, 2, 3",
+              "1, 2",
+              "1, 2, 3, 4",
+              "1"
+            ],
+            "correct_answer": "1, 2, 3"
+          },
+          {
+            "question": "Slide, cut, hop is the ___.",
+            "options": [
+              "mazurka",
+              "waltz",
+              "redoba",
+              "cross waltz"
+            ],
+            "correct_answer": "mazurka"
+          },
+          {
+            "question": "Slide, cut, cut is the ___.",
+            "options": [
+              "redoba",
+              "mazurka",
+              "waltz",
+              "waltz balance"
+            ],
+            "correct_answer": "redoba"
+          },
+          {
+            "question": "Which folk dance is in 3/4 time?",
+            "options": [
+              "Mazurka Boholana",
+              "a marching drill",
+              "a hip-hop routine",
+              "a 4/4 cha-cha"
+            ],
+            "correct_answer": "Mazurka Boholana"
+          },
+          {
+            "question": "How do you keep time while learning?",
+            "options": [
+              "count 1-2-3 aloud",
+              "close your eyes",
+              "stop the music",
+              "run fast"
+            ],
+            "correct_answer": "count 1-2-3 aloud"
+          },
+          {
+            "question": "Which step starts with a cross step?",
+            "options": [
+              "cross waltz",
+              "mazurka",
+              "redoba",
+              "waltz balance"
+            ],
+            "correct_answer": "cross waltz"
+          },
+          {
+            "question": "In a waltz balance, the close is on the ___.",
+            "options": [
+              "toes",
+              "knees",
+              "heels only",
+              "floor sitting"
+            ],
+            "correct_answer": "toes"
+          },
+          {
+            "question": "Which count fits 3/4 music?",
+            "options": [
+              "ONE-two-three",
+              "one-two",
+              "one-two-three-four",
+              "one-one-one"
+            ],
+            "correct_answer": "ONE-two-three"
+          },
+          {
+            "question": "What does the top number 3 in 3/4 mean?",
+            "options": [
+              "3 beats in a measure",
+              "3 dancers",
+              "3 minutes",
+              "3 songs"
+            ],
+            "correct_answer": "3 beats in a measure"
+          }
+        ]
+      }
+    }
+  }
+}

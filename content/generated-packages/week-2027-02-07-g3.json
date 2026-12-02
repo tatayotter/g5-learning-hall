@@ -1,0 +1,1787 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔗 English — Compound Sentences with and, but, or\n\nA **compound sentence** joins **two complete sentences** with a **joining word**. 🧩\n\n## 🤝 and — adds an idea\n*I like mangoes, **and** my sister likes bananas.*\n\n## ⚖️ but — shows a difference\n*The sun is out, **but** it is still cold.*\n\n## 🔀 or — gives a choice\n*We can play tag, **or** we can read a book.*\n\n## ✏️ Remember\n- Each part must be a **complete sentence** (has a **subject** and a **verb**)\n- Put a **comma (,)** before **and, but, or**\n\n**Key words:** compound sentence, conjunction, comma",
+        "quiz": [
+          {
+            "question": "What does a compound sentence join?",
+            "options": [
+              "two complete sentences",
+              "two letters",
+              "two nouns only",
+              "a word and a picture"
+            ],
+            "correct_answer": "two complete sentences"
+          },
+          {
+            "question": "Which joining word ADDS an idea?",
+            "options": [
+              "and",
+              "but",
+              "or",
+              "because"
+            ],
+            "correct_answer": "and"
+          },
+          {
+            "question": "Which joining word shows a DIFFERENCE?",
+            "options": [
+              "but",
+              "and",
+              "or",
+              "so"
+            ],
+            "correct_answer": "but"
+          },
+          {
+            "question": "Which joining word gives a CHOICE?",
+            "options": [
+              "or",
+              "and",
+              "but",
+              "then"
+            ],
+            "correct_answer": "or"
+          },
+          {
+            "question": "Complete: \"I wanted to swim, ___ the pool was closed.\"",
+            "options": [
+              "but",
+              "and",
+              "or",
+              "so then"
+            ],
+            "correct_answer": "but"
+          },
+          {
+            "question": "Complete: \"Do you want rice, ___ do you want bread?\"",
+            "options": [
+              "or",
+              "but",
+              "and",
+              "because"
+            ],
+            "correct_answer": "or"
+          },
+          {
+            "question": "Complete: \"Tom sings, ___ Ana dances.\"",
+            "options": [
+              "and",
+              "or",
+              "but not",
+              "because"
+            ],
+            "correct_answer": "and"
+          },
+          {
+            "question": "What goes before and, but, or in a compound sentence?",
+            "options": [
+              "a comma",
+              "a period",
+              "a question mark",
+              "nothing at all, ever"
+            ],
+            "correct_answer": "a comma"
+          },
+          {
+            "question": "Which is a compound sentence?",
+            "options": [
+              "It rained, but we played inside.",
+              "It rained.",
+              "The rain.",
+              "Rainy day at home."
+            ],
+            "correct_answer": "It rained, but we played inside."
+          },
+          {
+            "question": "Which is NOT a compound sentence?",
+            "options": [
+              "My red ball.",
+              "I ran, and I won.",
+              "She cried, but he laughed.",
+              "We can walk, or we can ride."
+            ],
+            "correct_answer": "My red ball."
+          },
+          {
+            "question": "Which comma is in the right place?",
+            "options": [
+              "I ate, and I slept.",
+              "I, ate and I slept.",
+              "I ate and, I slept.",
+              "I ate and I, slept."
+            ],
+            "correct_answer": "I ate, and I slept."
+          },
+          {
+            "question": "\"The dog is small, but it is strong.\" What does but show?",
+            "options": [
+              "a difference",
+              "a choice",
+              "an added idea",
+              "a time"
+            ],
+            "correct_answer": "a difference"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ➕ Mathematics — Adding Similar Fractions\n\n**Similar fractions** have the **same denominator** (bottom number). 🍕\n- 1/5, 2/5, 4/5 are similar fractions.\n\n## 🧮 How to Add\n1. **Add the numerators** (top numbers)\n2. **Keep the same denominator**\n\n**1/5 + 2/5 = 3/5**\n**2/8 + 3/8 = 5/8**\n\n## ⭐ Sum Equal to One\n**2/4 + 2/4 = 4/4 = 1 whole**\n\n## ⚠️ Don't Add the Bottoms!\n1/4 + 1/4 = **2/4** ✅ (not 2/8 ❌)\n\n**Key words:** similar fractions, numerator, denominator, sum",
+        "visual_aid": {
+          "type": "bar-compare",
+          "title": "2/6 + 3/6 = 5/6",
+          "bars": [
+            {
+              "label": "2/6",
+              "totalParts": 6,
+              "filledParts": 2
+            },
+            {
+              "label": "3/6",
+              "totalParts": 6,
+              "filledParts": 3
+            },
+            {
+              "label": "5/6",
+              "totalParts": 6,
+              "filledParts": 5
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What are similar fractions?",
+            "options": [
+              "fractions with the same denominator",
+              "fractions with the same numerator",
+              "fractions equal to 1",
+              "any two whole numbers"
+            ],
+            "correct_answer": "fractions with the same denominator"
+          },
+          {
+            "question": "1/5 + 2/5 = ?",
+            "options": [
+              "3/5",
+              "3/10",
+              "2/5",
+              "1/5"
+            ],
+            "correct_answer": "3/5"
+          },
+          {
+            "question": "2/8 + 3/8 = ?",
+            "options": [
+              "5/8",
+              "5/16",
+              "6/8",
+              "1/8"
+            ],
+            "correct_answer": "5/8"
+          },
+          {
+            "question": "When adding similar fractions, what do you add?",
+            "options": [
+              "the numerators",
+              "the denominators",
+              "both numbers",
+              "nothing"
+            ],
+            "correct_answer": "the numerators"
+          },
+          {
+            "question": "What happens to the denominator when you add similar fractions?",
+            "options": [
+              "it stays the same",
+              "you add it",
+              "it becomes 0",
+              "it doubles"
+            ],
+            "correct_answer": "it stays the same"
+          },
+          {
+            "question": "1/4 + 1/4 = ?",
+            "options": [
+              "2/4",
+              "2/8",
+              "1/8",
+              "1/2 of 8"
+            ],
+            "correct_answer": "2/4"
+          },
+          {
+            "question": "3/7 + 2/7 = ?",
+            "options": [
+              "5/7",
+              "5/14",
+              "6/7",
+              "1/7"
+            ],
+            "correct_answer": "5/7"
+          },
+          {
+            "question": "2/4 + 2/4 = ?",
+            "options": [
+              "1 whole",
+              "4/8",
+              "2/4",
+              "0"
+            ],
+            "correct_answer": "1 whole"
+          },
+          {
+            "question": "Which pair are similar fractions?",
+            "options": [
+              "2/9 and 5/9",
+              "2/9 and 2/5",
+              "1/3 and 1/4",
+              "3/8 and 3/7"
+            ],
+            "correct_answer": "2/9 and 5/9"
+          },
+          {
+            "question": "Ana ate 1/6 of a cake. Ben ate 3/6. How much did they eat in all?",
+            "options": [
+              "4/6",
+              "4/12",
+              "2/6",
+              "3/6"
+            ],
+            "correct_answer": "4/6"
+          },
+          {
+            "question": "4/10 + 5/10 = ?",
+            "options": [
+              "9/10",
+              "9/20",
+              "1/10",
+              "10/10"
+            ],
+            "correct_answer": "9/10"
+          },
+          {
+            "question": "Which is WRONG?",
+            "options": [
+              "1/3 + 1/3 = 2/6",
+              "1/3 + 1/3 = 2/3",
+              "2/5 + 1/5 = 3/5",
+              "1/8 + 6/8 = 7/8"
+            ],
+            "correct_answer": "1/3 + 1/3 = 2/6"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📖 Filipino — Elemento ng Kuwento: Tauhan, Tagpuan, Banghay\n\nBawat **kuwento** ay may mga **elemento** o bahagi. 📚\n\n## 👧 Tauhan\nSino ang **gumaganap** sa kuwento? (tao, hayop o bagay)\n- **Pangunahing tauhan** — bida\n- **Katunggaling tauhan** — kalaban\n\n## 🏡 Tagpuan\n**Saan** at **kailan** nangyari ang kuwento?\n- *sa gubat, isang umaga*\n\n## 📈 Banghay\n**Pagkakasunod-sunod** ng mga pangyayari:\n1. **Simula** — ipinakikilala ang tauhan at tagpuan\n2. **Gitna** — may **suliranin** o problema\n3. **Wakas** — nalulutas ang problema\n\n**Mahahalagang salita:** tauhan, tagpuan, banghay, simula, gitna, wakas",
+        "quiz": [
+          {
+            "question": "Ano ang tauhan?",
+            "options": [
+              "gumaganap sa kuwento",
+              "lugar ng kuwento",
+              "pamagat ng kuwento",
+              "aral na natutuhan sa wakas"
+            ],
+            "correct_answer": "gumaganap sa kuwento"
+          },
+          {
+            "question": "Ano ang tagpuan?",
+            "options": [
+              "saan at kailan nangyari",
+              "sino ang bida",
+              "ano ang problema",
+              "sino ang sumulat ng aklat"
+            ],
+            "correct_answer": "saan at kailan nangyari"
+          },
+          {
+            "question": "Ano ang banghay?",
+            "options": [
+              "pagkakasunod-sunod ng pangyayari",
+              "pangalan ng tauhan",
+              "lugar",
+              "larawan sa pabalat ng aklat"
+            ],
+            "correct_answer": "pagkakasunod-sunod ng pangyayari"
+          },
+          {
+            "question": "Ano ang tawag sa bida ng kuwento?",
+            "options": [
+              "pangunahing tauhan",
+              "tagpuan",
+              "wakas",
+              "katunggaling tauhan"
+            ],
+            "correct_answer": "pangunahing tauhan"
+          },
+          {
+            "question": "Sa anong bahagi ng banghay lumalabas ang problema?",
+            "options": [
+              "gitna",
+              "simula",
+              "pamagat",
+              "pabalat"
+            ],
+            "correct_answer": "gitna"
+          },
+          {
+            "question": "Sa anong bahagi nalulutas ang problema?",
+            "options": [
+              "wakas",
+              "simula",
+              "gitna",
+              "tagpuan"
+            ],
+            "correct_answer": "wakas"
+          },
+          {
+            "question": "\"Isang umaga, sa tabi ng ilog...\" Anong elemento ito?",
+            "options": [
+              "tagpuan",
+              "tauhan",
+              "wakas",
+              "suliranin"
+            ],
+            "correct_answer": "tagpuan"
+          },
+          {
+            "question": "\"Si Pagong at si Matsing ay magkaibigan.\" Sino ang mga tauhan?",
+            "options": [
+              "Pagong at Matsing",
+              "ilog at puno",
+              "saging",
+              "ang may-akda ng kuwento"
+            ],
+            "correct_answer": "Pagong at Matsing"
+          },
+          {
+            "question": "Ano ang tawag sa kalaban ng bida?",
+            "options": [
+              "katunggaling tauhan",
+              "pangunahing tauhan",
+              "tagpuan",
+              "banghay"
+            ],
+            "correct_answer": "katunggaling tauhan"
+          },
+          {
+            "question": "Ano ang unang bahagi ng banghay?",
+            "options": [
+              "simula",
+              "wakas",
+              "gitna",
+              "suliranin"
+            ],
+            "correct_answer": "simula"
+          },
+          {
+            "question": "Maaari bang hayop ang tauhan sa kuwento?",
+            "options": [
+              "Oo",
+              "Hindi",
+              "Tao lang palagi",
+              "Bagay lang ang puwede"
+            ],
+            "correct_answer": "Oo"
+          },
+          {
+            "question": "\"Natalo si Matsing at natuto siyang maging tapat.\" Anong bahagi ito?",
+            "options": [
+              "wakas",
+              "simula",
+              "tagpuan",
+              "tauhan"
+            ],
+            "correct_answer": "wakas"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ☀️ Science — The Sun in the Daytime Sky\n\nThe **Sun** is a **star**. It gives us **light** and **heat**! 🌞\n\n## 🌅 The Sun Seems to Move\n- **Morning** — the Sun **rises** in the **east**\n- **Noon** — the Sun is **high** overhead\n- **Afternoon** — the Sun **sets** in the **west**\n- The Sun doesn't really move — **Earth turns**!\n\n## 🌳 Shadows Change\n- **Morning/afternoon** — shadows are **long**\n- **Noon** — shadows are **short**\n- Shadows are on the **opposite side** of the Sun\n\n## ⚠️ Stay Safe\n- **Never look** straight at the Sun 👀❌\n- Wear a **hat** and drink **water** on hot days\n\n**Key words:** Sun, star, east, west, shadow",
+        "quiz": [
+          {
+            "question": "What is the Sun?",
+            "options": [
+              "a star",
+              "a planet",
+              "a moon",
+              "a cloud"
+            ],
+            "correct_answer": "a star"
+          },
+          {
+            "question": "Where does the Sun rise?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Where does the Sun set?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "under the sea"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "When is the Sun highest in the sky?",
+            "options": [
+              "noon",
+              "early morning",
+              "late afternoon",
+              "midnight"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "When are shadows the shortest?",
+            "options": [
+              "noon",
+              "early morning",
+              "late afternoon",
+              "sunset"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "When are shadows long?",
+            "options": [
+              "morning and late afternoon",
+              "only at noon",
+              "never",
+              "at midnight"
+            ],
+            "correct_answer": "morning and late afternoon"
+          },
+          {
+            "question": "Why does the Sun seem to move across the sky?",
+            "options": [
+              "Earth turns",
+              "the Sun walks",
+              "clouds push it",
+              "the wind blows it"
+            ],
+            "correct_answer": "Earth turns"
+          },
+          {
+            "question": "What two things does the Sun give us?",
+            "options": [
+              "light and heat",
+              "rain and snow",
+              "wind and clouds",
+              "sound and smell"
+            ],
+            "correct_answer": "light and heat"
+          },
+          {
+            "question": "Why should you never look straight at the Sun?",
+            "options": [
+              "it can hurt your eyes",
+              "it is too small to see",
+              "it makes you sleepy",
+              "it changes color"
+            ],
+            "correct_answer": "it can hurt your eyes"
+          },
+          {
+            "question": "The Sun is in the east. Where is your shadow?",
+            "options": [
+              "west",
+              "east",
+              "under you",
+              "in the sky"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "What should you wear on a very sunny day?",
+            "options": [
+              "a hat",
+              "a thick jacket",
+              "a raincoat",
+              "boots for snow"
+            ],
+            "correct_answer": "a hat"
+          },
+          {
+            "question": "Plants need the Sun to ___.",
+            "options": [
+              "make food and grow",
+              "sleep",
+              "melt",
+              "fly away"
+            ],
+            "correct_answer": "make food and grow"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🦸 Makabansa — Mga Bayani ng Aming Rehiyon\n\nBawat **rehiyon** ay may sariling **bayani**! Kilalanin natin ang ilan. 🗺️\n\n## 🌾 Luzon\n- **Diego at Gabriela Silang** — **Ilocos**, lumaban sa mga Espanyol\n- **Marcelo H. del Pilar** — **Bulacan**, manunulat ng Kilusang Propaganda\n- **Rajah Sulayman** — **Maynila**, pinuno noong unang panahon\n\n## 🌊 Visayas\n- **Francisco Dagohoy** — **Bohol**, pinamunuan ang pinakamahabang pag-aalsa (85 taon)\n- **Teresa Magbanua** — **Panay**, babaeng heneral\n- **Graciano López Jaena** — **Iloilo**, magaling na mananalumpati\n\n## ⛰️ Mindanao\n- **Sultan Kudarat** — **Maguindanao**, ipinagtanggol ang lupain laban sa mga Espanyol\n\n## 💡 Tandaan\nAlamin ang mga **bayani ng sariling rehiyon** at ipagmalaki sila!\n\n**Mahahalagang salita:** rehiyon, bayani, pag-aalsa",
+        "quiz": [
+          {
+            "question": "Saang rehiyon nagmula sina Diego at Gabriela Silang?",
+            "options": [
+              "Ilocos",
+              "Bohol",
+              "Mindanao",
+              "Panay"
+            ],
+            "correct_answer": "Ilocos"
+          },
+          {
+            "question": "Sino ang bayani ng Bohol na namuno ng mahabang pag-aalsa?",
+            "options": [
+              "Francisco Dagohoy",
+              "Sultan Kudarat",
+              "Rajah Sulayman",
+              "Marcelo H. del Pilar"
+            ],
+            "correct_answer": "Francisco Dagohoy"
+          },
+          {
+            "question": "Ilang taon tumagal ang pag-aalsa ni Dagohoy?",
+            "options": [
+              "85 taon",
+              "5 taon",
+              "1 taon",
+              "10 taon"
+            ],
+            "correct_answer": "85 taon"
+          },
+          {
+            "question": "Sino ang bayani ng Mindanao na nagtanggol sa lupain?",
+            "options": [
+              "Sultan Kudarat",
+              "Teresa Magbanua",
+              "Gabriela Silang",
+              "Graciano López Jaena"
+            ],
+            "correct_answer": "Sultan Kudarat"
+          },
+          {
+            "question": "Sino ang babaeng heneral mula sa Panay?",
+            "options": [
+              "Teresa Magbanua",
+              "Gabriela Silang",
+              "Tandang Sora",
+              "Gregoria de Jesus"
+            ],
+            "correct_answer": "Teresa Magbanua"
+          },
+          {
+            "question": "Saang lalawigan nagmula si Marcelo H. del Pilar?",
+            "options": [
+              "Bulacan",
+              "Bohol",
+              "Iloilo",
+              "Cebu"
+            ],
+            "correct_answer": "Bulacan"
+          },
+          {
+            "question": "Ano ang kilalang galing ni Graciano López Jaena?",
+            "options": [
+              "pagtatalumpati",
+              "pagluluto",
+              "pagsasayaw",
+              "paglalaro ng basketbol"
+            ],
+            "correct_answer": "pagtatalumpati"
+          },
+          {
+            "question": "Sino ang pinuno ng Maynila noong unang panahon?",
+            "options": [
+              "Rajah Sulayman",
+              "Lapu-Lapu",
+              "Dagohoy",
+              "Sultan Kudarat"
+            ],
+            "correct_answer": "Rajah Sulayman"
+          },
+          {
+            "question": "Bakit mahalagang kilalanin ang bayani ng sariling rehiyon?",
+            "options": [
+              "Para ipagmalaki at tularan sila",
+              "Para makalimutan sila",
+              "Para pagtawanan",
+              "Para walang magawa"
+            ],
+            "correct_answer": "Para ipagmalaki at tularan sila"
+          },
+          {
+            "question": "Saang pangkat ng pulo matatagpuan ang Bohol at Panay?",
+            "options": [
+              "Visayas",
+              "Luzon",
+              "Mindanao",
+              "wala sa Pilipinas"
+            ],
+            "correct_answer": "Visayas"
+          },
+          {
+            "question": "Ano ang katangiang ipinakita ng mga bayani ng rehiyon?",
+            "options": [
+              "tapang",
+              "katamaran",
+              "pagkamakasarili",
+              "pagiging duwag"
+            ],
+            "correct_answer": "tapang"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang bayani ng iyong rehiyon?",
+            "options": [
+              "Ikuwento ang kanilang kabayanihan",
+              "Kalimutan ang pangalan nila",
+              "Sirain ang kanilang bantayog",
+              "Huwag silang pag-aralan"
+            ],
+            "correct_answer": "Ikuwento ang kanilang kabayanihan"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🖍️ Computer — Making a Labeled Drawing\n\nA **labeled drawing** is a picture with **words** that name its **parts**. 🏷️\n\n## 🎨 Steps in a Paint Program\n1. **Draw** your picture with the **pencil** or **shape** tools (e.g., a plant 🌱)\n2. **Color** it with the **fill (bucket)** tool\n3. Click the **Text tool (A)** and type the **labels**: *leaf, stem, root, flower*\n4. Use the **line tool** to point each label to its part\n5. **Save** with a clear name: *My Plant Drawing*\n\n## 💡 Tips\n- Keep labels **short** and **easy to read**\n- Don't let labels **cover** the picture\n- Check **spelling**\n\n**Key words:** label, text tool, line tool, fill, save",
+        "quiz": [
+          {
+            "question": "What is a labeled drawing?",
+            "options": [
+              "a picture with words naming its parts",
+              "a picture with no words",
+              "a song",
+              "a list of numbers with no picture at all"
+            ],
+            "correct_answer": "a picture with words naming its parts"
+          },
+          {
+            "question": "Which tool adds words to a drawing?",
+            "options": [
+              "Text tool",
+              "Eraser",
+              "Fill bucket",
+              "Pencil"
+            ],
+            "correct_answer": "Text tool"
+          },
+          {
+            "question": "Which tool colors a big space in one click?",
+            "options": [
+              "Fill bucket",
+              "Text tool",
+              "Eraser",
+              "Line tool with a thick brush"
+            ],
+            "correct_answer": "Fill bucket"
+          },
+          {
+            "question": "What can you use to point a label to its part?",
+            "options": [
+              "Line tool",
+              "Fill bucket",
+              "Eraser",
+              "Save button"
+            ],
+            "correct_answer": "Line tool"
+          },
+          {
+            "question": "What letter often shows the Text tool?",
+            "options": [
+              "A",
+              "Z",
+              "Q",
+              "X"
+            ],
+            "correct_answer": "A"
+          },
+          {
+            "question": "Which labels fit a drawing of a plant?",
+            "options": [
+              "leaf, stem, root",
+              "wheel, door, roof",
+              "eye, nose, ear",
+              "page, cover, title"
+            ],
+            "correct_answer": "leaf, stem, root"
+          },
+          {
+            "question": "How should labels be written?",
+            "options": [
+              "short and easy to read",
+              "very long",
+              "tiny and hidden behind the picture",
+              "upside down"
+            ],
+            "correct_answer": "short and easy to read"
+          },
+          {
+            "question": "Where should labels NOT go?",
+            "options": [
+              "on top of the picture",
+              "beside the picture",
+              "near the part",
+              "with a pointing line"
+            ],
+            "correct_answer": "on top of the picture"
+          },
+          {
+            "question": "What should you check before saving?",
+            "options": [
+              "spelling of labels",
+              "the weather",
+              "your shoes and your bag",
+              "the TV"
+            ],
+            "correct_answer": "spelling of labels"
+          },
+          {
+            "question": "Which is a good file name?",
+            "options": [
+              "My Plant Drawing",
+              "aaaa",
+              "123",
+              "untitled"
+            ],
+            "correct_answer": "My Plant Drawing"
+          },
+          {
+            "question": "Which tool fixes a mistake in the drawing?",
+            "options": [
+              "Eraser",
+              "Fill bucket",
+              "Text tool",
+              "Save"
+            ],
+            "correct_answer": "Eraser"
+          },
+          {
+            "question": "Why do we add labels?",
+            "options": [
+              "to name the parts clearly",
+              "to make it messy",
+              "to hide the picture",
+              "to make the computer run slower"
+            ],
+            "correct_answer": "to name the parts clearly"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 👨‍👩‍👧 GMRC — Pagiging Masunurin sa Magulang\n\nAng **masunuring anak** ay **sumusunod** sa magulang nang **maluwag sa loob**, **agad**, at **walang reklamo**. 💛\n\n## ✅ Paano Maging Masunurin?\n- **Sumunod agad** kapag inutusan\n- **Gawin nang maayos** ang utos\n- **Huwag magdabog** o magreklamo\n- **Magpaalam** bago umalis\n- **Umuwi sa tamang oras**\n- Gawin ang **takdang-aralin** at **gawaing-bahay**\n\n## 💡 Bakit Mahalaga?\n- **Mahal tayo** ng ating magulang\n- Sila ang **gumagabay** para sa ating **kaligtasan** at **kinabukasan**\n\n**Mahahalagang salita:** masunurin, maluwag sa loob, pagpapaalam",
+        "quiz": [
+          {
+            "question": "Ano ang masunuring anak?",
+            "options": [
+              "sumusunod sa magulang nang maluwag sa loob",
+              "nagdadabog kapag inutusan",
+              "laging nagrereklamo",
+              "nagtatago kapag tinatawag"
+            ],
+            "correct_answer": "sumusunod sa magulang nang maluwag sa loob"
+          },
+          {
+            "question": "Inutusan ka ni Nanay na maghugas ng pinggan. Ano ang gagawin mo?",
+            "options": [
+              "Gagawin ko agad",
+              "Mamaya na lang",
+              "Magdadabog ako",
+              "Magkukunwaring tulog"
+            ],
+            "correct_answer": "Gagawin ko agad"
+          },
+          {
+            "question": "Ano ang dapat gawin bago umalis ng bahay?",
+            "options": [
+              "magpaalam",
+              "umalis nang tahimik",
+              "tumakas",
+              "magtago"
+            ],
+            "correct_answer": "magpaalam"
+          },
+          {
+            "question": "Sinabi ni Tatay na umuwi ka bago mag-alas-sais. Ano ang gagawin mo?",
+            "options": [
+              "Uuwi ako sa tamang oras",
+              "Uuwi ako nang hatinggabi",
+              "Hindi ako uuwi",
+              "Kalilimutan ko ito"
+            ],
+            "correct_answer": "Uuwi ako sa tamang oras"
+          },
+          {
+            "question": "Bakit tayo dapat sumunod sa magulang?",
+            "options": [
+              "gabay sila sa ating kaligtasan",
+              "para lang mapagod",
+              "para matakot tayo sa kanila palagi",
+              "wala lang"
+            ],
+            "correct_answer": "gabay sila sa ating kaligtasan"
+          },
+          {
+            "question": "Alin ang HINDI pagiging masunurin?",
+            "options": [
+              "Magdabog kapag inutusan",
+              "Sumunod agad",
+              "Magpaalam",
+              "Umuwi sa oras"
+            ],
+            "correct_answer": "Magdabog kapag inutusan"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"maluwag sa loob\"?",
+            "options": [
+              "masaya at kusang-loob",
+              "pilit at galit",
+              "may reklamo",
+              "mabagal, tamad at walang gana"
+            ],
+            "correct_answer": "masaya at kusang-loob"
+          },
+          {
+            "question": "Sinabihan kang tapusin muna ang takdang-aralin bago maglaro. Ano ang gagawin mo?",
+            "options": [
+              "Tatapusin ko muna ang takdang-aralin",
+              "Maglalaro muna ako",
+              "Hindi ko na gagawin",
+              "Magrereklamo ako"
+            ],
+            "correct_answer": "Tatapusin ko muna ang takdang-aralin"
+          },
+          {
+            "question": "Paano mo ipapakita ang paggalang kapag inutusan?",
+            "options": [
+              "Opo, Nay",
+              "Ayaw ko!",
+              "Ikaw na lang",
+              "Bakit ako na naman?"
+            ],
+            "correct_answer": "Opo, Nay"
+          },
+          {
+            "question": "Ano ang nararamdaman ng magulang kapag masunurin ang anak?",
+            "options": [
+              "masaya",
+              "galit",
+              "inis",
+              "lungkot"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Pinagbawalan kang lumangoy sa ilog nang mag-isa. Bakit?",
+            "options": [
+              "para sa kaligtasan mo",
+              "para hindi ka na kailanman maging masaya",
+              "para mainis ka",
+              "wala lang"
+            ],
+            "correct_answer": "para sa kaligtasan mo"
+          },
+          {
+            "question": "Alin ang gawaing-bahay na maaaring gawin ng bata?",
+            "options": [
+              "magligpit ng laruan",
+              "magmaneho ng kotse",
+              "magluto nang mag-isa sa kalan",
+              "mag-ayos ng kuryente"
+            ],
+            "correct_answer": "magligpit ng laruan"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- Compound sentence = **two complete sentences** joined\n- **and** (adds) · **but** (difference) · **or** (choice)\n- Put a **comma** before the joining word\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Complete: \"I like cats, ___ my brother likes dogs.\"",
+            "options": [
+              "and",
+              "or",
+              "because",
+              "if"
+            ],
+            "correct_answer": "and"
+          },
+          {
+            "question": "Complete: \"It was sunny, ___ we stayed home.\"",
+            "options": [
+              "but",
+              "or",
+              "and also",
+              "because"
+            ],
+            "correct_answer": "but"
+          },
+          {
+            "question": "Complete: \"Should I wear the red shirt, ___ should I wear the blue one?\"",
+            "options": [
+              "or",
+              "but",
+              "and",
+              "so"
+            ],
+            "correct_answer": "or"
+          },
+          {
+            "question": "Which joining word shows a choice?",
+            "options": [
+              "or",
+              "and",
+              "but",
+              "when"
+            ],
+            "correct_answer": "or"
+          },
+          {
+            "question": "Which joining word fits? \"The bus was late, ___ we still got to school on time.\"",
+            "options": [
+              "but",
+              "or",
+              "and",
+              "because of"
+            ],
+            "correct_answer": "but"
+          },
+          {
+            "question": "Which is a compound sentence?",
+            "options": [
+              "Mia reads, and Leo writes.",
+              "Mia reads.",
+              "Mia and Leo.",
+              "Reading books."
+            ],
+            "correct_answer": "Mia reads, and Leo writes."
+          },
+          {
+            "question": "Where does the comma go? \"We can sing or we can dance.\"",
+            "options": [
+              "after sing",
+              "after We",
+              "after dance",
+              "after can"
+            ],
+            "correct_answer": "after sing"
+          },
+          {
+            "question": "Which joining word adds a similar idea?",
+            "options": [
+              "and",
+              "but",
+              "or",
+              "unless"
+            ],
+            "correct_answer": "and"
+          },
+          {
+            "question": "Which is NOT a complete sentence?",
+            "options": [
+              "the big tree",
+              "The tree is big.",
+              "Birds sing.",
+              "I can run."
+            ],
+            "correct_answer": "the big tree"
+          },
+          {
+            "question": "\"I was tired, but I finished my work.\" What does but show?",
+            "options": [
+              "a difference",
+              "a choice",
+              "an added idea",
+              "a place"
+            ],
+            "correct_answer": "a difference"
+          },
+          {
+            "question": "How many complete sentences are in a compound sentence?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "5"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which comma is correct?",
+            "options": [
+              "She ran, but she lost.",
+              "She, ran but she lost.",
+              "She ran but, she lost.",
+              "She ran but she, lost."
+            ],
+            "correct_answer": "She ran, but she lost."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- Similar fractions: **same denominator**\n- **Add the numerators**, **keep the denominator**\n- 3/6 + 3/6 = 6/6 = 1 whole\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "2/6 + 3/6 = ?",
+            "options": [
+              "5/6",
+              "5/12",
+              "6/6",
+              "1/6"
+            ],
+            "correct_answer": "5/6"
+          },
+          {
+            "question": "1/3 + 1/3 = ?",
+            "options": [
+              "2/3",
+              "2/6",
+              "1/6",
+              "3/3"
+            ],
+            "correct_answer": "2/3"
+          },
+          {
+            "question": "4/9 + 3/9 = ?",
+            "options": [
+              "7/9",
+              "7/18",
+              "1/9",
+              "12/9"
+            ],
+            "correct_answer": "7/9"
+          },
+          {
+            "question": "3/6 + 3/6 = ?",
+            "options": [
+              "1 whole",
+              "6/12",
+              "3/6",
+              "9/6"
+            ],
+            "correct_answer": "1 whole"
+          },
+          {
+            "question": "Which fractions can be added by just adding the top numbers?",
+            "options": [
+              "1/6 and 4/6",
+              "1/6 and 1/4",
+              "2/3 and 2/5",
+              "3/4 and 3/8"
+            ],
+            "correct_answer": "1/6 and 4/6"
+          },
+          {
+            "question": "What do you keep the same when adding similar fractions?",
+            "options": [
+              "the denominator",
+              "the numerator",
+              "both",
+              "neither"
+            ],
+            "correct_answer": "the denominator"
+          },
+          {
+            "question": "1/10 + 6/10 = ?",
+            "options": [
+              "7/10",
+              "7/20",
+              "6/10",
+              "5/10"
+            ],
+            "correct_answer": "7/10"
+          },
+          {
+            "question": "Leo walked 2/5 km. Then he walked 2/5 km more. How far did he walk?",
+            "options": [
+              "4/5 km",
+              "4/10 km",
+              "2/5 km",
+              "1 km"
+            ],
+            "correct_answer": "4/5 km"
+          },
+          {
+            "question": "A pizza has 8 slices. Mia ate 3/8, Ben ate 4/8. How much did they eat?",
+            "options": [
+              "7/8",
+              "7/16",
+              "1/8",
+              "12/8"
+            ],
+            "correct_answer": "7/8"
+          },
+          {
+            "question": "Lia has 3/10 of a ribbon and gets 3/10 more. How much ribbon does she have?",
+            "options": [
+              "6/10",
+              "6/20",
+              "3/10",
+              "9/10"
+            ],
+            "correct_answer": "6/10"
+          },
+          {
+            "question": "2/4 + 1/4 = ?",
+            "options": [
+              "3/4",
+              "3/8",
+              "2/8",
+              "1/4"
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "Which shows a sum equal to 1?",
+            "options": [
+              "5/8 + 3/8",
+              "1/8 + 3/8",
+              "2/8 + 3/8",
+              "4/8 + 1/8"
+            ],
+            "correct_answer": "5/8 + 3/8"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Tauhan** — sino ang gumaganap (pangunahin at katunggali)\n- **Tagpuan** — saan at kailan\n- **Banghay** — simula, gitna (suliranin), wakas\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong elemento ang sumasagot sa \"Sino?\"",
+            "options": [
+              "tauhan",
+              "tagpuan",
+              "banghay",
+              "wakas"
+            ],
+            "correct_answer": "tauhan"
+          },
+          {
+            "question": "Anong elemento ang sumasagot sa \"Saan at kailan?\"",
+            "options": [
+              "tagpuan",
+              "tauhan",
+              "banghay",
+              "pamagat"
+            ],
+            "correct_answer": "tagpuan"
+          },
+          {
+            "question": "\"Sa isang maliit na baryo, noong tag-araw...\" Anong elemento ito?",
+            "options": [
+              "tagpuan",
+              "tauhan",
+              "wakas",
+              "gitna ng kuwento"
+            ],
+            "correct_answer": "tagpuan"
+          },
+          {
+            "question": "Ano ang tatlong bahagi ng banghay?",
+            "options": [
+              "simula, gitna, wakas",
+              "tauhan, tagpuan, aral",
+              "pamagat, may-akda, larawan",
+              "una, ikalawa, ikatlo"
+            ],
+            "correct_answer": "simula, gitna, wakas"
+          },
+          {
+            "question": "Saang bahagi lumalabas ang suliranin?",
+            "options": [
+              "gitna",
+              "simula",
+              "wakas",
+              "pamagat"
+            ],
+            "correct_answer": "gitna"
+          },
+          {
+            "question": "\"Nawala ang tuta ni Lisa.\" Anong bahagi ng banghay ito malamang?",
+            "options": [
+              "gitna (suliranin)",
+              "simula",
+              "wakas",
+              "tagpuan"
+            ],
+            "correct_answer": "gitna (suliranin)"
+          },
+          {
+            "question": "\"Nakita ni Lisa ang tuta at masaya silang umuwi.\" Anong bahagi ito?",
+            "options": [
+              "wakas",
+              "simula",
+              "gitna",
+              "tagpuan"
+            ],
+            "correct_answer": "wakas"
+          },
+          {
+            "question": "Ano ang tawag sa kalaban ng bida?",
+            "options": [
+              "katunggaling tauhan",
+              "pangunahing tauhan",
+              "tagpuan",
+              "may-akda ng kuwentong-bayan"
+            ],
+            "correct_answer": "katunggaling tauhan"
+          },
+          {
+            "question": "Sa \"Si Kuneho at si Pagong,\" sino ang mga tauhan?",
+            "options": [
+              "Kuneho at Pagong",
+              "karera at daan",
+              "puno at ilog",
+              "araw at buwan"
+            ],
+            "correct_answer": "Kuneho at Pagong"
+          },
+          {
+            "question": "Saang bahagi ipinakikilala ang tauhan at tagpuan?",
+            "options": [
+              "simula",
+              "gitna",
+              "wakas",
+              "aral"
+            ],
+            "correct_answer": "simula"
+          },
+          {
+            "question": "Alin ang maaaring maging tagpuan?",
+            "options": [
+              "sa paaralan, tuwing umaga",
+              "si Ana",
+              "nalutas na ang problema ng tauhan",
+              "masaya"
+            ],
+            "correct_answer": "sa paaralan, tuwing umaga"
+          },
+          {
+            "question": "Ano ang tawag sa pagkakasunod-sunod ng pangyayari?",
+            "options": [
+              "banghay",
+              "tauhan",
+              "tagpuan",
+              "pamagat"
+            ],
+            "correct_answer": "banghay"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- The Sun is a **star** that gives **light and heat**\n- Rises in the **east**, sets in the **west**, highest at **noon**\n- Shadows: long in morning/afternoon, short at noon\n- Never look straight at the Sun\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In which direction does the Sun rise?",
+            "options": [
+              "east",
+              "west",
+              "south",
+              "north"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "In which direction does the Sun set?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "south"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "At noon, where is the Sun?",
+            "options": [
+              "high overhead",
+              "low in the east",
+              "low in the west",
+              "under the ground"
+            ],
+            "correct_answer": "high overhead"
+          },
+          {
+            "question": "Your shadow is very long. What time is it most likely?",
+            "options": [
+              "early morning",
+              "noon",
+              "midnight",
+              "lunch time at 12"
+            ],
+            "correct_answer": "early morning"
+          },
+          {
+            "question": "Your shadow is very short. What time is it most likely?",
+            "options": [
+              "noon",
+              "sunrise",
+              "sunset",
+              "night"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "Does the Sun really move across the sky?",
+            "options": [
+              "No, Earth turns",
+              "Yes, it walks",
+              "Yes, clouds carry it",
+              "Only on Sundays"
+            ],
+            "correct_answer": "No, Earth turns"
+          },
+          {
+            "question": "The Sun is a ___.",
+            "options": [
+              "star",
+              "planet",
+              "moon",
+              "comet"
+            ],
+            "correct_answer": "star"
+          },
+          {
+            "question": "In the late afternoon, the Sun is in the west. Where is your shadow?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "nowhere"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "What should you NEVER do with the Sun?",
+            "options": [
+              "look straight at it",
+              "feel its warmth",
+              "use its light",
+              "dry clothes under it"
+            ],
+            "correct_answer": "look straight at it"
+          },
+          {
+            "question": "What does the Sun give plants?",
+            "options": [
+              "light to make food",
+              "water",
+              "soil",
+              "seeds"
+            ],
+            "correct_answer": "light to make food"
+          },
+          {
+            "question": "What helps you stay safe on a very hot day?",
+            "options": [
+              "a hat and water",
+              "a thick blanket",
+              "no water",
+              "staying in the sun all day"
+            ],
+            "correct_answer": "a hat and water"
+          },
+          {
+            "question": "Shadows form on which side of an object?",
+            "options": [
+              "opposite the Sun",
+              "facing the Sun",
+              "always on top",
+              "inside the object"
+            ],
+            "correct_answer": "opposite the Sun"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- **Luzon:** Diego at Gabriela Silang (Ilocos), Marcelo H. del Pilar (Bulacan), Rajah Sulayman (Maynila)\n- **Visayas:** Dagohoy (Bohol), Teresa Magbanua (Panay), López Jaena (Iloilo)\n- **Mindanao:** Sultan Kudarat\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang bayani mula sa Maguindanao?",
+            "options": [
+              "Sultan Kudarat",
+              "Dagohoy",
+              "Diego Silang ng Ilocos",
+              "del Pilar"
+            ],
+            "correct_answer": "Sultan Kudarat"
+          },
+          {
+            "question": "Sino ang bayani ng Bohol?",
+            "options": [
+              "Francisco Dagohoy",
+              "Rajah Sulayman",
+              "Teresa Magbanua",
+              "Gabriela Silang"
+            ],
+            "correct_answer": "Francisco Dagohoy"
+          },
+          {
+            "question": "Saang rehiyon nagmula si Gabriela Silang?",
+            "options": [
+              "Ilocos",
+              "Bicol",
+              "Visayas",
+              "Mindanao"
+            ],
+            "correct_answer": "Ilocos"
+          },
+          {
+            "question": "Sino ang tinaguriang babaeng heneral ng Visayas?",
+            "options": [
+              "Teresa Magbanua",
+              "Tandang Sora",
+              "Gabriela Silang",
+              "Josefa Llanes Escoda"
+            ],
+            "correct_answer": "Teresa Magbanua"
+          },
+          {
+            "question": "Saang lalawigan nagmula si Graciano López Jaena?",
+            "options": [
+              "Iloilo",
+              "Bulacan",
+              "Ilocos",
+              "Cavite"
+            ],
+            "correct_answer": "Iloilo"
+          },
+          {
+            "question": "Sino ang manunulat mula sa Bulacan?",
+            "options": [
+              "Marcelo H. del Pilar",
+              "Sultan Kudarat",
+              "Dagohoy",
+              "Lapu-Lapu ng Mactan"
+            ],
+            "correct_answer": "Marcelo H. del Pilar"
+          },
+          {
+            "question": "Saang pangkat ng pulo matatagpuan ang Maguindanao?",
+            "options": [
+              "Mindanao",
+              "Luzon",
+              "Visayas",
+              "wala"
+            ],
+            "correct_answer": "Mindanao"
+          },
+          {
+            "question": "Ano ang pagkakatulad ng mga bayani ng rehiyon?",
+            "options": [
+              "Ipinagtanggol nila ang bayan",
+              "Pare-pareho silang taga-Maynila",
+              "Mayayaman silang lahat",
+              "Hindi sila lumaban"
+            ],
+            "correct_answer": "Ipinagtanggol nila ang bayan"
+          },
+          {
+            "question": "Sino ang pinuno ng Maynila bago dumating ang mga Espanyol?",
+            "options": [
+              "Rajah Sulayman",
+              "Sultan Kudarat",
+              "Dagohoy",
+              "Diego Silang"
+            ],
+            "correct_answer": "Rajah Sulayman"
+          },
+          {
+            "question": "Paano mo pararangalan ang bayani ng iyong rehiyon?",
+            "options": [
+              "Alamin at ikuwento ang buhay niya",
+              "Kalimutan siya",
+              "Sirain ang bantayog",
+              "Pagtawanan ang pangalan niya sa klase"
+            ],
+            "correct_answer": "Alamin at ikuwento ang buhay niya"
+          },
+          {
+            "question": "Anong katangian ang ipinakita ni Dagohoy sa 85 taong pag-aalsa?",
+            "options": [
+              "tiyaga at tapang",
+              "katamaran",
+              "pagkatakot sa lahat ng bagay",
+              "pagkainggit"
+            ],
+            "correct_answer": "tiyaga at tapang"
+          },
+          {
+            "question": "Bakit may bayani ang bawat rehiyon?",
+            "options": [
+              "Maraming Pilipino ang lumaban sa iba't ibang lugar",
+              "Iisa lang ang bayani",
+              "Wala talagang bayani",
+              "Sa Maynila lang may bayani"
+            ],
+            "correct_answer": "Maraming Pilipino ang lumaban sa iba't ibang lugar"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Draw → Color (fill) → Label (Text tool A) → Point (line tool) → Save\n- Labels: short, easy to read, not covering the picture, spelled right\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What do labels do in a drawing?",
+            "options": [
+              "name the parts",
+              "hide the parts",
+              "erase the parts",
+              "color the parts"
+            ],
+            "correct_answer": "name the parts"
+          },
+          {
+            "question": "Which tool do you click to type a label?",
+            "options": [
+              "Text tool",
+              "Fill bucket",
+              "Eraser",
+              "Brush"
+            ],
+            "correct_answer": "Text tool"
+          },
+          {
+            "question": "Which tool fills a shape with color?",
+            "options": [
+              "Fill bucket",
+              "Text tool",
+              "Line tool",
+              "Eraser"
+            ],
+            "correct_answer": "Fill bucket"
+          },
+          {
+            "question": "Which labels fit a drawing of a house?",
+            "options": [
+              "roof, door, window",
+              "leaf, root, stem",
+              "head, arm, leg",
+              "wheel, seat, handle"
+            ],
+            "correct_answer": "roof, door, window"
+          },
+          {
+            "question": "A label covers the picture. What should you do?",
+            "options": [
+              "move it beside the part",
+              "leave it",
+              "make it bigger",
+              "add more labels on top"
+            ],
+            "correct_answer": "move it beside the part"
+          },
+          {
+            "question": "What is the last step?",
+            "options": [
+              "save the drawing",
+              "choose a picture",
+              "draw the outline",
+              "color it"
+            ],
+            "correct_answer": "save the drawing"
+          },
+          {
+            "question": "Which tool draws a straight pointer line?",
+            "options": [
+              "Line tool",
+              "Fill bucket",
+              "Text tool",
+              "Eraser"
+            ],
+            "correct_answer": "Line tool"
+          },
+          {
+            "question": "You spelled \"lef\" instead of \"leaf.\" What should you do?",
+            "options": [
+              "fix the spelling",
+              "leave it",
+              "delete the picture",
+              "save it now"
+            ],
+            "correct_answer": "fix the spelling"
+          },
+          {
+            "question": "Which labels fit a drawing of a fish?",
+            "options": [
+              "fin, tail, gills",
+              "roof, door, wall",
+              "leaf, stem, root",
+              "wheel, pedal, seat"
+            ],
+            "correct_answer": "fin, tail, gills"
+          },
+          {
+            "question": "Why should labels be short?",
+            "options": [
+              "easy to read",
+              "to look messy",
+              "to fill the page",
+              "to hide the drawing"
+            ],
+            "correct_answer": "easy to read"
+          },
+          {
+            "question": "Which is the best file name?",
+            "options": [
+              "My Labeled Fish",
+              "zzz",
+              "new",
+              "file111"
+            ],
+            "correct_answer": "My Labeled Fish"
+          },
+          {
+            "question": "Which tool erases mistakes?",
+            "options": [
+              "Eraser",
+              "Fill bucket",
+              "Text tool",
+              "Line tool"
+            ],
+            "correct_answer": "Eraser"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Masunurin: sumusunod **agad**, **maluwag sa loob**, walang reklamo\n- Magpaalam · umuwi sa oras · gawin ang takdang-aralin at gawaing-bahay\n- Mahal tayo ng magulang at gabay sila sa kaligtasan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Tinawag ka ni Tatay para tumulong. Ano ang sagot mo?",
+            "options": [
+              "Opo, Tay, nandiyan na po!",
+              "Ayaw ko!",
+              "Mamaya na!",
+              "Bahala ka!"
+            ],
+            "correct_answer": "Opo, Tay, nandiyan na po!"
+          },
+          {
+            "question": "Ano ang gagawin bago pumunta sa bahay ng kaibigan?",
+            "options": [
+              "magpaalam sa magulang",
+              "umalis nang palihim",
+              "tumakas sa bintana nang walang nakakaalam",
+              "hindi na magsabi"
+            ],
+            "correct_answer": "magpaalam sa magulang"
+          },
+          {
+            "question": "Ano ang sumusunod nang maluwag sa loob?",
+            "options": [
+              "masaya at kusang sumusunod",
+              "sumusunod habang nagdadabog",
+              "sumusunod nang may reklamo",
+              "hindi sumusunod"
+            ],
+            "correct_answer": "masaya at kusang sumusunod"
+          },
+          {
+            "question": "Alin ang gawaing-bahay na kaya ng batang Grade 3?",
+            "options": [
+              "magwalis ng sahig",
+              "mag-ayos ng kuryente",
+              "magmaneho",
+              "mag-akyat sa bubong"
+            ],
+            "correct_answer": "magwalis ng sahig"
+          },
+          {
+            "question": "Bakit pinagbabawalan ng magulang ang paglalaro sa kalsada?",
+            "options": [
+              "para ligtas ka sa sasakyan",
+              "para mainis ka",
+              "para malungkot ka buong araw",
+              "wala lang"
+            ],
+            "correct_answer": "para ligtas ka sa sasakyan"
+          },
+          {
+            "question": "Alin ang HINDI masunurin?",
+            "options": [
+              "Umuwi nang gabi kahit bawal",
+              "Gawin agad ang utos",
+              "Magpaalam bago umalis",
+              "Tapusin ang takdang-aralin"
+            ],
+            "correct_answer": "Umuwi nang gabi kahit bawal"
+          },
+          {
+            "question": "Ano ang mararamdaman ng magulang sa masunuring anak?",
+            "options": [
+              "pagmamalaki at saya",
+              "galit",
+              "inis",
+              "pagod at inis sa anak"
+            ],
+            "correct_answer": "pagmamalaki at saya"
+          },
+          {
+            "question": "Sinabihan kang matulog na. Ano ang gagawin mo?",
+            "options": [
+              "matutulog na",
+              "maglalaro pa ng tablet",
+              "manonood ng TV",
+              "magtatago"
+            ],
+            "correct_answer": "matutulog na"
+          },
+          {
+            "question": "Paano mo maipapakita na mahal mo ang magulang?",
+            "options": [
+              "sumunod at tumulong",
+              "magdabog",
+              "magreklamo",
+              "huwag pansinin ang kanilang sinasabi"
+            ],
+            "correct_answer": "sumunod at tumulong"
+          },
+          {
+            "question": "Ano ang dapat unahin: takdang-aralin o laro?",
+            "options": [
+              "takdang-aralin",
+              "laro",
+              "panonood ng TV",
+              "pagtulog"
+            ],
+            "correct_answer": "takdang-aralin"
+          },
+          {
+            "question": "Nagkamali ka at pinagsabihan ni Nanay. Ano ang tamang gawin?",
+            "options": [
+              "Humingi ng tawad at magbago",
+              "Magtampo",
+              "Sumagot nang pabalang",
+              "Magdabog"
+            ],
+            "correct_answer": "Humingi ng tawad at magbago"
+          },
+          {
+            "question": "Bakit tayo ginagabayan ng magulang?",
+            "options": [
+              "para sa ating kinabukasan",
+              "para tayo mapagod",
+              "para tayo matakot",
+              "para tayo malungkot at mag-isa"
+            ],
+            "correct_answer": "para sa ating kinabukasan"
+          }
+        ]
+      }
+    }
+  }
+}

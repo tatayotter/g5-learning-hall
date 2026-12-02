@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-10",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Recount Texts About National Holidays",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What kind of text retells events that already happened?",
+          "options": [
+            "recount",
+            "procedure",
+            "poem",
+            "advertisement"
+          ],
+          "correct_answer": "recount"
+        },
+        {
+          "tier": 1,
+          "question": "Which holiday is on December 30?",
+          "options": [
+            "Rizal Day",
+            "Bonifacio Day",
+            "Independence Day",
+            "All Saints' Day"
+          ],
+          "correct_answer": "Rizal Day"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence is the ORIENTATION of a recount?",
+          "options": [
+            "Last June 12, my class went to Kawit, Cavite.",
+            "Then we took photos.",
+            "I was very happy.",
+            "Finally, we rode the bus home and slept the whole way."
+          ],
+          "correct_answer": "Last June 12, my class went to Kawit, Cavite."
+        },
+        {
+          "tier": 2,
+          "question": "Which time word fits? \"___, we sang the national anthem. Then we watched the parade.\"",
+          "options": [
+            "First",
+            "Finally",
+            "Lastly",
+            "In the end"
+          ],
+          "correct_answer": "First"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has a verb in the WRONG tense for a recount?",
+          "options": [
+            "Next, we visit the museum.",
+            "We waved small flags.",
+            "The mayor gave a speech.",
+            "We ate lunch at the park."
+          ],
+          "correct_answer": "Next, we visit the museum."
+        },
+        {
+          "tier": 3,
+          "question": "A recount ends with \"We bought ice cream.\" What would make a BETTER closing?",
+          "options": [
+            "It was a day I will always remember.",
+            "First, we woke up early.",
+            "On June 12, we went out.",
+            "Then, we walked to the plaza."
+          ],
+          "correct_answer": "It was a day I will always remember."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Data in Tables",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In a table, which part goes ACROSS?",
+          "options": [
+            "row",
+            "column",
+            "title",
+            "heading"
+          ],
+          "correct_answer": "row"
+        },
+        {
+          "tier": 1,
+          "question": "Snacks sold: Turon 30, Banana cue 45, Puto 25. Which sold the most?",
+          "options": [
+            "Banana cue",
+            "Turon",
+            "Puto",
+            "All the same"
+          ],
+          "correct_answer": "Banana cue"
+        },
+        {
+          "tier": 2,
+          "question": "Snacks sold: Turon 30, Banana cue 45, Puto 25. How many snacks were sold in all?",
+          "options": [
+            "100",
+            "75",
+            "90",
+            "110"
+          ],
+          "correct_answer": "100"
+        },
+        {
+          "tier": 2,
+          "question": "Trees planted: Monday 18, Tuesday 26, Wednesday 21. How many more on Tuesday than Monday?",
+          "options": [
+            "8",
+            "5",
+            "44",
+            "3"
+          ],
+          "correct_answer": "8"
+        },
+        {
+          "tier": 3,
+          "question": "Visitors: Sat 120, Sun 150. Sunday's number is 30 more. If Monday has 40 fewer than Saturday, how many on Monday?",
+          "options": [
+            "80",
+            "160",
+            "110",
+            "190"
+          ],
+          "correct_answer": "80"
+        },
+        {
+          "tier": 3,
+          "question": "Scores: Ana 9, Ben 7, Cara 10, Dan 7. Which statement is TRUE?",
+          "options": [
+            "Ben and Dan have the same score",
+            "Ana has the highest score",
+            "Cara has the lowest score",
+            "Dan scored more than Ana"
+          ],
+          "correct_answer": "Ben and Dan have the same score"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pang-uring Pamilang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong uri ng pamilang ang \"una\"?",
+          "options": [
+            "panunuran",
+            "patakaran",
+            "pamahagi",
+            "pahalaga"
+          ],
+          "correct_answer": "panunuran"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang pamilang na PATAKARAN?",
+          "options": [
+            "siyam",
+            "ikasiyam",
+            "siyam-siyam",
+            "sangkasiyam"
+          ],
+          "correct_answer": "siyam"
+        },
+        {
+          "tier": 2,
+          "question": "\"Isang daang piso ang baon ni Ate.\" Anong uri ng pamilang ito?",
+          "options": [
+            "pahalaga",
+            "palansak",
+            "pamahagi",
+            "panunuran"
+          ],
+          "correct_answer": "pahalaga"
+        },
+        {
+          "tier": 2,
+          "question": "\"Naglakad ang mga bata nang apat-apat.\" Anong uri ng pamilang ang apat-apat?",
+          "options": [
+            "palansak",
+            "patakaran",
+            "pahalaga",
+            "panunuran"
+          ],
+          "correct_answer": "palansak"
+        },
+        {
+          "tier": 3,
+          "question": "Hinati ni Lolo ang lupa sa tatlong pantay na bahagi para sa tatlong anak. Ano ang bahagi ng bawat isa?",
+          "options": [
+            "sangkatlo",
+            "ikatlo",
+            "tatlo",
+            "tatlu-tatlo"
+          ],
+          "correct_answer": "sangkatlo"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pangungusap ang may DALAWANG uri ng pamilang?",
+          "options": [
+            "Ang unang tatlong bata ay nanalo.",
+            "Masaya ang mga bata.",
+            "Malaki ang bahay nila.",
+            "Kumain kami sa labas."
+          ],
+          "correct_answer": "Ang unang tatlong bata ay nanalo."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Uses of Light, Sound and Heat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which energy do we use to cook food?",
+          "options": [
+            "heat",
+            "sound",
+            "shadow",
+            "echo"
+          ],
+          "correct_answer": "heat"
+        },
+        {
+          "tier": 1,
+          "question": "Which uses sound to wake you up?",
+          "options": [
+            "alarm clock",
+            "lamp",
+            "stove",
+            "blanket"
+          ],
+          "correct_answer": "alarm clock"
+        },
+        {
+          "tier": 2,
+          "question": "Why do plants near a window grow toward it?",
+          "options": [
+            "They need light to make food",
+            "They like the noise outside",
+            "They want to feel cold air",
+            "They are looking for water under the window"
+          ],
+          "correct_answer": "They need light to make food"
+        },
+        {
+          "tier": 2,
+          "question": "Which gives off BOTH light and heat?",
+          "options": [
+            "the Sun",
+            "a drum",
+            "a whistle",
+            "a mirror"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 3,
+          "question": "A barangay puts solar lamps on its streets. Which energy changes into light at night?",
+          "options": [
+            "stored sunlight energy",
+            "sound from the street",
+            "heat from the road only",
+            "wind from passing cars"
+          ],
+          "correct_answer": "stored sunlight energy"
+        },
+        {
+          "tier": 3,
+          "question": "Which list shows ONE use each of light, sound and heat?",
+          "options": [
+            "reading, singing, boiling water",
+            "reading, ironing, cooking",
+            "singing, talking, music",
+            "toasting, drying, ironing"
+          ],
+          "correct_answer": "reading, singing, boiling water"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Tatlong Sangay ng Pamahalaan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong sangay ang pinamumunuan ng Pangulo?",
+          "options": [
+            "ehekutibo",
+            "lehislatibo",
+            "hudikatura",
+            "Kongreso"
+          ],
+          "correct_answer": "ehekutibo"
+        },
+        {
+          "tier": 1,
+          "question": "Anong sangay ang Kongreso?",
+          "options": [
+            "lehislatibo",
+            "ehekutibo",
+            "hudikatura",
+            "Gabinete"
+          ],
+          "correct_answer": "lehislatibo"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tungkulin ng Korte Suprema?",
+          "options": [
+            "lumutas ng kaso at magpaliwanag ng batas",
+            "gumawa ng bagong batas",
+            "mamuno sa hukbong sandatahan",
+            "mangolekta ng buwis sa barangay"
+          ],
+          "correct_answer": "lumutas ng kaso at magpaliwanag ng batas"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dalawang bahagi ng Kongreso?",
+          "options": [
+            "Senado at Kapulungan ng mga Kinatawan",
+            "Pangulo at Gabinete",
+            "Korte Suprema at lahat ng hukuman sa bansa",
+            "Barangay at Lungsod"
+          ],
+          "correct_answer": "Senado at Kapulungan ng mga Kinatawan"
+        },
+        {
+          "tier": 3,
+          "question": "Gumawa ang Kongreso ng batas na labag sa Saligang Batas. Aling sangay ang maaaring magpasiya na mali ito?",
+          "options": [
+            "hudikatura",
+            "ehekutibo lamang",
+            "Senado lamang",
+            "Gabinete"
+          ],
+          "correct_answer": "hudikatura"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang mangyayari kung WALANG checks and balances?",
+          "options": [
+            "Maaaring abusuhin ng isang sangay ang kapangyarihan",
+            "Mas magiging patas ang lahat ng batas",
+            "Mas mabilis malulutas ang lahat ng kaso",
+            "Walang anumang magbabago sa pamahalaan o sa buong bansa"
+          ],
+          "correct_answer": "Maaaring abusuhin ng isang sangay ang kapangyarihan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Simple Formulas: Adding Cells",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What symbol starts every formula?",
+          "options": [
+            "=",
+            "+",
+            "*",
+            "$"
+          ],
+          "correct_answer": "="
+        },
+        {
+          "tier": 1,
+          "question": "What is the address of column C, row 2?",
+          "options": [
+            "C2",
+            "2C",
+            "CC2",
+            "C-two"
+          ],
+          "correct_answer": "C2"
+        },
+        {
+          "tier": 2,
+          "question": "A1 is 7 and B1 is 6. Which formula shows 13?",
+          "options": [
+            "=A1+B1",
+            "=A1+A2",
+            "A1+B1",
+            "=B1-A1"
+          ],
+          "correct_answer": "=A1+B1"
+        },
+        {
+          "tier": 2,
+          "question": "D2 = 15, D3 = 25. What does =D2+D3 show?",
+          "options": [
+            "40",
+            "10",
+            "1525",
+            "35"
+          ],
+          "correct_answer": "40"
+        },
+        {
+          "tier": 3,
+          "question": "=A1+A2 shows 30. You change A1 from 10 to 20. What does it show now?",
+          "options": [
+            "40",
+            "30",
+            "20",
+            "50"
+          ],
+          "correct_answer": "40"
+        },
+        {
+          "tier": 3,
+          "question": "A cell shows \"A1+A2\" as text instead of a number. What went wrong?",
+          "options": [
+            "The = sign is missing",
+            "The numbers are too big",
+            "Enter was pressed",
+            "The cells are empty"
+          ],
+          "correct_answer": "The = sign is missing"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Alphabet of Lines",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong guhit ang maiikling putol-putol?",
+          "options": [
+            "hidden line",
+            "visible line",
+            "border line",
+            "section line"
+          ],
+          "correct_answer": "hidden line"
+        },
+        {
+          "tier": 1,
+          "question": "Anong guhit ang may palaso at nagpapakita ng sukat?",
+          "options": [
+            "dimension line",
+            "center line",
+            "hidden line",
+            "border line"
+          ],
+          "correct_answer": "dimension line"
+        },
+        {
+          "tier": 2,
+          "question": "Anong guhit ang ginagamit sa nakikitang gilid ng isang kahon?",
+          "options": [
+            "visible line",
+            "hidden line",
+            "center line",
+            "extension line"
+          ],
+          "correct_answer": "visible line"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang tamang itsura ng center line?",
+          "options": [
+            "mahaba-maikli-mahaba",
+            "maiikling putol-putol",
+            "pinakamakapal na tuloy-tuloy",
+            "pahilis na magkakatabing manipis na guhit"
+          ],
+          "correct_answer": "mahaba-maikli-mahaba"
+        },
+        {
+          "tier": 3,
+          "question": "Iginuhit ang hiniwang tubo para makita ang loob nito. Anong guhit ang ilalagay sa bahaging hiniwa?",
+          "options": [
+            "section line",
+            "border line",
+            "hidden line",
+            "center line"
+          ],
+          "correct_answer": "section line"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pares ng guhit ang MAGKASAMANG ginagamit para ipakita ang sukat?",
+          "options": [
+            "extension line at dimension line",
+            "border line at hidden line",
+            "center line at section line",
+            "visible line, border line at hidden line"
+          ],
+          "correct_answer": "extension line at dimension line"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagtupad ng Pamilya sa Alituntunin ng Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang alituntunin ng pamayanan?",
+          "options": [
+            "Paghihiwalay ng basura",
+            "Pagsunog ng plastik sa kalye",
+            "Pag-iingay tuwing hatinggabi",
+            "Pagpapagala ng aso sa daan"
+          ],
+          "correct_answer": "Paghihiwalay ng basura"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa pagsunod kahit walang nakatingin?",
+          "options": [
+            "disiplina",
+            "katamaran",
+            "pagmamataas",
+            "pagkainggit"
+          ],
+          "correct_answer": "disiplina"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit kailangang pabakunahan ang alagang aso?",
+          "options": [
+            "Para ligtas ang pamilya at kapitbahay",
+            "Para mas lumakas tumahol ang aso",
+            "Para hindi na ito pakainin",
+            "Para makagala ito sa kalye nang walang tali"
+          ],
+          "correct_answer": "Para ligtas ang pamilya at kapitbahay"
+        },
+        {
+          "tier": 2,
+          "question": "Paano makatutulong ang anak sa pagtitipid ng tubig sa bahay?",
+          "options": [
+            "Isara ang gripo kapag hindi ginagamit",
+            "Maligo nang matagal araw-araw",
+            "Hayaang tumulo ang gripo",
+            "Maglaro ng hose sa kalye"
+          ],
+          "correct_answer": "Isara ang gripo kapag hindi ginagamit"
+        },
+        {
+          "tier": 3,
+          "question": "Nakalimutan ni Tatay na ihiwalay ang basura. Ano ang PINAKAMABUTING gawin ng anak?",
+          "options": [
+            "Magalang na ipaalala at tumulong",
+            "Pagsabihan siya nang pasigaw",
+            "Ikuwento ito sa buong barangay",
+            "Hayaan na lang at huwag pansinin"
+          ],
+          "correct_answer": "Magalang na ipaalala at tumulong"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakaaapekto sa buong pamayanan ang pagsunod ng ISANG pamilya?",
+          "options": [
+            "Nagiging halimbawa ito sa iba",
+            "Wala itong epekto sa iba",
+            "Lumalala ang problema",
+            "Nagagalit ang mga kapitbahay"
+          ],
+          "correct_answer": "Nagiging halimbawa ito sa iba"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Emphasis and Subordination in Art",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the part of an artwork that catches the eye first?",
+          "options": [
+            "emphasis",
+            "subordination",
+            "border",
+            "the artist's signature"
+          ],
+          "correct_answer": "emphasis"
+        },
+        {
+          "tier": 1,
+          "question": "What are the less important parts that support the main subject?",
+          "options": [
+            "subordination",
+            "emphasis",
+            "the main focal point",
+            "contrast"
+          ],
+          "correct_answer": "subordination"
+        },
+        {
+          "tier": 2,
+          "question": "A bright orange jeepney is drawn on a gray street. What makes it stand out?",
+          "options": [
+            "color contrast",
+            "same colors",
+            "tiny size",
+            "no details"
+          ],
+          "correct_answer": "color contrast"
+        },
+        {
+          "tier": 2,
+          "question": "Which is NOT a way to create emphasis?",
+          "options": [
+            "making everything the same",
+            "using contrast",
+            "making it bigger",
+            "isolating it far from the other objects"
+          ],
+          "correct_answer": "making everything the same"
+        },
+        {
+          "tier": 3,
+          "question": "In a fiesta poster, the dancer and the crowd are both big and bright. What should the artist change?",
+          "options": [
+            "Make the crowd softer and smaller",
+            "Make the crowd even brighter",
+            "Make the dancer gray and tiny",
+            "Remove the dancer completely"
+          ],
+          "correct_answer": "Make the crowd softer and smaller"
+        },
+        {
+          "tier": 3,
+          "question": "A lone carabao stands far from a herd in a painting. Which technique makes it the focal point?",
+          "options": [
+            "isolation",
+            "repetition",
+            "subordination",
+            "blending"
+          ],
+          "correct_answer": "isolation"
+        }
+      ]
+    }
+  }
+}

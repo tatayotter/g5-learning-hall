@@ -1,0 +1,2266 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-21",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧩 English — Compound-Complex Sentences\n\nA **compound-complex sentence** has **two or more independent clauses** AND **at least one dependent clause**. 🏗️\n\n## 🧱 Building Blocks\n- **Independent clause** — can stand alone: *I studied.*\n- **Dependent clause** — cannot stand alone; starts with **because, when, although, if, after, since, who, which**\n\n## 🔗 Joining Words\n- **Coordinating conjunctions (FANBOYS):** for, and, nor, but, or, yet, so\n- **Subordinating conjunctions:** because, when, although, if, after, until\n\n## 📖 Example\n***Although it rained***, **we went to the park**, and **we played football**.\n- 1 dependent + 2 independent ✅\n\n## 💡 Comma Tips\n- Comma **after** a dependent clause that starts the sentence\n- Comma **before** FANBOYS joining two independent clauses\n\n**Key words:** independent clause, dependent clause, compound-complex",
+        "quiz": [
+          {
+            "question": "What does a compound-complex sentence have?",
+            "options": [
+              "two or more independent clauses and at least one dependent clause",
+              "only one independent clause",
+              "only dependent clauses",
+              "one word and an end mark"
+            ],
+            "correct_answer": "two or more independent clauses and at least one dependent clause"
+          },
+          {
+            "question": "Which is an independent clause?",
+            "options": [
+              "We ate dinner",
+              "because we were hungry",
+              "when the bell rang",
+              "although it was late at night"
+            ],
+            "correct_answer": "We ate dinner"
+          },
+          {
+            "question": "Which is a dependent clause?",
+            "options": [
+              "after the game ended",
+              "The game ended",
+              "We cheered",
+              "The crowd went home happy"
+            ],
+            "correct_answer": "after the game ended"
+          },
+          {
+            "question": "Which word starts a dependent clause?",
+            "options": [
+              "although",
+              "and",
+              "but",
+              "or"
+            ],
+            "correct_answer": "although"
+          },
+          {
+            "question": "Which is a coordinating conjunction?",
+            "options": [
+              "so",
+              "because",
+              "when",
+              "although"
+            ],
+            "correct_answer": "so"
+          },
+          {
+            "question": "Which sentence is compound-complex?",
+            "options": [
+              "When the rain stopped, we went outside, and we played tag.",
+              "We played tag.",
+              "We played tag, and we laughed.",
+              "When the rain stopped, we went outside."
+            ],
+            "correct_answer": "When the rain stopped, we went outside, and we played tag."
+          },
+          {
+            "question": "How many independent clauses are in: \"Because I was tired, I slept early, but my brother stayed up\"?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "0"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Where does a comma go in: \"If you study you will pass and your parents will be proud\"?",
+            "options": [
+              "after \"study\" and after \"pass\"",
+              "after \"you\" only",
+              "after \"parents\" only",
+              "no commas are needed anywhere in this sentence"
+            ],
+            "correct_answer": "after \"study\" and after \"pass\""
+          },
+          {
+            "question": "What does FANBOYS help you remember?",
+            "options": [
+              "coordinating conjunctions",
+              "subordinating conjunctions",
+              "pronouns",
+              "prepositions"
+            ],
+            "correct_answer": "coordinating conjunctions"
+          },
+          {
+            "question": "Which sentence is complex but NOT compound-complex?",
+            "options": [
+              "Although I was sleepy, I finished my homework.",
+              "I was sleepy, but I finished my homework, which was hard.",
+              "I finished my homework.",
+              "I was sleepy, and I went to bed."
+            ],
+            "correct_answer": "Although I was sleepy, I finished my homework."
+          },
+          {
+            "question": "Identify the dependent clause: \"Mia, who loves art, painted a mural, and Leo helped her.\"",
+            "options": [
+              "who loves art",
+              "Mia painted a mural",
+              "Leo helped her",
+              "and Leo helped"
+            ],
+            "correct_answer": "who loves art"
+          },
+          {
+            "question": "Can a dependent clause stand alone as a sentence?",
+            "options": [
+              "No, it needs an independent clause",
+              "Yes, always",
+              "Only if it is short",
+              "Only if it has a comma and a capital letter at the start"
+            ],
+            "correct_answer": "No, it needs an independent clause"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⚖️ Mathematics — Ratio and Proportion\n\nA **ratio** compares two quantities. A **proportion** says **two ratios are equal**. 🔢\n\n## 🧮 Writing Ratios\n3 boys to 5 girls → **3 : 5** or **3/5** or **3 to 5**\n\n## ✂️ Simplest Form\n8 : 12 → divide both by 4 → **2 : 3**\n\n## 🟰 Proportion\n2 : 3 = 4 : 6 ✅ (both simplify to 2 : 3)\n\n## ✖️ Cross Multiplication\nTo solve **3/4 = x/12**:\n- 3 × 12 = 4 × x → 36 = 4x → **x = 9**\n\n## 🍳 Real Life\nA recipe uses **2 cups rice : 3 cups water**. For **4 cups rice**, use **6 cups water**.\n\n**Key words:** ratio, proportion, simplest form, cross multiply",
+        "quiz": [
+          {
+            "question": "What does a ratio do?",
+            "options": [
+              "compares two quantities",
+              "adds two numbers",
+              "finds the area of a shape",
+              "rounds a decimal"
+            ],
+            "correct_answer": "compares two quantities"
+          },
+          {
+            "question": "There are 4 cats and 7 dogs. What is the ratio of cats to dogs?",
+            "options": [
+              "4 : 7",
+              "7 : 4",
+              "4 : 11",
+              "11 : 4"
+            ],
+            "correct_answer": "4 : 7"
+          },
+          {
+            "question": "Write 10 : 15 in simplest form.",
+            "options": [
+              "2 : 3",
+              "10 : 15",
+              "5 : 3",
+              "1 : 5"
+            ],
+            "correct_answer": "2 : 3"
+          },
+          {
+            "question": "What is a proportion?",
+            "options": [
+              "an equation showing two equal ratios",
+              "a single fraction",
+              "a kind of graph",
+              "the sum of two ratios"
+            ],
+            "correct_answer": "an equation showing two equal ratios"
+          },
+          {
+            "question": "Is 3 : 5 = 9 : 15 a proportion?",
+            "options": [
+              "Yes",
+              "No",
+              "Only on Mondays",
+              "Only if you add them"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Solve: 2/5 = x/20",
+            "options": [
+              "8",
+              "4",
+              "10",
+              "50"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Solve: 3/4 = 12/x",
+            "options": [
+              "16",
+              "9",
+              "4",
+              "48"
+            ],
+            "correct_answer": "16"
+          },
+          {
+            "question": "A recipe uses 2 cups flour for 3 cups milk. How much milk for 6 cups flour?",
+            "options": [
+              "9 cups",
+              "6 cups",
+              "3 cups",
+              "12 cups"
+            ],
+            "correct_answer": "9 cups"
+          },
+          {
+            "question": "Write 18 : 24 in simplest form.",
+            "options": [
+              "3 : 4",
+              "9 : 12",
+              "6 : 8",
+              "4 : 3"
+            ],
+            "correct_answer": "3 : 4"
+          },
+          {
+            "question": "Which ratio is equal to 1 : 2?",
+            "options": [
+              "5 : 10",
+              "2 : 1",
+              "5 : 8",
+              "3 : 5"
+            ],
+            "correct_answer": "5 : 10"
+          },
+          {
+            "question": "In a class, the ratio of boys to girls is 2 : 3. If there are 12 boys, how many girls?",
+            "options": [
+              "18",
+              "8",
+              "15",
+              "24"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "Which method solves proportions?",
+            "options": [
+              "cross multiplication",
+              "rounding",
+              "estimating",
+              "long division of whole numbers only"
+            ],
+            "correct_answer": "cross multiplication"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📣 Filipino — Tekstong Persweysib: Katuwiran\n\nAng **tekstong persweysib** ay naglalayong **manghikayat** — kumbinsihin ang mambabasa na **maniwala** o **kumilos**. 💬\n\n## 🧩 Mga Bahagi\n- **Posisyon / Panig** — ang iyong paninindigan\n- **Mga Katuwiran** — **dahilan** kung bakit tama ang iyong panig\n- **Ebidensya** — datos, halimbawa, pahayag ng eksperto\n- **Panawagan** — hinihiling na gawin ng mambabasa\n\n## ✅ Matibay na Katuwiran\n- **Totoo** at **may batayan**\n- **Malinaw** at **kaugnay** ng posisyon\n- May **halimbawa** o **datos**\n\n## 🗣️ Mga Pang-ugnay\n**dahil, sapagkat, kaya, samakatuwid, bukod dito, higit sa lahat**\n\n## 📖 Halimbawa\n*Dapat magtanim ng puno sa paaralan **sapagkat** nagbibigay ito ng lilim at malinis na hangin.*\n\n**Mahahalagang salita:** persweysib, katuwiran, ebidensya, panawagan",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng tekstong persweysib?",
+            "options": [
+              "manghikayat o kumbinsihin ang mambabasa",
+              "magkuwento ng nakakatawang pangyayari",
+              "maglista ng mga sangkap sa pagluluto",
+              "maglarawan ng tanawin sa probinsiya"
+            ],
+            "correct_answer": "manghikayat o kumbinsihin ang mambabasa"
+          },
+          {
+            "question": "Ano ang katuwiran?",
+            "options": [
+              "dahilan na sumusuporta sa panig",
+              "pamagat ng teksto",
+              "pangalan ng may-akda",
+              "huling salita sa huling talata ng teksto"
+            ],
+            "correct_answer": "dahilan na sumusuporta sa panig"
+          },
+          {
+            "question": "Alin ang matibay na katuwiran?",
+            "options": [
+              "Dapat maghugas ng kamay dahil napipigilan nito ang pagkalat ng mikrobyo.",
+              "Dapat maghugas ng kamay dahil gusto ko.",
+              "Dapat maghugas ng kamay kasi kulay asul ang sabon.",
+              "Basta, maghugas ka na lang."
+            ],
+            "correct_answer": "Dapat maghugas ng kamay dahil napipigilan nito ang pagkalat ng mikrobyo."
+          },
+          {
+            "question": "Ano ang ebidensya?",
+            "options": [
+              "datos, halimbawa o pahayag ng eksperto",
+              "sariling hula na walang batayan",
+              "isang biro",
+              "isang tanong na walang sagot at walang pinagbatayan"
+            ],
+            "correct_answer": "datos, halimbawa o pahayag ng eksperto"
+          },
+          {
+            "question": "Anong bahagi ang humihiling na kumilos ang mambabasa?",
+            "options": [
+              "panawagan",
+              "posisyon",
+              "pamagat",
+              "talaan ng nilalaman"
+            ],
+            "correct_answer": "panawagan"
+          },
+          {
+            "question": "Alin ang pang-ugnay na nagbibigay ng dahilan?",
+            "options": [
+              "sapagkat",
+              "ngunit",
+              "habang",
+              "saka"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "Alin ang pang-ugnay na nagdaragdag ng katuwiran?",
+            "options": [
+              "bukod dito",
+              "sapagkat",
+              "kaya",
+              "samakatuwid"
+            ],
+            "correct_answer": "bukod dito"
+          },
+          {
+            "question": "Ano ang posisyon sa tekstong persweysib?",
+            "options": [
+              "ang paninindigan ng sumulat",
+              "ang petsa ng pagsulat",
+              "ang bilang ng pahina",
+              "ang larawan sa pabalat ng aklat o magasin"
+            ],
+            "correct_answer": "ang paninindigan ng sumulat"
+          },
+          {
+            "question": "Alin ang mahinang katuwiran?",
+            "options": [
+              "Dapat bilhin ito kasi sikat ang artista sa patalastas.",
+              "Dapat bilhin ito dahil matibay at abot-kaya.",
+              "Dapat bilhin ito dahil inirerekomenda ng eksperto.",
+              "Dapat bilhin ito dahil makatitipid ka ng kuryente bawat buwan ayon sa pag-aaral."
+            ],
+            "correct_answer": "Dapat bilhin ito kasi sikat ang artista sa patalastas."
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"samakatuwid\"?",
+            "options": [
+              "kaya nga / bilang konklusyon",
+              "halimbawa",
+              "ngunit",
+              "bukod pa rito / dagdag pa"
+            ],
+            "correct_answer": "kaya nga / bilang konklusyon"
+          },
+          {
+            "question": "Saan madalas makita ang tekstong persweysib?",
+            "options": [
+              "patalastas at editoryal",
+              "resipe sa kusina",
+              "diksyunaryo",
+              "talaan ng mga numero sa telepono"
+            ],
+            "correct_answer": "patalastas at editoryal"
+          },
+          {
+            "question": "Bakit kailangang may batayan ang katuwiran?",
+            "options": [
+              "para paniwalaan ng mambabasa",
+              "para humaba lang ang teksto",
+              "para malito ang mambabasa",
+              "hindi ito kailangan sa persweysib"
+            ],
+            "correct_answer": "para paniwalaan ng mambabasa"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ⚙️ Science — Simple Machines: Advantages and Limits\n\n**Simple machines** make work **easier** — but there's always a **trade-off**! ⚖️\n\n## 🧰 Six Simple Machines\n**lever, wheel and axle, pulley, inclined plane, wedge, screw**\n\n## 💪 Mechanical Advantage (MA)\nHow many times a machine **multiplies your force**.\n- **MA = Load ÷ Effort**\n- Lift a **300 N** box with **100 N** → MA = **3**\n\n## ⚖️ The Trade-off\n- **Less force** → you move a **longer distance**\n- A **ramp** lets you push with less force, but the path is **longer**\n\n## 🚫 Limits\n- **Friction** wastes some energy as **heat**\n- No machine gives **more work out** than you **put in**\n- Parts **wear out** and need **oil** and **care**\n\n## 📈 Efficiency\nLess friction = **more efficient** machine\n\n**Key words:** mechanical advantage, effort, load, friction, efficiency",
+        "quiz": [
+          {
+            "question": "What does mechanical advantage tell us?",
+            "options": [
+              "how many times a machine multiplies your force",
+              "how heavy the machine is",
+              "how old the machine is",
+              "the color of the machine"
+            ],
+            "correct_answer": "how many times a machine multiplies your force"
+          },
+          {
+            "question": "What is the formula for mechanical advantage?",
+            "options": [
+              "MA = Load ÷ Effort",
+              "MA = Effort ÷ Load",
+              "MA = Load + Effort",
+              "MA = Load × Effort"
+            ],
+            "correct_answer": "MA = Load ÷ Effort"
+          },
+          {
+            "question": "A 400 N load is lifted with 100 N of effort. What is the MA?",
+            "options": [
+              "4",
+              "300",
+              "500",
+              "40,000"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What is the trade-off when a machine lets you use less force?",
+            "options": [
+              "you must move a longer distance",
+              "you must use more force",
+              "the load gets heavier",
+              "the machine gets smaller"
+            ],
+            "correct_answer": "you must move a longer distance"
+          },
+          {
+            "question": "A long ramp versus a short steep ramp to the same height. Which needs less force?",
+            "options": [
+              "the long ramp",
+              "the short steep ramp",
+              "both need the same force",
+              "neither needs any force"
+            ],
+            "correct_answer": "the long ramp"
+          },
+          {
+            "question": "What wastes some energy in every machine?",
+            "options": [
+              "friction",
+              "gravity on the Moon",
+              "sunlight",
+              "color"
+            ],
+            "correct_answer": "friction"
+          },
+          {
+            "question": "Can a machine give out more work than you put in?",
+            "options": [
+              "No, never",
+              "Yes, always",
+              "Only levers can",
+              "Only on hot days"
+            ],
+            "correct_answer": "No, never"
+          },
+          {
+            "question": "How can you make a machine more efficient?",
+            "options": [
+              "reduce friction, for example by oiling it",
+              "add more rust",
+              "make it dirty",
+              "use it in the rain"
+            ],
+            "correct_answer": "reduce friction, for example by oiling it"
+          },
+          {
+            "question": "Which is a simple machine?",
+            "options": [
+              "wedge",
+              "computer",
+              "car engine",
+              "television"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "An axe blade is an example of a ___.",
+            "options": [
+              "wedge",
+              "pulley",
+              "wheel and axle",
+              "screw"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "Friction in machines turns some energy into ___.",
+            "options": [
+              "heat",
+              "light only",
+              "water",
+              "sound waves that power it"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "Why do machines need regular care?",
+            "options": [
+              "parts wear out from friction and use",
+              "they get lonely",
+              "they grow bigger",
+              "they change color"
+            ],
+            "correct_answer": "parts wear out from friction and use"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 👷 Araling Panlipunan — Mga Isyu sa Paggawa\n\nAng **paggawa** (trabaho) ay mahalaga sa **kabuhayan** ng pamilya at **pag-unlad** ng bansa. 💼\n\n## ⚠️ Mga Isyu\n- **Kawalan ng trabaho** (unemployment)\n- **Mababang sahod**\n- **Kontraktuwalisasyon (\"endo\")** — trabahong panandalian lang, walang benepisyo\n- **Child labor** — batang pinagtatrabaho sa halip na mag-aral\n- **Hindi ligtas na lugar-trabaho**\n- **OFW** — mga Pilipinong nagtatrabaho sa ibang bansa, malayo sa pamilya\n\n## 🏛️ Mga Tumutulong\n- **DOLE** (Department of Labor and Employment)\n- **Labor Code of the Philippines**\n- **Unyon** ng mga manggagawa\n\n## ✅ Karapatan ng Manggagawa\n- **Makatarungang sahod**\n- **Ligtas** na lugar-trabaho\n- **Pahinga** at **benepisyo**\n\n**Mahahalagang salita:** paggawa, sahod, kontraktuwalisasyon, child labor, DOLE",
+        "quiz": [
+          {
+            "question": "Anong ahensiya ng pamahalaan ang nangangalaga sa mga manggagawa?",
+            "options": [
+              "DOLE",
+              "DepEd",
+              "DOH",
+              "PAGASA"
+            ],
+            "correct_answer": "DOLE"
+          },
+          {
+            "question": "Ano ang child labor?",
+            "options": [
+              "pagpapatrabaho sa bata sa halip na mag-aral",
+              "pagtulong ng bata sa magaan na gawaing-bahay",
+              "paglalaro ng mga bata sa parke",
+              "pag-aaral ng bata sa paaralan"
+            ],
+            "correct_answer": "pagpapatrabaho sa bata sa halip na mag-aral"
+          },
+          {
+            "question": "Ano ang kontraktuwalisasyon o \"endo\"?",
+            "options": [
+              "trabahong panandalian lang at walang benepisyo",
+              "trabahong panghabambuhay na may benepisyo",
+              "bakasyon ng mga manggagawa",
+              "pagsasanay ng mga bagong guro"
+            ],
+            "correct_answer": "trabahong panandalian lang at walang benepisyo"
+          },
+          {
+            "question": "Ano ang OFW?",
+            "options": [
+              "Pilipinong nagtatrabaho sa ibang bansa",
+              "opisinang pang-turismo",
+              "uri ng sasakyan",
+              "isang malaking paaralan sa lungsod ng Maynila"
+            ],
+            "correct_answer": "Pilipinong nagtatrabaho sa ibang bansa"
+          },
+          {
+            "question": "Ano ang unemployment?",
+            "options": [
+              "kawalan ng trabaho",
+              "sobrang dami ng trabaho",
+              "pagtaas ng sahod",
+              "bakasyon tuwing Pasko"
+            ],
+            "correct_answer": "kawalan ng trabaho"
+          },
+          {
+            "question": "Alin ang karapatan ng manggagawa?",
+            "options": [
+              "makatarungang sahod",
+              "magtrabaho nang walang pahinga",
+              "walang benepisyo kahit kailan",
+              "magtrabaho sa mapanganib na lugar nang walang proteksyon"
+            ],
+            "correct_answer": "makatarungang sahod"
+          },
+          {
+            "question": "Ano ang unyon?",
+            "options": [
+              "samahan ng mga manggagawa na nagtatanggol sa kanilang karapatan",
+              "isang uri ng sahod",
+              "isang makina sa pabrika",
+              "isang uri ng buwis"
+            ],
+            "correct_answer": "samahan ng mga manggagawa na nagtatanggol sa kanilang karapatan"
+          },
+          {
+            "question": "Ano ang batas na naglalaman ng mga karapatan ng manggagawa sa Pilipinas?",
+            "options": [
+              "Labor Code of the Philippines",
+              "Saligang Batas ng Espanya noong panahon ng kolonya",
+              "Batas Trapiko",
+              "Batas sa Paaralan"
+            ],
+            "correct_answer": "Labor Code of the Philippines"
+          },
+          {
+            "question": "Ano ang maaaring epekto ng mababang sahod sa pamilya?",
+            "options": [
+              "hirap sa pagbili ng pangangailangan",
+              "mas maraming ipon",
+              "mas maraming bakasyon",
+              "walang epekto sa pamilya kahit kulang ang kita"
+            ],
+            "correct_answer": "hirap sa pagbili ng pangangailangan"
+          },
+          {
+            "question": "Bakit maraming Pilipino ang nagiging OFW?",
+            "options": [
+              "para sa mas mataas na sahod at kabuhayan",
+              "dahil ayaw nila sa pamilya",
+              "dahil walang paaralan sa Pilipinas",
+              "dahil bawal magtrabaho sa Pilipinas ayon sa batas ng bansa"
+            ],
+            "correct_answer": "para sa mas mataas na sahod at kabuhayan"
+          },
+          {
+            "question": "Ano ang isang hamon ng pagiging OFW?",
+            "options": [
+              "malayo sa pamilya nang matagal",
+              "mas madalas makasama ang pamilya",
+              "walang sahod",
+              "walang trabaho sa ibang bansa"
+            ],
+            "correct_answer": "malayo sa pamilya nang matagal"
+          },
+          {
+            "question": "Paano masusugpo ang child labor?",
+            "options": [
+              "tiyaking nag-aaral ang mga bata at may tulong ang pamilya",
+              "pagtrabahuhin pa ang mas maraming bata",
+              "isara ang mga paaralan",
+              "huwag pansinin ang problema"
+            ],
+            "correct_answer": "tiyaking nag-aaral ang mga bata at may tulong ang pamilya"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔀 EPP (ICT) — Conditions: If-Then\n\nA **condition** lets a program **make decisions**! 🤔\n\n## 🧩 If-Then\n**IF** something is true → **THEN** do this.\n- **if** touching edge **then** bounce\n\n## 🧩 If-Then-Else\n**IF** true → do A, **ELSE** (otherwise) → do B.\n- **if** score > 10 **then** say \"You win!\" **else** say \"Try again!\"\n\n## 🔎 Conditions Can Check\n- **Touching** something (a color, a sprite, the edge)\n- **Comparing** numbers: **>**, **<**, **=**\n- **Key pressed**\n\n## 🔁 Loops + Conditions\nPut **if-then** inside a **forever** loop to keep checking!\n\n## 💡 Real Life\n- **If** it is raining, **then** bring an umbrella ☔ **else** wear a cap 🧢\n\n**Key words:** condition, if-then, else, true, false, compare",
+        "quiz": [
+          {
+            "question": "What does a condition let a program do?",
+            "options": [
+              "make decisions",
+              "draw pictures only",
+              "play music only",
+              "shut down the computer"
+            ],
+            "correct_answer": "make decisions"
+          },
+          {
+            "question": "In \"if-then,\" when does the \"then\" part run?",
+            "options": [
+              "when the condition is true",
+              "when the condition is false",
+              "always, no matter what",
+              "never"
+            ],
+            "correct_answer": "when the condition is true"
+          },
+          {
+            "question": "What does \"else\" mean in if-then-else?",
+            "options": [
+              "what to do if the condition is false",
+              "what to do if it is true",
+              "the end of the program where everything stops",
+              "a type of loop"
+            ],
+            "correct_answer": "what to do if the condition is false"
+          },
+          {
+            "question": "\"if score > 10 then say 'Win!'\" — Score is 12. What happens?",
+            "options": [
+              "the sprite says 'Win!'",
+              "nothing happens",
+              "the sprite says 'Try again'",
+              "the game deletes itself"
+            ],
+            "correct_answer": "the sprite says 'Win!'"
+          },
+          {
+            "question": "\"if score > 10 then say 'Win!' else say 'Try again!'\" — Score is 5. What happens?",
+            "options": [
+              "the sprite says 'Try again!'",
+              "the sprite says 'Win!'",
+              "the sprite says both messages one after another",
+              "nothing happens"
+            ],
+            "correct_answer": "the sprite says 'Try again!'"
+          },
+          {
+            "question": "What does the symbol > mean?",
+            "options": [
+              "greater than",
+              "less than",
+              "equal to",
+              "plus"
+            ],
+            "correct_answer": "greater than"
+          },
+          {
+            "question": "Why put if-then inside a forever loop?",
+            "options": [
+              "so the program keeps checking the condition",
+              "so it runs only once",
+              "to delete the sprite",
+              "to stop the game"
+            ],
+            "correct_answer": "so the program keeps checking the condition"
+          },
+          {
+            "question": "\"if touching edge then bounce\" — What does the sprite do at the edge?",
+            "options": [
+              "bounces back",
+              "disappears forever",
+              "grows bigger",
+              "changes its name"
+            ],
+            "correct_answer": "bounces back"
+          },
+          {
+            "question": "Which is a condition a program can check?",
+            "options": [
+              "Is the space key pressed?",
+              "What is my favorite food?",
+              "How do I feel today?",
+              "Who is my best friend?"
+            ],
+            "correct_answer": "Is the space key pressed?"
+          },
+          {
+            "question": "\"if lives = 0 then say 'Game Over'\" — Lives is 3. What happens?",
+            "options": [
+              "nothing happens yet",
+              "it says 'Game Over'",
+              "lives become 0",
+              "the game restarts"
+            ],
+            "correct_answer": "nothing happens yet"
+          },
+          {
+            "question": "Which real-life rule is an if-then-else?",
+            "options": [
+              "If it rains, bring an umbrella; else wear a cap.",
+              "Always wear a cap.",
+              "Bring an umbrella.",
+              "Wear shoes."
+            ],
+            "correct_answer": "If it rains, bring an umbrella; else wear a cap."
+          },
+          {
+            "question": "A condition is always either ___.",
+            "options": [
+              "true or false",
+              "red or blue",
+              "big or small",
+              "fast or slow, depending on the sprite"
+            ],
+            "correct_answer": "true or false"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# ✨ EPP — Pagpapabuti at Pagpapaganda ng Produkto\n\nPara **mabenta** ang produkto, kailangang **mapabuti** at **mapaganda** ito! 🛍️\n\n## 🔧 Pagpapabuti (Improvement)\n- **Kalidad** — matibay, malinis, ligtas\n- **Disenyo** — maganda at kapaki-pakinabang\n- **Gamitin ang puna** (feedback) ng mamimili\n\n## 🎨 Pagpapaganda (Packaging at Labeling)\n- **Maayos na packaging** — malinis, matibay, kaakit-akit\n- **Label** — pangalan ng produkto, sangkap, petsa ng pagkakagawa at expiration, presyo\n- **Logo** at **tatak** na madaling tandaan\n\n## 🌱 Eco-Friendly\n- Gumamit ng **recyclable** o **biodegradable** na balot\n- Bawasan ang **plastik**\n\n## 💡 Bakit Mahalaga?\n- Mas **kaakit-akit** sa mamimili\n- Mas **mataas** ang benta at **tiwala**\n\n**Mahahalagang salita:** kalidad, packaging, label, puna, logo",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng pagpapabuti ng produkto?",
+            "options": [
+              "mapataas ang kalidad at benta",
+              "mapamahal lang ito nang walang dahilan",
+              "maitago ang produkto sa mamimili",
+              "mabawasan ang bilang ng mamimili"
+            ],
+            "correct_answer": "mapataas ang kalidad at benta"
+          },
+          {
+            "question": "Ano ang puna o feedback?",
+            "options": [
+              "opinyon ng mamimili tungkol sa produkto",
+              "presyo ng produkto",
+              "pangalan ng tindahan kung saan ito ibinebenta",
+              "petsa ng paggawa"
+            ],
+            "correct_answer": "opinyon ng mamimili tungkol sa produkto"
+          },
+          {
+            "question": "Alin ang dapat makita sa label ng pagkain?",
+            "options": [
+              "pangalan, sangkap, petsa at presyo",
+              "larawan lang ng artista",
+              "numero ng telepono ng kaibigan at kapitbahay ng gumawa",
+              "paboritong kulay ng gumawa"
+            ],
+            "correct_answer": "pangalan, sangkap, petsa at presyo"
+          },
+          {
+            "question": "Bakit mahalaga ang expiration date?",
+            "options": [
+              "para malaman kung ligtas pang kainin",
+              "para gumanda ang balot",
+              "para tumaas ang presyo",
+              "walang kahalagahan ito sa mamimili o sa nagtitinda"
+            ],
+            "correct_answer": "para malaman kung ligtas pang kainin"
+          },
+          {
+            "question": "Ano ang logo?",
+            "options": [
+              "simbolo o tatak na madaling tandaan",
+              "sangkap ng produkto",
+              "presyo ng produkto",
+              "listahan ng lahat ng mamimili ng produkto sa isang buwan"
+            ],
+            "correct_answer": "simbolo o tatak na madaling tandaan"
+          },
+          {
+            "question": "Alin ang eco-friendly na balot?",
+            "options": [
+              "biodegradable na dahon o papel",
+              "makapal na plastik na isang beses lang gamitin",
+              "styrofoam",
+              "balot na hindi nabubulok kailanman"
+            ],
+            "correct_answer": "biodegradable na dahon o papel"
+          },
+          {
+            "question": "Bakit dapat malinis at matibay ang packaging?",
+            "options": [
+              "para protektado at kaakit-akit ang produkto",
+              "para mabilis masira",
+              "para hindi mabili",
+              "para mas mahirap buksan at mas matagal bago magamit"
+            ],
+            "correct_answer": "para protektado at kaakit-akit ang produkto"
+          },
+          {
+            "question": "Paano mapapabuti ang lasa ng ibinebentang polvoron?",
+            "options": [
+              "tikman, humingi ng puna at ayusin ang timpla",
+              "itaas lang ang presyo",
+              "palitan lang ang pangalan",
+              "huwag nang tikman"
+            ],
+            "correct_answer": "tikman, humingi ng puna at ayusin ang timpla"
+          },
+          {
+            "question": "Ano ang epekto ng magandang packaging sa benta?",
+            "options": [
+              "mas maraming mamimili ang naaakit",
+              "mas kaunti ang bumibili",
+              "walang epekto kailanman",
+              "nagagalit ang mamimili"
+            ],
+            "correct_answer": "mas maraming mamimili ang naaakit"
+          },
+          {
+            "question": "Ano ang dapat gawin kung maraming mamimili ang nagsabing matigas ang tinapay?",
+            "options": [
+              "ayusin ang recipe o paraan ng pagluluto",
+              "huwag pansinin ang puna",
+              "itaas ang presyo",
+              "itigil ang pagtitinda magpakailanman at magsara ng tindahan"
+            ],
+            "correct_answer": "ayusin ang recipe o paraan ng pagluluto"
+          },
+          {
+            "question": "Bakit isinasama ang listahan ng sangkap?",
+            "options": [
+              "para malaman ng may allergy kung ligtas ito",
+              "para humaba ang label",
+              "para gumanda ang kulay",
+              "walang dahilan"
+            ],
+            "correct_answer": "para malaman ng may allergy kung ligtas ito"
+          },
+          {
+            "question": "Alin ang magandang pangalan ng produkto?",
+            "options": [
+              "maikli, madaling tandaan at angkop sa produkto",
+              "napakahaba at mahirap bigkasin",
+              "walang kinalaman sa produkto",
+              "pareho sa pangalan ng ibang sikat na produkto para makilala agad"
+            ],
+            "correct_answer": "maikli, madaling tandaan at angkop sa produkto"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🙏 GMRC — Mga Tradisyong Panrelihiyon sa Pamayanan\n\nSa ating pamayanan, may iba't ibang **pananampalataya** at **tradisyon**. Mahalagang **igalang** ang lahat! 🤝\n\n## 📿 Mga Halimbawa\n- **Simbang Gabi** — siyam na madaling-araw na misa bago Pasko (Katoliko)\n- **Semana Santa** — Mahal na Araw; **pabasa** at **prusisyon**\n- **Ramadan** — buwan ng **pag-aayuno** ng mga **Muslim**; nagtatapos sa **Eid'l Fitr**\n- **Pista ng Bayan** — pagdiriwang para sa **patron**\n- **Panalangin** bago kumain\n\n## 🤝 Paggalang sa Iba\n- **Huwag pagtawanan** ang paniniwala ng iba\n- **Magtanong nang magalang** para matuto\n- **Manahimik** sa lugar ng pagsamba\n- **Tumulong** sa paghahanda ng pagdiriwang\n\n## 💡 Bakit Mahalaga?\nNagbubuklod ito sa **pamilya** at **pamayanan** at nagtuturo ng **pagmamahal** at **kapayapaan**.\n\n**Mahahalagang salita:** tradisyon, pananampalataya, paggalang, pagkakaisa",
+        "quiz": [
+          {
+            "question": "Ano ang Simbang Gabi?",
+            "options": [
+              "siyam na madaling-araw na misa bago Pasko",
+              "isang laro tuwing gabi",
+              "pista ng mga isda",
+              "isang paligsahan sa pag-awit tuwing gabi sa plasa"
+            ],
+            "correct_answer": "siyam na madaling-araw na misa bago Pasko"
+          },
+          {
+            "question": "Ano ang Ramadan?",
+            "options": [
+              "buwan ng pag-aayuno ng mga Muslim",
+              "pista ng pagkain ng lechon",
+              "bakasyon sa tag-araw",
+              "araw ng mga puso"
+            ],
+            "correct_answer": "buwan ng pag-aayuno ng mga Muslim"
+          },
+          {
+            "question": "Anong pagdiriwang ang nagtatapos sa Ramadan?",
+            "options": [
+              "Eid'l Fitr",
+              "Pasko",
+              "Bagong Taon",
+              "Araw ng Kalayaan"
+            ],
+            "correct_answer": "Eid'l Fitr"
+          },
+          {
+            "question": "Ano ang Semana Santa?",
+            "options": [
+              "Mahal na Araw na may pabasa at prusisyon",
+              "linggo ng pamimili sa mall",
+              "linggo ng pagsusulit",
+              "linggo ng palakasan at paligsahan sa paaralan tuwing tag-init"
+            ],
+            "correct_answer": "Mahal na Araw na may pabasa at prusisyon"
+          },
+          {
+            "question": "Paano dapat kumilos sa loob ng lugar ng pagsamba?",
+            "options": [
+              "tahimik at magalang",
+              "maingay at naglalaro",
+              "kumakain ng chichirya",
+              "tumatakbo sa pasilyo"
+            ],
+            "correct_answer": "tahimik at magalang"
+          },
+          {
+            "question": "Iba ang relihiyon ng kaklase mo. Ano ang tamang gawin?",
+            "options": [
+              "igalang ang kanyang paniniwala",
+              "pagtawanan siya",
+              "iwasan siya palagi",
+              "pilitin siyang magpalit ng paniniwala"
+            ],
+            "correct_answer": "igalang ang kanyang paniniwala"
+          },
+          {
+            "question": "Ano ang pista ng bayan?",
+            "options": [
+              "pagdiriwang para sa patron ng bayan",
+              "araw ng pagsusulit",
+              "araw ng pagbabayad ng buwis",
+              "araw ng paglilinis ng ilog at kanal lang sa buong bayan"
+            ],
+            "correct_answer": "pagdiriwang para sa patron ng bayan"
+          },
+          {
+            "question": "Paano ka makatutulong sa pista ng inyong pamayanan?",
+            "options": [
+              "tumulong sa paghahanda at paglilinis",
+              "magkalat sa kalsada",
+              "manggulo sa prusisyon",
+              "magreklamo sa ingay buong araw"
+            ],
+            "correct_answer": "tumulong sa paghahanda at paglilinis"
+          },
+          {
+            "question": "Bakit mahalaga ang mga tradisyong panrelihiyon?",
+            "options": [
+              "nagbubuklod sila sa pamilya at pamayanan",
+              "para lang may walang pasok",
+              "para gumastos nang malaki",
+              "hindi sila mahalaga sa pamayanan o sa sinumang tao"
+            ],
+            "correct_answer": "nagbubuklod sila sa pamilya at pamayanan"
+          },
+          {
+            "question": "Gusto mong malaman ang tradisyon ng kaibigang Muslim. Ano ang gagawin mo?",
+            "options": [
+              "magtanong nang magalang",
+              "pagtawanan ang sagot niya",
+              "sabihing mali ang kanyang tradisyon",
+              "huwag siyang kausapin kailanman"
+            ],
+            "correct_answer": "magtanong nang magalang"
+          },
+          {
+            "question": "Ano ang ginagawa ng maraming pamilya bago kumain?",
+            "options": [
+              "nananalangin at nagpapasalamat",
+              "nagsisigawan",
+              "nanonood ng TV nang malakas",
+              "naglalaro ng cellphone"
+            ],
+            "correct_answer": "nananalangin at nagpapasalamat"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang sa ibang pananampalataya?",
+            "options": [
+              "pananahimik habang nagdarasal ang iba",
+              "panggagaya sa kanilang dasal para magpatawa",
+              "pag-iingay sa kanilang pagdiriwang",
+              "pagsasabing walang kuwenta ang kanilang paniniwala"
+            ],
+            "correct_answer": "pananahimik habang nagdarasal ang iba"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎋 MAPEH — Traditional Dances with Implements\n\nMany Filipino folk dances use **implements** (objects) that make them special! 💃🕺\n\n## 🎍 Dances and Their Implements\n| Dance | Implement | Origin |\n|---|---|---|\n| **Tinikling** | **bamboo poles** | Leyte |\n| **Maglalatik** | **coconut shells** | Laguna |\n| **Pandanggo sa Ilaw** | **oil lamps (tinghoy)** | Mindoro |\n| **Binasuan** | **glasses** with water/wine | Pangasinan |\n| **Sayaw sa Bangko** | **narrow bench** | Pangasinan |\n| **Singkil** | **fans** and **bamboo poles** | Lanao (Maranao) |\n| **Subli** | **hats (salakot)** | Batangas |\n\n## 💡 Why Implements?\n- Show **daily life** (farming, fishing, celebrations)\n- Add **skill**, **rhythm** and **beauty**\n\n## ⚠️ Safety\n- **Practice slowly** first\n- Handle poles and lamps **carefully**\n\n**Key words:** implement, folk dance, Tinikling, Maglalatik, Pandanggo sa Ilaw",
+        "quiz": [
+          {
+            "question": "What is an implement in folk dance?",
+            "options": [
+              "an object used in the dance",
+              "a kind of costume color worn only on stage",
+              "a dance step only",
+              "the music teacher"
+            ],
+            "correct_answer": "an object used in the dance"
+          },
+          {
+            "question": "Which dance uses bamboo poles that are clapped together?",
+            "options": [
+              "Tinikling",
+              "Maglalatik",
+              "Binasuan",
+              "Subli"
+            ],
+            "correct_answer": "Tinikling"
+          },
+          {
+            "question": "Which dance uses coconut shells?",
+            "options": [
+              "Maglalatik",
+              "Tinikling",
+              "Pandanggo sa Ilaw",
+              "Singkil"
+            ],
+            "correct_answer": "Maglalatik"
+          },
+          {
+            "question": "Which dance uses oil lamps?",
+            "options": [
+              "Pandanggo sa Ilaw",
+              "Sayaw sa Bangko",
+              "Maglalatik",
+              "Tinikling"
+            ],
+            "correct_answer": "Pandanggo sa Ilaw"
+          },
+          {
+            "question": "In Binasuan, dancers balance ___.",
+            "options": [
+              "glasses on their heads and hands",
+              "coconut shells on their knees",
+              "bamboo poles on their shoulders and backs",
+              "baskets of fruit"
+            ],
+            "correct_answer": "glasses on their heads and hands"
+          },
+          {
+            "question": "Which dance is performed on top of a narrow bench?",
+            "options": [
+              "Sayaw sa Bangko",
+              "Tinikling",
+              "Subli",
+              "Maglalatik"
+            ],
+            "correct_answer": "Sayaw sa Bangko"
+          },
+          {
+            "question": "Singkil comes from which group?",
+            "options": [
+              "Maranao of Lanao",
+              "Ifugao of the Cordillera",
+              "Tagalog of Batangas",
+              "Ilocano of Ilocos"
+            ],
+            "correct_answer": "Maranao of Lanao"
+          },
+          {
+            "question": "Where does Tinikling come from?",
+            "options": [
+              "Leyte",
+              "Batangas",
+              "Mindoro",
+              "Pangasinan"
+            ],
+            "correct_answer": "Leyte"
+          },
+          {
+            "question": "Pandanggo sa Ilaw comes from ___.",
+            "options": [
+              "Mindoro",
+              "Leyte",
+              "Laguna",
+              "Lanao"
+            ],
+            "correct_answer": "Mindoro"
+          },
+          {
+            "question": "Why do folk dances use implements?",
+            "options": [
+              "to show daily life and add skill and beauty",
+              "to make the dance shorter",
+              "to replace the music",
+              "to make the dancers sit down and rest between songs"
+            ],
+            "correct_answer": "to show daily life and add skill and beauty"
+          },
+          {
+            "question": "What safety tip helps when learning Tinikling?",
+            "options": [
+              "practice slowly with the poles first",
+              "close your eyes while jumping",
+              "use metal poles",
+              "dance on a wet floor"
+            ],
+            "correct_answer": "practice slowly with the poles first"
+          },
+          {
+            "question": "Which dance uses salakot hats?",
+            "options": [
+              "Subli",
+              "Tinikling",
+              "Binasuan",
+              "Maglalatik"
+            ],
+            "correct_answer": "Subli"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- Compound-complex = **2+ independent** + **1+ dependent** clauses\n- FANBOYS join independent clauses · because/when/although start dependent clauses\n- Comma after an opening dependent clause; comma before FANBOYS\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A compound-complex sentence needs at least ___.",
+            "options": [
+              "two independent clauses and one dependent clause",
+              "one independent clause only",
+              "two dependent clauses only",
+              "one phrase and no clauses"
+            ],
+            "correct_answer": "two independent clauses and one dependent clause"
+          },
+          {
+            "question": "Which is a dependent clause?",
+            "options": [
+              "since the store was closed",
+              "The store was closed",
+              "We went home",
+              "Mom cooked a big dinner for all of us"
+            ],
+            "correct_answer": "since the store was closed"
+          },
+          {
+            "question": "Which is an independent clause?",
+            "options": [
+              "The puppy barked",
+              "because the puppy barked",
+              "when the puppy barked",
+              "although the puppy barked loudly"
+            ],
+            "correct_answer": "The puppy barked"
+          },
+          {
+            "question": "Which is a subordinating conjunction?",
+            "options": [
+              "because",
+              "and",
+              "or",
+              "but"
+            ],
+            "correct_answer": "because"
+          },
+          {
+            "question": "Which is a FANBOYS conjunction?",
+            "options": [
+              "yet",
+              "when",
+              "if",
+              "since"
+            ],
+            "correct_answer": "yet"
+          },
+          {
+            "question": "Which sentence is compound-complex?",
+            "options": [
+              "After school ended, Ana went home, but Ben stayed to practice.",
+              "Ana went home.",
+              "Ana went home, and Ben stayed.",
+              "After school ended, Ana went home."
+            ],
+            "correct_answer": "After school ended, Ana went home, but Ben stayed to practice."
+          },
+          {
+            "question": "How many dependent clauses are in: \"When the lights went out, we lit candles, and we told stories\"?",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "0"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "Where do the commas go? \"Because it was hot we swam and we ate ice cream\"",
+            "options": [
+              "after \"hot\" and after \"swam\"",
+              "after \"Because\" only",
+              "after \"ate\" only",
+              "no commas are needed anywhere at all"
+            ],
+            "correct_answer": "after \"hot\" and after \"swam\""
+          },
+          {
+            "question": "FANBOYS stands for ___ conjunctions.",
+            "options": [
+              "coordinating",
+              "subordinating",
+              "correlative",
+              "prepositional"
+            ],
+            "correct_answer": "coordinating"
+          },
+          {
+            "question": "Which sentence is compound but NOT compound-complex?",
+            "options": [
+              "I sang, and my sister danced.",
+              "When I sang, my sister danced, and Dad clapped.",
+              "Although I sang, my sister danced, but nobody watched.",
+              "I sang because I was happy, and my sister danced."
+            ],
+            "correct_answer": "I sang, and my sister danced."
+          },
+          {
+            "question": "Find the dependent clause: \"The book that I borrowed is long, but I like it.\"",
+            "options": [
+              "that I borrowed",
+              "The book is long",
+              "I like it",
+              "but I like it"
+            ],
+            "correct_answer": "that I borrowed"
+          },
+          {
+            "question": "Why is \"Although we tried\" not a complete sentence?",
+            "options": [
+              "it is a dependent clause",
+              "it has no letters",
+              "it is too long",
+              "it is a question that has no answer yet"
+            ],
+            "correct_answer": "it is a dependent clause"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Ratio a : b · simplest form (divide by GCF)\n- Proportion: two equal ratios · solve by cross multiplication\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "There are 5 red and 9 blue marbles. Ratio of red to blue?",
+            "options": [
+              "5 : 9",
+              "9 : 5",
+              "5 : 14",
+              "14 : 9"
+            ],
+            "correct_answer": "5 : 9"
+          },
+          {
+            "question": "Simplify 12 : 16.",
+            "options": [
+              "3 : 4",
+              "6 : 8",
+              "4 : 3",
+              "2 : 3"
+            ],
+            "correct_answer": "3 : 4"
+          },
+          {
+            "question": "Which ratio equals 2 : 5?",
+            "options": [
+              "6 : 15",
+              "5 : 2",
+              "4 : 5",
+              "2 : 10"
+            ],
+            "correct_answer": "6 : 15"
+          },
+          {
+            "question": "Is 4 : 6 = 6 : 9 a proportion?",
+            "options": [
+              "Yes",
+              "No",
+              "Only if you add 2",
+              "Only if you round"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Solve: 5/8 = x/24",
+            "options": [
+              "15",
+              "3",
+              "13",
+              "40"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Solve: 2/3 = 10/x",
+            "options": [
+              "15",
+              "5",
+              "6",
+              "30"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "A juice mix uses 1 cup syrup to 4 cups water. How much water for 3 cups syrup?",
+            "options": [
+              "12 cups",
+              "7 cups",
+              "4 cups",
+              "3 cups"
+            ],
+            "correct_answer": "12 cups"
+          },
+          {
+            "question": "Simplify 20 : 35.",
+            "options": [
+              "4 : 7",
+              "2 : 3",
+              "5 : 7",
+              "7 : 4"
+            ],
+            "correct_answer": "4 : 7"
+          },
+          {
+            "question": "The ratio of teachers to students is 1 : 25. There are 4 teachers. How many students?",
+            "options": [
+              "100",
+              "29",
+              "25",
+              "75"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "What is the first step to simplify a ratio?",
+            "options": [
+              "find the greatest common factor",
+              "add the two numbers",
+              "multiply both by 10",
+              "subtract the smaller number"
+            ],
+            "correct_answer": "find the greatest common factor"
+          },
+          {
+            "question": "Which shows a ratio in fraction form?",
+            "options": [
+              "3/7",
+              "3 + 7",
+              "3 × 7",
+              "3 − 7"
+            ],
+            "correct_answer": "3/7"
+          },
+          {
+            "question": "A map scale is 1 cm : 5 km. Two towns are 4 cm apart on the map. How far apart are they really?",
+            "options": [
+              "20 km",
+              "9 km",
+              "5 km",
+              "1 km"
+            ],
+            "correct_answer": "20 km"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- Tekstong persweysib: manghikayat\n- Posisyon · Katuwiran · Ebidensya · Panawagan\n- Pang-ugnay: dahil, sapagkat, kaya, bukod dito, samakatuwid\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng tekstong persweysib?",
+            "options": [
+              "kumbinsihin ang mambabasa",
+              "magkuwento ng biro",
+              "maglarawan ng tanawin sa bundok",
+              "magbigay ng resipe sa kusina"
+            ],
+            "correct_answer": "kumbinsihin ang mambabasa"
+          },
+          {
+            "question": "Ano ang tawag sa dahilan na sumusuporta sa posisyon?",
+            "options": [
+              "katuwiran",
+              "pamagat",
+              "may-akda",
+              "talaan ng nilalaman sa unahan"
+            ],
+            "correct_answer": "katuwiran"
+          },
+          {
+            "question": "Alin ang halimbawa ng ebidensya?",
+            "options": [
+              "Ayon sa DOH, 8 sa 10 sakit ay naiiwasan sa paghuhugas ng kamay.",
+              "Sa tingin ko lang.",
+              "Basta.",
+              "Sabi ng kaibigan ng pinsan ko na narinig niya sa kapitbahay."
+            ],
+            "correct_answer": "Ayon sa DOH, 8 sa 10 sakit ay naiiwasan sa paghuhugas ng kamay."
+          },
+          {
+            "question": "Anong bahagi ang nag-uudyok sa mambabasa na kumilos?",
+            "options": [
+              "panawagan",
+              "posisyon",
+              "pamagat",
+              "listahan ng sanggunian sa dulo"
+            ],
+            "correct_answer": "panawagan"
+          },
+          {
+            "question": "Alin ang pang-ugnay na nagpapakita ng dahilan?",
+            "options": [
+              "dahil",
+              "ngunit",
+              "habang",
+              "pagkatapos"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "Alin ang pang-ugnay na nagpapakita ng konklusyon?",
+            "options": [
+              "samakatuwid",
+              "bukod dito",
+              "sapagkat",
+              "halimbawa"
+            ],
+            "correct_answer": "samakatuwid"
+          },
+          {
+            "question": "Alin ang matibay na katuwiran para sa pagbabawal ng plastik?",
+            "options": [
+              "Nagdudulot ito ng pagbaha dahil bumabara sa kanal.",
+              "Pangit ang kulay nito.",
+              "Ayaw ko lang talaga sa plastik.",
+              "Kasi sinabi ng kaibigan ko na narinig niya sa radyo kahapon."
+            ],
+            "correct_answer": "Nagdudulot ito ng pagbaha dahil bumabara sa kanal."
+          },
+          {
+            "question": "Ano ang posisyon?",
+            "options": [
+              "paninindigan ng sumulat",
+              "petsa",
+              "bilang ng pahina",
+              "larawan sa pabalat ng aklat"
+            ],
+            "correct_answer": "paninindigan ng sumulat"
+          },
+          {
+            "question": "Alin ang mahinang katuwiran?",
+            "options": [
+              "Bilhin ito dahil cute ang patalastas.",
+              "Bilhin ito dahil matibay.",
+              "Bilhin ito dahil ligtas sa bata.",
+              "Bilhin ito dahil makatitipid ka sa kuryente at tubig."
+            ],
+            "correct_answer": "Bilhin ito dahil cute ang patalastas."
+          },
+          {
+            "question": "Saan madalas makita ang tekstong persweysib?",
+            "options": [
+              "patalastas",
+              "diksyunaryo",
+              "kalendaryo",
+              "direktoryo ng telepono"
+            ],
+            "correct_answer": "patalastas"
+          },
+          {
+            "question": "Ano ang dapat taglayin ng katuwiran?",
+            "options": [
+              "batayan at katotohanan",
+              "biro at tawanan",
+              "mahabang kuwento",
+              "maraming tanong na walang sagot"
+            ],
+            "correct_answer": "batayan at katotohanan"
+          },
+          {
+            "question": "Alin ang pang-ugnay na nagdaragdag?",
+            "options": [
+              "higit sa lahat",
+              "sapagkat",
+              "samakatuwid",
+              "dahil"
+            ],
+            "correct_answer": "higit sa lahat"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- MA = Load ÷ Effort\n- Less force ↔ longer distance (trade-off)\n- Friction wastes energy as heat · oil improves efficiency · no machine gives extra work\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A 600 N load is lifted with 200 N of effort. What is the MA?",
+            "options": [
+              "3",
+              "400",
+              "800",
+              "1,200"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Mechanical advantage is found by ___.",
+            "options": [
+              "dividing load by effort",
+              "dividing effort by load",
+              "adding load and effort",
+              "multiplying load and effort"
+            ],
+            "correct_answer": "dividing load by effort"
+          },
+          {
+            "question": "Which needs less pushing force to roll a drum onto a truck?",
+            "options": [
+              "a longer, gentler ramp",
+              "a short, steep ramp",
+              "lifting it by hand",
+              "no ramp at all"
+            ],
+            "correct_answer": "a longer, gentler ramp"
+          },
+          {
+            "question": "What do you give up when a machine reduces force?",
+            "options": [
+              "distance (you move farther)",
+              "nothing at all, machines are free",
+              "the load",
+              "gravity"
+            ],
+            "correct_answer": "distance (you move farther)"
+          },
+          {
+            "question": "What turns some energy into heat in machines?",
+            "options": [
+              "friction",
+              "air pressure",
+              "color",
+              "magnets only"
+            ],
+            "correct_answer": "friction"
+          },
+          {
+            "question": "Can any machine create extra work from nothing?",
+            "options": [
+              "No",
+              "Yes",
+              "Only screws",
+              "Only wedges"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "Oiling a bicycle chain makes it ___.",
+            "options": [
+              "more efficient",
+              "heavier",
+              "rustier",
+              "slower"
+            ],
+            "correct_answer": "more efficient"
+          },
+          {
+            "question": "A knife's sharp edge is a ___.",
+            "options": [
+              "wedge",
+              "pulley",
+              "lever",
+              "screw"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "Which is NOT a simple machine?",
+            "options": [
+              "smartphone",
+              "lever",
+              "screw",
+              "inclined plane"
+            ],
+            "correct_answer": "smartphone"
+          },
+          {
+            "question": "A jar lid twists on with threads. It is a ___.",
+            "options": [
+              "screw",
+              "wedge",
+              "pulley",
+              "lever"
+            ],
+            "correct_answer": "screw"
+          },
+          {
+            "question": "A machine with MA of 1 ___.",
+            "options": [
+              "does not multiply force",
+              "doubles force",
+              "halves the distance you move",
+              "creates energy"
+            ],
+            "correct_answer": "does not multiply force"
+          },
+          {
+            "question": "Why do old machines often squeak and work poorly?",
+            "options": [
+              "worn parts and more friction",
+              "they are sleepy",
+              "they are new",
+              "they are too clean and shiny inside"
+            ],
+            "correct_answer": "worn parts and more friction"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Isyu: kawalan ng trabaho, mababang sahod, endo, child labor, hindi ligtas na trabaho, OFW\n- DOLE · Labor Code · unyon\n- Karapatan: makatarungang sahod, kaligtasan, pahinga at benepisyo\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling ahensiya ang tumutulong sa mga manggagawa?",
+            "options": [
+              "DOLE",
+              "DENR",
+              "PAGASA",
+              "DepEd"
+            ],
+            "correct_answer": "DOLE"
+          },
+          {
+            "question": "Ano ang \"endo\"?",
+            "options": [
+              "panandaliang trabaho na walang benepisyo",
+              "panghabambuhay na trabaho",
+              "isang uri ng bakasyon",
+              "pagsasanay sa paaralan"
+            ],
+            "correct_answer": "panandaliang trabaho na walang benepisyo"
+          },
+          {
+            "question": "Ano ang child labor?",
+            "options": [
+              "pagpapatrabaho sa bata sa halip na mag-aral",
+              "pagliligpit ng bata ng sariling higaan",
+              "pag-aaral sa paaralan",
+              "paglalaro sa parke tuwing hapon"
+            ],
+            "correct_answer": "pagpapatrabaho sa bata sa halip na mag-aral"
+          },
+          {
+            "question": "Sino ang OFW?",
+            "options": [
+              "Pilipinong nagtatrabaho sa ibang bansa",
+              "turistang dayuhan",
+              "estudyante sa Maynila",
+              "pulis trapiko na nagbabantay sa EDSA tuwing umaga"
+            ],
+            "correct_answer": "Pilipinong nagtatrabaho sa ibang bansa"
+          },
+          {
+            "question": "Ano ang unyon?",
+            "options": [
+              "samahan ng manggagawa",
+              "uri ng makina",
+              "uri ng sahod",
+              "isang paaralan para sa mga bata"
+            ],
+            "correct_answer": "samahan ng manggagawa"
+          },
+          {
+            "question": "Alin ang karapatan ng manggagawa?",
+            "options": [
+              "ligtas na lugar-trabaho",
+              "walang pahinga",
+              "walang sahod",
+              "walang proteksyon kahit mapanganib"
+            ],
+            "correct_answer": "ligtas na lugar-trabaho"
+          },
+          {
+            "question": "Ano ang unemployment?",
+            "options": [
+              "kawalan ng trabaho",
+              "pagtaas ng sahod",
+              "bagong pabrika",
+              "pista ng mga manggagawa"
+            ],
+            "correct_answer": "kawalan ng trabaho"
+          },
+          {
+            "question": "Anong batas ang nagtatakda ng karapatan ng manggagawa?",
+            "options": [
+              "Labor Code of the Philippines",
+              "Batas Trapiko",
+              "Batas sa Pangingisda",
+              "Batas sa Paggamit ng Cellphone"
+            ],
+            "correct_answer": "Labor Code of the Philippines"
+          },
+          {
+            "question": "Ano ang epekto ng kawalan ng trabaho sa pamilya?",
+            "options": [
+              "hirap sa pangangailangan",
+              "mas maraming ipon",
+              "mas maraming bakasyon",
+              "walang epekto kahit walang kita ang magulang"
+            ],
+            "correct_answer": "hirap sa pangangailangan"
+          },
+          {
+            "question": "Ano ang dahilan ng maraming Pilipino sa pangingibang-bansa?",
+            "options": [
+              "mas mataas na sahod",
+              "ayaw sa pamilya",
+              "walang paaralan dito",
+              "bawal magtrabaho dito"
+            ],
+            "correct_answer": "mas mataas na sahod"
+          },
+          {
+            "question": "Ano ang mabuting paraan para mabawasan ang child labor?",
+            "options": [
+              "tulungan ang pamilya at tiyaking nag-aaral ang bata",
+              "pagtrabahuhin ang mas maraming bata",
+              "isara ang paaralan",
+              "huwag pansinin"
+            ],
+            "correct_answer": "tulungan ang pamilya at tiyaking nag-aaral ang bata"
+          },
+          {
+            "question": "Ano ang hamon sa pamilya ng OFW?",
+            "options": [
+              "matagal na pagkakalayo",
+              "laging magkasama",
+              "walang sahod",
+              "walang komunikasyon kailanman"
+            ],
+            "correct_answer": "matagal na pagkakalayo"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 EPP (ICT) Friday Review (Grade 6)\n\n- **if-then**: do it only when true\n- **if-then-else**: true → A, false → B\n- Compare with >, <, = · put inside **forever** to keep checking\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "A condition is either ___.",
+            "options": [
+              "true or false",
+              "big or small",
+              "hot or cold",
+              "left or right"
+            ],
+            "correct_answer": "true or false"
+          },
+          {
+            "question": "When does the \"then\" part run?",
+            "options": [
+              "when the condition is true",
+              "when it is false or when nothing happens",
+              "always",
+              "never"
+            ],
+            "correct_answer": "when the condition is true"
+          },
+          {
+            "question": "When does the \"else\" part run?",
+            "options": [
+              "when the condition is false",
+              "when it is true and the game is running",
+              "always",
+              "never"
+            ],
+            "correct_answer": "when the condition is false"
+          },
+          {
+            "question": "\"if coins > 5 then say 'Rich!'\" — Coins is 8. What happens?",
+            "options": [
+              "says 'Rich!'",
+              "nothing",
+              "says 'Poor'",
+              "coins become 0"
+            ],
+            "correct_answer": "says 'Rich!'"
+          },
+          {
+            "question": "\"if coins > 5 then say 'Rich!' else say 'Keep going!'\" — Coins is 2. What happens?",
+            "options": [
+              "says 'Keep going!'",
+              "says 'Rich!'",
+              "says both messages, one after the other",
+              "nothing"
+            ],
+            "correct_answer": "says 'Keep going!'"
+          },
+          {
+            "question": "What does < mean?",
+            "options": [
+              "less than",
+              "greater than",
+              "equal to",
+              "minus"
+            ],
+            "correct_answer": "less than"
+          },
+          {
+            "question": "Why put \"if touching enemy\" inside forever?",
+            "options": [
+              "to keep checking during the game",
+              "to check only once",
+              "to delete the enemy",
+              "to end the loop"
+            ],
+            "correct_answer": "to keep checking during the game"
+          },
+          {
+            "question": "\"if touching red then go back to start\" — the sprite touches blue. What happens?",
+            "options": [
+              "nothing, it keeps going",
+              "it goes back to start",
+              "it turns red",
+              "the game ends and the score resets to zero"
+            ],
+            "correct_answer": "nothing, it keeps going"
+          },
+          {
+            "question": "Which can a program check?",
+            "options": [
+              "if a key is pressed",
+              "what you dreamed",
+              "how hungry you are",
+              "who your crush is"
+            ],
+            "correct_answer": "if a key is pressed"
+          },
+          {
+            "question": "\"if time = 0 then stop all\" — time is 10. What happens?",
+            "options": [
+              "the game keeps running",
+              "the game stops",
+              "time becomes 0",
+              "the sprite disappears from the stage forever"
+            ],
+            "correct_answer": "the game keeps running"
+          },
+          {
+            "question": "Which is an if-then-else rule?",
+            "options": [
+              "If it's sunny, go out; else stay in.",
+              "Go out.",
+              "Stay in.",
+              "Sing a song."
+            ],
+            "correct_answer": "If it's sunny, go out; else stay in."
+          },
+          {
+            "question": "What does = mean in a condition?",
+            "options": [
+              "equal to",
+              "greater than",
+              "less than",
+              "plus"
+            ],
+            "correct_answer": "equal to"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 6)\n\n- Pagpapabuti: kalidad, disenyo, puna ng mamimili\n- Pagpapaganda: malinis at matibay na packaging, kumpletong label, logo\n- Eco-friendly na balot\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang layunin ng pagpapabuti ng produkto?",
+            "options": [
+              "mapataas ang kalidad at benta",
+              "maitago ito",
+              "mapamahal nang walang dahilan",
+              "mabawasan ang mamimili sa tindahan"
+            ],
+            "correct_answer": "mapataas ang kalidad at benta"
+          },
+          {
+            "question": "Ano ang puna ng mamimili?",
+            "options": [
+              "opinyon tungkol sa produkto",
+              "presyo",
+              "petsa",
+              "pangalan ng tindahan sa kanto"
+            ],
+            "correct_answer": "opinyon tungkol sa produkto"
+          },
+          {
+            "question": "Ano ang dapat nasa label?",
+            "options": [
+              "pangalan, sangkap, petsa at presyo",
+              "larawan ng artista",
+              "numero ng kaibigan",
+              "paboritong kanta ng gumawa"
+            ],
+            "correct_answer": "pangalan, sangkap, petsa at presyo"
+          },
+          {
+            "question": "Bakit mahalaga ang expiration date?",
+            "options": [
+              "para malaman kung ligtas pa",
+              "para gumanda ang balot",
+              "para tumaas ang presyo",
+              "walang halaga sa mamimili"
+            ],
+            "correct_answer": "para malaman kung ligtas pa"
+          },
+          {
+            "question": "Ano ang logo?",
+            "options": [
+              "tatak na madaling tandaan",
+              "sangkap",
+              "presyo",
+              "listahan ng mamimili sa tindahan"
+            ],
+            "correct_answer": "tatak na madaling tandaan"
+          },
+          {
+            "question": "Alin ang eco-friendly?",
+            "options": [
+              "balot na dahon ng saging",
+              "styrofoam",
+              "makapal na plastik",
+              "balot na hindi nabubulok kailanman"
+            ],
+            "correct_answer": "balot na dahon ng saging"
+          },
+          {
+            "question": "Bakit dapat matibay ang packaging?",
+            "options": [
+              "para protektado ang produkto",
+              "para madaling masira",
+              "para hindi mabili",
+              "para mahirap buksan ng mamimili"
+            ],
+            "correct_answer": "para protektado ang produkto"
+          },
+          {
+            "question": "Maraming nagsabing matamis masyado ang leche flan mo. Ano ang gagawin?",
+            "options": [
+              "bawasan ang asukal at subukan muli",
+              "huwag pansinin",
+              "itaas ang presyo",
+              "itigil ang pagtitinda magpakailanman"
+            ],
+            "correct_answer": "bawasan ang asukal at subukan muli"
+          },
+          {
+            "question": "Ano ang epekto ng kaakit-akit na packaging?",
+            "options": [
+              "mas maraming naaakit bumili",
+              "mas kaunti ang bumibili",
+              "walang epekto",
+              "nagagalit ang mamimili sa tindahan"
+            ],
+            "correct_answer": "mas maraming naaakit bumili"
+          },
+          {
+            "question": "Bakit nakalista ang sangkap?",
+            "options": [
+              "para sa may allergy",
+              "para humaba ang label",
+              "para gumanda ang kulay",
+              "walang dahilan para ilista"
+            ],
+            "correct_answer": "para sa may allergy"
+          },
+          {
+            "question": "Alin ang magandang pangalan ng produkto?",
+            "options": [
+              "maikli at madaling tandaan",
+              "napakahaba",
+              "walang kinalaman",
+              "kopya ng ibang sikat na tatak"
+            ],
+            "correct_answer": "maikli at madaling tandaan"
+          },
+          {
+            "question": "Paano mapapabuti ang isang produktong gawa sa kawayan?",
+            "options": [
+              "pakinisin, barnisan at ayusin ang disenyo",
+              "iwanang magaspang",
+              "huwag nang tapusin",
+              "pinturahan nang walang ayos"
+            ],
+            "correct_answer": "pakinisin, barnisan at ayusin ang disenyo"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Simbang Gabi · Semana Santa · Ramadan at Eid'l Fitr · Pista ng Bayan\n- Igalang ang paniniwala ng iba · magtanong nang magalang · manahimik sa lugar ng pagsamba\n- Nagbubuklod sa pamilya at pamayanan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ilang madaling-araw na misa ang Simbang Gabi?",
+            "options": [
+              "siyam",
+              "tatlo",
+              "lima",
+              "labindalawa"
+            ],
+            "correct_answer": "siyam"
+          },
+          {
+            "question": "Sino ang nag-aayuno tuwing Ramadan?",
+            "options": [
+              "mga Muslim",
+              "mga turista",
+              "mga atleta lang",
+              "mga estudyante lang tuwing pagsusulit"
+            ],
+            "correct_answer": "mga Muslim"
+          },
+          {
+            "question": "Ano ang Eid'l Fitr?",
+            "options": [
+              "pagdiriwang sa pagtatapos ng Ramadan",
+              "simula ng Pasko",
+              "Bagong Taon",
+              "pista ng mga isda sa baybayin tuwing tag-araw"
+            ],
+            "correct_answer": "pagdiriwang sa pagtatapos ng Ramadan"
+          },
+          {
+            "question": "Ano ang pabasa?",
+            "options": [
+              "pag-awit ng pasyon tuwing Semana Santa",
+              "pagbasa ng diyaryo",
+              "pagsusulit sa pagbasa",
+              "paligsahan sa pagbasa ng tula sa harap ng klase"
+            ],
+            "correct_answer": "pag-awit ng pasyon tuwing Semana Santa"
+          },
+          {
+            "question": "Paano kumilos sa simbahan o moske?",
+            "options": [
+              "tahimik at magalang",
+              "maingay",
+              "kumakain",
+              "tumatakbo sa loob"
+            ],
+            "correct_answer": "tahimik at magalang"
+          },
+          {
+            "question": "Iba ang paniniwala ng kapitbahay mo. Ano ang gagawin mo?",
+            "options": [
+              "igalang ito",
+              "pagtawanan",
+              "iwasan",
+              "pilitin siyang magbago"
+            ],
+            "correct_answer": "igalang ito"
+          },
+          {
+            "question": "Para kanino ang pista ng bayan?",
+            "options": [
+              "sa patron ng bayan",
+              "sa mga artista",
+              "sa mga turista lang",
+              "sa mga nagtitinda lang ng lobo"
+            ],
+            "correct_answer": "sa patron ng bayan"
+          },
+          {
+            "question": "Paano makatutulong sa pista?",
+            "options": [
+              "tumulong sa paghahanda at paglilinis",
+              "magkalat",
+              "manggulo",
+              "magreklamo buong araw"
+            ],
+            "correct_answer": "tumulong sa paghahanda at paglilinis"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng mga tradisyong panrelihiyon?",
+            "options": [
+              "nagbubuklod sa pamayanan",
+              "gastos lang",
+              "walang pasok lang",
+              "walang mabuting dulot sa sinuman"
+            ],
+            "correct_answer": "nagbubuklod sa pamayanan"
+          },
+          {
+            "question": "Paano matututo tungkol sa ibang tradisyon?",
+            "options": [
+              "magtanong nang magalang",
+              "manlait",
+              "huwag makinig",
+              "sabihing mali sila"
+            ],
+            "correct_answer": "magtanong nang magalang"
+          },
+          {
+            "question": "Ano ang ginagawa ng pamilya bago kumain?",
+            "options": [
+              "nagdarasal at nagpapasalamat",
+              "nagsisigawan",
+              "nag-aaway",
+              "naglalaro ng cellphone"
+            ],
+            "correct_answer": "nagdarasal at nagpapasalamat"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa ibang pananampalataya?",
+            "options": [
+              "pag-iingay habang nagdarasal sila",
+              "pananahimik",
+              "pagtatanong nang magalang",
+              "pagtulong sa kanilang pagdiriwang"
+            ],
+            "correct_answer": "pag-iingay habang nagdarasal sila"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- Tinikling (bamboo) · Maglalatik (coconut shells) · Pandanggo sa Ilaw (oil lamps)\n- Binasuan (glasses) · Sayaw sa Bangko (bench) · Singkil (fans, poles) · Subli (salakot)\n- Practice slowly and handle implements carefully\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call objects used in a folk dance?",
+            "options": [
+              "implements",
+              "costumes only",
+              "steps",
+              "songs"
+            ],
+            "correct_answer": "implements"
+          },
+          {
+            "question": "Tinikling dancers hop between ___.",
+            "options": [
+              "bamboo poles",
+              "coconut shells",
+              "oil lamps",
+              "benches"
+            ],
+            "correct_answer": "bamboo poles"
+          },
+          {
+            "question": "Maglalatik dancers strike ___.",
+            "options": [
+              "coconut shells",
+              "glasses",
+              "fans",
+              "hats"
+            ],
+            "correct_answer": "coconut shells"
+          },
+          {
+            "question": "Pandanggo sa Ilaw dancers balance ___.",
+            "options": [
+              "oil lamps",
+              "bamboo poles",
+              "coconut shells",
+              "baskets"
+            ],
+            "correct_answer": "oil lamps"
+          },
+          {
+            "question": "Binasuan dancers balance ___.",
+            "options": [
+              "glasses",
+              "benches",
+              "lamps",
+              "fans"
+            ],
+            "correct_answer": "glasses"
+          },
+          {
+            "question": "Which dance is done on a narrow bench?",
+            "options": [
+              "Sayaw sa Bangko",
+              "Subli",
+              "Tinikling",
+              "Binasuan"
+            ],
+            "correct_answer": "Sayaw sa Bangko"
+          },
+          {
+            "question": "Which Maranao dance uses fans?",
+            "options": [
+              "Singkil",
+              "Maglalatik",
+              "Subli",
+              "Tinikling"
+            ],
+            "correct_answer": "Singkil"
+          },
+          {
+            "question": "Which province is Tinikling from?",
+            "options": [
+              "Leyte",
+              "Batangas",
+              "Mindoro",
+              "Laguna"
+            ],
+            "correct_answer": "Leyte"
+          },
+          {
+            "question": "Which province is Maglalatik from?",
+            "options": [
+              "Laguna",
+              "Leyte",
+              "Mindoro",
+              "Pangasinan"
+            ],
+            "correct_answer": "Laguna"
+          },
+          {
+            "question": "Why are implements used?",
+            "options": [
+              "to show daily life and add skill",
+              "to make dances shorter",
+              "to replace music",
+              "to make dancers sit"
+            ],
+            "correct_answer": "to show daily life and add skill"
+          },
+          {
+            "question": "What should beginners do with Tinikling poles?",
+            "options": [
+              "practice slowly",
+              "close their eyes",
+              "use metal poles",
+              "dance on a wet floor"
+            ],
+            "correct_answer": "practice slowly"
+          },
+          {
+            "question": "Which dance uses salakot?",
+            "options": [
+              "Subli",
+              "Binasuan",
+              "Tinikling",
+              "Singkil"
+            ],
+            "correct_answer": "Subli"
+          }
+        ]
+      }
+    }
+  }
+}

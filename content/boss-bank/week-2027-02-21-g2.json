@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-21",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Subject and Predicate",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the subject? \"The little puppy wags its tail.\"",
+          "options": [
+            "The little puppy",
+            "wags its tail",
+            "its tail",
+            "the little puppy's tail"
+          ],
+          "correct_answer": "The little puppy"
+        },
+        {
+          "tier": 1,
+          "question": "What is the predicate? \"Grandpa waters the plants.\"",
+          "options": [
+            "waters the plants",
+            "Grandpa",
+            "the plants",
+            "Grandpa and the garden plants"
+          ],
+          "correct_answer": "waters the plants"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence has the subject \"The teacher\"?",
+          "options": [
+            "The teacher writes on the board.",
+            "We listen to the teacher.",
+            "I give the teacher a flower.",
+            "Mom and I talk to the teacher after class."
+          ],
+          "correct_answer": "The teacher writes on the board."
+        },
+        {
+          "tier": 2,
+          "question": "Add a predicate: \"The rooster ___.\"",
+          "options": [
+            "crows every morning",
+            "the farm",
+            "a big red rooster with long feathers",
+            "in the yard"
+          ],
+          "correct_answer": "crows every morning"
+        },
+        {
+          "tier": 3,
+          "question": "Add a subject: \"___ flies in the sky.\"",
+          "options": [
+            "The kite",
+            "Very high",
+            "Flies",
+            "In the sky"
+          ],
+          "correct_answer": "The kite"
+        },
+        {
+          "tier": 3,
+          "question": "Which group of words is NOT a complete sentence?",
+          "options": [
+            "The tall tree near the river.",
+            "The tree grows.",
+            "Birds sing.",
+            "The river flows fast."
+          ],
+          "correct_answer": "The tall tree near the river."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Measuring Length: Centimeters and Meters",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which unit would you use to measure a bed?",
+          "options": [
+            "meter",
+            "centimeter",
+            "gram",
+            "liter"
+          ],
+          "correct_answer": "meter"
+        },
+        {
+          "tier": 1,
+          "question": "A ribbon is 1 meter long. How many centimeters is that?",
+          "options": [
+            "100 cm",
+            "10 cm",
+            "1 cm",
+            "1,000 cm"
+          ],
+          "correct_answer": "100 cm"
+        },
+        {
+          "tier": 2,
+          "question": "A pen is 14 cm. A ruler is 30 cm. How much longer is the ruler?",
+          "options": [
+            "16 cm",
+            "44 cm",
+            "14 cm",
+            "26 cm"
+          ],
+          "correct_answer": "16 cm"
+        },
+        {
+          "tier": 2,
+          "question": "Which is about 1 meter long?",
+          "options": [
+            "a baseball bat",
+            "an eraser",
+            "a paper clip",
+            "a coin"
+          ],
+          "correct_answer": "a baseball bat"
+        },
+        {
+          "tier": 3,
+          "question": "Ana's string is 45 cm. Ben's string is 55 cm. How long are they together?",
+          "options": [
+            "100 cm or 1 m",
+            "10 cm",
+            "90 cm",
+            "1,000 cm"
+          ],
+          "correct_answer": "100 cm or 1 m"
+        },
+        {
+          "tier": 3,
+          "question": "Lea measured a pencil starting at 2 on the ruler. The tip was at 12. How long is the pencil?",
+          "options": [
+            "10 cm",
+            "12 cm",
+            "14 cm",
+            "2 cm"
+          ],
+          "correct_answer": "10 cm"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pang-abay na Panlunan at Pamanahon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"Umuwi si Tatay kagabi.\" Ano ang pang-abay?",
+          "options": [
+            "kagabi",
+            "umuwi",
+            "Tatay",
+            "walang pang-abay"
+          ],
+          "correct_answer": "kagabi"
+        },
+        {
+          "tier": 1,
+          "question": "\"Nagluto si Nanay sa kusina.\" Anong uri ng pang-abay ang \"sa kusina\"?",
+          "options": [
+            "panlunan",
+            "pamanahon",
+            "pang-uri",
+            "pangngalan"
+          ],
+          "correct_answer": "panlunan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pang-abay na pamanahon?",
+          "options": [
+            "sa susunod na linggo",
+            "sa tabi ng ilog",
+            "sa loob ng bahay",
+            "sa harap ng simbahan"
+          ],
+          "correct_answer": "sa susunod na linggo"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang pang-abay na panlunan?",
+          "options": [
+            "sa ibabaw ng mesa",
+            "mamayang hapon",
+            "kanina",
+            "sa Lunes"
+          ],
+          "correct_answer": "sa ibabaw ng mesa"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pangungusap na may pang-abay na panlunan AT pamanahon?",
+          "options": [
+            "Maglalaro kami sa parke bukas.",
+            "Maglalaro kami.",
+            "Masaya ang parke.",
+            "Bukas ang tindahan ni Aling Rosa sa kanto."
+          ],
+          "correct_answer": "Maglalaro kami sa parke bukas."
+        },
+        {
+          "tier": 3,
+          "question": "\"Tuwing hapon ay nagdidilig si Lolo sa hardin.\" Alin ang pang-abay na pamanahon?",
+          "options": [
+            "tuwing hapon",
+            "sa hardin",
+            "nagdidilig ng mga halaman",
+            "Lolo"
+          ],
+          "correct_answer": "tuwing hapon"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Day and Night",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What makes one side of Earth have daytime?",
+          "options": [
+            "it faces the Sun",
+            "it faces the Moon",
+            "it is near the sea",
+            "it has many clouds"
+          ],
+          "correct_answer": "it faces the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "The Sun is setting. Which direction are you facing to see it?",
+          "options": [
+            "west",
+            "east",
+            "north",
+            "straight up"
+          ],
+          "correct_answer": "west"
+        },
+        {
+          "tier": 2,
+          "question": "How many times does Earth spin in one whole day?",
+          "options": [
+            "one time",
+            "two times",
+            "seven times",
+            "no times"
+          ],
+          "correct_answer": "one time"
+        },
+        {
+          "tier": 2,
+          "question": "In the Philippines it is daytime. What is it on the opposite side of Earth?",
+          "options": [
+            "nighttime",
+            "also daytime",
+            "always noon",
+            "winter only"
+          ],
+          "correct_answer": "nighttime"
+        },
+        {
+          "tier": 3,
+          "question": "Why do the stars seem to appear only at night?",
+          "options": [
+            "the bright Sun hides them in the day",
+            "stars sleep in the day",
+            "stars move away in the day",
+            "stars are made at night"
+          ],
+          "correct_answer": "the bright Sun hides them in the day"
+        },
+        {
+          "tier": 3,
+          "question": "If you put a flashlight on a spinning ball, which part is like night?",
+          "options": [
+            "the side the light does not reach",
+            "the side facing the light",
+            "the top of the flashlight",
+            "the whole ball"
+          ],
+          "correct_answer": "the side the light does not reach"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Kasaysayan ng Aming Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pinakamainam na paraan para malaman kung paano nagsimula ang komunidad?",
+          "options": [
+            "magtanong sa matatanda",
+            "manood ng cartoons",
+            "maglaro sa labas",
+            "manood ng cartoons buong araw hanggang gabi"
+          ],
+          "correct_answer": "magtanong sa matatanda"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang pumalit sa lampara bilang ilaw?",
+          "options": [
+            "ilaw na de-kuryente",
+            "kandila",
+            "sulo",
+            "buwan"
+          ],
+          "correct_answer": "ilaw na de-kuryente"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pumalit sa kalesa bilang sasakyan?",
+          "options": [
+            "jeep at tricycle",
+            "kalabaw",
+            "bangka",
+            "lampara na may gaas at mitsa"
+          ],
+          "correct_answer": "jeep at tricycle"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang museo?",
+          "options": [
+            "lugar na may mga lumang gamit at larawan",
+            "tindahan ng bagong damit",
+            "palaruan ng mga bata",
+            "kainan sa kanto na bukas buong araw at gabi"
+          ],
+          "correct_answer": "lugar na may mga lumang gamit at larawan"
+        },
+        {
+          "tier": 3,
+          "question": "Nakakita ka ng lumang simbahan na may marker. Ano ang gagawin mo?",
+          "options": [
+            "basahin ang marker para matuto",
+            "sulatan ang marker",
+            "alisin ang marker",
+            "huwag pansinin at dumaan lang nang mabilis sa harap"
+          ],
+          "correct_answer": "basahin ang marker para matuto"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nagbabago ang komunidad sa paglipas ng panahon?",
+          "options": [
+            "dahil may mga bagong kagamitan at kaalaman",
+            "dahil nawawala ang mga tao",
+            "dahil ayaw ng lahat sa luma",
+            "walang nagbabago"
+          ],
+          "correct_answer": "dahil may mga bagong kagamitan at kaalaman"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Drawing with Shapes and Colors",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You want to color the whole roof red at once. Which tool?",
+          "options": [
+            "fill (paint bucket)",
+            "pencil",
+            "eraser",
+            "undo button on the top bar"
+          ],
+          "correct_answer": "fill (paint bucket)"
+        },
+        {
+          "tier": 1,
+          "question": "Which shapes make a simple house?",
+          "options": [
+            "square and triangle",
+            "circle and star",
+            "heart, oval and a long wavy line",
+            "line and dot"
+          ],
+          "correct_answer": "square and triangle"
+        },
+        {
+          "tier": 2,
+          "question": "You erased the wrong part. What can you click?",
+          "options": [
+            "Undo",
+            "Save",
+            "Print",
+            "Close"
+          ],
+          "correct_answer": "Undo"
+        },
+        {
+          "tier": 2,
+          "question": "Which tool is best for drawing a curly cat tail?",
+          "options": [
+            "brush",
+            "fill",
+            "rectangle",
+            "triangle"
+          ],
+          "correct_answer": "brush"
+        },
+        {
+          "tier": 3,
+          "question": "Which name is best for your saved drawing?",
+          "options": [
+            "my-house.png",
+            "aaaa",
+            "picture",
+            "123"
+          ],
+          "correct_answer": "my-house.png"
+        },
+        {
+          "tier": 3,
+          "question": "Which shape would you use for a car wheel?",
+          "options": [
+            "circle",
+            "triangle",
+            "square",
+            "star"
+          ],
+          "correct_answer": "circle"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Katapatan sa Kapuwa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Nakita mong nahulog ng kaklase ang pera niya. Ano ang gagawin mo?",
+          "options": [
+            "ibalik sa kaklase",
+            "itago",
+            "ipambili ng pagkain",
+            "sabihing hindi mo nakita"
+          ],
+          "correct_answer": "ibalik sa kaklase"
+        },
+        {
+          "tier": 1,
+          "question": "Nakalimutan mong gawin ang takdang-aralin. Ano ang sasabihin mo sa guro?",
+          "options": [
+            "ang totoo",
+            "na kinain ng aso",
+            "na nawala sa bus",
+            "na walang takdang-aralin"
+          ],
+          "correct_answer": "ang totoo"
+        },
+        {
+          "tier": 2,
+          "question": "Nanalo ka sa laro dahil nandaya ka. Ano ang tamang gawin?",
+          "options": [
+            "aminin at maglaro ulit nang patas",
+            "magsaya at huwag sabihin kahit kanino ang ginawa",
+            "itago ang ginawa",
+            "sisihin ang kalaro"
+          ],
+          "correct_answer": "aminin at maglaro ulit nang patas"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nagtitiwala ang mga tao sa taong matapat?",
+          "options": [
+            "dahil totoo ang sinasabi niya",
+            "dahil mayaman siya",
+            "dahil matangkad siya",
+            "dahil marami siyang laruan at bagong gamit sa bahay"
+          ],
+          "correct_answer": "dahil totoo ang sinasabi niya"
+        },
+        {
+          "tier": 3,
+          "question": "Nasira mo ang laruan ng kapatid mo. Ano ang gagawin mo?",
+          "options": [
+            "aminin at humingi ng tawad",
+            "itago ang laruan",
+            "sisihin ang aso",
+            "magkunwaring walang alam at manood ng TV"
+          ],
+          "correct_answer": "aminin at humingi ng tawad"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng katapatan sa kapuwa?",
+          "options": [
+            "pagsasauli ng hiniram sa takdang oras",
+            "pangongopya sa pagsusulit",
+            "pagtatago ng napulot na pera",
+            "pagsisinungaling sa kaibigan"
+          ],
+          "correct_answer": "pagsasauli ng hiniram sa takdang oras"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2266 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-21",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📅 English — Making a Timeline\n\nA **timeline** shows events in the **order they happened**. ⏳\n\n## 🧩 Parts of a Timeline\n- A **line** (left to right = earliest to latest)\n- **Dates** or times\n- **Short labels** for each event\n- A **title**\n\n## 🛠️ How to Make One\n1. **List** the events\n2. **Put them in order** (earliest first)\n3. **Draw a line** and mark each date\n4. **Write a short label** for each event\n\n## 📖 Example: My Life\n| Year | Event |\n|---|---|\n| 2017 | I was born |\n| 2020 | Learned to ride a bike |\n| 2023 | Started Grade 1 |\n| 2026 | Joined the science club |\n\n## 💡 Order Words\n**first, next, then, after that, finally**\n\n**Key words:** timeline, event, order, date, label",
+        "quiz": [
+          {
+            "question": "What does a timeline show?",
+            "options": [
+              "events in the order they happened",
+              "the weather for next week",
+              "a list of new words",
+              "the parts of a plant"
+            ],
+            "correct_answer": "events in the order they happened"
+          },
+          {
+            "question": "On most timelines, where is the earliest event?",
+            "options": [
+              "on the left",
+              "on the right",
+              "in the middle only",
+              "at the very bottom of the page"
+            ],
+            "correct_answer": "on the left"
+          },
+          {
+            "question": "What is the first step in making a timeline?",
+            "options": [
+              "list the events",
+              "draw pictures",
+              "color the line",
+              "write the ending first"
+            ],
+            "correct_answer": "list the events"
+          },
+          {
+            "question": "Which order is correct, earliest first?",
+            "options": [
+              "2018, 2020, 2023",
+              "2023, 2020, 2018",
+              "2020, 2018, 2023",
+              "2023, 2018, 2020"
+            ],
+            "correct_answer": "2018, 2020, 2023"
+          },
+          {
+            "question": "What should each event on a timeline have?",
+            "options": [
+              "a date and a short label",
+              "a long paragraph",
+              "a poem",
+              "a riddle about the event"
+            ],
+            "correct_answer": "a date and a short label"
+          },
+          {
+            "question": "Which word shows the LAST event?",
+            "options": [
+              "finally",
+              "first",
+              "next",
+              "before"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "A timeline about Rizal starts with 1861. What likely happened then?",
+            "options": [
+              "he was born",
+              "he died",
+              "he wrote his last poem",
+              "he became a grandfather"
+            ],
+            "correct_answer": "he was born"
+          },
+          {
+            "question": "Why are timelines helpful?",
+            "options": [
+              "they help us see the order of events",
+              "they tell us what to eat",
+              "they count our money",
+              "they make stories longer"
+            ],
+            "correct_answer": "they help us see the order of events"
+          },
+          {
+            "question": "Which event happens first? \"Plant seed,\" \"Water plant,\" \"Pick fruit\"",
+            "options": [
+              "Plant seed",
+              "Water plant",
+              "Pick fruit",
+              "they all happen at once"
+            ],
+            "correct_answer": "Plant seed"
+          },
+          {
+            "question": "What should the title of a timeline tell?",
+            "options": [
+              "what the timeline is about",
+              "the author's age",
+              "the weather",
+              "the page number"
+            ],
+            "correct_answer": "what the timeline is about"
+          },
+          {
+            "question": "Which is a good timeline label?",
+            "options": [
+              "Started Grade 4",
+              "I really, really liked that day so much because it was fun",
+              "blue",
+              "the"
+            ],
+            "correct_answer": "Started Grade 4"
+          },
+          {
+            "question": "If 2015 is at the left end and 2025 is at the right end, where is 2020?",
+            "options": [
+              "in the middle",
+              "at the left end",
+              "at the right end",
+              "off the timeline"
+            ],
+            "correct_answer": "in the middle"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📏 Mathematics — Decimals on a Number Line\n\nA **number line** can show **decimals** between whole numbers! 🔢\n\n## 🧩 Tenths\nBetween **0** and **1**, there are **10 equal parts**:\n0, 0.1, 0.2, 0.3, 0.4, **0.5**, 0.6, 0.7, 0.8, 0.9, 1\n\n- **0.5** is **halfway** between 0 and 1\n\n## 📍 Finding a Decimal\n- **2.3** → go to **2**, then **3 tenths** more\n\n## ⚖️ Comparing\nOn a number line, numbers get **bigger** to the **right**.\n- 0.7 is to the right of 0.4 → **0.7 > 0.4**\n\n## 🎯 Rounding\n- **3.6** is closer to **4** than to 3 → rounds to **4**\n- **3.2** rounds to **3**\n\n**Key words:** decimal, tenth, number line, compare, round",
+        "quiz": [
+          {
+            "question": "How many equal parts are between 0 and 1 when counting by tenths?",
+            "options": [
+              "10",
+              "5",
+              "100",
+              "2"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Which decimal is halfway between 0 and 1?",
+            "options": [
+              "0.5",
+              "0.1",
+              "0.9",
+              "1.5"
+            ],
+            "correct_answer": "0.5"
+          },
+          {
+            "question": "Which decimal comes right after 0.6 on a tenths number line?",
+            "options": [
+              "0.7",
+              "0.5",
+              "1.6",
+              "0.60"
+            ],
+            "correct_answer": "0.7"
+          },
+          {
+            "question": "Where is 2.3 on a number line?",
+            "options": [
+              "3 tenths past 2",
+              "3 tenths past 3",
+              "halfway between 2 and 3",
+              "just before 2"
+            ],
+            "correct_answer": "3 tenths past 2"
+          },
+          {
+            "question": "Which is greater?",
+            "options": [
+              "0.8",
+              "0.3",
+              "0.5",
+              "0.1"
+            ],
+            "correct_answer": "0.8"
+          },
+          {
+            "question": "On a number line, numbers get bigger going ___.",
+            "options": [
+              "to the right",
+              "to the left",
+              "up only",
+              "down only"
+            ],
+            "correct_answer": "to the right"
+          },
+          {
+            "question": "What does 3.6 round to?",
+            "options": [
+              "4",
+              "3",
+              "3.5",
+              "36"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What does 5.2 round to?",
+            "options": [
+              "5",
+              "6",
+              "5.5",
+              "52"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Which decimal is between 1 and 2?",
+            "options": [
+              "1.4",
+              "0.4",
+              "2.4",
+              "14"
+            ],
+            "correct_answer": "1.4"
+          },
+          {
+            "question": "Which list is in order from least to greatest?",
+            "options": [
+              "0.2, 0.5, 0.9",
+              "0.9, 0.5, 0.2",
+              "0.5, 0.2, 0.9",
+              "0.9, 0.2, 0.5"
+            ],
+            "correct_answer": "0.2, 0.5, 0.9"
+          },
+          {
+            "question": "A point is 7 tenths past 0. What decimal is it?",
+            "options": [
+              "0.7",
+              "7",
+              "0.07",
+              "1.7"
+            ],
+            "correct_answer": "0.7"
+          },
+          {
+            "question": "Which decimal is closest to 1?",
+            "options": [
+              "0.9",
+              "0.1",
+              "0.4",
+              "0.6"
+            ],
+            "correct_answer": "0.9"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 👻 Filipino — Kuwentong Kababalaghan\n\nAng **kuwentong kababalaghan** ay kuwento ng mga **mahiwaga** at **di-pangkaraniwang** pangyayari. 🌙\n\n## 🧩 Katangian\n- May **misteryo** o **hiwaga**\n- Madalas may **nilalang** mula sa **paniniwala** (diwata, duwende, kapre, tikbalang)\n- Kadalasang nangyayari sa **gabi**, **gubat** o **lumang bahay**\n- Nagbibigay ng **kaba** pero may **aral**\n\n## 📚 Mga Nilalang sa Kuwentong Pilipino\n- **Kapre** — nakaupo sa malaking puno, naninigarilyo\n- **Duwende** — maliit, nakatira sa punso\n- **Diwata** — magandang tagapag-alaga ng kalikasan\n\n## 💡 Tandaan\nIto ay **kathang-isip** — bahagi ng ating **kultura** at **paniniwala**.\n\n**Mahahalagang salita:** kababalaghan, hiwaga, nilalang, paniniwala",
+        "quiz": [
+          {
+            "question": "Ano ang kuwentong kababalaghan?",
+            "options": [
+              "kuwento ng mahiwaga at di-pangkaraniwang pangyayari",
+              "kuwento ng araw-araw na buhay sa bahay",
+              "isang resipe ng pagkain",
+              "balita tungkol sa lagay ng panahon"
+            ],
+            "correct_answer": "kuwento ng mahiwaga at di-pangkaraniwang pangyayari"
+          },
+          {
+            "question": "Saan madalas nakatira ang duwende ayon sa paniniwala?",
+            "options": [
+              "sa punso",
+              "sa ulap",
+              "sa dagat",
+              "sa loob ng palengke sa bayan"
+            ],
+            "correct_answer": "sa punso"
+          },
+          {
+            "question": "Saan madalas makita ang kapre sa mga kuwento?",
+            "options": [
+              "sa malaking puno",
+              "sa ilalim ng kama",
+              "sa loob ng paaralan",
+              "sa gitna ng palengke tuwing umaga"
+            ],
+            "correct_answer": "sa malaking puno"
+          },
+          {
+            "question": "Ano ang ginagawa ng diwata sa maraming kuwento?",
+            "options": [
+              "nag-aalaga ng kalikasan",
+              "nagluluto ng adobo",
+              "nagmamaneho ng jeep",
+              "nagtitinda ng gulay sa palengke"
+            ],
+            "correct_answer": "nag-aalaga ng kalikasan"
+          },
+          {
+            "question": "Kailan madalas mangyari ang kuwentong kababalaghan?",
+            "options": [
+              "sa gabi",
+              "sa tanghaling tapat lang",
+              "tuwing Pasko lang",
+              "tuwing may pagsusulit"
+            ],
+            "correct_answer": "sa gabi"
+          },
+          {
+            "question": "Ano ang nararamdaman ng mambabasa sa kuwentong kababalaghan?",
+            "options": [
+              "kaba at pagtataka",
+              "antok",
+              "gutom",
+              "inis sa lahat ng tauhan"
+            ],
+            "correct_answer": "kaba at pagtataka"
+          },
+          {
+            "question": "Totoo ba ang mga nilalang sa kuwentong kababalaghan?",
+            "options": [
+              "Hindi, kathang-isip sila",
+              "Oo, nakikita sila araw-araw",
+              "Oo, nasa paaralan sila",
+              "Oo, nasa TV sila tuwing umaga"
+            ],
+            "correct_answer": "Hindi, kathang-isip sila"
+          },
+          {
+            "question": "Bakit mahalaga ang kuwentong kababalaghan sa ating kultura?",
+            "options": [
+              "ipinapakita nito ang ating mga paniniwala",
+              "para lang matakot ang mga bata",
+              "para makatulog agad",
+              "wala itong halaga sa ating bansa"
+            ],
+            "correct_answer": "ipinapakita nito ang ating mga paniniwala"
+          },
+          {
+            "question": "Alin ang tagpuan na madalas sa kuwentong kababalaghan?",
+            "options": [
+              "lumang bahay sa gubat",
+              "bagong mall",
+              "silid-aralan na maliwanag",
+              "palaruan sa tanghali"
+            ],
+            "correct_answer": "lumang bahay sa gubat"
+          },
+          {
+            "question": "Alin ang nilalang sa paniniwalang Pilipino?",
+            "options": [
+              "tikbalang",
+              "dragon ng Tsina",
+              "unicorn",
+              "bampira ng Europa"
+            ],
+            "correct_answer": "tikbalang"
+          },
+          {
+            "question": "Ano ang madalas na aral ng kuwentong kababalaghan?",
+            "options": [
+              "igalang ang kalikasan at matatanda",
+              "laging maglaro sa gabi nang mag-isa",
+              "huwag makinig sa magulang",
+              "sirain ang mga puno sa gubat"
+            ],
+            "correct_answer": "igalang ang kalikasan at matatanda"
+          },
+          {
+            "question": "Ano ang \"hiwaga\"?",
+            "options": [
+              "misteryo o bagay na mahirap ipaliwanag",
+              "isang uri ng prutas",
+              "isang laro sa kalye",
+              "pangalan ng isang bayan sa probinsiya"
+            ],
+            "correct_answer": "misteryo o bagay na mahirap ipaliwanag"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌡️ Science — Weather Instruments\n\nWeather watchers use **special tools** at a **weather station**. 🛰️\n\n## 🧰 More Weather Tools\n| Tool | What It Measures |\n|---|---|\n| **Barometer** | **Air pressure** |\n| **Hygrometer** | **Humidity** (water in the air) |\n| **Wind sock** | Wind **direction** and **strength** |\n| **Anemometer** | Wind **speed** |\n| **Thermometer** | **Temperature** |\n| **Rain gauge** | **Rainfall** |\n\n## 📉 Air Pressure Clues\n- **Falling** pressure → clouds, rain or storms coming 🌧️\n- **Rising** pressure → fair weather ☀️\n\n## 💧 Humidity\nHigh humidity = **sticky**, muggy air\n\n## 📒 Recording\nWeather watchers **read tools at the same time each day** and **write data in a chart**.\n\n**Key words:** barometer, hygrometer, wind sock, humidity, air pressure",
+        "quiz": [
+          {
+            "question": "What does a barometer measure?",
+            "options": [
+              "air pressure",
+              "rainfall",
+              "temperature",
+              "the time of sunrise"
+            ],
+            "correct_answer": "air pressure"
+          },
+          {
+            "question": "What does a hygrometer measure?",
+            "options": [
+              "humidity",
+              "wind speed",
+              "rainfall",
+              "the size of clouds"
+            ],
+            "correct_answer": "humidity"
+          },
+          {
+            "question": "What is humidity?",
+            "options": [
+              "the amount of water vapor in the air",
+              "how fast the wind blows",
+              "how hot the soil is",
+              "the color of the sky at noon"
+            ],
+            "correct_answer": "the amount of water vapor in the air"
+          },
+          {
+            "question": "Air pressure is falling fast. What weather may come?",
+            "options": [
+              "rain or a storm",
+              "clear sunny skies for days",
+              "snow in Manila",
+              "nothing changes at all"
+            ],
+            "correct_answer": "rain or a storm"
+          },
+          {
+            "question": "Rising air pressure usually means ___.",
+            "options": [
+              "fair weather",
+              "a typhoon is coming",
+              "heavy rain tonight",
+              "an earthquake"
+            ],
+            "correct_answer": "fair weather"
+          },
+          {
+            "question": "A cloth tube on a pole at an airport that shows wind direction is a ___.",
+            "options": [
+              "wind sock",
+              "barometer",
+              "rain gauge",
+              "hygrometer"
+            ],
+            "correct_answer": "wind sock"
+          },
+          {
+            "question": "When humidity is high, the air feels ___.",
+            "options": [
+              "sticky and muggy",
+              "very dry",
+              "freezing cold",
+              "like a desert"
+            ],
+            "correct_answer": "sticky and muggy"
+          },
+          {
+            "question": "Where are many weather instruments kept together?",
+            "options": [
+              "at a weather station",
+              "in a kitchen",
+              "in a library",
+              "in a classroom closet"
+            ],
+            "correct_answer": "at a weather station"
+          },
+          {
+            "question": "Why do weather watchers read tools at the same time each day?",
+            "options": [
+              "so the data can be compared fairly",
+              "to make the tools work",
+              "because tools sleep at night",
+              "so the tools don't break"
+            ],
+            "correct_answer": "so the data can be compared fairly"
+          },
+          {
+            "question": "A wind sock hangs straight down. What does it tell you?",
+            "options": [
+              "there is little or no wind",
+              "there is a strong wind",
+              "it is raining hard",
+              "it is very hot outside"
+            ],
+            "correct_answer": "there is little or no wind"
+          },
+          {
+            "question": "Which tool would help predict a storm by showing pressure dropping?",
+            "options": [
+              "barometer",
+              "ruler",
+              "thermometer for the body",
+              "magnifying glass"
+            ],
+            "correct_answer": "barometer"
+          },
+          {
+            "question": "Where should weather readings be written?",
+            "options": [
+              "in a weather data chart",
+              "on the back of your hand",
+              "nowhere, just remember them",
+              "on the classroom wall in pencil"
+            ],
+            "correct_answer": "in a weather data chart"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌳 Araling Panlipunan — Mga Likas na Yaman ng Bansa\n\nAng **likas na yaman** ay mga **bagay mula sa kalikasan** na **ginagamit ng tao**. 🇵🇭\n\n## 🌾 Mga Uri\n| Uri | Halimbawa |\n|---|---|\n| **Yamang lupa** | palay, mais, niyog, prutas, kagubatan |\n| **Yamang tubig** | isda, perlas, korales, hipon |\n| **Yamang mineral** | ginto, tanso, nikel, chromite |\n| **Yamang gubat** | kahoy, rattan, kawayan, halamang gamot |\n\n## ⚠️ Mga Suliranin\n- **Pagputol ng puno** nang walang kapalit\n- **Dinamita** at **cyanide** sa pangingisda\n- **Polusyon** ng tubig at hangin\n\n## 🌱 Pangangalaga\n- **Pagtatanim ng puno** (reforestation)\n- **Wastong pangingisda**\n- **Pagre-recycle** at **pagtitipid**\n\n**Mahahalagang salita:** likas na yaman, yamang lupa, yamang tubig, yamang mineral",
+        "quiz": [
+          {
+            "question": "Ano ang likas na yaman?",
+            "options": [
+              "mga bagay mula sa kalikasan na ginagamit ng tao",
+              "mga laruan na gawa sa pabrika",
+              "mga gusali sa lungsod",
+              "mga gamit sa loob ng paaralan na binili sa tindahan ng bayan"
+            ],
+            "correct_answer": "mga bagay mula sa kalikasan na ginagamit ng tao"
+          },
+          {
+            "question": "Alin ang yamang tubig?",
+            "options": [
+              "isda",
+              "palay",
+              "ginto",
+              "kahoy"
+            ],
+            "correct_answer": "isda"
+          },
+          {
+            "question": "Alin ang yamang mineral?",
+            "options": [
+              "ginto",
+              "niyog",
+              "hipon",
+              "rattan"
+            ],
+            "correct_answer": "ginto"
+          },
+          {
+            "question": "Alin ang yamang lupa?",
+            "options": [
+              "palay",
+              "perlas",
+              "tanso",
+              "korales"
+            ],
+            "correct_answer": "palay"
+          },
+          {
+            "question": "Alin ang yamang gubat?",
+            "options": [
+              "kawayan",
+              "isda",
+              "nikel",
+              "perlas"
+            ],
+            "correct_answer": "kawayan"
+          },
+          {
+            "question": "Ano ang masamang paraan ng pangingisda?",
+            "options": [
+              "paggamit ng dinamita",
+              "paggamit ng lambat na tama ang laki",
+              "paggamit ng pamingwit",
+              "paghuli lang ng sapat para sa pamilya"
+            ],
+            "correct_answer": "paggamit ng dinamita"
+          },
+          {
+            "question": "Ano ang reforestation?",
+            "options": [
+              "muling pagtatanim ng puno sa kagubatan",
+              "pagputol ng lahat ng puno",
+              "pagtatayo ng malaking mall sa gitna ng kagubatan",
+              "pagsunog ng mga tuyong dahon"
+            ],
+            "correct_answer": "muling pagtatanim ng puno sa kagubatan"
+          },
+          {
+            "question": "Bakit dapat alagaan ang likas na yaman?",
+            "options": [
+              "para may magamit pa ang susunod na henerasyon",
+              "para maubos agad",
+              "para walang matira sa mga hayop",
+              "hindi ito kailangang alagaan"
+            ],
+            "correct_answer": "para may magamit pa ang susunod na henerasyon"
+          },
+          {
+            "question": "Ano ang epekto ng pagputol ng puno nang walang kapalit?",
+            "options": [
+              "pagbaha at pagguho ng lupa",
+              "mas maraming ibon sa gubat",
+              "mas malinis na hangin",
+              "mas maraming prutas sa bukid"
+            ],
+            "correct_answer": "pagbaha at pagguho ng lupa"
+          },
+          {
+            "question": "Saan nakukuha ang perlas?",
+            "options": [
+              "sa dagat, mula sa talaba",
+              "sa minahan ng ginto",
+              "sa bukid ng palay sa kapatagan ng Luzon",
+              "sa puno ng niyog"
+            ],
+            "correct_answer": "sa dagat, mula sa talaba"
+          },
+          {
+            "question": "Paano ka makatutulong sa pangangalaga ng likas na yaman?",
+            "options": [
+              "magtipid at mag-recycle",
+              "magtapon ng basura sa ilog",
+              "sayangin ang tubig sa bahay",
+              "putulin ang mga puno sa bakuran"
+            ],
+            "correct_answer": "magtipid at mag-recycle"
+          },
+          {
+            "question": "Bakit sinasabing mayaman sa likas na yaman ang Pilipinas?",
+            "options": [
+              "marami tayong lupa, dagat, gubat at mineral",
+              "dahil marami tayong mall",
+              "dahil marami tayong kotse",
+              "dahil maliit ang ating bansa"
+            ],
+            "correct_answer": "marami tayong lupa, dagat, gubat at mineral"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔁 EPP (ICT) — Loops: Repeating Blocks\n\nA **loop** tells the computer to **repeat** steps! 🔄\n\n## 🧱 Why Use a Loop?\nWithout a loop:\n- move, move, move, move (4 blocks!)\n\nWith a loop:\n- **repeat 4 times:** move (just 2 blocks!) ✨\n\n## 🧩 Kinds of Loops (in block coding like Scratch)\n- **repeat (number)** — repeats a set number of times\n- **forever** — repeats **nonstop** until you click stop 🛑\n\n## 🟦 Draw a Square\n**repeat 4 times:**\n- move 100 steps\n- turn 90 degrees\n\n## 💡 Why Loops Are Great\n- **Shorter** code\n- **Fewer mistakes**\n- **Easier to change** (just change the number!)\n\n**Key words:** loop, repeat, forever, block coding",
+        "quiz": [
+          {
+            "question": "What does a loop do in a program?",
+            "options": [
+              "repeats steps",
+              "deletes steps",
+              "stops the computer",
+              "changes the screen color"
+            ],
+            "correct_answer": "repeats steps"
+          },
+          {
+            "question": "Which block repeats steps nonstop?",
+            "options": [
+              "forever",
+              "repeat 3",
+              "move",
+              "say hello"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "To draw a square, how many times should \"move and turn\" repeat?",
+            "options": [
+              "4",
+              "3",
+              "6",
+              "8"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "How many degrees should the sprite turn each time to draw a square?",
+            "options": [
+              "90",
+              "45",
+              "180",
+              "360"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "Why are loops useful?",
+            "options": [
+              "they make code shorter",
+              "they make code longer",
+              "they make the computer slower",
+              "they delete your project"
+            ],
+            "correct_answer": "they make code shorter"
+          },
+          {
+            "question": "\"repeat 5 times: jump\" — How many jumps happen?",
+            "options": [
+              "5",
+              "1",
+              "10",
+              "0"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "A forever loop stops when ___.",
+            "options": [
+              "you click the stop button",
+              "it reaches 10",
+              "the sprite gets tired",
+              "the screen turns blue"
+            ],
+            "correct_answer": "you click the stop button"
+          },
+          {
+            "question": "Instead of 6 \"move\" blocks in a row, you can use ___.",
+            "options": [
+              "repeat 6 times: move",
+              "6 forever blocks",
+              "a delete block",
+              "a color block"
+            ],
+            "correct_answer": "repeat 6 times: move"
+          },
+          {
+            "question": "You want a sprite to keep dancing for the whole game. Which loop?",
+            "options": [
+              "forever",
+              "repeat 2",
+              "repeat 1",
+              "no loop"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "You made \"repeat 3 times\" but want 7. What do you change?",
+            "options": [
+              "the number 3 to 7",
+              "the sprite's color",
+              "the background",
+              "nothing"
+            ],
+            "correct_answer": "the number 3 to 7"
+          },
+          {
+            "question": "Which app uses colorful blocks for coding?",
+            "options": [
+              "Scratch",
+              "Calculator",
+              "Paint",
+              "Clock"
+            ],
+            "correct_answer": "Scratch"
+          },
+          {
+            "question": "\"repeat 3 times: move 10 steps\" — How many steps in all?",
+            "options": [
+              "30",
+              "10",
+              "13",
+              "3"
+            ],
+            "correct_answer": "30"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🧹 EPP — Paglilinis ng Bahay\n\nAng **malinis na bahay** ay **ligtas** at **masarap tirhan**! 🏠\n\n## 🧰 Mga Kagamitan\n- **Walis tambo** — para sa sahig na makinis\n- **Walis tingting** — para sa bakuran\n- **Dustpan** — para sa nawalis na dumi\n- **Basahan** at **mop** — pamunas at pampunas ng sahig\n- **Pamunas ng alikabok** (duster)\n\n## 📋 Wastong Pagkakasunod-sunod\n1. **Ayusin** ang mga gamit\n2. **Pagpagin ang alikabok** mula **itaas pababa**\n3. **Walisin** ang sahig\n4. **Punasan** o **i-mop**\n5. **Itapon** nang wasto ang basura\n\n## 💡 Tandaan\n- **Buksan ang bintana** para pumasok ang hangin\n- **Maghugas ng kamay** pagkatapos maglinis\n- **Ibalik** ang kagamitan sa lalagyan\n\n**Mahahalagang salita:** walis tambo, walis tingting, dustpan, mop",
+        "quiz": [
+          {
+            "question": "Anong walis ang ginagamit sa bakuran?",
+            "options": [
+              "walis tingting",
+              "walis tambo",
+              "mop",
+              "basahan na pang-mesa"
+            ],
+            "correct_answer": "walis tingting"
+          },
+          {
+            "question": "Anong walis ang ginagamit sa makinis na sahig sa loob ng bahay?",
+            "options": [
+              "walis tambo",
+              "walis tingting",
+              "kalaykay",
+              "pala"
+            ],
+            "correct_answer": "walis tambo"
+          },
+          {
+            "question": "Saan inilalagay ang nawalis na dumi?",
+            "options": [
+              "dustpan",
+              "plato",
+              "bulsa",
+              "kama"
+            ],
+            "correct_answer": "dustpan"
+          },
+          {
+            "question": "Saan dapat magsimula ang pagpapagpag ng alikabok?",
+            "options": [
+              "mula itaas pababa",
+              "mula ibaba pataas",
+              "sa gitna lang",
+              "kahit saan nang walang ayos"
+            ],
+            "correct_answer": "mula itaas pababa"
+          },
+          {
+            "question": "Ano ang dapat gawin muna bago maglinis?",
+            "options": [
+              "ayusin ang mga gamit",
+              "i-mop agad",
+              "itapon ang basura",
+              "matulog muna nang sandali"
+            ],
+            "correct_answer": "ayusin ang mga gamit"
+          },
+          {
+            "question": "Ano ang ginagamit pampunas ng basang sahig?",
+            "options": [
+              "mop",
+              "walis tingting",
+              "dustpan",
+              "kalaykay"
+            ],
+            "correct_answer": "mop"
+          },
+          {
+            "question": "Bakit binubuksan ang bintana habang naglilinis?",
+            "options": [
+              "para pumasok ang sariwang hangin",
+              "para lumipad ang mga gamit",
+              "para pumasok ang ulan",
+              "para marinig ang usapan ng mga kapitbahay sa labas"
+            ],
+            "correct_answer": "para pumasok ang sariwang hangin"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos maglinis?",
+            "options": [
+              "maghugas ng kamay at ibalik ang gamit",
+              "iwanan ang gamit kahit saan",
+              "matulog agad nang madumi ang kamay",
+              "maglaro gamit ang walis"
+            ],
+            "correct_answer": "maghugas ng kamay at ibalik ang gamit"
+          },
+          {
+            "question": "Ano ang huling hakbang sa paglilinis?",
+            "options": [
+              "itapon nang wasto ang basura",
+              "pagpagin ang alikabok",
+              "ayusin ang gamit",
+              "walisin ang sahig"
+            ],
+            "correct_answer": "itapon nang wasto ang basura"
+          },
+          {
+            "question": "Bakit mahalaga ang malinis na bahay?",
+            "options": [
+              "ligtas ito sa sakit at masarap tirhan",
+              "para may maipakita lang sa bisita",
+              "para mapagod lang ang buong pamilya tuwing Sabado at Linggo",
+              "hindi ito mahalaga sa kalusugan"
+            ],
+            "correct_answer": "ligtas ito sa sakit at masarap tirhan"
+          },
+          {
+            "question": "Ano ang ginagamit sa pag-alis ng alikabok sa mesa?",
+            "options": [
+              "pamunas ng alikabok (duster)",
+              "walis tingting",
+              "pala",
+              "kalaykay na ginagamit sa bakuran at hardin"
+            ],
+            "correct_answer": "pamunas ng alikabok (duster)"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa paglilinis ng bahay?",
+            "options": [
+              "ligpitin ang sariling gamit at laruan",
+              "magkalat ng laruan",
+              "iwanan ang pinagkainan sa mesa",
+              "hayaang ang matatanda lang ang maglinis"
+            ],
+            "correct_answer": "ligpitin ang sariling gamit at laruan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🐷 GMRC — Pagiging Matipid\n\nAng **matipid** ay **gumagamit nang wasto** at **hindi nagsasayang**. 💰\n\n## ✅ Mga Paraan ng Pagtitipid\n- **Mag-ipon** sa alkansiya 🐖\n- **Patayin ang ilaw** at bentilador kapag hindi ginagamit 💡\n- **Isara ang gripo** habang nagsisipilyo 🚰\n- **Ingatan** ang gamit para tumagal ✏️\n- **Ubusin** ang pagkain sa plato 🍚\n- Bilhin ang **kailangan**, hindi lang ang **gusto**\n\n## 🤔 Kailangan o Gusto?\n- **Kailangan** — pagkain, damit, gamit sa paaralan\n- **Gusto** — bagong laruan, sobrang kendi\n\n## 🌟 Bunga\n- May **ipon** para sa mahahalagang bagay\n- **Natutulungan** ang pamilya at ang **kalikasan**\n\n**Mahahalagang salita:** matipid, ipon, kailangan, gusto",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng matipid?",
+            "options": [
+              "gumagamit nang wasto at hindi nagsasayang",
+              "bumibili ng lahat ng gusto",
+              "nagtatapon ng pagkain",
+              "nag-iiwan ng bukas na ilaw buong gabi"
+            ],
+            "correct_answer": "gumagamit nang wasto at hindi nagsasayang"
+          },
+          {
+            "question": "Saan mainam maglagay ng ipon na barya?",
+            "options": [
+              "sa alkansiya",
+              "sa sahig",
+              "sa basurahan",
+              "sa bulsa ng lumang pantalon"
+            ],
+            "correct_answer": "sa alkansiya"
+          },
+          {
+            "question": "Ano ang dapat gawin sa gripo habang nagsisipilyo?",
+            "options": [
+              "isara ito",
+              "iwanang bukas",
+              "buksan nang malakas",
+              "hayaang tumulo buong araw"
+            ],
+            "correct_answer": "isara ito"
+          },
+          {
+            "question": "Alin ang KAILANGAN?",
+            "options": [
+              "gamit sa paaralan",
+              "bagong laruang robot",
+              "sobrang kendi",
+              "pangatlong pares ng sapatos na pang-party"
+            ],
+            "correct_answer": "gamit sa paaralan"
+          },
+          {
+            "question": "Alin ang GUSTO lang?",
+            "options": [
+              "bagong laruan",
+              "pagkain",
+              "tubig",
+              "damit sa paaralan"
+            ],
+            "correct_answer": "bagong laruan"
+          },
+          {
+            "question": "Ano ang gagawin mo sa ilaw kapag aalis ka ng kuwarto?",
+            "options": [
+              "patayin ito",
+              "iwanang bukas",
+              "dagdagan pa ng ilaw",
+              "buksan din ang TV"
+            ],
+            "correct_answer": "patayin ito"
+          },
+          {
+            "question": "Paano mo maiingatan ang lapis para tumagal?",
+            "options": [
+              "huwag itong kagatin o ibagsak",
+              "patasan nang patasan kahit matulis na",
+              "itapon kapag maikli na nang kaunti",
+              "ipahiram sa lahat at huwag nang bawiin"
+            ],
+            "correct_answer": "huwag itong kagatin o ibagsak"
+          },
+          {
+            "question": "Ano ang gagawin mo sa natirang pagkain sa plato?",
+            "options": [
+              "ubusin ito o itabi nang maayos",
+              "itapon agad",
+              "ipakain sa sahig",
+              "iwanan sa mesa hanggang kinabukasan ng umaga"
+            ],
+            "correct_answer": "ubusin ito o itabi nang maayos"
+          },
+          {
+            "question": "Bakit mabuting mag-ipon?",
+            "options": [
+              "may magagamit sa mahahalagang bagay",
+              "para lang mabigat ang alkansiya",
+              "para hindi na makabili kailanman",
+              "walang dahilan para mag-ipon dahil may pera naman ang magulang"
+            ],
+            "correct_answer": "may magagamit sa mahahalagang bagay"
+          },
+          {
+            "question": "May ₱50 ka. Kailangan mo ng kuwaderno (₱30). Gusto mo ng laruan (₱50). Ano ang matipid na pasya?",
+            "options": [
+              "bilhin ang kuwaderno at itabi ang sukli",
+              "bilhin ang laruan",
+              "bilhin pareho kahit kulang ang pera",
+              "huwag bumili ng kahit ano kahit kailangan"
+            ],
+            "correct_answer": "bilhin ang kuwaderno at itabi ang sukli"
+          },
+          {
+            "question": "Paano nakatutulong sa kalikasan ang pagtitipid?",
+            "options": [
+              "mas kaunti ang nasasayang na tubig at kuryente",
+              "mas maraming basura ang nagagawa",
+              "mas maraming puno ang napuputol",
+              "walang kinalaman ang pagtitipid sa kalikasan"
+            ],
+            "correct_answer": "mas kaunti ang nasasayang na tubig at kuryente"
+          },
+          {
+            "question": "Alin ang HINDI matipid na gawain?",
+            "options": [
+              "pag-iwan ng bukas na bentilador sa kuwartong walang tao",
+              "pag-iipon sa alkansiya",
+              "pagsasara ng gripo",
+              "pag-iingat sa gamit"
+            ],
+            "correct_answer": "pag-iwan ng bukas na bentilador sa kuwartong walang tao"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🏋️ MAPEH — Health and Fitness Fads\n\nA **fad** is something **very popular for a short time**. Some health fads are **helpful**, but many are **not safe**! ⚠️\n\n## 🚩 Warning Signs of a Bad Fad\n- Promises **fast results** (\"Lose 5 kg in 3 days!\")\n- Says you can **skip meals** or eat **only one food**\n- Sells **pills or drinks** that do \"magic\"\n- No proof from **doctors** or **science**\n\n## ✅ What Really Works\n- **Balanced meals** (Go, Grow, Glow foods) 🍚🍗🥦\n- **At least 60 minutes** of active play daily 🏃\n- **Enough sleep** (9–12 hours for kids) 😴\n- **Drink water** 💧\n\n## 🧠 Be a Smart Health Consumer\n- **Ask** a parent, teacher or doctor\n- **Check** if the source is trusted\n\n**Key words:** fad, balanced diet, exercise, consumer",
+        "quiz": [
+          {
+            "question": "What is a fad?",
+            "options": [
+              "something very popular for a short time",
+              "a healthy habit for life",
+              "a kind of fruit",
+              "a doctor's tool"
+            ],
+            "correct_answer": "something very popular for a short time"
+          },
+          {
+            "question": "Which is a warning sign of an unsafe health fad?",
+            "options": [
+              "it promises very fast results",
+              "it is backed by doctors",
+              "it tells you to eat balanced meals",
+              "it tells you to sleep well"
+            ],
+            "correct_answer": "it promises very fast results"
+          },
+          {
+            "question": "A drink claims to make you tall in one week. What should you do?",
+            "options": [
+              "ask a parent or doctor first",
+              "buy many bottles right away",
+              "drink it instead of meals",
+              "tell all your friends to buy it"
+            ],
+            "correct_answer": "ask a parent or doctor first"
+          },
+          {
+            "question": "How many minutes of active play do kids need each day?",
+            "options": [
+              "at least 60",
+              "5",
+              "10",
+              "only on weekends"
+            ],
+            "correct_answer": "at least 60"
+          },
+          {
+            "question": "How many hours of sleep do school-age kids need?",
+            "options": [
+              "9 to 12 hours",
+              "3 to 4 hours",
+              "15 to 18 hours",
+              "no sleep at all"
+            ],
+            "correct_answer": "9 to 12 hours"
+          },
+          {
+            "question": "Which is a healthy habit that really works?",
+            "options": [
+              "eating balanced meals",
+              "eating only one kind of food",
+              "skipping breakfast every day",
+              "drinking soda instead of water"
+            ],
+            "correct_answer": "eating balanced meals"
+          },
+          {
+            "question": "Why is skipping meals to lose weight unsafe?",
+            "options": [
+              "your body misses nutrients it needs",
+              "it makes you stronger right away",
+              "it helps you grow taller",
+              "it gives you more energy all day long without any food"
+            ],
+            "correct_answer": "your body misses nutrients it needs"
+          },
+          {
+            "question": "Who can you ask about a new health trend?",
+            "options": [
+              "a parent, teacher or doctor",
+              "a random comment under a funny video",
+              "an ad on a website",
+              "a stranger online"
+            ],
+            "correct_answer": "a parent, teacher or doctor"
+          },
+          {
+            "question": "Which drink is best for the body?",
+            "options": [
+              "water",
+              "soda",
+              "energy drink",
+              "milk tea with extra sugar"
+            ],
+            "correct_answer": "water"
+          },
+          {
+            "question": "\"Eat only bananas for a week to be healthy!\" Is this a good idea?",
+            "options": [
+              "No, the body needs many kinds of food",
+              "Yes, bananas have everything",
+              "Yes, if you are hungry",
+              "Yes, but only on weekdays"
+            ],
+            "correct_answer": "No, the body needs many kinds of food"
+          },
+          {
+            "question": "What makes a health source trusted?",
+            "options": [
+              "it comes from doctors or health experts",
+              "it has many likes",
+              "it uses bright colors",
+              "it promises magic results"
+            ],
+            "correct_answer": "it comes from doctors or health experts"
+          },
+          {
+            "question": "Which group of foods gives energy?",
+            "options": [
+              "Go foods like rice and bread",
+              "Glow foods only",
+              "candies only",
+              "no food gives energy; only sleep does"
+            ],
+            "correct_answer": "Go foods like rice and bread"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- Timeline = events in order, earliest on the **left**\n- Steps: list → order → draw line → label\n- Order words: first, next, then, finally\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which side of a timeline usually shows the oldest event?",
+            "options": [
+              "left",
+              "right",
+              "top",
+              "the middle of the page"
+            ],
+            "correct_answer": "left"
+          },
+          {
+            "question": "What is the very first thing to do when making a timeline?",
+            "options": [
+              "list the events",
+              "color the title",
+              "draw pictures",
+              "write a poem about it"
+            ],
+            "correct_answer": "list the events"
+          },
+          {
+            "question": "Put in order: 2024, 2019, 2021",
+            "options": [
+              "2019, 2021, 2024",
+              "2024, 2021, 2019",
+              "2021, 2019, 2024",
+              "2019, 2024, 2021"
+            ],
+            "correct_answer": "2019, 2021, 2024"
+          },
+          {
+            "question": "What does each mark on a timeline need?",
+            "options": [
+              "a date and a short label",
+              "a long story",
+              "a song",
+              "a question for the reader"
+            ],
+            "correct_answer": "a date and a short label"
+          },
+          {
+            "question": "Which word signals the end of a sequence?",
+            "options": [
+              "finally",
+              "first",
+              "next",
+              "then"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Why do historians use timelines?",
+            "options": [
+              "to see the order of past events",
+              "to plan lunch menus",
+              "to count students",
+              "to draw maps of the sea"
+            ],
+            "correct_answer": "to see the order of past events"
+          },
+          {
+            "question": "Which is the best label for a timeline event?",
+            "options": [
+              "Moved to Cebu",
+              "We went and it was a long day and I was tired",
+              "yellow",
+              "um"
+            ],
+            "correct_answer": "Moved to Cebu"
+          },
+          {
+            "question": "A timeline goes from 2000 to 2020. Where is 2010?",
+            "options": [
+              "in the middle",
+              "at the start",
+              "at the end",
+              "not on it"
+            ],
+            "correct_answer": "in the middle"
+          },
+          {
+            "question": "Which event comes first? \"Hatch,\" \"Egg,\" \"Chick grows\"",
+            "options": [
+              "Egg",
+              "Hatch",
+              "Chick grows",
+              "all at the same time"
+            ],
+            "correct_answer": "Egg"
+          },
+          {
+            "question": "What does a timeline title tell?",
+            "options": [
+              "the topic of the timeline",
+              "the reader's name",
+              "today's weather",
+              "how many pages it has"
+            ],
+            "correct_answer": "the topic of the timeline"
+          },
+          {
+            "question": "Which word means \"after that\"?",
+            "options": [
+              "then",
+              "first",
+              "before",
+              "long ago"
+            ],
+            "correct_answer": "then"
+          },
+          {
+            "question": "Which could be a timeline topic?",
+            "options": [
+              "My School Year",
+              "My Favorite Color",
+              "Three Kinds of Fruit",
+              "How Tall Trees Are"
+            ],
+            "correct_answer": "My School Year"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Tenths: 10 equal parts between whole numbers · 0.5 is halfway\n- Bigger numbers to the **right**\n- Round: 0.5 or more up, less than 0.5 down\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "How many tenths make 1 whole?",
+            "options": [
+              "10",
+              "100",
+              "5",
+              "1"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "What decimal is halfway between 3 and 4?",
+            "options": [
+              "3.5",
+              "3.1",
+              "4.5",
+              "3.9"
+            ],
+            "correct_answer": "3.5"
+          },
+          {
+            "question": "Which comes right before 0.4?",
+            "options": [
+              "0.3",
+              "0.5",
+              "1.4",
+              "0.04"
+            ],
+            "correct_answer": "0.3"
+          },
+          {
+            "question": "Where is 1.8 on a number line?",
+            "options": [
+              "8 tenths past 1",
+              "8 tenths past 8",
+              "halfway between 1 and 2",
+              "just after 0"
+            ],
+            "correct_answer": "8 tenths past 1"
+          },
+          {
+            "question": "Which is the smallest?",
+            "options": [
+              "0.2",
+              "0.6",
+              "0.9",
+              "0.7"
+            ],
+            "correct_answer": "0.2"
+          },
+          {
+            "question": "Numbers on a number line get smaller going ___.",
+            "options": [
+              "to the left",
+              "to the right",
+              "up",
+              "in circles"
+            ],
+            "correct_answer": "to the left"
+          },
+          {
+            "question": "What does 7.8 round to?",
+            "options": [
+              "8",
+              "7",
+              "7.5",
+              "78"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "What does 2.4 round to?",
+            "options": [
+              "2",
+              "3",
+              "2.5",
+              "24"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which decimal is between 4 and 5?",
+            "options": [
+              "4.6",
+              "5.6",
+              "3.6",
+              "46"
+            ],
+            "correct_answer": "4.6"
+          },
+          {
+            "question": "Order from greatest to least: 0.3, 0.8, 0.5",
+            "options": [
+              "0.8, 0.5, 0.3",
+              "0.3, 0.5, 0.8",
+              "0.5, 0.8, 0.3",
+              "0.8, 0.3, 0.5"
+            ],
+            "correct_answer": "0.8, 0.5, 0.3"
+          },
+          {
+            "question": "A point is 4 tenths past 2. What decimal is it?",
+            "options": [
+              "2.4",
+              "4.2",
+              "0.24",
+              "2.04"
+            ],
+            "correct_answer": "2.4"
+          },
+          {
+            "question": "Which decimal is closest to 0?",
+            "options": [
+              "0.1",
+              "0.5",
+              "0.8",
+              "0.9"
+            ],
+            "correct_answer": "0.1"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- Kuwentong kababalaghan: mahiwaga, di-pangkaraniwan\n- Nilalang: kapre, duwende, diwata, tikbalang\n- Tagpuan: gabi, gubat, lumang bahay · may aral\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng kuwento ang may kapre, duwende at diwata?",
+            "options": [
+              "kuwentong kababalaghan",
+              "talambuhay ng bayani",
+              "balita sa diyaryo",
+              "resipe sa kusina ni Lola"
+            ],
+            "correct_answer": "kuwentong kababalaghan"
+          },
+          {
+            "question": "Saan nakatira ang duwende sa paniniwala?",
+            "options": [
+              "sa punso",
+              "sa ulap",
+              "sa ilog",
+              "sa loob ng kotse sa garahe"
+            ],
+            "correct_answer": "sa punso"
+          },
+          {
+            "question": "Saan nakaupo ang kapre sa mga kuwento?",
+            "options": [
+              "sa malaking puno",
+              "sa bubong ng paaralan",
+              "sa ilalim ng tulay",
+              "sa bangka sa gitna ng dagat"
+            ],
+            "correct_answer": "sa malaking puno"
+          },
+          {
+            "question": "Sino ang tagapag-alaga ng kalikasan sa mga kuwento?",
+            "options": [
+              "diwata",
+              "kapre",
+              "tikbalang",
+              "aswang na lumilipad sa gabi"
+            ],
+            "correct_answer": "diwata"
+          },
+          {
+            "question": "Ano ang madalas na tagpuan ng kuwentong kababalaghan?",
+            "options": [
+              "gubat sa gabi",
+              "mall sa tanghali",
+              "silid-aralan sa umaga",
+              "palaruan sa hapon na maliwanag"
+            ],
+            "correct_answer": "gubat sa gabi"
+          },
+          {
+            "question": "Ano ang hiwaga?",
+            "options": [
+              "misteryo",
+              "prutas",
+              "laro",
+              "bayan sa malayong probinsiya"
+            ],
+            "correct_answer": "misteryo"
+          },
+          {
+            "question": "Ano ang nararamdaman habang nagbabasa nito?",
+            "options": [
+              "kaba",
+              "antok",
+              "gutom",
+              "inis sa may-akda"
+            ],
+            "correct_answer": "kaba"
+          },
+          {
+            "question": "Totoo ba ang kapre at tikbalang?",
+            "options": [
+              "Hindi, kathang-isip",
+              "Oo",
+              "Oo, nasa paaralan",
+              "Oo, nasa palengke tuwing Linggo"
+            ],
+            "correct_answer": "Hindi, kathang-isip"
+          },
+          {
+            "question": "Bakit bahagi ng kultura ang kuwentong kababalaghan?",
+            "options": [
+              "ipinapakita nito ang paniniwala ng ating mga ninuno",
+              "dahil nasa TV ito araw-araw",
+              "dahil bago ito",
+              "dahil wala nang ibang kuwento sa bansa"
+            ],
+            "correct_answer": "ipinapakita nito ang paniniwala ng ating mga ninuno"
+          },
+          {
+            "question": "Alin ang nilalang sa kuwentong Pilipino?",
+            "options": [
+              "tikbalang",
+              "dragon",
+              "unicorn",
+              "sirena ng Denmark na may korona"
+            ],
+            "correct_answer": "tikbalang"
+          },
+          {
+            "question": "Ano ang aral ng maraming kuwentong kababalaghan?",
+            "options": [
+              "igalang ang kalikasan",
+              "sirain ang puno",
+              "maglaro sa gubat nang mag-isa sa gabi",
+              "huwag makinig sa matatanda"
+            ],
+            "correct_answer": "igalang ang kalikasan"
+          },
+          {
+            "question": "Sino ang madalas magkuwento ng kababalaghan sa atin?",
+            "options": [
+              "lolo at lola",
+              "mga robot",
+              "mga patalastas",
+              "mga larong computer na bago"
+            ],
+            "correct_answer": "lolo at lola"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Barometer**: air pressure · **Hygrometer**: humidity · **Wind sock**: wind direction/strength\n- Falling pressure → rain/storm · rising → fair\n- Read tools at the same time daily; record in a chart\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which tool shows air pressure?",
+            "options": [
+              "barometer",
+              "rain gauge",
+              "hygrometer",
+              "ruler"
+            ],
+            "correct_answer": "barometer"
+          },
+          {
+            "question": "Which tool shows how much water vapor is in the air?",
+            "options": [
+              "hygrometer",
+              "barometer",
+              "wind sock",
+              "thermometer"
+            ],
+            "correct_answer": "hygrometer"
+          },
+          {
+            "question": "Falling air pressure often means ___.",
+            "options": [
+              "rain or storms may come",
+              "clear skies",
+              "snow",
+              "an earthquake under the sea"
+            ],
+            "correct_answer": "rain or storms may come"
+          },
+          {
+            "question": "Rising air pressure often means ___.",
+            "options": [
+              "fair weather",
+              "a typhoon with strong winds",
+              "floods",
+              "hail"
+            ],
+            "correct_answer": "fair weather"
+          },
+          {
+            "question": "What is the name of the airport tool that looks like a cloth cone and points where the wind blows?",
+            "options": [
+              "wind sock",
+              "barometer",
+              "hygrometer",
+              "rain gauge"
+            ],
+            "correct_answer": "wind sock"
+          },
+          {
+            "question": "High humidity makes the air feel ___.",
+            "options": [
+              "sticky",
+              "dry",
+              "icy",
+              "dusty"
+            ],
+            "correct_answer": "sticky"
+          },
+          {
+            "question": "Where are weather tools grouped together?",
+            "options": [
+              "weather station",
+              "kitchen",
+              "library",
+              "garage"
+            ],
+            "correct_answer": "weather station"
+          },
+          {
+            "question": "Why record weather at the same time daily?",
+            "options": [
+              "to compare data fairly",
+              "to keep tools warm",
+              "because tools need rest",
+              "to save batteries"
+            ],
+            "correct_answer": "to compare data fairly"
+          },
+          {
+            "question": "A wind sock is standing straight out sideways. What does it show?",
+            "options": [
+              "strong wind",
+              "no wind at all",
+              "rain",
+              "heat"
+            ],
+            "correct_answer": "strong wind"
+          },
+          {
+            "question": "Which tool would warn you of a coming storm by a pressure drop?",
+            "options": [
+              "barometer",
+              "ruler",
+              "scale",
+              "clock"
+            ],
+            "correct_answer": "barometer"
+          },
+          {
+            "question": "Where should weather readings be kept?",
+            "options": [
+              "in a data chart",
+              "in your memory only",
+              "on a napkin",
+              "nowhere"
+            ],
+            "correct_answer": "in a data chart"
+          },
+          {
+            "question": "What is humidity?",
+            "options": [
+              "water vapor in the air",
+              "wind speed",
+              "rain on the ground",
+              "heat coming down from the Sun"
+            ],
+            "correct_answer": "water vapor in the air"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Yamang lupa · tubig · mineral · gubat\n- Suliranin: pagputol ng puno, dinamita, polusyon\n- Pangangalaga: reforestation, wastong pangingisda, recycle\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng likas na yaman ang isda at hipon?",
+            "options": [
+              "yamang tubig",
+              "yamang mineral",
+              "yamang gubat",
+              "yamang lupa sa kabundukan"
+            ],
+            "correct_answer": "yamang tubig"
+          },
+          {
+            "question": "Anong uri ng likas na yaman ang ginto at tanso?",
+            "options": [
+              "yamang mineral",
+              "yamang tubig",
+              "yamang lupa",
+              "yamang gubat sa kapatagan"
+            ],
+            "correct_answer": "yamang mineral"
+          },
+          {
+            "question": "Anong uri ang palay at mais?",
+            "options": [
+              "yamang lupa",
+              "yamang tubig",
+              "yamang mineral",
+              "yamang dagat sa malalim na bahagi"
+            ],
+            "correct_answer": "yamang lupa"
+          },
+          {
+            "question": "Anong uri ang rattan at kawayan?",
+            "options": [
+              "yamang gubat",
+              "yamang mineral",
+              "yamang tubig",
+              "yamang dagat sa may baybayin"
+            ],
+            "correct_answer": "yamang gubat"
+          },
+          {
+            "question": "Ano ang masamang epekto ng dinamita sa pangingisda?",
+            "options": [
+              "nasisira ang korales at namamatay ang maliliit na isda",
+              "dumarami ang isda sa dagat",
+              "lumilinis ang tubig",
+              "walang epekto sa dagat"
+            ],
+            "correct_answer": "nasisira ang korales at namamatay ang maliliit na isda"
+          },
+          {
+            "question": "Ano ang reforestation?",
+            "options": [
+              "muling pagtatanim ng puno",
+              "pagputol ng puno",
+              "pagsunog ng gubat",
+              "pagtatayo ng bahay sa gubat na walang paalam"
+            ],
+            "correct_answer": "muling pagtatanim ng puno"
+          },
+          {
+            "question": "Ano ang maaaring mangyari kapag kalbo ang bundok?",
+            "options": [
+              "pagbaha at pagguho ng lupa",
+              "mas maraming ulan na malinis",
+              "mas maraming hayop",
+              "mas malamig na hangin sa lungsod"
+            ],
+            "correct_answer": "pagbaha at pagguho ng lupa"
+          },
+          {
+            "question": "Saan nagmumula ang perlas?",
+            "options": [
+              "sa talaba sa dagat",
+              "sa minahan",
+              "sa palayan",
+              "sa niyogan sa bundok"
+            ],
+            "correct_answer": "sa talaba sa dagat"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral sa likas na yaman?",
+            "options": [
+              "mag-recycle at magtipid",
+              "magtapon sa ilog",
+              "magsayang ng tubig",
+              "putulin ang puno sa paaralan"
+            ],
+            "correct_answer": "mag-recycle at magtipid"
+          },
+          {
+            "question": "Bakit dapat pangalagaan ang likas na yaman?",
+            "options": [
+              "para sa susunod na henerasyon",
+              "para maubos agad",
+              "para walang matira",
+              "hindi ito kailangan ng sinuman"
+            ],
+            "correct_answer": "para sa susunod na henerasyon"
+          },
+          {
+            "question": "Ano ang wastong pangingisda?",
+            "options": [
+              "paghuli lang ng sapat at paggamit ng tamang lambat",
+              "paggamit ng dinamita",
+              "paggamit ng cyanide",
+              "paghuli ng lahat ng isda kahit maliliit pa"
+            ],
+            "correct_answer": "paghuli lang ng sapat at paggamit ng tamang lambat"
+          },
+          {
+            "question": "Alin ang HINDI likas na yaman?",
+            "options": [
+              "plastik na laruan",
+              "isda",
+              "ginto",
+              "kahoy"
+            ],
+            "correct_answer": "plastik na laruan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- **Loop** repeats steps · **repeat (n)** · **forever** (until stop)\n- Square: repeat 4 · move · turn 90\n- Shorter code, fewer mistakes, easy to change\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What is a loop?",
+            "options": [
+              "a block that repeats steps",
+              "a block that deletes steps",
+              "a kind of sprite",
+              "a background picture"
+            ],
+            "correct_answer": "a block that repeats steps"
+          },
+          {
+            "question": "Which loop never stops on its own?",
+            "options": [
+              "forever",
+              "repeat 10",
+              "repeat 2",
+              "repeat 1"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "How many times does \"move and turn 90\" repeat to draw a square?",
+            "options": [
+              "4",
+              "2",
+              "5",
+              "10"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "\"repeat 6 times: clap\" — how many claps?",
+            "options": [
+              "6",
+              "1",
+              "3",
+              "12"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Why do coders use loops?",
+            "options": [
+              "to make code shorter",
+              "to make code messy",
+              "to slow the computer",
+              "to change the mouse"
+            ],
+            "correct_answer": "to make code shorter"
+          },
+          {
+            "question": "How do you stop a forever loop?",
+            "options": [
+              "click the stop button",
+              "wait 2 seconds",
+              "clap your hands",
+              "close your eyes"
+            ],
+            "correct_answer": "click the stop button"
+          },
+          {
+            "question": "You want a fish sprite to swim back and forth all game. Which loop?",
+            "options": [
+              "forever",
+              "repeat 1",
+              "repeat 2",
+              "no loop"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "\"repeat 4 times: move 25 steps\" — how many steps in all?",
+            "options": [
+              "100",
+              "25",
+              "29",
+              "4"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "To change \"repeat 3\" into 8 repeats, what do you edit?",
+            "options": [
+              "the number",
+              "the sprite",
+              "the sound",
+              "the stage"
+            ],
+            "correct_answer": "the number"
+          },
+          {
+            "question": "Which is shorter: 10 \"move\" blocks or \"repeat 10: move\"?",
+            "options": [
+              "repeat 10: move",
+              "10 move blocks",
+              "they are the same length",
+              "neither works"
+            ],
+            "correct_answer": "repeat 10: move"
+          },
+          {
+            "question": "For a square, how many degrees is each turn?",
+            "options": [
+              "90",
+              "30",
+              "60",
+              "120"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "Which coding app uses blocks?",
+            "options": [
+              "Scratch",
+              "Calculator",
+              "Notepad",
+              "Paint"
+            ],
+            "correct_answer": "Scratch"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 4)\n\n- Walis tambo (loob) · walis tingting (bakuran) · dustpan · mop · duster\n- Ayusin → pagpagin (itaas pababa) → walisin → punasan → itapon\n- Buksan ang bintana · maghugas ng kamay · ibalik ang gamit\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang gamit sa paglilinis ng bakuran?",
+            "options": [
+              "walis tingting",
+              "walis tambo",
+              "basahan",
+              "duster na pang-mesa"
+            ],
+            "correct_answer": "walis tingting"
+          },
+          {
+            "question": "Ano ang gamit sa paglilinis ng makinis na sahig sa loob?",
+            "options": [
+              "walis tambo",
+              "walis tingting",
+              "kalaykay",
+              "pala sa hardin"
+            ],
+            "correct_answer": "walis tambo"
+          },
+          {
+            "question": "Saan inilalagay ang naipong dumi?",
+            "options": [
+              "dustpan",
+              "mesa",
+              "kama",
+              "bulsa ng damit"
+            ],
+            "correct_answer": "dustpan"
+          },
+          {
+            "question": "Saan nagsisimula ang pagpapagpag?",
+            "options": [
+              "sa itaas",
+              "sa sahig",
+              "sa gitna",
+              "kahit saan nang walang ayos"
+            ],
+            "correct_answer": "sa itaas"
+          },
+          {
+            "question": "Ano ang unang hakbang sa paglilinis?",
+            "options": [
+              "ayusin ang mga gamit",
+              "i-mop",
+              "itapon ang basura",
+              "umupo at manood muna ng TV"
+            ],
+            "correct_answer": "ayusin ang mga gamit"
+          },
+          {
+            "question": "Ano ang pampunas ng sahig?",
+            "options": [
+              "mop",
+              "walis tingting",
+              "kalaykay",
+              "dustpan na plastik"
+            ],
+            "correct_answer": "mop"
+          },
+          {
+            "question": "Bakit binubuksan ang bintana?",
+            "options": [
+              "para pumasok ang hangin",
+              "para pumasok ang ulan",
+              "para lumipad ang gamit",
+              "para makita ng kapitbahay ang loob"
+            ],
+            "correct_answer": "para pumasok ang hangin"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos maglinis?",
+            "options": [
+              "maghugas ng kamay",
+              "kumain agad",
+              "matulog agad",
+              "maglaro ng walis sa labas"
+            ],
+            "correct_answer": "maghugas ng kamay"
+          },
+          {
+            "question": "Ano ang huling hakbang?",
+            "options": [
+              "itapon nang wasto ang basura",
+              "walisin ang sahig",
+              "pagpagin ang alikabok",
+              "ayusin ang mga gamit sa mesa"
+            ],
+            "correct_answer": "itapon nang wasto ang basura"
+          },
+          {
+            "question": "Ano ang pang-alis ng alikabok sa mesa?",
+            "options": [
+              "duster",
+              "pala",
+              "walis tingting",
+              "kalaykay na bakal"
+            ],
+            "correct_answer": "duster"
+          },
+          {
+            "question": "Bakit mahalaga ang malinis na bahay?",
+            "options": [
+              "ligtas sa sakit",
+              "para mapagod",
+              "para lang sa bisita",
+              "walang dahilan para maglinis"
+            ],
+            "correct_answer": "ligtas sa sakit"
+          },
+          {
+            "question": "Paano makatutulong ang bata?",
+            "options": [
+              "ligpitin ang sariling gamit",
+              "magkalat",
+              "iwanan ang plato",
+              "maglaro habang naglilinis ang iba"
+            ],
+            "correct_answer": "ligpitin ang sariling gamit"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Matipid: wastong paggamit, walang sayang\n- Alkansiya · patayin ang ilaw · isara ang gripo · ingatan ang gamit\n- **Kailangan** muna bago **gusto**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng taong matipid?",
+            "options": [
+              "hindi nagsasayang",
+              "bumibili ng lahat ng gusto",
+              "nagtatapon ng pagkain",
+              "iniiwang bukas ang ilaw buong gabi"
+            ],
+            "correct_answer": "hindi nagsasayang"
+          },
+          {
+            "question": "Saan mainam itabi ang barya?",
+            "options": [
+              "alkansiya",
+              "sahig",
+              "basurahan",
+              "ilalim ng unan nang walang ayos"
+            ],
+            "correct_answer": "alkansiya"
+          },
+          {
+            "question": "Habang nagsisipilyo, ano ang gagawin sa gripo?",
+            "options": [
+              "isara",
+              "iwanang bukas",
+              "palakasin",
+              "hayaang tumulo hanggang matapos ang araw"
+            ],
+            "correct_answer": "isara"
+          },
+          {
+            "question": "Alin ang kailangan?",
+            "options": [
+              "pagkain",
+              "bagong laruan",
+              "sobrang kendi",
+              "pangatlong sombrero na pang-party"
+            ],
+            "correct_answer": "pagkain"
+          },
+          {
+            "question": "Alin ang gusto lang?",
+            "options": [
+              "bagong laruan",
+              "tubig",
+              "damit",
+              "kuwaderno para sa paaralan"
+            ],
+            "correct_answer": "bagong laruan"
+          },
+          {
+            "question": "Paglabas mo ng kuwarto, ano ang gagawin sa ilaw?",
+            "options": [
+              "patayin",
+              "iwanang bukas",
+              "dagdagan",
+              "buksan din ang TV at bentilador"
+            ],
+            "correct_answer": "patayin"
+          },
+          {
+            "question": "Paano ingatan ang krayola?",
+            "options": [
+              "ibalik sa kahon pagkatapos gamitin",
+              "itapon kapag naputol",
+              "ipahiram at huwag bawiin",
+              "iwanan sa araw hanggang matunaw"
+            ],
+            "correct_answer": "ibalik sa kahon pagkatapos gamitin"
+          },
+          {
+            "question": "Ano ang gagawin sa pagkain sa plato?",
+            "options": [
+              "ubusin",
+              "itapon",
+              "ipakain sa sahig",
+              "iwanan sa mesa buong gabi"
+            ],
+            "correct_answer": "ubusin"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng pag-iipon?",
+            "options": [
+              "may magagamit sa mahahalagang bagay",
+              "para mabigat ang alkansiya",
+              "para hindi makabili",
+              "walang dahilan"
+            ],
+            "correct_answer": "may magagamit sa mahahalagang bagay"
+          },
+          {
+            "question": "May ₱40 ka. Kailangan mo ng lapis (₱10). Ano ang matipid na gawin?",
+            "options": [
+              "bilhin ang lapis at itabi ang sukli",
+              "gastusin lahat sa kendi",
+              "bumili ng laruan",
+              "huwag bumili ng lapis kahit kailangan"
+            ],
+            "correct_answer": "bilhin ang lapis at itabi ang sukli"
+          },
+          {
+            "question": "Paano nakatutulong sa kalikasan ang pagtitipid ng kuryente?",
+            "options": [
+              "mas kaunting gasolina at uling ang nasusunog",
+              "mas maraming usok",
+              "mas maraming basura",
+              "walang kinalaman sa kalikasan"
+            ],
+            "correct_answer": "mas kaunting gasolina at uling ang nasusunog"
+          },
+          {
+            "question": "Alin ang HINDI matipid?",
+            "options": [
+              "pag-iwan ng bukas na TV na walang nanonood",
+              "pag-iipon",
+              "pagsasara ng gripo",
+              "pag-iingat sa gamit"
+            ],
+            "correct_answer": "pag-iwan ng bukas na TV na walang nanonood"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Fad = popular for a short time\n- Red flags: fast results, skip meals, one food, magic pills\n- What works: balanced meals, 60 min play, 9–12 h sleep, water\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A fad is ___.",
+            "options": [
+              "popular for only a short time",
+              "a lifelong healthy habit",
+              "a kind of vegetable",
+              "a doctor's tool"
+            ],
+            "correct_answer": "popular for only a short time"
+          },
+          {
+            "question": "Which is a red flag of a bad fad?",
+            "options": [
+              "\"Get fit in 2 days!\"",
+              "\"Eat fruits and vegetables.\"",
+              "\"Sleep 10 hours.\"",
+              "\"Drink water.\""
+            ],
+            "correct_answer": "\"Get fit in 2 days!\""
+          },
+          {
+            "question": "A pill says it makes you super strong overnight. What do you do?",
+            "options": [
+              "ask a parent or doctor",
+              "buy it at once",
+              "take two",
+              "share it with classmates"
+            ],
+            "correct_answer": "ask a parent or doctor"
+          },
+          {
+            "question": "How much active play do kids need daily?",
+            "options": [
+              "at least 60 minutes",
+              "5 minutes",
+              "none",
+              "only once a week on Sunday"
+            ],
+            "correct_answer": "at least 60 minutes"
+          },
+          {
+            "question": "How much sleep do kids need?",
+            "options": [
+              "9 to 12 hours",
+              "2 hours",
+              "20 hours",
+              "no sleep"
+            ],
+            "correct_answer": "9 to 12 hours"
+          },
+          {
+            "question": "Which really keeps you healthy?",
+            "options": [
+              "balanced meals",
+              "only eating chips",
+              "skipping lunch",
+              "soda all day"
+            ],
+            "correct_answer": "balanced meals"
+          },
+          {
+            "question": "Why is eating only one kind of food unsafe?",
+            "options": [
+              "the body needs many nutrients",
+              "it is too yummy",
+              "it costs too little",
+              "it makes you grow too tall too fast"
+            ],
+            "correct_answer": "the body needs many nutrients"
+          },
+          {
+            "question": "Who should you ask about a new diet you saw online?",
+            "options": [
+              "a doctor or parent",
+              "a stranger in comments",
+              "an ad",
+              "a game chat friend"
+            ],
+            "correct_answer": "a doctor or parent"
+          },
+          {
+            "question": "What is the best drink when thirsty?",
+            "options": [
+              "water",
+              "soda",
+              "energy drink",
+              "sweet juice drink"
+            ],
+            "correct_answer": "water"
+          },
+          {
+            "question": "What makes a health source trusted?",
+            "options": [
+              "it comes from health experts",
+              "it has many likes",
+              "it is colorful",
+              "it promises magic results in one day"
+            ],
+            "correct_answer": "it comes from health experts"
+          },
+          {
+            "question": "Which are Go foods?",
+            "options": [
+              "rice and bread",
+              "candy and soda",
+              "chips only",
+              "none"
+            ],
+            "correct_answer": "rice and bread"
+          },
+          {
+            "question": "Which is a smart health consumer?",
+            "options": [
+              "one who asks and checks before trying",
+              "one who buys every new trend",
+              "one who believes every ad",
+              "one who skips meals to look thin"
+            ],
+            "correct_answer": "one who asks and checks before trying"
+          }
+        ]
+      }
+    }
+  }
+}

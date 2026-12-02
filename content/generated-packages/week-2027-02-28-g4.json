@@ -1,0 +1,2266 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-28",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎨 English — Adjectives and Their Order\n\nWhen we use **more than one adjective**, they follow a **special order**! 📏\n\n## 📋 The Order (OSASCOMP)\n1. **O**pinion — *beautiful, ugly, nice*\n2. **S**ize — *big, small, tiny*\n3. **A**ge — *old, new, young*\n4. **S**hape — *round, square, flat*\n5. **C**olor — *red, blue, green*\n6. **O**rigin — *Filipino, Japanese*\n7. **M**aterial — *wooden, cotton, plastic*\n8. **P**urpose — *sleeping (bag), running (shoes)*\n\n## 📖 Examples\n- a ***lovely small old*** house ✅\n- a ***big round red*** ball ✅\n- ~~a red round big ball~~ ❌\n\n## 💡 Tip\nMost of the time we use only **two or three** adjectives together.\n\n**Key words:** adjective, order, opinion, size, color, material",
+        "quiz": [
+          {
+            "question": "What does an adjective describe?",
+            "options": [
+              "a noun",
+              "a verb",
+              "a sentence ending",
+              "a question mark"
+            ],
+            "correct_answer": "a noun"
+          },
+          {
+            "question": "Which kind of adjective usually comes first?",
+            "options": [
+              "opinion",
+              "color",
+              "material",
+              "purpose"
+            ],
+            "correct_answer": "opinion"
+          },
+          {
+            "question": "Which is in the correct order?",
+            "options": [
+              "a big red ball",
+              "a red big ball",
+              "a ball big red",
+              "red a big ball"
+            ],
+            "correct_answer": "a big red ball"
+          },
+          {
+            "question": "Which is in the correct order?",
+            "options": [
+              "a beautiful old house",
+              "an old beautiful house",
+              "a house old beautiful",
+              "beautiful a house old"
+            ],
+            "correct_answer": "a beautiful old house"
+          },
+          {
+            "question": "What kind of adjective is \"wooden\"?",
+            "options": [
+              "material",
+              "size",
+              "opinion",
+              "age"
+            ],
+            "correct_answer": "material"
+          },
+          {
+            "question": "What kind of adjective is \"tiny\"?",
+            "options": [
+              "size",
+              "color",
+              "origin",
+              "material"
+            ],
+            "correct_answer": "size"
+          },
+          {
+            "question": "What kind of adjective is \"Filipino\" in \"a Filipino dish\"?",
+            "options": [
+              "origin",
+              "color",
+              "size",
+              "shape"
+            ],
+            "correct_answer": "origin"
+          },
+          {
+            "question": "Which is in the correct order?",
+            "options": [
+              "a small round table",
+              "a round small table",
+              "a table small round",
+              "round a small table"
+            ],
+            "correct_answer": "a small round table"
+          },
+          {
+            "question": "Which comes right before color?",
+            "options": [
+              "shape",
+              "opinion",
+              "material",
+              "purpose"
+            ],
+            "correct_answer": "shape"
+          },
+          {
+            "question": "Which is in the correct order?",
+            "options": [
+              "a nice new blue bag",
+              "a blue new nice bag",
+              "a new blue nice bag",
+              "a bag nice new blue"
+            ],
+            "correct_answer": "a nice new blue bag"
+          },
+          {
+            "question": "What kind of adjective is \"old\"?",
+            "options": [
+              "age",
+              "shape",
+              "color",
+              "material"
+            ],
+            "correct_answer": "age"
+          },
+          {
+            "question": "Which is in the correct order?",
+            "options": [
+              "a long cotton dress",
+              "a cotton long dress",
+              "a dress cotton long",
+              "long a cotton dress"
+            ],
+            "correct_answer": "a long cotton dress"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⚖️ Mathematics — Comparing and Ordering Decimals\n\n## 🔍 Comparing Decimals\n1. **Line up** the decimal points\n2. Compare **whole numbers** first\n3. Then compare **tenths**, then **hundredths**\n\n- 4.7 vs 4.3 → 7 tenths > 3 tenths → **4.7 > 4.3**\n- 2.45 vs 2.5 → write 2.5 as **2.50** → 50 > 45 → **2.5 > 2.45**\n\n## 💡 Adding a Zero\n**0.5 = 0.50** — adding a zero at the end **doesn't change** the value!\n\n## 📶 Ordering\n- **Least to greatest:** 1.2, 1.25, 1.5\n- **Greatest to least:** 1.5, 1.25, 1.2\n\n## 🔣 Symbols\n**>** greater than · **<** less than · **=** equal\n\n**Key words:** compare, order, tenths, hundredths, greater, less",
+        "quiz": [
+          {
+            "question": "What is the first step in comparing decimals?",
+            "options": [
+              "line up the decimal points",
+              "add the numbers",
+              "round both numbers",
+              "multiply by 10"
+            ],
+            "correct_answer": "line up the decimal points"
+          },
+          {
+            "question": "Which is greater: 3.8 or 3.2?",
+            "options": [
+              "3.8",
+              "3.2",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "3.8"
+          },
+          {
+            "question": "Which symbol makes this true? 5.6 ___ 5.9",
+            "options": [
+              "<",
+              ">",
+              "=",
+              "+"
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "Is 0.4 equal to 0.40?",
+            "options": [
+              "Yes",
+              "No",
+              "Only on paper",
+              "Only when rounded"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Which is greater: 2.5 or 2.45?",
+            "options": [
+              "2.5",
+              "2.45",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "2.5"
+          },
+          {
+            "question": "Order from least to greatest: 1.7, 1.2, 1.5",
+            "options": [
+              "1.2, 1.5, 1.7",
+              "1.7, 1.5, 1.2",
+              "1.5, 1.2, 1.7",
+              "1.2, 1.7, 1.5"
+            ],
+            "correct_answer": "1.2, 1.5, 1.7"
+          },
+          {
+            "question": "Which is the greatest?",
+            "options": [
+              "6.09",
+              "6.9",
+              "6.0",
+              "6.009"
+            ],
+            "correct_answer": "6.09"
+          },
+          {
+            "question": "Which is the least?",
+            "options": [
+              "0.25",
+              "0.5",
+              "0.52",
+              "0.3"
+            ],
+            "correct_answer": "0.25"
+          },
+          {
+            "question": "Which symbol makes this true? 7.30 ___ 7.3",
+            "options": [
+              "=",
+              "<",
+              ">",
+              "-"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Order from greatest to least: 4.1, 4.15, 4.05",
+            "options": [
+              "4.15, 4.1, 4.05",
+              "4.05, 4.1, 4.15",
+              "4.1, 4.05, 4.15",
+              "4.15, 4.05, 4.1"
+            ],
+            "correct_answer": "4.15, 4.1, 4.05"
+          },
+          {
+            "question": "Ana ran 3.25 km. Ben ran 3.4 km. Who ran farther?",
+            "options": [
+              "Ben",
+              "Ana",
+              "they ran the same",
+              "cannot tell"
+            ],
+            "correct_answer": "Ben"
+          },
+          {
+            "question": "When whole numbers are the same, what do you compare next?",
+            "options": [
+              "the tenths",
+              "the hundreds",
+              "the thousands",
+              "the last digit only"
+            ],
+            "correct_answer": "the tenths"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🎭 Filipino — Pagbibigay-puna sa Dula-dulaan\n\nAng **dula-dulaan** ay maikling pagtatanghal ng isang kuwento. Matapos manood, maaari tayong **magbigay ng puna**! 🗣️\n\n## 🔍 Ano ang Pupunahin?\n- **Tauhan** — malinaw ba ang pagganap?\n- **Boses** — malakas at malinaw ba?\n- **Kilos at ekspresyon** — angkop ba sa damdamin?\n- **Kasuotan at props** — tugma ba sa kuwento?\n- **Mensahe** — naipakita ba ang aral?\n\n## ✅ Magalang na Puna\n- Magsimula sa **papuri**: *\"Magaling ang inyong boses.\"*\n- Magbigay ng **mungkahi**: *\"Mas mainam kung lalakasan pa ang boses.\"*\n- **Huwag manlait** o manakit ng damdamin\n\n**Mahahalagang salita:** dula-dulaan, puna, papuri, mungkahi",
+        "quiz": [
+          {
+            "question": "Ano ang dula-dulaan?",
+            "options": [
+              "maikling pagtatanghal ng isang kuwento",
+              "isang uri ng tula na binabasa nang tahimik",
+              "isang awit tuwing Pasko",
+              "isang laro sa kalye tuwing hapon"
+            ],
+            "correct_answer": "maikling pagtatanghal ng isang kuwento"
+          },
+          {
+            "question": "Ano ang puna?",
+            "options": [
+              "opinyon o pagsusuri tungkol sa napanood",
+              "pangalan ng tauhan sa dula at ng gumanap sa kanya",
+              "presyo ng tiket sa palabas",
+              "ang entablado ng paaralan"
+            ],
+            "correct_answer": "opinyon o pagsusuri tungkol sa napanood"
+          },
+          {
+            "question": "Paano dapat simulan ang puna?",
+            "options": [
+              "sa papuri",
+              "sa panlalait",
+              "sa pagsigaw",
+              "sa pagtawa sa gumanap"
+            ],
+            "correct_answer": "sa papuri"
+          },
+          {
+            "question": "Alin ang magalang na mungkahi?",
+            "options": [
+              "Mas mainam kung lalakasan pa ang boses.",
+              "Ang pangit ng boses mo.",
+              "Hindi ka marunong umarte.",
+              "Umalis ka na lang sa entablado."
+            ],
+            "correct_answer": "Mas mainam kung lalakasan pa ang boses."
+          },
+          {
+            "question": "Ano ang tinitingnan sa kilos at ekspresyon?",
+            "options": [
+              "kung angkop sa damdamin ng tauhan",
+              "kung mahal ang kasuotan at ang mga props sa entablado",
+              "kung marami ang nanood",
+              "kung masarap ang meryenda"
+            ],
+            "correct_answer": "kung angkop sa damdamin ng tauhan"
+          },
+          {
+            "question": "Ano ang props?",
+            "options": [
+              "mga gamit sa pagtatanghal",
+              "mga nanonood",
+              "mga tiket",
+              "mga upuan sa labas ng bulwagan ng paaralan"
+            ],
+            "correct_answer": "mga gamit sa pagtatanghal"
+          },
+          {
+            "question": "Bakit mahalaga ang malakas at malinaw na boses?",
+            "options": [
+              "para marinig at maunawaan ng manonood",
+              "para matakot ang manonood at umuwi agad nang maaga",
+              "para mapagod agad",
+              "hindi ito mahalaga"
+            ],
+            "correct_answer": "para marinig at maunawaan ng manonood"
+          },
+          {
+            "question": "Alin ang HINDI magandang puna?",
+            "options": [
+              "Nakakatawa kang tingnan, hindi ka bagay diyan.",
+              "Magaling ang ekspresyon mo.",
+              "Angkop ang inyong kasuotan.",
+              "Malinaw ang mensahe ng dula."
+            ],
+            "correct_answer": "Nakakatawa kang tingnan, hindi ka bagay diyan."
+          },
+          {
+            "question": "Ano ang dapat ipakita ng dula?",
+            "options": [
+              "ang mensahe o aral ng kuwento",
+              "ang presyo ng props",
+              "ang pangalan ng paaralan lang",
+              "ang listahan ng manonood"
+            ],
+            "correct_answer": "ang mensahe o aral ng kuwento"
+          },
+          {
+            "question": "Alin ang puna tungkol sa kasuotan?",
+            "options": [
+              "Tugma ang damit ng hari sa kuwento.",
+              "Malakas ang boses ng tauhan.",
+              "Maganda ang aral.",
+              "Mabilis ang takbo ng dula."
+            ],
+            "correct_answer": "Tugma ang damit ng hari sa kuwento."
+          },
+          {
+            "question": "Bakit nagbibigay ng puna?",
+            "options": [
+              "para mapabuti ang susunod na pagtatanghal",
+              "para mapahiya ang gumanap sa harap ng buong paaralan at mga magulang",
+              "para magkaaway ang lahat",
+              "para hindi na sila magtanghal"
+            ],
+            "correct_answer": "para mapabuti ang susunod na pagtatanghal"
+          },
+          {
+            "question": "Ano ang dapat iwasan sa pagbibigay ng puna?",
+            "options": [
+              "panlalait at pananakit ng damdamin",
+              "pagbibigay ng papuri",
+              "pagbibigay ng mungkahi",
+              "pagsasalita nang magalang sa gumanap pagkatapos ng palabas"
+            ],
+            "correct_answer": "panlalait at pananakit ng damdamin"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 📊 Science — Reading a Weather Chart\n\nA **weather chart** shows weather data for several days in a **table**. 📅\n\n## 📋 Example Chart\n| Day | Temp (°C) | Weather | Rain (mm) |\n|---|---|---|---|\n| Mon | 32 | ☀️ Sunny | 0 |\n| Tue | 30 | ⛅ Cloudy | 2 |\n| Wed | 27 | 🌧️ Rainy | 25 |\n| Thu | 29 | ⛅ Cloudy | 5 |\n| Fri | 33 | ☀️ Sunny | 0 |\n\n## 🔍 How to Read It\n- Find the **day** (row)\n- Look across to the **column** you need\n- **Compare** days to see the **pattern**\n\n## 💡 What We Can Learn\n- **Hottest** day: Fri (33 °C)\n- **Wettest** day: Wed (25 mm)\n- Rainy days are often **cooler**\n\n**Key words:** weather chart, temperature, rainfall, symbol, pattern",
+        "quiz": [
+          {
+            "question": "What does a weather chart show?",
+            "options": [
+              "weather data for several days",
+              "a map of the country",
+              "a list of school rules",
+              "the price of food"
+            ],
+            "correct_answer": "weather data for several days"
+          },
+          {
+            "question": "Using the chart, which day was hottest?",
+            "options": [
+              "Friday",
+              "Wednesday",
+              "Tuesday",
+              "Thursday"
+            ],
+            "correct_answer": "Friday"
+          },
+          {
+            "question": "Using the chart, which day had the most rain?",
+            "options": [
+              "Wednesday",
+              "Monday",
+              "Friday",
+              "Tuesday"
+            ],
+            "correct_answer": "Wednesday"
+          },
+          {
+            "question": "What was the temperature on Monday?",
+            "options": [
+              "32 °C",
+              "27 °C",
+              "30 °C",
+              "33 °C"
+            ],
+            "correct_answer": "32 °C"
+          },
+          {
+            "question": "Which days had no rain?",
+            "options": [
+              "Monday and Friday",
+              "Tuesday and Thursday",
+              "Wednesday only",
+              "every day"
+            ],
+            "correct_answer": "Monday and Friday"
+          },
+          {
+            "question": "What does the ☀️ symbol mean?",
+            "options": [
+              "sunny",
+              "rainy",
+              "windy",
+              "stormy"
+            ],
+            "correct_answer": "sunny"
+          },
+          {
+            "question": "What does the 🌧️ symbol mean?",
+            "options": [
+              "rainy",
+              "sunny",
+              "snowy",
+              "clear"
+            ],
+            "correct_answer": "rainy"
+          },
+          {
+            "question": "What pattern does the chart show about rainy days?",
+            "options": [
+              "they were cooler",
+              "they were hotter",
+              "they were windier",
+              "they had no clouds"
+            ],
+            "correct_answer": "they were cooler"
+          },
+          {
+            "question": "How much rain fell on Thursday?",
+            "options": [
+              "5 mm",
+              "25 mm",
+              "2 mm",
+              "0 mm"
+            ],
+            "correct_answer": "5 mm"
+          },
+          {
+            "question": "What unit is used for temperature in the chart?",
+            "options": [
+              "°C",
+              "mm",
+              "km",
+              "kg"
+            ],
+            "correct_answer": "°C"
+          },
+          {
+            "question": "What unit is used for rainfall in the chart?",
+            "options": [
+              "mm",
+              "°C",
+              "kg",
+              "liters per hour"
+            ],
+            "correct_answer": "mm"
+          },
+          {
+            "question": "How do you find Tuesday's weather on the chart?",
+            "options": [
+              "find the Tuesday row and look across",
+              "read only the title",
+              "look at Friday",
+              "count all the numbers"
+            ],
+            "correct_answer": "find the Tuesday row and look across"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌏 Araling Panlipunan — Pangangalaga sa Likas na Yaman\n\nTungkulin nating lahat na **alagaan** ang ating likas na yaman! 💚\n\n## 🏛️ Mga Programa ng Pamahalaan\n- **DENR** — ahensiyang nangangalaga sa kapaligiran\n- **National Greening Program** — malawakang pagtatanim ng puno\n- **Protected areas** at **marine sanctuaries** — bawal manghuli o mamutol\n- **Batas sa Solid Waste** (RA 9003) — wastong pagtatapon ng basura\n\n## 🧒 Magagawa ng Mag-aaral\n- **3R** — Reduce, Reuse, Recycle ♻️\n- **Huwag magtapon** sa ilog at dagat\n- **Makilahok** sa clean-up drive\n- **Magtipid** ng tubig at kuryente\n\n## 💡 Sustainable Use\nGamitin ang likas na yaman nang **hindi inuubos** para may matira sa **susunod na henerasyon**.\n\n**Mahahalagang salita:** DENR, 3R, marine sanctuary, sustainable",
+        "quiz": [
+          {
+            "question": "Anong ahensiya ang nangangalaga sa kapaligiran?",
+            "options": [
+              "DENR",
+              "DOLE",
+              "DepEd",
+              "DOH"
+            ],
+            "correct_answer": "DENR"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng 3R?",
+            "options": [
+              "Reduce, Reuse, Recycle",
+              "Read, Run, Rest",
+              "Rice, Rain, River",
+              "Red, Rose, Ribbon and Rainbow"
+            ],
+            "correct_answer": "Reduce, Reuse, Recycle"
+          },
+          {
+            "question": "Ano ang marine sanctuary?",
+            "options": [
+              "bahagi ng dagat na bawal mangisda",
+              "isang palengke ng isda",
+              "isang hotel sa tabing-dagat na may malaking swimming pool",
+              "isang barkong pangkalakal"
+            ],
+            "correct_answer": "bahagi ng dagat na bawal mangisda"
+          },
+          {
+            "question": "Ano ang layunin ng National Greening Program?",
+            "options": [
+              "malawakang pagtatanim ng puno",
+              "pagtatayo ng maraming mall at gusali sa kabundukan",
+              "pagputol ng mga puno",
+              "pagpipintura ng mga bahay"
+            ],
+            "correct_answer": "malawakang pagtatanim ng puno"
+          },
+          {
+            "question": "Ano ang dapat gawin sa basura?",
+            "options": [
+              "itapon nang wasto at ihiwalay",
+              "itapon sa ilog",
+              "sunugin sa kalye",
+              "ibaon sa dalampasigan tuwing gabi kapag walang nakakakita"
+            ],
+            "correct_answer": "itapon nang wasto at ihiwalay"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral sa clean-up drive?",
+            "options": [
+              "makilahok at mamulot ng basura",
+              "manood lang sa gilid habang kumakain ng meryenda",
+              "magtapon pa ng basura",
+              "umuwi agad"
+            ],
+            "correct_answer": "makilahok at mamulot ng basura"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"reuse\"?",
+            "options": [
+              "gamitin muli ang mga bagay",
+              "itapon agad",
+              "bumili ng bago palagi kahit maayos pa ang luma",
+              "sunugin ang luma"
+            ],
+            "correct_answer": "gamitin muli ang mga bagay"
+          },
+          {
+            "question": "Ano ang sustainable use?",
+            "options": [
+              "paggamit ng likas na yaman nang hindi inuubos",
+              "pag-ubos ng lahat ng yaman ngayon",
+              "pagtatago ng yaman sa bahay",
+              "pagbebenta ng lahat ng puno"
+            ],
+            "correct_answer": "paggamit ng likas na yaman nang hindi inuubos"
+          },
+          {
+            "question": "Anong batas ang tungkol sa wastong pagtatapon ng basura?",
+            "options": [
+              "RA 9003 (Solid Waste)",
+              "Batas Trapiko sa mga lungsod",
+              "Batas sa Paaralan",
+              "Batas sa Pista"
+            ],
+            "correct_answer": "RA 9003 (Solid Waste)"
+          },
+          {
+            "question": "Bakit bawal mamutol ng puno sa protected areas?",
+            "options": [
+              "para maprotektahan ang mga hayop at halaman doon",
+              "para walang makapasok na turista",
+              "para lumaki ang mall",
+              "para sa mga sasakyan"
+            ],
+            "correct_answer": "para maprotektahan ang mga hayop at halaman doon"
+          },
+          {
+            "question": "Alin ang paraan ng pagtitipid ng tubig?",
+            "options": [
+              "isara ang gripo habang nagsasabon",
+              "maligo nang isang oras habang bukas ang gripo",
+              "iwanang bukas ang hose",
+              "maglaro ng tubig buong araw"
+            ],
+            "correct_answer": "isara ang gripo habang nagsasabon"
+          },
+          {
+            "question": "Para kanino ang pangangalaga sa likas na yaman?",
+            "options": [
+              "para sa atin at sa susunod na henerasyon",
+              "para lang sa mga turista na dumadalaw tuwing bakasyon",
+              "para lang sa pamahalaan",
+              "para sa wala"
+            ],
+            "correct_answer": "para sa atin at sa susunod na henerasyon"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🖱️ EPP (ICT) — Events: When This Is Clicked\n\nAn **event** is something that **starts** a script! ⚡\n\n## 🟨 Event Blocks in Scratch\n- **when green flag clicked** 🏁 — starts the program\n- **when this sprite clicked** 🖱️ — runs when you click the sprite\n- **when [space] key pressed** ⌨️ — runs when you press a key\n- **when backdrop switches to** — runs when the scene changes\n\n## 🐱 Example\n**when this sprite clicked:**\n- say \"Meow!\" for 2 seconds\n- play sound \"meow\"\n\n## 💡 Why Events?\n- They make programs **interactive**\n- The user **controls** what happens\n- **Hat blocks** (rounded top) go **first**\n\n**Key words:** event, when clicked, green flag, key pressed, hat block",
+        "quiz": [
+          {
+            "question": "What is an event in coding?",
+            "options": [
+              "something that starts a script",
+              "a sprite's costume",
+              "a sound effect",
+              "a background picture on the stage"
+            ],
+            "correct_answer": "something that starts a script"
+          },
+          {
+            "question": "Which block starts a program in Scratch?",
+            "options": [
+              "when green flag clicked",
+              "move 10 steps",
+              "say hello",
+              "next costume"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Which block runs when you click on the sprite?",
+            "options": [
+              "when this sprite clicked",
+              "when green flag clicked",
+              "forever",
+              "wait 1 second"
+            ],
+            "correct_answer": "when this sprite clicked"
+          },
+          {
+            "question": "Which block runs when you press a key?",
+            "options": [
+              "when space key pressed",
+              "when this sprite clicked",
+              "repeat 10",
+              "change color"
+            ],
+            "correct_answer": "when space key pressed"
+          },
+          {
+            "question": "Where do event blocks go in a script?",
+            "options": [
+              "at the top",
+              "at the bottom",
+              "in the middle",
+              "outside the script"
+            ],
+            "correct_answer": "at the top"
+          },
+          {
+            "question": "What shape is the top of an event (hat) block?",
+            "options": [
+              "rounded",
+              "pointed",
+              "square",
+              "star-shaped"
+            ],
+            "correct_answer": "rounded"
+          },
+          {
+            "question": "\"when this sprite clicked: say 'Hi!'\" — What happens when you click the sprite?",
+            "options": [
+              "it says Hi!",
+              "nothing happens",
+              "it disappears",
+              "the program stops"
+            ],
+            "correct_answer": "it says Hi!"
+          },
+          {
+            "question": "Why are events useful?",
+            "options": [
+              "they make programs interactive",
+              "they make programs slower and harder to use",
+              "they delete sprites",
+              "they turn off sound"
+            ],
+            "correct_answer": "they make programs interactive"
+          },
+          {
+            "question": "You want a cat to jump when you press the up arrow. Which event?",
+            "options": [
+              "when up arrow key pressed",
+              "when green flag clicked",
+              "when this sprite clicked",
+              "when backdrop switches"
+            ],
+            "correct_answer": "when up arrow key pressed"
+          },
+          {
+            "question": "What color are event blocks in Scratch?",
+            "options": [
+              "yellow",
+              "blue",
+              "purple",
+              "green"
+            ],
+            "correct_answer": "yellow"
+          },
+          {
+            "question": "What makes the green flag script run?",
+            "options": [
+              "clicking the green flag",
+              "clicking the stop sign",
+              "pressing delete",
+              "closing Scratch and turning off the computer"
+            ],
+            "correct_answer": "clicking the green flag"
+          },
+          {
+            "question": "Can one sprite have more than one event script?",
+            "options": [
+              "Yes",
+              "No",
+              "Only on Mondays",
+              "Only if it is a cat"
+            ],
+            "correct_answer": "Yes"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 👕 EPP — Paglalaba ng Damit\n\nAng **malinis na damit** ay nagpapanatili ng **kalusugan** at **magandang itsura**! 🧺\n\n## 📋 Mga Hakbang sa Paglalaba (Kamay)\n1. **Ihiwalay** ang puti sa de-kolor\n2. **Basain** ang damit\n3. **Sabunin** — kuskusin ang kuwelyo, kili-kili at laylayan\n4. **Banlawan** nang 2–3 beses\n5. **Pigain** nang maayos\n6. **Isampay** sa araw o lilim\n\n## ⚠️ Mga Paalala\n- Basahin ang **care label** ng damit\n- **Huwag ihalo** ang puti sa kumukupas\n- Isampay nang **baligtad** ang de-kolor para hindi kumupas\n- **Tiklupin** at itabi kapag tuyo na\n\n**Mahahalagang salita:** ihiwalay, sabunin, banlawan, isampay, care label",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa paglalaba?",
+            "options": [
+              "ihiwalay ang puti sa de-kolor",
+              "isampay agad",
+              "plantsahin",
+              "tiklupin"
+            ],
+            "correct_answer": "ihiwalay ang puti sa de-kolor"
+          },
+          {
+            "question": "Bakit inihihiwalay ang puti sa de-kolor?",
+            "options": [
+              "para hindi mamantsahan ng kulay ang puti",
+              "para mabilis matuyo",
+              "para tipid sa sabon",
+              "walang dahilan para ihiwalay ang mga damit"
+            ],
+            "correct_answer": "para hindi mamantsahan ng kulay ang puti"
+          },
+          {
+            "question": "Aling bahagi ng damit ang dapat kuskusin nang mabuti?",
+            "options": [
+              "kuwelyo, kili-kili at laylayan",
+              "butones lang",
+              "bulsa lang",
+              "tatak ng damit lang sa likod ng leeg"
+            ],
+            "correct_answer": "kuwelyo, kili-kili at laylayan"
+          },
+          {
+            "question": "Ilang beses dapat banlawan ang damit?",
+            "options": [
+              "2 hanggang 3 beses",
+              "hindi na kailangan",
+              "isang beses lang kahit may sabon pa",
+              "sampung beses"
+            ],
+            "correct_answer": "2 hanggang 3 beses"
+          },
+          {
+            "question": "Ano ang care label?",
+            "options": [
+              "tatak na may tagubilin sa paglalaba",
+              "presyo ng damit",
+              "pangalan ng tindahan",
+              "sukat ng sapatos na bagay sa damit"
+            ],
+            "correct_answer": "tatak na may tagubilin sa paglalaba"
+          },
+          {
+            "question": "Paano isampay ang de-kolor para hindi kumupas?",
+            "options": [
+              "nang baligtad",
+              "nang nakatupi",
+              "sa loob ng kabinet",
+              "sa basang sahig"
+            ],
+            "correct_answer": "nang baligtad"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos sabunin?",
+            "options": [
+              "banlawan",
+              "isampay agad",
+              "tiklupin agad",
+              "plantsahin agad"
+            ],
+            "correct_answer": "banlawan"
+          },
+          {
+            "question": "Ano ang gagawin kapag tuyo na ang damit?",
+            "options": [
+              "tiklupin at itabi",
+              "iwanan sa sampayan nang isang linggo",
+              "ibalik sa palanggana",
+              "itapon"
+            ],
+            "correct_answer": "tiklupin at itabi"
+          },
+          {
+            "question": "Bakit mahalaga ang paglalaba?",
+            "options": [
+              "para malinis at malusog",
+              "para mapagod lang",
+              "para dumumi ang damit",
+              "para masira ang damit at mabutas agad"
+            ],
+            "correct_answer": "para malinis at malusog"
+          },
+          {
+            "question": "Ano ang dapat gawin bago sabunin?",
+            "options": [
+              "basain ang damit",
+              "isampay",
+              "tiklupin",
+              "plantsahin"
+            ],
+            "correct_answer": "basain ang damit"
+          },
+          {
+            "question": "Alin ang HINDI dapat gawin?",
+            "options": [
+              "ihalo ang puting damit sa kumukupas na damit",
+              "basahin ang care label",
+              "banlawan nang mabuti",
+              "pigain nang maayos"
+            ],
+            "correct_answer": "ihalo ang puting damit sa kumukupas na damit"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa paglalaba?",
+            "options": [
+              "ihiwalay ang sariling maruming damit",
+              "itapon ang damit sa sahig",
+              "itago ang maruming damit sa kama hanggang mapuno ang kuwarto",
+              "huwag nang magpalit ng damit"
+            ],
+            "correct_answer": "ihiwalay ang sariling maruming damit"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ✅ GMRC — Pagiging Masunurin\n\nAng **masunurin** ay **sumusunod** sa **magulang**, **guro** at **mga patakaran**. 👍\n\n## ✅ Mga Halimbawa\n- **Ginagawa agad** ang utos ni Nanay\n- **Sumusunod** sa patakaran ng paaralan\n- **Tumatawid** sa tamang tawiran 🚸\n- **Umuuwi** sa tamang oras\n- **Nagpapaalam** bago umalis\n\n## 💡 Bakit Mahalaga?\n- **Ligtas** tayo sa panganib\n- **Maayos** ang tahanan at paaralan\n- **Natutuwa** at **nagtitiwala** ang magulang\n\n## ⚠️ Tandaan\nSundin ang mga **tamang** utos. Kung may nag-uutos ng **masama**, **huwag sumunod** at **sabihin sa magulang**.\n\n**Mahahalagang salita:** masunurin, patakaran, utos, pagpapaalam",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng masunurin?",
+            "options": [
+              "sumusunod sa magulang, guro at patakaran",
+              "laging nagrereklamo sa utos",
+              "gumagawa lang ng gusto niya",
+              "nagtatago kapag inuutusan"
+            ],
+            "correct_answer": "sumusunod sa magulang, guro at patakaran"
+          },
+          {
+            "question": "Inutusan ka ni Nanay na magligpit ng laruan. Ano ang gagawin mo?",
+            "options": [
+              "gawin agad",
+              "sabihing mamaya na lang palagi",
+              "magtago sa kuwarto",
+              "umiyak at magmaktol"
+            ],
+            "correct_answer": "gawin agad"
+          },
+          {
+            "question": "Saan dapat tumawid sa kalsada?",
+            "options": [
+              "sa tamang tawiran",
+              "kahit saan",
+              "sa gitna ng mga sasakyan",
+              "sa likod ng bus"
+            ],
+            "correct_answer": "sa tamang tawiran"
+          },
+          {
+            "question": "Ano ang gagawin bago umalis ng bahay?",
+            "options": [
+              "magpaalam sa magulang",
+              "umalis nang tahimik",
+              "magtago",
+              "hintayin na lang na hanapin ka"
+            ],
+            "correct_answer": "magpaalam sa magulang"
+          },
+          {
+            "question": "Bakit mahalaga ang pagiging masunurin?",
+            "options": [
+              "ligtas tayo at maayos ang tahanan",
+              "para lang mapuri",
+              "para mapagod",
+              "hindi ito mahalaga dahil bata pa tayo"
+            ],
+            "correct_answer": "ligtas tayo at maayos ang tahanan"
+          },
+          {
+            "question": "May patakaran sa paaralan na bawal tumakbo sa pasilyo. Ano ang gagawin mo?",
+            "options": [
+              "maglakad nang maayos",
+              "tumakbo pa rin",
+              "magtago sa CR",
+              "sabihing hindi mo alam"
+            ],
+            "correct_answer": "maglakad nang maayos"
+          },
+          {
+            "question": "Pinauwi ka nang alas-singko. Ano ang gagawin mo?",
+            "options": [
+              "umuwi sa tamang oras",
+              "umuwi nang gabi na",
+              "huwag nang umuwi",
+              "magtago sa kaibigan"
+            ],
+            "correct_answer": "umuwi sa tamang oras"
+          },
+          {
+            "question": "May estrangherong nag-utos na sumama ka sa kanya. Ano ang gagawin mo?",
+            "options": [
+              "huwag sumama at sabihin sa magulang",
+              "sumama agad",
+              "tanggapin ang kendi niya",
+              "sundin dahil matanda siya at mukhang mabait naman"
+            ],
+            "correct_answer": "huwag sumama at sabihin sa magulang"
+          },
+          {
+            "question": "Ano ang nararamdaman ng magulang kapag masunurin ang anak?",
+            "options": [
+              "natutuwa at nagtitiwala",
+              "nagagalit",
+              "nalulungkot",
+              "natatakot"
+            ],
+            "correct_answer": "natutuwa at nagtitiwala"
+          },
+          {
+            "question": "Alin ang HINDI pagiging masunurin?",
+            "options": [
+              "pagbalewala sa utos ng guro",
+              "paggawa ng takdang-aralin",
+              "pagsunod sa patakaran",
+              "pagpapaalam bago umalis"
+            ],
+            "correct_answer": "pagbalewala sa utos ng guro"
+          },
+          {
+            "question": "Pinapatay ni Tatay ang TV para mag-aral ka. Ano ang gagawin mo?",
+            "options": [
+              "mag-aral nang maayos",
+              "buksan ulit ang TV",
+              "magreklamo nang malakas",
+              "magkunwaring nag-aaral"
+            ],
+            "correct_answer": "mag-aral nang maayos"
+          },
+          {
+            "question": "Bakit sinusunod ang mga patakaran sa daan?",
+            "options": [
+              "para sa kaligtasan ng lahat",
+              "para lang sa pulis",
+              "para bumagal ang biyahe",
+              "walang dahilan dahil walang nanonood na pulis"
+            ],
+            "correct_answer": "para sa kaligtasan ng lahat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎭 MAPEH — Local Celebration Theater\n\nMany Filipino **fiestas** include **theater** — stories acted out by the community! 🎉\n\n## 🎭 Examples\n| Theater | What It Shows | Where/When |\n|---|---|---|\n| **Moriones** | Roman soldiers in **masks** (story of Longinus) | Marinduque, Holy Week |\n| **Senakulo** | The **life and passion of Christ** | Holy Week |\n| **Panunuluyan** | Mary and Joseph **looking for shelter** | Christmas Eve |\n| **Santacruzan** | **Search for the Holy Cross** (parade) | May |\n| **Komedya / Moro-moro** | **Battles** between Christians and Moors | Town fiestas |\n\n## 🎨 Elements\n- **Costumes** and **masks**\n- **Music** and **dialogue**\n- **Stage** may be the **streets**!\n\n## 💡 Why Important?\nKeeps **traditions** alive and brings the **community** together.\n\n**Key words:** Moriones, Senakulo, Panunuluyan, Santacruzan, Komedya",
+        "quiz": [
+          {
+            "question": "Where is the Moriones festival held?",
+            "options": [
+              "Marinduque",
+              "Cebu",
+              "Ilocos",
+              "Davao"
+            ],
+            "correct_answer": "Marinduque"
+          },
+          {
+            "question": "What do Moriones performers wear?",
+            "options": [
+              "masks of Roman soldiers",
+              "swimsuits",
+              "school uniforms",
+              "raincoats for the rainy season"
+            ],
+            "correct_answer": "masks of Roman soldiers"
+          },
+          {
+            "question": "What does the Senakulo show?",
+            "options": [
+              "the life and passion of Christ",
+              "a basketball game",
+              "a cooking contest",
+              "a fashion show for new clothes from abroad"
+            ],
+            "correct_answer": "the life and passion of Christ"
+          },
+          {
+            "question": "When is Panunuluyan performed?",
+            "options": [
+              "Christmas Eve",
+              "New Year's Day",
+              "Independence Day",
+              "Valentine's Day"
+            ],
+            "correct_answer": "Christmas Eve"
+          },
+          {
+            "question": "What does Panunuluyan show?",
+            "options": [
+              "Mary and Joseph looking for shelter",
+              "a battle at sea",
+              "a dance contest",
+              "a harvest festival with dancing farmers"
+            ],
+            "correct_answer": "Mary and Joseph looking for shelter"
+          },
+          {
+            "question": "In which month is Santacruzan held?",
+            "options": [
+              "May",
+              "December",
+              "January",
+              "August"
+            ],
+            "correct_answer": "May"
+          },
+          {
+            "question": "What does Komedya or Moro-moro show?",
+            "options": [
+              "battles between Christians and Moors",
+              "a love song contest",
+              "a sports game",
+              "a school play about math for the whole class"
+            ],
+            "correct_answer": "battles between Christians and Moors"
+          },
+          {
+            "question": "When are Moriones and Senakulo performed?",
+            "options": [
+              "Holy Week",
+              "Christmas",
+              "Halloween",
+              "summer vacation"
+            ],
+            "correct_answer": "Holy Week"
+          },
+          {
+            "question": "Where are many fiesta plays performed?",
+            "options": [
+              "in the streets",
+              "only in movie theaters",
+              "only on TV",
+              "underwater"
+            ],
+            "correct_answer": "in the streets"
+          },
+          {
+            "question": "What does Santacruzan remember?",
+            "options": [
+              "the search for the Holy Cross",
+              "the first airplane",
+              "the first school",
+              "a famous singer"
+            ],
+            "correct_answer": "the search for the Holy Cross"
+          },
+          {
+            "question": "Why are local celebration plays important?",
+            "options": [
+              "they keep traditions alive and unite the community",
+              "they make people sleepy",
+              "they are only for tourists who visit for one day",
+              "they are not important"
+            ],
+            "correct_answer": "they keep traditions alive and unite the community"
+          },
+          {
+            "question": "Which is an element of fiesta theater?",
+            "options": [
+              "costumes and masks",
+              "computers",
+              "calculators",
+              "seatbelts for cars and buses"
+            ],
+            "correct_answer": "costumes and masks"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- Order: **opinion, size, age, shape, color, origin, material, purpose**\n- a lovely big old round red Filipino wooden rocking chair\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which comes first?",
+            "options": [
+              "opinion",
+              "size",
+              "color",
+              "material"
+            ],
+            "correct_answer": "opinion"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a tiny white puppy",
+              "a white tiny puppy",
+              "a puppy tiny white",
+              "white a tiny puppy"
+            ],
+            "correct_answer": "a tiny white puppy"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a pretty new dress",
+              "a new pretty dress",
+              "a dress pretty new",
+              "new a pretty dress"
+            ],
+            "correct_answer": "a pretty new dress"
+          },
+          {
+            "question": "\"plastic\" is a ___ adjective.",
+            "options": [
+              "material",
+              "size",
+              "age",
+              "opinion"
+            ],
+            "correct_answer": "material"
+          },
+          {
+            "question": "\"huge\" is a ___ adjective.",
+            "options": [
+              "size",
+              "color",
+              "origin",
+              "purpose"
+            ],
+            "correct_answer": "size"
+          },
+          {
+            "question": "\"Japanese\" in \"a Japanese car\" is a ___ adjective.",
+            "options": [
+              "origin",
+              "shape",
+              "color",
+              "age"
+            ],
+            "correct_answer": "origin"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a large square box",
+              "a square large box",
+              "a box large square",
+              "square a large box"
+            ],
+            "correct_answer": "a large square box"
+          },
+          {
+            "question": "Which comes after age?",
+            "options": [
+              "shape",
+              "opinion",
+              "size",
+              "nothing"
+            ],
+            "correct_answer": "shape"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a lovely old green jeep",
+              "a green old lovely jeep",
+              "an old green lovely jeep",
+              "a jeep lovely old green"
+            ],
+            "correct_answer": "a lovely old green jeep"
+          },
+          {
+            "question": "\"young\" is a ___ adjective.",
+            "options": [
+              "age",
+              "shape",
+              "color",
+              "material"
+            ],
+            "correct_answer": "age"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a soft woolen blanket",
+              "a woolen soft blanket",
+              "a blanket soft woolen",
+              "soft a woolen blanket"
+            ],
+            "correct_answer": "a soft woolen blanket"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "a funny little brown monkey",
+              "a brown little funny monkey",
+              "a little funny brown monkey",
+              "a monkey funny little brown"
+            ],
+            "correct_answer": "a funny little brown monkey"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Line up decimal points · compare left to right\n- 0.5 = 0.50 · order least→greatest or greatest→least\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is greater: 9.1 or 9.6?",
+            "options": [
+              "9.6",
+              "9.1",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "9.6"
+          },
+          {
+            "question": "Which symbol fits? 2.3 ___ 2.03",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "+"
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Is 0.70 equal to 0.7?",
+            "options": [
+              "Yes",
+              "No",
+              "Only when rounded",
+              "Only on Mondays"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Which is greater: 5.4 or 5.38?",
+            "options": [
+              "5.4",
+              "5.38",
+              "they are equal",
+              "cannot tell"
+            ],
+            "correct_answer": "5.4"
+          },
+          {
+            "question": "Order from least to greatest: 3.6, 3.1, 3.9",
+            "options": [
+              "3.1, 3.6, 3.9",
+              "3.9, 3.6, 3.1",
+              "3.6, 3.1, 3.9",
+              "3.1, 3.9, 3.6"
+            ],
+            "correct_answer": "3.1, 3.6, 3.9"
+          },
+          {
+            "question": "Which is the greatest?",
+            "options": [
+              "8.7",
+              "8.07",
+              "8.17",
+              "8.071"
+            ],
+            "correct_answer": "8.7"
+          },
+          {
+            "question": "Which is the least?",
+            "options": [
+              "0.15",
+              "0.5",
+              "0.51",
+              "0.2"
+            ],
+            "correct_answer": "0.15"
+          },
+          {
+            "question": "Which symbol fits? 4.50 ___ 4.5",
+            "options": [
+              "=",
+              "<",
+              ">",
+              "-"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Order from greatest to least: 2.2, 2.25, 2.05",
+            "options": [
+              "2.25, 2.2, 2.05",
+              "2.05, 2.2, 2.25",
+              "2.2, 2.05, 2.25",
+              "2.25, 2.05, 2.2"
+            ],
+            "correct_answer": "2.25, 2.2, 2.05"
+          },
+          {
+            "question": "Lea's ribbon is 1.75 m. Mia's is 1.8 m. Whose is longer?",
+            "options": [
+              "Mia's",
+              "Lea's",
+              "the same",
+              "cannot tell"
+            ],
+            "correct_answer": "Mia's"
+          },
+          {
+            "question": "If the whole numbers and tenths are the same, compare the ___.",
+            "options": [
+              "hundredths",
+              "ones",
+              "tens",
+              "hundreds"
+            ],
+            "correct_answer": "hundredths"
+          },
+          {
+            "question": "Which is between 6.2 and 6.3?",
+            "options": [
+              "6.25",
+              "6.35",
+              "6.15",
+              "6.5"
+            ],
+            "correct_answer": "6.25"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- Puna sa tauhan, boses, kilos, kasuotan at props, mensahe\n- Papuri muna → mungkahi · huwag manlait\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dula-dulaan?",
+            "options": [
+              "maikling pagtatanghal ng kuwento",
+              "isang awit sa radyo",
+              "isang laro sa kalye",
+              "isang uri ng tinapay sa panaderya"
+            ],
+            "correct_answer": "maikling pagtatanghal ng kuwento"
+          },
+          {
+            "question": "Ano ang tawag sa pagsusuri o opinyon tungkol sa palabas?",
+            "options": [
+              "puna",
+              "props",
+              "tiket",
+              "entablado ng paaralan"
+            ],
+            "correct_answer": "puna"
+          },
+          {
+            "question": "Saan dapat simulan ang puna?",
+            "options": [
+              "papuri",
+              "panlalait",
+              "pagsigaw",
+              "pagtawa nang malakas"
+            ],
+            "correct_answer": "papuri"
+          },
+          {
+            "question": "Alin ang magalang na mungkahi?",
+            "options": [
+              "Mas maganda kung haharap ka sa manonood.",
+              "Ang pangit mong umarte.",
+              "Wala kang talento.",
+              "Bumaba ka na lang sa entablado at huwag nang bumalik kahit kailan."
+            ],
+            "correct_answer": "Mas maganda kung haharap ka sa manonood."
+          },
+          {
+            "question": "Ano ang props?",
+            "options": [
+              "gamit sa pagtatanghal",
+              "manonood",
+              "tiket",
+              "upuan sa labas ng bulwagan"
+            ],
+            "correct_answer": "gamit sa pagtatanghal"
+          },
+          {
+            "question": "Bakit mahalaga ang malinaw na boses?",
+            "options": [
+              "para maunawaan ng manonood",
+              "para matakot sila",
+              "para mapagod",
+              "hindi mahalaga"
+            ],
+            "correct_answer": "para maunawaan ng manonood"
+          },
+          {
+            "question": "Alin ang puna tungkol sa ekspresyon?",
+            "options": [
+              "Kita ang lungkot sa mukha ng tauhan.",
+              "Mahal ang tiket.",
+              "Maraming upuan.",
+              "Masarap ang meryenda pagkatapos ng palabas sa bulwagan."
+            ],
+            "correct_answer": "Kita ang lungkot sa mukha ng tauhan."
+          },
+          {
+            "question": "Alin ang HINDI magandang puna?",
+            "options": [
+              "Hindi ka bagay diyan, nakakatawa ka.",
+              "Magaling ang boses mo.",
+              "Angkop ang kasuotan.",
+              "Malinaw ang aral."
+            ],
+            "correct_answer": "Hindi ka bagay diyan, nakakatawa ka."
+          },
+          {
+            "question": "Ano ang layunin ng puna?",
+            "options": [
+              "mapabuti ang pagtatanghal",
+              "mapahiya ang gumanap",
+              "pag-awayin ang grupo",
+              "patigilin sila sa pagtatanghal"
+            ],
+            "correct_answer": "mapabuti ang pagtatanghal"
+          },
+          {
+            "question": "Alin ang puna sa props?",
+            "options": [
+              "Tugma ang korona sa papel ng reyna.",
+              "Malakas ang boses.",
+              "Malinaw ang aral.",
+              "Mabilis ang takbo."
+            ],
+            "correct_answer": "Tugma ang korona sa papel ng reyna."
+          },
+          {
+            "question": "Ano ang dapat iwasan?",
+            "options": [
+              "panlalait",
+              "papuri",
+              "mungkahi",
+              "paggalang"
+            ],
+            "correct_answer": "panlalait"
+          },
+          {
+            "question": "Ano ang dapat maipakita ng dula?",
+            "options": [
+              "mensahe o aral",
+              "presyo ng props",
+              "listahan ng nanood",
+              "pangalan ng sponsor lang"
+            ],
+            "correct_answer": "mensahe o aral"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- Weather chart: rows = days, columns = data\n- Find the day, read across · compare to see patterns\n- ☀️ sunny · ⛅ cloudy · 🌧️ rainy\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A weather chart is a ___.",
+            "options": [
+              "table of weather data",
+              "map of roads",
+              "list of foods",
+              "school schedule for the whole year"
+            ],
+            "correct_answer": "table of weather data"
+          },
+          {
+            "question": "In this week's chart, which day was coolest?",
+            "options": [
+              "Wednesday",
+              "Friday",
+              "Monday",
+              "Tuesday"
+            ],
+            "correct_answer": "Wednesday"
+          },
+          {
+            "question": "Which day had 2 mm of rain?",
+            "options": [
+              "Tuesday",
+              "Monday",
+              "Wednesday",
+              "Friday"
+            ],
+            "correct_answer": "Tuesday"
+          },
+          {
+            "question": "What was Friday's temperature?",
+            "options": [
+              "33 °C",
+              "27 °C",
+              "30 °C",
+              "29 °C"
+            ],
+            "correct_answer": "33 °C"
+          },
+          {
+            "question": "Which symbol shows cloudy weather?",
+            "options": [
+              "⛅",
+              "☀️",
+              "🌧️",
+              "🌙"
+            ],
+            "correct_answer": "⛅"
+          },
+          {
+            "question": "What did the chart show about sunny days?",
+            "options": [
+              "they had no rain",
+              "they were the coolest",
+              "they had the most rain",
+              "they were very cloudy"
+            ],
+            "correct_answer": "they had no rain"
+          },
+          {
+            "question": "How much rain fell on Wednesday?",
+            "options": [
+              "25 mm",
+              "5 mm",
+              "2 mm",
+              "0 mm"
+            ],
+            "correct_answer": "25 mm"
+          },
+          {
+            "question": "To read Thursday's rainfall, you go to the Thursday row and the ___ column.",
+            "options": [
+              "rain",
+              "temperature",
+              "weather",
+              "day"
+            ],
+            "correct_answer": "rain"
+          },
+          {
+            "question": "What is °C used for?",
+            "options": [
+              "temperature",
+              "rainfall",
+              "wind speed",
+              "distance"
+            ],
+            "correct_answer": "temperature"
+          },
+          {
+            "question": "What is mm used for in the chart?",
+            "options": [
+              "rainfall",
+              "temperature",
+              "time",
+              "weight"
+            ],
+            "correct_answer": "rainfall"
+          },
+          {
+            "question": "Why do scientists use weather charts?",
+            "options": [
+              "to see weather patterns",
+              "to plan recipes",
+              "to count students",
+              "to draw cartoons about the weather"
+            ],
+            "correct_answer": "to see weather patterns"
+          },
+          {
+            "question": "Which two days were cloudy?",
+            "options": [
+              "Tuesday and Thursday",
+              "Monday and Friday",
+              "Wednesday and Friday",
+              "Monday and Wednesday"
+            ],
+            "correct_answer": "Tuesday and Thursday"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- DENR · National Greening Program · marine sanctuary · RA 9003\n- 3R: Reduce, Reuse, Recycle · clean-up drive · sustainable use\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling ahensiya ang nangangalaga sa kalikasan?",
+            "options": [
+              "DENR",
+              "DepEd",
+              "DOH",
+              "DOLE"
+            ],
+            "correct_answer": "DENR"
+          },
+          {
+            "question": "Ano ang 3R?",
+            "options": [
+              "Reduce, Reuse, Recycle",
+              "Run, Rest, Read",
+              "Rice, Rain, River",
+              "Red, Rose, Ribbon na pula"
+            ],
+            "correct_answer": "Reduce, Reuse, Recycle"
+          },
+          {
+            "question": "Saan bawal mangisda?",
+            "options": [
+              "sa marine sanctuary",
+              "sa palengke",
+              "sa sariling kusina",
+              "sa tindahan ng isda sa bayan"
+            ],
+            "correct_answer": "sa marine sanctuary"
+          },
+          {
+            "question": "Ano ang National Greening Program?",
+            "options": [
+              "pagtatanim ng maraming puno",
+              "pagtatayo ng mall",
+              "pagputol ng puno",
+              "pagpipintura ng berde sa mga bahay"
+            ],
+            "correct_answer": "pagtatanim ng maraming puno"
+          },
+          {
+            "question": "Ano ang RA 9003?",
+            "options": [
+              "batas sa wastong pagtatapon ng basura",
+              "batas trapiko",
+              "batas sa paaralan",
+              "batas sa pista ng bayan tuwing Mayo"
+            ],
+            "correct_answer": "batas sa wastong pagtatapon ng basura"
+          },
+          {
+            "question": "Ano ang \"recycle\"?",
+            "options": [
+              "gawing bagong gamit ang lumang bagay",
+              "itapon sa ilog",
+              "sunugin",
+              "ibaon sa dagat"
+            ],
+            "correct_answer": "gawing bagong gamit ang lumang bagay"
+          },
+          {
+            "question": "Ano ang sustainable use?",
+            "options": [
+              "paggamit nang hindi inuubos",
+              "pag-ubos agad",
+              "pagtatago",
+              "pagbebenta ng lahat ng puno at isda sa ibang bansa"
+            ],
+            "correct_answer": "paggamit nang hindi inuubos"
+          },
+          {
+            "question": "Paano makatutulong sa clean-up drive?",
+            "options": [
+              "mamulot ng basura",
+              "manood lang",
+              "magtapon pa",
+              "umuwi agad"
+            ],
+            "correct_answer": "mamulot ng basura"
+          },
+          {
+            "question": "Ano ang gagawin sa nabubulok na basura?",
+            "options": [
+              "gawing compost",
+              "itapon sa ilog",
+              "ihalo sa plastik",
+              "sunugin sa kalye"
+            ],
+            "correct_answer": "gawing compost"
+          },
+          {
+            "question": "Bakit may protected areas?",
+            "options": [
+              "para maprotektahan ang hayop at halaman",
+              "para sa mall",
+              "para sa kalsada",
+              "para sa paradahan ng mga sasakyan ng turista"
+            ],
+            "correct_answer": "para maprotektahan ang hayop at halaman"
+          },
+          {
+            "question": "Paano magtipid ng kuryente?",
+            "options": [
+              "patayin ang ilaw kapag hindi kailangan",
+              "iwanang bukas ang TV",
+              "buksan lahat ng ilaw",
+              "iwanan ang charger nakasaksak buong araw at gabi"
+            ],
+            "correct_answer": "patayin ang ilaw kapag hindi kailangan"
+          },
+          {
+            "question": "Para kanino ang pangangalaga sa likas na yaman?",
+            "options": [
+              "para sa lahat at sa susunod na henerasyon",
+              "para sa turista lang",
+              "para sa pamahalaan lang at sa mga opisyal nito",
+              "para sa wala"
+            ],
+            "correct_answer": "para sa lahat at sa susunod na henerasyon"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 EPP (ICT) Friday Review (Grade 4)\n\n- Event = what starts a script · hat blocks go on top\n- green flag · this sprite clicked · key pressed · backdrop switches\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What starts a script?",
+            "options": [
+              "an event",
+              "a costume",
+              "a backdrop picture",
+              "a sound file"
+            ],
+            "correct_answer": "an event"
+          },
+          {
+            "question": "Which event starts the whole program?",
+            "options": [
+              "when green flag clicked",
+              "when this sprite clicked",
+              "when space key pressed",
+              "when backdrop switches"
+            ],
+            "correct_answer": "when green flag clicked"
+          },
+          {
+            "question": "Which event runs when you click a sprite?",
+            "options": [
+              "when this sprite clicked",
+              "when green flag clicked",
+              "when key pressed",
+              "forever"
+            ],
+            "correct_answer": "when this sprite clicked"
+          },
+          {
+            "question": "Which event runs when a key is pressed?",
+            "options": [
+              "when key pressed",
+              "when sprite clicked",
+              "repeat 10",
+              "wait 1 second"
+            ],
+            "correct_answer": "when key pressed"
+          },
+          {
+            "question": "A hat block like \"when green flag clicked\" must sit at which part of the stack?",
+            "options": [
+              "top",
+              "bottom",
+              "middle",
+              "outside"
+            ],
+            "correct_answer": "top"
+          },
+          {
+            "question": "What color are event blocks?",
+            "options": [
+              "yellow",
+              "blue",
+              "pink",
+              "green"
+            ],
+            "correct_answer": "yellow"
+          },
+          {
+            "question": "A script starts with \"when this sprite clicked\" and has \"play sound pop\" under it. What do you hear when you click the sprite?",
+            "options": [
+              "it plays pop",
+              "nothing",
+              "it hides",
+              "it stops"
+            ],
+            "correct_answer": "it plays pop"
+          },
+          {
+            "question": "Why are events used?",
+            "options": [
+              "to make programs interactive",
+              "to make programs slow",
+              "to delete sprites",
+              "to mute sound"
+            ],
+            "correct_answer": "to make programs interactive"
+          },
+          {
+            "question": "You want a dog to bark when you press B. Which event?",
+            "options": [
+              "when b key pressed",
+              "when green flag clicked",
+              "when this sprite clicked",
+              "when backdrop switches"
+            ],
+            "correct_answer": "when b key pressed"
+          },
+          {
+            "question": "What shape is the top of a hat block?",
+            "options": [
+              "rounded",
+              "pointed",
+              "square",
+              "jagged"
+            ],
+            "correct_answer": "rounded"
+          },
+          {
+            "question": "Can a sprite have many event scripts?",
+            "options": [
+              "Yes",
+              "No",
+              "Only one",
+              "Only cats can"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "What happens when you click the stop sign?",
+            "options": [
+              "all scripts stop",
+              "all scripts start",
+              "the sprite clicks itself",
+              "nothing ever"
+            ],
+            "correct_answer": "all scripts stop"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (Grade 4)\n\n- Ihiwalay → basain → sabunin → banlawan → pigain → isampay\n- Basahin ang care label · baligtarin ang de-kolor · tiklupin kapag tuyo\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang ginagawa sa paglalaba?",
+            "options": [
+              "ihiwalay ang puti at de-kolor",
+              "isampay",
+              "plantsahin",
+              "tiklupin ang damit sa kabinet"
+            ],
+            "correct_answer": "ihiwalay ang puti at de-kolor"
+          },
+          {
+            "question": "Bakit hindi inihahalo ang puti sa kumukupas?",
+            "options": [
+              "para hindi mamantsahan",
+              "para mabilis matuyo",
+              "para tipid",
+              "walang dahilan para ihiwalay"
+            ],
+            "correct_answer": "para hindi mamantsahan"
+          },
+          {
+            "question": "Saan dapat kuskusin nang mabuti?",
+            "options": [
+              "kuwelyo at kili-kili",
+              "butones",
+              "bulsa",
+              "tatak ng damit lang"
+            ],
+            "correct_answer": "kuwelyo at kili-kili"
+          },
+          {
+            "question": "Ilang beses binabanlawan?",
+            "options": [
+              "2 hanggang 3",
+              "wala",
+              "isa kahit may sabon",
+              "sampung beses o higit pa"
+            ],
+            "correct_answer": "2 hanggang 3"
+          },
+          {
+            "question": "Ano ang care label?",
+            "options": [
+              "tagubilin sa paglalaba",
+              "presyo",
+              "tindahan",
+              "sukat ng sapatos"
+            ],
+            "correct_answer": "tagubilin sa paglalaba"
+          },
+          {
+            "question": "Paano isampay ang de-kolor?",
+            "options": [
+              "nang baligtad",
+              "nang nakatupi",
+              "sa kabinet",
+              "sa basang sahig sa banyo"
+            ],
+            "correct_answer": "nang baligtad"
+          },
+          {
+            "question": "Ano ang kasunod ng pagsasabon?",
+            "options": [
+              "pagbabanlaw",
+              "pagtitiklop",
+              "pagpaplantsa",
+              "pagsusuot agad"
+            ],
+            "correct_answer": "pagbabanlaw"
+          },
+          {
+            "question": "Ano ang gagawin sa tuyong damit?",
+            "options": [
+              "tiklupin at itabi",
+              "iwanan sa sampayan",
+              "ibalik sa palanggana",
+              "itapon"
+            ],
+            "correct_answer": "tiklupin at itabi"
+          },
+          {
+            "question": "Ano ang gagawin bago sabunin?",
+            "options": [
+              "basain",
+              "isampay",
+              "tiklupin",
+              "plantsahin"
+            ],
+            "correct_answer": "basain"
+          },
+          {
+            "question": "Bakit naglalaba?",
+            "options": [
+              "para malinis at malusog",
+              "para mapagod",
+              "para dumumi",
+              "para masira ang damit"
+            ],
+            "correct_answer": "para malinis at malusog"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "basahin muna ang care label",
+              "ihalo lahat ng damit",
+              "huwag banlawan",
+              "isampay sa loob ng kabinet na sarado"
+            ],
+            "correct_answer": "basahin muna ang care label"
+          },
+          {
+            "question": "Paano makatutulong ang bata?",
+            "options": [
+              "ihiwalay ang sariling maruming damit",
+              "ikalat sa sahig",
+              "itago sa kama",
+              "huwag magpalit ng damit buong linggo"
+            ],
+            "correct_answer": "ihiwalay ang sariling maruming damit"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Masunurin: sumusunod sa magulang, guro at patakaran\n- Gawin agad · tamang tawiran · umuwi sa oras · magpaalam\n- Huwag sumunod sa masamang utos ng estranghero\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang masunurin?",
+            "options": [
+              "sumusunod sa magulang at guro",
+              "laging nagrereklamo",
+              "gumagawa ng gusto lang niya",
+              "nagtatago kapag inuutusan"
+            ],
+            "correct_answer": "sumusunod sa magulang at guro"
+          },
+          {
+            "question": "Inutusan kang magwalis. Ano ang gagawin mo?",
+            "options": [
+              "gawin agad",
+              "sabihing mamaya",
+              "magtago",
+              "magmaktol at umiyak"
+            ],
+            "correct_answer": "gawin agad"
+          },
+          {
+            "question": "Saan tumatawid nang ligtas?",
+            "options": [
+              "tamang tawiran",
+              "kahit saan",
+              "gitna ng sasakyan",
+              "likod ng jeep"
+            ],
+            "correct_answer": "tamang tawiran"
+          },
+          {
+            "question": "Bago umalis ng bahay, ano ang gagawin?",
+            "options": [
+              "magpaalam",
+              "umalis nang tahimik",
+              "magtago",
+              "hintaying hanapin"
+            ],
+            "correct_answer": "magpaalam"
+          },
+          {
+            "question": "Bakit sumusunod sa patakaran?",
+            "options": [
+              "para ligtas at maayos",
+              "para mapuri lang",
+              "para mapagod",
+              "hindi mahalaga sa batang tulad ko"
+            ],
+            "correct_answer": "para ligtas at maayos"
+          },
+          {
+            "question": "Bawal kumain sa loob ng silid-aklatan. Ano ang gagawin mo?",
+            "options": [
+              "kumain sa labas",
+              "kumain nang palihim",
+              "itago ang pagkain sa aklat",
+              "magreklamo sa librarian"
+            ],
+            "correct_answer": "kumain sa labas"
+          },
+          {
+            "question": "Pinauwi ka bago dumilim. Ano ang gagawin mo?",
+            "options": [
+              "umuwi sa oras",
+              "umuwi nang hatinggabi",
+              "huwag umuwi",
+              "magtago sa kaibigan"
+            ],
+            "correct_answer": "umuwi sa oras"
+          },
+          {
+            "question": "May estrangherong nag-alok ng sakay. Ano ang gagawin mo?",
+            "options": [
+              "tumanggi at sabihin sa magulang",
+              "sumakay agad",
+              "tanggapin ang kendi",
+              "sumunod dahil matanda siya"
+            ],
+            "correct_answer": "tumanggi at sabihin sa magulang"
+          },
+          {
+            "question": "Ano ang nararamdaman ng magulang sa masunuring anak?",
+            "options": [
+              "tuwa at tiwala",
+              "galit",
+              "lungkot",
+              "takot"
+            ],
+            "correct_answer": "tuwa at tiwala"
+          },
+          {
+            "question": "Alin ang HINDI masunurin?",
+            "options": [
+              "hindi pagpansin sa utos ng guro",
+              "paggawa ng takdang-aralin",
+              "pagsunod sa patakaran",
+              "pagpapaalam bago umalis ng bahay"
+            ],
+            "correct_answer": "hindi pagpansin sa utos ng guro"
+          },
+          {
+            "question": "Pinatigil ka ni Nanay sa paglalaro para kumain. Ano ang gagawin mo?",
+            "options": [
+              "tumigil at kumain",
+              "magpatuloy sa laro",
+              "magreklamo nang malakas",
+              "magkunwaring hindi narinig"
+            ],
+            "correct_answer": "tumigil at kumain"
+          },
+          {
+            "question": "Bakit may patakaran sa kalsada?",
+            "options": [
+              "para sa kaligtasan",
+              "para sa pulis lang",
+              "para bumagal",
+              "walang dahilan"
+            ],
+            "correct_answer": "para sa kaligtasan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- Moriones (Marinduque, Holy Week, masks) · Senakulo (passion of Christ)\n- Panunuluyan (Christmas Eve) · Santacruzan (May) · Komedya/Moro-moro (battles)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which festival has masked Roman soldiers?",
+            "options": [
+              "Moriones",
+              "Santacruzan",
+              "Panunuluyan",
+              "Komedya"
+            ],
+            "correct_answer": "Moriones"
+          },
+          {
+            "question": "Which province holds Moriones?",
+            "options": [
+              "Marinduque",
+              "Pampanga",
+              "Iloilo",
+              "Bohol"
+            ],
+            "correct_answer": "Marinduque"
+          },
+          {
+            "question": "Which play shows the passion of Christ?",
+            "options": [
+              "Senakulo",
+              "Santacruzan",
+              "Komedya",
+              "Panunuluyan"
+            ],
+            "correct_answer": "Senakulo"
+          },
+          {
+            "question": "Which play is done on Christmas Eve?",
+            "options": [
+              "Panunuluyan",
+              "Moriones",
+              "Senakulo",
+              "Santacruzan"
+            ],
+            "correct_answer": "Panunuluyan"
+          },
+          {
+            "question": "Which is a May parade about the Holy Cross?",
+            "options": [
+              "Santacruzan",
+              "Moriones",
+              "Senakulo",
+              "Panunuluyan"
+            ],
+            "correct_answer": "Santacruzan"
+          },
+          {
+            "question": "Which play shows Christians and Moors in battle?",
+            "options": [
+              "Komedya / Moro-moro",
+              "Santacruzan",
+              "Panunuluyan",
+              "Senakulo"
+            ],
+            "correct_answer": "Komedya / Moro-moro"
+          },
+          {
+            "question": "When is Senakulo performed?",
+            "options": [
+              "Holy Week",
+              "Christmas",
+              "New Year",
+              "Valentine's Day"
+            ],
+            "correct_answer": "Holy Week"
+          },
+          {
+            "question": "Who are Mary and Joseph looking for in Panunuluyan?",
+            "options": [
+              "shelter",
+              "treasure",
+              "a lost dog",
+              "a school"
+            ],
+            "correct_answer": "shelter"
+          },
+          {
+            "question": "Where are many fiesta plays performed?",
+            "options": [
+              "in the streets",
+              "only in cinemas",
+              "only on TV",
+              "underwater"
+            ],
+            "correct_answer": "in the streets"
+          },
+          {
+            "question": "What do Moriones performers wear on their faces?",
+            "options": [
+              "masks",
+              "sunglasses",
+              "face paint only",
+              "nothing"
+            ],
+            "correct_answer": "masks"
+          },
+          {
+            "question": "Why are fiesta plays important?",
+            "options": [
+              "they keep traditions alive",
+              "they make people sleepy",
+              "they are for tourists only",
+              "they are not important"
+            ],
+            "correct_answer": "they keep traditions alive"
+          },
+          {
+            "question": "Which is part of fiesta theater?",
+            "options": [
+              "costumes",
+              "calculators",
+              "computers",
+              "seatbelts"
+            ],
+            "correct_answer": "costumes"
+          }
+        ]
+      }
+    }
+  }
+}

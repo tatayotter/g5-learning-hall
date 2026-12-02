@@ -1,0 +1,1782 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-31",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🌈 English — Adjectives That Describe\n\nAn **adjective** describes a **noun** (a person, place, animal or thing). 🖍️\n\n## 🎨 Adjectives Can Tell\n- **Color**: a **red** ball, a **green** leaf\n- **Size**: a **big** house, a **tiny** ant\n- **Shape**: a **round** plate, a **square** box\n- **Number**: **three** cats, **many** stars\n- **Feeling**: a **happy** girl, a **sad** puppy\n- **Taste/Smell/Feel**: a **sweet** mango, a **soft** pillow\n\n## 📍 Where Do Adjectives Go?\n- **Before** the noun: *a **tall** tree*\n- **After** is/are: *The tree is **tall**.*\n\n**Key words:** adjective, noun, describe",
+        "quiz": [
+          {
+            "question": "What does an adjective do?",
+            "options": [
+              "describes a noun",
+              "shows an action",
+              "joins two sentences",
+              "names a place on a map"
+            ],
+            "correct_answer": "describes a noun"
+          },
+          {
+            "question": "Find the adjective: \"I have a red bag.\"",
+            "options": [
+              "red",
+              "bag",
+              "have",
+              "I"
+            ],
+            "correct_answer": "red"
+          },
+          {
+            "question": "Find the adjective: \"The puppy is tiny.\"",
+            "options": [
+              "tiny",
+              "puppy",
+              "is",
+              "the"
+            ],
+            "correct_answer": "tiny"
+          },
+          {
+            "question": "Which adjective tells SIZE?",
+            "options": [
+              "big",
+              "blue",
+              "sweet",
+              "happy"
+            ],
+            "correct_answer": "big"
+          },
+          {
+            "question": "Which adjective tells COLOR?",
+            "options": [
+              "yellow",
+              "round",
+              "loud",
+              "soft"
+            ],
+            "correct_answer": "yellow"
+          },
+          {
+            "question": "Which adjective tells SHAPE?",
+            "options": [
+              "round",
+              "salty",
+              "three",
+              "angry"
+            ],
+            "correct_answer": "round"
+          },
+          {
+            "question": "Which adjective tells a FEELING?",
+            "options": [
+              "happy",
+              "square",
+              "tall",
+              "five"
+            ],
+            "correct_answer": "happy"
+          },
+          {
+            "question": "Complete: \"The mango is ___.\"",
+            "options": [
+              "sweet",
+              "run",
+              "quickly",
+              "under the big table"
+            ],
+            "correct_answer": "sweet"
+          },
+          {
+            "question": "How many adjectives are in \"The big brown dog barked\"?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which sentence has an adjective?",
+            "options": [
+              "The soft pillow is mine.",
+              "She runs.",
+              "We eat.",
+              "They sleep at night."
+            ],
+            "correct_answer": "The soft pillow is mine."
+          },
+          {
+            "question": "Which adjective tells NUMBER?",
+            "options": [
+              "seven",
+              "green",
+              "tall",
+              "cold"
+            ],
+            "correct_answer": "seven"
+          },
+          {
+            "question": "Which word best describes ice?",
+            "options": [
+              "cold",
+              "hot",
+              "fluffy",
+              "noisy"
+            ],
+            "correct_answer": "cold"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🍕 Mathematics — Fractions Equal to One and Greater Than One\n\n## 1️⃣ Equal to One\nWhen the **top** and **bottom** numbers are the **same**, the fraction equals **1 whole**.\n- **2/2 = 1** · **4/4 = 1** · **8/8 = 1**\n\n## ⬆️ Greater Than One\nWhen the **top** number is **bigger** than the bottom, it is **more than 1 whole**.\n- **3/2**, **5/4**, **7/3**\n- These are called **improper fractions**.\n\n## ⬇️ Less Than One\nWhen the top is **smaller**: **1/2**, **3/4** — **proper fractions**.\n\n## 🔍 Quick Check\n- Top = bottom → **= 1**\n- Top > bottom → **> 1**\n- Top < bottom → **< 1**\n\n**Key words:** whole, proper fraction, improper fraction, equal to one",
+        "visual_aid": {
+          "type": "bar-compare",
+          "title": "4/4 is one whole; 5/4 is more than one",
+          "bars": [
+            {
+              "label": "4/4",
+              "totalParts": 4,
+              "filledParts": 4
+            },
+            {
+              "label": "1/4 more (5/4 in all)",
+              "totalParts": 4,
+              "filledParts": 1
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which fraction is equal to 1?",
+            "options": [
+              "5/5",
+              "4/5",
+              "5/4",
+              "1/5"
+            ],
+            "correct_answer": "5/5"
+          },
+          {
+            "question": "Which fraction is greater than 1?",
+            "options": [
+              "7/4",
+              "3/4",
+              "4/4",
+              "1/4"
+            ],
+            "correct_answer": "7/4"
+          },
+          {
+            "question": "Which fraction is less than 1?",
+            "options": [
+              "2/3",
+              "3/3",
+              "4/3",
+              "6/3"
+            ],
+            "correct_answer": "2/3"
+          },
+          {
+            "question": "What is 6/6 equal to?",
+            "options": [
+              "1",
+              "6",
+              "0",
+              "12"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "A fraction has the same top and bottom number. What is it equal to?",
+            "options": [
+              "1",
+              "0",
+              "2",
+              "10"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "What do we call a fraction like 5/3?",
+            "options": [
+              "improper fraction",
+              "proper fraction",
+              "whole number",
+              "half"
+            ],
+            "correct_answer": "improper fraction"
+          },
+          {
+            "question": "What do we call a fraction like 2/5?",
+            "options": [
+              "proper fraction",
+              "improper fraction",
+              "whole number",
+              "a fraction greater than one"
+            ],
+            "correct_answer": "proper fraction"
+          },
+          {
+            "question": "Ana ate 4/4 of a pizza. How much did she eat?",
+            "options": [
+              "1 whole pizza",
+              "half a pizza",
+              "2 pizzas",
+              "4 pizzas"
+            ],
+            "correct_answer": "1 whole pizza"
+          },
+          {
+            "question": "Choose the sign: 9/8 ___ 1",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "+"
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Choose the sign: 3/7 ___ 1",
+            "options": [
+              "<",
+              ">",
+              "=",
+              "+"
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "Leo has 5 halves of an orange. Is that more than 1 whole orange?",
+            "options": [
+              "yes",
+              "no",
+              "it is exactly 1",
+              "it is less than half an orange"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Which list has ONLY fractions equal to 1?",
+            "options": [
+              "2/2, 3/3, 9/9",
+              "1/2, 2/3, 3/4",
+              "3/2, 4/3, 5/4",
+              "2/2, 3/4, 5/5"
+            ],
+            "correct_answer": "2/2, 3/3, 9/9"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📦 Filipino — Pang-ukol\n\nAng **pang-ukol** ay salitang nag-uugnay sa **pangngalan o panghalip** sa ibang salita. Ipinapakita nito kung **para kanino**, **tungkol saan** o **ayon kanino**. 🔗\n\n## 📌 Mga Pang-ukol\n- **para sa / para kay** — *Para kay Nanay ang bulaklak.*\n- **tungkol sa / tungkol kay** — *Tungkol sa kalikasan ang kuwento.*\n- **ayon sa / ayon kay** — *Ayon kay Lolo, uulan bukas.*\n- **laban sa / laban kay** — *Naglaro kami laban sa kabilang klase.*\n- **ukol sa** — *Ukol sa kalinisan ang aralin.*\n- **hinggil sa** — *May pulong hinggil sa pista.*\n\n## 💡 Tandaan\n- **kay** → para sa **pangalan ng tao** (kay Ana)\n- **sa** → para sa **bagay, lugar, o pangkalahatan** (sa paaralan)\n\n**Mahahalagang salita:** pang-ukol, para sa, tungkol sa, ayon sa",
+        "quiz": [
+          {
+            "question": "Ano ang pang-ukol?",
+            "options": [
+              "salitang nag-uugnay",
+              "salitang kilos",
+              "pangalan ng tao",
+              "salitang naglalarawan ng kulay"
+            ],
+            "correct_answer": "salitang nag-uugnay"
+          },
+          {
+            "question": "Alin ang pang-ukol?",
+            "options": [
+              "para sa",
+              "tumakbo",
+              "maganda",
+              "aso"
+            ],
+            "correct_answer": "para sa"
+          },
+          {
+            "question": "\"___ Nanay ang bulaklak.\" Ano ang angkop?",
+            "options": [
+              "Para kay",
+              "Para sa",
+              "Tungkol sa",
+              "Laban sa"
+            ],
+            "correct_answer": "Para kay"
+          },
+          {
+            "question": "\"Ang kuwento ay ___ kalikasan.\" Ano ang angkop?",
+            "options": [
+              "tungkol sa",
+              "para kay",
+              "ayon kay",
+              "laban kay"
+            ],
+            "correct_answer": "tungkol sa"
+          },
+          {
+            "question": "\"___ guro, may pagsusulit bukas.\" Ano ang angkop?",
+            "options": [
+              "Ayon sa",
+              "Para kay",
+              "Tungkol kay",
+              "Laban kay"
+            ],
+            "correct_answer": "Ayon sa"
+          },
+          {
+            "question": "Kailan ginagamit ang \"kay\"?",
+            "options": [
+              "sa pangalan ng tao",
+              "sa lugar",
+              "sa bagay",
+              "sa hayop at halaman"
+            ],
+            "correct_answer": "sa pangalan ng tao"
+          },
+          {
+            "question": "Ano ang pang-ukol sa \"Naglaro kami laban sa Grade 4\"?",
+            "options": [
+              "laban sa",
+              "naglaro",
+              "kami",
+              "Grade 4"
+            ],
+            "correct_answer": "laban sa"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "Para kay Ana ang regalo.",
+              "Para sa Ana ang regalo.",
+              "Para ni Ana ang regalo.",
+              "Para kina Ana ang regalo ko."
+            ],
+            "correct_answer": "Para kay Ana ang regalo."
+          },
+          {
+            "question": "\"May pulong ___ pista sa barangay.\"",
+            "options": [
+              "hinggil sa",
+              "para kay",
+              "laban kay",
+              "ayon kay"
+            ],
+            "correct_answer": "hinggil sa"
+          },
+          {
+            "question": "Alin ang HINDI pang-ukol?",
+            "options": [
+              "masaya",
+              "ukol sa",
+              "ayon sa",
+              "para sa"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "\"Ayon kay Lolo, uulan bukas.\" Sino ang nagsabi?",
+            "options": [
+              "Lolo",
+              "ulan",
+              "bukas",
+              "ang buong pamilya"
+            ],
+            "correct_answer": "Lolo"
+          },
+          {
+            "question": "\"Tungkol kay Rizal ang aklat.\" Ano ang paksa ng aklat?",
+            "options": [
+              "si Rizal",
+              "ang aklatan",
+              "ang paaralan",
+              "ang mga hayop sa gubat"
+            ],
+            "correct_answer": "si Rizal"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ♻️ Science — Taking Care of Earth Materials\n\nLast week you saw how we **use** rocks, soil, sand and clay. Now let's **protect** them! 🌍\n\n## 🌱 Care for Soil\n- **Plant trees** — roots hold soil so it won't wash away\n- Use **compost**, not too many chemicals\n- Don't leave soil **bare**\n\n## 🪨 Care for Rocks, Sand and Clay\n- Don't take **too much** sand from beaches and rivers\n- Leave **rocks** in parks and caves\n\n## ♻️ The 3 Rs\n- **Reduce** — use less\n- **Reuse** — use again (glass jars, bricks)\n- **Recycle** — make into new things (glass, metal cans)\n\n## 🚯 Don't Pollute\n- No **trash** on the ground or in rivers\n- Oil and paint don't belong in the **soil**\n\n**Key words:** protect, erosion, compost, reduce, reuse, recycle",
+        "quiz": [
+          {
+            "question": "How do trees protect soil?",
+            "options": [
+              "Roots hold the soil",
+              "Leaves eat the soil",
+              "Trees make soil hot",
+              "Trees push the soil into the river"
+            ],
+            "correct_answer": "Roots hold the soil"
+          },
+          {
+            "question": "What does \"reuse\" mean?",
+            "options": [
+              "use again",
+              "throw away",
+              "burn it",
+              "buy a new one every day"
+            ],
+            "correct_answer": "use again"
+          },
+          {
+            "question": "Which helps soil stay healthy?",
+            "options": [
+              "compost",
+              "plastic",
+              "oil",
+              "paint"
+            ],
+            "correct_answer": "compost"
+          },
+          {
+            "question": "What happens when soil is washed away by rain?",
+            "options": [
+              "erosion",
+              "freezing",
+              "melting",
+              "recycling"
+            ],
+            "correct_answer": "erosion"
+          },
+          {
+            "question": "Which can be recycled?",
+            "options": [
+              "glass bottles",
+              "food scraps",
+              "leaves",
+              "rainwater"
+            ],
+            "correct_answer": "glass bottles"
+          },
+          {
+            "question": "Why shouldn't people take too much sand from beaches?",
+            "options": [
+              "The beach can disappear",
+              "Sand grows back fast",
+              "Beaches have too much sand",
+              "It makes the sea cleaner"
+            ],
+            "correct_answer": "The beach can disappear"
+          },
+          {
+            "question": "What does \"reduce\" mean?",
+            "options": [
+              "use less",
+              "use more",
+              "use again",
+              "make it bigger and heavier"
+            ],
+            "correct_answer": "use less"
+          },
+          {
+            "question": "Where should old paint and oil NOT go?",
+            "options": [
+              "in the soil",
+              "in a closed can",
+              "to a collection center",
+              "back to the store"
+            ],
+            "correct_answer": "in the soil"
+          },
+          {
+            "question": "You find a pretty rock in a cave. What should you do?",
+            "options": [
+              "leave it there",
+              "take it home",
+              "break it",
+              "throw it into the river"
+            ],
+            "correct_answer": "leave it there"
+          },
+          {
+            "question": "Which is reusing?",
+            "options": [
+              "using a jar to keep pencils",
+              "throwing the jar away",
+              "breaking the jar",
+              "burying the jar in the soil"
+            ],
+            "correct_answer": "using a jar to keep pencils"
+          },
+          {
+            "question": "Which is a way to recycle metal?",
+            "options": [
+              "send cans to a junk shop",
+              "throw cans in the river",
+              "bury cans",
+              "burn cans in the yard"
+            ],
+            "correct_answer": "send cans to a junk shop"
+          },
+          {
+            "question": "Why should we take care of Earth materials?",
+            "options": [
+              "so they last for the future",
+              "so they run out fast",
+              "so trash piles grow",
+              "so we can waste more"
+            ],
+            "correct_answer": "so they last for the future"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🦸 Makabansa — Mga Bayani ng Bansa\n\nAng mga **bayani** ay mga taong nag-alay ng **tapang**, **talino** at **buhay** para sa bayan. 🇵🇭\n\n## 🌟 Ilang Bayani\n- **José Rizal** — gumamit ng **panulat** (Noli Me Tangere, El Filibusterismo)\n- **Andres Bonifacio** — **Ama ng Katipunan**, lumaban para sa kalayaan\n- **Lapu-Lapu** — lumaban kay **Magellan** sa **Mactan** (1521)\n- **Gabriela Silang** — babaeng **lider** na lumaban sa Ilocos\n- **Melchora Aquino (Tandang Sora)** — **Ina ng Katipunan**, nag-alaga sa mga sugatan\n- **Apolinario Mabini** — **Utak ng Rebolusyon**\n\n## 💡 Bayani Ngayon\nMay **makabagong bayani** din: mga **doktor**, **nars**, **guro**, **sundalo**, **OFW** at mga taong **tumutulong** sa kapuwa.\n\n**Mahahalagang salita:** bayani, tapang, kalayaan, Katipunan",
+        "quiz": [
+          {
+            "question": "Sino ang sumulat ng Noli Me Tangere?",
+            "options": [
+              "José Rizal",
+              "Andres Bonifacio",
+              "Lapu-Lapu",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "José Rizal"
+          },
+          {
+            "question": "Sino ang Ama ng Katipunan?",
+            "options": [
+              "Andres Bonifacio",
+              "José Rizal",
+              "Lapu-Lapu",
+              "Emilio Jacinto"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Sino ang lumaban kay Magellan sa Mactan?",
+            "options": [
+              "Lapu-Lapu",
+              "Rizal",
+              "Mabini",
+              "Gabriela Silang"
+            ],
+            "correct_answer": "Lapu-Lapu"
+          },
+          {
+            "question": "Sino ang tinaguriang Ina ng Katipunan?",
+            "options": [
+              "Tandang Sora",
+              "Gabriela Silang",
+              "Teresa Magbanua",
+              "Gregoria de Jesus"
+            ],
+            "correct_answer": "Tandang Sora"
+          },
+          {
+            "question": "Sino ang Utak ng Rebolusyon?",
+            "options": [
+              "Apolinario Mabini",
+              "Lapu-Lapu",
+              "Rizal",
+              "Bonifacio"
+            ],
+            "correct_answer": "Apolinario Mabini"
+          },
+          {
+            "question": "Sino ang babaeng lider na lumaban sa Ilocos?",
+            "options": [
+              "Gabriela Silang",
+              "Tandang Sora",
+              "Corazon Aquino",
+              "Melchora Aquino"
+            ],
+            "correct_answer": "Gabriela Silang"
+          },
+          {
+            "question": "Ano ang ginamit ni Rizal sa paglaban?",
+            "options": [
+              "panulat",
+              "baril",
+              "itak",
+              "barko at kanyon"
+            ],
+            "correct_answer": "panulat"
+          },
+          {
+            "question": "Ano ang ginawa ni Tandang Sora para sa Katipunan?",
+            "options": [
+              "nag-alaga sa mga sugatan",
+              "sumulat ng nobela",
+              "lumaban kay Magellan",
+              "nagtayo ng paaralan sa Maynila"
+            ],
+            "correct_answer": "nag-alaga sa mga sugatan"
+          },
+          {
+            "question": "Alin ang makabagong bayani?",
+            "options": [
+              "nars na tumutulong sa may sakit",
+              "batang nang-aaway",
+              "taong nagkakalat",
+              "taong nandaraya sa laro"
+            ],
+            "correct_answer": "nars na tumutulong sa may sakit"
+          },
+          {
+            "question": "Anong taon naganap ang labanan sa Mactan?",
+            "options": [
+              "1521",
+              "1896",
+              "1898",
+              "2021"
+            ],
+            "correct_answer": "1521"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa mga bayani?",
+            "options": [
+              "Alamin at tularan sila",
+              "Kalimutan sila",
+              "Pagtawanan sila",
+              "Huwag silang pag-aralan"
+            ],
+            "correct_answer": "Alamin at tularan sila"
+          },
+          {
+            "question": "Ano ang katangian ng isang bayani?",
+            "options": [
+              "matapang at mapagmalasakit",
+              "duwag",
+              "makasarili",
+              "tamad at walang pakialam sa iba"
+            ],
+            "correct_answer": "matapang at mapagmalasakit"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 📝 Computer — Planning a Simple Project\n\nYou can type, change fonts and add pictures. Now let's **plan** a project before we start! 🗺️\n\n## 🪜 Planning Steps\n1. **Choose a topic** — What is it about? (e.g., *My Favorite Animal*)\n2. **Decide what to include** — title, 3–5 sentences, 1–2 pictures\n3. **Gather information** — from books or trusted sites with a grown-up\n4. **Make it** on the computer\n5. **Check** spelling and pictures\n6. **Save** with a clear file name\n\n## 💡 Tips\n- Make a **quick sketch** on paper first\n- Keep it **simple**\n- Give yourself **enough time**\n\n**Key words:** plan, topic, gather, sketch, check, save",
+        "quiz": [
+          {
+            "question": "What is the FIRST step in planning a project?",
+            "options": [
+              "choose a topic",
+              "print it",
+              "save it",
+              "add many colors and pictures"
+            ],
+            "correct_answer": "choose a topic"
+          },
+          {
+            "question": "Why should you plan before you start?",
+            "options": [
+              "so the work is clear",
+              "to waste time",
+              "to skip the work",
+              "so the computer can do it for you"
+            ],
+            "correct_answer": "so the work is clear"
+          },
+          {
+            "question": "Where can you gather information safely?",
+            "options": [
+              "books or trusted sites",
+              "pop-up ads",
+              "strangers online",
+              "random game chats"
+            ],
+            "correct_answer": "books or trusted sites"
+          },
+          {
+            "question": "What can you make on paper before using the computer?",
+            "options": [
+              "a sketch",
+              "a sandwich",
+              "a paper boat",
+              "a long list of passwords"
+            ],
+            "correct_answer": "a sketch"
+          },
+          {
+            "question": "What should you do after making the project?",
+            "options": [
+              "check it",
+              "delete it",
+              "forget it",
+              "close it without saving"
+            ],
+            "correct_answer": "check it"
+          },
+          {
+            "question": "Which is a good file name?",
+            "options": [
+              "My Favorite Animal",
+              "asdfgh",
+              "123",
+              "untitled"
+            ],
+            "correct_answer": "My Favorite Animal"
+          },
+          {
+            "question": "Your topic is \"My Family.\" Which picture fits?",
+            "options": [
+              "a family photo",
+              "a car",
+              "a pizza",
+              "a dinosaur"
+            ],
+            "correct_answer": "a family photo"
+          },
+          {
+            "question": "What should you check before you finish?",
+            "options": [
+              "spelling",
+              "the weather",
+              "the time on TV",
+              "your shoes"
+            ],
+            "correct_answer": "spelling"
+          },
+          {
+            "question": "Who should help you look for information online?",
+            "options": [
+              "a grown-up",
+              "a stranger",
+              "a pop-up",
+              "nobody at all"
+            ],
+            "correct_answer": "a grown-up"
+          },
+          {
+            "question": "What is the LAST step?",
+            "options": [
+              "save your work",
+              "choose a topic",
+              "gather information",
+              "make a sketch"
+            ],
+            "correct_answer": "save your work"
+          },
+          {
+            "question": "Why should you keep a project simple?",
+            "options": [
+              "to finish on time",
+              "to make it confusing",
+              "to use 50 pictures",
+              "so nobody can read it"
+            ],
+            "correct_answer": "to finish on time"
+          },
+          {
+            "question": "Which belongs in a project plan?",
+            "options": [
+              "title, sentences, pictures",
+              "only pictures of games",
+              "only your name",
+              "nothing"
+            ],
+            "correct_answer": "title, sentences, pictures"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🌱 GMRC — Pagpapalalim ng Pananampalataya\n\nNoong nakaraang linggo, natutuhan natin ang **pakikibahagi** sa gawaing pampananampalataya. Ngayon, paano natin ito **mapapalalim**? 🙏\n\n## 🌟 Mga Paraan\n- **Magdasal** araw-araw (paggising, bago kumain, bago matulog)\n- **Magbasa** ng banal na aklat o makinig sa kuwento nito kasama ang pamilya\n- **Magpasalamat** sa mga biyaya\n- **Isabuhay** ang mabuting aral: magmahal, magpatawad, tumulong\n- **Magtiwala** kahit may problema\n\n## 💡 Pananampalataya sa Gawa\nAng tunay na pananampalataya ay nakikita sa **mabuting gawa** sa kapuwa.\n\n**Mahahalagang salita:** pananampalataya, dasal, pasasalamat, pagpapatawad",
+        "quiz": [
+          {
+            "question": "Kailan maaaring magdasal?",
+            "options": [
+              "araw-araw",
+              "minsan isang taon",
+              "kapag may problema lang",
+              "kapag may handaan lang"
+            ],
+            "correct_answer": "araw-araw"
+          },
+          {
+            "question": "Ano ang isang paraan ng pagpapalalim ng pananampalataya?",
+            "options": [
+              "magbasa ng banal na aklat",
+              "maglaro buong araw",
+              "mang-away",
+              "manood lang ng TV"
+            ],
+            "correct_answer": "magbasa ng banal na aklat"
+          },
+          {
+            "question": "Ano ang dapat sabihin sa mga biyayang natanggap?",
+            "options": [
+              "salamat",
+              "kulang pa",
+              "ayaw ko",
+              "bakit ito lang ang ibinigay"
+            ],
+            "correct_answer": "salamat"
+          },
+          {
+            "question": "Paano makikita ang tunay na pananampalataya?",
+            "options": [
+              "sa mabuting gawa",
+              "sa mamahaling damit",
+              "sa malakas na boses",
+              "sa dami ng laruan"
+            ],
+            "correct_answer": "sa mabuting gawa"
+          },
+          {
+            "question": "Nasaktan ka ng kaibigan pero humingi siya ng tawad. Ano ang gagawin mo?",
+            "options": [
+              "Patawarin siya",
+              "Gantihan siya",
+              "Huwag na siyang kausapin",
+              "Ikuwento sa lahat ang ginawa niya"
+            ],
+            "correct_answer": "Patawarin siya"
+          },
+          {
+            "question": "May problema ang pamilya. Ano ang maaaring gawin nang sama-sama?",
+            "options": [
+              "magdasal at magtulungan",
+              "mag-away",
+              "magtago",
+              "sisihin ang isa't isa"
+            ],
+            "correct_answer": "magdasal at magtulungan"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"isabuhay ang aral\"?",
+            "options": [
+              "gawin ang natutuhan",
+              "kalimutan ito",
+              "isulat lang",
+              "basahin lang nang isang beses"
+            ],
+            "correct_answer": "gawin ang natutuhan"
+          },
+          {
+            "question": "Kailan magandang magdasal bago kumain?",
+            "options": [
+              "bago ang bawat kain",
+              "pagkatapos lang ng hapunan",
+              "kapag may bisita lang",
+              "tuwing kaarawan lang"
+            ],
+            "correct_answer": "bago ang bawat kain"
+          },
+          {
+            "question": "Alin ang HINDI pagpapalalim ng pananampalataya?",
+            "options": [
+              "Pagtawanan ang nagdarasal",
+              "Magpasalamat",
+              "Magpatawad",
+              "Tumulong"
+            ],
+            "correct_answer": "Pagtawanan ang nagdarasal"
+          },
+          {
+            "question": "May kaklaseng walang baon. Paano mo maipapakita ang pananampalataya?",
+            "options": [
+              "Bahagian siya",
+              "Pagtawanan siya",
+              "Huwag pansinin",
+              "Kainin ang baon sa harap niya"
+            ],
+            "correct_answer": "Bahagian siya"
+          },
+          {
+            "question": "Ano ang nararamdaman ng taong may malalim na pananampalataya?",
+            "options": [
+              "kapayapaan",
+              "galit",
+              "inggit",
+              "takot sa lahat ng bagay"
+            ],
+            "correct_answer": "kapayapaan"
+          },
+          {
+            "question": "Sino ang maaaring kasama sa pagbabasa ng banal na aklat?",
+            "options": [
+              "pamilya",
+              "estranghero",
+              "walang kasama",
+              "mga kalaro sa online game"
+            ],
+            "correct_answer": "pamilya"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- Adjectives describe nouns: **color, size, shape, number, feeling, taste**\n- Before a noun (*a tall tree*) or after is/are (*The tree is tall*)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Find the adjective: \"She has a blue dress.\"",
+            "options": [
+              "blue",
+              "dress",
+              "has",
+              "she"
+            ],
+            "correct_answer": "blue"
+          },
+          {
+            "question": "Find the adjective: \"The soup is hot.\"",
+            "options": [
+              "hot",
+              "soup",
+              "is",
+              "the"
+            ],
+            "correct_answer": "hot"
+          },
+          {
+            "question": "Which adjective tells TASTE?",
+            "options": [
+              "sour",
+              "square",
+              "tall",
+              "two"
+            ],
+            "correct_answer": "sour"
+          },
+          {
+            "question": "Which adjective tells SIZE?",
+            "options": [
+              "huge",
+              "pink",
+              "salty",
+              "glad"
+            ],
+            "correct_answer": "huge"
+          },
+          {
+            "question": "Which adjective tells NUMBER?",
+            "options": [
+              "ten",
+              "red",
+              "round",
+              "kind"
+            ],
+            "correct_answer": "ten"
+          },
+          {
+            "question": "Which adjective tells FEELING?",
+            "options": [
+              "sad",
+              "short",
+              "green",
+              "oval"
+            ],
+            "correct_answer": "sad"
+          },
+          {
+            "question": "Complete: \"I sleep on a ___ pillow.\"",
+            "options": [
+              "soft",
+              "jump",
+              "slowly",
+              "beside the window"
+            ],
+            "correct_answer": "soft"
+          },
+          {
+            "question": "How many adjectives are in \"Two small birds sang\"?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which sentence has an adjective after \"is\"?",
+            "options": [
+              "The sky is blue.",
+              "The sky shines.",
+              "Birds fly in the sky.",
+              "We look at the sky."
+            ],
+            "correct_answer": "The sky is blue."
+          },
+          {
+            "question": "Which word is NOT an adjective?",
+            "options": [
+              "swim",
+              "tall",
+              "yellow",
+              "happy"
+            ],
+            "correct_answer": "swim"
+          },
+          {
+            "question": "Which adjective best describes a lemon?",
+            "options": [
+              "sour",
+              "sweet",
+              "fluffy",
+              "loud"
+            ],
+            "correct_answer": "sour"
+          },
+          {
+            "question": "Which adjective best describes a mouse?",
+            "options": [
+              "small",
+              "huge",
+              "tall",
+              "giant"
+            ],
+            "correct_answer": "small"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- Top = bottom → **= 1** (5/5)\n- Top > bottom → **> 1** (7/4, improper)\n- Top < bottom → **< 1** (2/3, proper)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which fraction equals 1?",
+            "options": [
+              "3/3",
+              "2/3",
+              "4/3",
+              "1/3"
+            ],
+            "correct_answer": "3/3"
+          },
+          {
+            "question": "Which fraction is greater than 1?",
+            "options": [
+              "9/5",
+              "4/5",
+              "5/5",
+              "1/5"
+            ],
+            "correct_answer": "9/5"
+          },
+          {
+            "question": "Which fraction is less than 1?",
+            "options": [
+              "5/8",
+              "8/8",
+              "9/8",
+              "12/8"
+            ],
+            "correct_answer": "5/8"
+          },
+          {
+            "question": "What is 10/10 equal to?",
+            "options": [
+              "1",
+              "10",
+              "0",
+              "20"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "Is 6/5 a proper or improper fraction?",
+            "options": [
+              "improper",
+              "proper",
+              "whole number",
+              "it is a fraction less than one half"
+            ],
+            "correct_answer": "improper"
+          },
+          {
+            "question": "Is 3/8 a proper or improper fraction?",
+            "options": [
+              "proper",
+              "improper",
+              "whole number",
+              "equal to one"
+            ],
+            "correct_answer": "proper"
+          },
+          {
+            "question": "Choose the sign: 7/7 ___ 1",
+            "options": [
+              "=",
+              ">",
+              "<",
+              "+"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Choose the sign: 11/6 ___ 1",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "-"
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Mia drank 3/3 of a glass of milk. How much did she drink?",
+            "options": [
+              "1 whole glass",
+              "half a glass",
+              "3 glasses",
+              "no milk at all"
+            ],
+            "correct_answer": "1 whole glass"
+          },
+          {
+            "question": "Ben ate 5/4 of a cake. Did he eat more than 1 cake?",
+            "options": [
+              "yes",
+              "no",
+              "exactly 1",
+              "he ate nothing at all"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Which list has ONLY improper fractions?",
+            "options": [
+              "5/3, 7/4, 9/2",
+              "1/3, 2/4, 3/5",
+              "2/2, 4/4, 6/6",
+              "1/2, 5/3, 4/4"
+            ],
+            "correct_answer": "5/3, 7/4, 9/2"
+          },
+          {
+            "question": "What makes a fraction equal to 1?",
+            "options": [
+              "same top and bottom",
+              "a bigger top",
+              "a smaller top",
+              "a zero on the bottom"
+            ],
+            "correct_answer": "same top and bottom"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- Pang-ukol: **para sa/kay**, **tungkol sa/kay**, **ayon sa/kay**, **laban sa/kay**, **ukol sa**, **hinggil sa**\n- **kay** → pangalan ng tao · **sa** → bagay, lugar, pangkalahatan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"___ Lola ang kakanin.\" Ano ang angkop?",
+            "options": [
+              "Para kay",
+              "Para sa",
+              "Laban sa",
+              "Hinggil sa"
+            ],
+            "correct_answer": "Para kay"
+          },
+          {
+            "question": "\"Ang aralin ay ___ kalinisan.\" Ano ang angkop?",
+            "options": [
+              "ukol sa",
+              "para kay",
+              "ayon kay",
+              "laban kay"
+            ],
+            "correct_answer": "ukol sa"
+          },
+          {
+            "question": "\"___ balita, may bagyong darating.\" Ano ang angkop?",
+            "options": [
+              "Ayon sa",
+              "Para kay",
+              "Laban kay",
+              "Tungkol kay"
+            ],
+            "correct_answer": "Ayon sa"
+          },
+          {
+            "question": "\"Naglaro ang Grade 3 ___ Grade 2.\" Ano ang angkop?",
+            "options": [
+              "laban sa",
+              "para kay",
+              "ayon kay",
+              "tungkol kay"
+            ],
+            "correct_answer": "laban sa"
+          },
+          {
+            "question": "Alin ang tama?",
+            "options": [
+              "Tungkol kay Bonifacio ang kuwento.",
+              "Tungkol sa Bonifacio ang kuwento.",
+              "Tungkol ni Bonifacio ang kuwento.",
+              "Tungkol kina Bonifacio ang kuwento ko."
+            ],
+            "correct_answer": "Tungkol kay Bonifacio ang kuwento."
+          },
+          {
+            "question": "Alin ang pang-ukol sa \"Para sa paaralan ang donasyon\"?",
+            "options": [
+              "para sa",
+              "paaralan",
+              "donasyon",
+              "ang"
+            ],
+            "correct_answer": "para sa"
+          },
+          {
+            "question": "Kailan ginagamit ang \"sa\" kasama ng pang-ukol?",
+            "options": [
+              "sa bagay o lugar",
+              "sa pangalan ng tao",
+              "sa pandiwa",
+              "sa tanong lang"
+            ],
+            "correct_answer": "sa bagay o lugar"
+          },
+          {
+            "question": "Alin ang HINDI pang-ukol?",
+            "options": [
+              "tumalon",
+              "tungkol sa",
+              "ayon kay",
+              "hinggil sa"
+            ],
+            "correct_answer": "tumalon"
+          },
+          {
+            "question": "\"Ayon kay Nanay, kakain na tayo.\" Sino ang nagsabi?",
+            "options": [
+              "Nanay",
+              "tayo",
+              "kakain",
+              "ang mga kapatid ko"
+            ],
+            "correct_answer": "Nanay"
+          },
+          {
+            "question": "\"May pagpupulong hinggil sa paglilinis.\" Ano ang paksa ng pagpupulong?",
+            "options": [
+              "paglilinis",
+              "pagpupulong",
+              "barangay",
+              "pagkain sa pista"
+            ],
+            "correct_answer": "paglilinis"
+          },
+          {
+            "question": "Ano ang tawag sa para sa, tungkol sa at ayon sa?",
+            "options": [
+              "pang-ukol",
+              "pang-angkop",
+              "pandiwa",
+              "pang-uri"
+            ],
+            "correct_answer": "pang-ukol"
+          },
+          {
+            "question": "Alin ang tamang gamit ng pang-ukol?",
+            "options": [
+              "Para sa mga bata ang laruan.",
+              "Para kay mga bata ang laruan.",
+              "Para ni bata ang laruan.",
+              "Para sa kay bata ang laruan."
+            ],
+            "correct_answer": "Para sa mga bata ang laruan."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Plant trees · use compost · don't leave soil bare\n- Don't take too much sand or rocks\n- **Reduce, Reuse, Recycle**\n- Don't pollute soil and rivers\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What are the 3 Rs?",
+            "options": [
+              "Reduce, Reuse, Recycle",
+              "Read, Run, Rest",
+              "Rain, River, Rock",
+              "Red, Round, Real"
+            ],
+            "correct_answer": "Reduce, Reuse, Recycle"
+          },
+          {
+            "question": "What does \"recycle\" mean?",
+            "options": [
+              "make into something new",
+              "throw in the river",
+              "burn it",
+              "hide it under the bed"
+            ],
+            "correct_answer": "make into something new"
+          },
+          {
+            "question": "What holds soil in place on a hill?",
+            "options": [
+              "tree roots",
+              "plastic bags",
+              "cars",
+              "big signs and posters"
+            ],
+            "correct_answer": "tree roots"
+          },
+          {
+            "question": "What do we call it when rain washes soil away?",
+            "options": [
+              "erosion",
+              "melting",
+              "freezing",
+              "growing"
+            ],
+            "correct_answer": "erosion"
+          },
+          {
+            "question": "Which is reducing?",
+            "options": [
+              "using both sides of paper",
+              "using new paper each line",
+              "throwing away paper",
+              "burning paper"
+            ],
+            "correct_answer": "using both sides of paper"
+          },
+          {
+            "question": "Which is made from leftover food and leaves to help soil?",
+            "options": [
+              "compost",
+              "glass",
+              "plastic",
+              "cement"
+            ],
+            "correct_answer": "compost"
+          },
+          {
+            "question": "Where should metal cans go?",
+            "options": [
+              "junk shop",
+              "river",
+              "beach",
+              "the soil in the garden"
+            ],
+            "correct_answer": "junk shop"
+          },
+          {
+            "question": "What happens if people take too much sand from a river?",
+            "options": [
+              "the river bank can wash away",
+              "the river gets more fish",
+              "nothing happens",
+              "the river gets cleaner"
+            ],
+            "correct_answer": "the river bank can wash away"
+          },
+          {
+            "question": "Which is reusing?",
+            "options": [
+              "using an old tire as a planter",
+              "burning the tire",
+              "throwing the tire in the sea",
+              "burying the tire"
+            ],
+            "correct_answer": "using an old tire as a planter"
+          },
+          {
+            "question": "What pollutes the soil?",
+            "options": [
+              "spilled oil",
+              "compost",
+              "rainwater",
+              "dry leaves from the mango tree"
+            ],
+            "correct_answer": "spilled oil"
+          },
+          {
+            "question": "Why plant trees on bare hills?",
+            "options": [
+              "to stop erosion",
+              "to make it hotter",
+              "to add trash",
+              "to make landslides"
+            ],
+            "correct_answer": "to stop erosion"
+          },
+          {
+            "question": "Who should take care of Earth materials?",
+            "options": [
+              "everyone",
+              "only scientists",
+              "only farmers",
+              "nobody"
+            ],
+            "correct_answer": "everyone"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- **Rizal** (panulat) · **Bonifacio** (Ama ng Katipunan) · **Lapu-Lapu** (Mactan, 1521)\n- **Gabriela Silang** · **Tandang Sora** (Ina ng Katipunan) · **Mabini** (Utak ng Rebolusyon)\n- Makabagong bayani: doktor, nars, guro, sundalo, OFW\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang bayaning gumamit ng panulat?",
+            "options": [
+              "José Rizal",
+              "Lapu-Lapu",
+              "Bonifacio",
+              "Gabriela Silang"
+            ],
+            "correct_answer": "José Rizal"
+          },
+          {
+            "question": "Saan lumaban si Lapu-Lapu?",
+            "options": [
+              "Mactan",
+              "Maynila",
+              "Ilocos",
+              "Dapitan"
+            ],
+            "correct_answer": "Mactan"
+          },
+          {
+            "question": "Sino ang kilala bilang Tandang Sora?",
+            "options": [
+              "Melchora Aquino",
+              "Gabriela Silang",
+              "Gregoria de Jesus",
+              "Teresa Magbanua"
+            ],
+            "correct_answer": "Melchora Aquino"
+          },
+          {
+            "question": "Anong samahan ang itinatag ni Bonifacio?",
+            "options": [
+              "Katipunan",
+              "La Liga",
+              "Propaganda",
+              "Sangguniang Kabataan"
+            ],
+            "correct_answer": "Katipunan"
+          },
+          {
+            "question": "Sino ang tinaguriang Utak ng Rebolusyon?",
+            "options": [
+              "Mabini",
+              "Rizal",
+              "Lapu-Lapu",
+              "Aguinaldo"
+            ],
+            "correct_answer": "Mabini"
+          },
+          {
+            "question": "Saang rehiyon lumaban si Gabriela Silang?",
+            "options": [
+              "Ilocos",
+              "Mindanao",
+              "Visayas",
+              "Bicol"
+            ],
+            "correct_answer": "Ilocos"
+          },
+          {
+            "question": "Sino ang kalaban ni Lapu-Lapu?",
+            "options": [
+              "Magellan",
+              "Rizal",
+              "Bonifacio",
+              "Mabini"
+            ],
+            "correct_answer": "Magellan"
+          },
+          {
+            "question": "Alin ang makabagong bayani?",
+            "options": [
+              "gurong nagtuturo nang buong puso",
+              "batang nandaraya",
+              "taong nagkakalat",
+              "taong mapang-api"
+            ],
+            "correct_answer": "gurong nagtuturo nang buong puso"
+          },
+          {
+            "question": "Anong katangian ang ipinakita ni Tandang Sora?",
+            "options": [
+              "pagmamalasakit",
+              "pagkamakasarili",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "pagmamalasakit"
+          },
+          {
+            "question": "Paano ka magiging bayani sa sariling paraan?",
+            "options": [
+              "Tumulong sa kapuwa",
+              "Mang-away",
+              "Magkalat",
+              "Mandaya"
+            ],
+            "correct_answer": "Tumulong sa kapuwa"
+          },
+          {
+            "question": "Bakit tinatawag na bayani ang mga OFW?",
+            "options": [
+              "Nagsasakripisyo sila para sa pamilya",
+              "Mayaman sila",
+              "Nagbabakasyon sila",
+              "Hindi sila nagtatrabaho"
+            ],
+            "correct_answer": "Nagsasakripisyo sila para sa pamilya"
+          },
+          {
+            "question": "Bakit natin pinag-aaralan ang mga bayani?",
+            "options": [
+              "Para matuto at tularan sila",
+              "Para makalimutan sila",
+              "Para pagtawanan",
+              "Para lang may pagsusulit"
+            ],
+            "correct_answer": "Para matuto at tularan sila"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- Choose topic → decide what to include → gather info → make it → check → save\n- Sketch first · keep it simple · give enough time\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which step comes right after choosing a topic?",
+            "options": [
+              "decide what to include",
+              "save",
+              "print",
+              "close the computer"
+            ],
+            "correct_answer": "decide what to include"
+          },
+          {
+            "question": "Your topic is \"Our School.\" Which information fits?",
+            "options": [
+              "the school's name and place",
+              "a recipe for cake",
+              "a cartoon story",
+              "the price of toys"
+            ],
+            "correct_answer": "the school's name and place"
+          },
+          {
+            "question": "Why make a sketch first?",
+            "options": [
+              "to see the plan",
+              "to waste paper",
+              "to skip the computer",
+              "to make it messy"
+            ],
+            "correct_answer": "to see the plan"
+          },
+          {
+            "question": "What should you check before saving?",
+            "options": [
+              "spelling and pictures",
+              "the weather",
+              "your snack",
+              "the TV channel"
+            ],
+            "correct_answer": "spelling and pictures"
+          },
+          {
+            "question": "Which file name is clearest?",
+            "options": [
+              "Our School Project",
+              "file1",
+              "zzz",
+              "new new new"
+            ],
+            "correct_answer": "Our School Project"
+          },
+          {
+            "question": "Where is a safe place to find facts?",
+            "options": [
+              "a library book",
+              "a pop-up ad",
+              "a stranger's message",
+              "a strange link"
+            ],
+            "correct_answer": "a library book"
+          },
+          {
+            "question": "How many pictures should a simple project have?",
+            "options": [
+              "1 or 2",
+              "50",
+              "100",
+              "none, ever"
+            ],
+            "correct_answer": "1 or 2"
+          },
+          {
+            "question": "Why give yourself enough time?",
+            "options": [
+              "so you don't rush",
+              "so you can rush",
+              "so you skip steps",
+              "so you can play instead"
+            ],
+            "correct_answer": "so you don't rush"
+          },
+          {
+            "question": "What is the last step of making a project?",
+            "options": [
+              "save it",
+              "choose a topic",
+              "sketch it",
+              "gather information"
+            ],
+            "correct_answer": "save it"
+          },
+          {
+            "question": "What does \"gather information\" mean?",
+            "options": [
+              "find facts",
+              "eat snacks",
+              "play games",
+              "turn off the computer"
+            ],
+            "correct_answer": "find facts"
+          },
+          {
+            "question": "You found a spelling mistake. What should you do?",
+            "options": [
+              "fix it",
+              "leave it",
+              "delete everything",
+              "print it right away"
+            ],
+            "correct_answer": "fix it"
+          },
+          {
+            "question": "Who can help you with a project at home?",
+            "options": [
+              "a parent",
+              "a stranger online",
+              "a pop-up",
+              "nobody"
+            ],
+            "correct_answer": "a parent"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Magdasal araw-araw · magbasa ng banal na aklat · magpasalamat\n- Isabuhay ang aral: magmahal, magpatawad, tumulong\n- Pananampalataya = mabuting gawa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Kailan magandang magdasal?",
+            "options": [
+              "paggising at bago matulog",
+              "minsan isang taon",
+              "kapag may regalo lang",
+              "kapag may bisita lang sa bahay ninyo"
+            ],
+            "correct_answer": "paggising at bago matulog"
+          },
+          {
+            "question": "Ano ang isang mabuting gawa na nagpapakita ng pananampalataya?",
+            "options": [
+              "tumulong sa nangangailangan",
+              "mang-asar",
+              "magtampo",
+              "magreklamo sa lahat ng bagay"
+            ],
+            "correct_answer": "tumulong sa nangangailangan"
+          },
+          {
+            "question": "Ano ang gagawin mo sa kaibigang humingi ng tawad?",
+            "options": [
+              "patawarin",
+              "gantihan",
+              "iwasan",
+              "pagtawanan"
+            ],
+            "correct_answer": "patawarin"
+          },
+          {
+            "question": "Ano ang ipinapakita ng pagpapasalamat sa biyaya?",
+            "options": [
+              "pananampalataya",
+              "pagmamayabang sa mga kaibigan",
+              "inggit",
+              "galit"
+            ],
+            "correct_answer": "pananampalataya"
+          },
+          {
+            "question": "Paano mapapalalim ng pamilya ang pananampalataya?",
+            "options": [
+              "sama-samang magdasal",
+              "mag-away",
+              "maghiwa-hiwalay",
+              "huwag mag-usap buong araw"
+            ],
+            "correct_answer": "sama-samang magdasal"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pagpapatawad?",
+            "options": [
+              "hindi na pagtanim ng galit",
+              "pagganti",
+              "pagtatampo",
+              "paglayo sa kaibigang nakasakit sa iyo"
+            ],
+            "correct_answer": "hindi na pagtanim ng galit"
+          },
+          {
+            "question": "May problema ka sa paaralan. Ano ang maaari mong gawin?",
+            "options": [
+              "magdasal at humingi ng tulong",
+              "magtago",
+              "umiyak lang",
+              "sisihin ang iba sa nangyaring problema"
+            ],
+            "correct_answer": "magdasal at humingi ng tulong"
+          },
+          {
+            "question": "Alin ang HINDI nagpapakita ng pananampalataya?",
+            "options": [
+              "Mang-api ng kaklase",
+              "Magdasal",
+              "Magpatawad",
+              "Tumulong sa nangangailangang kapitbahay"
+            ],
+            "correct_answer": "Mang-api ng kaklase"
+          },
+          {
+            "question": "Ano ang mararamdaman kapag nagdasal ka?",
+            "options": [
+              "kapanatagan",
+              "galit",
+              "inis",
+              "takot sa lahat ng bagay"
+            ],
+            "correct_answer": "kapanatagan"
+          },
+          {
+            "question": "Ano ang \"isabuhay ang aral\"?",
+            "options": [
+              "gawin ang natutuhan",
+              "kalimutan",
+              "isulat lang",
+              "basahin lang nang isang beses at kalimutan"
+            ],
+            "correct_answer": "gawin ang natutuhan"
+          },
+          {
+            "question": "Ano ang mabuting gawin bago kumain?",
+            "options": [
+              "magpasalamat",
+              "magreklamo",
+              "mag-ingay",
+              "maglaro habang nasa hapag-kainan"
+            ],
+            "correct_answer": "magpasalamat"
+          },
+          {
+            "question": "Sino ang maaari mong kasama sa pagdarasal sa bahay?",
+            "options": [
+              "ang buong pamilya",
+              "ang aso lang",
+              "walang kasama kahit kailan",
+              "ang telebisyon"
+            ],
+            "correct_answer": "ang buong pamilya"
+          }
+        ]
+      }
+    }
+  }
+}

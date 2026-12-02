@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-21",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# ✂️ English — Subject and Predicate\n\nEvery sentence has **two parts**! 🧩\n\n## 👤 Subject\n**Who** or **what** the sentence is about.\n- ***The dog*** barks.\n- ***My sister*** reads books.\n\n## 🏃 Predicate\nWhat the subject **does** or **is**. It has the **verb**.\n- The dog ***barks***.\n- My sister ***reads books***.\n\n## 💡 Easy Trick\n- Ask **\"Who or what?\"** → subject\n- Ask **\"What does it do?\"** → predicate\n\n**Key words:** subject, predicate, who, what, does",
+        "quiz": [
+          {
+            "question": "What does the subject tell?",
+            "options": [
+              "who or what the sentence is about",
+              "what the subject does",
+              "where it happens",
+              "the end mark of the sentence"
+            ],
+            "correct_answer": "who or what the sentence is about"
+          },
+          {
+            "question": "What does the predicate tell?",
+            "options": [
+              "what the subject does or is",
+              "who the sentence is about",
+              "the name of a place",
+              "the first word of every sentence"
+            ],
+            "correct_answer": "what the subject does or is"
+          },
+          {
+            "question": "What is the subject? \"The cat sleeps.\"",
+            "options": [
+              "The cat",
+              "sleeps",
+              "cat sleeps",
+              "the period at the end"
+            ],
+            "correct_answer": "The cat"
+          },
+          {
+            "question": "What is the predicate? \"The cat sleeps.\"",
+            "options": [
+              "sleeps",
+              "The cat",
+              "The",
+              "The cat and the bed"
+            ],
+            "correct_answer": "sleeps"
+          },
+          {
+            "question": "What is the subject? \"My mom cooks rice.\"",
+            "options": [
+              "My mom",
+              "cooks rice",
+              "rice",
+              "cooks"
+            ],
+            "correct_answer": "My mom"
+          },
+          {
+            "question": "What is the predicate? \"Ben kicks the ball.\"",
+            "options": [
+              "kicks the ball",
+              "Ben",
+              "the ball",
+              "Ben kicks"
+            ],
+            "correct_answer": "kicks the ball"
+          },
+          {
+            "question": "What is the subject? \"The birds sing in the tree.\"",
+            "options": [
+              "The birds",
+              "sing in the tree",
+              "in the tree",
+              "the tree"
+            ],
+            "correct_answer": "The birds"
+          },
+          {
+            "question": "Which part has the action word (verb)?",
+            "options": [
+              "predicate",
+              "subject",
+              "title",
+              "the capital letter at the start"
+            ],
+            "correct_answer": "predicate"
+          },
+          {
+            "question": "Which is a complete sentence?",
+            "options": [
+              "The baby laughs.",
+              "The baby.",
+              "Laughs.",
+              "The baby and the toy on the floor."
+            ],
+            "correct_answer": "The baby laughs."
+          },
+          {
+            "question": "What is missing? \"Runs fast.\"",
+            "options": [
+              "subject",
+              "predicate",
+              "verb",
+              "the action word"
+            ],
+            "correct_answer": "subject"
+          },
+          {
+            "question": "What is missing? \"The big truck.\"",
+            "options": [
+              "predicate",
+              "subject",
+              "the noun",
+              "the word truck"
+            ],
+            "correct_answer": "predicate"
+          },
+          {
+            "question": "Which question helps you find the subject?",
+            "options": [
+              "Who or what?",
+              "What does it do?",
+              "When?",
+              "How many?"
+            ],
+            "correct_answer": "Who or what?"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📏 Mathematics — Measuring Length: Centimeters and Meters\n\nWe measure **how long** things are! 📐\n\n## 📏 Centimeter (cm)\nFor **short** things: a pencil, a crayon, an eraser\n- Use a **ruler**\n\n## 📐 Meter (m)\nFor **long** things: a room, a door, a blackboard\n- Use a **meter stick** or **tape measure**\n\n## 🔢 Remember\n**1 meter = 100 centimeters**\n\n## 💡 Tips\n- Start measuring at **0**\n- Keep the ruler **straight**\n\n**Key words:** length, centimeter, meter, ruler",
+        "quiz": [
+          {
+            "question": "Which unit is best for measuring a pencil?",
+            "options": [
+              "centimeter",
+              "meter",
+              "kilogram",
+              "liter"
+            ],
+            "correct_answer": "centimeter"
+          },
+          {
+            "question": "Which unit is best for measuring a classroom?",
+            "options": [
+              "meter",
+              "centimeter",
+              "gram",
+              "cup"
+            ],
+            "correct_answer": "meter"
+          },
+          {
+            "question": "How many centimeters are in 1 meter?",
+            "options": [
+              "100",
+              "10",
+              "1,000",
+              "12"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "Which tool is used to measure a crayon?",
+            "options": [
+              "ruler",
+              "scale",
+              "clock",
+              "cup"
+            ],
+            "correct_answer": "ruler"
+          },
+          {
+            "question": "Where should you start measuring on a ruler?",
+            "options": [
+              "at 0",
+              "at 1",
+              "at 10",
+              "at the very last number"
+            ],
+            "correct_answer": "at 0"
+          },
+          {
+            "question": "Which is longer?",
+            "options": [
+              "1 meter",
+              "50 centimeters",
+              "10 centimeters",
+              "1 centimeter"
+            ],
+            "correct_answer": "1 meter"
+          },
+          {
+            "question": "An eraser is about how long?",
+            "options": [
+              "4 cm",
+              "4 m",
+              "40 m",
+              "400 m"
+            ],
+            "correct_answer": "4 cm"
+          },
+          {
+            "question": "A door is about how tall?",
+            "options": [
+              "2 m",
+              "2 cm",
+              "20 cm",
+              "200 m"
+            ],
+            "correct_answer": "2 m"
+          },
+          {
+            "question": "A pencil is 15 cm. A crayon is 9 cm. How much longer is the pencil?",
+            "options": [
+              "6 cm",
+              "24 cm",
+              "5 cm",
+              "15 cm"
+            ],
+            "correct_answer": "6 cm"
+          },
+          {
+            "question": "What does \"cm\" stand for?",
+            "options": [
+              "centimeter",
+              "cup measure",
+              "clock minute",
+              "circle meter"
+            ],
+            "correct_answer": "centimeter"
+          },
+          {
+            "question": "Which tool helps measure a long wall?",
+            "options": [
+              "tape measure",
+              "small ruler",
+              "spoon",
+              "thermometer"
+            ],
+            "correct_answer": "tape measure"
+          },
+          {
+            "question": "Two ribbons are 30 cm and 20 cm. How long are they together?",
+            "options": [
+              "50 cm",
+              "10 cm",
+              "40 cm",
+              "60 cm"
+            ],
+            "correct_answer": "50 cm"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📍 Filipino — Pang-abay na Panlunan at Pamanahon\n\nAng **pang-abay** ay naglalarawan ng **pandiwa** (salitang kilos). 🏃\n\n## 📍 Pang-abay na Panlunan\nSinasagot ang tanong na **\"Saan?\"**\n- Naglaro kami ***sa parke***.\n- Natulog ang pusa ***sa ilalim ng mesa***.\n\n## ⏰ Pang-abay na Pamanahon\nSinasagot ang tanong na **\"Kailan?\"**\n- Pumasok ako ***kahapon***.\n- Kakain tayo ***mamayang gabi***.\n- ***Tuwing Linggo*** ay nagsisimba kami.\n\n## 💡 Mga Halimbawa\n- **Panlunan:** sa bahay, sa paaralan, sa tabi, sa ilog\n- **Pamanahon:** ngayon, bukas, kahapon, tuwing umaga\n\n**Mahahalagang salita:** pang-abay, panlunan, pamanahon",
+        "quiz": [
+          {
+            "question": "Anong tanong ang sinasagot ng pang-abay na panlunan?",
+            "options": [
+              "Saan?",
+              "Kailan?",
+              "Sino?",
+              "Ilan ang mga tao?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng pang-abay na pamanahon?",
+            "options": [
+              "Kailan?",
+              "Saan?",
+              "Ano?",
+              "Sino ang gumawa?"
+            ],
+            "correct_answer": "Kailan?"
+          },
+          {
+            "question": "Alin ang pang-abay na panlunan?",
+            "options": [
+              "sa paaralan",
+              "kahapon",
+              "bukas",
+              "tuwing umaga bago pumasok"
+            ],
+            "correct_answer": "sa paaralan"
+          },
+          {
+            "question": "Alin ang pang-abay na pamanahon?",
+            "options": [
+              "ngayon",
+              "sa bahay",
+              "sa ilog",
+              "sa tabi ng puno"
+            ],
+            "correct_answer": "ngayon"
+          },
+          {
+            "question": "\"Naglaro kami sa parke.\" Ano ang pang-abay?",
+            "options": [
+              "sa parke",
+              "naglaro",
+              "kami",
+              "walang pang-abay"
+            ],
+            "correct_answer": "sa parke"
+          },
+          {
+            "question": "\"Pumasok ako kahapon.\" Ano ang pang-abay?",
+            "options": [
+              "kahapon",
+              "pumasok",
+              "ako",
+              "walang pang-abay"
+            ],
+            "correct_answer": "kahapon"
+          },
+          {
+            "question": "\"Natulog ang pusa sa ilalim ng mesa.\" Anong uri ng pang-abay ito?",
+            "options": [
+              "panlunan",
+              "pamanahon",
+              "pang-uri",
+              "pangngalan ng hayop"
+            ],
+            "correct_answer": "panlunan"
+          },
+          {
+            "question": "\"Kakain tayo mamayang gabi.\" Anong uri ng pang-abay ito?",
+            "options": [
+              "pamanahon",
+              "panlunan",
+              "pandiwa",
+              "pangngalan"
+            ],
+            "correct_answer": "pamanahon"
+          },
+          {
+            "question": "Punan: \"Nagsisimba kami ___.\" (pamanahon)",
+            "options": [
+              "tuwing Linggo",
+              "sa simbahan",
+              "sa bahay",
+              "sa palengke"
+            ],
+            "correct_answer": "tuwing Linggo"
+          },
+          {
+            "question": "Punan: \"Lumangoy ang isda ___.\" (panlunan)",
+            "options": [
+              "sa ilog",
+              "kahapon",
+              "bukas",
+              "mamaya"
+            ],
+            "correct_answer": "sa ilog"
+          },
+          {
+            "question": "Ano ang inilalarawan ng pang-abay?",
+            "options": [
+              "pandiwa (salitang kilos)",
+              "pangngalan lang",
+              "bantas",
+              "pamagat ng kuwento"
+            ],
+            "correct_answer": "pandiwa (salitang kilos)"
+          },
+          {
+            "question": "Alin ang may pang-abay na pamanahon?",
+            "options": [
+              "Bukas ay pupunta kami kay Lola.",
+              "Pupunta kami kay Lola.",
+              "Si Lola ay mabait.",
+              "Ang bahay ni Lola ay malaki at maganda."
+            ],
+            "correct_answer": "Bukas ay pupunta kami kay Lola."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌗 Science — Day and Night\n\nWhy do we have **day** and **night**? Because the **Earth spins**! 🌍\n\n## 🔄 Earth Spins (Rotates)\n- The Earth **turns around** like a top\n- One full spin takes **24 hours** (one day)\n\n## ☀️ Daytime\n- Our side of Earth **faces the Sun**\n- It is **bright** and **warm**\n\n## 🌙 Nighttime\n- Our side of Earth **faces away** from the Sun\n- It is **dark**; we may see the **Moon** and **stars**\n\n## 💡 The Sun Doesn't Move Across the Sky\nIt only **looks** like it moves because **we** are spinning!\n- Sun **rises** in the **east** and **sets** in the **west**\n\n**Key words:** rotate, spin, day, night, east, west",
+        "quiz": [
+          {
+            "question": "Why do we have day and night?",
+            "options": [
+              "the Earth spins",
+              "the Sun turns off",
+              "the Moon covers the Sun",
+              "clouds hide the Sun every evening"
+            ],
+            "correct_answer": "the Earth spins"
+          },
+          {
+            "question": "How long does Earth take to spin once?",
+            "options": [
+              "24 hours",
+              "1 hour",
+              "7 days",
+              "1 year"
+            ],
+            "correct_answer": "24 hours"
+          },
+          {
+            "question": "When it is daytime, our side of Earth is ___.",
+            "options": [
+              "facing the Sun",
+              "facing away from the Sun",
+              "under the sea",
+              "inside the Moon"
+            ],
+            "correct_answer": "facing the Sun"
+          },
+          {
+            "question": "When it is nighttime, our side of Earth is ___.",
+            "options": [
+              "facing away from the Sun",
+              "facing the Sun",
+              "very hot and bright",
+              "closer to the Sun than the other side"
+            ],
+            "correct_answer": "facing away from the Sun"
+          },
+          {
+            "question": "Where does the Sun rise?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Where does the Sun set?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "under the ground"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "What do we often see in the night sky?",
+            "options": [
+              "the Moon and stars",
+              "the Sun",
+              "rainbows",
+              "birds flying in the bright light"
+            ],
+            "correct_answer": "the Moon and stars"
+          },
+          {
+            "question": "What is it called when Earth spins?",
+            "options": [
+              "rotation",
+              "revolution",
+              "eclipse",
+              "season"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "Why does the Sun seem to move across the sky?",
+            "options": [
+              "because the Earth is spinning",
+              "because the Sun is walking",
+              "because the wind pushes it",
+              "because the clouds pull the Sun along the sky"
+            ],
+            "correct_answer": "because the Earth is spinning"
+          },
+          {
+            "question": "Which happens in the daytime?",
+            "options": [
+              "children go to school in sunlight",
+              "we sleep under the stars",
+              "owls hunt in the dark",
+              "we see the full Moon high up"
+            ],
+            "correct_answer": "children go to school in sunlight"
+          },
+          {
+            "question": "Is it daytime everywhere on Earth at the same time?",
+            "options": [
+              "No, one side has night",
+              "Yes, always",
+              "Only on Sundays",
+              "Only in the Philippines"
+            ],
+            "correct_answer": "No, one side has night"
+          },
+          {
+            "question": "What would happen if Earth stopped spinning?",
+            "options": [
+              "one side would stay day and one side night",
+              "nothing would change",
+              "it would rain forever",
+              "the Sun would disappear"
+            ],
+            "correct_answer": "one side would stay day and one side night"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🏘️ Makabansa — Kasaysayan ng Aming Komunidad\n\nAng bawat **komunidad** ay may **kasaysayan** — kung paano ito **nagsimula** at **nagbago**. 📜\n\n## 🔍 Paano Malalaman ang Kasaysayan?\n- **Magtanong** sa **lolo, lola** at matatanda\n- Tingnan ang **lumang larawan**\n- Bisitahin ang **munisipyo**, **simbahan** o **museo**\n- Basahin ang **marker** sa mga lumang gusali\n\n## 🔄 Mga Pagbabago sa Komunidad\n| Noon | Ngayon |\n|---|---|\n| Kubo at bahay na kahoy | Bahay na semento |\n| Kalesa at kalabaw | Jeep, tricycle, kotse |\n| Lampara | Ilaw na de-kuryente |\n| Sulat | Cellphone |\n\n## 💡 Bakit Mahalaga?\nPara **ipagmalaki** at **pahalagahan** ang ating komunidad.\n\n**Mahahalagang salita:** komunidad, kasaysayan, noon, ngayon",
+        "quiz": [
+          {
+            "question": "Ano ang kasaysayan ng komunidad?",
+            "options": [
+              "kung paano ito nagsimula at nagbago",
+              "ang pangalan ng kapitan lang",
+              "ang presyo ng bigas",
+              "ang listahan ng mga tindahan sa palengke"
+            ],
+            "correct_answer": "kung paano ito nagsimula at nagbago"
+          },
+          {
+            "question": "Sino ang mainam tanungin tungkol sa kasaysayan ng komunidad?",
+            "options": [
+              "lolo at lola",
+              "sanggol",
+              "bagong lipat na pusa",
+              "mga turistang dumaan lang kahapon"
+            ],
+            "correct_answer": "lolo at lola"
+          },
+          {
+            "question": "Ano ang makikita sa lumang larawan?",
+            "options": [
+              "itsura ng komunidad noon",
+              "itsura ng komunidad sa hinaharap",
+              "mga laro sa cellphone",
+              "mga bagong kotse ngayong taon"
+            ],
+            "correct_answer": "itsura ng komunidad noon"
+          },
+          {
+            "question": "Ano ang sasakyan noon?",
+            "options": [
+              "kalesa",
+              "eroplano",
+              "tren na de-kuryente",
+              "kotse na de-baterya"
+            ],
+            "correct_answer": "kalesa"
+          },
+          {
+            "question": "Ano ang ginagamit na ilaw noon?",
+            "options": [
+              "lampara",
+              "LED na ilaw",
+              "bombilya na de-kuryente",
+              "ilaw sa cellphone"
+            ],
+            "correct_answer": "lampara"
+          },
+          {
+            "question": "Ano ang ginagamit para makipag-usap sa malayo ngayon?",
+            "options": [
+              "cellphone",
+              "kalesa",
+              "lampara",
+              "kalabaw"
+            ],
+            "correct_answer": "cellphone"
+          },
+          {
+            "question": "Saan makikita ang marker na may kasaysayan?",
+            "options": [
+              "sa mga lumang gusali",
+              "sa loob ng ref",
+              "sa bulsa",
+              "sa ilalim ng kama"
+            ],
+            "correct_answer": "sa mga lumang gusali"
+          },
+          {
+            "question": "Ano ang bahay noon?",
+            "options": [
+              "kubo at bahay na kahoy",
+              "matataas na gusali na salamin",
+              "bahay na bakal",
+              "bahay sa ilalim ng dagat"
+            ],
+            "correct_answer": "kubo at bahay na kahoy"
+          },
+          {
+            "question": "Bakit mahalagang malaman ang kasaysayan ng komunidad?",
+            "options": [
+              "para ipagmalaki at pahalagahan ito",
+              "para pagtawanan ito",
+              "para kalimutan ito",
+              "walang dahilan, para lang may takdang-aralin"
+            ],
+            "correct_answer": "para ipagmalaki at pahalagahan ito"
+          },
+          {
+            "question": "Saan pwedeng bumisita para malaman ang kasaysayan?",
+            "options": [
+              "museo",
+              "sinehan",
+              "palaruan",
+              "tindahan ng laruan"
+            ],
+            "correct_answer": "museo"
+          },
+          {
+            "question": "Alin ang pagbabago mula noon hanggang ngayon?",
+            "options": [
+              "mula lampara naging de-kuryenteng ilaw",
+              "mula cellphone naging sulat",
+              "mula kotse naging kalesa",
+              "walang nagbago kailanman"
+            ],
+            "correct_answer": "mula lampara naging de-kuryenteng ilaw"
+          },
+          {
+            "question": "Paano maipapakita ang pagmamahal sa kasaysayan ng komunidad?",
+            "options": [
+              "alagaan ang mga lumang gusali",
+              "sulatan ang mga pader",
+              "sirain ang lumang simbahan",
+              "itapon ang mga lumang larawan"
+            ],
+            "correct_answer": "alagaan ang mga lumang gusali"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🎨 Computer — Drawing with Shapes and Colors\n\nWe can **draw pictures** on the computer using a **paint app**! 🖌️\n\n## 🧰 Paint Tools\n- **Shapes** — circle ⚪, square ⬜, triangle 🔺, line ➖\n- **Fill (paint bucket)** 🪣 — colors a whole shape\n- **Pencil / Brush** ✏️ — draw freely\n- **Eraser** 🧽 — remove mistakes\n- **Undo** ↩️ — go back one step\n\n## 🏠 Draw a House!\n1. **Square** for the house\n2. **Triangle** for the roof\n3. **Rectangle** for the door\n4. Use **fill** to color each part\n\n## 💾 Don't Forget\n**Save** your drawing with a good name!\n\n**Key words:** shapes, fill, brush, eraser, undo, save",
+        "quiz": [
+          {
+            "question": "Which tool colors a whole shape at once?",
+            "options": [
+              "fill (paint bucket)",
+              "eraser",
+              "pencil",
+              "undo button at the top of the screen"
+            ],
+            "correct_answer": "fill (paint bucket)"
+          },
+          {
+            "question": "Which tool removes mistakes?",
+            "options": [
+              "eraser",
+              "fill",
+              "brush",
+              "circle shape"
+            ],
+            "correct_answer": "eraser"
+          },
+          {
+            "question": "Which shape is best for a house roof?",
+            "options": [
+              "triangle",
+              "circle",
+              "line",
+              "oval"
+            ],
+            "correct_answer": "triangle"
+          },
+          {
+            "question": "Which shape is best for the sun?",
+            "options": [
+              "circle",
+              "triangle",
+              "square",
+              "rectangle"
+            ],
+            "correct_answer": "circle"
+          },
+          {
+            "question": "What does Undo do?",
+            "options": [
+              "goes back one step",
+              "saves the drawing",
+              "closes the app",
+              "prints the picture right away"
+            ],
+            "correct_answer": "goes back one step"
+          },
+          {
+            "question": "Which tool lets you draw freely?",
+            "options": [
+              "brush or pencil",
+              "fill",
+              "eraser",
+              "save"
+            ],
+            "correct_answer": "brush or pencil"
+          },
+          {
+            "question": "What should you do when you finish a drawing?",
+            "options": [
+              "save it with a good name",
+              "close it without saving",
+              "delete it",
+              "turn off the computer by pulling the plug"
+            ],
+            "correct_answer": "save it with a good name"
+          },
+          {
+            "question": "To draw a house, which shape is the main body?",
+            "options": [
+              "square",
+              "circle",
+              "star",
+              "heart"
+            ],
+            "correct_answer": "square"
+          },
+          {
+            "question": "You colored outside the line. What can you click?",
+            "options": [
+              "Undo",
+              "Save",
+              "Print",
+              "Exit"
+            ],
+            "correct_answer": "Undo"
+          },
+          {
+            "question": "What app do we use to draw on the computer?",
+            "options": [
+              "a paint app",
+              "a calculator",
+              "a music player",
+              "a clock"
+            ],
+            "correct_answer": "a paint app"
+          },
+          {
+            "question": "Which shape is good for a door?",
+            "options": [
+              "rectangle",
+              "circle",
+              "triangle",
+              "star"
+            ],
+            "correct_answer": "rectangle"
+          },
+          {
+            "question": "Why give your drawing a good name when saving?",
+            "options": [
+              "so you can find it later",
+              "so it gets lost",
+              "so it changes color",
+              "so it gets deleted by the computer right away"
+            ],
+            "correct_answer": "so you can find it later"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🤝 GMRC — Katapatan sa Kapuwa\n\nAng **katapatan** ay pagiging **totoo** sa **salita** at **gawa**. 💯\n\n## ✅ Paano Maging Matapat?\n- **Sabihin ang totoo** kahit mahirap\n- **Ibalik** ang hindi sa iyo\n- **Aminin** ang pagkakamali\n- **Huwag mangopya** sa pagsusulit\n- **Tuparin** ang pangako\n\n## 💡 Bakit Mahalaga?\n- **Pinagkakatiwalaan** ka ng iba\n- **Panatag** ang loob mo\n- Mas **masaya** at **payapa** ang samahan\n\n## 📖 Halimbawa\nNakapulot si Ana ng **pitaka** sa paaralan. **Ibinigay niya ito sa guro** para maibalik sa may-ari.\n\n**Mahahalagang salita:** katapatan, totoo, pagtitiwala",
+        "quiz": [
+          {
+            "question": "Ano ang katapatan?",
+            "options": [
+              "pagiging totoo sa salita at gawa",
+              "pagsisinungaling para hindi mapagalitan",
+              "pagtatago ng gamit ng iba",
+              "pangongopya sa katabi"
+            ],
+            "correct_answer": "pagiging totoo sa salita at gawa"
+          },
+          {
+            "question": "Nakapulot ka ng pera sa paaralan. Ano ang gagawin mo?",
+            "options": [
+              "ibigay sa guro",
+              "itago",
+              "ipambili ng kendi",
+              "ibulsa at huwag sabihin kahit kanino"
+            ],
+            "correct_answer": "ibigay sa guro"
+          },
+          {
+            "question": "Nabasag mo ang baso. Ano ang gagawin mo?",
+            "options": [
+              "aminin kay Nanay",
+              "itago ang bubog",
+              "sisihin ang kapatid",
+              "sabihing pusa ang nakabasag"
+            ],
+            "correct_answer": "aminin kay Nanay"
+          },
+          {
+            "question": "Ano ang dapat gawin sa pagsusulit?",
+            "options": [
+              "sagutan nang mag-isa",
+              "mangopya sa katabi",
+              "tingnan ang aklat nang palihim",
+              "itanong ang sagot sa kaibigan"
+            ],
+            "correct_answer": "sagutan nang mag-isa"
+          },
+          {
+            "question": "Nangako kang tutulong maglinis. Ano ang dapat gawin?",
+            "options": [
+              "tuparin ang pangako",
+              "kalimutan",
+              "magtago",
+              "sabihing may sakit ka kahit wala"
+            ],
+            "correct_answer": "tuparin ang pangako"
+          },
+          {
+            "question": "Bakit mahalaga ang katapatan?",
+            "options": [
+              "pinagkakatiwalaan ka ng iba",
+              "para mapagalitan",
+              "para mawalan ng kaibigan",
+              "walang dahilan"
+            ],
+            "correct_answer": "pinagkakatiwalaan ka ng iba"
+          },
+          {
+            "question": "Ano ang ginawa ni Ana sa napulot na pitaka?",
+            "options": [
+              "ibinigay sa guro",
+              "itinago",
+              "ginastos ang pera",
+              "itinapon"
+            ],
+            "correct_answer": "ibinigay sa guro"
+          },
+          {
+            "question": "Nahiram mo ang lapis ng kaklase. Ano ang gagawin mo pagkatapos?",
+            "options": [
+              "ibalik ito",
+              "itago",
+              "sirain",
+              "ibigay sa ibang kaklase"
+            ],
+            "correct_answer": "ibalik ito"
+          },
+          {
+            "question": "Ano ang nararamdaman ng taong matapat?",
+            "options": [
+              "panatag ang loob",
+              "takot palagi",
+              "nahihiya",
+              "nag-aalala buong araw"
+            ],
+            "correct_answer": "panatag ang loob"
+          },
+          {
+            "question": "Alin ang HINDI pagiging matapat?",
+            "options": [
+              "pagsisinungaling sa magulang",
+              "pag-amin sa pagkakamali",
+              "pagsasauli ng gamit",
+              "pagsasabi ng totoo"
+            ],
+            "correct_answer": "pagsisinungaling sa magulang"
+          },
+          {
+            "question": "Sobra ang sukli na ibinigay sa iyo ng tindera. Ano ang gagawin mo?",
+            "options": [
+              "ibalik ang sobra",
+              "itago ang sobra",
+              "bumili pa ng kendi",
+              "umalis agad nang hindi nagsasalita"
+            ],
+            "correct_answer": "ibalik ang sobra"
+          },
+          {
+            "question": "Ano ang mangyayari kung laging nagsisinungaling?",
+            "options": [
+              "hindi ka na paniniwalaan",
+              "mas dadami ang kaibigan",
+              "magiging masaya ang lahat",
+              "bibigyan ka ng premyo"
+            ],
+            "correct_answer": "hindi ka na paniniwalaan"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **Subject**: who or what\n- **Predicate**: what the subject does or is\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is the subject? \"The frog jumps.\"",
+            "options": [
+              "The frog",
+              "jumps",
+              "frog jumps",
+              "the end mark of the sentence"
+            ],
+            "correct_answer": "The frog"
+          },
+          {
+            "question": "What is the predicate? \"The frog jumps.\"",
+            "options": [
+              "jumps",
+              "The frog",
+              "The",
+              "The frog and the pond nearby"
+            ],
+            "correct_answer": "jumps"
+          },
+          {
+            "question": "What is the subject? \"Lito plays the guitar.\"",
+            "options": [
+              "Lito",
+              "plays the guitar",
+              "the guitar",
+              "plays"
+            ],
+            "correct_answer": "Lito"
+          },
+          {
+            "question": "What is the predicate? \"My dad fixes the fan.\"",
+            "options": [
+              "fixes the fan",
+              "My dad",
+              "the fan",
+              "My dad fixes"
+            ],
+            "correct_answer": "fixes the fan"
+          },
+          {
+            "question": "Which part tells who or what?",
+            "options": [
+              "subject",
+              "predicate",
+              "end mark",
+              "the action word in the middle"
+            ],
+            "correct_answer": "subject"
+          },
+          {
+            "question": "Which part tells what the subject does?",
+            "options": [
+              "predicate",
+              "subject",
+              "capital letter",
+              "title"
+            ],
+            "correct_answer": "predicate"
+          },
+          {
+            "question": "What is missing? \"Swims in the pool.\"",
+            "options": [
+              "subject",
+              "predicate",
+              "verb",
+              "the word pool"
+            ],
+            "correct_answer": "subject"
+          },
+          {
+            "question": "What is missing? \"The happy children.\"",
+            "options": [
+              "predicate",
+              "subject",
+              "noun",
+              "the word happy"
+            ],
+            "correct_answer": "predicate"
+          },
+          {
+            "question": "Which is a complete sentence?",
+            "options": [
+              "The sun shines.",
+              "The sun.",
+              "Shines brightly.",
+              "The sun and the clouds in the sky."
+            ],
+            "correct_answer": "The sun shines."
+          },
+          {
+            "question": "What is the subject? \"The red ball rolls away.\"",
+            "options": [
+              "The red ball",
+              "rolls away",
+              "away",
+              "red"
+            ],
+            "correct_answer": "The red ball"
+          },
+          {
+            "question": "What is the predicate? \"Ana sings a song.\"",
+            "options": [
+              "sings a song",
+              "Ana",
+              "a song",
+              "Ana sings"
+            ],
+            "correct_answer": "sings a song"
+          },
+          {
+            "question": "Which question helps you find the predicate?",
+            "options": [
+              "What does it do?",
+              "Who or what?",
+              "Where is it?",
+              "How many are there?"
+            ],
+            "correct_answer": "What does it do?"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **cm** for short things (ruler) · **m** for long things (meter stick, tape measure)\n- **1 m = 100 cm** · start at **0**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which unit is best for a crayon?",
+            "options": [
+              "centimeter",
+              "meter",
+              "liter",
+              "kilogram"
+            ],
+            "correct_answer": "centimeter"
+          },
+          {
+            "question": "Which unit is best for a basketball court?",
+            "options": [
+              "meter",
+              "centimeter",
+              "gram",
+              "cup"
+            ],
+            "correct_answer": "meter"
+          },
+          {
+            "question": "1 meter = ___ centimeters.",
+            "options": [
+              "100",
+              "10",
+              "1,000",
+              "50"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "A book is 25 cm long. A notebook is 20 cm. How much longer is the book?",
+            "options": [
+              "5 cm",
+              "45 cm",
+              "15 cm",
+              "25 cm"
+            ],
+            "correct_answer": "5 cm"
+          },
+          {
+            "question": "Where do you start measuring on a ruler?",
+            "options": [
+              "0",
+              "1",
+              "5",
+              "the end of the ruler"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "Which is the longest?",
+            "options": [
+              "2 m",
+              "100 cm",
+              "50 cm",
+              "10 cm"
+            ],
+            "correct_answer": "2 m"
+          },
+          {
+            "question": "A spoon is about how long?",
+            "options": [
+              "15 cm",
+              "15 m",
+              "150 m",
+              "1 cm"
+            ],
+            "correct_answer": "15 cm"
+          },
+          {
+            "question": "A classroom is about how long?",
+            "options": [
+              "8 m",
+              "8 cm",
+              "80 cm",
+              "800 m"
+            ],
+            "correct_answer": "8 m"
+          },
+          {
+            "question": "Which tool measures a short pencil?",
+            "options": [
+              "ruler",
+              "tape measure for walls",
+              "clock",
+              "weighing scale"
+            ],
+            "correct_answer": "ruler"
+          },
+          {
+            "question": "Two sticks are 40 cm and 35 cm. How long are they together?",
+            "options": [
+              "75 cm",
+              "5 cm",
+              "70 cm",
+              "85 cm"
+            ],
+            "correct_answer": "75 cm"
+          },
+          {
+            "question": "What does \"m\" stand for in length?",
+            "options": [
+              "meter",
+              "minute",
+              "month",
+              "mile"
+            ],
+            "correct_answer": "meter"
+          },
+          {
+            "question": "Which is shorter?",
+            "options": [
+              "30 cm",
+              "1 m",
+              "2 m",
+              "3 m"
+            ],
+            "correct_answer": "30 cm"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Panlunan**: Saan? (sa parke, sa bahay)\n- **Pamanahon**: Kailan? (kahapon, bukas, tuwing umaga)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pang-abay na panlunan?",
+            "options": [
+              "sa ilog",
+              "kahapon",
+              "ngayon",
+              "bukas ng umaga"
+            ],
+            "correct_answer": "sa ilog"
+          },
+          {
+            "question": "Alin ang pang-abay na pamanahon?",
+            "options": [
+              "tuwing umaga",
+              "sa bahay",
+              "sa paaralan",
+              "sa ilalim ng mesa"
+            ],
+            "correct_answer": "tuwing umaga"
+          },
+          {
+            "question": "\"Nag-aral ako kagabi.\" Ano ang pang-abay?",
+            "options": [
+              "kagabi",
+              "nag-aral",
+              "ako",
+              "walang pang-abay"
+            ],
+            "correct_answer": "kagabi"
+          },
+          {
+            "question": "\"Naglaro ang mga bata sa bakuran.\" Ano ang pang-abay?",
+            "options": [
+              "sa bakuran",
+              "naglaro",
+              "mga bata",
+              "walang pang-abay"
+            ],
+            "correct_answer": "sa bakuran"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng pamanahon?",
+            "options": [
+              "Kailan?",
+              "Saan?",
+              "Sino?",
+              "Ano ang kulay?"
+            ],
+            "correct_answer": "Kailan?"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng panlunan?",
+            "options": [
+              "Saan?",
+              "Kailan?",
+              "Ilan?",
+              "Bakit?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Punan: \"Pupunta kami sa Maynila ___.\" (pamanahon)",
+            "options": [
+              "sa Sabado",
+              "sa bus",
+              "sa kalye",
+              "sa tabi ng bahay"
+            ],
+            "correct_answer": "sa Sabado"
+          },
+          {
+            "question": "Punan: \"Nakita ko ang ibon ___.\" (panlunan)",
+            "options": [
+              "sa puno",
+              "kahapon",
+              "mamaya",
+              "ngayon"
+            ],
+            "correct_answer": "sa puno"
+          },
+          {
+            "question": "\"Bukas ay may pagsusulit.\" Anong uri ng pang-abay ang \"bukas\"?",
+            "options": [
+              "pamanahon",
+              "panlunan",
+              "pang-uri",
+              "pandiwa"
+            ],
+            "correct_answer": "pamanahon"
+          },
+          {
+            "question": "\"Kumain kami sa kusina.\" Anong uri ng pang-abay ang \"sa kusina\"?",
+            "options": [
+              "panlunan",
+              "pamanahon",
+              "pangngalan",
+              "pang-uri"
+            ],
+            "correct_answer": "panlunan"
+          },
+          {
+            "question": "Ano ang inilalarawan ng pang-abay?",
+            "options": [
+              "salitang kilos",
+              "bantas",
+              "pamagat",
+              "pangalan ng tao lang"
+            ],
+            "correct_answer": "salitang kilos"
+          },
+          {
+            "question": "Alin ang may pang-abay na panlunan?",
+            "options": [
+              "Natulog ang aso sa labas.",
+              "Natulog ang aso.",
+              "Ang aso ay puti.",
+              "Malaki at mabait ang aso namin."
+            ],
+            "correct_answer": "Natulog ang aso sa labas."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- Earth **spins** (rotates) once every **24 hours**\n- Facing the Sun = **day** · facing away = **night**\n- Sun rises in the **east**, sets in the **west**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "Earth spinning",
+              "the Sun going to sleep",
+              "clouds",
+              "the Moon moving in front of the Sun"
+            ],
+            "correct_answer": "Earth spinning"
+          },
+          {
+            "question": "How many hours does Earth take to spin once?",
+            "options": [
+              "24",
+              "12",
+              "7",
+              "365"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Our side of Earth faces the Sun. What time is it?",
+            "options": [
+              "daytime",
+              "nighttime",
+              "midnight",
+              "bedtime"
+            ],
+            "correct_answer": "daytime"
+          },
+          {
+            "question": "Our side faces away from the Sun. What time is it?",
+            "options": [
+              "nighttime",
+              "noon",
+              "morning",
+              "lunchtime"
+            ],
+            "correct_answer": "nighttime"
+          },
+          {
+            "question": "Which direction does the Sun come up from in the morning?",
+            "options": [
+              "east",
+              "west",
+              "north",
+              "south"
+            ],
+            "correct_answer": "east"
+          },
+          {
+            "question": "Where does the Sun set?",
+            "options": [
+              "west",
+              "east",
+              "north",
+              "south"
+            ],
+            "correct_answer": "west"
+          },
+          {
+            "question": "What is the spinning of Earth called?",
+            "options": [
+              "rotation",
+              "revolution",
+              "eclipse",
+              "season"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "What can we see at night?",
+            "options": [
+              "the Moon and stars",
+              "the Sun",
+              "a rainbow",
+              "a bright blue sky"
+            ],
+            "correct_answer": "the Moon and stars"
+          },
+          {
+            "question": "Why does the Sun look like it moves?",
+            "options": [
+              "Earth is spinning",
+              "the Sun walks",
+              "the wind blows it",
+              "the clouds pull it"
+            ],
+            "correct_answer": "Earth is spinning"
+          },
+          {
+            "question": "Which do we usually do at night?",
+            "options": [
+              "sleep",
+              "go to school",
+              "play under the Sun",
+              "eat lunch"
+            ],
+            "correct_answer": "sleep"
+          },
+          {
+            "question": "Is it night everywhere at the same time?",
+            "options": [
+              "No",
+              "Yes",
+              "Only in summer",
+              "Only on Mondays"
+            ],
+            "correct_answer": "No"
+          },
+          {
+            "question": "Which side of Earth has day?",
+            "options": [
+              "the side facing the Sun",
+              "the side facing away",
+              "the top only",
+              "the bottom only"
+            ],
+            "correct_answer": "the side facing the Sun"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Alamin ang kasaysayan: matatanda, lumang larawan, museo, marker\n- Noon: kubo, kalesa, lampara, sulat · Ngayon: semento, jeep, ilaw, cellphone\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang mainam tanungin tungkol sa nakaraan ng komunidad?",
+            "options": [
+              "lolo at lola",
+              "sanggol",
+              "tuta",
+              "bagong lipat na kapitbahay"
+            ],
+            "correct_answer": "lolo at lola"
+          },
+          {
+            "question": "Alin ang sinasakyan ng mga tao noon bago pa nagkaroon ng jeep?",
+            "options": [
+              "kalesa",
+              "eroplano",
+              "kotse na de-baterya",
+              "tren na de-kuryente"
+            ],
+            "correct_answer": "kalesa"
+          },
+          {
+            "question": "Ano ang ilaw noon?",
+            "options": [
+              "lampara",
+              "LED",
+              "flashlight na de-baterya",
+              "ilaw sa cellphone"
+            ],
+            "correct_answer": "lampara"
+          },
+          {
+            "question": "Ano ang gamit sa pakikipag-usap ngayon?",
+            "options": [
+              "cellphone",
+              "sulat na dala ng kalabaw",
+              "lampara",
+              "kalesa"
+            ],
+            "correct_answer": "cellphone"
+          },
+          {
+            "question": "Saan makikita ang mga lumang gamit ng komunidad?",
+            "options": [
+              "museo",
+              "sinehan",
+              "palaruan",
+              "tindahan ng laruan"
+            ],
+            "correct_answer": "museo"
+          },
+          {
+            "question": "Ano ang bahay noon?",
+            "options": [
+              "kubo",
+              "gusaling salamin",
+              "bahay na bakal",
+              "bahay sa ilalim ng dagat"
+            ],
+            "correct_answer": "kubo"
+          },
+          {
+            "question": "Ano ang marker?",
+            "options": [
+              "karatula na may kasaysayan ng lugar",
+              "laruan",
+              "pagkain",
+              "damit"
+            ],
+            "correct_answer": "karatula na may kasaysayan ng lugar"
+          },
+          {
+            "question": "Bakit inaalam ang kasaysayan ng komunidad?",
+            "options": [
+              "para pahalagahan ito",
+              "para kalimutan",
+              "para pagtawanan",
+              "walang dahilan"
+            ],
+            "correct_answer": "para pahalagahan ito"
+          },
+          {
+            "question": "Alin ang pagbabago sa komunidad?",
+            "options": [
+              "mula kalesa naging jeep",
+              "mula jeep naging kalesa",
+              "mula cellphone naging sulat",
+              "walang pagbabago"
+            ],
+            "correct_answer": "mula kalesa naging jeep"
+          },
+          {
+            "question": "Ano ang makikita sa lumang larawan?",
+            "options": [
+              "itsura ng komunidad noon",
+              "itsura ng komunidad sa 2050",
+              "video game",
+              "bagong kotse"
+            ],
+            "correct_answer": "itsura ng komunidad noon"
+          },
+          {
+            "question": "Paano alagaan ang lumang gusali ng komunidad?",
+            "options": [
+              "huwag itong sulatan o sirain",
+              "sulatan",
+              "gibain",
+              "magkalat dito"
+            ],
+            "correct_answer": "huwag itong sulatan o sirain"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang komunidad mo?",
+            "options": [
+              "ikuwento ang kasaysayan nito sa iba",
+              "itago ito",
+              "pagtawanan ito",
+              "kalimutan ito"
+            ],
+            "correct_answer": "ikuwento ang kasaysayan nito sa iba"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Shapes · Fill (paint bucket) · Brush/Pencil · Eraser · Undo\n- House: square + triangle roof + rectangle door\n- Save with a good name\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which tool colors inside a shape?",
+            "options": [
+              "fill (paint bucket)",
+              "eraser",
+              "undo",
+              "save button"
+            ],
+            "correct_answer": "fill (paint bucket)"
+          },
+          {
+            "question": "Which tool removes a mistake?",
+            "options": [
+              "eraser",
+              "fill",
+              "circle",
+              "print"
+            ],
+            "correct_answer": "eraser"
+          },
+          {
+            "question": "Which shape is best for a ball?",
+            "options": [
+              "circle",
+              "triangle",
+              "line",
+              "square"
+            ],
+            "correct_answer": "circle"
+          },
+          {
+            "question": "Which shape makes a good roof?",
+            "options": [
+              "triangle",
+              "circle",
+              "oval",
+              "heart"
+            ],
+            "correct_answer": "triangle"
+          },
+          {
+            "question": "What does Undo do?",
+            "options": [
+              "goes back one step",
+              "saves the picture",
+              "closes the app",
+              "prints the picture"
+            ],
+            "correct_answer": "goes back one step"
+          },
+          {
+            "question": "Which tool lets you draw any line you want?",
+            "options": [
+              "brush",
+              "fill",
+              "eraser",
+              "save"
+            ],
+            "correct_answer": "brush"
+          },
+          {
+            "question": "What should you do when your drawing is done?",
+            "options": [
+              "save it",
+              "delete it",
+              "close without saving",
+              "throw the mouse"
+            ],
+            "correct_answer": "save it"
+          },
+          {
+            "question": "Which shape is good for a window?",
+            "options": [
+              "square",
+              "star",
+              "heart",
+              "triangle"
+            ],
+            "correct_answer": "square"
+          },
+          {
+            "question": "Why give a good name to your saved drawing?",
+            "options": [
+              "so you can find it later",
+              "so it disappears",
+              "so it changes color",
+              "so it gets bigger"
+            ],
+            "correct_answer": "so you can find it later"
+          },
+          {
+            "question": "What app is used to draw?",
+            "options": [
+              "paint app",
+              "calculator",
+              "calendar",
+              "clock"
+            ],
+            "correct_answer": "paint app"
+          },
+          {
+            "question": "In your house drawing, which shape fits a tall front door?",
+            "options": [
+              "rectangle",
+              "circle",
+              "triangle",
+              "star"
+            ],
+            "correct_answer": "rectangle"
+          },
+          {
+            "question": "You filled the wrong color. What is the quickest fix?",
+            "options": [
+              "click Undo",
+              "turn off the computer",
+              "start over on paper",
+              "cry"
+            ],
+            "correct_answer": "click Undo"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Katapatan: totoo sa salita at gawa\n- Ibalik ang hindi sa iyo · aminin ang pagkakamali · huwag mangopya · tuparin ang pangako\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang katapatan?",
+            "options": [
+              "pagiging totoo",
+              "pagsisinungaling",
+              "pagtatago ng gamit",
+              "pangongopya"
+            ],
+            "correct_answer": "pagiging totoo"
+          },
+          {
+            "question": "Nakapulot ka ng relo sa palaruan. Ano ang gagawin mo?",
+            "options": [
+              "ibigay sa guro o may-ari",
+              "itago",
+              "ibenta",
+              "itapon sa basurahan sa labas ng paaralan"
+            ],
+            "correct_answer": "ibigay sa guro o may-ari"
+          },
+          {
+            "question": "Natapon mo ang gatas. Ano ang gagawin mo?",
+            "options": [
+              "aminin at linisin",
+              "sisihin ang aso",
+              "magtago",
+              "umalis"
+            ],
+            "correct_answer": "aminin at linisin"
+          },
+          {
+            "question": "Paano sumagot sa pagsusulit?",
+            "options": [
+              "mag-isa at tapat",
+              "mangopya",
+              "tumingin sa katabi",
+              "magtanong sa kaibigan"
+            ],
+            "correct_answer": "mag-isa at tapat"
+          },
+          {
+            "question": "Nangako kang dadalhin ang aklat bukas. Ano ang gagawin mo?",
+            "options": [
+              "dalhin ito",
+              "kalimutan",
+              "magdahilan",
+              "huwag nang pumasok"
+            ],
+            "correct_answer": "dalhin ito"
+          },
+          {
+            "question": "Bakit mabuti ang maging matapat?",
+            "options": [
+              "pinagkakatiwalaan ka",
+              "napapagalitan ka",
+              "nawawalan ka ng kaibigan",
+              "walang dahilan"
+            ],
+            "correct_answer": "pinagkakatiwalaan ka"
+          },
+          {
+            "question": "Sobra ang sukli mo. Ano ang gagawin mo?",
+            "options": [
+              "ibalik ang sobra",
+              "itago",
+              "bumili ng kendi",
+              "umalis"
+            ],
+            "correct_answer": "ibalik ang sobra"
+          },
+          {
+            "question": "Alin ang HINDI matapat?",
+            "options": [
+              "pagsisinungaling",
+              "pag-amin",
+              "pagsasauli",
+              "pagsasabi ng totoo"
+            ],
+            "correct_answer": "pagsisinungaling"
+          },
+          {
+            "question": "Ano ang nararamdaman ng matapat?",
+            "options": [
+              "panatag",
+              "takot",
+              "hiya",
+              "pag-aalala"
+            ],
+            "correct_answer": "panatag"
+          },
+          {
+            "question": "Hiniram mo ang krayola ni Ben. Ano ang gagawin mo pagkatapos?",
+            "options": [
+              "isauli ito",
+              "itago",
+              "sirain",
+              "ibigay sa iba"
+            ],
+            "correct_answer": "isauli ito"
+          },
+          {
+            "question": "Ano ang mangyayari kung lagi kang nagsisinungaling?",
+            "options": [
+              "hindi ka na paniniwalaan",
+              "dadami ang kaibigan",
+              "sasaya ang lahat",
+              "bibigyan ka ng premyo ng guro araw-araw"
+            ],
+            "correct_answer": "hindi ka na paniniwalaan"
+          },
+          {
+            "question": "Alin ang tapat na sagot sa guro?",
+            "options": [
+              "Hindi ko po natapos ang takdang-aralin.",
+              "Kinain po ng aso.",
+              "Nawala po ng hangin.",
+              "Wala pong ibinigay na takdang-aralin."
+            ],
+            "correct_answer": "Hindi ko po natapos ang takdang-aralin."
+          }
+        ]
+      }
+    }
+  }
+}

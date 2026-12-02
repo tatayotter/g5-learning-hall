@@ -1,0 +1,1616 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-03",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🐸 English — Words with Blends (CVCC and CCVC)\n\nWelcome back! It's **Term 3, Week 1**. Let's read some new word patterns! 🎉\n\n## 🔄 Review\nYou already know short words like **cat** (C-V-C) and **cake** (C-V-C-e).\n\n## 🧩 What Is a Blend?\nA **blend** is two consonants side by side. You can still hear **both** sounds.\n- **st** in **st**op\n- **fr** in **fr**og\n- **mp** in la**mp**\n\n## 🏁 Blends at the End (CVCC)\nThe word ends with two consonants.\n- **desk** → d-e-**sk**\n- **lamp** → l-a-**mp**\n- **sand** → s-a-**nd**\n\n## 🚀 Blends at the Start (CCVC)\nThe word starts with two consonants.\n- **frog** → **fr**-o-g\n- **stop** → **st**-o-p\n- **drum** → **dr**-u-m\n\n## 💡 Reading Tip\nSay each sound slowly, then push them together fast: **f-r-o-g → frog!**\n\n**Key words:** blend, consonant, vowel, CVCC, CCVC",
+        "quiz": [
+          {
+            "question": "Which word ends with a blend, like desk?",
+            "options": [
+              "lamp",
+              "frog",
+              "cat"
+            ],
+            "correct_answer": "lamp"
+          },
+          {
+            "question": "Which word starts with a blend, like frog?",
+            "options": [
+              "drum",
+              "sun",
+              "hand"
+            ],
+            "correct_answer": "drum"
+          },
+          {
+            "question": "You sit at it to write and draw. Which word is it?",
+            "options": [
+              "desk",
+              "dusk",
+              "disk"
+            ],
+            "correct_answer": "desk"
+          },
+          {
+            "question": "What are the last two letters of \"lamp\"?",
+            "options": [
+              "la",
+              "mp",
+              "am"
+            ],
+            "correct_answer": "mp"
+          },
+          {
+            "question": "Which blend do you hear at the start of \"stop\"?",
+            "options": [
+              "sp",
+              "op",
+              "st"
+            ],
+            "correct_answer": "st"
+          },
+          {
+            "question": "Which word does NOT have a blend?",
+            "options": [
+              "hand",
+              "milk",
+              "cat"
+            ],
+            "correct_answer": "cat"
+          },
+          {
+            "question": "\"sand\" becomes \"send\". What changed?",
+            "options": [
+              "a became e",
+              "s became b",
+              "d became t"
+            ],
+            "correct_answer": "a became e"
+          },
+          {
+            "question": "The ___ hops onto the lily pad.",
+            "options": [
+              "flag",
+              "frog",
+              "from"
+            ],
+            "correct_answer": "frog"
+          },
+          {
+            "question": "Which word has the CCVC pattern?",
+            "options": [
+              "bump",
+              "drum",
+              "mat"
+            ],
+            "correct_answer": "drum"
+          },
+          {
+            "question": "Which two words BOTH end with \"nd\"?",
+            "options": [
+              "hand, pond",
+              "hand, sink",
+              "pond, lamp"
+            ],
+            "correct_answer": "hand, pond"
+          },
+          {
+            "question": "Which word has a blend at the start AND at the end?",
+            "options": [
+              "stop",
+              "stamp",
+              "lamp"
+            ],
+            "correct_answer": "stamp"
+          },
+          {
+            "question": "Read: \"The crab is on the sand.\" Which word starts with a blend?",
+            "options": [
+              "sand",
+              "crab",
+              "the"
+            ],
+            "correct_answer": "crab"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔢 Mathematics — Missing Numbers, Odd and Even\n\nWelcome back to **Term 3, Week 1**! Let's be number detectives. 🕵️\n\n## 🔄 Review\nMultiplying and dividing are partners:\n- **3 × 4 = 12**, so **12 ÷ 4 = 3**\n\n## ❓ Finding the Missing Number\nUse the times tables of **2, 3, 4, 5 and 10**.\n- **4 × ? = 20** → think \"4 times what makes 20?\" → **5**\n- **? ÷ 5 = 2** → think \"what number split into 5 groups gives 2?\" → **10** (because 2 × 5 = 10)\n\n## ⚖️ Odd or Even?\nDivide the number by **2**.\n- **Even** → nothing is left over. **8 ÷ 2 = 4** ✅\n- **Odd** → **1** is left over. **7 ÷ 2 = 3, 1 left** 🔸\n- Even numbers end in **0, 2, 4, 6, 8**.\n\n## 💰 Money Problem\nA notebook costs **₱10**. You have **₱40**. How many notebooks? **40 ÷ 10 = 4** notebooks.\n\n**Key words:** missing number, divide, odd, even, left over",
+        "quiz": [
+          {
+            "question": "4 × ? = 20. What is the missing number?",
+            "options": [
+              "4",
+              "5",
+              "6"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "? × 3 = 18. What is the missing number?",
+            "options": [
+              "6",
+              "5",
+              "15"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "30 ÷ ? = 3. What is the missing number?",
+            "options": [
+              "3",
+              "27",
+              "10"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "? ÷ 5 = 4. What is the missing number?",
+            "options": [
+              "9",
+              "20",
+              "1"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "2 × ? = 14. What is the missing number?",
+            "options": [
+              "12",
+              "16",
+              "7"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Which number is even?",
+            "options": [
+              "15",
+              "16",
+              "19"
+            ],
+            "correct_answer": "16"
+          },
+          {
+            "question": "Is 9 odd or even?",
+            "options": [
+              "Odd, 1 is left over",
+              "Even, 1 is left over",
+              "Even, it splits in two"
+            ],
+            "correct_answer": "Odd, 1 is left over"
+          },
+          {
+            "question": "Mia puts 12 pencils equally into 4 cups. How many pencils go in each cup?",
+            "options": [
+              "3",
+              "8",
+              "16"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Ben pays ₱50 for stickers that cost ₱10 each. How many stickers does he get?",
+            "options": [
+              "40",
+              "5",
+              "60"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Which number sentence is TRUE?",
+            "options": [
+              "3 × 4 = 16",
+              "10 ÷ 2 = 4",
+              "5 × 4 = 20"
+            ],
+            "correct_answer": "5 × 4 = 20"
+          },
+          {
+            "question": "Lea shares 11 candies with 1 friend so they get the same. What happens?",
+            "options": [
+              "Each gets 6, and 0 is left",
+              "Each gets 5, and 1 is left",
+              "Each gets 4, and 3 are left"
+            ],
+            "correct_answer": "Each gets 5, and 1 is left"
+          },
+          {
+            "question": "? × 10 = 70. What is the missing number?",
+            "options": [
+              "60",
+              "80",
+              "7"
+            ],
+            "correct_answer": "7"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🚂 Filipino — Mga Salitang May Klaster (KKP)\n\nMaligayang pagbabalik! **Term 3, Week 1** na. Magbasa tayo ng bagong uri ng salita! 🎉\n\n## 🔄 Balik-Aral\nAlam mo na ang pantig na **ba**, **ka**, **ma** (katinig + patinig).\n\n## 🧩 Ano ang Klaster?\nAng **klaster** ay **dalawang katinig** na magkasunod sa iisang pantig. Naririnig natin ang **dalawang tunog**.\n- **pl** → **pla**-to, **plan**-tsa\n- **tr** → **tren**, **trak**\n- **bl** → **blo**-ke\n- **gr** → **gri**-po\n- **pr** → **pru**-tas\n\n## ✂️ Pagpapantig\nHindi pinaghihiwalay ang klaster.\n- **pla-to** ✅ (hindi p-la-to)\n- **blo-ke** ✅\n- **trak** → **isang** pantig lang!\n\n## 💡 Tip sa Pagbasa\nBigkasin nang mabilis ang dalawang katinig: **t-r → tr → tren!**\n\n**Mahahalagang salita:** klaster, katinig, patinig, pantig",
+        "quiz": [
+          {
+            "question": "Aling salita ang may klaster na \"pl\"?",
+            "options": [
+              "plato",
+              "pato",
+              "palay"
+            ],
+            "correct_answer": "plato"
+          },
+          {
+            "question": "Ilang pantig ang salitang \"plantsa\"?",
+            "options": [
+              "3",
+              "2",
+              "4"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Aling salita ang nagsisimula sa klaster na \"tr\"?",
+            "options": [
+              "tela",
+              "tasa",
+              "tren"
+            ],
+            "correct_answer": "tren"
+          },
+          {
+            "question": "Paano papantigin ang salitang \"bloke\"?",
+            "options": [
+              "blo-ke",
+              "b-lo-ke",
+              "bl-oke"
+            ],
+            "correct_answer": "blo-ke"
+          },
+          {
+            "question": "Anong klaster ang nasa simula ng \"gripo\"?",
+            "options": [
+              "gi",
+              "gr",
+              "ri"
+            ],
+            "correct_answer": "gr"
+          },
+          {
+            "question": "Sumakay kami sa ___ papuntang Maynila.",
+            "options": [
+              "tren",
+              "turo",
+              "tali"
+            ],
+            "correct_answer": "tren"
+          },
+          {
+            "question": "Aling salita ang WALANG klaster?",
+            "options": [
+              "braso",
+              "bahay",
+              "prutas"
+            ],
+            "correct_answer": "bahay"
+          },
+          {
+            "question": "Aling salita ang may klaster na \"pr\"?",
+            "options": [
+              "puno",
+              "pera",
+              "prutas"
+            ],
+            "correct_answer": "prutas"
+          },
+          {
+            "question": "Ilang pantig ang salitang \"trak\"?",
+            "options": [
+              "1",
+              "2",
+              "3"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "Alin ang tamang baybay ng gamit na pang-unat ng damit?",
+            "options": [
+              "palantsa",
+              "plantsa",
+              "plansta"
+            ],
+            "correct_answer": "plantsa"
+          },
+          {
+            "question": "\"Kumain si Lito ng prutas.\" Aling salita ang may klaster?",
+            "options": [
+              "Lito",
+              "kumain",
+              "prutas"
+            ],
+            "correct_answer": "prutas"
+          },
+          {
+            "question": "Aling pangkat ang puro salitang may klaster?",
+            "options": [
+              "plato, puno, gripo",
+              "plato, tren, gripo",
+              "bata, tren, gripo"
+            ],
+            "correct_answer": "plato, tren, gripo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🛝 Science — Ramps, Pulleys and Wedges\n\nWelcome back to **Term 3, Week 1**! Last time we met the **lever** and the **wheel and axle**. Today we meet three more **simple machines**. 🔧\n\n## 🛝 Inclined Plane (Ramp)\nA **slanted surface** that helps us move things up or down.\n- Examples: a **ramp**, a **slide**, a wheelchair ramp\n- A **long, gentle** ramp needs **less push** than a short, steep one.\n\n## 🏳️ Pulley\nA **wheel with a rope** around it. Pull **down** to lift something **up**!\n- Examples: a **flagpole rope**, a **well bucket**, window blinds\n\n## 🪓 Wedge\nA tool with a **thin, sharp edge** that pushes things **apart**.\n- Examples: a **knife**, an **axe**, a **doorstop**, the tip of a nail\n\n## 💡 Why Use Simple Machines?\nAll simple machines make work **easier**. They do not make things lighter, but they help us **push, pull or lift** with less effort.\n\n**Key words:** simple machine, inclined plane, ramp, pulley, wedge",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Is it a ramp, pulley or wedge?",
+          "steps": [
+            {
+              "label": "Is it a slanted surface?",
+              "detail": "Yes → inclined plane (ramp, slide)"
+            },
+            {
+              "label": "Is there a wheel with a rope?",
+              "detail": "Yes → pulley (flagpole, well)"
+            },
+            {
+              "label": "Is there a thin, sharp edge?",
+              "detail": "Yes → wedge (knife, axe, doorstop)"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "A ramp is which simple machine?",
+            "options": [
+              "inclined plane",
+              "pulley",
+              "wedge"
+            ],
+            "correct_answer": "inclined plane"
+          },
+          {
+            "question": "The rope that lifts a flag up the flagpole uses a ___.",
+            "options": [
+              "wedge",
+              "pulley",
+              "lever"
+            ],
+            "correct_answer": "pulley"
+          },
+          {
+            "question": "A knife cuts bread because its thin edge is a ___.",
+            "options": [
+              "pulley",
+              "wheel",
+              "wedge"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "Why do people use a ramp to move a heavy box onto a truck?",
+            "options": [
+              "It makes the push easier",
+              "It makes the box lighter",
+              "It makes the box smaller"
+            ],
+            "correct_answer": "It makes the push easier"
+          },
+          {
+            "question": "Which part of a nail works like a wedge?",
+            "options": [
+              "the flat head",
+              "the pointed tip",
+              "the round middle"
+            ],
+            "correct_answer": "the pointed tip"
+          },
+          {
+            "question": "Which one is an inclined plane?",
+            "options": [
+              "slide",
+              "doorstop",
+              "flag rope"
+            ],
+            "correct_answer": "slide"
+          },
+          {
+            "question": "A bucket is pulled up from a well with a rope and a wheel. This is a ___.",
+            "options": [
+              "ramp",
+              "pulley",
+              "wedge"
+            ],
+            "correct_answer": "pulley"
+          },
+          {
+            "question": "A doorstop keeps the door open. What simple machine is it?",
+            "options": [
+              "wedge",
+              "pulley",
+              "ramp"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "Which ramp makes pushing a cart up EASIER?",
+            "options": [
+              "a short, steep ramp",
+              "a long, gentle ramp",
+              "no ramp at all"
+            ],
+            "correct_answer": "a long, gentle ramp"
+          },
+          {
+            "question": "You pull DOWN on a flagpole rope. Which way does the flag go?",
+            "options": [
+              "down",
+              "up",
+              "sideways"
+            ],
+            "correct_answer": "up"
+          },
+          {
+            "question": "What do ALL simple machines do?",
+            "options": [
+              "make work easier",
+              "make things heavier",
+              "make work slower"
+            ],
+            "correct_answer": "make work easier"
+          },
+          {
+            "question": "Which tool uses a wedge to split wood?",
+            "options": [
+              "ramp",
+              "axe",
+              "pulley"
+            ],
+            "correct_answer": "axe"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🤝 Makabansa — Mga Paraan ng Pakikilahok sa Komunidad\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Natutunan natin na ang **pakikilahok** ay pagiging aktibong bahagi ng komunidad. Ngayon, alamin natin **kung paano** tayo makikilahok! 🏘️\n\n## 🧹 Bayanihan sa Paglilinis\nSama-samang paglilinis ng **kalye, plaza o paaralan**. Halimbawa: pagsali sa **Oplan Linis** ng barangay.\n\n## 🏛️ Pagdalo sa Pulong ng Barangay\nKasama ang pamilya, nakikinig tayo sa mga **plano** para sa komunidad sa **barangay hall**.\n\n## 🌳 Mga Proyektong Pangkapaligiran\n- **Pagtatanim** ng puno at halaman\n- **Paghihiwalay** ng basura\n- **Pagtitipid** ng tubig at kuryente\n\n## 🙂 Paggalang sa Kapuwa\nPakikinig at paggalang sa **opinyon** at **karapatan** ng iba, kahit iba ang iniisip nila.\n\n## 💡 Tandaan\nKahit **bata** ka pa, may maitutulong ka! Ang maliit na tulong ay mahalaga.\n\n**Mahahalagang salita:** pakikilahok, bayanihan, komunidad, barangay",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng bayanihan sa komunidad?",
+            "options": [
+              "Sama-samang paglilinis ng kalye",
+              "Pagtatapon ng basura sa ilog",
+              "Paglalaro habang may pulong-bayan"
+            ],
+            "correct_answer": "Sama-samang paglilinis ng kalye"
+          },
+          {
+            "question": "Paano makikilahok ang bata sa Oplan Linis ng barangay?",
+            "options": [
+              "Manonood lamang sa loob ng bahay",
+              "Tutulong sa pagpulot ng kalat",
+              "Magkakalat pa sa daan"
+            ],
+            "correct_answer": "Tutulong sa pagpulot ng kalat"
+          },
+          {
+            "question": "Sumama si Ana sa pamilya sa pulong ng barangay. Ano ang ipinakita niya?",
+            "options": [
+              "pagsuway",
+              "pakikilahok",
+              "pagtatago"
+            ],
+            "correct_answer": "pakikilahok"
+          },
+          {
+            "question": "Alin ang proyektong pangkapaligiran?",
+            "options": [
+              "Pagsunog ng plastik",
+              "Pagtatanim ng puno",
+              "Pagputol ng puno"
+            ],
+            "correct_answer": "Pagtatanim ng puno"
+          },
+          {
+            "question": "Iba ang opinyon ng kapitbahay mo. Ano ang tamang gawin?",
+            "options": [
+              "Pagtawanan ang sinabi niya",
+              "Huwag na siyang kausapin",
+              "Igalang ang kaniyang opinyon"
+            ],
+            "correct_answer": "Igalang ang kaniyang opinyon"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikilahok sa komunidad?",
+            "options": [
+              "Gumaganda ang ating lugar",
+              "Para tayo lang ang masaya",
+              "Para hindi tayo mapagod"
+            ],
+            "correct_answer": "Gumaganda ang ating lugar"
+          },
+          {
+            "question": "Alin ang HINDI pakikilahok?",
+            "options": [
+              "Pag-iwas sa gawaing-bayan",
+              "Pagtulong sa pagtatanim",
+              "Pagdalo sa pulong-barangay"
+            ],
+            "correct_answer": "Pag-iwas sa gawaing-bayan"
+          },
+          {
+            "question": "Nagkaroon ng baha sa kabilang barangay. Paano makatutulong ang bata?",
+            "options": [
+              "Maglaro sa tubig-baha",
+              "Magbigay ng lumang damit",
+              "Magtapon ng basura sa kanal"
+            ],
+            "correct_answer": "Magbigay ng lumang damit"
+          },
+          {
+            "question": "Ano ang tawag sa sama-samang pagtutulungan ng mga tao?",
+            "options": [
+              "kanya-kanya",
+              "pag-aaway",
+              "bayanihan"
+            ],
+            "correct_answer": "bayanihan"
+          },
+          {
+            "question": "Nakita ni Ben na sira ang ilaw sa daan. Ano ang dapat niyang gawin?",
+            "options": [
+              "Sabihin sa magulang",
+              "Batuhin pa ang ilaw",
+              "Hayaan na lang ito"
+            ],
+            "correct_answer": "Sabihin sa magulang"
+          },
+          {
+            "question": "Saan karaniwang ginaganap ang pulong ng barangay?",
+            "options": [
+              "sa sinehan",
+              "sa barangay hall",
+              "sa palengke ng bayan"
+            ],
+            "correct_answer": "sa barangay hall"
+          },
+          {
+            "question": "Alin ang pinakamabuting paraan ng bata para makatulong sa komunidad?",
+            "options": [
+              "Maghintay munang lumaki",
+              "Iwan ang gawain sa iba",
+              "Sumunod at tumulong agad"
+            ],
+            "correct_answer": "Sumunod at tumulong agad"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 💬 Computer — Being Kind Online\n\nWelcome back to **Term 3, Week 1**! We know how to stay **safe** online. Now let's learn to be **kind** online too. 💛\n\n## 🙂 Real People, Real Feelings\nThe people we chat with or play with online are **real people**. Mean words **hurt** online just like in person.\n\n## ✨ Good Digital Manners\n- Say **please** and **thank you**\n- Write **nice** comments, like \"Nice drawing!\"\n- Do **not** type in ALL CAPS. It feels like **shouting**.\n- **Ask first** before you share a photo of a friend.\n\n## 📱 Sharing a Device\n- **Take turns** with brothers, sisters and classmates\n- **Close your apps** and log out when you are done\n\n## 🚩 If Someone Is Mean\n1. **Stop** — do not reply with mean words.\n2. **Tell** a trusted grown-up right away.\n\n## 💡 The Golden Rule\nTreat others online the way you want to be treated!\n\n**Key words:** kind, manners, polite, share, trusted grown-up",
+        "quiz": [
+          {
+            "question": "A classmate posts a silly photo of you that you don't like. What should you do?",
+            "options": [
+              "Tell a grown-up",
+              "Post a mean reply",
+              "Share it with more kids"
+            ],
+            "correct_answer": "Tell a grown-up"
+          },
+          {
+            "question": "Which message is polite?",
+            "options": [
+              "You are so slow, go away!",
+              "Thank you for helping me!",
+              "Nobody likes your drawing!"
+            ],
+            "correct_answer": "Thank you for helping me!"
+          },
+          {
+            "question": "You share a tablet with your sister. What is polite?",
+            "options": [
+              "Take turns and ask nicely",
+              "Grab it when she is not looking",
+              "Hide it from her"
+            ],
+            "correct_answer": "Take turns and ask nicely"
+          },
+          {
+            "question": "Someone online says unkind things to you. What should you do?",
+            "options": [
+              "Say unkind things back",
+              "Stop and tell a grown-up",
+              "Keep it a secret from all"
+            ],
+            "correct_answer": "Stop and tell a grown-up"
+          },
+          {
+            "question": "What are good manners on a video call with Lola?",
+            "options": [
+              "Walk away while she talks",
+              "Look at her and listen",
+              "Shout so she can hear you"
+            ],
+            "correct_answer": "Look at her and listen"
+          },
+          {
+            "question": "Typing in ALL CAPITAL LETTERS can feel like ___.",
+            "options": [
+              "singing",
+              "shouting",
+              "whispering"
+            ],
+            "correct_answer": "shouting"
+          },
+          {
+            "question": "Before sharing a photo of a friend, you should ___.",
+            "options": [
+              "ask your friend first",
+              "add a funny drawing",
+              "send it to everyone"
+            ],
+            "correct_answer": "ask your friend first"
+          },
+          {
+            "question": "Is it okay to say mean things online because no one can see you?",
+            "options": [
+              "No, words still hurt",
+              "Yes, no one is watching",
+              "Yes, it is only a game"
+            ],
+            "correct_answer": "No, words still hurt"
+          },
+          {
+            "question": "Your friend lost a game and feels sad. Which kind message can you send?",
+            "options": [
+              "You lost again, haha!",
+              "Good try! Let's play again!",
+              "You are not good at this!"
+            ],
+            "correct_answer": "Good try! Let's play again!"
+          },
+          {
+            "question": "After using the shared school computer, you should ___.",
+            "options": [
+              "close your apps and log out",
+              "leave everything open",
+              "change the wallpaper"
+            ],
+            "correct_answer": "close your apps and log out"
+          },
+          {
+            "question": "Which rule is the SAME online and in person?",
+            "options": [
+              "Talk loudly to others",
+              "Be kind to others",
+              "Run around the room"
+            ],
+            "correct_answer": "Be kind to others"
+          },
+          {
+            "question": "What does it mean to be kind online?",
+            "options": [
+              "Use nice words in chats",
+              "Use any words you like",
+              "Only chat with strangers"
+            ],
+            "correct_answer": "Use nice words in chats"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏘️ GMRC — Pakikilahok ng Pamilya sa Pamayanan\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang bawat **pamilya** ay may maitutulong sa **pamayanan**. 💛\n\n## 👨‍👩‍👧 Paano Nakikilahok ang Pamilya?\n- **Pagboto** ng mga magulang sa halalan para pumili ng mabuting pinuno\n- **Pagdalo** sa pulong-barangay\n- **Pagsali** sa **Oplan Linis** at pagtatanim ng puno\n- **Pagtulong** sa mga nasalanta ng bagyo, baha o sunog\n\n## ⚖️ Ano ang Pananagutan?\nAng **pananagutan** ay ang **pagtupad sa tungkulin**. Lahat tayo, pati ang mga bata, ay may tungkulin sa ating pamayanan.\n\n## 🧒 Ang Maitutulong Mo\n- **Sumama** sa gawain ng pamilya\n- **Ihiwalay** ang basura sa bahay\n- **Sumunod** sa alituntunin ng barangay\n\n## 💡 Tandaan\nKapag **tulong-tulong** ang bawat pamilya, **uunlad** ang pamayanan!\n\n**Mahahalagang salita:** pamilya, pamayanan, pananagutan, malasakit",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng pakikilahok ng pamilya sa barangay?",
+            "options": [
+              "Pananatili lang sa bahay",
+              "Pagdalo sa pulong-barangay",
+              "Pagtatapon ng basura sa ilog"
+            ],
+            "correct_answer": "Pagdalo sa pulong-barangay"
+          },
+          {
+            "question": "Ano ang ginagawa ng mga magulang tuwing halalan?",
+            "options": [
+              "natutulog",
+              "bumoboto",
+              "naglalaro"
+            ],
+            "correct_answer": "bumoboto"
+          },
+          {
+            "question": "Ano ang Oplan Linis ng barangay?",
+            "options": [
+              "Paligsahan sa pagkanta",
+              "Sama-samang paglilinis",
+              "Pagbebenta ng pagkain"
+            ],
+            "correct_answer": "Sama-samang paglilinis"
+          },
+          {
+            "question": "Bakit dapat tumulong ang bawat pamilya sa pamayanan?",
+            "options": [
+              "Para mapuri lamang",
+              "Lahat ay may pananagutan",
+              "Dahil may bayad ito"
+            ],
+            "correct_answer": "Lahat ay may pananagutan"
+          },
+          {
+            "question": "Nagbabantay si Tatay sa barangay tuwing gabi. Ano ang ipinakikita niya?",
+            "options": [
+              "malasakit sa pamayanan",
+              "pagiging tamad sa gawain",
+              "pag-iwas sa kapitbahay"
+            ],
+            "correct_answer": "malasakit sa pamayanan"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa gawain ng pamilya para sa pamayanan?",
+            "options": [
+              "Manood ng TV habang abala sila",
+              "Sumama sa pagtatanim nila",
+              "Magreklamo sa gawain"
+            ],
+            "correct_answer": "Sumama sa pagtatanim nila"
+          },
+          {
+            "question": "Alin ang tamang ugali sa bahay?",
+            "options": [
+              "Paghahalo ng lahat ng basura",
+              "Paghihiwalay ng basura",
+              "Pagsunog ng basura sa kalye"
+            ],
+            "correct_answer": "Paghihiwalay ng basura"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang pamilyang tutulong sa pamayanan?",
+            "options": [
+              "Magiging marumi ang paligid",
+              "Mas gaganda ang paligid",
+              "Mas lilinis ang paligid"
+            ],
+            "correct_answer": "Magiging marumi ang paligid"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pananagutan?",
+            "options": [
+              "Pag-iwas sa trabaho",
+              "Pagsisi sa ibang tao",
+              "Pagtupad sa tungkulin"
+            ],
+            "correct_answer": "Pagtupad sa tungkulin"
+          },
+          {
+            "question": "May feeding program sa barangay. Paano makatutulong ang inyong pamilya?",
+            "options": [
+              "Magbigay ng gulay na tanim",
+              "Kumain lang nang marami",
+              "Huwag pansinin ang programa"
+            ],
+            "correct_answer": "Magbigay ng gulay na tanim"
+          },
+          {
+            "question": "Sino ang dapat makilahok sa pagpapaganda ng pamayanan?",
+            "options": [
+              "ang kapitan lamang",
+              "ang bawat pamilya",
+              "ang mga guro lamang"
+            ],
+            "correct_answer": "ang bawat pamilya"
+          },
+          {
+            "question": "May paparating na bagyo. Alin ang pinakamabuting gawin ng pamilya?",
+            "options": [
+              "Mag-ipon para sa sarili lang",
+              "Tulungan ang kapitbahay maghanda",
+              "Huwag nang makinig sa balita"
+            ],
+            "correct_answer": "Tulungan ang kapitbahay maghanda"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- Blends: two consonants, two sounds (**st**op, **fr**og)\n- CVCC words end with a blend (de**sk**, la**mp**)\n- CCVC words start with a blend (**dr**um, **sw**im)\n\nGreat reading this week! 🌟",
+        "quiz": [
+          {
+            "question": "Which word ends with a blend?",
+            "options": [
+              "milk",
+              "slip",
+              "pig"
+            ],
+            "correct_answer": "milk"
+          },
+          {
+            "question": "Which word begins with a blend?",
+            "options": [
+              "tent",
+              "plum",
+              "rug"
+            ],
+            "correct_answer": "plum"
+          },
+          {
+            "question": "Which blend is at the end of \"nest\"?",
+            "options": [
+              "ne",
+              "es",
+              "st"
+            ],
+            "correct_answer": "st"
+          },
+          {
+            "question": "Which blend is at the start of \"flag\"?",
+            "options": [
+              "fl",
+              "ag",
+              "fa"
+            ],
+            "correct_answer": "fl"
+          },
+          {
+            "question": "Which word rhymes with \"tent\"?",
+            "options": [
+              "bed",
+              "bent",
+              "bell"
+            ],
+            "correct_answer": "bent"
+          },
+          {
+            "question": "Put the cup on the ___. Which CVCC word fits?",
+            "options": [
+              "desk",
+              "dog",
+              "drip"
+            ],
+            "correct_answer": "desk"
+          },
+          {
+            "question": "Which word does NOT start with a blend?",
+            "options": [
+              "sled",
+              "trip",
+              "mop"
+            ],
+            "correct_answer": "mop"
+          },
+          {
+            "question": "Which word has the CCVC pattern?",
+            "options": [
+              "swim",
+              "jump",
+              "hat"
+            ],
+            "correct_answer": "swim"
+          },
+          {
+            "question": "\"lamp\" becomes \"lump\". What changed?",
+            "options": [
+              "l became j",
+              "a became u",
+              "p became s"
+            ],
+            "correct_answer": "a became u"
+          },
+          {
+            "question": "Which group has ONLY words that start with a blend?",
+            "options": [
+              "frog, lamp, desk",
+              "milk, hand, sun",
+              "frog, slip, drum"
+            ],
+            "correct_answer": "frog, slip, drum"
+          },
+          {
+            "question": "Which word has a blend at the start AND the end?",
+            "options": [
+              "trip",
+              "trust",
+              "tent"
+            ],
+            "correct_answer": "trust"
+          },
+          {
+            "question": "Read: \"Glen held the black flag.\" How many words start with a blend?",
+            "options": [
+              "1",
+              "2",
+              "3"
+            ],
+            "correct_answer": "3"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- Find missing numbers with the 2, 3, 4, 5 and 10 tables\n- **Even** numbers: nothing left over when divided by 2\n- **Odd** numbers: 1 left over when divided by 2\n\nAwesome number detective work! 🌟",
+        "quiz": [
+          {
+            "question": "5 × ? = 35. What is the missing number?",
+            "options": [
+              "6",
+              "7",
+              "30"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "? × 4 = 24. What is the missing number?",
+            "options": [
+              "20",
+              "28",
+              "6"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "40 ÷ ? = 4. What is the missing number?",
+            "options": [
+              "36",
+              "10",
+              "44"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "? ÷ 3 = 5. What is the missing number?",
+            "options": [
+              "2",
+              "8",
+              "15"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Which number is odd?",
+            "options": [
+              "12",
+              "13",
+              "20"
+            ],
+            "correct_answer": "13"
+          },
+          {
+            "question": "Which number is even?",
+            "options": [
+              "18",
+              "11",
+              "25"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "You split 10 into 2 equal groups. How many are in each group?",
+            "options": [
+              "8",
+              "12",
+              "5"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Ana has ₱30. A ruler costs ₱5. How many rulers can she buy?",
+            "options": [
+              "6",
+              "25",
+              "35"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Which number sentence is TRUE?",
+            "options": [
+              "4 × 5 = 25",
+              "10 × 3 = 30",
+              "20 ÷ 5 = 5"
+            ],
+            "correct_answer": "10 × 3 = 30"
+          },
+          {
+            "question": "How can you tell that 14 is even?",
+            "options": [
+              "14 ÷ 2 = 7, none left",
+              "14 ÷ 2 = 6, 2 left over",
+              "It is bigger than 10"
+            ],
+            "correct_answer": "14 ÷ 2 = 7, none left"
+          },
+          {
+            "question": "3 × ? = 3 × 4. What is the missing number?",
+            "options": [
+              "3",
+              "12",
+              "4"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Sam puts 20 marbles into bags of 5. How many bags does he fill?",
+            "options": [
+              "4",
+              "15",
+              "25"
+            ],
+            "correct_answer": "4"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- Ang **klaster** ay dalawang magkasunod na katinig (**pl**ato, **tr**en)\n- Hindi pinaghihiwalay ang klaster sa pagpapantig (**pla**-to)\n\nMagaling ang pagbasa mo ngayong linggo! 🌟",
+        "quiz": [
+          {
+            "question": "Aling salita ang may klaster na \"br\"?",
+            "options": [
+              "baso",
+              "braso",
+              "bara"
+            ],
+            "correct_answer": "braso"
+          },
+          {
+            "question": "Aling salita ang nagsisimula sa klaster na \"kl\"?",
+            "options": [
+              "klase",
+              "kalan",
+              "kulay"
+            ],
+            "correct_answer": "klase"
+          },
+          {
+            "question": "Paano papantigin ang salitang \"plato\"?",
+            "options": [
+              "p-la-to",
+              "pla-to",
+              "plat-o"
+            ],
+            "correct_answer": "pla-to"
+          },
+          {
+            "question": "Anong klaster ang nasa simula ng \"drama\"?",
+            "options": [
+              "da",
+              "ra",
+              "dr"
+            ],
+            "correct_answer": "dr"
+          },
+          {
+            "question": "Kumain kami ng matamis na ___.",
+            "options": [
+              "prutas",
+              "palay",
+              "pako"
+            ],
+            "correct_answer": "prutas"
+          },
+          {
+            "question": "Aling salita ang WALANG klaster?",
+            "options": [
+              "tren",
+              "mesa",
+              "globo"
+            ],
+            "correct_answer": "mesa"
+          },
+          {
+            "question": "Ilang pantig ang salitang \"globo\"?",
+            "options": [
+              "1",
+              "3",
+              "2"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Aling salita ang may klaster na \"gr\"?",
+            "options": [
+              "gabi",
+              "gulay",
+              "grado"
+            ],
+            "correct_answer": "grado"
+          },
+          {
+            "question": "Nasira ang ___ sa banyo kaya tumutulo ang tubig.",
+            "options": [
+              "gripo",
+              "giripo",
+              "grifo"
+            ],
+            "correct_answer": "gripo"
+          },
+          {
+            "question": "Aling pangungusap ang may salitang may klaster?",
+            "options": [
+              "Malinis ang mesa.",
+              "Malinis ang plato.",
+              "Malinis ang sahig."
+            ],
+            "correct_answer": "Malinis ang plato."
+          },
+          {
+            "question": "\"Ang tren ay may bagong preno.\" Ilang salita ang may klaster?",
+            "options": [
+              "1",
+              "2",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Aling pangkat ang puro salitang may klaster?",
+            "options": [
+              "braso, kama, globo",
+              "baso, klase, gatas",
+              "braso, klase, globo"
+            ],
+            "correct_answer": "braso, klase, globo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Inclined plane**: a slanted surface (ramp, slide)\n- **Pulley**: a wheel with a rope (flagpole, well)\n- **Wedge**: a thin edge that pushes things apart (knife, axe)\n\nYou are a simple machine expert! 🌟",
+        "quiz": [
+          {
+            "question": "Which simple machine has a rope and a wheel?",
+            "options": [
+              "ramp",
+              "pulley",
+              "wedge"
+            ],
+            "correct_answer": "pulley"
+          },
+          {
+            "question": "A slanted board used to roll a drum onto a truck is a ___.",
+            "options": [
+              "wedge",
+              "pulley",
+              "inclined plane"
+            ],
+            "correct_answer": "inclined plane"
+          },
+          {
+            "question": "Which object is a wedge?",
+            "options": [
+              "a knife",
+              "a ramp",
+              "a flag rope"
+            ],
+            "correct_answer": "a knife"
+          },
+          {
+            "question": "How does a wheelchair ramp at school help?",
+            "options": [
+              "It is shorter than steps",
+              "It is easier than steps",
+              "It is made of wood"
+            ],
+            "correct_answer": "It is easier than steps"
+          },
+          {
+            "question": "Which machine helps workers lift heavy things up a tall building?",
+            "options": [
+              "wedge",
+              "seesaw",
+              "pulley"
+            ],
+            "correct_answer": "pulley"
+          },
+          {
+            "question": "Which one is NOT an inclined plane?",
+            "options": [
+              "flag rope",
+              "playground slide",
+              "ramp"
+            ],
+            "correct_answer": "flag rope"
+          },
+          {
+            "question": "The sharp end of an axe is a ___.",
+            "options": [
+              "pulley",
+              "wedge",
+              "ramp"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "What does a wedge do?",
+            "options": [
+              "lifts with a rope",
+              "rolls things along the floor",
+              "pushes things apart"
+            ],
+            "correct_answer": "pushes things apart"
+          },
+          {
+            "question": "Two ramps go up to the same stage. Which one needs LESS push?",
+            "options": [
+              "the longer ramp",
+              "the steeper ramp",
+              "both are the same"
+            ],
+            "correct_answer": "the longer ramp"
+          },
+          {
+            "question": "Window blinds go up when you pull a cord. Which machine helps?",
+            "options": [
+              "wedge",
+              "pulley",
+              "ramp"
+            ],
+            "correct_answer": "pulley"
+          },
+          {
+            "question": "You push a doorstop under a door. What kind of machine is it?",
+            "options": [
+              "ramp",
+              "pulley",
+              "wedge"
+            ],
+            "correct_answer": "wedge"
+          },
+          {
+            "question": "Why is a knife thin at the edge?",
+            "options": [
+              "A thin edge makes food heavier",
+              "A thin edge pushes food apart",
+              "A thin edge lifts food up"
+            ],
+            "correct_answer": "A thin edge pushes food apart"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Ang **pakikilahok** ay pagiging aktibong bahagi ng komunidad\n- Mga paraan: **bayanihan**, pulong-barangay, pagtatanim, paggalang sa kapuwa\n\nMagaling, batang makabansa! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pakikilahok?",
+            "options": [
+              "Panonood lamang sa ginagawa ng iba",
+              "Pagiging aktibong bahagi",
+              "Pag-iwas sa mga tao"
+            ],
+            "correct_answer": "Pagiging aktibong bahagi"
+          },
+          {
+            "question": "Alin ang halimbawa ng pakikilahok ng bata?",
+            "options": [
+              "Pagdidilig ng halaman sa plaza",
+              "Pagsira ng halaman sa plaza",
+              "Pagtapak sa mga halaman sa plaza"
+            ],
+            "correct_answer": "Pagdidilig ng halaman sa plaza"
+          },
+          {
+            "question": "May clean-up drive sa inyong kalye. Ano ang gagawin mo?",
+            "options": [
+              "Magtatago sa loob ng bahay",
+              "Sasama at tutulong",
+              "Magdadala pa ng kalat"
+            ],
+            "correct_answer": "Sasama at tutulong"
+          },
+          {
+            "question": "Ano ang naitutulong ng pagtatanim ng puno?",
+            "options": [
+              "Mas maraming basura",
+              "Mas malinis ang hangin",
+              "Mas mainit ang paligid"
+            ],
+            "correct_answer": "Mas malinis ang hangin"
+          },
+          {
+            "question": "Bakit sumasama ang pamilya sa pulong-barangay?",
+            "options": [
+              "Para makakain ng meryenda",
+              "Para makapaglaro sa labas ng bahay",
+              "Para malaman ang mga plano"
+            ],
+            "correct_answer": "Para malaman ang mga plano"
+          },
+          {
+            "question": "Alin ang pagpapakita ng paggalang sa kapuwa?",
+            "options": [
+              "Pakikinig sa opinyon ng iba",
+              "Pagsigaw sa kausap",
+              "Pag-agaw ng gamit"
+            ],
+            "correct_answer": "Pakikinig sa opinyon ng iba"
+          },
+          {
+            "question": "Ano ang tawag sa sama-samang pagbubuhat ng bahay noong unang panahon?",
+            "options": [
+              "palaro",
+              "bayanihan",
+              "piyesta"
+            ],
+            "correct_answer": "bayanihan"
+          },
+          {
+            "question": "Alin ang HINDI nakatutulong sa komunidad?",
+            "options": [
+              "Pagsunod sa tamang tawiran",
+              "Pagtatapon ng kalat kahit saan",
+              "Pagtulong sa matatanda"
+            ],
+            "correct_answer": "Pagtatapon ng kalat kahit saan"
+          },
+          {
+            "question": "Pagkatapos ng bagyo, paano makatutulong ang bata?",
+            "options": [
+              "Tumulong sa maliit na paglilinis",
+              "Maglaro malapit sa nabuwal na kable",
+              "Magtapon ng kalat sa baradong kanal"
+            ],
+            "correct_answer": "Tumulong sa maliit na paglilinis"
+          },
+          {
+            "question": "Bata ka pa. Makatutulong ka ba sa komunidad?",
+            "options": [
+              "Hindi, para lang sa matanda",
+              "Oo, kahit maliit na tulong",
+              "Hindi, wala akong pera"
+            ],
+            "correct_answer": "Oo, kahit maliit na tulong"
+          },
+          {
+            "question": "Sino ang namumuno sa barangay?",
+            "options": [
+              "tindera",
+              "kapitan",
+              "doktor"
+            ],
+            "correct_answer": "kapitan"
+          },
+          {
+            "question": "Aling gawain ang nagpapakita ng bayanihan?",
+            "options": [
+              "Isang tao lang ang nagbubuhat",
+              "Kanya-kanyang laro sa plaza",
+              "Tulong-tulong na pag-aayos ng tulay"
+            ],
+            "correct_answer": "Tulong-tulong na pag-aayos ng tulay"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Real people read our words, so be **kind**\n- Say please and thank you, **ask first** before sharing photos\n- If someone is mean: **stop** and **tell** a grown-up\n\nThank you for being a kind digital friend! 🌟",
+        "quiz": [
+          {
+            "question": "Which message is kind?",
+            "options": [
+              "Your picture is ugly.",
+              "Nice job on your picture!",
+              "Stop sending me your pictures!"
+            ],
+            "correct_answer": "Nice job on your picture!"
+          },
+          {
+            "question": "Reading a message in ALL CAPS often feels like someone is ___.",
+            "options": [
+              "laughing",
+              "sleeping",
+              "yelling"
+            ],
+            "correct_answer": "yelling"
+          },
+          {
+            "question": "A classmate sends you a mean message. What do you do first?",
+            "options": [
+              "Send a mean one back",
+              "Tell a trusted grown-up",
+              "Show it to the whole class"
+            ],
+            "correct_answer": "Tell a trusted grown-up"
+          },
+          {
+            "question": "Can you post a photo of your friend without asking?",
+            "options": [
+              "No, ask first",
+              "Yes, it is fine",
+              "Yes, if it is funny"
+            ],
+            "correct_answer": "No, ask first"
+          },
+          {
+            "question": "You and your brother share one laptop. What is fair?",
+            "options": [
+              "Keep it the whole day",
+              "Use a timer and take turns",
+              "Hide the charger from him all day"
+            ],
+            "correct_answer": "Use a timer and take turns"
+          },
+          {
+            "question": "On a family video call, it is polite to ___.",
+            "options": [
+              "wait for your turn to talk",
+              "talk while others talk",
+              "turn the screen away"
+            ],
+            "correct_answer": "wait for your turn to talk"
+          },
+          {
+            "question": "Why should we be kind online?",
+            "options": [
+              "The computer gets sad",
+              "Real people read our words",
+              "The internet will break down"
+            ],
+            "correct_answer": "Real people read our words"
+          },
+          {
+            "question": "Which one shows good digital manners?",
+            "options": [
+              "Calling people silly names",
+              "Taking a turn that isn't yours",
+              "Saying please and thank you"
+            ],
+            "correct_answer": "Saying please and thank you"
+          },
+          {
+            "question": "You finish on the shared school computer. What should you do?",
+            "options": [
+              "Log out for the next user",
+              "Leave your game running",
+              "Unplug the keyboard"
+            ],
+            "correct_answer": "Log out for the next user"
+          },
+          {
+            "question": "A friend online writes, \"You can't play with us.\" Which reply is kind?",
+            "options": [
+              "Then I'll tell on you!",
+              "Okay. Maybe next time!",
+              "You're the worst ever!"
+            ],
+            "correct_answer": "Okay. Maybe next time!"
+          },
+          {
+            "question": "A stranger online asks you to say mean things about a classmate. What do you do?",
+            "options": [
+              "Say no and tell a grown-up",
+              "Do it so they like you",
+              "Keep chatting with them alone"
+            ],
+            "correct_answer": "Say no and tell a grown-up"
+          },
+          {
+            "question": "Which is the BEST rule for being online?",
+            "options": [
+              "Be kind only to friends",
+              "Treat others as you want",
+              "Say anything you want"
+            ],
+            "correct_answer": "Treat others as you want"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Nakikilahok ang pamilya: **pagboto**, pulong-barangay, **Oplan Linis**, pagtulong sa nasalanta\n- Ang **pananagutan** ay pagtupad sa tungkulin\n\nIpagpatuloy ang pagiging matulungin! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang gawain ng pamilya para sa pamayanan?",
+            "options": [
+              "Pagkakalat sa daan",
+              "Pagsali sa clean-up drive",
+              "Pagsira ng poste"
+            ],
+            "correct_answer": "Pagsali sa clean-up drive"
+          },
+          {
+            "question": "Ano ang tawag sa sama-samang paglilinis ng barangay?",
+            "options": [
+              "Oplan Laro",
+              "Oplan Kain",
+              "Oplan Linis"
+            ],
+            "correct_answer": "Oplan Linis"
+          },
+          {
+            "question": "Ano ang dapat gawin ng pamilya sa basura?",
+            "options": [
+              "Itapon lahat sa kanal",
+              "Ihiwalay ang nabubulok",
+              "Sunugin sa likod-bahay"
+            ],
+            "correct_answer": "Ihiwalay ang nabubulok"
+          },
+          {
+            "question": "Bakit bumoboto ang mga magulang?",
+            "options": [
+              "Para makakuha ng regalo",
+              "Para makaalis ng bahay",
+              "Para pumili ng pinuno"
+            ],
+            "correct_answer": "Para pumili ng pinuno"
+          },
+          {
+            "question": "Nagbigay ng damit ang pamilya ni Lea sa nasunugan. Ano ang ipinakita nila?",
+            "options": [
+              "pagdamay",
+              "pagdamot",
+              "pagtawa"
+            ],
+            "correct_answer": "pagdamay"
+          },
+          {
+            "question": "Ano ang pananagutan ng bata sa pamayanan?",
+            "options": [
+              "Gawin ang gusto lamang",
+              "Sumunod sa alituntunin",
+              "Iwasan ang lahat ng gawain"
+            ],
+            "correct_answer": "Sumunod sa alituntunin"
+          },
+          {
+            "question": "Kung tutulong ang lahat ng pamilya, ano ang mangyayari?",
+            "options": [
+              "Uunlad ang pamayanan",
+              "Magkakagulo ang pamayanan",
+              "Mawawala ang pamayanan"
+            ],
+            "correct_answer": "Uunlad ang pamayanan"
+          },
+          {
+            "question": "Paano makatutulong ang pamilya tuwing pista?",
+            "options": [
+              "Mag-iwan ng kalat",
+              "Tumulong sa paglilinis",
+              "Mag-ingay buong gabi"
+            ],
+            "correct_answer": "Tumulong sa paglilinis"
+          },
+          {
+            "question": "Alin ang TAMA?",
+            "options": [
+              "Kapitan lang ang may tungkulin",
+              "Bawat pamilya ay may tungkulin",
+              "Walang tungkulin ang bata"
+            ],
+            "correct_answer": "Bawat pamilya ay may tungkulin"
+          },
+          {
+            "question": "Barado ang kanal sa tapat ng bahay ninyo. Ano ang gagawin ng pamilya?",
+            "options": [
+              "Linisin at ireport ito",
+              "Dagdagan pa ng basura",
+              "Hintaying bumaha muna"
+            ],
+            "correct_answer": "Linisin at ireport ito"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng malasakit?",
+            "options": [
+              "Pagwawalang-bahala sa iba",
+              "Pag-aalala at pagtulong",
+              "Pag-aaway sa kapitbahay"
+            ],
+            "correct_answer": "Pag-aalala at pagtulong"
+          },
+          {
+            "question": "Bakit pati bata ay may pananagutan sa pamayanan?",
+            "options": [
+              "Bahagi rin siya nito",
+              "Siya ang pinakamalaki",
+              "Wala siyang ginagawa"
+            ],
+            "correct_answer": "Bahagi rin siya nito"
+          }
+        ]
+      }
+    }
+  }
+}

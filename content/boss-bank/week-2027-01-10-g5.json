@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-10",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Degrees of Comparison: Adverbs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the comparative of \"soon\"?",
+          "options": [
+            "sooner",
+            "soonest",
+            "more soon",
+            "soonly"
+          ],
+          "correct_answer": "sooner"
+        },
+        {
+          "tier": 1,
+          "question": "What is the superlative of \"far\"?",
+          "options": [
+            "farthest",
+            "farther",
+            "farrest",
+            "most far"
+          ],
+          "correct_answer": "farthest"
+        },
+        {
+          "tier": 2,
+          "question": "Complete: \"Of the four singers, Jen sang the ___.\"",
+          "options": [
+            "most beautifully",
+            "more beautifully",
+            "beautifullest",
+            "beautifuller"
+          ],
+          "correct_answer": "most beautifully"
+        },
+        {
+          "tier": 2,
+          "question": "Complete: \"Rico played ___ today than yesterday.\"",
+          "options": [
+            "worse",
+            "worst",
+            "badder",
+            "most badly"
+          ],
+          "correct_answer": "worse"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence is CORRECT?",
+          "options": [
+            "Tom finished earlier than Sam.",
+            "Tom finished more earlier than Sam.",
+            "Tom finished earliest than Sam.",
+            "Tom finished the more early of all of them."
+          ],
+          "correct_answer": "Tom finished earlier than Sam."
+        },
+        {
+          "tier": 3,
+          "question": "\"Lia studies hard. Jo studies harder. Kim studies the hardest.\" Who studies the LEAST hard?",
+          "options": [
+            "Lia",
+            "Jo",
+            "Kim",
+            "They study the same"
+          ],
+          "correct_answer": "Lia"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Volume of Cubes and Rectangular Prisms",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which unit can measure volume?",
+          "options": [
+            "cubic meter",
+            "meter",
+            "square meter",
+            "kilogram"
+          ],
+          "correct_answer": "cubic meter"
+        },
+        {
+          "tier": 1,
+          "question": "A box is 3 cm × 2 cm × 4 cm. What is its volume?",
+          "options": [
+            "24 cm³",
+            "9 cm³",
+            "14 cm³",
+            "12 cm³"
+          ],
+          "correct_answer": "24 cm³"
+        },
+        {
+          "tier": 2,
+          "question": "A cube has edges of 6 cm. What is its volume?",
+          "options": [
+            "216 cm³",
+            "36 cm³",
+            "18 cm³",
+            "72 cm³"
+          ],
+          "correct_answer": "216 cm³"
+        },
+        {
+          "tier": 2,
+          "question": "A box holds 5 rows of 4 cubes in each layer, with 3 layers. How many cubes fit?",
+          "options": [
+            "60",
+            "12",
+            "20",
+            "45"
+          ],
+          "correct_answer": "60"
+        },
+        {
+          "tier": 3,
+          "question": "A box has a volume of 90 cm³. It is 6 cm long and 5 cm wide. How high is it?",
+          "options": [
+            "3 cm",
+            "15 cm",
+            "79 cm",
+            "30 cm"
+          ],
+          "correct_answer": "3 cm"
+        },
+        {
+          "tier": 3,
+          "question": "Which box holds MORE: 5 × 4 × 3 or a cube with 4 cm edges?",
+          "options": [
+            "the 5 × 4 × 3 box",
+            "the 4 cm cube",
+            "they hold the same",
+            "neither holds anything"
+          ],
+          "correct_answer": "the 4 cm cube"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagmamalabis (Hyperbole)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong tayutay ang pinasosobra ang katotohanan?",
+          "options": [
+            "pagmamalabis",
+            "pagtutulad",
+            "pagwawangis",
+            "pagbibigay-katauhan"
+          ],
+          "correct_answer": "pagmamalabis"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang pagmamalabis?",
+          "options": [
+            "Abot-langit ang tuwa ko.",
+            "Masaya ako ngayon.",
+            "Tumawa ang bata.",
+            "Ngumiti si Ana."
+          ],
+          "correct_answer": "Abot-langit ang tuwa ko."
+        },
+        {
+          "tier": 2,
+          "question": "\"Nalunod ako sa takdang-aralin.\" Ano ang ibig sabihin?",
+          "options": [
+            "napakarami ng takdang-aralin",
+            "nahulog siya sa ilog",
+            "nabasa ang kaniyang kuwaderno",
+            "kaunti lang ang gawain"
+          ],
+          "correct_answer": "napakarami ng takdang-aralin"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang HINDI pagmamalabis?",
+          "options": [
+            "Dalawang oras akong naglakad.",
+            "Sanlibong milya ang nilakad ko.",
+            "Naubos ang paa ko sa paglalakad.",
+            "Umikot ako sa buong mundo sa lakad."
+          ],
+          "correct_answer": "Dalawang oras akong naglakad."
+        },
+        {
+          "tier": 3,
+          "question": "Gusto mong ipakita na sobrang lakas ng ulan. Aling pagmamalabis ang pinakaangkop?",
+          "options": [
+            "Bumuhos ang buong karagatan mula sa langit.",
+            "Umulan nang malakas kahapon.",
+            "Parang gripo ang ulan.",
+            "May ulan sa labas."
+          ],
+          "correct_answer": "Bumuhos ang buong karagatan mula sa langit."
+        },
+        {
+          "tier": 3,
+          "question": "\"Parang bundok ang labahin\" at \"Bundok ang labahin.\" Anong tayutay ang bawat isa?",
+          "options": [
+            "pagtutulad at pagwawangis",
+            "pagwawangis at pagtutulad",
+            "pagmamalabis lamang pareho",
+            "walang tayutay ang dalawa"
+          ],
+          "correct_answer": "pagtutulad at pagwawangis"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Water Cycle",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the stage when water vapor turns into cloud droplets?",
+          "options": [
+            "condensation",
+            "evaporation",
+            "precipitation",
+            "collection"
+          ],
+          "correct_answer": "condensation"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a form of precipitation?",
+          "options": [
+            "rain",
+            "steam",
+            "fog on glass",
+            "sweat"
+          ],
+          "correct_answer": "rain"
+        },
+        {
+          "tier": 2,
+          "question": "Why does water evaporate faster on a hot, sunny day?",
+          "options": [
+            "More heat from the Sun",
+            "Less light from the Sun",
+            "The air is very still",
+            "The water is colder"
+          ],
+          "correct_answer": "More heat from the Sun"
+        },
+        {
+          "tier": 2,
+          "question": "Which process adds water vapor to the air from leaves?",
+          "options": [
+            "transpiration",
+            "precipitation",
+            "collection",
+            "condensation"
+          ],
+          "correct_answer": "transpiration"
+        },
+        {
+          "tier": 3,
+          "question": "Salt water from the sea evaporates. When it rains, the rain is fresh water. Why?",
+          "options": [
+            "The salt stays behind when water evaporates",
+            "Clouds add sugar to the rain",
+            "The wind takes the salt out of rain",
+            "Rain is made from ice in space"
+          ],
+          "correct_answer": "The salt stays behind when water evaporates"
+        },
+        {
+          "tier": 3,
+          "question": "A forest is cut down. How might this change the water cycle there?",
+          "options": [
+            "Less transpiration and less rain",
+            "More clouds and more rain",
+            "No change at all",
+            "The Sun stops shining there"
+          ],
+          "correct_answer": "Less transpiration and less rain"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "José Rizal at ang Kaniyang mga Akda",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang nobela ni Rizal?",
+          "options": [
+            "Noli Me Tangere",
+            "El Filibusterismo",
+            "Mi Último Adiós",
+            "La Solidaridad"
+          ],
+          "correct_answer": "Noli Me Tangere"
+        },
+        {
+          "tier": 1,
+          "question": "Saan binaril si Rizal?",
+          "options": [
+            "Bagumbayan",
+            "Calamba",
+            "Dapitan",
+            "Kawit"
+          ],
+          "correct_answer": "Bagumbayan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit inialay ni Rizal ang El Filibusterismo sa GOMBURZA?",
+          "options": [
+            "Bilang paggunita sa tatlong paring binitay",
+            "Dahil sila ang kaniyang mga guro sa Europa",
+            "Dahil sila ang naglathala ng aklat",
+            "Dahil sila ang kaniyang mga kapatid"
+          ],
+          "correct_answer": "Bilang paggunita sa tatlong paring binitay"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang kasintahan ni Crisostomo Ibarra sa Noli Me Tangere?",
+          "options": [
+            "Maria Clara",
+            "Sisa",
+            "Doña Victorina",
+            "Juli"
+          ],
+          "correct_answer": "Maria Clara"
+        },
+        {
+          "tier": 3,
+          "question": "Ilang taon si Rizal nang siya ay binaril noong 1896?",
+          "options": [
+            "35",
+            "25",
+            "40",
+            "30"
+          ],
+          "correct_answer": "35"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang PINAKAMALAKING epekto ng mga nobela ni Rizal?",
+          "options": [
+            "Nagising ang damdaming makabayan",
+            "Naging mayaman si Rizal",
+            "Natuwa ang mga opisyal",
+            "Nawala ang lahat ng prayle"
+          ],
+          "correct_answer": "Nagising ang damdaming makabayan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Using Functions Together",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which function gives the average of a range?",
+          "options": [
+            "AVERAGE",
+            "COUNT",
+            "MAX",
+            "MIN"
+          ],
+          "correct_answer": "AVERAGE"
+        },
+        {
+          "tier": 1,
+          "question": "B2:B4 has 3, 9, 6. What does =MAX(B2:B4) show?",
+          "options": [
+            "9",
+            "3",
+            "18",
+            "6"
+          ],
+          "correct_answer": "9"
+        },
+        {
+          "tier": 2,
+          "question": "B2:B4 has 3, 9, 6. What does =MAX(B2:B4)-MIN(B2:B4) show?",
+          "options": [
+            "6",
+            "12",
+            "3",
+            "9"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 2,
+          "question": "C2:C6 has 10, 20, (blank), 30, 40. What does =SUM(C2:C6)/COUNT(C2:C6) show?",
+          "options": [
+            "25",
+            "20",
+            "100",
+            "4"
+          ],
+          "correct_answer": "25"
+        },
+        {
+          "tier": 3,
+          "question": "Which formula shows how far the top score is above the class average?",
+          "options": [
+            "=MAX(B2:B9)-AVERAGE(B2:B9)",
+            "=MAX(B2:B9)+AVERAGE(B2:B9)",
+            "=MIN(B2:B9)-COUNT(B2:B9)",
+            "=SUM(B2:B9)-COUNT(B2:B9)"
+          ],
+          "correct_answer": "=MAX(B2:B9)-AVERAGE(B2:B9)"
+        },
+        {
+          "tier": 3,
+          "question": "=AVERAGE(D2:D5) shows 7. How much is =SUM(D2:D5) if all 4 cells have numbers?",
+          "options": [
+            "28",
+            "7",
+            "11",
+            "3"
+          ],
+          "correct_answer": "28"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Mga Materyales sa Pagkukumpuni",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pampuno ng bitak sa kahoy?",
+          "options": [
+            "masilya",
+            "liha",
+            "turnilyo",
+            "bisagra"
+          ],
+          "correct_answer": "masilya"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang pampakinis ng magaspang na kahoy?",
+          "options": [
+            "liha",
+            "barnis",
+            "pako",
+            "epoxy"
+          ],
+          "correct_answer": "liha"
+        },
+        {
+          "tier": 2,
+          "question": "Aling materyal ang lumalaban sa kalawang ng metal?",
+          "options": [
+            "anti-rust primer",
+            "wood glue",
+            "masilya",
+            "liha"
+          ],
+          "correct_answer": "anti-rust primer"
+        },
+        {
+          "tier": 2,
+          "question": "Nabali ang hawakan ng plastik na timba. Anong pandikit ang angkop?",
+          "options": [
+            "epoxy",
+            "barnis",
+            "masilya",
+            "wood glue na pangkahoy lamang"
+          ],
+          "correct_answer": "epoxy"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang tamang hakbang sa pagkukumpuni ng upuang may butas at magaspang?",
+          "options": [
+            "masilya, liha, barnis",
+            "barnis, masilya, liha",
+            "liha, barnis, masilya",
+            "barnis lang, wala nang iba"
+          ],
+          "correct_answer": "masilya, liha, barnis"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat magpatulong sa nakatatanda kapag nagkukumpuni ng de-kuryenteng gamit?",
+          "options": [
+            "Maaaring makuryente ang bata",
+            "Mas mabilis matuyo ang barnis",
+            "Mas mura ang materyales",
+            "Para may kausap lamang"
+          ],
+          "correct_answer": "Maaaring makuryente ang bata"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Maagap (Punctuality)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ugali ng batang maagap?",
+          "options": [
+            "dumarating sa oras",
+            "laging nahuhuli",
+            "nagpapaliban",
+            "nakakalimot sa lahat ng usapan"
+          ],
+          "correct_answer": "dumarating sa oras"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa pagpapaliban ng gawain?",
+          "options": [
+            "procrastination",
+            "punctuality",
+            "disiplina",
+            "pagpaplano ng mga gawain"
+          ],
+          "correct_answer": "procrastination"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang makatutulong para matapos ang proyekto sa takdang araw?",
+          "options": [
+            "Gumawa ng iskedyul",
+            "Simulan sa huling gabi",
+            "Hintayin ang paalala",
+            "Ipagawa sa nakatatandang kapatid"
+          ],
+          "correct_answer": "Gumawa ng iskedyul"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit itinuturing na kawalan ng respeto ang sinadyang pagkahuli?",
+          "options": [
+            "Sinasayang nito ang oras ng iba",
+            "Pinapasaya nito ang lahat",
+            "Pinapabilis nito ang gawain",
+            "Walang taong naghihintay kahit kailan"
+          ],
+          "correct_answer": "Sinasayang nito ang oras ng iba"
+        },
+        {
+          "tier": 3,
+          "question": "Laging ika-7:10 dumarating si Ben kahit ika-7:00 ang klase. Ano ang PINAKAMABUTING payo?",
+          "options": [
+            "Gumising nang mas maaga at maghanda sa gabi",
+            "Lumiban na lang sa klase",
+            "Tumakbo nang mabilis sa daan",
+            "Sisihin ang alarm araw-araw"
+          ],
+          "correct_answer": "Gumising nang mas maaga at maghanda sa gabi"
+        },
+        {
+          "tier": 3,
+          "question": "Paano nauugnay ang pagiging maagap sa pagiging mapagkakatiwalaan?",
+          "options": [
+            "Alam ng iba na tutupad ka sa usapan",
+            "Wala silang kaugnayan sa isa't isa kahit kailan",
+            "Mas kinaiinisan ka ng iba",
+            "Mas madalas kang nahuhuli"
+          ],
+          "correct_answer": "Alam ng iba na tutupad ka sa usapan"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Theater of the Spanish Colonial Period",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which play is about Christians and Moors?",
+          "options": [
+            "komedya",
+            "sinakulo",
+            "salubong",
+            "panunuluyan"
+          ],
+          "correct_answer": "komedya"
+        },
+        {
+          "tier": 1,
+          "question": "Which play is performed on Christmas Eve?",
+          "options": [
+            "panunuluyan",
+            "sinakulo",
+            "salubong",
+            "komedya"
+          ],
+          "correct_answer": "panunuluyan"
+        },
+        {
+          "tier": 2,
+          "question": "Which theater form uses songs, dances and spoken dialogue?",
+          "options": [
+            "sarswela",
+            "salubong",
+            "sinakulo",
+            "panunuluyan"
+          ],
+          "correct_answer": "sarswela"
+        },
+        {
+          "tier": 2,
+          "question": "Why is the sinakulo performed during Holy Week?",
+          "options": [
+            "It tells the story of Jesus' suffering",
+            "It celebrates the New Year",
+            "It shows a long battle with the Moors at sea",
+            "It honors a town hero"
+          ],
+          "correct_answer": "It tells the story of Jesus' suffering"
+        },
+        {
+          "tier": 3,
+          "question": "A town stages two plays: one at dawn on Easter Sunday, one on Christmas Eve. Which are they, in order?",
+          "options": [
+            "salubong, panunuluyan",
+            "panunuluyan, salubong",
+            "sinakulo, komedya",
+            "komedya, sarswela"
+          ],
+          "correct_answer": "salubong, panunuluyan"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows how Spanish theater mixed with Filipino life?",
+          "options": [
+            "Sarswela stories about local love and family",
+            "Plays banned in every town",
+            "Only Spanish actors were allowed",
+            "No music was used in any play"
+          ],
+          "correct_answer": "Sarswela stories about local love and family"
+        }
+      ]
+    }
+  }
+}

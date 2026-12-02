@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-31",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Perfect Tenses",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which helping verb goes with \"I\" in the present perfect?",
+          "options": [
+            "have",
+            "has",
+            "had been",
+            "is"
+          ],
+          "correct_answer": "have"
+        },
+        {
+          "tier": 1,
+          "question": "What is the past participle of \"take\"?",
+          "options": [
+            "taken",
+            "took",
+            "taked",
+            "taking"
+          ],
+          "correct_answer": "taken"
+        },
+        {
+          "tier": 2,
+          "question": "\"By the time Dad got home, we ___ dinner.\"",
+          "options": [
+            "had cooked",
+            "have cooked",
+            "will have cooked",
+            "cook every night"
+          ],
+          "correct_answer": "had cooked"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence uses the future perfect correctly?",
+          "options": [
+            "By June, she will have learned to swim.",
+            "By June, she has learned to swim.",
+            "By June, she had learned to swim.",
+            "By June, she learn to swim."
+          ],
+          "correct_answer": "By June, she will have learned to swim."
+        },
+        {
+          "tier": 3,
+          "question": "Fix the error: \"She has ate all the cookies.\"",
+          "options": [
+            "She has eaten all the cookies.",
+            "She have eaten all the cookies.",
+            "She had ate all the cookies.",
+            "She has eat all the cookies."
+          ],
+          "correct_answer": "She has eaten all the cookies."
+        },
+        {
+          "tier": 3,
+          "question": "\"I had finished my chores, so I went out to play.\" Why is the past perfect used?",
+          "options": [
+            "the chores were done before going out",
+            "both happened at the same time",
+            "playing came first",
+            "it is about the future"
+          ],
+          "correct_answer": "the chores were done before going out"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Common Multiples and LCM",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Find the LCM of 2 and 5.",
+          "options": [
+            "10",
+            "7",
+            "20",
+            "1"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 1,
+          "question": "Which number is a multiple of 7?",
+          "options": [
+            "49",
+            "45",
+            "27",
+            "17"
+          ],
+          "correct_answer": "49"
+        },
+        {
+          "tier": 2,
+          "question": "Find the LCM of 9 and 12.",
+          "options": [
+            "36",
+            "108",
+            "3",
+            "21"
+          ],
+          "correct_answer": "36"
+        },
+        {
+          "tier": 2,
+          "question": "12 = 2×2×3 and 18 = 2×3×3. What is the LCM?",
+          "options": [
+            "36",
+            "6",
+            "216",
+            "54"
+          ],
+          "correct_answer": "36"
+        },
+        {
+          "tier": 3,
+          "question": "Jeepney A leaves every 10 min, Jeepney B every 15 min. Both leave at 7:00. When do they next leave together?",
+          "options": [
+            "7:30",
+            "7:25",
+            "7:15",
+            "8:30"
+          ],
+          "correct_answer": "7:30"
+        },
+        {
+          "tier": 3,
+          "question": "What is the LCM of 4, 6 and 9?",
+          "options": [
+            "36",
+            "72",
+            "18",
+            "216"
+          ],
+          "correct_answer": "36"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Kaganapan ng Pandiwa: Direksiyonal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ang kaganapang direksiyonal ay sumasagot sa tanong na ___.",
+          "options": [
+            "Saan patungo?",
+            "Bakit?",
+            "Kailan?",
+            "Sino?"
+          ],
+          "correct_answer": "Saan patungo?"
+        },
+        {
+          "tier": 1,
+          "question": "\"Nagbiyahe sila patungo sa Bicol.\" Ano ang direksiyonal?",
+          "options": [
+            "patungo sa Bicol",
+            "sila",
+            "nagbiyahe",
+            "Bicol at Maynila"
+          ],
+          "correct_answer": "patungo sa Bicol"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang kaganapang ganapan, HINDI direksiyonal?",
+          "options": [
+            "Naglaba si Nanay sa ilog.",
+            "Pumunta si Nanay sa ilog.",
+            "Naglakad si Nanay papunta sa ilog.",
+            "Tumakbo si Nanay patungo sa ilog."
+          ],
+          "correct_answer": "Naglaba si Nanay sa ilog."
+        },
+        {
+          "tier": 2,
+          "question": "\"Ipinasa ni Coach ang bola kay Jun.\" Saan patungo ang bola?",
+          "options": [
+            "kay Jun",
+            "kay Coach",
+            "sa ring",
+            "sa bleachers"
+          ],
+          "correct_answer": "kay Jun"
+        },
+        {
+          "tier": 3,
+          "question": "Bumuo ng pangungusap na may direksiyonal gamit ang \"umakyat\".",
+          "options": [
+            "Umakyat ang pusa papunta sa bubong.",
+            "Umakyat ang pusa kahapon.",
+            "Umakyat ang pusa dahil sa aso.",
+            "Umakyat ang pusa nang mabilis."
+          ],
+          "correct_answer": "Umakyat ang pusa papunta sa bubong."
+        },
+        {
+          "tier": 3,
+          "question": "\"Nagsulat si Lia sa kuwaderno at ipinadala ito kay Lola.\" Alin ang direksiyonal?",
+          "options": [
+            "kay Lola",
+            "sa kuwaderno",
+            "si Lia",
+            "nagsulat"
+          ],
+          "correct_answer": "kay Lola"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Earth's Revolution and the Seasons",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How long is Earth's trip around the Sun?",
+          "options": [
+            "about one year",
+            "one day",
+            "one month",
+            "one week"
+          ],
+          "correct_answer": "about one year"
+        },
+        {
+          "tier": 1,
+          "question": "What is the imaginary line Earth spins on?",
+          "options": [
+            "axis",
+            "equator",
+            "orbit",
+            "prime meridian line"
+          ],
+          "correct_answer": "axis"
+        },
+        {
+          "tier": 2,
+          "question": "Why is it summer in Australia when it is winter in Japan?",
+          "options": [
+            "they are on opposite hemispheres",
+            "Australia is closer to the Moon",
+            "Japan has no Sun",
+            "Australia spins faster than Japan every day"
+          ],
+          "correct_answer": "they are on opposite hemispheres"
+        },
+        {
+          "tier": 2,
+          "question": "Which is caused by revolution, NOT rotation?",
+          "options": [
+            "the seasons",
+            "day and night",
+            "sunrise",
+            "sunset"
+          ],
+          "correct_answer": "the seasons"
+        },
+        {
+          "tier": 3,
+          "question": "Is 2028 a leap year? (Hint: divisible by 4)",
+          "options": [
+            "yes",
+            "no",
+            "only in February",
+            "only in the Philippines"
+          ],
+          "correct_answer": "yes"
+        },
+        {
+          "tier": 3,
+          "question": "Why does the Philippines not have snowy winters?",
+          "options": [
+            "it gets fairly direct sunlight all year",
+            "it is tilted away all year",
+            "it is near the South Pole",
+            "it has no oceans"
+          ],
+          "correct_answer": "it gets fairly direct sunlight all year"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Karapatang Pantao",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa mga karapatang taglay ng lahat ng tao?",
+          "options": [
+            "karapatang pantao",
+            "pribilehiyo ng iilang tao",
+            "tungkulin",
+            "utos"
+          ],
+          "correct_answer": "karapatang pantao"
+        },
+        {
+          "tier": 1,
+          "question": "Saang samahan nagmula ang UDHR?",
+          "options": [
+            "United Nations",
+            "ASEAN",
+            "Kongreso ng Pilipinas",
+            "Senado"
+          ],
+          "correct_answer": "United Nations"
+        },
+        {
+          "tier": 2,
+          "question": "Aling ahensiya ang lalapitan kung nilabag ang karapatang pantao?",
+          "options": [
+            "Commission on Human Rights",
+            "Philippine Atmospheric Agency (PAGASA)",
+            "LTO",
+            "BIR"
+          ],
+          "correct_answer": "Commission on Human Rights"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang paglabag sa karapatang pantao?",
+          "options": [
+            "pagbabawal sa bata na mag-aral",
+            "pagbibigay ng libreng aklat",
+            "pagbabakuna sa mga bata sa health center",
+            "pagtatayo ng paaralan"
+          ],
+          "correct_answer": "pagbabawal sa bata na mag-aral"
+        },
+        {
+          "tier": 3,
+          "question": "Binubully ang kaklase dahil iba ang kaniyang pananalita. Anong katangian ng karapatang pantao ang nilalabag?",
+          "options": [
+            "pangkalahatan at pantay para sa lahat",
+            "puwedeng ipagbili",
+            "para sa iilan lang",
+            "nawawala kapag iba ang wika o kultura mo"
+          ],
+          "correct_answer": "pangkalahatan at pantay para sa lahat"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing magkaugnay ang karapatan sa edukasyon at karapatan sa magandang buhay?",
+          "options": [
+            "Ang edukasyon ay nakatutulong sa magandang kinabukasan",
+            "Walang kaugnayan ang dalawa",
+            "Mas mahalaga ang pera",
+            "Para lang sa mayayaman ang edukasyon"
+          ],
+          "correct_answer": "Ang edukasyon ay nakatutulong sa magandang kinabukasan"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Checking Sources Online",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which of the 5 Ws asks where the information came from?",
+          "options": [
+            "Where",
+            "When",
+            "Who",
+            "Why"
+          ],
+          "correct_answer": "Where"
+        },
+        {
+          "tier": 1,
+          "question": "What should you do before sharing a post?",
+          "options": [
+            "check if it's true",
+            "share it fast",
+            "add stickers",
+            "change the date"
+          ],
+          "correct_answer": "check if it's true"
+        },
+        {
+          "tier": 2,
+          "question": "Which source is most reliable for a report on Philippine typhoons?",
+          "options": [
+            "PAGASA's official site",
+            "a random video comment",
+            "a meme page",
+            "an anonymous blog"
+          ],
+          "correct_answer": "PAGASA's official site"
+        },
+        {
+          "tier": 2,
+          "question": "A headline says \"SCIENTISTS SHOCKED!!! You won't believe this!\" What should you think?",
+          "options": [
+            "it may be clickbait",
+            "it must be true",
+            "it is from a school",
+            "it is a weather report"
+          ],
+          "correct_answer": "it may be clickbait"
+        },
+        {
+          "tier": 3,
+          "question": "A health tip is on one blog only. Doctors' sites don't mention it. What is the best conclusion?",
+          "options": [
+            "it is not reliable yet",
+            "it is definitely true",
+            "doctors are hiding it",
+            "share it to warn others"
+          ],
+          "correct_answer": "it is not reliable yet"
+        },
+        {
+          "tier": 3,
+          "question": "An article praises one phone brand and is written by that brand. What should you watch for?",
+          "options": [
+            "bias",
+            "a virus",
+            "typos only",
+            "the font size"
+          ],
+          "correct_answer": "bias"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Splice at Joint ng Kawad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ibinabalot sa splice para hindi makuryente?",
+          "options": [
+            "electrical tape",
+            "papel",
+            "dahon",
+            "tela"
+          ],
+          "correct_answer": "electrical tape"
+        },
+        {
+          "tier": 1,
+          "question": "Anong kasangkapan ang pambalat ng insulasyon ng kawad?",
+          "options": [
+            "wire stripper",
+            "martilyo",
+            "liha",
+            "lagari"
+          ],
+          "correct_answer": "wire stripper"
+        },
+        {
+          "tier": 2,
+          "question": "Kailangan ng sangang kawad para sa bagong outlet. Anong splice ang angkop?",
+          "options": [
+            "tap joint",
+            "rat-tail",
+            "pig-tail",
+            "fixture joint"
+          ],
+          "correct_answer": "tap joint"
+        },
+        {
+          "tier": 2,
+          "question": "Ayusin: (A) Balutin ng tape (B) Patayin ang kuryente (C) Balatan ang kawad",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, A, B",
+            "C, B, A"
+          ],
+          "correct_answer": "B, C, A"
+        },
+        {
+          "tier": 3,
+          "question": "Mainit at nangingitim ang isang dugtong ng kawad. Ano ang malamang na dahilan?",
+          "options": [
+            "maluwag o maruming splice",
+            "bagong tape",
+            "malamig ang panahon sa labas ng bahay",
+            "maliwanag ang ilaw"
+          ],
+          "correct_answer": "maluwag o maruming splice"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit Western Union splice ang ginagamit sa mahahabang kawad sa labas?",
+          "options": [
+            "matibay ito kahit hinihila",
+            "mas maganda ang kulay",
+            "mas madaling matanggal",
+            "hindi na kailangan ng tape"
+          ],
+          "correct_answer": "matibay ito kahit hinihila"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paggalang sa mga Awtoridad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang awtoridad sa tahanan?",
+          "options": [
+            "magulang",
+            "bisita",
+            "kapitbahay",
+            "kalaro"
+          ],
+          "correct_answer": "magulang"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ginagamit natin sa pakikipag-usap sa awtoridad?",
+          "options": [
+            "po at opo",
+            "hoy",
+            "pabalang na sagot",
+            "sigaw"
+          ],
+          "correct_answer": "po at opo"
+        },
+        {
+          "tier": 2,
+          "question": "Nagpatupad ang barangay ng \"bawal magsunog ng basura.\" Ano ang gagawin ng pamilya mo?",
+          "options": [
+            "sumunod at ihiwalay ang basura",
+            "magsunog sa gabi para walang makakita",
+            "balewalain ito",
+            "magreklamo sa social media"
+          ],
+          "correct_answer": "sumunod at ihiwalay ang basura"
+        },
+        {
+          "tier": 2,
+          "question": "Pinagsabihan ka ng guro dahil sa ingay. Ano ang tamang tugon?",
+          "options": [
+            "Humingi ng paumanhin at tumahimik",
+            "Sumagot nang pabalang",
+            "Magdabog",
+            "Magtampo buong araw"
+          ],
+          "correct_answer": "Humingi ng paumanhin at tumahimik"
+        },
+        {
+          "tier": 3,
+          "question": "Hindi ka sang-ayon sa bagong tuntunin sa paaralan. Ano ang pinakamabuting gawin?",
+          "options": [
+            "Ipahayag ito nang magalang sa tamang paraan",
+            "Hikayatin ang lahat na sumuway",
+            "Sirain ang paskil",
+            "Huwag nang pumasok"
+          ],
+          "correct_answer": "Ipahayag ito nang magalang sa tamang paraan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hindi dapat sundin ang utos ng awtoridad na labag sa batas?",
+          "options": [
+            "Mas mahalaga ang tama at ligtas",
+            "Dahil hindi sila matanda",
+            "Dahil gusto mong maglaro",
+            "Dahil laging mali ang awtoridad"
+          ],
+          "correct_answer": "Mas mahalaga ang tama at ligtas"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Simple Accompaniment",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do we call the part that supports the melody?",
+          "options": [
+            "accompaniment",
+            "lyrics",
+            "title of the song",
+            "rest"
+          ],
+          "correct_answer": "accompaniment"
+        },
+        {
+          "tier": 1,
+          "question": "Which is a chord?",
+          "options": [
+            "do-mi-sol played together",
+            "do played alone, softly",
+            "a clap",
+            "a rest"
+          ],
+          "correct_answer": "do-mi-sol played together"
+        },
+        {
+          "tier": 2,
+          "question": "A guitarist plays only the I and V chords. Which pair of note groups is that in C?",
+          "options": [
+            "do-mi-sol and sol-ti-re",
+            "re-fa-la and mi-sol-ti",
+            "do-re-mi and fa-sol-la",
+            "la-do-mi and fa-la-do together"
+          ],
+          "correct_answer": "do-mi-sol and sol-ti-re"
+        },
+        {
+          "tier": 2,
+          "question": "Which instrument is best for a drone?",
+          "options": [
+            "one that can hold a long note",
+            "a short click",
+            "a whistle blown once at the start",
+            "a single drum hit"
+          ],
+          "correct_answer": "one that can hold a long note"
+        },
+        {
+          "tier": 3,
+          "question": "The singers can't be heard over the drums. What should the drummers change?",
+          "options": [
+            "play softer",
+            "play faster",
+            "play louder",
+            "stop the beat"
+          ],
+          "correct_answer": "play softer"
+        },
+        {
+          "tier": 3,
+          "question": "Your group adds \"stomp-stomp-clap\" all through \"Bahay Kubo.\" What kind of accompaniment is it?",
+          "options": [
+            "ostinato",
+            "drone",
+            "chord",
+            "melody of the song"
+          ],
+          "correct_answer": "ostinato"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🗣️ English — The Four Kinds of Sentences\n\n## 1️⃣ Telling Sentence (Declarative)\nTells something. Ends with a **period (.)**\n- *The cat is sleeping.*\n\n## 2️⃣ Asking Sentence (Interrogative)\nAsks something. Ends with a **question mark (?)**\n- *Where is my bag?*\n\n## 3️⃣ Command Sentence (Imperative)\nTells someone **to do** something. Ends with a **period (.)**\n- *Please close the door.*\n\n## 4️⃣ Strong Feeling Sentence (Exclamatory)\nShows **strong feeling** like joy, surprise or fear. Ends with an **exclamation point (!)**\n- *Wow, what a big cake!*\n\n**Key words:** telling, asking, command, exclamation",
+        "quiz": [
+          {
+            "question": "Which sentence asks something?",
+            "options": [
+              "Where is my pencil?",
+              "My pencil is red.",
+              "Give me the pencil.",
+              "What a nice pencil this is!"
+            ],
+            "correct_answer": "Where is my pencil?"
+          },
+          {
+            "question": "Which mark ends an asking sentence?",
+            "options": [
+              "question mark (?)",
+              "period (.)",
+              "exclamation point (!)",
+              "comma (,)"
+            ],
+            "correct_answer": "question mark (?)"
+          },
+          {
+            "question": "Which sentence tells something?",
+            "options": [
+              "The sun is hot.",
+              "Is the sun hot?",
+              "Look at the sun.",
+              "Wow, the sun is so very hot today!"
+            ],
+            "correct_answer": "The sun is hot."
+          },
+          {
+            "question": "Which sentence shows strong feeling?",
+            "options": [
+              "Wow, we won!",
+              "We played a game.",
+              "Did we win?",
+              "Please play with us."
+            ],
+            "correct_answer": "Wow, we won!"
+          },
+          {
+            "question": "Which mark ends a strong feeling sentence?",
+            "options": [
+              "exclamation point (!)",
+              "question mark (?)",
+              "period (.)",
+              "a dot and a comma together"
+            ],
+            "correct_answer": "exclamation point (!)"
+          },
+          {
+            "question": "\"Please sit down.\" What kind of sentence is this?",
+            "options": [
+              "command",
+              "asking",
+              "strong feeling",
+              "a sentence that asks a question"
+            ],
+            "correct_answer": "command"
+          },
+          {
+            "question": "\"Do you like mangoes?\" What kind of sentence is this?",
+            "options": [
+              "asking",
+              "telling",
+              "command",
+              "strong feeling"
+            ],
+            "correct_answer": "asking"
+          },
+          {
+            "question": "\"I have a pet dog.\" What kind of sentence is this?",
+            "options": [
+              "telling",
+              "asking",
+              "strong feeling",
+              "command"
+            ],
+            "correct_answer": "telling"
+          },
+          {
+            "question": "Which is a command sentence?",
+            "options": [
+              "Wash your hands.",
+              "I wash my hands.",
+              "Did you wash your hands?",
+              "Hooray, my hands are clean and shiny!"
+            ],
+            "correct_answer": "Wash your hands."
+          },
+          {
+            "question": "What mark should end this? \"What time is it\"",
+            "options": [
+              "?",
+              ".",
+              "!",
+              ","
+            ],
+            "correct_answer": "?"
+          },
+          {
+            "question": "What mark should end this? \"Oh no, the glass broke\"",
+            "options": [
+              "!",
+              "?",
+              ",",
+              "no mark is needed"
+            ],
+            "correct_answer": "!"
+          },
+          {
+            "question": "Which sentence is written correctly?",
+            "options": [
+              "Can you help me?",
+              "Can you help me.",
+              "Can you help me!",
+              "can you help me"
+            ],
+            "correct_answer": "Can you help me?"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⏰ Mathematics — How Long Does It Take? (Hours)\n\n**Elapsed time** is how much time **passes** from the start to the end. 🕐➡️🕓\n\n## 🔢 Count the Hours\nStart at the **start time**. Count **one hour at a time** until you reach the **end time**.\n- Start **8:00**, end **11:00** → 9, 10, 11 → **3 hours**\n\n## 🔮 Find the End Time\nStart **2:00**, it takes **2 hours** → 3:00, 4:00 → ends at **4:00**\n\n## ⏪ Find the Start Time\nEnds at **5:00**, it took **3 hours** → count back 4, 3, 2 → started at **2:00**\n\n## 💡 Tip\nUse a **clock face** and move the **short hand** one number for each hour.\n\n**Key words:** elapsed time, start time, end time, hour",
+        "quiz": [
+          {
+            "question": "Start 8:00, end 11:00. How many hours passed?",
+            "options": [
+              "3 hours",
+              "2 hours",
+              "4 hours",
+              "11 hours"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "A movie starts at 1:00 and ends at 3:00. How long is it?",
+            "options": [
+              "2 hours",
+              "3 hours",
+              "1 hour",
+              "4 hours"
+            ],
+            "correct_answer": "2 hours"
+          },
+          {
+            "question": "Ana plays from 4:00 to 5:00. How long does she play?",
+            "options": [
+              "1 hour",
+              "2 hours",
+              "4 hours",
+              "5 hours"
+            ],
+            "correct_answer": "1 hour"
+          },
+          {
+            "question": "A trip starts at 9:00 and takes 2 hours. When does it end?",
+            "options": [
+              "11:00",
+              "10:00",
+              "12:00",
+              "7:00"
+            ],
+            "correct_answer": "11:00"
+          },
+          {
+            "question": "Class starts at 7:00 and lasts 3 hours. When does it end?",
+            "options": [
+              "10:00",
+              "9:00",
+              "11:00",
+              "4:00"
+            ],
+            "correct_answer": "10:00"
+          },
+          {
+            "question": "A party ends at 6:00. It lasted 2 hours. When did it start?",
+            "options": [
+              "4:00",
+              "8:00",
+              "5:00",
+              "3:00"
+            ],
+            "correct_answer": "4:00"
+          },
+          {
+            "question": "What is elapsed time?",
+            "options": [
+              "how much time passes",
+              "the time on the wall now",
+              "the name of a clock",
+              "the number of clocks in the house"
+            ],
+            "correct_answer": "how much time passes"
+          },
+          {
+            "question": "On a clock, how many numbers does the short hand move in 1 hour?",
+            "options": [
+              "1",
+              "12",
+              "60",
+              "5"
+            ],
+            "correct_answer": "1"
+          },
+          {
+            "question": "Lola naps from 1:00 to 4:00. How many hours?",
+            "options": [
+              "3 hours",
+              "4 hours",
+              "5 hours",
+              "2 hours"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "Ben starts homework at 6:00 and finishes at 7:00. How long did it take?",
+            "options": [
+              "1 hour",
+              "7 hours",
+              "6 hours",
+              "13 hours"
+            ],
+            "correct_answer": "1 hour"
+          },
+          {
+            "question": "Which takes longer?",
+            "options": [
+              "8:00 to 12:00",
+              "8:00 to 10:00",
+              "8:00 to 9:00",
+              "8:00 to 11:00"
+            ],
+            "correct_answer": "8:00 to 12:00"
+          },
+          {
+            "question": "A bus leaves at 10:00 and arrives 4 hours later. When does it arrive?",
+            "options": [
+              "2:00",
+              "1:00",
+              "6:00",
+              "4:00"
+            ],
+            "correct_answer": "2:00"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🌈 Filipino — Pagpapalawak ng Pangungusap Gamit ang Pang-uri\n\nAng **pang-uri** ay salitang **naglalarawan** ng tao, hayop, bagay o lugar. ✨\n\n## 🧩 Paano Palawakin?\nMagdagdag ng **pang-uri** para mas malinaw at mas maganda ang pangungusap.\n- *Kumain ako ng mangga.* → Kumain ako ng **matamis** na mangga.\n- *May aso si Ben.* → May **maliit at puting** aso si Ben.\n\n## 🎨 Mga Halimbawa ng Pang-uri\n- **Kulay:** pula, puti, berde\n- **Laki:** malaki, maliit\n- **Hugis:** bilog, parisukat\n- **Lasa:** matamis, maasim\n- **Ugali:** mabait, masipag\n\n**Mahahalagang salita:** pang-uri, naglalarawan, palawakin",
+        "quiz": [
+          {
+            "question": "Ano ang pang-uri?",
+            "options": [
+              "salitang naglalarawan",
+              "salitang kilos",
+              "pangalan ng tao",
+              "salitang pandugtong lang ng dalawang salita"
+            ],
+            "correct_answer": "salitang naglalarawan"
+          },
+          {
+            "question": "Alin ang pang-uri?",
+            "options": [
+              "maganda",
+              "tumakbo",
+              "bata",
+              "kumain"
+            ],
+            "correct_answer": "maganda"
+          },
+          {
+            "question": "Palawakin: \"May bulaklak sa hardin.\"",
+            "options": [
+              "May pulang bulaklak sa hardin.",
+              "May bulaklak.",
+              "Hardin ang bulaklak.",
+              "Bulaklak sa sa hardin."
+            ],
+            "correct_answer": "May pulang bulaklak sa hardin."
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng lasa?",
+            "options": [
+              "matamis",
+              "malaki",
+              "bilog",
+              "mabait"
+            ],
+            "correct_answer": "matamis"
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng laki?",
+            "options": [
+              "maliit",
+              "maasim",
+              "pula",
+              "masipag"
+            ],
+            "correct_answer": "maliit"
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng ugali?",
+            "options": [
+              "mabait",
+              "parisukat",
+              "berde",
+              "maalat"
+            ],
+            "correct_answer": "mabait"
+          },
+          {
+            "question": "Hanapin ang pang-uri: \"Ang matangkad na puno ay may ibon.\"",
+            "options": [
+              "matangkad",
+              "puno",
+              "ibon",
+              "ang"
+            ],
+            "correct_answer": "matangkad"
+          },
+          {
+            "question": "Hanapin ang pang-uri: \"Masipag ang bata.\"",
+            "options": [
+              "masipag",
+              "bata",
+              "ang",
+              "walang pang-uri sa pangungusap"
+            ],
+            "correct_answer": "masipag"
+          },
+          {
+            "question": "Alin ang pinalawak na pangungusap?",
+            "options": [
+              "Uminom ako ng malamig na tubig.",
+              "Uminom ako.",
+              "Tubig.",
+              "Ako ay."
+            ],
+            "correct_answer": "Uminom ako ng malamig na tubig."
+          },
+          {
+            "question": "Anong pang-uri ang angkop? \"Ang ___ na kalamansi ay masarap sa juice.\"",
+            "options": [
+              "maasim",
+              "matamis na tsokolate",
+              "mahaba",
+              "mabagal"
+            ],
+            "correct_answer": "maasim"
+          },
+          {
+            "question": "Bakit nagdadagdag ng pang-uri sa pangungusap?",
+            "options": [
+              "para mas malinaw at mas maganda",
+              "para humaba lang",
+              "para malito ang bumabasa",
+              "para mawala ang kahulugan ng pangungusap"
+            ],
+            "correct_answer": "para mas malinaw at mas maganda"
+          },
+          {
+            "question": "Alin ang pang-uri ng kulay?",
+            "options": [
+              "dilaw",
+              "mabilis",
+              "mataas",
+              "malambot"
+            ],
+            "correct_answer": "dilaw"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ☀️ Science — The Sun Gives Light and Heat\n\nThe **Sun** is a **star**. It is the **closest star** to Earth! 🌞\n\n## 💡 The Sun Gives Light\n- We can **see** things in the **daytime** because of sunlight\n- **Plants** need sunlight to **make food**\n\n## 🔥 The Sun Gives Heat\n- Sunlight makes the ground, water and air **warm**\n- It **dries** our clothes\n- It helps turn water into **vapor** (water goes up to make clouds)\n\n## 😎 Stay Safe in the Sun\n- **Never look straight at the Sun** — it can hurt your eyes\n- Wear a **hat**, drink **water**, and stay in the **shade** at noon\n\n**Key words:** Sun, star, light, heat, shade",
+        "quiz": [
+          {
+            "question": "What is the Sun?",
+            "options": [
+              "a star",
+              "a planet",
+              "a moon",
+              "a big ball of ice"
+            ],
+            "correct_answer": "a star"
+          },
+          {
+            "question": "What two things does the Sun give us?",
+            "options": [
+              "light and heat",
+              "rain and snow",
+              "wind and clouds",
+              "sound and music"
+            ],
+            "correct_answer": "light and heat"
+          },
+          {
+            "question": "Why can we see things in the daytime?",
+            "options": [
+              "because of sunlight",
+              "because of the Moon",
+              "because of the stars",
+              "because the houses are bright"
+            ],
+            "correct_answer": "because of sunlight"
+          },
+          {
+            "question": "What do plants need sunlight for?",
+            "options": [
+              "to make food",
+              "to sleep",
+              "to sing",
+              "to change their color to blue"
+            ],
+            "correct_answer": "to make food"
+          },
+          {
+            "question": "Why do wet clothes dry under the Sun?",
+            "options": [
+              "the Sun's heat dries them",
+              "the Moon dries them",
+              "the clothes get colder",
+              "the rain helps them dry"
+            ],
+            "correct_answer": "the Sun's heat dries them"
+          },
+          {
+            "question": "What should you NEVER do?",
+            "options": [
+              "look straight at the Sun",
+              "wear a hat",
+              "drink water",
+              "stay in the shade"
+            ],
+            "correct_answer": "look straight at the Sun"
+          },
+          {
+            "question": "Which is the closest star to Earth?",
+            "options": [
+              "the Sun",
+              "the North Star",
+              "the Moon",
+              "the brightest star at night"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Where is it cooler on a sunny day?",
+            "options": [
+              "in the shade of a tree",
+              "in the open field",
+              "on a hot road",
+              "on a metal roof"
+            ],
+            "correct_answer": "in the shade of a tree"
+          },
+          {
+            "question": "At what time is the Sun usually hottest?",
+            "options": [
+              "noon",
+              "early morning",
+              "midnight",
+              "late at night when it is dark"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "What happens to a puddle on a sunny day?",
+            "options": [
+              "it dries up",
+              "it gets bigger",
+              "it turns to ice",
+              "it turns into a pond"
+            ],
+            "correct_answer": "it dries up"
+          },
+          {
+            "question": "Which helps keep you safe under the hot Sun?",
+            "options": [
+              "wearing a hat",
+              "wearing a thick jacket",
+              "not drinking water",
+              "running for hours at noon"
+            ],
+            "correct_answer": "wearing a hat"
+          },
+          {
+            "question": "Without the Sun, Earth would be ___.",
+            "options": [
+              "dark and cold",
+              "bright and hot",
+              "full of plants",
+              "the same as now"
+            ],
+            "correct_answer": "dark and cold"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🤝 Makabansa — Pagtutulungan sa Panahon ng Kalamidad\n\nAng **kalamidad** ay malaking pangyayaring nakapipinsala, gaya ng **bagyo**, **baha**, **lindol** at **sunog**. 🌀\n\n## 🎒 Bago ang Kalamidad\n- Maghanda ng **go bag**: tubig, pagkain, flashlight, gamot\n- Alamin kung saan ang **evacuation center**\n\n## 🏃 Habang May Kalamidad\n- **Makinig** sa magulang at guro\n- **Manatili** sa ligtas na lugar\n\n## 💛 Pagkatapos ng Kalamidad\n- **Tumulong** maglinis\n- **Magbahagi** ng pagkain at damit sa nangangailangan\n\n## 🇵🇭 Bayanihan\nAng **bayanihan** ay sama-samang pagtutulungan ng mga Pilipino.\n\n**Mahahalagang salita:** kalamidad, go bag, evacuation center, bayanihan",
+        "quiz": [
+          {
+            "question": "Alin ang kalamidad?",
+            "options": [
+              "bagyo",
+              "kaarawan",
+              "pista",
+              "pasko"
+            ],
+            "correct_answer": "bagyo"
+          },
+          {
+            "question": "Ano ang laman ng go bag?",
+            "options": [
+              "tubig, pagkain at flashlight",
+              "laruan at kendi",
+              "lobo at regalo",
+              "mga paboritong damit pang-party"
+            ],
+            "correct_answer": "tubig, pagkain at flashlight"
+          },
+          {
+            "question": "Saan pupunta kapag kailangang lumikas?",
+            "options": [
+              "sa evacuation center",
+              "sa mall",
+              "sa sinehan",
+              "sa tabing-dagat para manood ng alon"
+            ],
+            "correct_answer": "sa evacuation center"
+          },
+          {
+            "question": "Sino ang dapat pakinggan habang may bagyo?",
+            "options": [
+              "magulang at guro",
+              "ang mga hindi kilalang tao",
+              "walang dapat pakinggan",
+              "ang mga batang naglalaro sa labas"
+            ],
+            "correct_answer": "magulang at guro"
+          },
+          {
+            "question": "Ano ang bayanihan?",
+            "options": [
+              "sama-samang pagtutulungan",
+              "pag-aaway",
+              "paglalaro",
+              "pagtulog nang maaga"
+            ],
+            "correct_answer": "sama-samang pagtutulungan"
+          },
+          {
+            "question": "Pagkatapos ng baha, ano ang magagawa mo?",
+            "options": [
+              "tumulong maglinis",
+              "maglaro sa baha",
+              "magkalat",
+              "manood lang ng TV maghapon"
+            ],
+            "correct_answer": "tumulong maglinis"
+          },
+          {
+            "question": "Ano ang maibabahagi mo sa nasalanta?",
+            "options": [
+              "malinis na damit",
+              "sirang laruan",
+              "basura",
+              "mga punit na papel sa bag"
+            ],
+            "correct_answer": "malinis na damit"
+          },
+          {
+            "question": "Kailan dapat ihanda ang go bag?",
+            "options": [
+              "bago dumating ang kalamidad",
+              "pagkatapos ng bagyo",
+              "hindi na kailangan",
+              "kapag tapos na ang lahat ng bagyo at baha"
+            ],
+            "correct_answer": "bago dumating ang kalamidad"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtutulungan sa kalamidad?",
+            "options": [
+              "mas mabilis makabangon ang lahat",
+              "para mapagod",
+              "para may away",
+              "para may maipagmayabang sa iba"
+            ],
+            "correct_answer": "mas mabilis makabangon ang lahat"
+          },
+          {
+            "question": "Habang may lindol, ano ang gagawin mo?",
+            "options": [
+              "duck, cover and hold",
+              "tumakbo sa hagdan",
+              "tumayo sa tabi ng bintana",
+              "sumigaw at tumalon nang tumalon"
+            ],
+            "correct_answer": "duck, cover and hold"
+          },
+          {
+            "question": "Ano ang flashlight sa go bag?",
+            "options": [
+              "pang-ilaw kapag walang kuryente",
+              "laruan",
+              "pampalamig ng katawan kapag mainit ang panahon",
+              "pangkain"
+            ],
+            "correct_answer": "pang-ilaw kapag walang kuryente"
+          },
+          {
+            "question": "Alin ang pagtulong sa kapuwa sa panahon ng kalamidad?",
+            "options": [
+              "magbigay ng pagkain sa nawalan ng bahay",
+              "pagtawanan sila",
+              "itago ang pagkain",
+              "huwag silang pansinin kahit kailan"
+            ],
+            "correct_answer": "magbigay ng pagkain sa nawalan ng bahay"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🧽 Computer — Caring for Computers and Tablets\n\nTake good care of computers and tablets so they **last long** and **work well**! 💻📱\n\n## ✅ Do\n- Use **clean, dry hands**\n- Hold a tablet with **two hands**\n- Keep it on a **flat, steady table**\n- **Shut down** properly when done\n- Clean the screen with a **soft, dry cloth**\n\n## ❌ Don't\n- **No food or drinks** near the computer\n- Don't **bang** the keyboard or **drop** the tablet\n- Don't leave it in **hot sunlight** or near **water**\n- Don't pull the **cord**; ask a grown-up to unplug it\n\n**Key words:** care, clean, shut down, gentle",
+        "quiz": [
+          {
+            "question": "What should your hands be like when using a tablet?",
+            "options": [
+              "clean and dry",
+              "wet",
+              "sticky",
+              "full of snacks and crumbs"
+            ],
+            "correct_answer": "clean and dry"
+          },
+          {
+            "question": "How should you hold a tablet?",
+            "options": [
+              "with two hands",
+              "with one finger",
+              "upside down",
+              "by swinging it around"
+            ],
+            "correct_answer": "with two hands"
+          },
+          {
+            "question": "Where should you put a laptop?",
+            "options": [
+              "on a flat, steady table",
+              "on the edge of a chair",
+              "on the floor where people walk",
+              "on top of a bed full of pillows"
+            ],
+            "correct_answer": "on a flat, steady table"
+          },
+          {
+            "question": "Which is a good habit?",
+            "options": [
+              "no food or drinks near the computer",
+              "eat chips while typing",
+              "put juice beside the keyboard",
+              "drink soda on top of the laptop"
+            ],
+            "correct_answer": "no food or drinks near the computer"
+          },
+          {
+            "question": "What do you use to clean the screen?",
+            "options": [
+              "a soft, dry cloth",
+              "water from the hose",
+              "a rough brush",
+              "sand"
+            ],
+            "correct_answer": "a soft, dry cloth"
+          },
+          {
+            "question": "How should you type on the keyboard?",
+            "options": [
+              "gently",
+              "by banging it",
+              "with your feet",
+              "with a pencil tip"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "Where should you NOT leave a tablet?",
+            "options": [
+              "in hot sunlight",
+              "on a desk",
+              "in its case",
+              "on a shelf"
+            ],
+            "correct_answer": "in hot sunlight"
+          },
+          {
+            "question": "What should you do when you finish using the computer?",
+            "options": [
+              "shut it down properly",
+              "throw it",
+              "leave it on all week",
+              "pour water on it to cool it"
+            ],
+            "correct_answer": "shut it down properly"
+          },
+          {
+            "question": "Who should unplug the computer cord?",
+            "options": [
+              "a grown-up",
+              "a baby",
+              "the cat",
+              "nobody ever"
+            ],
+            "correct_answer": "a grown-up"
+          },
+          {
+            "question": "Why keep drinks away from computers?",
+            "options": [
+              "spills can break them",
+              "drinks make them faster",
+              "computers get thirsty",
+              "it makes the screen brighter"
+            ],
+            "correct_answer": "spills can break them"
+          },
+          {
+            "question": "Your tablet fell. What should you do?",
+            "options": [
+              "tell a grown-up",
+              "hide it",
+              "throw it again",
+              "keep it a secret from everyone"
+            ],
+            "correct_answer": "tell a grown-up"
+          },
+          {
+            "question": "Why do we care for computers?",
+            "options": [
+              "so they last long and work well",
+              "so they break fast",
+              "so they get dirty",
+              "so we can buy new ones every week"
+            ],
+            "correct_answer": "so they last long and work well"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 💛 GMRC — Pakikiisa sa Pagtulong sa Nangangailangan\n\nAng **nangangailangan** ay mga taong kulang sa **pagkain**, **damit**, **tirahan** o **tulong**. 🤲\n\n## 🌟 Paano Tayo Makatutulong?\n- **Magbahagi** ng baon sa kaklaseng walang dala\n- **Magbigay** ng lumang damit at laruang maayos pa\n- **Sumali** sa donation drive ng paaralan\n- **Tumulong** sa matatanda at may kapansanan\n- **Ipagdasal** ang mga nangangailangan\n\n## 💡 Tandaan\n- Tumulong nang **bukal sa loob** (hindi napipilitan)\n- **Huwag ipagmayabang** ang pagtulong\n- Kahit **maliit** na tulong ay mahalaga!\n\n**Mahahalagang salita:** pakikiisa, nangangailangan, pagbabahagi",
+        "quiz": [
+          {
+            "question": "Sino ang nangangailangan?",
+            "options": [
+              "taong kulang sa pagkain o tirahan",
+              "taong maraming laruan",
+              "taong may bagong bahay",
+              "taong laging nagbabakasyon sa ibang bansa"
+            ],
+            "correct_answer": "taong kulang sa pagkain o tirahan"
+          },
+          {
+            "question": "Walang baon ang kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "hatian siya ng baon",
+              "pagtawanan siya",
+              "kainin ang baon sa harap niya",
+              "sabihin sa lahat na wala siyang baon"
+            ],
+            "correct_answer": "hatian siya ng baon"
+          },
+          {
+            "question": "Ano ang maibibigay mo sa donation drive?",
+            "options": [
+              "maayos na lumang damit",
+              "sirang sapatos",
+              "punit na papel",
+              "basura mula sa bahay"
+            ],
+            "correct_answer": "maayos na lumang damit"
+          },
+          {
+            "question": "Paano tumulong nang tama?",
+            "options": [
+              "bukal sa loob",
+              "napipilitan",
+              "may kapalit na bayad",
+              "para ipagmayabang sa lahat"
+            ],
+            "correct_answer": "bukal sa loob"
+          },
+          {
+            "question": "May matandang may dalang mabigat. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang magbuhat",
+              "tingnan lang",
+              "tumakbo palayo",
+              "tawanan siya habang naglalakad"
+            ],
+            "correct_answer": "tulungan siyang magbuhat"
+          },
+          {
+            "question": "Mahalaga ba ang maliit na tulong?",
+            "options": [
+              "Oo, mahalaga",
+              "Hindi",
+              "Kapag malaki lang",
+              "Kapag may nakakakita lang na ibang tao"
+            ],
+            "correct_answer": "Oo, mahalaga"
+          },
+          {
+            "question": "Ano ang pakikiisa?",
+            "options": [
+              "pagsama sa pagtulong ng iba",
+              "pag-iwas sa gawain",
+              "pag-aaway",
+              "pagtulog sa klase"
+            ],
+            "correct_answer": "pagsama sa pagtulong ng iba"
+          },
+          {
+            "question": "Bakit hindi dapat ipagmayabang ang pagtulong?",
+            "options": [
+              "dahil dapat bukal sa loob ang pagtulong",
+              "para walang ibang gustong tumulong sa nangangailangan",
+              "dahil masama ang pagtulong",
+              "para magalit ang iba"
+            ],
+            "correct_answer": "dahil dapat bukal sa loob ang pagtulong"
+          },
+          {
+            "question": "Alin ang pagtulong sa nangangailangan?",
+            "options": [
+              "magbigay ng laruang maayos pa",
+              "itapon ang laruan",
+              "itago ang laruan",
+              "sirain ang laruan bago ibigay"
+            ],
+            "correct_answer": "magbigay ng laruang maayos pa"
+          },
+          {
+            "question": "Ano ang magagawa mo kung wala kang maibibigay na gamit?",
+            "options": [
+              "ipagdasal sila at tumulong sa ibang paraan",
+              "wala na",
+              "pagtawanan sila",
+              "huwag na lang silang pansinin kahit kailan pa man"
+            ],
+            "correct_answer": "ipagdasal sila at tumulong sa ibang paraan"
+          },
+          {
+            "question": "May kaklase kang may kapansanan. Paano mo siya matutulungan?",
+            "options": [
+              "samahan at tulungan siya kapag kailangan",
+              "iwasan siya",
+              "tuksuhin siya",
+              "huwag siyang isali sa anumang laro sa labas kailanman"
+            ],
+            "correct_answer": "samahan at tulungan siya kapag kailangan"
+          },
+          {
+            "question": "Ano ang mararamdaman ng tinulungan mo?",
+            "options": [
+              "masaya at may pag-asa",
+              "galit",
+              "takot",
+              "malungkot na malungkot"
+            ],
+            "correct_answer": "masaya at may pag-asa"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **Telling** (.) · **Asking** (?) · **Command** (.) · **Strong feeling** (!)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a telling sentence?",
+            "options": [
+              "The bird is singing.",
+              "Is the bird singing?",
+              "Listen to the bird.",
+              "Wow, what a pretty bird it is!"
+            ],
+            "correct_answer": "The bird is singing."
+          },
+          {
+            "question": "Which is an asking sentence?",
+            "options": [
+              "Who is your teacher?",
+              "My teacher is kind.",
+              "Say hello to the teacher.",
+              "Hooray, our teacher is here!"
+            ],
+            "correct_answer": "Who is your teacher?"
+          },
+          {
+            "question": "Which is a command sentence?",
+            "options": [
+              "Turn off the light.",
+              "The light is on.",
+              "Is the light on?",
+              "Wow, the light is so bright!"
+            ],
+            "correct_answer": "Turn off the light."
+          },
+          {
+            "question": "Which shows strong feeling?",
+            "options": [
+              "Yay, it's my birthday!",
+              "Today is my birthday.",
+              "Is it your birthday?",
+              "Bring the cake."
+            ],
+            "correct_answer": "Yay, it's my birthday!"
+          },
+          {
+            "question": "\"Is it raining?\" What kind of sentence is this?",
+            "options": [
+              "asking",
+              "telling",
+              "command",
+              "strong feeling"
+            ],
+            "correct_answer": "asking"
+          },
+          {
+            "question": "\"Clean your room.\" What kind of sentence is this?",
+            "options": [
+              "command",
+              "asking",
+              "strong feeling",
+              "a sentence that tells a fact"
+            ],
+            "correct_answer": "command"
+          },
+          {
+            "question": "\"Ouch, that hurts!\" What kind of sentence is this?",
+            "options": [
+              "strong feeling",
+              "telling",
+              "asking",
+              "command"
+            ],
+            "correct_answer": "strong feeling"
+          },
+          {
+            "question": "What mark ends a telling sentence?",
+            "options": [
+              "period (.)",
+              "question mark (?)",
+              "exclamation point (!)",
+              "comma (,)"
+            ],
+            "correct_answer": "period (.)"
+          },
+          {
+            "question": "What mark should end this? \"How old are you\"",
+            "options": [
+              "?",
+              "!",
+              ".",
+              ","
+            ],
+            "correct_answer": "?"
+          },
+          {
+            "question": "What mark should end this? \"Hooray, we won the game\"",
+            "options": [
+              "!",
+              "?",
+              ",",
+              "no mark at all"
+            ],
+            "correct_answer": "!"
+          },
+          {
+            "question": "Which sentence is written correctly?",
+            "options": [
+              "The dog is brown.",
+              "the dog is brown.",
+              "The dog is brown?",
+              "the dog is brown"
+            ],
+            "correct_answer": "The dog is brown."
+          },
+          {
+            "question": "Which word often begins an asking sentence?",
+            "options": [
+              "What",
+              "The",
+              "Please",
+              "Wow"
+            ],
+            "correct_answer": "What"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- Count the hours from **start** to **end**\n- Add hours to find the **end time**; count back to find the **start time**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Start 2:00, end 5:00. How many hours?",
+            "options": [
+              "3 hours",
+              "2 hours",
+              "5 hours",
+              "7 hours"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "A game starts at 3:00 and lasts 1 hour. When does it end?",
+            "options": [
+              "4:00",
+              "2:00",
+              "5:00",
+              "3:30"
+            ],
+            "correct_answer": "4:00"
+          },
+          {
+            "question": "Mia studied for 2 hours and stopped at 8:00. When did she start?",
+            "options": [
+              "6:00",
+              "10:00",
+              "7:00",
+              "5:00"
+            ],
+            "correct_answer": "6:00"
+          },
+          {
+            "question": "A cake bakes from 10:00 to 11:00. How long?",
+            "options": [
+              "1 hour",
+              "2 hours",
+              "10 hours",
+              "11 hours"
+            ],
+            "correct_answer": "1 hour"
+          },
+          {
+            "question": "Dad works from 8:00 to 12:00. How many hours?",
+            "options": [
+              "4 hours",
+              "3 hours",
+              "5 hours",
+              "8 hours"
+            ],
+            "correct_answer": "4 hours"
+          },
+          {
+            "question": "A show starts at 7:00 and lasts 2 hours. When does it end?",
+            "options": [
+              "9:00",
+              "8:00",
+              "10:00",
+              "5:00"
+            ],
+            "correct_answer": "9:00"
+          },
+          {
+            "question": "A picnic ends at 3:00. It lasted 3 hours. When did it start?",
+            "options": [
+              "12:00",
+              "6:00",
+              "1:00",
+              "2:00"
+            ],
+            "correct_answer": "12:00"
+          },
+          {
+            "question": "Which is the longest time?",
+            "options": [
+              "5 hours",
+              "1 hour",
+              "2 hours",
+              "3 hours"
+            ],
+            "correct_answer": "5 hours"
+          },
+          {
+            "question": "The clock's short hand moves from 6 to 9. How many hours passed?",
+            "options": [
+              "3",
+              "6",
+              "9",
+              "15"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Leo sleeps from 9:00 p.m. to 6:00 a.m. How many hours?",
+            "options": [
+              "9 hours",
+              "3 hours",
+              "6 hours",
+              "15 hours"
+            ],
+            "correct_answer": "9 hours"
+          },
+          {
+            "question": "A trip leaves at 11:00 and takes 2 hours. When does it arrive?",
+            "options": [
+              "1:00",
+              "12:00",
+              "9:00",
+              "13:00"
+            ],
+            "correct_answer": "1:00"
+          },
+          {
+            "question": "What do we call the time that passes from start to end?",
+            "options": [
+              "elapsed time",
+              "clock time",
+              "bed time",
+              "snack time"
+            ],
+            "correct_answer": "elapsed time"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Pang-uri**: naglalarawan (kulay, laki, hugis, lasa, ugali)\n- Magdagdag ng pang-uri para **palawakin** ang pangungusap\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pang-uri?",
+            "options": [
+              "malinis",
+              "naglinis",
+              "walis",
+              "sahig"
+            ],
+            "correct_answer": "malinis"
+          },
+          {
+            "question": "Palawakin: \"May bola si Ana.\"",
+            "options": [
+              "May malaking bola si Ana.",
+              "May bola.",
+              "Ana bola.",
+              "Bola si may Ana."
+            ],
+            "correct_answer": "May malaking bola si Ana."
+          },
+          {
+            "question": "Hanapin ang pang-uri: \"Ang maingay na tuta ay tumahol.\"",
+            "options": [
+              "maingay",
+              "tuta",
+              "tumahol",
+              "ang"
+            ],
+            "correct_answer": "maingay"
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng hugis?",
+            "options": [
+              "bilog",
+              "matamis",
+              "mabait",
+              "pula"
+            ],
+            "correct_answer": "bilog"
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng kulay?",
+            "options": [
+              "berde",
+              "malaki",
+              "maasim",
+              "masipag"
+            ],
+            "correct_answer": "berde"
+          },
+          {
+            "question": "Alin ang pinalawak na pangungusap?",
+            "options": [
+              "Nakita ko ang makulay na paru-paro.",
+              "Nakita ko.",
+              "Paru-paro.",
+              "Ako paru-paro."
+            ],
+            "correct_answer": "Nakita ko ang makulay na paru-paro."
+          },
+          {
+            "question": "Anong pang-uri ang angkop? \"Ang ___ na yelo ay natutunaw.\"",
+            "options": [
+              "malamig",
+              "mainit na kape",
+              "mabait",
+              "mahaba"
+            ],
+            "correct_answer": "malamig"
+          },
+          {
+            "question": "Hanapin ang pang-uri: \"Mabango ang bulaklak.\"",
+            "options": [
+              "mabango",
+              "bulaklak",
+              "ang",
+              "walang pang-uri"
+            ],
+            "correct_answer": "mabango"
+          },
+          {
+            "question": "Anong pang-uri ang naglalarawan ng lasa?",
+            "options": [
+              "maalat",
+              "maliit",
+              "dilaw",
+              "mabagal"
+            ],
+            "correct_answer": "maalat"
+          },
+          {
+            "question": "Alin ang HINDI pang-uri?",
+            "options": [
+              "tumalon",
+              "matapang",
+              "maliit",
+              "maputi"
+            ],
+            "correct_answer": "tumalon"
+          },
+          {
+            "question": "Ano ang ginagawa ng pang-uri?",
+            "options": [
+              "naglalarawan",
+              "kumikilos",
+              "nagtatanong",
+              "nag-uutos"
+            ],
+            "correct_answer": "naglalarawan"
+          },
+          {
+            "question": "Palawakin: \"Kumain kami ng pansit.\"",
+            "options": [
+              "Kumain kami ng masarap na pansit.",
+              "Kumain kami.",
+              "Pansit kami.",
+              "Kami pansit ng."
+            ],
+            "correct_answer": "Kumain kami ng masarap na pansit."
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- The Sun is a **star** that gives **light** and **heat**\n- Sunlight helps plants make food and dries things\n- Never look straight at the Sun; wear a hat and stay in the shade\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What does the Sun give us?",
+            "options": [
+              "light and heat",
+              "rain",
+              "snow",
+              "wind only"
+            ],
+            "correct_answer": "light and heat"
+          },
+          {
+            "question": "The Sun is a ___.",
+            "options": [
+              "star",
+              "planet",
+              "moon",
+              "cloud"
+            ],
+            "correct_answer": "star"
+          },
+          {
+            "question": "Which needs sunlight to make food?",
+            "options": [
+              "plants",
+              "rocks",
+              "toys",
+              "shoes"
+            ],
+            "correct_answer": "plants"
+          },
+          {
+            "question": "Why does a wet shirt dry outside?",
+            "options": [
+              "the Sun's heat",
+              "the Moon's light",
+              "the cold air at night",
+              "the rain"
+            ],
+            "correct_answer": "the Sun's heat"
+          },
+          {
+            "question": "Which is NOT safe?",
+            "options": [
+              "looking straight at the Sun",
+              "wearing a hat",
+              "drinking water",
+              "resting in the shade"
+            ],
+            "correct_answer": "looking straight at the Sun"
+          },
+          {
+            "question": "Where is it coolest on a sunny day?",
+            "options": [
+              "under a big tree",
+              "on the basketball court",
+              "on a metal slide",
+              "on the road"
+            ],
+            "correct_answer": "under a big tree"
+          },
+          {
+            "question": "When is it dark outside?",
+            "options": [
+              "at night when the Sun is gone",
+              "at noon",
+              "in the morning",
+              "when the Sun is high"
+            ],
+            "correct_answer": "at night when the Sun is gone"
+          },
+          {
+            "question": "What happens to ice under the hot Sun?",
+            "options": [
+              "it melts",
+              "it gets bigger",
+              "it turns to stone",
+              "nothing"
+            ],
+            "correct_answer": "it melts"
+          },
+          {
+            "question": "Why do we feel warm under the Sun?",
+            "options": [
+              "the Sun gives heat",
+              "the Sun is cold",
+              "the Sun is wet",
+              "the Sun is far away and dark"
+            ],
+            "correct_answer": "the Sun gives heat"
+          },
+          {
+            "question": "What should you bring on a hot sunny day?",
+            "options": [
+              "water and a hat",
+              "a winter coat",
+              "an ice pack only",
+              "nothing at all"
+            ],
+            "correct_answer": "water and a hat"
+          },
+          {
+            "question": "Without sunlight, plants would ___.",
+            "options": [
+              "not grow well",
+              "grow faster",
+              "turn into rocks",
+              "sing"
+            ],
+            "correct_answer": "not grow well"
+          },
+          {
+            "question": "The Sun is the ___ star to Earth.",
+            "options": [
+              "closest",
+              "farthest",
+              "coldest",
+              "smallest"
+            ],
+            "correct_answer": "closest"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- **Bago**: go bag, alamin ang evacuation center\n- **Habang**: makinig at manatili sa ligtas na lugar\n- **Pagkatapos**: tumulong maglinis at magbahagi · **Bayanihan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang kalamidad?",
+            "options": [
+              "lindol",
+              "kaarawan",
+              "pasko",
+              "bakasyon"
+            ],
+            "correct_answer": "lindol"
+          },
+          {
+            "question": "Ano ang go bag?",
+            "options": [
+              "bag na may tubig, pagkain at flashlight",
+              "bag ng laruan",
+              "bag ng damit pang-party at mga regalo sa kaarawan",
+              "bag ng sapatos"
+            ],
+            "correct_answer": "bag na may tubig, pagkain at flashlight"
+          },
+          {
+            "question": "Saan pumupunta ang mga tao kapag lumilikas?",
+            "options": [
+              "evacuation center",
+              "palaruan",
+              "palengke",
+              "sinehan sa mall na malapit sa bahay"
+            ],
+            "correct_answer": "evacuation center"
+          },
+          {
+            "question": "Ano ang bayanihan?",
+            "options": [
+              "sama-samang pagtutulungan",
+              "pag-aaway",
+              "pag-iwas",
+              "pagtulog nang mahaba tuwing hapon"
+            ],
+            "correct_answer": "sama-samang pagtutulungan"
+          },
+          {
+            "question": "Habang may bagyo, ano ang dapat gawin?",
+            "options": [
+              "manatili sa loob at makinig sa magulang",
+              "maglaro sa ulan",
+              "lumangoy sa baha",
+              "umakyat sa puno para makita ang malakas na hangin"
+            ],
+            "correct_answer": "manatili sa loob at makinig sa magulang"
+          },
+          {
+            "question": "Pagkatapos ng bagyo, paano ka makatutulong?",
+            "options": [
+              "tumulong maglinis",
+              "magkalat",
+              "maglaro sa putik",
+              "matulog lang buong araw"
+            ],
+            "correct_answer": "tumulong maglinis"
+          },
+          {
+            "question": "Ano ang maibabahagi sa nawalan ng bahay?",
+            "options": [
+              "pagkain at damit",
+              "basura",
+              "sirang laruan",
+              "punit na papel at lumang dyaryo"
+            ],
+            "correct_answer": "pagkain at damit"
+          },
+          {
+            "question": "Saan ka dapat sumilong habang may lindol?",
+            "options": [
+              "sa ilalim ng matibay na mesa",
+              "sa tabi ng bintanang salamin",
+              "sa ilalim ng puno ng niyog sa labas",
+              "sa hagdan habang tumatakbo"
+            ],
+            "correct_answer": "sa ilalim ng matibay na mesa"
+          },
+          {
+            "question": "Kailan inihahanda ang go bag?",
+            "options": [
+              "bago ang kalamidad",
+              "pagkatapos ng kalamidad",
+              "hindi kailanman",
+              "tuwing kaarawan lang"
+            ],
+            "correct_answer": "bago ang kalamidad"
+          },
+          {
+            "question": "Bakit may flashlight sa go bag?",
+            "options": [
+              "pang-ilaw kapag walang kuryente",
+              "pang-laro",
+              "pampaganda ng kuwarto tuwing gabi",
+              "pangkain"
+            ],
+            "correct_answer": "pang-ilaw kapag walang kuryente"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtutulungan?",
+            "options": [
+              "mas mabilis makabangon ang lahat",
+              "para mapagod",
+              "para may away",
+              "walang dahilan"
+            ],
+            "correct_answer": "mas mabilis makabangon ang lahat"
+          },
+          {
+            "question": "Sino ang dapat sundin kapag may kalamidad?",
+            "options": [
+              "magulang, guro at awtoridad",
+              "mga hindi kilalang tao",
+              "walang susundin",
+              "ang pinakamaliit na bata sa kapitbahayan"
+            ],
+            "correct_answer": "magulang, guro at awtoridad"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Clean, dry hands · two hands for tablets · flat, steady table\n- No food or drinks · type gently · shut down properly\n- Soft, dry cloth for screens · a grown-up unplugs cords\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a good habit with tablets?",
+            "options": [
+              "hold it with two hands",
+              "drop it on the floor",
+              "use it with wet hands",
+              "leave it in the hot sun all afternoon"
+            ],
+            "correct_answer": "hold it with two hands"
+          },
+          {
+            "question": "What should NOT be near a computer?",
+            "options": [
+              "drinks",
+              "a mouse",
+              "a chair",
+              "a desk lamp"
+            ],
+            "correct_answer": "drinks"
+          },
+          {
+            "question": "How do you clean a screen?",
+            "options": [
+              "with a soft, dry cloth",
+              "with soap and water",
+              "with sand",
+              "with a wet sponge"
+            ],
+            "correct_answer": "with a soft, dry cloth"
+          },
+          {
+            "question": "Where should a tablet be kept?",
+            "options": [
+              "on a flat, steady table",
+              "on the edge of the bed",
+              "in the bath",
+              "under the hot sun near the window"
+            ],
+            "correct_answer": "on a flat, steady table"
+          },
+          {
+            "question": "What do you do when you are done using the computer?",
+            "options": [
+              "shut it down properly",
+              "leave it on forever",
+              "hit the screen",
+              "pour water on it to clean it"
+            ],
+            "correct_answer": "shut it down properly"
+          },
+          {
+            "question": "How should you press keyboard keys?",
+            "options": [
+              "gently",
+              "very hard",
+              "with your shoe",
+              "with a fork"
+            ],
+            "correct_answer": "gently"
+          },
+          {
+            "question": "Who should unplug the computer?",
+            "options": [
+              "a grown-up",
+              "a little baby",
+              "the dog",
+              "no one"
+            ],
+            "correct_answer": "a grown-up"
+          },
+          {
+            "question": "Why should hands be clean and dry?",
+            "options": [
+              "so the computer stays clean and safe",
+              "so it gets sticky",
+              "so it breaks faster",
+              "so the screen gets dirty"
+            ],
+            "correct_answer": "so the computer stays clean and safe"
+          },
+          {
+            "question": "Your juice spilled near the laptop. What should you do?",
+            "options": [
+              "tell a grown-up right away",
+              "keep typing",
+              "hide it",
+              "pour more juice and keep playing games"
+            ],
+            "correct_answer": "tell a grown-up right away"
+          },
+          {
+            "question": "Why not leave a tablet in hot sunlight?",
+            "options": [
+              "heat can damage it",
+              "it gets faster",
+              "it makes food",
+              "it charges by itself"
+            ],
+            "correct_answer": "heat can damage it"
+          },
+          {
+            "question": "Which is NOT good care?",
+            "options": [
+              "banging the keyboard",
+              "using clean hands",
+              "shutting down properly",
+              "using a soft cloth"
+            ],
+            "correct_answer": "banging the keyboard"
+          },
+          {
+            "question": "Why do we care for computers?",
+            "options": [
+              "so they last long",
+              "so they break fast",
+              "so they get dusty",
+              "so they stop working"
+            ],
+            "correct_answer": "so they last long"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Magbahagi ng baon, damit at laruang maayos pa\n- Tumulong sa matatanda at may kapansanan · sumali sa donation drive\n- Bukal sa loob · huwag ipagmayabang · mahalaga ang maliit na tulong\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pagtulong sa nangangailangan?",
+            "options": [
+              "magbahagi ng pagkain",
+              "itago ang pagkain",
+              "itapon ang pagkain",
+              "pagtawanan sila kapag walang baon"
+            ],
+            "correct_answer": "magbahagi ng pagkain"
+          },
+          {
+            "question": "Ano ang maibibigay sa donation drive?",
+            "options": [
+              "laruang maayos pa",
+              "sirang laruan",
+              "basura",
+              "punit na damit na hindi na maisuot"
+            ],
+            "correct_answer": "laruang maayos pa"
+          },
+          {
+            "question": "Paano dapat tumulong?",
+            "options": [
+              "bukal sa loob",
+              "napipilitan",
+              "may bayad",
+              "para ipagmayabang"
+            ],
+            "correct_answer": "bukal sa loob"
+          },
+          {
+            "question": "May matandang tatawid sa kalsada. Ano ang gagawin mo?",
+            "options": [
+              "samahan siya kasama ang isang matanda",
+              "tawanan siya",
+              "itulak siya",
+              "huwag pansinin at magpatuloy sa paglalaro"
+            ],
+            "correct_answer": "samahan siya kasama ang isang matanda"
+          },
+          {
+            "question": "Mahalaga ba ang maliit na tulong?",
+            "options": [
+              "Oo",
+              "Hindi",
+              "Minsan lang",
+              "Kapag may nakakita lang"
+            ],
+            "correct_answer": "Oo"
+          },
+          {
+            "question": "Ano ang pakikiisa?",
+            "options": [
+              "pagsama sa pagtulong",
+              "pag-iwas",
+              "pag-aaway",
+              "pagtulog habang tumutulong ang iba"
+            ],
+            "correct_answer": "pagsama sa pagtulong"
+          },
+          {
+            "question": "Nahulog ang gamit ng kaklase mo. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang pulutin",
+              "tawanan siya",
+              "apakan ang gamit at umalis agad",
+              "umalis"
+            ],
+            "correct_answer": "tulungan siyang pulutin"
+          },
+          {
+            "question": "Ano ang hindi dapat gawin kapag tumutulong?",
+            "options": [
+              "ipagmayabang ito",
+              "maging masaya",
+              "maging mabait",
+              "ngumiti"
+            ],
+            "correct_answer": "ipagmayabang ito"
+          },
+          {
+            "question": "Paano ka makatutulong kahit walang pera?",
+            "options": [
+              "magdasal at tumulong sa gawain",
+              "wala na",
+              "magalit",
+              "huwag tumulong dahil walang pera"
+            ],
+            "correct_answer": "magdasal at tumulong sa gawain"
+          },
+          {
+            "question": "Sino ang tinutulungan natin?",
+            "options": [
+              "ang nangangailangan",
+              "ang ayaw tumulong",
+              "ang mga laruan lang",
+              "walang dapat tulungan"
+            ],
+            "correct_answer": "ang nangangailangan"
+          },
+          {
+            "question": "Ano ang mararamdaman mo kapag nakatulong ka?",
+            "options": [
+              "masaya",
+              "galit",
+              "takot",
+              "inis"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Walang lapis ang katabi mo. Ano ang gagawin mo?",
+            "options": [
+              "pahiramin siya ng lapis",
+              "itago ang lapis",
+              "pagtawanan siya",
+              "sabihin sa guro na pabaya siya"
+            ],
+            "correct_answer": "pahiramin siya ng lapis"
+          }
+        ]
+      }
+    }
+  }
+}

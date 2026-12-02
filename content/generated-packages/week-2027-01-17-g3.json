@@ -1,0 +1,1785 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-17",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎒 English — Suffixes (-ful, -less)\n\nLast week we added **prefixes** to the **front** of words. Now let's add **suffixes** to the **end**! 🔚\n\n## ➕ What Is a Suffix?\nA **suffix** is a word part added to the **end** of a root word. It **changes the meaning**.\n\n| Suffix | Meaning | Example |\n|---|---|---|\n| **-ful** | **full of** | care**ful** = full of care |\n| **-less** | **without** | care**less** = without care |\n\n## 🔄 Opposites!\n- **helpful** ↔ **helpless**\n- **hopeful** ↔ **hopeless**\n- **fearful** ↔ **fearless**\n\n## ⚠️ Spelling Tip\nIf a word ends in **consonant + y**, change **y to i**: beauty → beaut**i**ful\n\n**Key words:** suffix, root word, -ful, -less",
+        "quiz": [
+          {
+            "question": "Where is a suffix added?",
+            "options": [
+              "at the end of a word",
+              "at the front of a word",
+              "in the middle of a word",
+              "on a new line"
+            ],
+            "correct_answer": "at the end of a word"
+          },
+          {
+            "question": "What does \"-less\" mean?",
+            "options": [
+              "without",
+              "full of",
+              "again",
+              "not yet"
+            ],
+            "correct_answer": "without"
+          },
+          {
+            "question": "What does \"colorful\" mean?",
+            "options": [
+              "full of color",
+              "without color",
+              "color again",
+              "one color only"
+            ],
+            "correct_answer": "full of color"
+          },
+          {
+            "question": "What is the root word of \"helpless\"?",
+            "options": [
+              "help",
+              "less",
+              "helpl",
+              "hel"
+            ],
+            "correct_answer": "help"
+          },
+          {
+            "question": "Which word means \"without fear\"?",
+            "options": [
+              "fearless",
+              "fearful",
+              "feared",
+              "fearing"
+            ],
+            "correct_answer": "fearless"
+          },
+          {
+            "question": "What is the opposite of \"careful\"?",
+            "options": [
+              "careless",
+              "caring",
+              "cared",
+              "carefully"
+            ],
+            "correct_answer": "careless"
+          },
+          {
+            "question": "Complete: \"The puppy was alone in the rain. It looked ___.\"",
+            "options": [
+              "helpless",
+              "helpful",
+              "helping",
+              "helped"
+            ],
+            "correct_answer": "helpless"
+          },
+          {
+            "question": "Which word has a suffix?",
+            "options": [
+              "painful",
+              "paint",
+              "pail",
+              "pain"
+            ],
+            "correct_answer": "painful"
+          },
+          {
+            "question": "Add -ful to \"beauty\". Which spelling is correct?",
+            "options": [
+              "beautiful",
+              "beautyful",
+              "beautful",
+              "beautifull"
+            ],
+            "correct_answer": "beautiful"
+          },
+          {
+            "question": "A \"sleepless\" night is a night ___.",
+            "options": [
+              "without sleep",
+              "full of sleep",
+              "with good dreams",
+              "that is very short"
+            ],
+            "correct_answer": "without sleep"
+          },
+          {
+            "question": "Mia always helps her mother cook. Which word describes Mia?",
+            "options": [
+              "helpful",
+              "helpless",
+              "hopeless",
+              "careless"
+            ],
+            "correct_answer": "helpful"
+          },
+          {
+            "question": "Which pair are opposites?",
+            "options": [
+              "useful — useless",
+              "useful — user",
+              "useless — used",
+              "use — using"
+            ],
+            "correct_answer": "useful — useless"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🎯 Mathematics — Estimating Quotients\n\nSometimes we only need a **close answer**, not an exact one. That's **estimating**! 🤔\n\n## 🔢 How to Estimate a Quotient\n1. **Round** the dividend to a number that is **easy to divide**\n2. **Divide** in your head\n- **47 ÷ 5** → 50 ÷ 5 = **about 10**\n- **62 ÷ 3** → 60 ÷ 3 = **about 20**\n- **83 ÷ 4** → 80 ÷ 4 = **about 20**\n\n## 💡 Compatible Numbers\nPick a nearby number that **divides evenly**.\n- **38 ÷ 6** → 36 ÷ 6 = **about 6**\n\n## 🛒 When Is It Useful?\n- Sharing snacks quickly\n- **Checking** if an exact answer makes sense\n\n**Key words:** estimate, quotient, round, compatible numbers",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Estimate 62 ÷ 3",
+          "expression": "62 ÷ 3 ≈ ?",
+          "steps": [
+            {
+              "label": "Find an easy number near 62",
+              "detail": "60 is easy to divide by 3"
+            },
+            {
+              "label": "Divide",
+              "detail": "60 ÷ 3 = 20"
+            },
+            {
+              "label": "Answer",
+              "detail": "62 ÷ 3 is about 20"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does it mean to estimate?",
+            "options": [
+              "find a close answer",
+              "find the exact answer",
+              "skip the problem",
+              "add all the numbers"
+            ],
+            "correct_answer": "find a close answer"
+          },
+          {
+            "question": "Estimate 39 ÷ 4 by rounding 39 to 40.",
+            "options": [
+              "about 10",
+              "about 4",
+              "about 40",
+              "about 100"
+            ],
+            "correct_answer": "about 10"
+          },
+          {
+            "question": "Estimate 58 ÷ 2 by rounding 58 to 60.",
+            "options": [
+              "about 30",
+              "about 20",
+              "about 60",
+              "about 3"
+            ],
+            "correct_answer": "about 30"
+          },
+          {
+            "question": "Which is a good compatible number for 43 ÷ 7?",
+            "options": [
+              "42 ÷ 7",
+              "40 ÷ 7",
+              "50 ÷ 7",
+              "43 ÷ 10"
+            ],
+            "correct_answer": "42 ÷ 7"
+          },
+          {
+            "question": "Estimate 91 ÷ 3.",
+            "options": [
+              "about 30",
+              "about 3",
+              "about 90",
+              "about 300"
+            ],
+            "correct_answer": "about 30"
+          },
+          {
+            "question": "Estimate 26 ÷ 5.",
+            "options": [
+              "about 5",
+              "about 50",
+              "about 2",
+              "about 25"
+            ],
+            "correct_answer": "about 5"
+          },
+          {
+            "question": "79 pupils ride 4 jeepneys equally. About how many in each?",
+            "options": [
+              "about 20",
+              "about 4",
+              "about 80",
+              "about 40"
+            ],
+            "correct_answer": "about 20"
+          },
+          {
+            "question": "Leo says 64 ÷ 8 is about 80. Is that a good estimate?",
+            "options": [
+              "No, it is about 8",
+              "Yes, it is perfect",
+              "No, it is about 800",
+              "Yes, because 64 is big"
+            ],
+            "correct_answer": "No, it is about 8"
+          },
+          {
+            "question": "Which is a good estimate for 49 ÷ 7?",
+            "options": [
+              "7",
+              "70",
+              "17",
+              "1"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "₱118 is shared by 6 friends. About how much does each get?",
+            "options": [
+              "about ₱20",
+              "about ₱100",
+              "about ₱6",
+              "about ₱60"
+            ],
+            "correct_answer": "about ₱20"
+          },
+          {
+            "question": "Estimate 33 ÷ 8 using 32 ÷ 8.",
+            "options": [
+              "about 4",
+              "about 3",
+              "about 8",
+              "about 40"
+            ],
+            "correct_answer": "about 4"
+          },
+          {
+            "question": "When is estimating MOST helpful?",
+            "options": [
+              "To check if an answer makes sense",
+              "When you need the exact change",
+              "When you count money for the bank",
+              "When you write the final answer"
+            ],
+            "correct_answer": "To check if an answer makes sense"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔗 Filipino — Pangatnig\n\nAng **pangatnig** ay salitang **nag-uugnay** ng dalawang salita, parirala o pangungusap. 🔗\n\n## 📚 Mga Karaniwang Pangatnig\n| Pangatnig | Gamit | Halimbawa |\n|---|---|---|\n| **at** | pagdaragdag | Si Ana **at** si Ben ay magkaibigan. |\n| **o** | pagpili | Gatas **o** juice ang gusto mo? |\n| **pero / ngunit** | pagsalungat | Masarap ang keyk **pero** mahal. |\n| **kaya** | bunga | Umulan **kaya** basa ang daan. |\n| **dahil / sapagkat** | sanhi | Hindi siya pumasok **dahil** may sakit siya. |\n\n## 💡 Tandaan\nPiliin ang pangatnig na **angkop sa kahulugan** ng pangungusap.\n\n**Mahahalagang salita:** pangatnig, at, o, pero, kaya, dahil",
+        "quiz": [
+          {
+            "question": "Ano ang gamit ng pangatnig?",
+            "options": [
+              "nag-uugnay ng salita o pangungusap",
+              "naglalarawan ng tao",
+              "nagsasaad ng kilos",
+              "nagbibilang ng bagay"
+            ],
+            "correct_answer": "nag-uugnay ng salita o pangungusap"
+          },
+          {
+            "question": "Aling pangatnig ang ginagamit sa pagpili?",
+            "options": [
+              "o",
+              "at",
+              "kaya",
+              "dahil"
+            ],
+            "correct_answer": "o"
+          },
+          {
+            "question": "\"Si Lito ___ si Mina ay naglaro.\" Ano ang angkop na pangatnig?",
+            "options": [
+              "at",
+              "o",
+              "pero",
+              "dahil"
+            ],
+            "correct_answer": "at"
+          },
+          {
+            "question": "\"Malakas ang ulan ___ hindi kami lumabas.\" Ano ang angkop?",
+            "options": [
+              "kaya",
+              "o",
+              "at",
+              "pero"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "\"Gusto kong maglaro ___ marami akong takdang-aralin.\" Ano ang angkop?",
+            "options": [
+              "pero",
+              "kaya",
+              "o",
+              "at"
+            ],
+            "correct_answer": "pero"
+          },
+          {
+            "question": "\"Masaya si Ana ___ mataas ang marka niya.\" Ano ang angkop?",
+            "options": [
+              "dahil",
+              "o",
+              "pero",
+              "ngunit"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "Alin ang pangatnig sa \"Kanin o tinapay ang gusto mo?\"",
+            "options": [
+              "o",
+              "kanin",
+              "tinapay",
+              "gusto"
+            ],
+            "correct_answer": "o"
+          },
+          {
+            "question": "Aling pangatnig ang kasingkahulugan ng \"pero\"?",
+            "options": [
+              "ngunit",
+              "at",
+              "o",
+              "kaya"
+            ],
+            "correct_answer": "ngunit"
+          },
+          {
+            "question": "Aling pangatnig ang nagsasaad ng sanhi o dahilan?",
+            "options": [
+              "sapagkat",
+              "kaya",
+              "o",
+              "at"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "\"Nag-aral siyang mabuti ___ pumasa siya.\" Ano ang angkop?",
+            "options": [
+              "kaya",
+              "o",
+              "pero",
+              "dahil"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Alin ang may TAMANG pangatnig?",
+            "options": [
+              "Maliit ang bahay pero malinis ito.",
+              "Maliit ang bahay o malinis ito.",
+              "Maliit ang bahay kaya malinis ito.",
+              "Maliit ang bahay dahil malinis ito."
+            ],
+            "correct_answer": "Maliit ang bahay pero malinis ito."
+          },
+          {
+            "question": "Bakit mahalaga ang tamang pangatnig?",
+            "options": [
+              "Para malinaw ang kahulugan",
+              "Para humaba lang ang pangungusap",
+              "Para magkamali ang bumabasa",
+              "Para walang bantas"
+            ],
+            "correct_answer": "Para malinaw ang kahulugan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🪨 Science — Earth Materials: Rocks, Soil and Water\n\nOur Earth gives us three important **materials**: **rocks**, **soil** and **water**! 🌍\n\n## 🪨 Rocks\n- **Hard** and **solid**\n- Come in many **sizes, colors** and **shapes**\n- Used for **buildings**, **roads** and **walls**\n\n## 🟫 Soil\n- **Plants grow** in soil\n- **Topsoil** is dark and rich: best for planting\n- **Sand** is loose; **clay** is sticky and used for **pots**\n\n## 💧 Water\n- **Fresh water**: rivers, lakes, rain — for **drinking** and **farming**\n- **Salt water**: seas and oceans — home of **fish** and **corals**\n\n## 🌱 Take Care of Them\n- Don't throw trash in **rivers**\n- Plant **trees** to keep soil from washing away\n- **Save** water\n\n**Key words:** rocks, soil, topsoil, clay, fresh water, salt water",
+        "quiz": [
+          {
+            "question": "Which Earth material is hard and solid?",
+            "options": [
+              "rock",
+              "water",
+              "air",
+              "rain"
+            ],
+            "correct_answer": "rock"
+          },
+          {
+            "question": "Where do most plants grow?",
+            "options": [
+              "in soil",
+              "on rocks only",
+              "in salt water",
+              "in the air"
+            ],
+            "correct_answer": "in soil"
+          },
+          {
+            "question": "Which soil is best for planting?",
+            "options": [
+              "topsoil",
+              "sand",
+              "gravel",
+              "stone"
+            ],
+            "correct_answer": "topsoil"
+          },
+          {
+            "question": "Which soil is sticky and used to make pots?",
+            "options": [
+              "clay",
+              "sand",
+              "topsoil",
+              "pebbles"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Where is salt water found?",
+            "options": [
+              "seas and oceans",
+              "rivers and rain",
+              "faucets",
+              "wells"
+            ],
+            "correct_answer": "seas and oceans"
+          },
+          {
+            "question": "What do we use rocks for?",
+            "options": [
+              "building roads and walls",
+              "drinking",
+              "growing rice",
+              "making clouds"
+            ],
+            "correct_answer": "building roads and walls"
+          },
+          {
+            "question": "Which water is used for drinking?",
+            "options": [
+              "clean fresh water",
+              "sea water",
+              "flood water",
+              "canal water"
+            ],
+            "correct_answer": "clean fresh water"
+          },
+          {
+            "question": "Why do farmers need good soil?",
+            "options": [
+              "So crops can grow well",
+              "So rocks can melt",
+              "So fish can swim",
+              "So the sea gets bigger"
+            ],
+            "correct_answer": "So crops can grow well"
+          },
+          {
+            "question": "How can we keep soil from washing away?",
+            "options": [
+              "plant trees",
+              "cut all the trees",
+              "burn the grass",
+              "dig big holes"
+            ],
+            "correct_answer": "plant trees"
+          },
+          {
+            "question": "Which is NOT a good way to care for rivers?",
+            "options": [
+              "throwing trash in them",
+              "joining clean-ups",
+              "saving water",
+              "planting trees nearby"
+            ],
+            "correct_answer": "throwing trash in them"
+          },
+          {
+            "question": "Which Earth material is loose and found on beaches?",
+            "options": [
+              "sand",
+              "clay",
+              "topsoil",
+              "boulder"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "Fish, rice and houses all need Earth materials. Which pair is correct?",
+            "options": [
+              "fish — water, rice — soil",
+              "fish — rocks, rice — water",
+              "fish — soil, rice — rocks",
+              "fish — air, rice — sand"
+            ],
+            "correct_answer": "fish — water, rice — soil"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🇵🇭 Makabansa — Paggalang sa Watawat at Pambansang Awit\n\nAng **watawat** at ang **Lupang Hinirang** ay mga **sagisag** ng ating bansa. Iginagalang natin sila! 🙌\n\n## 🎨 Ang Watawat\n- **Bughaw** — kapayapaan, katotohanan at katarungan\n- **Pula** — katapangan at pagkamakabayan\n- **Puting tatsulok** — pagkakapantay-pantay\n- **Araw na may 8 sinag** — 8 lalawigang unang lumaban sa Espanya\n- **3 bituin** — Luzon, Visayas at Mindanao\n\n## 🎵 Lupang Hinirang\n- Musika ni **Julian Felipe**\n- Tumayo nang **tuwid**, humarap sa **watawat**\n- Ilagay ang **kanang kamay** sa **dibdib**\n- Umawit nang **buong puso**\n\n## 🏫 Flag Ceremony\nTuwing **Lunes**, itinataas natin ang watawat at inaawit ang Lupang Hinirang.\n\n**Mahahalagang salita:** watawat, Lupang Hinirang, sagisag, paggalang",
+        "quiz": [
+          {
+            "question": "Ano ang pambansang awit ng Pilipinas?",
+            "options": [
+              "Lupang Hinirang",
+              "Bahay Kubo",
+              "Leron Leron Sinta",
+              "Pilipinas Kong Mahal"
+            ],
+            "correct_answer": "Lupang Hinirang"
+          },
+          {
+            "question": "Saan ilalagay ang kanang kamay habang inaawit ang Lupang Hinirang?",
+            "options": [
+              "sa dibdib",
+              "sa bulsa",
+              "sa ulo",
+              "sa likod"
+            ],
+            "correct_answer": "sa dibdib"
+          },
+          {
+            "question": "Ilan ang bituin sa watawat?",
+            "options": [
+              "tatlo",
+              "walo",
+              "isa",
+              "lima"
+            ],
+            "correct_answer": "tatlo"
+          },
+          {
+            "question": "Ano ang kinakatawan ng tatlong bituin?",
+            "options": [
+              "Luzon, Visayas at Mindanao",
+              "tatlong bayani",
+              "tatlong kulay",
+              "tatlong buwan ng tag-ulan sa bansa"
+            ],
+            "correct_answer": "Luzon, Visayas at Mindanao"
+          },
+          {
+            "question": "Ilan ang sinag ng araw sa watawat?",
+            "options": [
+              "walo",
+              "tatlo",
+              "anim",
+              "sampu"
+            ],
+            "correct_answer": "walo"
+          },
+          {
+            "question": "Ano ang sinisimbolo ng kulay bughaw?",
+            "options": [
+              "kapayapaan",
+              "katapangan",
+              "kalungkutan",
+              "kayamanan"
+            ],
+            "correct_answer": "kapayapaan"
+          },
+          {
+            "question": "Ano ang sinisimbolo ng kulay pula?",
+            "options": [
+              "katapangan",
+              "kapayapaan",
+              "kalinisan",
+              "katamaran"
+            ],
+            "correct_answer": "katapangan"
+          },
+          {
+            "question": "Sino ang gumawa ng musika ng Lupang Hinirang?",
+            "options": [
+              "Julian Felipe",
+              "José Rizal",
+              "Andres Bonifacio",
+              "Emilio Aguinaldo"
+            ],
+            "correct_answer": "Julian Felipe"
+          },
+          {
+            "question": "Inaawit ang Lupang Hinirang habang naglalakad ka. Ano ang dapat gawin?",
+            "options": [
+              "Huminto at humarap sa watawat",
+              "Ituloy ang paglalakad",
+              "Tumakbo palayo",
+              "Makipagkuwentuhan"
+            ],
+            "correct_answer": "Huminto at humarap sa watawat"
+          },
+          {
+            "question": "Kailan karaniwang may flag ceremony sa paaralan?",
+            "options": [
+              "tuwing Lunes",
+              "tuwing Sabado",
+              "tuwing Pasko lang",
+              "tuwing bakasyon"
+            ],
+            "correct_answer": "tuwing Lunes"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa watawat?",
+            "options": [
+              "Pagtapak dito",
+              "Pagtayo nang tuwid",
+              "Pag-awit nang buong puso",
+              "Pagharap dito"
+            ],
+            "correct_answer": "Pagtapak dito"
+          },
+          {
+            "question": "Bakit iginagalang ang watawat?",
+            "options": [
+              "Sagisag ito ng ating bansa",
+              "Ito ay laruan",
+              "Utos lang ng guro",
+              "Makulay lang ito"
+            ],
+            "correct_answer": "Sagisag ito ng ating bansa"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🔤 Computer — Changing Font, Size and Color\n\nNow that you can **type a paragraph**, let's make it **look great**! 🎨\n\n## ✋ Step 1: Select First\n**Highlight** (select) the words you want to change by **dragging** the mouse over them.\n\n## 🔤 Font\nThe **style** of the letters: *Arial*, *Comic Sans*, *Times New Roman*\n\n## 🔍 Size\nHow **big** the letters are. A bigger number = bigger letters (12 is normal, 24 is big).\n\n## 🎨 Color\nClick the **\"A\" with a color bar** to change the letter color.\n\n## ✨ Bold, Italic, Underline\n- **B** = **Bold** (Ctrl + B)\n- *I* = *Italic* (Ctrl + I)\n- U = Underline (Ctrl + U)\n\n## 💡 Tip\nUse **dark colors** on a light page so it is **easy to read**. Don't use too many styles!\n\n**Key words:** select, font, size, color, bold, italic, underline",
+        "quiz": [
+          {
+            "question": "What must you do BEFORE changing the font of a word?",
+            "options": [
+              "select it",
+              "delete it",
+              "print it",
+              "close the file"
+            ],
+            "correct_answer": "select it"
+          },
+          {
+            "question": "What is a font?",
+            "options": [
+              "the style of the letters",
+              "the size of the screen",
+              "the color of the mouse",
+              "the name of the file"
+            ],
+            "correct_answer": "the style of the letters"
+          },
+          {
+            "question": "Which font size makes the BIGGEST letters?",
+            "options": [
+              "28",
+              "10",
+              "12",
+              "8"
+            ],
+            "correct_answer": "28"
+          },
+          {
+            "question": "Which button makes text bold?",
+            "options": [
+              "B",
+              "I",
+              "U",
+              "A"
+            ],
+            "correct_answer": "B"
+          },
+          {
+            "question": "What does Ctrl + I do?",
+            "options": [
+              "makes text italic",
+              "makes text bold",
+              "underlines text",
+              "deletes text"
+            ],
+            "correct_answer": "makes text italic"
+          },
+          {
+            "question": "Which shortcut underlines text?",
+            "options": [
+              "Ctrl + U",
+              "Ctrl + B",
+              "Ctrl + I",
+              "Ctrl + P"
+            ],
+            "correct_answer": "Ctrl + U"
+          },
+          {
+            "question": "How do you select a word?",
+            "options": [
+              "drag the mouse over it",
+              "press the power button",
+              "turn off the screen",
+              "shake the mouse"
+            ],
+            "correct_answer": "drag the mouse over it"
+          },
+          {
+            "question": "Which color is EASIEST to read on a white page?",
+            "options": [
+              "black",
+              "light yellow",
+              "white",
+              "pale pink"
+            ],
+            "correct_answer": "black"
+          },
+          {
+            "question": "You want your title to stand out. What can you do?",
+            "options": [
+              "make it bigger and bold",
+              "make it tiny",
+              "make it white",
+              "delete it"
+            ],
+            "correct_answer": "make it bigger and bold"
+          },
+          {
+            "question": "Which button changes the color of the letters?",
+            "options": [
+              "the A with a color bar",
+              "the B button",
+              "the Save button",
+              "the Print button at the top of the page"
+            ],
+            "correct_answer": "the A with a color bar"
+          },
+          {
+            "question": "Why should you NOT use too many fonts and colors?",
+            "options": [
+              "It becomes hard to read",
+              "It makes the computer slow",
+              "It deletes your work",
+              "It changes your password"
+            ],
+            "correct_answer": "It becomes hard to read"
+          },
+          {
+            "question": "Lia changed the font but nothing happened. What did she forget?",
+            "options": [
+              "to select the words first",
+              "to turn off the computer",
+              "to print the page",
+              "to press Caps Lock"
+            ],
+            "correct_answer": "to select the words first"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 📣 GMRC — Paghikayat sa Kapuwa-bata na Tumupad sa Tungkulin\n\nAlam na natin ang mga **tungkulin** sa barangay. Ngayon, paano natin **hihikayatin** ang ating mga **kaibigan** na tumupad din? 🤝\n\n## 🌟 Mga Paraan ng Paghikayat\n- **Maging mabuting halimbawa** — gawin mo muna\n- **Magpaalala nang mahinahon** at magalang\n- **Mag-anyaya**: \"Tara, sabay tayong maglinis!\"\n- **Tumulong** sa gawain\n- **Purihin** ang kaibigang tumupad\n\n## 🙅 Iwasan\n- Pagsigaw o pagpapahiya\n- Pananakot o pagsusumbong agad nang hindi muna kinakausap\n\n## 💡 Pagpapahalaga\n**Pakikipagkapuwa** at **pananagutan**: magkakasama tayong gumagawa ng mabuti.\n\n**Mahahalagang salita:** paghikayat, halimbawa, paalala, papuri",
+        "quiz": [
+          {
+            "question": "Ano ang PINAKAMABISANG paraan ng paghikayat?",
+            "options": [
+              "Maging mabuting halimbawa",
+              "Sigawan ang kaibigan",
+              "Takutin ang kaibigan",
+              "Huwag nang pansinin ang kaibigan kailanman"
+            ],
+            "correct_answer": "Maging mabuting halimbawa"
+          },
+          {
+            "question": "Paano magpapaalala sa kaibigan?",
+            "options": [
+              "Nang mahinahon at magalang",
+              "Nang pasigaw sa harap ng iba",
+              "Nang pagalit at pananakot",
+              "Sa pamamagitan ng tsismis"
+            ],
+            "correct_answer": "Nang mahinahon at magalang"
+          },
+          {
+            "question": "Alin ang paanyaya na humihikayat?",
+            "options": [
+              "\"Tara, sabay tayong maglinis!\"",
+              "\"Bahala ka diyan!\"",
+              "\"Ang tamad mo talaga!\"",
+              "\"Ayokong kasama ka.\""
+            ],
+            "correct_answer": "\"Tara, sabay tayong maglinis!\""
+          },
+          {
+            "question": "Natupad ng kaibigan mo ang tungkulin niya. Ano ang gagawin mo?",
+            "options": [
+              "Purihin siya",
+              "Pagtawanan siya",
+              "Huwag pansinin",
+              "Inggitin siya"
+            ],
+            "correct_answer": "Purihin siya"
+          },
+          {
+            "question": "Alin ang dapat IWASAN sa paghikayat?",
+            "options": [
+              "pagpapahiya sa kaibigan",
+              "pagtulong sa kaniya",
+              "pagbibigay ng halimbawa",
+              "mahinahong paalala"
+            ],
+            "correct_answer": "pagpapahiya sa kaibigan"
+          },
+          {
+            "question": "Nakalimutan ng kaibigan mong ihiwalay ang basura. Ano ang sasabihin mo?",
+            "options": [
+              "\"Tulungan kita, dito ang nabubulok.\"",
+              "\"Ang bobo mo!\"",
+              "\"Isusumbong kita agad!\"",
+              "\"Wala akong pakialam.\""
+            ],
+            "correct_answer": "\"Tulungan kita, dito ang nabubulok.\""
+          },
+          {
+            "question": "Bakit mahalagang gawin mo muna ang tungkulin bago humikayat?",
+            "options": [
+              "Mas susunod ang iba sa halimbawa",
+              "Para may maipagmalaki ka sa lahat ng kaklase",
+              "Para mapagod ka agad",
+              "Hindi ito mahalaga"
+            ],
+            "correct_answer": "Mas susunod ang iba sa halimbawa"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng paghikayat?",
+            "options": [
+              "pag-anyaya sa iba na gumawa ng mabuti",
+              "pagpilit sa iba nang pasigaw",
+              "pagtakot sa iba",
+              "pagbabawal sa lahat"
+            ],
+            "correct_answer": "pag-anyaya sa iba na gumawa ng mabuti"
+          },
+          {
+            "question": "Ayaw sumali ng kaibigan mo sa clean-up. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Anyayahan siya at sabihing masaya ito",
+              "Pilitin siya sa pamamagitan ng pananakot",
+              "Pagtawanan siya sa harap ng lahat",
+              "Huwag na siyang kausapin kailanman"
+            ],
+            "correct_answer": "Anyayahan siya at sabihing masaya ito"
+          },
+          {
+            "question": "Anong pagpapahalaga ang ipinapakita kapag sabay-sabay gumagawa ng mabuti?",
+            "options": [
+              "pakikipagkapuwa",
+              "pagkamakasarili",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "pakikipagkapuwa"
+          },
+          {
+            "question": "Paano makatutulong ang papuri?",
+            "options": [
+              "Nagiging masigla ang kaibigan na ulitin ito",
+              "Nagiging tamad ang kaibigan",
+              "Nagagalit ang kaibigan",
+              "Walang epekto ito"
+            ],
+            "correct_answer": "Nagiging masigla ang kaibigan na ulitin ito"
+          },
+          {
+            "question": "Lumabas ang kaibigan mo kahit curfew na. Ano ang mabuting sabihin?",
+            "options": [
+              "\"Tara na, uwi na tayo para ligtas tayo.\"",
+              "\"Sige, maglaro pa tayo hanggang hatinggabi.\"",
+              "\"Isusumbong kita sa buong barangay!\"",
+              "\"Bahala ka sa buhay mo.\""
+            ],
+            "correct_answer": "\"Tara na, uwi na tayo para ligtas tayo.\""
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- A **suffix** is added to the **end** of a word\n- **-ful** = full of (helpful) · **-less** = without (helpless)\n- consonant + y → change y to i: beauty → beautiful\n\nGreat word building! 🌟",
+        "quiz": [
+          {
+            "question": "What does \"-ful\" mean?",
+            "options": [
+              "full of",
+              "without",
+              "again",
+              "not"
+            ],
+            "correct_answer": "full of"
+          },
+          {
+            "question": "What does \"harmless\" mean?",
+            "options": [
+              "without harm",
+              "full of harm",
+              "harm again",
+              "very harmful"
+            ],
+            "correct_answer": "without harm"
+          },
+          {
+            "question": "Which word means \"full of joy\"?",
+            "options": [
+              "joyful",
+              "joyless",
+              "joying",
+              "enjoy"
+            ],
+            "correct_answer": "joyful"
+          },
+          {
+            "question": "What is the suffix in \"thankful\"?",
+            "options": [
+              "-ful",
+              "thank",
+              "-ank",
+              "th-"
+            ],
+            "correct_answer": "-ful"
+          },
+          {
+            "question": "What is the opposite of \"hopeful\"?",
+            "options": [
+              "hopeless",
+              "hoping",
+              "hoped",
+              "hopefully"
+            ],
+            "correct_answer": "hopeless"
+          },
+          {
+            "question": "Complete: \"The broken pencil is ___. It cannot write.\"",
+            "options": [
+              "useless",
+              "useful",
+              "user",
+              "using"
+            ],
+            "correct_answer": "useless"
+          },
+          {
+            "question": "Which word has a suffix?",
+            "options": [
+              "restless",
+              "rest",
+              "rose",
+              "rain"
+            ],
+            "correct_answer": "restless"
+          },
+          {
+            "question": "Add -ful to \"pity\". Which spelling is correct?",
+            "options": [
+              "pitiful",
+              "pityful",
+              "pitful",
+              "pitifull"
+            ],
+            "correct_answer": "pitiful"
+          },
+          {
+            "question": "A \"spotless\" floor is a floor ___.",
+            "options": [
+              "without spots",
+              "full of spots",
+              "with big spots",
+              "that is wet"
+            ],
+            "correct_answer": "without spots"
+          },
+          {
+            "question": "Ben stays calm even in the dark. Which word describes him?",
+            "options": [
+              "fearless",
+              "fearful",
+              "careless",
+              "helpless"
+            ],
+            "correct_answer": "fearless"
+          },
+          {
+            "question": "Which pair are opposites?",
+            "options": [
+              "painful — painless",
+              "painful — paint",
+              "pain — paint",
+              "painless — pane"
+            ],
+            "correct_answer": "painful — painless"
+          },
+          {
+            "question": "What is the root word of \"careless\"?",
+            "options": [
+              "care",
+              "less",
+              "car",
+              "carel"
+            ],
+            "correct_answer": "care"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- **Estimate** = a close answer\n- Round to an **easy number**, then divide: 62 ÷ 3 → 60 ÷ 3 = about 20\n- **Compatible numbers** divide evenly: 38 ÷ 6 → 36 ÷ 6 = about 6\n\nGreat estimating! 🌟",
+        "quiz": [
+          {
+            "question": "Estimate 41 ÷ 2 by rounding 41 to 40.",
+            "options": [
+              "about 20",
+              "about 2",
+              "about 40",
+              "about 200"
+            ],
+            "correct_answer": "about 20"
+          },
+          {
+            "question": "Estimate 29 ÷ 3 by rounding 29 to 30.",
+            "options": [
+              "about 10",
+              "about 3",
+              "about 30",
+              "about 90"
+            ],
+            "correct_answer": "about 10"
+          },
+          {
+            "question": "Which compatible numbers fit 55 ÷ 8?",
+            "options": [
+              "56 ÷ 8",
+              "50 ÷ 8",
+              "55 ÷ 10",
+              "60 ÷ 8"
+            ],
+            "correct_answer": "56 ÷ 8"
+          },
+          {
+            "question": "Estimate 89 ÷ 3.",
+            "options": [
+              "about 30",
+              "about 3",
+              "about 90",
+              "about 9"
+            ],
+            "correct_answer": "about 30"
+          },
+          {
+            "question": "Estimate 34 ÷ 7.",
+            "options": [
+              "about 5",
+              "about 50",
+              "about 3",
+              "about 70"
+            ],
+            "correct_answer": "about 5"
+          },
+          {
+            "question": "41 mangoes are packed in bags of 4. About how many bags?",
+            "options": [
+              "about 10",
+              "about 4",
+              "about 40",
+              "about 100"
+            ],
+            "correct_answer": "about 10"
+          },
+          {
+            "question": "Which is the BEST estimate for 27 ÷ 9?",
+            "options": [
+              "3",
+              "30",
+              "9",
+              "1"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "₱99 is shared by 5 children. About how much each?",
+            "options": [
+              "about ₱20",
+              "about ₱5",
+              "about ₱100",
+              "about ₱50"
+            ],
+            "correct_answer": "about ₱20"
+          },
+          {
+            "question": "Is \"about 60\" a good estimate for 61 ÷ 6?",
+            "options": [
+              "No, it is about 10",
+              "Yes, it is perfect",
+              "No, it is about 600",
+              "Yes, because 61 is close to 60"
+            ],
+            "correct_answer": "No, it is about 10"
+          },
+          {
+            "question": "Estimate 71 ÷ 7 using 70 ÷ 7.",
+            "options": [
+              "about 10",
+              "about 7",
+              "about 70",
+              "about 1"
+            ],
+            "correct_answer": "about 10"
+          },
+          {
+            "question": "What word means a close answer, not exact?",
+            "options": [
+              "estimate",
+              "remainder",
+              "product",
+              "sum"
+            ],
+            "correct_answer": "estimate"
+          },
+          {
+            "question": "Ana got 48 ÷ 6 = 80. Her estimate was about 8. What should she do?",
+            "options": [
+              "Check again; 80 is too far",
+              "Keep 80; it is right",
+              "Erase the estimate",
+              "Change the problem"
+            ],
+            "correct_answer": "Check again; 80 is too far"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **at** — pagdaragdag · **o** — pagpili\n- **pero/ngunit** — pagsalungat · **kaya** — bunga\n- **dahil/sapagkat** — sanhi\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling pangatnig ang nagdaragdag?",
+            "options": [
+              "at",
+              "o",
+              "pero",
+              "kaya"
+            ],
+            "correct_answer": "at"
+          },
+          {
+            "question": "\"Pula ___ asul ang gusto mong krayola?\" Ano ang angkop?",
+            "options": [
+              "o",
+              "at",
+              "kaya",
+              "dahil"
+            ],
+            "correct_answer": "o"
+          },
+          {
+            "question": "\"Pagod na siya ___ tinapos pa rin niya ang gawain.\" Ano ang angkop?",
+            "options": [
+              "ngunit",
+              "kaya",
+              "o",
+              "dahil"
+            ],
+            "correct_answer": "ngunit"
+          },
+          {
+            "question": "\"Nagutom ako ___ kumain ako.\" Ano ang angkop?",
+            "options": [
+              "kaya",
+              "o",
+              "pero",
+              "ngunit"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "\"Umiyak ang bata ___ nadapa siya.\" Ano ang angkop?",
+            "options": [
+              "dahil",
+              "o",
+              "at",
+              "pero"
+            ],
+            "correct_answer": "dahil"
+          },
+          {
+            "question": "Alin ang pangatnig sa \"Mabait at masipag si Lito\"?",
+            "options": [
+              "at",
+              "mabait",
+              "masipag",
+              "Lito"
+            ],
+            "correct_answer": "at"
+          },
+          {
+            "question": "Aling pangatnig ang nagpapakita ng bunga?",
+            "options": [
+              "kaya",
+              "dahil",
+              "o",
+              "at"
+            ],
+            "correct_answer": "kaya"
+          },
+          {
+            "question": "Alin ang may MALING pangatnig?",
+            "options": [
+              "Umulan o basa ang daan.",
+              "Umulan kaya basa ang daan.",
+              "Basa ang daan dahil umulan.",
+              "Umulan at kumulog."
+            ],
+            "correct_answer": "Umulan o basa ang daan."
+          },
+          {
+            "question": "Ano ang kasingkahulugan ng \"dahil\"?",
+            "options": [
+              "sapagkat",
+              "kaya",
+              "o",
+              "at"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "\"Gusto kong bumili ng laruan ___ wala akong pera.\" Ano ang angkop?",
+            "options": [
+              "pero",
+              "kaya",
+              "at",
+              "o"
+            ],
+            "correct_answer": "pero"
+          },
+          {
+            "question": "Ilang pangungusap ang pinag-ugnay sa \"Kumain ako at natulog ako\"?",
+            "options": [
+              "dalawa",
+              "isa",
+              "tatlo",
+              "apat"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Ano ang tawag sa salitang nag-uugnay?",
+            "options": [
+              "pangatnig",
+              "pandiwa",
+              "pang-uri",
+              "pangngalan"
+            ],
+            "correct_answer": "pangatnig"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- **Rocks**: hard, used for building\n- **Soil**: topsoil for planting, sand is loose, clay is sticky\n- **Water**: fresh (rivers, rain) and salt (seas)\n- Care: plant trees, no trash in rivers, save water\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which Earth material do plants need to grow?",
+            "options": [
+              "soil",
+              "rock",
+              "salt water",
+              "metal"
+            ],
+            "correct_answer": "soil"
+          },
+          {
+            "question": "Which soil is dark and rich?",
+            "options": [
+              "topsoil",
+              "sand",
+              "clay",
+              "gravel"
+            ],
+            "correct_answer": "topsoil"
+          },
+          {
+            "question": "What can clay be made into?",
+            "options": [
+              "pots",
+              "glass windows",
+              "rice",
+              "rain"
+            ],
+            "correct_answer": "pots"
+          },
+          {
+            "question": "Which is fresh water?",
+            "options": [
+              "river water",
+              "sea water",
+              "ocean water",
+              "salty lake water"
+            ],
+            "correct_answer": "river water"
+          },
+          {
+            "question": "Which is used to build strong walls?",
+            "options": [
+              "rocks",
+              "water",
+              "leaves",
+              "sand alone"
+            ],
+            "correct_answer": "rocks"
+          },
+          {
+            "question": "Where do corals and sea fish live?",
+            "options": [
+              "salt water",
+              "soil",
+              "rocks on mountains",
+              "fresh rain"
+            ],
+            "correct_answer": "salt water"
+          },
+          {
+            "question": "What happens to hills with no trees during heavy rain?",
+            "options": [
+              "Soil washes away",
+              "Soil gets thicker",
+              "Rocks melt",
+              "Nothing happens"
+            ],
+            "correct_answer": "Soil washes away"
+          },
+          {
+            "question": "Which soil feels loose and grainy?",
+            "options": [
+              "sand",
+              "clay",
+              "topsoil",
+              "mud"
+            ],
+            "correct_answer": "sand"
+          },
+          {
+            "question": "How can you save water at home?",
+            "options": [
+              "Turn off the faucet when not in use",
+              "Leave the faucet running",
+              "Play with the hose all day",
+              "Wash one spoon at a time with running water"
+            ],
+            "correct_answer": "Turn off the faucet when not in use"
+          },
+          {
+            "question": "Which Earth material is MOST needed for drinking?",
+            "options": [
+              "fresh water",
+              "rocks",
+              "clay",
+              "sand"
+            ],
+            "correct_answer": "fresh water"
+          },
+          {
+            "question": "Why should we keep rivers clean?",
+            "options": [
+              "People and animals need the water",
+              "Rivers make trash disappear",
+              "Trash helps fish grow",
+              "Rivers do not matter"
+            ],
+            "correct_answer": "People and animals need the water"
+          },
+          {
+            "question": "Which group has all three Earth materials?",
+            "options": [
+              "rock, soil, water",
+              "rock, plastic, glass",
+              "soil, metal, paper",
+              "water, oil, plastic"
+            ],
+            "correct_answer": "rock, soil, water"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Watawat: **bughaw** kapayapaan, **pula** katapangan, **puti** pagkakapantay-pantay, **8 sinag**, **3 bituin**\n- **Lupang Hinirang**: tumayo, humarap sa watawat, kamay sa dibdib, umawit nang buong puso\n\nMabuhay ang Pilipinas! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kahulugan ng puting tatsulok sa watawat?",
+            "options": [
+              "pagkakapantay-pantay",
+              "katapangan",
+              "kayamanan",
+              "kalungkutan ng mga bayani noon"
+            ],
+            "correct_answer": "pagkakapantay-pantay"
+          },
+          {
+            "question": "Ano ang kinakatawan ng walong sinag ng araw?",
+            "options": [
+              "8 lalawigang unang lumaban",
+              "8 bayani ng bansa",
+              "8 araw ng linggo",
+              "8 kulay ng bahaghari sa langit pagkatapos umulan"
+            ],
+            "correct_answer": "8 lalawigang unang lumaban"
+          },
+          {
+            "question": "Paano tumayo habang inaawit ang Lupang Hinirang?",
+            "options": [
+              "nang tuwid at nakaharap sa watawat",
+              "nang nakaupo at nakatalikod",
+              "nang tumatalon at pumapalakpak nang malakas",
+              "nang nakahiga"
+            ],
+            "correct_answer": "nang tuwid at nakaharap sa watawat"
+          },
+          {
+            "question": "Ano ang pambansang awit?",
+            "options": [
+              "Lupang Hinirang",
+              "Sitsiritsit",
+              "Pamulinawen",
+              "Ili-ili Tulog Anay"
+            ],
+            "correct_answer": "Lupang Hinirang"
+          },
+          {
+            "question": "Anong kulay ang sumisimbolo sa katapangan?",
+            "options": [
+              "pula",
+              "bughaw",
+              "puti",
+              "dilaw"
+            ],
+            "correct_answer": "pula"
+          },
+          {
+            "question": "Alin ang paggalang sa watawat?",
+            "options": [
+              "Itiklop ito nang maayos",
+              "Gamitin itong basahan",
+              "Itapon ito sa sahig",
+              "Sulatan ito ng pangalan ng buong klase"
+            ],
+            "correct_answer": "Itiklop ito nang maayos"
+          },
+          {
+            "question": "May flag ceremony habang dumarating ka sa paaralan. Ano ang gagawin mo?",
+            "options": [
+              "Tumigil at humarap sa watawat",
+              "Tumakbo papasok",
+              "Magkuwentuhan",
+              "Kumain habang naglalakad"
+            ],
+            "correct_answer": "Tumigil at humarap sa watawat"
+          },
+          {
+            "question": "Ano ang tawag sa mga simbolo ng bansa tulad ng watawat?",
+            "options": [
+              "pambansang sagisag",
+              "laruan",
+              "palamuti lang",
+              "damit"
+            ],
+            "correct_answer": "pambansang sagisag"
+          },
+          {
+            "question": "Ilan ang bituin sa watawat at ano ang mga ito?",
+            "options": [
+              "3 — Luzon, Visayas, Mindanao",
+              "8 — mga lalawigan",
+              "1 — Maynila",
+              "5 — mga bayani"
+            ],
+            "correct_answer": "3 — Luzon, Visayas, Mindanao"
+          },
+          {
+            "question": "Alin ang HINDI dapat gawin habang inaawit ang Lupang Hinirang?",
+            "options": [
+              "Maglaro ng cellphone",
+              "Tumayo nang tuwid",
+              "Ilagay ang kamay sa dibdib",
+              "Umawit nang buong puso"
+            ],
+            "correct_answer": "Maglaro ng cellphone"
+          },
+          {
+            "question": "Ano ang ipinapakita natin kapag iginagalang ang watawat?",
+            "options": [
+              "pagmamahal sa bayan",
+              "pagkainip habang naghihintay ng recess",
+              "takot sa guro",
+              "pagmamayabang"
+            ],
+            "correct_answer": "pagmamahal sa bayan"
+          },
+          {
+            "question": "Ano ang kinakatawan ng kulay bughaw?",
+            "options": [
+              "kapayapaan at katarungan",
+              "katapangan",
+              "pagkakapantay-pantay",
+              "kasaganaan ng palay"
+            ],
+            "correct_answer": "kapayapaan at katarungan"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- **Select** the words first\n- **Font** = letter style · **Size** = how big · **Color** = the A button\n- **B** bold (Ctrl+B) · *I* italic (Ctrl+I) · U underline (Ctrl+U)\n- Keep it **easy to read**\n\nGreat work! 🌟",
+        "quiz": [
+          {
+            "question": "What does Ctrl + B do?",
+            "options": [
+              "makes text bold",
+              "makes text italic",
+              "underlines text",
+              "saves the file"
+            ],
+            "correct_answer": "makes text bold"
+          },
+          {
+            "question": "Which is a font name?",
+            "options": [
+              "Arial",
+              "Enter",
+              "Shift",
+              "Backspace"
+            ],
+            "correct_answer": "Arial"
+          },
+          {
+            "question": "What does font size change?",
+            "options": [
+              "how big the letters are",
+              "the color of the letters",
+              "the style of the letters",
+              "the page color"
+            ],
+            "correct_answer": "how big the letters are"
+          },
+          {
+            "question": "Which button makes text slanted?",
+            "options": [
+              "I",
+              "B",
+              "U",
+              "A"
+            ],
+            "correct_answer": "I"
+          },
+          {
+            "question": "What should you do first to make one word red?",
+            "options": [
+              "select the word",
+              "save the file",
+              "print the page",
+              "close the window"
+            ],
+            "correct_answer": "select the word"
+          },
+          {
+            "question": "Which font size is SMALLER?",
+            "options": [
+              "10",
+              "20",
+              "36",
+              "48"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "What does Ctrl + U do?",
+            "options": [
+              "underlines text",
+              "makes text bold",
+              "undoes your work",
+              "uploads a file"
+            ],
+            "correct_answer": "underlines text"
+          },
+          {
+            "question": "Which is HARDEST to read on a white page?",
+            "options": [
+              "light yellow letters",
+              "black letters",
+              "dark blue letters",
+              "dark green letters"
+            ],
+            "correct_answer": "light yellow letters"
+          },
+          {
+            "question": "Ben wants his name to look important on his poster. What can he do?",
+            "options": [
+              "Make it bigger and bold",
+              "Make it tiny and white",
+              "Delete it",
+              "Hide it at the bottom"
+            ],
+            "correct_answer": "Make it bigger and bold"
+          },
+          {
+            "question": "How can you select a whole word quickly?",
+            "options": [
+              "double-click it",
+              "press Enter",
+              "turn off the screen",
+              "press Caps Lock"
+            ],
+            "correct_answer": "double-click it"
+          },
+          {
+            "question": "Why is a simple design better?",
+            "options": [
+              "It is easy to read",
+              "It uses more ink",
+              "It looks messy",
+              "It hides the words"
+            ],
+            "correct_answer": "It is easy to read"
+          },
+          {
+            "question": "Ana made her whole paragraph bold, italic, underlined and rainbow colored. What is the problem?",
+            "options": [
+              "It is hard to read",
+              "It is perfect",
+              "It is too plain",
+              "It cannot be saved"
+            ],
+            "correct_answer": "It is hard to read"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Hikayatin ang kaibigan: halimbawa, mahinahong paalala, paanyaya, pagtulong, papuri\n- Iwasan: pagsigaw, pagpapahiya, pananakot\n- **Pakikipagkapuwa** at **pananagutan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang mabuting paraan ng paghikayat?",
+            "options": [
+              "Gawin mo muna ang tama",
+              "Pagalitan ang iba",
+              "Ipahiya ang kaibigan",
+              "Huwag nang magsalita at hayaan na lang sila"
+            ],
+            "correct_answer": "Gawin mo muna ang tama"
+          },
+          {
+            "question": "Ano ang dapat iwasan kapag nagpapaalala?",
+            "options": [
+              "pagsigaw",
+              "pagngiti",
+              "pagtulong",
+              "pagpuri"
+            ],
+            "correct_answer": "pagsigaw"
+          },
+          {
+            "question": "Paano mo hihikayatin ang kaibigan na magtapon ng basura nang tama?",
+            "options": [
+              "Sabay kayong magtapon sa basurahan",
+              "Itapon din sa daan",
+              "Pagtawanan siya",
+              "Sumbong agad sa lahat"
+            ],
+            "correct_answer": "Sabay kayong magtapon sa basurahan"
+          },
+          {
+            "question": "Ano ang epekto ng papuri sa kaibigang tumupad?",
+            "options": [
+              "Ginaganahan siyang ulitin",
+              "Nagagalit siya",
+              "Tinatamad siya",
+              "Umiiyak siya dahil nahihiya sa lahat"
+            ],
+            "correct_answer": "Ginaganahan siyang ulitin"
+          },
+          {
+            "question": "Ayaw magdilig ng halaman ng kapatid mo. Ano ang mabuting sabihin?",
+            "options": [
+              "\"Sabay tayo, masaya ito!\"",
+              "\"Ang tamad mo!\"",
+              "\"Bahala ka!\"",
+              "\"Sasabihin ko kay Nanay na pabaya ka!\""
+            ],
+            "correct_answer": "\"Sabay tayo, masaya ito!\""
+          },
+          {
+            "question": "Ano ang ibig sabihin ng mabuting halimbawa?",
+            "options": [
+              "Ginagawa mo ang tama para gayahin ng iba",
+              "Inuutusan mo lang ang iba",
+              "Nagtatago ka sa gawain",
+              "Pinapagalitan mo ang iba"
+            ],
+            "correct_answer": "Ginagawa mo ang tama para gayahin ng iba"
+          },
+          {
+            "question": "Alin ang paanyaya?",
+            "options": [
+              "\"Tara, sumali tayo sa tree planting!\"",
+              "\"Huwag kang sumama.\"",
+              "\"Ikaw na lang ang gumawa.\"",
+              "\"Ayoko sa iyo.\""
+            ],
+            "correct_answer": "\"Tara, sumali tayo sa tree planting!\""
+          },
+          {
+            "question": "Bakit hindi dapat ipahiya ang kaibigan?",
+            "options": [
+              "Masasaktan siya at hindi makikinig",
+              "Matutuwa siya",
+              "Gagaling siya agad",
+              "Wala itong epekto"
+            ],
+            "correct_answer": "Masasaktan siya at hindi makikinig"
+          },
+          {
+            "question": "Paano makatutulong ang pagtulong sa gawain ng kaibigan?",
+            "options": [
+              "Mas madali at masaya ang gawain",
+              "Mas tatagal ang gawain",
+              "Mas maraming kalat ang maiiwan sa buong paligid",
+              "Walang matatapos"
+            ],
+            "correct_answer": "Mas madali at masaya ang gawain"
+          },
+          {
+            "question": "Alin ang HINDI paghikayat?",
+            "options": [
+              "Pananakot sa kaibigan",
+              "Pagbibigay ng halimbawa",
+              "Pag-anyaya",
+              "Pagpuri"
+            ],
+            "correct_answer": "Pananakot sa kaibigan"
+          },
+          {
+            "question": "Ano ang pagpapahalaga ng sabay-sabay na paggawa ng mabuti?",
+            "options": [
+              "pakikipagkapuwa",
+              "inggit",
+              "pagkamakasarili",
+              "katamaran"
+            ],
+            "correct_answer": "pakikipagkapuwa"
+          },
+          {
+            "question": "Nakalimutan ng kaibigan mong sumunod sa curfew. Kailan mo dapat siya kausapin?",
+            "options": [
+              "Agad, nang mahinahon",
+              "Huwag na kailanman",
+              "Kapag galit ka na",
+              "Sa harap ng maraming tao"
+            ],
+            "correct_answer": "Agad, nang mahinahon"
+          }
+        ]
+      }
+    }
+  }
+}

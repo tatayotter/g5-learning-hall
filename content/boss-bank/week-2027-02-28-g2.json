@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-28",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Capital Letters and End Marks",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence has ALL the capital letters it needs?",
+          "options": [
+            "On Monday, Ana and I went to Manila.",
+            "on Monday, Ana and I went to Manila.",
+            "On monday, Ana and I went to Manila.",
+            "On Monday, ana and i went to manila."
+          ],
+          "correct_answer": "On Monday, Ana and I went to Manila."
+        },
+        {
+          "tier": 1,
+          "question": "Which word in this sentence needs a capital letter? \"we saw a big ship.\"",
+          "options": [
+            "we",
+            "saw",
+            "big",
+            "ship"
+          ],
+          "correct_answer": "we"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence is an asking sentence?",
+          "options": [
+            "Is it time to eat?",
+            "It is time to eat.",
+            "Wow, it is time to eat!",
+            "Mom says it is time to eat now."
+          ],
+          "correct_answer": "Is it time to eat?"
+        },
+        {
+          "tier": 2,
+          "question": "Fix the sentence: \"my cat tom likes fish\"",
+          "options": [
+            "My cat Tom likes fish.",
+            "my cat Tom likes fish.",
+            "My cat tom likes fish",
+            "My Cat Tom Likes Fish?"
+          ],
+          "correct_answer": "My cat Tom likes fish."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence shows a strong feeling?",
+          "options": [
+            "Hooray, it is my birthday!",
+            "It is my birthday.",
+            "Is it my birthday?",
+            "My birthday is in the month of June."
+          ],
+          "correct_answer": "Hooray, it is my birthday!"
+        },
+        {
+          "tier": 3,
+          "question": "How many words need a capital letter? \"ben lives in cebu.\"",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "correct_answer": "2"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Measuring Mass: Grams and Kilograms",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is about 1 kilogram?",
+          "options": [
+            "a pack of rice for one meal family",
+            "a paper clip",
+            "a crayon",
+            "a coin"
+          ],
+          "correct_answer": "a pack of rice for one meal family"
+        },
+        {
+          "tier": 1,
+          "question": "A balance has a book on one side and an eraser on the other. Which side goes down?",
+          "options": [
+            "the side with the book",
+            "the side with the eraser",
+            "both stay level",
+            "the side that is lighter"
+          ],
+          "correct_answer": "the side with the book"
+        },
+        {
+          "tier": 2,
+          "question": "Mom bought 2 kg of rice and 3 kg of sugar and 1 kg of salt. How many kilograms in all?",
+          "options": [
+            "6 kg",
+            "5 kg",
+            "4 kg",
+            "231 kg"
+          ],
+          "correct_answer": "6 kg"
+        },
+        {
+          "tier": 2,
+          "question": "A bag of potatoes is 9 kg. Mom used 4 kg. How many kilograms are left?",
+          "options": [
+            "5 kg",
+            "13 kg",
+            "4 kg",
+            "6 kg"
+          ],
+          "correct_answer": "5 kg"
+        },
+        {
+          "tier": 3,
+          "question": "Which list goes from lightest to heaviest?",
+          "options": [
+            "feather, book, chair",
+            "chair, book, feather",
+            "book, feather, chair",
+            "chair, feather, book"
+          ],
+          "correct_answer": "feather, book, chair"
+        },
+        {
+          "tier": 3,
+          "question": "Which unit would you use to weigh a baby?",
+          "options": [
+            "kilogram",
+            "gram",
+            "meter",
+            "liter"
+          ],
+          "correct_answer": "kilogram"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagsunod-sunod ng Pangyayari at Aral ng Kuwento",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ayusin: (1) Umuwi si Ben. (2) Naglaro si Ben sa parke. (3) Nagpaalam si Ben kay Nanay. Ano ang tamang ayos?",
+          "options": [
+            "3, 2, 1",
+            "1, 2, 3",
+            "2, 1, 3",
+            "1, 3, 2"
+          ],
+          "correct_answer": "3, 2, 1"
+        },
+        {
+          "tier": 1,
+          "question": "Sa kuwento, nagsinungaling si Lito at walang naniwala sa kanya sa huli. Ano ang aral?",
+          "options": [
+            "maging matapat palagi",
+            "laging magbiro",
+            "huwag makinig sa iba",
+            "matulog nang maaga araw-araw"
+          ],
+          "correct_answer": "maging matapat palagi"
+        },
+        {
+          "tier": 2,
+          "question": "Aling salita ang angkop? \"___, nagising ako. Pagkatapos, naligo ako.\"",
+          "options": [
+            "Una",
+            "Sa huli",
+            "Kaya",
+            "Ngunit"
+          ],
+          "correct_answer": "Una"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nagutom ang tipaklong sa kuwento?",
+          "options": [
+            "dahil hindi siya nag-ipon ng pagkain",
+            "dahil kinain ng langgam ang pagkain niya",
+            "dahil may sakit siya",
+            "dahil umalis siya sa bukid"
+          ],
+          "correct_answer": "dahil hindi siya nag-ipon ng pagkain"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang mangyayari kung magulo ang ayos ng pangyayari?",
+          "options": [
+            "mahirap maintindihan ang kuwento",
+            "mas madaling maintindihan ang kuwento",
+            "mas gaganda ang kuwento",
+            "walang mababago sa kuwento"
+          ],
+          "correct_answer": "mahirap maintindihan ang kuwento"
+        },
+        {
+          "tier": 3,
+          "question": "Sa kuwento, tinulungan ng daga ang leon. Pagkatapos, tinulungan din ng leon ang daga. Ano ang aral?",
+          "options": [
+            "tumulong sa kapuwa, malaki man o maliit",
+            "huwag tumulong sa iba",
+            "ang malaki lang ang tumutulong",
+            "matakot sa leon palagi"
+          ],
+          "correct_answer": "tumulong sa kapuwa, malaki man o maliit"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Moon and the Stars",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Tonight the Moon looks like a thin smile. Which phase is it?",
+          "options": [
+            "crescent",
+            "full moon",
+            "new moon",
+            "half moon"
+          ],
+          "correct_answer": "crescent"
+        },
+        {
+          "tier": 1,
+          "question": "Why does the Moon seem to change shape?",
+          "options": [
+            "we see different amounts of its lit side",
+            "the Moon breaks into pieces",
+            "clouds eat part of it",
+            "the Moon grows bigger and then shrinks every single night"
+          ],
+          "correct_answer": "we see different amounts of its lit side"
+        },
+        {
+          "tier": 2,
+          "question": "Which is TRUE about the Moon?",
+          "options": [
+            "it reflects light from the Sun",
+            "it is a star",
+            "it makes its own light",
+            "it goes around the Sun only and never around Earth"
+          ],
+          "correct_answer": "it reflects light from the Sun"
+        },
+        {
+          "tier": 2,
+          "question": "Which order of Moon phases is correct?",
+          "options": [
+            "new, crescent, half, full",
+            "full, new, half, crescent",
+            "half, full, new, crescent",
+            "crescent, full, new, half"
+          ],
+          "correct_answer": "new, crescent, half, full"
+        },
+        {
+          "tier": 3,
+          "question": "The Sun is a star. Why does it look much bigger than other stars?",
+          "options": [
+            "it is much closer to Earth",
+            "it is the only real star",
+            "other stars are tiny dots",
+            "it is made of fire"
+          ],
+          "correct_answer": "it is much closer to Earth"
+        },
+        {
+          "tier": 3,
+          "question": "Which can we sometimes see during the daytime?",
+          "options": [
+            "the Moon",
+            "most stars",
+            "the Big Dipper",
+            "shooting stars"
+          ],
+          "correct_answer": "the Moon"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Produkto ng Aming Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ang komunidad ay malapit sa dagat. Ano ang malamang na hanapbuhay ng marami?",
+          "options": [
+            "pangingisda",
+            "pagtatanim ng kape",
+            "pagmimina sa bundok",
+            "paggawa ng strawberry jam"
+          ],
+          "correct_answer": "pangingisda"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit maraming kape sa mga komunidad sa bundok?",
+          "options": [
+            "malamig ang klima doon",
+            "dahil malapit sa dagat",
+            "dahil mainit doon palagi",
+            "dahil walang lupa doon"
+          ],
+          "correct_answer": "malamig ang klima doon"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong sa komunidad ang pagbili ng lokal na produkto?",
+          "options": [
+            "kumikita ang mga magsasaka at manlilikha",
+            "nawawalan sila ng kita",
+            "nagsasara ang mga tindahan",
+            "walang naitutulong dahil mas mura ang produkto mula sa ibang bansa"
+          ],
+          "correct_answer": "kumikita ang mga magsasaka at manlilikha"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang hilaw na materyales ng banig?",
+          "options": [
+            "dahon ng buri o pandan",
+            "luwad",
+            "isda",
+            "bakal"
+          ],
+          "correct_answer": "dahon ng buri o pandan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pares ng manggagawa at produkto?",
+          "options": [
+            "magsasaka - bigas",
+            "mangingisda - kape",
+            "panadero - isda",
+            "magsasaka - perlas"
+          ],
+          "correct_answer": "magsasaka - bigas"
+        },
+        {
+          "tier": 3,
+          "question": "Paano maipapakilala ng komunidad ang produkto nito sa ibang lugar?",
+          "options": [
+            "sa pista at trade fair ng bayan",
+            "sa pagtatago ng produkto",
+            "sa pagsira ng produkto",
+            "sa hindi pagbebenta nito sa labas ng sariling barangay"
+          ],
+          "correct_answer": "sa pista at trade fair ng bayan"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Saving Your Work in a Folder",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You saved a drawing but can't find it. What could have helped?",
+          "options": [
+            "saving it in a named folder with a clear file name",
+            "turning off the computer",
+            "clicking Print",
+            "saving it with the name untitled on a different computer every time"
+          ],
+          "correct_answer": "saving it in a named folder with a clear file name"
+        },
+        {
+          "tier": 1,
+          "question": "What is the correct order to save?",
+          "options": [
+            "File, Save, choose folder, type name, click Save",
+            "Save, File, type name, Print",
+            "Print, Save, File, Close",
+            "Close, File, Save, Delete, then turn off the computer"
+          ],
+          "correct_answer": "File, Save, choose folder, type name, click Save"
+        },
+        {
+          "tier": 2,
+          "question": "You have many school files. Which is the best way to keep them?",
+          "options": [
+            "make a folder for each subject",
+            "put them all on the desktop mixed",
+            "delete them all",
+            "give them all the same name"
+          ],
+          "correct_answer": "make a folder for each subject"
+        },
+        {
+          "tier": 2,
+          "question": "Which file name is best for a Science report about frogs?",
+          "options": [
+            "science-frogs-report",
+            "report",
+            "aaaa",
+            "my file 1"
+          ],
+          "correct_answer": "science-frogs-report"
+        },
+        {
+          "tier": 3,
+          "question": "You worked for an hour and the power went out. What would have saved your work?",
+          "options": [
+            "saving often with Ctrl + S",
+            "using a bigger mouse",
+            "typing faster",
+            "closing the window quickly before the lights went off"
+          ],
+          "correct_answer": "saving often with Ctrl + S"
+        },
+        {
+          "tier": 3,
+          "question": "Where should you save your Math worksheet?",
+          "options": [
+            "in the Math folder",
+            "in the Music folder",
+            "in the Trash",
+            "in the Games folder"
+          ],
+          "correct_answer": "in the Math folder"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paggalang sa Nakatatanda sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Nakasalubong mo si Lola Rosa sa kalye. Ano ang pinakamagalang na gawin?",
+          "options": [
+            "bumati at magmano kung maaari",
+            "tumakbo palayo",
+            "huwag siyang pansinin",
+            "sumigaw ng pangalan niya mula sa kabilang kalye"
+          ],
+          "correct_answer": "bumati at magmano kung maaari"
+        },
+        {
+          "tier": 1,
+          "question": "Nagkukuwento si Lolo Ben pero gusto mo nang maglaro. Ano ang gagawin mo?",
+          "options": [
+            "makinig muna at magpaalam nang magalang",
+            "umalis agad nang walang sinasabi",
+            "sumabat at magreklamo",
+            "tumawa habang nagkukuwento siya"
+          ],
+          "correct_answer": "makinig muna at magpaalam nang magalang"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit magandang tumulong sa matandang kapitbahay?",
+          "options": [
+            "nagpapakita ito ng malasakit at paggalang",
+            "dahil may bayad palagi",
+            "para lang makita ng iba",
+            "hindi ito mahalaga dahil may sariling pamilya naman siya"
+          ],
+          "correct_answer": "nagpapakita ito ng malasakit at paggalang"
+        },
+        {
+          "tier": 2,
+          "question": "Paano mo sasabihin ang hindi pagsang-ayon sa matanda?",
+          "options": [
+            "nang mahinahon at may po",
+            "nang pasigaw",
+            "nang padabog",
+            "huwag magsalita at umirap"
+          ],
+          "correct_answer": "nang mahinahon at may po"
+        },
+        {
+          "tier": 3,
+          "question": "Mahaba ang pila sa tindahan at may lolang pagod na pagod. Ano ang magandang gawin?",
+          "options": [
+            "paunahin siya kung papayag ang iba",
+            "itulak siya palabas",
+            "magreklamo nang malakas para marinig ng tindera at ng lahat",
+            "pagtawanan siya"
+          ],
+          "correct_answer": "paunahin siya kung papayag ang iba"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng paggalang sa guwardiya ng paaralan?",
+          "options": [
+            "bumati sa kanya at sumunod sa patakaran",
+            "huwag pansinin kahit binabati ka",
+            "sigawan siya",
+            "tumakbo papasok nang hindi nagpapakita ng ID kahit tinatawag ka niya"
+          ],
+          "correct_answer": "bumati sa kanya at sumunod sa patakaran"
+        }
+      ]
+    }
+  }
+}

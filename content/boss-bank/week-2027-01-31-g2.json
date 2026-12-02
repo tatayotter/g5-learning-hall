@@ -1,0 +1,485 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-31",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "This, That, These, Those",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You hold one shell. \"___ is a shell.\"",
+          "options": [
+            "This",
+            "Those",
+            "These"
+          ],
+          "correct_answer": "This"
+        },
+        {
+          "tier": 1,
+          "question": "Boats are far at sea. \"___ are boats.\"",
+          "options": [
+            "Those",
+            "This",
+            "These"
+          ],
+          "correct_answer": "Those"
+        },
+        {
+          "tier": 2,
+          "question": "You hold three marbles. \"___ are marbles.\"",
+          "options": [
+            "These",
+            "That",
+            "This",
+            "That is a marble far away."
+          ],
+          "correct_answer": "These"
+        },
+        {
+          "tier": 2,
+          "question": "A carabao is far in the field. \"___ is a carabao.\"",
+          "options": [
+            "That",
+            "These",
+            "Those"
+          ],
+          "correct_answer": "That"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence is correct?",
+          "options": [
+            "Those are clouds.",
+            "Those is clouds.",
+            "This are clouds.",
+            "These is the clouds up there."
+          ],
+          "correct_answer": "Those are clouds."
+        },
+        {
+          "tier": 3,
+          "question": "Which word is for MANY things NEAR you?",
+          "options": [
+            "these",
+            "those",
+            "that",
+            "this one in my hand"
+          ],
+          "correct_answer": "these"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Days, Weeks and the Calendar",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many days are in one week?",
+          "options": [
+            "7",
+            "5",
+            "12",
+            "30"
+          ],
+          "correct_answer": "7"
+        },
+        {
+          "tier": 1,
+          "question": "What day comes after Thursday?",
+          "options": [
+            "Friday",
+            "Wednesday",
+            "Sunday"
+          ],
+          "correct_answer": "Friday"
+        },
+        {
+          "tier": 2,
+          "question": "What month comes after August?",
+          "options": [
+            "September",
+            "July",
+            "October"
+          ],
+          "correct_answer": "September"
+        },
+        {
+          "tier": 2,
+          "question": "How many months are in a year?",
+          "options": [
+            "12",
+            "7",
+            "10",
+            "365"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 3,
+          "question": "Today is Tuesday. What day will it be in 2 days?",
+          "options": [
+            "Thursday",
+            "Wednesday",
+            "Friday",
+            "Monday"
+          ],
+          "correct_answer": "Thursday"
+        },
+        {
+          "tier": 3,
+          "question": "How many days are in 4 weeks?",
+          "options": [
+            "28",
+            "14",
+            "21",
+            "30"
+          ],
+          "correct_answer": "28"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Magkasingkahulugan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kasingkahulugan ng \"maganda\"?",
+          "options": [
+            "marikit",
+            "pangit",
+            "marumi"
+          ],
+          "correct_answer": "marikit"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang kasingkahulugan ng \"mabilis\"?",
+          "options": [
+            "matulin",
+            "mabagal",
+            "mabigat",
+            "mabagal na parang pagong"
+          ],
+          "correct_answer": "matulin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang kasingkahulugan ng \"tahanan\"?",
+          "options": [
+            "bahay",
+            "paaralan",
+            "palengke",
+            "simbahan sa bayan"
+          ],
+          "correct_answer": "bahay"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang magkasingkahulugan?",
+          "options": [
+            "masaya — maligaya",
+            "araw — gabi",
+            "mainit — malamig"
+          ],
+          "correct_answer": "masaya — maligaya"
+        },
+        {
+          "tier": 3,
+          "question": "\"Marunong sumayaw si Ana.\" Ano ang kasingkahulugan ng marunong?",
+          "options": [
+            "matalino",
+            "tamad",
+            "mahiyain",
+            "ayaw sumayaw kahit kailan"
+          ],
+          "correct_answer": "matalino"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI magkasingkahulugan?",
+          "options": [
+            "malaki — maliit",
+            "ina — nanay",
+            "bahay — tahanan"
+          ],
+          "correct_answer": "malaki — maliit"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Melting and Freezing",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ice turns into water. This is ___.",
+          "options": [
+            "melting",
+            "freezing",
+            "drying"
+          ],
+          "correct_answer": "melting"
+        },
+        {
+          "tier": 1,
+          "question": "Water turns into ice. This is ___.",
+          "options": [
+            "freezing",
+            "melting",
+            "boiling",
+            "drying in the hot sun"
+          ],
+          "correct_answer": "freezing"
+        },
+        {
+          "tier": 2,
+          "question": "What makes ice cream melt?",
+          "options": [
+            "heat",
+            "cold",
+            "a freezer",
+            "a cold box full of ice"
+          ],
+          "correct_answer": "heat"
+        },
+        {
+          "tier": 2,
+          "question": "Where does water freeze at home?",
+          "options": [
+            "freezer",
+            "stove",
+            "oven"
+          ],
+          "correct_answer": "freezer"
+        },
+        {
+          "tier": 3,
+          "question": "Chocolate is left in a hot car. What happens?",
+          "options": [
+            "It melts.",
+            "It freezes.",
+            "It gets harder.",
+            "It turns into ice in the car."
+          ],
+          "correct_answer": "It melts."
+        },
+        {
+          "tier": 3,
+          "question": "Can melted ice become ice again?",
+          "options": [
+            "Yes, if frozen.",
+            "No, never.",
+            "Only if heated.",
+            "Only if we leave it in the sun."
+          ],
+          "correct_answer": "Yes, if frozen."
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pag-aalaga sa mga Pampublikong Lugar",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pampublikong lugar?",
+          "options": [
+            "palaruan",
+            "kuwarto mo",
+            "banyo ninyo"
+          ],
+          "correct_answer": "palaruan"
+        },
+        {
+          "tier": 1,
+          "question": "Saan dapat itapon ang basura sa parke?",
+          "options": [
+            "basurahan",
+            "damuhan",
+            "upuan",
+            "sa ilalim ng puno sa parke"
+          ],
+          "correct_answer": "basurahan"
+        },
+        {
+          "tier": 2,
+          "question": "Paano kumilos sa silid-aklatan?",
+          "options": [
+            "tahimik",
+            "maingay",
+            "tumatakbo",
+            "kumakanta nang malakas"
+          ],
+          "correct_answer": "tahimik"
+        },
+        {
+          "tier": 2,
+          "question": "May magandang bulaklak sa plaza. Ano ang gagawin mo?",
+          "options": [
+            "Tingnan lang",
+            "Pitasin",
+            "Tapakan",
+            "Iuwi para ilagay sa bahay"
+          ],
+          "correct_answer": "Tingnan lang"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat alagaan ang pampublikong lugar?",
+          "options": [
+            "Para magamit ng lahat",
+            "Para sa atin lang",
+            "Para masira",
+            "Para lang sa mga bisita"
+          ],
+          "correct_answer": "Para magamit ng lahat"
+        },
+        {
+          "tier": 3,
+          "question": "Sino ang dapat mag-alaga sa parke?",
+          "options": [
+            "lahat tayo",
+            "Kapitan lang",
+            "walang dapat"
+          ],
+          "correct_answer": "lahat tayo"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Using the Mouse: Click, Double-Click, Drag",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How do you open a file?",
+          "options": [
+            "double-click",
+            "drag",
+            "shake",
+            "press with your whole hand"
+          ],
+          "correct_answer": "double-click"
+        },
+        {
+          "tier": 1,
+          "question": "How do you choose one thing?",
+          "options": [
+            "click once",
+            "drag",
+            "double-click"
+          ],
+          "correct_answer": "click once"
+        },
+        {
+          "tier": 2,
+          "question": "How do you move a picture on the screen?",
+          "options": [
+            "drag it",
+            "shake it",
+            "blow on it",
+            "tap the screen very hard"
+          ],
+          "correct_answer": "drag it"
+        },
+        {
+          "tier": 2,
+          "question": "Which mouse button do you press most of the time?",
+          "options": [
+            "the left button",
+            "the right button",
+            "the bottom"
+          ],
+          "correct_answer": "the left button"
+        },
+        {
+          "tier": 3,
+          "question": "To drag, what do you do right after holding the button?",
+          "options": [
+            "move the mouse",
+            "let go",
+            "shake it"
+          ],
+          "correct_answer": "move the mouse"
+        },
+        {
+          "tier": 3,
+          "question": "What moves on the screen when you move the mouse?",
+          "options": [
+            "pointer",
+            "keyboard",
+            "speaker",
+            "the whole computer screen"
+          ],
+          "correct_answer": "pointer"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Pambansang Pagdiriwang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong buwan ang Araw ng Kalayaan?",
+          "options": [
+            "Hunyo",
+            "Disyembre",
+            "Enero"
+          ],
+          "correct_answer": "Hunyo"
+        },
+        {
+          "tier": 1,
+          "question": "Anong pagdiriwang ang Disyembre 25?",
+          "options": [
+            "Pasko",
+            "Bagong Taon",
+            "Araw ni Rizal"
+          ],
+          "correct_answer": "Pasko"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang inaalala tuwing Disyembre 30?",
+          "options": [
+            "José Rizal",
+            "Bonifacio",
+            "Lapu-Lapu"
+          ],
+          "correct_answer": "José Rizal"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang gagawin kapag inaawit ang Lupang Hinirang?",
+          "options": [
+            "Tumayo nang tuwid",
+            "Maglaro",
+            "Kumain",
+            "Umupo at makipagkuwentuhan"
+          ],
+          "correct_answer": "Tumayo nang tuwid"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit may Araw ng mga Bayani?",
+          "options": [
+            "Para alalahanin ang mga bayani",
+            "Para lang walang pasok",
+            "Para lang kumain",
+            "Para lang manood ng TV buong araw"
+          ],
+          "correct_answer": "Para alalahanin ang mga bayani"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang nararamdaman ng batang mahal ang bansa?",
+          "options": [
+            "pagmamalaki",
+            "inis",
+            "takot"
+          ],
+          "correct_answer": "pagmamalaki"
+        }
+      ]
+    }
+  }
+}

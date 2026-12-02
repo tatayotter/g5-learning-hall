@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-31",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Adjectives That Describe",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Pick the adjective: \"We saw a tall giraffe.\"",
+          "options": [
+            "tall",
+            "giraffe",
+            "saw",
+            "we"
+          ],
+          "correct_answer": "tall"
+        },
+        {
+          "tier": 1,
+          "question": "Which word describes a noun?",
+          "options": [
+            "shiny",
+            "jump",
+            "under",
+            "quickly"
+          ],
+          "correct_answer": "shiny"
+        },
+        {
+          "tier": 2,
+          "question": "Which adjective tells SHAPE in \"a square red box\"?",
+          "options": [
+            "square",
+            "red",
+            "box",
+            "a"
+          ],
+          "correct_answer": "square"
+        },
+        {
+          "tier": 2,
+          "question": "Which adjective fits? \"The rabbit has ___ fur.\"",
+          "options": [
+            "fluffy",
+            "running",
+            "slowly",
+            "inside the cage"
+          ],
+          "correct_answer": "fluffy"
+        },
+        {
+          "tier": 3,
+          "question": "How many adjectives are in \"Three happy kids ate sweet mangoes\"?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "1"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses an adjective AFTER \"are\"?",
+          "options": [
+            "The flowers are pretty.",
+            "The pretty flowers grow.",
+            "We pick flowers today.",
+            "Flowers grow in the garden."
+          ],
+          "correct_answer": "The flowers are pretty."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Fractions Equal to One and Greater Than One",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which fraction is one whole?",
+          "options": [
+            "8/8",
+            "7/8",
+            "8/7",
+            "1/8"
+          ],
+          "correct_answer": "8/8"
+        },
+        {
+          "tier": 1,
+          "question": "Which one is more than 1 whole?",
+          "options": [
+            "5/2",
+            "1/2",
+            "2/2",
+            "1/5"
+          ],
+          "correct_answer": "5/2"
+        },
+        {
+          "tier": 2,
+          "question": "Which is an improper fraction?",
+          "options": [
+            "10/7",
+            "7/10",
+            "1/7",
+            "3/10"
+          ],
+          "correct_answer": "10/7"
+        },
+        {
+          "tier": 2,
+          "question": "Choose the sign: 12/12 ___ 1",
+          "options": [
+            "=",
+            ">",
+            "<",
+            "-"
+          ],
+          "correct_answer": "="
+        },
+        {
+          "tier": 3,
+          "question": "A cake is cut into 6 slices. Rey eats 6/6 and Kim eats 1/6 of another cake. How much cake did they eat in all?",
+          "options": [
+            "7/6, more than 1 cake",
+            "1/6 of a cake",
+            "exactly 1 cake",
+            "6 cakes"
+          ],
+          "correct_answer": "7/6, more than 1 cake"
+        },
+        {
+          "tier": 3,
+          "question": "Which list goes from less than 1, to equal to 1, to more than 1?",
+          "options": [
+            "2/4, 4/4, 6/4",
+            "4/4, 2/4, 6/4",
+            "6/4, 4/4, 2/4",
+            "2/4, 6/4, 4/4"
+          ],
+          "correct_answer": "2/4, 4/4, 6/4"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pang-ukol",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pang-ukol sa \"Para sa iyo ang sulat\"?",
+          "options": [
+            "para sa",
+            "iyo",
+            "sulat",
+            "ang"
+          ],
+          "correct_answer": "para sa"
+        },
+        {
+          "tier": 1,
+          "question": "\"___ Tatay ang sapatos.\" Ano ang angkop?",
+          "options": [
+            "Para kay",
+            "Para sa",
+            "Laban sa",
+            "Ukol sa"
+          ],
+          "correct_answer": "Para kay"
+        },
+        {
+          "tier": 2,
+          "question": "\"___ ulat ng panahon, maaraw bukas.\"",
+          "options": [
+            "Ayon sa",
+            "Para kay",
+            "Laban kay",
+            "Tungkol kay"
+          ],
+          "correct_answer": "Ayon sa"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang tamang gamit ng pang-ukol?",
+          "options": [
+            "Laban kay Juan ang laro.",
+            "Laban sa Juan ang laro.",
+            "Laban ni Juan ang laro.",
+            "Laban kina sa Juan ang laro namin."
+          ],
+          "correct_answer": "Laban kay Juan ang laro."
+        },
+        {
+          "tier": 3,
+          "question": "\"Nagkuwento si Lola ___ mga diwata.\" Ano ang angkop?",
+          "options": [
+            "tungkol sa",
+            "para kay",
+            "ayon kay",
+            "laban kay"
+          ],
+          "correct_answer": "tungkol sa"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit \"kay\" ang ginamit sa \"Ayon kay Ana\"?",
+          "options": [
+            "Pangalan ng tao si Ana",
+            "Lugar si Ana",
+            "Bagay si Ana",
+            "Pandiwa si Ana sa pangungusap"
+          ],
+          "correct_answer": "Pangalan ng tao si Ana"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Taking Care of Earth Materials",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which of these is recycling?",
+          "options": [
+            "turning old cans into new cans",
+            "throwing cans away",
+            "burning cans",
+            "burying cans"
+          ],
+          "correct_answer": "turning old cans into new cans"
+        },
+        {
+          "tier": 1,
+          "question": "What can we add to soil to make it rich?",
+          "options": [
+            "compost",
+            "oil",
+            "plastic",
+            "broken glass"
+          ],
+          "correct_answer": "compost"
+        },
+        {
+          "tier": 2,
+          "question": "A hill has no plants. What may happen during heavy rain?",
+          "options": [
+            "soil washes away",
+            "soil gets thicker",
+            "rocks grow",
+            "nothing happens"
+          ],
+          "correct_answer": "soil washes away"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the best way to reduce trash?",
+          "options": [
+            "bring your own bag",
+            "buy many plastic bags",
+            "throw food away",
+            "use paper once only"
+          ],
+          "correct_answer": "bring your own bag"
+        },
+        {
+          "tier": 3,
+          "question": "Old bricks from a broken wall are used to make a garden path. Which R is this?",
+          "options": [
+            "Reuse",
+            "Reduce",
+            "Recycle",
+            "Remove"
+          ],
+          "correct_answer": "Reuse"
+        },
+        {
+          "tier": 3,
+          "question": "Why is spilling oil on soil harmful?",
+          "options": [
+            "plants can't grow well",
+            "it makes soil richer",
+            "it helps worms",
+            "it stops erosion forever"
+          ],
+          "correct_answer": "plants can't grow well"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Bayani ng Bansa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang bayaning sumulat ng El Filibusterismo?",
+          "options": [
+            "José Rizal",
+            "Lapu-Lapu",
+            "Mabini",
+            "Bonifacio"
+          ],
+          "correct_answer": "José Rizal"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang nagtatag ng Katipunan?",
+          "options": [
+            "Andres Bonifacio",
+            "Lapu-Lapu",
+            "Gabriela Silang",
+            "Tandang Sora"
+          ],
+          "correct_answer": "Andres Bonifacio"
+        },
+        {
+          "tier": 2,
+          "question": "Si Melchora Aquino ay kilala rin bilang ___.",
+          "options": [
+            "Tandang Sora",
+            "Utak ng Rebolusyon",
+            "Ama ng Katipunan",
+            "Bayani ng labanan sa Mactan"
+          ],
+          "correct_answer": "Tandang Sora"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang unang Pilipinong lumaban sa mga dayuhan sa Mactan?",
+          "options": [
+            "Lapu-Lapu",
+            "Rizal",
+            "Mabini",
+            "Aguinaldo"
+          ],
+          "correct_answer": "Lapu-Lapu"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pagkakatulad nina Rizal at Mabini?",
+          "options": [
+            "Talino ang ginamit nila para sa bayan",
+            "Pareho silang taga-Mactan",
+            "Pareho silang babae",
+            "Pareho silang lumaban kay Magellan sa dagat"
+          ],
+          "correct_answer": "Talino ang ginamit nila para sa bayan"
+        },
+        {
+          "tier": 3,
+          "question": "Paano naging bayani ang isang doktor ngayon?",
+          "options": [
+            "Nagliligtas siya ng buhay",
+            "Mayaman siya",
+            "Sikat siya sa TV",
+            "Marami siyang kotse at malaking bahay"
+          ],
+          "correct_answer": "Nagliligtas siya ng buhay"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Planning a Simple Project",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do you choose first when planning a project?",
+          "options": [
+            "a topic",
+            "a font color",
+            "a printer",
+            "a game"
+          ],
+          "correct_answer": "a topic"
+        },
+        {
+          "tier": 1,
+          "question": "What is a quick drawing of your plan called?",
+          "options": [
+            "sketch",
+            "password",
+            "folder",
+            "mouse"
+          ],
+          "correct_answer": "sketch"
+        },
+        {
+          "tier": 2,
+          "question": "Your topic is \"My Pet Cat.\" Which sentence belongs?",
+          "options": [
+            "My cat likes to sleep.",
+            "I like pizza.",
+            "Cars are fast.",
+            "It rained today."
+          ],
+          "correct_answer": "My cat likes to sleep."
+        },
+        {
+          "tier": 2,
+          "question": "Put in order: check, choose topic, make it",
+          "options": [
+            "choose topic, make it, check",
+            "check, make it, choose topic",
+            "make it, check, choose topic",
+            "choose topic, check, then make it"
+          ],
+          "correct_answer": "choose topic, make it, check"
+        },
+        {
+          "tier": 3,
+          "question": "Mia started typing with no plan and got stuck. What should she have done first?",
+          "options": [
+            "plan the topic and parts",
+            "print it",
+            "close the computer",
+            "add more fonts"
+          ],
+          "correct_answer": "plan the topic and parts"
+        },
+        {
+          "tier": 3,
+          "question": "Why save with a clear file name?",
+          "options": [
+            "so you can find it later",
+            "so it looks long",
+            "so it gets lost",
+            "so nobody else can ever open it"
+          ],
+          "correct_answer": "so you can find it later"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagpapalalim ng Pananampalataya",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang mabuting gawin paggising sa umaga?",
+          "options": [
+            "magdasal at magpasalamat",
+            "magreklamo",
+            "magalit",
+            "mang-asar ng kapatid buong umaga"
+          ],
+          "correct_answer": "magdasal at magpasalamat"
+        },
+        {
+          "tier": 1,
+          "question": "Saan nakikita ang tunay na pananampalataya?",
+          "options": [
+            "sa kabutihan sa kapuwa",
+            "sa dami ng pera",
+            "sa ganda ng bahay",
+            "sa bagong sapatos at mamahaling damit"
+          ],
+          "correct_answer": "sa kabutihan sa kapuwa"
+        },
+        {
+          "tier": 2,
+          "question": "Nagkamali ang kapatid mo at nag-sorry. Ano ang gagawin mo?",
+          "options": [
+            "patawarin siya",
+            "isumbong sa lahat",
+            "gantihan",
+            "huwag kausapin"
+          ],
+          "correct_answer": "patawarin siya"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang nagpapakita ng pasasalamat?",
+          "options": [
+            "Salamat po sa pagkain.",
+            "Ayaw ko nito.",
+            "Kulang pa ito.",
+            "Bakit ito lang?"
+          ],
+          "correct_answer": "Salamat po sa pagkain."
+        },
+        {
+          "tier": 3,
+          "question": "Natutuhan mo ang aral na tumulong sa kapuwa. Paano mo ito isasabuhay?",
+          "options": [
+            "Tutulungan ko ang kaklaseng nahihirapan",
+            "Isusulat ko lang",
+            "Kakalimutan ko",
+            "Sasabihin ko lang sa iba pero hindi ko gagawin"
+          ],
+          "correct_answer": "Tutulungan ko ang kaklaseng nahihirapan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang pagtitiwala kahit may problema?",
+          "options": [
+            "Nagbibigay ito ng lakas ng loob",
+            "Para hindi na kumilos",
+            "Para sisihin ang iba sa lahat ng nangyari",
+            "Para magalit"
+          ],
+          "correct_answer": "Nagbibigay ito ng lakas ng loob"
+        }
+      ]
+    }
+  }
+}

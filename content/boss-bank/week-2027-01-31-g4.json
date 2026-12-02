@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-31",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "The Four Kinds of Friendly Letters",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which letter do you write to say thanks for help?",
+          "options": [
+            "thank-you",
+            "sympathy",
+            "invitation",
+            "a letter asking for money"
+          ],
+          "correct_answer": "thank-you"
+        },
+        {
+          "tier": 1,
+          "question": "Which part of a letter holds your name at the end?",
+          "options": [
+            "signature",
+            "greeting",
+            "heading",
+            "body"
+          ],
+          "correct_answer": "signature"
+        },
+        {
+          "tier": 2,
+          "question": "\"Please come to my birthday on Feb. 6 at our house.\" Which letter is this from?",
+          "options": [
+            "invitation",
+            "sympathy",
+            "congratulations",
+            "thank-you"
+          ],
+          "correct_answer": "invitation"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the correct order of the first three parts?",
+          "options": [
+            "heading, greeting, body",
+            "greeting, heading, body",
+            "body, heading, greeting",
+            "heading, body, greeting"
+          ],
+          "correct_answer": "heading, greeting, body"
+        },
+        {
+          "tier": 3,
+          "question": "Your friend lost her house in a fire. Which sentence fits your letter best?",
+          "options": [
+            "We are here to help you.",
+            "Congratulations on your new look!",
+            "Please come to my party.",
+            "Thanks for the gift."
+          ],
+          "correct_answer": "We are here to help you."
+        },
+        {
+          "tier": 3,
+          "question": "An invitation says \"Come to our play!\" but no date or place. What is missing?",
+          "options": [
+            "when and where",
+            "the greeting only",
+            "a closing joke",
+            "a thank-you"
+          ],
+          "correct_answer": "when and where"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Decimals and Fractions",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Write 2/10 as a decimal.",
+          "options": [
+            "0.2",
+            "0.02",
+            "2.0",
+            "20"
+          ],
+          "correct_answer": "0.2"
+        },
+        {
+          "tier": 1,
+          "question": "Write 0.37 as a fraction.",
+          "options": [
+            "37/100",
+            "37/10",
+            "3/7",
+            "370/10"
+          ],
+          "correct_answer": "37/100"
+        },
+        {
+          "tier": 2,
+          "question": "Which decimal is \"five hundredths\"?",
+          "options": [
+            "0.05",
+            "0.5",
+            "5.0",
+            "0.500"
+          ],
+          "correct_answer": "0.05"
+        },
+        {
+          "tier": 2,
+          "question": "Which pair is NOT equal?",
+          "options": [
+            "0.4 and 4/100",
+            "0.4 and 4/10",
+            "0.04 and 4/100",
+            "0.40 and 40/100"
+          ],
+          "correct_answer": "0.4 and 4/100"
+        },
+        {
+          "tier": 3,
+          "question": "Tina has ₱0.75. What fraction of a peso is that?",
+          "options": [
+            "75/100",
+            "7/5",
+            "75/10",
+            "1/75"
+          ],
+          "correct_answer": "75/100"
+        },
+        {
+          "tier": 3,
+          "question": "Order from least to greatest: 0.6, 0.06, 0.66",
+          "options": [
+            "0.06, 0.6, 0.66",
+            "0.6, 0.06, 0.66",
+            "0.66, 0.6, 0.06",
+            "0.06, 0.66, 0.6"
+          ],
+          "correct_answer": "0.06, 0.6, 0.66"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Tekstong Panuto: Pagsunod sa Hakbang",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong uri ng teksto ang nagtuturo ng paraan ng paggawa?",
+          "options": [
+            "tekstong panuto",
+            "tula",
+            "alamat",
+            "awit"
+          ],
+          "correct_answer": "tekstong panuto"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang salitang hudyat ng ikalawang hakbang?",
+          "options": [
+            "Ikalawa",
+            "Una",
+            "Sa huli",
+            "Wakas"
+          ],
+          "correct_answer": "Ikalawa"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang wastong anyo ng isang hakbang?",
+          "options": [
+            "Ilagay ang itlog sa kawali.",
+            "Bilog ang itlog.",
+            "Gusto ko ang itlog.",
+            "May itlog sa ref."
+          ],
+          "correct_answer": "Ilagay ang itlog sa kawali."
+        },
+        {
+          "tier": 2,
+          "question": "Ayusin: (A) Isara ang sobre (B) Isulat ang liham (C) Ilagay ang liham sa sobre",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, A, B",
+            "B, A, C"
+          ],
+          "correct_answer": "B, C, A"
+        },
+        {
+          "tier": 3,
+          "question": "Nagsimula agad si Lito nang hindi binabasa ang panuto at nagkamali. Ano ang aral?",
+          "options": [
+            "Basahin muna ang buong panuto",
+            "Bilisan pa ang paggawa",
+            "Laktawan ang mahirap na hakbang",
+            "Huwag nang sumunod"
+          ],
+          "correct_answer": "Basahin muna ang buong panuto"
+        },
+        {
+          "tier": 3,
+          "question": "Saang bahagi isusulat ang \"2 tasang harina, 1 itlog\"?",
+          "options": [
+            "kagamitan",
+            "pamagat",
+            "huling hakbang",
+            "unang hakbang"
+          ],
+          "correct_answer": "kagamitan"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Which Soil Holds the Most Water?",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which soil has the tiniest grains?",
+          "options": [
+            "clay",
+            "sand",
+            "gravel",
+            "pebbles"
+          ],
+          "correct_answer": "clay"
+        },
+        {
+          "tier": 1,
+          "question": "Which soil is best for a vegetable garden?",
+          "options": [
+            "loam",
+            "sand",
+            "clay",
+            "gravel"
+          ],
+          "correct_answer": "loam"
+        },
+        {
+          "tier": 2,
+          "question": "Cup A lost 80 mL of water, Cup B lost 20 mL. Which cup's soil holds more water?",
+          "options": [
+            "Cup B",
+            "Cup A",
+            "both the same",
+            "you can't tell"
+          ],
+          "correct_answer": "Cup B"
+        },
+        {
+          "tier": 2,
+          "question": "In a fair test, why keep the cup size the same?",
+          "options": [
+            "so only the soil type changes",
+            "so it looks nice",
+            "so it is faster",
+            "so the water is warmer"
+          ],
+          "correct_answer": "so only the soil type changes"
+        },
+        {
+          "tier": 3,
+          "question": "Rice fields need water to stay on top of the soil. Which soil helps most?",
+          "options": [
+            "clay",
+            "sand",
+            "gravel",
+            "pebbles"
+          ],
+          "correct_answer": "clay"
+        },
+        {
+          "tier": 3,
+          "question": "Lia used more water for the sand cup than the clay cup. What is wrong with her test?",
+          "options": [
+            "it is not fair",
+            "it is perfect",
+            "sand needs no water",
+            "clay needs more cups"
+          ],
+          "correct_answer": "it is not fair"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Tungkulin ng Mamamayan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa mga dapat gawin ng mamamayan?",
+          "options": [
+            "tungkulin",
+            "karapatan",
+            "laro",
+            "regalo"
+          ],
+          "correct_answer": "tungkulin"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang tungkulin sa kapaligiran?",
+          "options": [
+            "huwag magkalat",
+            "putulin ang puno",
+            "magsunog ng plastik",
+            "magtapon sa ilog"
+          ],
+          "correct_answer": "huwag magkalat"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ginagawa ng pamahalaan sa buwis?",
+          "options": [
+            "nagpapagawa ng kalsada at paaralan",
+            "bumibili ng laruan",
+            "itinatago lang",
+            "ibinibigay sa artista"
+          ],
+          "correct_answer": "nagpapagawa ng kalsada at paaralan"
+        },
+        {
+          "tier": 2,
+          "question": "Si Mang Jose ay 20 taong gulang. Anong tungkulin ang maaari na niyang gawin?",
+          "options": [
+            "bumoto",
+            "pumasok sa Grade 4",
+            "maglaro sa daycare",
+            "wala pa"
+          ],
+          "correct_answer": "bumoto"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing magkasama ang karapatan at tungkulin?",
+          "options": [
+            "Bawat karapatan ay may kaakibat na tungkulin",
+            "Walang karapatan ang bata",
+            "Tungkulin lang ang mahalaga",
+            "Karapatan lang ang mahalaga"
+          ],
+          "correct_answer": "Bawat karapatan ay may kaakibat na tungkulin"
+        },
+        {
+          "tier": 3,
+          "question": "Ipinagbili ng isang botante ang kaniyang boto. Anong tungkulin ang hindi niya ginampanan?",
+          "options": [
+            "matalinong pagboto",
+            "pag-aaral",
+            "pagbabayad ng pamasahe",
+            "paglilinis ng bahay"
+          ],
+          "correct_answer": "matalinong pagboto"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Is This Website Trustworthy?",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which website ending is most trusted for government news?",
+          "options": [
+            ".gov.ph",
+            ".win",
+            ".click",
+            ".fun"
+          ],
+          "correct_answer": ".gov.ph"
+        },
+        {
+          "tier": 1,
+          "question": "What should you do when a site asks for your password?",
+          "options": [
+            "leave and tell a grown-up",
+            "type it",
+            "share it",
+            "write it in the game chat for friends"
+          ],
+          "correct_answer": "leave and tell a grown-up"
+        },
+        {
+          "tier": 2,
+          "question": "Which clue shows a site is up to date?",
+          "options": [
+            "a recent date",
+            "lots of ads",
+            "a prize button",
+            "no author"
+          ],
+          "correct_answer": "a recent date"
+        },
+        {
+          "tier": 2,
+          "question": "Site A has an author and matches your book. Site B has no name and many pop-ups. Which is better?",
+          "options": [
+            "Site A",
+            "Site B",
+            "both are equal",
+            "neither has facts"
+          ],
+          "correct_answer": "Site A"
+        },
+        {
+          "tier": 3,
+          "question": "A site says \"Eating candy makes you taller!\" but no other source agrees. What should you do?",
+          "options": [
+            "not believe it yet",
+            "share it with everyone",
+            "eat more candy",
+            "believe it right away"
+          ],
+          "correct_answer": "not believe it yet"
+        },
+        {
+          "tier": 3,
+          "question": "Which group of clues shows a site is NOT trustworthy?",
+          "options": [
+            "typos, pop-ups, no author",
+            "author, date, About Us",
+            ".edu ending, clear facts",
+            "few ads, recent date"
+          ],
+          "correct_answer": "typos, pop-ups, no author"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Angkop na Pananamit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang isinusuot sa paaralan araw-araw?",
+          "options": [
+            "uniporme",
+            "pantulog",
+            "damit panlangoy",
+            "kapote"
+          ],
+          "correct_answer": "uniporme"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang angkop sa maulang araw?",
+          "options": [
+            "kapote at payong",
+            "salaming pang-araw",
+            "sando, shorts at tsinelas na goma",
+            "tsinelas na manipis"
+          ],
+          "correct_answer": "kapote at payong"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit koton ang mainam sa mainit na panahon?",
+          "options": [
+            "presko at sumisipsip ng pawis",
+            "makapal, mainit at mabigat sa balat",
+            "mabigat",
+            "makintab"
+          ],
+          "correct_answer": "presko at sumisipsip ng pawis"
+        },
+        {
+          "tier": 2,
+          "question": "Pupunta ka sa burol (lamay). Anong kulay ang angkop?",
+          "options": [
+            "madilim o puti",
+            "matingkad na pula",
+            "kumikinang",
+            "neon na dilaw"
+          ],
+          "correct_answer": "madilim o puti"
+        },
+        {
+          "tier": 3,
+          "question": "Nagsuot si Ana ng bestidang pangkasal sa PE. Ano ang mali?",
+          "options": [
+            "Hindi ito angkop sa okasyon",
+            "Masyado itong malinis at bagong laba",
+            "Bago pa ito",
+            "Wala, tama ito"
+          ],
+          "correct_answer": "Hindi ito angkop sa okasyon"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang dapat gawin sa gusot na uniporme bago isuot?",
+          "options": [
+            "plantsahin",
+            "basain",
+            "itago",
+            "punitin"
+          ],
+          "correct_answer": "plantsahin"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pangangalaga sa mga Hayop",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan dinadala ang alagang hayop na may sakit?",
+          "options": [
+            "sa beterinaryo",
+            "sa palengke",
+            "sa sinehan kasama ang barkada",
+            "sa paaralan"
+          ],
+          "correct_answer": "sa beterinaryo"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang mabuting gawin sa alagang aso?",
+          "options": [
+            "pakainin at paliguan",
+            "sipain",
+            "iwan sa ulan",
+            "huwag pakainin"
+          ],
+          "correct_answer": "pakainin at paliguan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi dapat itapon ang plastik sa dagat?",
+          "options": [
+            "Nakakain ito ng pawikan at isda",
+            "Nagiging bahay ito ng isda",
+            "Gumaganda ang dagat",
+            "Natutunaw agad ito sa tubig-alat"
+          ],
+          "correct_answer": "Nakakain ito ng pawikan at isda"
+        },
+        {
+          "tier": 2,
+          "question": "Nakakita ka ng pugad ng ibon sa puno. Ano ang tamang gawin?",
+          "options": [
+            "hayaan ito",
+            "kunin ang itlog",
+            "batuhin",
+            "sirain"
+          ],
+          "correct_answer": "hayaan ito"
+        },
+        {
+          "tier": 3,
+          "question": "Ayaw nang alagaan ni Ben ang aso niya at gusto itong iwan sa kalye. Ano ang payo mo?",
+          "options": [
+            "Humanap ng bagong magmamahal dito",
+            "Iwan na lang ito",
+            "Ikulong nang walang pagkain",
+            "Itaboy ito"
+          ],
+          "correct_answer": "Humanap ng bagong magmamahal dito"
+        },
+        {
+          "tier": 3,
+          "question": "Anong pagpapahalaga ang ipinapakita ng pag-aalaga sa hayop?",
+          "options": [
+            "malasakit",
+            "inggit",
+            "katamaran",
+            "pagmamataas"
+          ],
+          "correct_answer": "malasakit"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Social Dance Mixers",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In a mixer, what do dancers change?",
+          "options": [
+            "partners",
+            "shoes",
+            "songs",
+            "rooms"
+          ],
+          "correct_answer": "partners"
+        },
+        {
+          "tier": 1,
+          "question": "Which move is back to back with your partner?",
+          "options": [
+            "do-si-do",
+            "swing",
+            "hop",
+            "bow to the audience"
+          ],
+          "correct_answer": "do-si-do"
+        },
+        {
+          "tier": 2,
+          "question": "Why do many mixers use a circle?",
+          "options": [
+            "so partners can move around easily",
+            "so nobody moves",
+            "so it is a square",
+            "so dancers can hide behind each other"
+          ],
+          "correct_answer": "so partners can move around easily"
+        },
+        {
+          "tier": 2,
+          "question": "Clap 4, swing 4, walk 8. How many counts in all?",
+          "options": [
+            "16",
+            "12",
+            "8",
+            "24"
+          ],
+          "correct_answer": "16"
+        },
+        {
+          "tier": 3,
+          "question": "Your new partner steps on your foot by mistake. What is good dance manners?",
+          "options": [
+            "smile and keep dancing",
+            "push them",
+            "leave the circle",
+            "shout at them"
+          ],
+          "correct_answer": "smile and keep dancing"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows a mixer helps social skills?",
+          "options": [
+            "you greet and dance with many classmates",
+            "you stay with one friend only",
+            "you dance alone",
+            "you watch from a chair at the back of the room"
+          ],
+          "correct_answer": "you greet and dance with many classmates"
+        }
+      ]
+    }
+  }
+}

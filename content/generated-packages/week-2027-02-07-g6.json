@@ -1,0 +1,2288 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🏃 English — Intransitive Verbs\n\nAn **intransitive verb** is an action verb that **does NOT need an object** to complete its meaning. ✅\n\n## 🆚 Transitive vs Intransitive\n- **Transitive** — needs an object: *She **kicked** **the ball**.* (kicked what? the ball)\n- **Intransitive** — no object: *The baby **slept**.* · *Birds **fly**.*\n\n## 🔍 How to Check\nAsk **\"what?\"** or **\"whom?\"** after the verb.\n- If there's **no answer** → **intransitive**\n- *The dog **barked** loudly.* → barked what? (no answer) → **intransitive**\n\n## ⚠️ Careful!\nWords after the verb may be **adverbs** or **prepositional phrases**, not objects:\n- *He **ran** to school.* → \"to school\" tells **where**, not what → **intransitive**\n\n## 🔄 Some Verbs Can Be Both\n- *She **sings**.* (intransitive) · *She **sings** a song.* (transitive)\n\n**Key words:** intransitive verb, transitive verb, direct object",
+        "quiz": [
+          {
+            "question": "What is an intransitive verb?",
+            "options": [
+              "a verb with no object",
+              "a verb that always needs an object",
+              "a describing word",
+              "a word that joins two sentences together"
+            ],
+            "correct_answer": "a verb with no object"
+          },
+          {
+            "question": "Which verb is intransitive? \"The baby slept.\"",
+            "options": [
+              "slept",
+              "baby",
+              "the",
+              "the whole sentence"
+            ],
+            "correct_answer": "slept"
+          },
+          {
+            "question": "Which sentence has an intransitive verb?",
+            "options": [
+              "The birds fly.",
+              "She bought a dress.",
+              "He kicked the ball.",
+              "They ate lunch at noon."
+            ],
+            "correct_answer": "The birds fly."
+          },
+          {
+            "question": "Which sentence has a transitive verb?",
+            "options": [
+              "Mia painted a picture.",
+              "Mia laughed.",
+              "Mia slept early.",
+              "Mia smiled happily at everyone."
+            ],
+            "correct_answer": "Mia painted a picture."
+          },
+          {
+            "question": "What question helps you find a direct object?",
+            "options": [
+              "what? or whom?",
+              "when?",
+              "why?",
+              "how many times did it happen?"
+            ],
+            "correct_answer": "what? or whom?"
+          },
+          {
+            "question": "\"He ran to school.\" Is \"ran\" transitive or intransitive?",
+            "options": [
+              "intransitive",
+              "transitive",
+              "neither",
+              "it is not a verb at all"
+            ],
+            "correct_answer": "intransitive"
+          },
+          {
+            "question": "In \"He ran to school,\" what does \"to school\" tell?",
+            "options": [
+              "where",
+              "what he ran",
+              "whom he ran",
+              "the object of the verb"
+            ],
+            "correct_answer": "where"
+          },
+          {
+            "question": "\"The dog barked loudly.\" What kind of word is \"loudly\"?",
+            "options": [
+              "adverb",
+              "direct object",
+              "noun",
+              "the main verb"
+            ],
+            "correct_answer": "adverb"
+          },
+          {
+            "question": "Which verb can be both transitive and intransitive?",
+            "options": [
+              "sing",
+              "arrive",
+              "sleep",
+              "fall"
+            ],
+            "correct_answer": "sing"
+          },
+          {
+            "question": "Is \"sings\" intransitive in \"She sings a song\"?",
+            "options": [
+              "no, it has an object",
+              "yes",
+              "it is a noun",
+              "it has no verb"
+            ],
+            "correct_answer": "no, it has an object"
+          },
+          {
+            "question": "Which sentence uses \"arrived\" correctly as an intransitive verb?",
+            "options": [
+              "The guests arrived early.",
+              "The guests arrived the cake.",
+              "Arrived the guests the door.",
+              "The guests arrived it."
+            ],
+            "correct_answer": "The guests arrived early."
+          },
+          {
+            "question": "Find the intransitive verb: \"The sun rises in the east.\"",
+            "options": [
+              "rises",
+              "sun",
+              "east",
+              "in"
+            ],
+            "correct_answer": "rises"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🧩 Mathematics — Problems with GCF and LCM\n\nYou know how to find the **GCF** and **LCM**. Now let's decide **which one** a problem needs! 🤔\n\n## ✂️ Use the GCF when you...\n- **Split** things into the **largest equal groups**\n- **Cut** things into the **longest equal pieces**\n- Keywords: *greatest, largest, most, divide equally*\n- *18 pencils and 24 erasers in identical kits — most kits?* → **GCF(18, 24) = 6**\n\n## 🔁 Use the LCM when you...\n- Find when things **happen together again**\n- Find the **smallest** amount that works for **both**\n- Keywords: *least, smallest, again, at the same time*\n- *Bell A rings every 6 min, Bell B every 8 min — next together?* → **LCM(6, 8) = 24 min**\n\n**Key words:** GCF, LCM, equal groups, at the same time",
+        "visual_aid": {
+          "type": "steps",
+          "title": "GCF or LCM?",
+          "steps": [
+            {
+              "label": "Read the question",
+              "detail": "Are we splitting into groups, or waiting for things to match?"
+            },
+            {
+              "label": "Splitting / largest",
+              "detail": "Use the GCF"
+            },
+            {
+              "label": "Repeating / least / together",
+              "detail": "Use the LCM"
+            },
+            {
+              "label": "Check",
+              "detail": "Does the answer make sense in the story?"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "Which do you use to split items into the largest equal groups?",
+            "options": [
+              "GCF",
+              "LCM",
+              "addition",
+              "rounding to the nearest ten"
+            ],
+            "correct_answer": "GCF"
+          },
+          {
+            "question": "Which do you use to find when two events happen together again?",
+            "options": [
+              "LCM",
+              "GCF",
+              "subtraction",
+              "the average of the numbers"
+            ],
+            "correct_answer": "LCM"
+          },
+          {
+            "question": "18 pencils and 24 erasers go into identical kits with nothing left. What is the most kits?",
+            "options": [
+              "6",
+              "3",
+              "72",
+              "42"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Bell A rings every 6 min, Bell B every 8 min. They ring together now. When next?",
+            "options": [
+              "24 min",
+              "48 min",
+              "14 min",
+              "2 min"
+            ],
+            "correct_answer": "24 min"
+          },
+          {
+            "question": "Two ribbons are 12 m and 18 m. Cut both into the longest equal pieces. How long is each piece?",
+            "options": [
+              "6 m",
+              "3 m",
+              "36 m",
+              "2 m"
+            ],
+            "correct_answer": "6 m"
+          },
+          {
+            "question": "Hotdogs come in packs of 10, buns in packs of 8. What is the least number of each so they match?",
+            "options": [
+              "40",
+              "80",
+              "18",
+              "2"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "Which keyword usually means GCF?",
+            "options": [
+              "greatest number of groups",
+              "at the same time again",
+              "least common",
+              "next time together"
+            ],
+            "correct_answer": "greatest number of groups"
+          },
+          {
+            "question": "Which keyword usually means LCM?",
+            "options": [
+              "at the same time again",
+              "largest equal pieces",
+              "divide equally",
+              "greatest number of groups"
+            ],
+            "correct_answer": "at the same time again"
+          },
+          {
+            "question": "20 boys and 30 girls form teams with the same mix. What is the greatest number of teams?",
+            "options": [
+              "10",
+              "5",
+              "60",
+              "50"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Ana visits Lola every 4 days, Ben every 6 days. Both visited today. In how many days will they visit together again?",
+            "options": [
+              "12",
+              "24",
+              "10",
+              "2"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "In the pencil kits problem (18 and 24, 6 kits), how many erasers are in each kit?",
+            "options": [
+              "4",
+              "3",
+              "6",
+              "24"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Why is LCM used for \"when will they meet again\"?",
+            "options": [
+              "it is the first time both schedules match",
+              "it splits things evenly",
+              "it is always the bigger number",
+              "it is the smallest factor"
+            ],
+            "correct_answer": "it is the first time both schedules match"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🗣️ Filipino — Pananaw ng Tagapagsalita\n\nAng **pananaw** ay ang **punto de bista** o kung **sino ang nagsasalaysay** ng kuwento. 👀\n\n## 1️⃣ Unang Panauhan\nAng **tagapagsalaysay ay kasali** sa kuwento.\n- Gumagamit ng **ako, ko, akin, kami, tayo**\n- *Masaya **ako** nang dumating si Lolo.*\n\n## 2️⃣ Ikalawang Panauhan\nKinakausap ang **mambabasa** na para bang siya ang tauhan.\n- Gumagamit ng **ikaw, ka, mo, kayo**\n- *Naglalakad **ka** sa dilim at nakarinig **ka** ng kaluskos.*\n\n## 3️⃣ Ikatlong Panauhan\nAng **tagapagsalaysay ay hindi kasali**; nagkukuwento tungkol sa iba.\n- Gumagamit ng **siya, niya, sila, nila**, at mga pangalan\n- ***Si Ana** ay nagtanim ng puno. Masaya **siya**.*\n\n**Mahahalagang salita:** pananaw, panauhan, tagapagsalaysay",
+        "quiz": [
+          {
+            "question": "Ano ang pananaw sa kuwento?",
+            "options": [
+              "kung sino ang nagsasalaysay",
+              "pamagat ng kuwento",
+              "tagpuan",
+              "aral na natutuhan sa wakas ng kuwento"
+            ],
+            "correct_answer": "kung sino ang nagsasalaysay"
+          },
+          {
+            "question": "Anong panghalip ang ginagamit sa unang panauhan?",
+            "options": [
+              "ako, kami",
+              "siya, sila",
+              "ikaw, kayo",
+              "ito, iyan, iyon"
+            ],
+            "correct_answer": "ako, kami"
+          },
+          {
+            "question": "Anong panghalip ang ginagamit sa ikatlong panauhan?",
+            "options": [
+              "siya, sila",
+              "ako, tayo",
+              "ikaw, ka",
+              "ko, akin"
+            ],
+            "correct_answer": "siya, sila"
+          },
+          {
+            "question": "Anong panghalip ang ginagamit sa ikalawang panauhan?",
+            "options": [
+              "ikaw, ka",
+              "ako, ko",
+              "siya, niya",
+              "kami, namin"
+            ],
+            "correct_answer": "ikaw, ka"
+          },
+          {
+            "question": "\"Masaya ako nang dumating si Lolo.\" Anong pananaw ito?",
+            "options": [
+              "unang panauhan",
+              "ikalawang panauhan",
+              "ikatlong panauhan",
+              "walang pananaw"
+            ],
+            "correct_answer": "unang panauhan"
+          },
+          {
+            "question": "\"Si Ana ay nagtanim ng puno. Masaya siya.\" Anong pananaw ito?",
+            "options": [
+              "ikatlong panauhan",
+              "unang panauhan",
+              "ikalawang panauhan",
+              "pananaw ng puno"
+            ],
+            "correct_answer": "ikatlong panauhan"
+          },
+          {
+            "question": "\"Naglalakad ka sa dilim at nakarinig ka ng kaluskos.\" Anong pananaw ito?",
+            "options": [
+              "ikalawang panauhan",
+              "unang panauhan",
+              "ikatlong panauhan",
+              "walang tagapagsalaysay"
+            ],
+            "correct_answer": "ikalawang panauhan"
+          },
+          {
+            "question": "Sa unang panauhan, kasali ba ang tagapagsalaysay sa kuwento?",
+            "options": [
+              "Oo",
+              "Hindi",
+              "Minsan lang",
+              "Hindi kailanman sa anumang kuwento"
+            ],
+            "correct_answer": "Oo"
+          },
+          {
+            "question": "Sa ikatlong panauhan, kasali ba ang tagapagsalaysay?",
+            "options": [
+              "Hindi",
+              "Oo",
+              "Siya ang bida",
+              "Siya ang mambabasa"
+            ],
+            "correct_answer": "Hindi"
+          },
+          {
+            "question": "Sino ang kinakausap sa ikalawang panauhan?",
+            "options": [
+              "ang mambabasa",
+              "ang may-akda lang",
+              "ang mga hayop",
+              "ang guro ng paaralan"
+            ],
+            "correct_answer": "ang mambabasa"
+          },
+          {
+            "question": "Alin ang nasa unang panauhan?",
+            "options": [
+              "Kami ay pumunta sa dagat.",
+              "Sila ay pumunta sa dagat.",
+              "Pumunta ka sa dagat.",
+              "Si Ben ay pumunta sa dagat kahapon."
+            ],
+            "correct_answer": "Kami ay pumunta sa dagat."
+          },
+          {
+            "question": "Bakit gumagamit ang manunulat ng unang panauhan?",
+            "options": [
+              "para maramdaman ang damdamin ng tagapagsalaysay",
+              "para hindi maintindihan",
+              "para walang tauhan",
+              "para humaba lang ang kuwento"
+            ],
+            "correct_answer": "para maramdaman ang damdamin ng tagapagsalaysay"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 〰️ Science — Longitudinal and Transverse Waves\n\nA **wave** carries **energy** from one place to another. The **medium** (like a rope, water or air) moves back and forth, but **doesn't travel** with the wave. 🌊\n\n## ↕️ Transverse Waves\n- Particles move **up and down**, **perpendicular** (at right angles) to the wave's direction\n- Parts: **crest** (top) and **trough** (bottom)\n- Examples: **waves on a rope**, **water waves**, **light**\n\n## ↔️ Longitudinal Waves\n- Particles move **back and forth**, **parallel** to the wave's direction\n- Parts: **compression** (squeezed) and **rarefaction** (spread out)\n- Examples: **sound**, a **slinky pushed and pulled**\n\n## 📏 Wave Words\n- **Wavelength** — distance from crest to crest\n- **Amplitude** — height of the wave (more energy = bigger)\n- **Frequency** — how many waves pass per second\n\n**Key words:** wave, medium, transverse, longitudinal, crest, trough, compression",
+        "quiz": [
+          {
+            "question": "What does a wave carry?",
+            "options": [
+              "energy",
+              "water from place to place",
+              "sand",
+              "the whole rope across the room"
+            ],
+            "correct_answer": "energy"
+          },
+          {
+            "question": "In a transverse wave, particles move ___ to the wave's direction.",
+            "options": [
+              "perpendicular",
+              "parallel",
+              "in circles",
+              "nowhere at all"
+            ],
+            "correct_answer": "perpendicular"
+          },
+          {
+            "question": "In a longitudinal wave, particles move ___ to the wave's direction.",
+            "options": [
+              "parallel",
+              "perpendicular",
+              "upside down",
+              "in zigzags only"
+            ],
+            "correct_answer": "parallel"
+          },
+          {
+            "question": "What is the top of a transverse wave called?",
+            "options": [
+              "crest",
+              "trough",
+              "compression",
+              "rarefaction"
+            ],
+            "correct_answer": "crest"
+          },
+          {
+            "question": "What is the bottom of a transverse wave called?",
+            "options": [
+              "trough",
+              "crest",
+              "amplitude",
+              "frequency"
+            ],
+            "correct_answer": "trough"
+          },
+          {
+            "question": "Sound is what kind of wave?",
+            "options": [
+              "longitudinal",
+              "transverse",
+              "it is not a wave",
+              "a light wave"
+            ],
+            "correct_answer": "longitudinal"
+          },
+          {
+            "question": "Shaking a rope up and down makes what kind of wave?",
+            "options": [
+              "transverse",
+              "longitudinal",
+              "sound",
+              "no wave"
+            ],
+            "correct_answer": "transverse"
+          },
+          {
+            "question": "In a longitudinal wave, where are particles squeezed together?",
+            "options": [
+              "compression",
+              "rarefaction",
+              "trough",
+              "crest"
+            ],
+            "correct_answer": "compression"
+          },
+          {
+            "question": "What is the distance from one crest to the next crest?",
+            "options": [
+              "wavelength",
+              "amplitude",
+              "frequency",
+              "speed of sound"
+            ],
+            "correct_answer": "wavelength"
+          },
+          {
+            "question": "What is the material a wave travels through called?",
+            "options": [
+              "medium",
+              "energy",
+              "crest",
+              "frequency"
+            ],
+            "correct_answer": "medium"
+          },
+          {
+            "question": "A bigger amplitude means the wave has ___.",
+            "options": [
+              "more energy",
+              "less energy",
+              "no energy",
+              "a shorter wavelength always"
+            ],
+            "correct_answer": "more energy"
+          },
+          {
+            "question": "What does frequency measure?",
+            "options": [
+              "how many waves pass each second",
+              "how tall a wave is",
+              "the color of the wave",
+              "how far a wave travels in a day"
+            ],
+            "correct_answer": "how many waves pass each second"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏚️ Araling Panlipunan — Kahirapan\n\nAng **kahirapan** ay kalagayan kung saan **hindi natutugunan** ang mga **pangunahing pangangailangan**: **pagkain**, **tirahan**, **damit**, **edukasyon** at **kalusugan**. 💔\n\n## 🔍 Mga Sanhi\n- **Kawalan ng trabaho** o mababang sahod\n- **Kakulangan sa edukasyon** at kasanayan\n- **Kalamidad** (bagyo, baha, lindol)\n- **Korapsiyon** sa pamahalaan\n- **Mabilis na paglaki ng populasyon**\n\n## 😟 Mga Epekto\n- **Malnutrisyon** at sakit\n- Mga batang **hindi nakapag-aaral** o **napipilitang magtrabaho**\n- **Krimen** at **pagsisiksikan** sa lungsod\n\n## 🤝 Mga Solusyon\n- **4Ps (Pantawid Pamilyang Pilipino Program)** — tulong pinansiyal kapalit ng pag-aaral at check-up ng mga bata\n- **Libreng edukasyon** at **TESDA** (kasanayan sa trabaho)\n- **Pagnenegosyo** at **kooperatiba**\n- **Tapat na pamamahala**\n\n**Mahahalagang salita:** kahirapan, pangunahing pangangailangan, 4Ps, TESDA",
+        "quiz": [
+          {
+            "question": "Ano ang kahirapan?",
+            "options": [
+              "hindi natutugunan ang pangunahing pangangailangan",
+              "pagkakaroon ng maraming laruan at mamahaling gamit sa bahay",
+              "pagbabakasyon sa ibang bansa",
+              "pagkakaroon ng maraming kotse sa garahe"
+            ],
+            "correct_answer": "hindi natutugunan ang pangunahing pangangailangan"
+          },
+          {
+            "question": "Alin ang pangunahing pangangailangan?",
+            "options": [
+              "pagkain",
+              "cellphone",
+              "alahas",
+              "mamahaling sapatos"
+            ],
+            "correct_answer": "pagkain"
+          },
+          {
+            "question": "Alin ang sanhi ng kahirapan?",
+            "options": [
+              "kawalan ng trabaho",
+              "pag-aaral nang mabuti",
+              "pag-iipon",
+              "pagtatanim ng gulay sa bakuran"
+            ],
+            "correct_answer": "kawalan ng trabaho"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng 4Ps?",
+            "options": [
+              "Pantawid Pamilyang Pilipino Program",
+              "Pilipinas Para sa Pilipino",
+              "Programang Pang-Pulis",
+              "Pagkain Para sa Pamilya at mga Pinsan"
+            ],
+            "correct_answer": "Pantawid Pamilyang Pilipino Program"
+          },
+          {
+            "question": "Ano ang kapalit ng tulong ng 4Ps?",
+            "options": [
+              "pag-aaral at check-up ng mga bata",
+              "pagbili ng kotse",
+              "paglipat sa ibang bansa",
+              "pagboto sa isang kandidato na pinili ng pamahalaan"
+            ],
+            "correct_answer": "pag-aaral at check-up ng mga bata"
+          },
+          {
+            "question": "Anong ahensiya ang nagtuturo ng kasanayan sa trabaho?",
+            "options": [
+              "TESDA",
+              "PAGASA",
+              "LTO",
+              "PhilHealth"
+            ],
+            "correct_answer": "TESDA"
+          },
+          {
+            "question": "Alin ang epekto ng kahirapan?",
+            "options": [
+              "malnutrisyon",
+              "mas maraming bakasyon",
+              "mas maraming laruan",
+              "mas malaking bahay"
+            ],
+            "correct_answer": "malnutrisyon"
+          },
+          {
+            "question": "Paano nakapagpapalala ng kahirapan ang korapsiyon?",
+            "options": [
+              "nawawala ang pondong para sa serbisyo",
+              "dumarami ang trabaho",
+              "gumaganda ang kalsada",
+              "lumalakas ang ekonomiya at dumarami ang negosyo"
+            ],
+            "correct_answer": "nawawala ang pondong para sa serbisyo"
+          },
+          {
+            "question": "Bakit mahalaga ang edukasyon laban sa kahirapan?",
+            "options": [
+              "nagbubukas ito ng mas magandang trabaho",
+              "nagpapahirap ito",
+              "walang kinalaman",
+              "para lang may diploma sa pader"
+            ],
+            "correct_answer": "nagbubukas ito ng mas magandang trabaho"
+          },
+          {
+            "question": "Paano nakaaapekto ang kalamidad sa kahirapan?",
+            "options": [
+              "nasisira ang bahay at kabuhayan",
+              "dumarami ang ani",
+              "gumaganda ang tirahan",
+              "walang epekto"
+            ],
+            "correct_answer": "nasisira ang bahay at kabuhayan"
+          },
+          {
+            "question": "Ano ang kooperatiba?",
+            "options": [
+              "samahang nagtutulungan sa negosyo",
+              "uri ng bagyo",
+              "pista ng bayan tuwing Mayo sa probinsiya",
+              "uri ng pagkain"
+            ],
+            "correct_answer": "samahang nagtutulungan sa negosyo"
+          },
+          {
+            "question": "Paano makatutulong ang mag-aaral laban sa kahirapan?",
+            "options": [
+              "mag-aral nang mabuti at magtipid",
+              "mag-aksaya ng pagkain",
+              "huminto sa pag-aaral",
+              "gumastos nang walang plano"
+            ],
+            "correct_answer": "mag-aral nang mabuti at magtipid"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🧱 EPP (ICT) — Intro to Block Coding\n\nIn **block coding**, you build programs by **snapping blocks** together — no typing needed! Let's learn **3 big ideas**. 🧠\n\n## 1️⃣ Sequence\nBlocks run **one after another, top to bottom**. Order matters!\n\n## 2️⃣ Loops\nRepeat actions without copying blocks:\n- **repeat 10** — repeats a set number of times\n- **forever** — repeats until the program stops\n- *Draw a square:* **repeat 4** [move 100, turn 90°]\n\n## 3️⃣ Events\nThings that **start** a script:\n- **when green flag clicked**\n- **when space key pressed**\n- **when this sprite clicked**\n\n## 🐞 Debugging Tips\n- Run the program and **watch** what happens\n- Check the **order** and **numbers** in each block\n- Change **one thing at a time**\n\n**Key words:** sequence, loop, repeat, forever, event, debug",
+        "quiz": [
+          {
+            "question": "What is a sequence in coding?",
+            "options": [
+              "blocks running in order",
+              "a random jumble of blocks",
+              "a sound effect",
+              "a picture used as the stage background"
+            ],
+            "correct_answer": "blocks running in order"
+          },
+          {
+            "question": "Which block repeats actions a set number of times?",
+            "options": [
+              "repeat 10",
+              "forever",
+              "say Hello",
+              "when flag clicked"
+            ],
+            "correct_answer": "repeat 10"
+          },
+          {
+            "question": "Which block repeats actions until the program stops?",
+            "options": [
+              "forever",
+              "repeat 3",
+              "move 10 steps",
+              "wait 1 second"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "What is an event block?",
+            "options": [
+              "a block that starts a script",
+              "a block that ends the computer",
+              "a sprite costume",
+              "a color for the stage background"
+            ],
+            "correct_answer": "a block that starts a script"
+          },
+          {
+            "question": "To draw a square, which loop fits?",
+            "options": [
+              "repeat 4 (move 100, turn 90)",
+              "repeat 3 (move 100, turn 90)",
+              "forever (say Hi)",
+              "repeat 10 (hide)"
+            ],
+            "correct_answer": "repeat 4 (move 100, turn 90)"
+          },
+          {
+            "question": "Which is an event block?",
+            "options": [
+              "when space key pressed",
+              "move 10 steps",
+              "change size by 10",
+              "next costume"
+            ],
+            "correct_answer": "when space key pressed"
+          },
+          {
+            "question": "Why use loops?",
+            "options": [
+              "to avoid copying the same blocks",
+              "to make the program longer",
+              "to add bugs",
+              "to slow down the computer"
+            ],
+            "correct_answer": "to avoid copying the same blocks"
+          },
+          {
+            "question": "In what order do blocks in one script run?",
+            "options": [
+              "top to bottom",
+              "bottom to top",
+              "random",
+              "left to right only"
+            ],
+            "correct_answer": "top to bottom"
+          },
+          {
+            "question": "Your sprite draws a triangle instead of a square. What should you check?",
+            "options": [
+              "the repeat number and turn angle",
+              "the backdrop color",
+              "the sound volume",
+              "the file name and save location of the project"
+            ],
+            "correct_answer": "the repeat number and turn angle"
+          },
+          {
+            "question": "What is a good debugging habit?",
+            "options": [
+              "change one thing at a time",
+              "change everything at once",
+              "delete the whole project",
+              "never test the program"
+            ],
+            "correct_answer": "change one thing at a time"
+          },
+          {
+            "question": "How many degrees do you turn at each corner of a square?",
+            "options": [
+              "90",
+              "45",
+              "180",
+              "360"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "Which event starts a script when you click the sprite?",
+            "options": [
+              "when this sprite clicked",
+              "when green flag clicked",
+              "when backdrop switches to the next one",
+              "when timer > 10"
+            ],
+            "correct_answer": "when this sprite clicked"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# ⚡ EPP (IA) — Kaligtasan sa Gawaing Elektrikal\n\nAng **kuryente** ay kapaki-pakinabang pero **mapanganib** kapag hindi maingat! ⚠️\n\n## 🛑 Mga Panganib\n- **Pagkakuryente** (electric shock)\n- **Sunog** dahil sa **overloading** o **sirang kawad**\n- **Short circuit** — nagdikit ang dalawang kawad\n\n## ✅ Mga Tuntuning Pangkaligtasan\n1. **Patayin ang main switch o breaker** bago magkumpuni\n2. **Tuyo ang kamay at paa**; huwag tumayo sa basang sahig\n3. Gumamit ng **kasangkapang may insulated handle** (goma)\n4. Magsuot ng **sapatos na goma**\n5. **Huwag mag-overload** ng outlet (maraming saksak sa isa)\n6. **Hilahin ang plug**, hindi ang kurdon\n7. **Palitan** ang sira o balat na kawad\n8. Lumayo sa **nahulog na linya ng kuryente**; tumawag sa **electric company**\n\n## 🧯 Kapag May Nakuryente\n**Huwag hawakan** ang tao! **Patayin muna ang kuryente** o itulak siya palayo gamit ang **tuyong kahoy**.\n\n**Mahahalagang salita:** short circuit, overloading, insulated, breaker",
+        "quiz": [
+          {
+            "question": "Ano ang unang dapat gawin bago magkumpuni ng kawad?",
+            "options": [
+              "patayin ang breaker",
+              "basain ang kamay",
+              "hawakan agad ang kawad",
+              "tumawag ng kaibigan para manood"
+            ],
+            "correct_answer": "patayin ang breaker"
+          },
+          {
+            "question": "Ano ang overloading?",
+            "options": [
+              "maraming saksak sa iisang outlet",
+              "walang nakasaksak",
+              "paggamit ng flashlight",
+              "pagpatay ng lahat ng ilaw sa bahay tuwing gabi"
+            ],
+            "correct_answer": "maraming saksak sa iisang outlet"
+          },
+          {
+            "question": "Ano ang short circuit?",
+            "options": [
+              "pagdikit ng dalawang kawad na may kuryente",
+              "maikling kawad",
+              "bagong outlet",
+              "pagpatay ng breaker"
+            ],
+            "correct_answer": "pagdikit ng dalawang kawad na may kuryente"
+          },
+          {
+            "question": "Paano ang tamang pagtanggal ng plug?",
+            "options": [
+              "hilahin ang plug mismo",
+              "hilahin ang kurdon",
+              "gupitin ang kurdon",
+              "basain muna"
+            ],
+            "correct_answer": "hilahin ang plug mismo"
+          },
+          {
+            "question": "Bakit may goma ang hawakan ng pliers ng elektrisyan?",
+            "options": [
+              "hindi dinadaluyan ng kuryente ang goma",
+              "para kumapit nang mahigpit sa mesa habang nagtatrabaho",
+              "para gumanda",
+              "para bumigat"
+            ],
+            "correct_answer": "hindi dinadaluyan ng kuryente ang goma"
+          },
+          {
+            "question": "May nakuryenteng tao at nakadikit pa sa kawad. Ano ang dapat gawin?",
+            "options": [
+              "patayin muna ang kuryente",
+              "hilahin siya gamit ang kamay",
+              "buhusan ng tubig",
+              "iwan siya at tumakbo"
+            ],
+            "correct_answer": "patayin muna ang kuryente"
+          },
+          {
+            "question": "Ano ang gagamitin pantulak sa taong nakuryente kung hindi mapatay ang kuryente?",
+            "options": [
+              "tuyong kahoy",
+              "bakal na tubo",
+              "basang tuwalya",
+              "kutsarang bakal"
+            ],
+            "correct_answer": "tuyong kahoy"
+          },
+          {
+            "question": "May nahulog na linya ng kuryente sa kalye. Ano ang gagawin?",
+            "options": [
+              "lumayo at tumawag sa electric company",
+              "hawakan ito",
+              "itulak ito palayo gamit ang paa o tsinelas na goma",
+              "laruin ito"
+            ],
+            "correct_answer": "lumayo at tumawag sa electric company"
+          },
+          {
+            "question": "Anong sapatos ang mainam sa gawaing elektrikal?",
+            "options": [
+              "sapatos na goma",
+              "basang tsinelas",
+              "nakayapak",
+              "sapatos na may bakal sa talampakan"
+            ],
+            "correct_answer": "sapatos na goma"
+          },
+          {
+            "question": "Balat na ang kurdon ng electric fan. Ano ang gagawin?",
+            "options": [
+              "palitan ito",
+              "gamitin pa rin",
+              "takpan ng papel",
+              "basain"
+            ],
+            "correct_answer": "palitan ito"
+          },
+          {
+            "question": "Ano ang maaaring idulot ng overloading?",
+            "options": [
+              "sunog",
+              "mas maliwanag na ilaw",
+              "mas murang kuryente",
+              "mas malamig na kuwarto"
+            ],
+            "correct_answer": "sunog"
+          },
+          {
+            "question": "Bakit bawal humawak ng kuryente kapag basa ang kamay?",
+            "options": [
+              "mas madaling makuryente",
+              "madudulas lang",
+              "mamamantsa ang kawad",
+              "lalamig ang kamay"
+            ],
+            "correct_answer": "mas madaling makuryente"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌀 GMRC — Pakikipagtulungan sa Panahon ng Kalamidad\n\nAng **kalamidad** ay biglang pangyayaring nagdudulot ng **pinsala**: **bagyo**, **baha**, **lindol**, **pagputok ng bulkan**, **sunog**. Sa panahong ito, mahalaga ang **pagtutulungan**! 🤝\n\n## 🕐 Bago ang Kalamidad\n- **Maghanda ng go bag** kasama ang pamilya\n- **Alamin ang evacuation center** at ruta\n- **Makilahok sa drill** sa paaralan\n\n## ⚠️ Habang may Kalamidad\n- **Sumunod** sa awtoridad at magulang\n- **Tumulong** sa nakababata, matatanda at may kapansanan\n- **Huwag magkalat ng maling balita**\n\n## 🔄 Pagkatapos\n- **Makiisa** sa paglilinis\n- **Magbahagi** ng pagkain, damit at gamit\n- **Damayan** ang mga nasalanta\n\n## 💡 Bayanihan\nAng **bayanihan** ang lakas ng Pilipino sa panahon ng sakuna.\n\n**Mahahalagang salita:** kalamidad, pakikipagtulungan, evacuation center, pagdamay",
+        "quiz": [
+          {
+            "question": "Ano ang kalamidad?",
+            "options": [
+              "biglang pangyayaring nagdudulot ng pinsala",
+              "pista ng bayan",
+              "araw ng pasukan",
+              "pagdiriwang ng kaarawan kasama ang buong pamilya sa bahay"
+            ],
+            "correct_answer": "biglang pangyayaring nagdudulot ng pinsala"
+          },
+          {
+            "question": "Ano ang dapat ihanda bago ang bagyo?",
+            "options": [
+              "go bag",
+              "party hat",
+              "laruan",
+              "lobo at banderitas para sa handaan"
+            ],
+            "correct_answer": "go bag"
+          },
+          {
+            "question": "Ano ang gagawin habang may lindol drill sa paaralan?",
+            "options": [
+              "duck, cover and hold",
+              "tumakbo palabas habang yumayanig",
+              "tumawa",
+              "magtago sa ilalim ng bintanang salamin"
+            ],
+            "correct_answer": "duck, cover and hold"
+          },
+          {
+            "question": "Sino ang dapat unahing tulungan sa paglikas?",
+            "options": [
+              "bata, matatanda at may kapansanan",
+              "ang pinakamalakas",
+              "ang pinakamayaman",
+              "ang mga alagang hayop lang at ang mga gamit sa bahay"
+            ],
+            "correct_answer": "bata, matatanda at may kapansanan"
+          },
+          {
+            "question": "May kumakalat na balitang hindi totoo tungkol sa bagyo. Ano ang gagawin mo?",
+            "options": [
+              "Huwag itong ikalat at alamin ang totoo",
+              "Ikalat agad sa lahat",
+              "Dagdagan pa ang kuwento",
+              "I-post kasama ng nakakatakot na larawan"
+            ],
+            "correct_answer": "Huwag itong ikalat at alamin ang totoo"
+          },
+          {
+            "question": "Ano ang maaaring gawin ng klase para sa nasalanta ng baha?",
+            "options": [
+              "mangolekta ng donasyon",
+              "pagtawanan sila",
+              "huwag pansinin",
+              "itago ang mga lumang damit"
+            ],
+            "correct_answer": "mangolekta ng donasyon"
+          },
+          {
+            "question": "Ano ang bayanihan?",
+            "options": [
+              "sama-samang pagtulong",
+              "pag-aaway",
+              "pagtatago",
+              "pagnanakaw"
+            ],
+            "correct_answer": "sama-samang pagtulong"
+          },
+          {
+            "question": "Bakit mahalagang alamin ang evacuation center?",
+            "options": [
+              "para alam kung saan pupunta kapag kailangan",
+              "para magbakasyon doon",
+              "para maglaro",
+              "para doon mag-shopping at manood ng sine kasama ang barkada"
+            ],
+            "correct_answer": "para alam kung saan pupunta kapag kailangan"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos ng bagyo sa barangay?",
+            "options": [
+              "makiisa sa paglilinis",
+              "magkalat pa",
+              "manood lang",
+              "matulog buong araw"
+            ],
+            "correct_answer": "makiisa sa paglilinis"
+          },
+          {
+            "question": "Alin ang HINDI pakikipagtulungan sa kalamidad?",
+            "options": [
+              "Itago ang relief goods para sa sarili",
+              "Magbahagi ng pagkain",
+              "Tumulong sa paglikas",
+              "Sumunod sa awtoridad at mga tagubilin ng barangay"
+            ],
+            "correct_answer": "Itago ang relief goods para sa sarili"
+          },
+          {
+            "question": "Ano ang pagdamay?",
+            "options": [
+              "pakikiramay at pagtulong sa nangangailangan",
+              "pagtawa sa problema ng iba at pagkukuwento nito sa lahat",
+              "pag-iwas sa kapuwa",
+              "pagmamayabang"
+            ],
+            "correct_answer": "pakikiramay at pagtulong sa nangangailangan"
+          },
+          {
+            "question": "Bakit dapat sumunod sa awtoridad kapag may kalamidad?",
+            "options": [
+              "para sa kaligtasan ng lahat",
+              "para mapagod",
+              "para matakot",
+              "walang dahilan"
+            ],
+            "correct_answer": "para sa kaligtasan ng lahat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎭 MAPEH (Arts) — Symbolic and Seditious Plays\n\nDuring the early **American period (1900s)**, Filipino playwrights wrote **plays** that secretly or openly called for **freedom**. 🇵🇭\n\n## 🕊️ Symbolic Plays\nThey used **symbols** to hide their real message. Characters stood for **countries** or **ideas**.\n- A mother named **Inang Bayan** = the **Philippines**\n- A foreign master = the **colonizer**\n- **Chains** = slavery; a **sunrise** = freedom\n\n## ⚖️ Seditious Plays\n\"**Seditious**\" means encouraging people to **rebel against the government**. The Americans passed the **Sedition Law (1901)** to stop these plays. Some writers were **arrested**.\n\n## 📜 Famous Plays\n- ***Kahapon, Ngayon at Bukas*** — **Aurelio Tolentino** (1903)\n- ***Tanikalang Ginto*** — **Juan Abad** (1902)\n- ***Hindi Aco Patay*** — **Juan Matapang Cruz** (1903)\n\n## 💡 Why They Matter\nThey show that **art can be a weapon for freedom** and national pride.\n\n**Key words:** symbolic play, seditious, Sedition Law, playwright",
+        "quiz": [
+          {
+            "question": "When were symbolic and seditious plays popular in the Philippines?",
+            "options": [
+              "early American period (1900s)",
+              "pre-colonial times",
+              "the 2020s",
+              "during the Japanese period in the 1980s"
+            ],
+            "correct_answer": "early American period (1900s)"
+          },
+          {
+            "question": "What does \"seditious\" mean?",
+            "options": [
+              "encouraging rebellion against the government",
+              "very funny",
+              "about love only",
+              "about animals living in the forest and their adventures"
+            ],
+            "correct_answer": "encouraging rebellion against the government"
+          },
+          {
+            "question": "What law was passed to stop seditious plays?",
+            "options": [
+              "Sedition Law",
+              "Traffic Law",
+              "Tax Law",
+              "School Law for children"
+            ],
+            "correct_answer": "Sedition Law"
+          },
+          {
+            "question": "In symbolic plays, what did \"Inang Bayan\" stand for?",
+            "options": [
+              "the Philippines",
+              "a real mother",
+              "a teacher",
+              "a tree in the plaza"
+            ],
+            "correct_answer": "the Philippines"
+          },
+          {
+            "question": "Who wrote \"Kahapon, Ngayon at Bukas\"?",
+            "options": [
+              "Aurelio Tolentino",
+              "Juan Abad",
+              "José Rizal",
+              "Juan Matapang Cruz"
+            ],
+            "correct_answer": "Aurelio Tolentino"
+          },
+          {
+            "question": "Who wrote \"Tanikalang Ginto\"?",
+            "options": [
+              "Juan Abad",
+              "Aurelio Tolentino",
+              "Andres Bonifacio",
+              "Francisco Balagtas"
+            ],
+            "correct_answer": "Juan Abad"
+          },
+          {
+            "question": "What did chains often symbolize in these plays?",
+            "options": [
+              "slavery or lack of freedom",
+              "jewelry",
+              "wealth",
+              "friendship"
+            ],
+            "correct_answer": "slavery or lack of freedom"
+          },
+          {
+            "question": "Why did playwrights use symbols?",
+            "options": [
+              "to hide their message from authorities",
+              "to make plays shorter",
+              "to confuse actors",
+              "to sell more tickets to rich families in the city"
+            ],
+            "correct_answer": "to hide their message from authorities"
+          },
+          {
+            "question": "What happened to some playwrights of seditious plays?",
+            "options": [
+              "they were arrested",
+              "they became kings",
+              "they got medals from the Americans",
+              "nothing at all"
+            ],
+            "correct_answer": "they were arrested"
+          },
+          {
+            "question": "What is a playwright?",
+            "options": [
+              "a person who writes plays",
+              "an actor",
+              "a stage light",
+              "a ticket seller"
+            ],
+            "correct_answer": "a person who writes plays"
+          },
+          {
+            "question": "What could a sunrise symbolize in a play about freedom?",
+            "options": [
+              "hope and freedom",
+              "sadness",
+              "war",
+              "sleepiness"
+            ],
+            "correct_answer": "hope and freedom"
+          },
+          {
+            "question": "What do these plays teach us about art?",
+            "options": [
+              "art can fight for freedom",
+              "art is only decoration for walls and stages",
+              "art has no message",
+              "art is only for fun"
+            ],
+            "correct_answer": "art can fight for freedom"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Intransitive** verb: no object (*Birds fly.*)\n- **Transitive** verb: has an object (*She kicked the ball.*)\n- Ask **what? / whom?** after the verb · adverbs and prepositional phrases are NOT objects\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which sentence has an intransitive verb?",
+            "options": [
+              "The children laughed.",
+              "The children ate cake.",
+              "The children read books.",
+              "The children painted the big wall."
+            ],
+            "correct_answer": "The children laughed."
+          },
+          {
+            "question": "Which sentence has a transitive verb?",
+            "options": [
+              "Ben threw the ball.",
+              "Ben slept.",
+              "Ben smiled.",
+              "Ben cried softly in the room."
+            ],
+            "correct_answer": "Ben threw the ball."
+          },
+          {
+            "question": "\"The leaves fell from the tree.\" Is \"fell\" transitive or intransitive?",
+            "options": [
+              "intransitive",
+              "transitive",
+              "it is a noun",
+              "it is an adjective"
+            ],
+            "correct_answer": "intransitive"
+          },
+          {
+            "question": "In \"She waited for an hour,\" what is \"for an hour\"?",
+            "options": [
+              "a prepositional phrase",
+              "a direct object",
+              "the verb",
+              "the subject"
+            ],
+            "correct_answer": "a prepositional phrase"
+          },
+          {
+            "question": "Which verb is usually intransitive?",
+            "options": [
+              "arrive",
+              "carry",
+              "buy",
+              "make"
+            ],
+            "correct_answer": "arrive"
+          },
+          {
+            "question": "\"Lia reads every night.\" Is \"reads\" transitive or intransitive here?",
+            "options": [
+              "intransitive",
+              "transitive",
+              "neither",
+              "a linking verb"
+            ],
+            "correct_answer": "intransitive"
+          },
+          {
+            "question": "\"Lia reads comics every night.\" Is \"reads\" transitive or intransitive here?",
+            "options": [
+              "transitive",
+              "intransitive",
+              "neither",
+              "an adverb"
+            ],
+            "correct_answer": "transitive"
+          },
+          {
+            "question": "Find the intransitive verb: \"The stars shine brightly.\"",
+            "options": [
+              "shine",
+              "stars",
+              "brightly",
+              "the"
+            ],
+            "correct_answer": "shine"
+          },
+          {
+            "question": "What do you ask to check for a direct object?",
+            "options": [
+              "what? or whom?",
+              "where?",
+              "when?",
+              "how?"
+            ],
+            "correct_answer": "what? or whom?"
+          },
+          {
+            "question": "Which is NOT correct?",
+            "options": [
+              "The baby slept the bed.",
+              "The baby slept.",
+              "The baby slept soundly.",
+              "The baby slept in the crib."
+            ],
+            "correct_answer": "The baby slept the bed."
+          },
+          {
+            "question": "\"The bus stopped suddenly.\" What is \"suddenly\"?",
+            "options": [
+              "adverb",
+              "direct object",
+              "verb",
+              "noun"
+            ],
+            "correct_answer": "adverb"
+          },
+          {
+            "question": "Which pair shows the same verb used both ways?",
+            "options": [
+              "He runs. / He runs a store.",
+              "He sleeps. / He naps.",
+              "He eats. / He ate.",
+              "He sat. / He stands."
+            ],
+            "correct_answer": "He runs. / He runs a store."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- **GCF**: split into the **largest equal groups/pieces**\n- **LCM**: when things **happen together again** / **smallest** amount for both\n- Read the story, pick the tool, check the answer\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "24 apples and 36 oranges go into identical baskets with none left. What is the most baskets?",
+            "options": [
+              "12",
+              "6",
+              "72",
+              "60"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Two jeepneys leave every 12 and 15 minutes. They leave together at 6:00. When next?",
+            "options": [
+              "7:00",
+              "6:30",
+              "6:27",
+              "8:00"
+            ],
+            "correct_answer": "7:00"
+          },
+          {
+            "question": "A 16 m and a 24 m rope are cut into the longest equal pieces. How long is each?",
+            "options": [
+              "8 m",
+              "4 m",
+              "48 m",
+              "2 m"
+            ],
+            "correct_answer": "8 m"
+          },
+          {
+            "question": "Cups come in packs of 6, plates in packs of 9. What is the least number of each to match?",
+            "options": [
+              "18",
+              "54",
+              "15",
+              "3"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "\"Greatest number of identical groups\" means ___.",
+            "options": [
+              "GCF",
+              "LCM",
+              "sum",
+              "difference"
+            ],
+            "correct_answer": "GCF"
+          },
+          {
+            "question": "\"Next time they happen together\" means ___.",
+            "options": [
+              "LCM",
+              "GCF",
+              "sum",
+              "product"
+            ],
+            "correct_answer": "LCM"
+          },
+          {
+            "question": "A teacher has 30 boys and 45 girls. Same-mix teams, as many as possible. How many teams?",
+            "options": [
+              "15",
+              "5",
+              "90",
+              "75"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "In the 30 boys and 45 girls problem, how many girls are on each team?",
+            "options": [
+              "3",
+              "2",
+              "15",
+              "5"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Mia waters plants every 3 days, Leo every 5 days. Both watered today. In how many days will they water together again?",
+            "options": [
+              "15",
+              "8",
+              "30",
+              "2"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Cookies are packed 27 per tray and cupcakes 45 per tray. What is the GCF of 27 and 45?",
+            "options": [
+              "9",
+              "3",
+              "135",
+              "18"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "What is the LCM of 4 and 14?",
+            "options": [
+              "28",
+              "56",
+              "2",
+              "18"
+            ],
+            "correct_answer": "28"
+          },
+          {
+            "question": "Why is GCF used for making identical groups?",
+            "options": [
+              "it is the biggest number that divides both",
+              "it is the smallest multiple",
+              "it is always 1",
+              "it adds the numbers"
+            ],
+            "correct_answer": "it is the biggest number that divides both"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- **Unang panauhan**: ako, kami, tayo — kasali ang tagapagsalaysay\n- **Ikalawang panauhan**: ikaw, ka, kayo — kinakausap ang mambabasa\n- **Ikatlong panauhan**: siya, sila, pangalan — hindi kasali ang tagapagsalaysay\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Kami ay nagluto ng pansit.\" Anong pananaw ito?",
+            "options": [
+              "unang panauhan",
+              "ikalawang panauhan",
+              "ikatlong panauhan",
+              "walang pananaw"
+            ],
+            "correct_answer": "unang panauhan"
+          },
+          {
+            "question": "\"Sila ay naglaro ng sipa.\" Anong pananaw ito?",
+            "options": [
+              "ikatlong panauhan",
+              "unang panauhan",
+              "ikalawang panauhan",
+              "pananaw ng sipa"
+            ],
+            "correct_answer": "ikatlong panauhan"
+          },
+          {
+            "question": "\"Binuksan mo ang pinto at nakita mo ang regalo.\" Anong pananaw ito?",
+            "options": [
+              "ikalawang panauhan",
+              "unang panauhan",
+              "ikatlong panauhan",
+              "walang tagapagsalaysay"
+            ],
+            "correct_answer": "ikalawang panauhan"
+          },
+          {
+            "question": "Aling panghalip ang nasa unang panauhan?",
+            "options": [
+              "tayo",
+              "sila",
+              "kayo",
+              "niya"
+            ],
+            "correct_answer": "tayo"
+          },
+          {
+            "question": "Aling panghalip ang nasa ikatlong panauhan?",
+            "options": [
+              "niya",
+              "ko",
+              "mo",
+              "natin"
+            ],
+            "correct_answer": "niya"
+          },
+          {
+            "question": "Sa anong pananaw kasali ang tagapagsalaysay?",
+            "options": [
+              "unang panauhan",
+              "ikatlong panauhan",
+              "wala",
+              "sa lahat ng pananaw"
+            ],
+            "correct_answer": "unang panauhan"
+          },
+          {
+            "question": "Gawing ikatlong panauhan: \"Ako ay masaya.\"",
+            "options": [
+              "Siya ay masaya.",
+              "Ikaw ay masaya.",
+              "Kami ay masaya.",
+              "Tayo ay masaya."
+            ],
+            "correct_answer": "Siya ay masaya."
+          },
+          {
+            "question": "Gawing unang panauhan: \"Si Leo ay umakyat sa puno.\"",
+            "options": [
+              "Ako ay umakyat sa puno.",
+              "Siya ay umakyat sa puno.",
+              "Ikaw ay umakyat sa puno.",
+              "Sila ay umakyat sa puno."
+            ],
+            "correct_answer": "Ako ay umakyat sa puno."
+          },
+          {
+            "question": "Anong pananaw ang madalas gamitin sa talambuhay ng bayani na isinulat ng iba?",
+            "options": [
+              "ikatlong panauhan",
+              "unang panauhan",
+              "ikalawang panauhan",
+              "walang pananaw"
+            ],
+            "correct_answer": "ikatlong panauhan"
+          },
+          {
+            "question": "Anong pananaw ang madalas sa talaarawan (diary)?",
+            "options": [
+              "unang panauhan",
+              "ikatlong panauhan",
+              "ikalawang panauhan",
+              "walang panauhan"
+            ],
+            "correct_answer": "unang panauhan"
+          },
+          {
+            "question": "Ano ang tawag sa nagkukuwento?",
+            "options": [
+              "tagapagsalaysay",
+              "tagapakinig",
+              "tauhan lang",
+              "mambabasa"
+            ],
+            "correct_answer": "tagapagsalaysay"
+          },
+          {
+            "question": "Bakit mahalagang malaman ang pananaw?",
+            "options": [
+              "para maintindihan kung kanino galing ang kuwento",
+              "para humaba ang kuwento",
+              "para walang tauhan",
+              "walang dahilan"
+            ],
+            "correct_answer": "para maintindihan kung kanino galing ang kuwento"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- Waves carry **energy** through a **medium**\n- **Transverse**: up-down (crest, trough) — rope, water, light\n- **Longitudinal**: back-forth (compression, rarefaction) — sound, slinky push\n- Wavelength · amplitude (energy) · frequency (waves per second)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which is a longitudinal wave?",
+            "options": [
+              "sound",
+              "light",
+              "ocean surface wave",
+              "rope wave"
+            ],
+            "correct_answer": "sound"
+          },
+          {
+            "question": "Which is a transverse wave?",
+            "options": [
+              "a wave on a shaken rope",
+              "sound in air",
+              "a pushed slinky",
+              "an echo"
+            ],
+            "correct_answer": "a wave on a shaken rope"
+          },
+          {
+            "question": "Where are particles spread apart in a longitudinal wave?",
+            "options": [
+              "rarefaction",
+              "compression",
+              "crest",
+              "trough"
+            ],
+            "correct_answer": "rarefaction"
+          },
+          {
+            "question": "What is the highest point of a transverse wave?",
+            "options": [
+              "crest",
+              "trough",
+              "rarefaction",
+              "wavelength"
+            ],
+            "correct_answer": "crest"
+          },
+          {
+            "question": "What does amplitude tell you?",
+            "options": [
+              "how much energy the wave has",
+              "the wave's color",
+              "the wave's name",
+              "the wave's age"
+            ],
+            "correct_answer": "how much energy the wave has"
+          },
+          {
+            "question": "What does a wave move from place to place?",
+            "options": [
+              "energy",
+              "the medium itself",
+              "sand only",
+              "air only"
+            ],
+            "correct_answer": "energy"
+          },
+          {
+            "question": "Pushing and pulling a slinky makes what wave?",
+            "options": [
+              "longitudinal",
+              "transverse",
+              "light",
+              "no wave"
+            ],
+            "correct_answer": "longitudinal"
+          },
+          {
+            "question": "In a transverse wave, how do particles move?",
+            "options": [
+              "up and down",
+              "back and forth along the wave",
+              "in a straight line forward",
+              "they don't move"
+            ],
+            "correct_answer": "up and down"
+          },
+          {
+            "question": "What is wavelength?",
+            "options": [
+              "distance from crest to crest",
+              "height of a crest",
+              "number of waves that pass each second",
+              "speed of the medium"
+            ],
+            "correct_answer": "distance from crest to crest"
+          },
+          {
+            "question": "Why can't sound travel in outer space?",
+            "options": [
+              "there is no medium",
+              "it is too cold",
+              "it is too bright",
+              "there are too many stars"
+            ],
+            "correct_answer": "there is no medium"
+          },
+          {
+            "question": "More waves passing each second means higher ___.",
+            "options": [
+              "frequency",
+              "amplitude",
+              "trough",
+              "medium"
+            ],
+            "correct_answer": "frequency"
+          },
+          {
+            "question": "A boat bobs up and down as a wave passes but doesn't move forward. Why?",
+            "options": [
+              "waves carry energy, not the water",
+              "the boat is stuck",
+              "the wave is longitudinal, so it pushes nothing forward",
+              "there is no wave"
+            ],
+            "correct_answer": "waves carry energy, not the water"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Kahirapan: hindi natutugunan ang pagkain, tirahan, damit, edukasyon, kalusugan\n- Sanhi: walang trabaho, kulang na edukasyon, kalamidad, korapsiyon, populasyon\n- Solusyon: **4Ps**, libreng edukasyon, **TESDA**, kooperatiba, tapat na pamamahala\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pangunahing pangangailangan?",
+            "options": [
+              "tirahan",
+              "gadget",
+              "alahas",
+              "mamahaling bag"
+            ],
+            "correct_answer": "tirahan"
+          },
+          {
+            "question": "Anong programa ang nagbibigay ng tulong pinansiyal sa mahihirap na pamilya?",
+            "options": [
+              "4Ps",
+              "TESDA",
+              "PAGASA",
+              "LTO"
+            ],
+            "correct_answer": "4Ps"
+          },
+          {
+            "question": "Ano ang itinuturo ng TESDA?",
+            "options": [
+              "kasanayan sa trabaho",
+              "pagluluto ng kendi lang",
+              "paglalaro",
+              "pagmamaneho ng eroplano lang"
+            ],
+            "correct_answer": "kasanayan sa trabaho"
+          },
+          {
+            "question": "Alin ang sanhi ng kahirapan?",
+            "options": [
+              "korapsiyon",
+              "pag-iipon",
+              "pag-aaral",
+              "pagsisikap"
+            ],
+            "correct_answer": "korapsiyon"
+          },
+          {
+            "question": "Alin ang epekto ng kahirapan sa mga bata?",
+            "options": [
+              "hindi nakapag-aaral",
+              "mas maraming laruan",
+              "mas maraming bakasyon",
+              "mas malaking baon"
+            ],
+            "correct_answer": "hindi nakapag-aaral"
+          },
+          {
+            "question": "Paano nakatutulong ang kooperatiba?",
+            "options": [
+              "nagtutulungan ang kasapi sa negosyo",
+              "pinag-aaway ang mga tao",
+              "nagpapataas ng presyo ng mga bilihin sa palengke",
+              "nagsasara ng tindahan"
+            ],
+            "correct_answer": "nagtutulungan ang kasapi sa negosyo"
+          },
+          {
+            "question": "Ano ang malnutrisyon?",
+            "options": [
+              "kakulangan sa tamang nutrisyon",
+              "sobrang kalusugan",
+              "uri ng laro",
+              "uri ng bagyo"
+            ],
+            "correct_answer": "kakulangan sa tamang nutrisyon"
+          },
+          {
+            "question": "Bakit nakapagpapahirap ang kalamidad?",
+            "options": [
+              "nasisira ang bahay at kabuhayan",
+              "dumarami ang ani",
+              "gumaganda ang bayan",
+              "bumababa ang presyo ng lahat ng bilihin sa bayan"
+            ],
+            "correct_answer": "nasisira ang bahay at kabuhayan"
+          },
+          {
+            "question": "Ano ang kapalit ng tulong ng 4Ps?",
+            "options": [
+              "pag-aaral at check-up ng anak",
+              "pagbili ng gadget",
+              "paglipat ng bahay",
+              "pagboto"
+            ],
+            "correct_answer": "pag-aaral at check-up ng anak"
+          },
+          {
+            "question": "Alin ang solusyon sa kahirapan?",
+            "options": [
+              "libreng edukasyon",
+              "pagtigil sa pag-aaral",
+              "korapsiyon",
+              "pag-aaksaya"
+            ],
+            "correct_answer": "libreng edukasyon"
+          },
+          {
+            "question": "Paano makatutulong ang pamilya?",
+            "options": [
+              "magtipid at magtanim ng gulay",
+              "gumastos nang walang plano",
+              "mag-aksaya ng pagkain",
+              "magsugal"
+            ],
+            "correct_answer": "magtipid at magtanim ng gulay"
+          },
+          {
+            "question": "Bakit mahalaga ang tapat na pamamahala?",
+            "options": [
+              "napupunta ang pondo sa serbisyo",
+              "dumarami ang korapsiyon",
+              "lumalala ang kahirapan ng mga pamilya sa bansa",
+              "walang epekto"
+            ],
+            "correct_answer": "napupunta ang pondo sa serbisyo"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Sequence**: blocks run top to bottom\n- **Loops**: repeat N / forever\n- **Events**: green flag, key pressed, sprite clicked\n- Debug: watch, check order and numbers, change one thing at a time\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which block runs actions forever?",
+            "options": [
+              "forever",
+              "repeat 5",
+              "wait 1",
+              "say Hi"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Which block runs actions exactly 6 times?",
+            "options": [
+              "repeat 6",
+              "forever",
+              "wait 6",
+              "move 6 steps"
+            ],
+            "correct_answer": "repeat 6"
+          },
+          {
+            "question": "Which starts a script when a key is pressed?",
+            "options": [
+              "when space key pressed",
+              "move 10 steps",
+              "next costume",
+              "change color effect"
+            ],
+            "correct_answer": "when space key pressed"
+          },
+          {
+            "question": "What is the order of blocks in a script called?",
+            "options": [
+              "sequence",
+              "loop",
+              "event",
+              "sprite"
+            ],
+            "correct_answer": "sequence"
+          },
+          {
+            "question": "To draw a triangle, how many times should you repeat?",
+            "options": [
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "To draw a square, how many degrees do you turn each time?",
+            "options": [
+              "90",
+              "60",
+              "120",
+              "30"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "Why use a loop instead of copying blocks 10 times?",
+            "options": [
+              "shorter, cleaner code",
+              "longer code",
+              "more bugs",
+              "a slower program that is harder to read"
+            ],
+            "correct_answer": "shorter, cleaner code"
+          },
+          {
+            "question": "Your sprite moves only once but should keep moving. What should you add?",
+            "options": [
+              "a forever loop",
+              "a hide block",
+              "a new backdrop",
+              "a sound"
+            ],
+            "correct_answer": "a forever loop"
+          },
+          {
+            "question": "What is a bug?",
+            "options": [
+              "a mistake in code",
+              "a sprite",
+              "a backdrop",
+              "a loop"
+            ],
+            "correct_answer": "a mistake in code"
+          },
+          {
+            "question": "Which is a smart debugging step?",
+            "options": [
+              "test after each small change",
+              "change everything at once, then hope it works",
+              "never run the program",
+              "delete all scripts"
+            ],
+            "correct_answer": "test after each small change"
+          },
+          {
+            "question": "Which block category has \"when green flag clicked\"?",
+            "options": [
+              "Events",
+              "Motion",
+              "Looks",
+              "Operators"
+            ],
+            "correct_answer": "Events"
+          },
+          {
+            "question": "Blocks in one script run in which direction?",
+            "options": [
+              "top to bottom",
+              "bottom to top",
+              "right to left",
+              "randomly"
+            ],
+            "correct_answer": "top to bottom"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- Panganib: pagkakuryente, sunog, short circuit\n- Patayin ang breaker · tuyong kamay · insulated na kasangkapan · sapatos na goma\n- Huwag mag-overload · hilahin ang plug · palitan ang sirang kawad\n- May nakuryente: patayin ang kuryente o itulak gamit ang tuyong kahoy\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang bago magkumpuni ng saksakan?",
+            "options": [
+              "patayin ang breaker",
+              "basain ang kamay",
+              "hawakan agad",
+              "magsuot ng basang tsinelas"
+            ],
+            "correct_answer": "patayin ang breaker"
+          },
+          {
+            "question": "Ano ang tawag sa maraming saksak sa iisang outlet?",
+            "options": [
+              "overloading",
+              "short circuit",
+              "grounding",
+              "insulation"
+            ],
+            "correct_answer": "overloading"
+          },
+          {
+            "question": "Ano ang tamang paraan ng pagtanggal ng plug?",
+            "options": [
+              "hawakan at hilahin ang plug",
+              "hilahin ang kurdon",
+              "sipain ang kurdon",
+              "gupitin ang kurdon"
+            ],
+            "correct_answer": "hawakan at hilahin ang plug"
+          },
+          {
+            "question": "Anong materyal ang hindi dinadaluyan ng kuryente?",
+            "options": [
+              "goma",
+              "tanso",
+              "bakal",
+              "aluminyo"
+            ],
+            "correct_answer": "goma"
+          },
+          {
+            "question": "Ano ang maaaring idulot ng sirang kawad?",
+            "options": [
+              "sunog o pagkakuryente",
+              "mas maliwanag na ilaw",
+              "mas murang bayarin",
+              "walang epekto"
+            ],
+            "correct_answer": "sunog o pagkakuryente"
+          },
+          {
+            "question": "May taong nakuryente. Ano ang HUWAG gawin?",
+            "options": [
+              "hawakan siya agad",
+              "patayin ang kuryente",
+              "tumawag ng tulong",
+              "gumamit ng tuyong kahoy"
+            ],
+            "correct_answer": "hawakan siya agad"
+          },
+          {
+            "question": "Saan ka dapat nakatayo kapag gumagamit ng appliance?",
+            "options": [
+              "sa tuyong sahig",
+              "sa basang sahig",
+              "sa timba ng tubig",
+              "sa putik"
+            ],
+            "correct_answer": "sa tuyong sahig"
+          },
+          {
+            "question": "May nakita kang nakalaylay na kawad ng kuryente sa kalye. Ano ang gagawin?",
+            "options": [
+              "lumayo at ipaalam sa matanda",
+              "hawakan ito",
+              "laruin ito",
+              "tapakan ito"
+            ],
+            "correct_answer": "lumayo at ipaalam sa matanda"
+          },
+          {
+            "question": "Bakit may goma ang hawakan ng kasangkapan ng elektrisyan?",
+            "options": [
+              "proteksiyon laban sa kuryente",
+              "para gumanda",
+              "para bumigat",
+              "para dumulas"
+            ],
+            "correct_answer": "proteksiyon laban sa kuryente"
+          },
+          {
+            "question": "Ano ang short circuit?",
+            "options": [
+              "pagdikit ng dalawang live na kawad",
+              "maikling kurdon",
+              "bagong outlet",
+              "patay na breaker"
+            ],
+            "correct_answer": "pagdikit ng dalawang live na kawad"
+          },
+          {
+            "question": "Ano ang gagawin sa kurdong may balat na natuklap?",
+            "options": [
+              "palitan",
+              "gamitin pa rin",
+              "itago sa ilalim ng banig",
+              "basain"
+            ],
+            "correct_answer": "palitan"
+          },
+          {
+            "question": "Anong sapatos ang ligtas sa gawaing elektrikal?",
+            "options": [
+              "goma ang talampakan",
+              "basang tsinelas",
+              "nakayapak",
+              "bakal ang talampakan"
+            ],
+            "correct_answer": "goma ang talampakan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- **Bago**: go bag, alamin ang evacuation center, drill\n- **Habang**: sumunod, tumulong sa bata/matanda/may kapansanan, huwag magkalat ng maling balita\n- **Pagkatapos**: maglinis, magbahagi, dumamay · **Bayanihan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang dapat laman ng go bag?",
+            "options": [
+              "tubig, pagkain at flashlight",
+              "laruan at kendi",
+              "alahas",
+              "video game at mga paboritong laruan"
+            ],
+            "correct_answer": "tubig, pagkain at flashlight"
+          },
+          {
+            "question": "Ano ang gagawin sa earthquake drill?",
+            "options": [
+              "duck, cover and hold",
+              "tumakbo sa hagdan habang yumayanig",
+              "tumayo sa tabi ng salamin",
+              "sumigaw nang malakas"
+            ],
+            "correct_answer": "duck, cover and hold"
+          },
+          {
+            "question": "Ano ang evacuation center?",
+            "options": [
+              "ligtas na lugar na pupuntahan kapag may kalamidad",
+              "palengke",
+              "mall",
+              "sinehan o mall na bukas buong araw at gabi"
+            ],
+            "correct_answer": "ligtas na lugar na pupuntahan kapag may kalamidad"
+          },
+          {
+            "question": "Sino ang uunahing tulungan sa paglikas?",
+            "options": [
+              "matatanda at may kapansanan",
+              "ang pinakamalakas",
+              "ang may pinakamaraming gamit",
+              "ang huling dumating"
+            ],
+            "correct_answer": "matatanda at may kapansanan"
+          },
+          {
+            "question": "Ano ang gagawin sa balitang hindi tiyak kung totoo?",
+            "options": [
+              "huwag ikalat",
+              "ikalat agad",
+              "dagdagan pa",
+              "i-post agad"
+            ],
+            "correct_answer": "huwag ikalat"
+          },
+          {
+            "question": "Ano ang maitutulong ng paaralan sa nasalanta?",
+            "options": [
+              "donation drive",
+              "pagtawanan sila",
+              "isara ang gate",
+              "huwag pansinin"
+            ],
+            "correct_answer": "donation drive"
+          },
+          {
+            "question": "Ano ang tawag sa sama-samang pagtulong ng Pilipino?",
+            "options": [
+              "bayanihan",
+              "pista",
+              "palaro",
+              "parada"
+            ],
+            "correct_answer": "bayanihan"
+          },
+          {
+            "question": "Pagkatapos ng baha, ano ang gagawin ng barangay?",
+            "options": [
+              "sama-samang maglinis",
+              "magkalat pa",
+              "maghintay lang sa bahay hanggang may maglinis na iba",
+              "umalis lahat"
+            ],
+            "correct_answer": "sama-samang maglinis"
+          },
+          {
+            "question": "Nawalan ng gamit sa paaralan ang kaklase mo dahil sa baha. Ano ang pinakamabuting gawin?",
+            "options": [
+              "pahiramin siya ng lapis at kuwaderno",
+              "pagtawanan siya sa harap ng klase",
+              "huwag siyang kausapin",
+              "sabihing kasalanan niya ang nangyari sa bahay nila"
+            ],
+            "correct_answer": "pahiramin siya ng lapis at kuwaderno"
+          },
+          {
+            "question": "Bakit mahalaga ang drill sa paaralan?",
+            "options": [
+              "para alam ang gagawin kapag may tunay na kalamidad",
+              "para makapaglaro",
+              "para hindi na pumasok sa klase buong araw at makapagpahinga",
+              "para mapagod"
+            ],
+            "correct_answer": "para alam ang gagawin kapag may tunay na kalamidad"
+          },
+          {
+            "question": "Ano ang pagdamay?",
+            "options": [
+              "pagtulong at pakikiramay sa nangangailangan",
+              "pagtawa",
+              "pag-iwas",
+              "pagmamaliit sa mga taong nawalan ng bahay at gamit"
+            ],
+            "correct_answer": "pagtulong at pakikiramay sa nangangailangan"
+          },
+          {
+            "question": "Bakit sumusunod tayo sa awtoridad tuwing may sakuna?",
+            "options": [
+              "para sa kaligtasan ng lahat",
+              "para mapagalitan",
+              "para matakot",
+              "walang dahilan"
+            ],
+            "correct_answer": "para sa kaligtasan ng lahat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Symbolic plays**: symbols hide the message (Inang Bayan = Philippines, chains = slavery, sunrise = freedom)\n- **Seditious plays**: urged rebellion; stopped by the **Sedition Law (1901)**\n- *Kahapon, Ngayon at Bukas* (Tolentino) · *Tanikalang Ginto* (Abad) · *Hindi Aco Patay* (Matapang Cruz)\n\nKeep creating! 🌟",
+        "quiz": [
+          {
+            "question": "What is a symbolic play?",
+            "options": [
+              "a play that uses symbols to send a message",
+              "a play with no actors",
+              "a cartoon",
+              "a song with no words that is sung only at weddings"
+            ],
+            "correct_answer": "a play that uses symbols to send a message"
+          },
+          {
+            "question": "Which law tried to stop seditious plays?",
+            "options": [
+              "Sedition Law",
+              "Land Law",
+              "Road Law",
+              "Water and Electricity Law"
+            ],
+            "correct_answer": "Sedition Law"
+          },
+          {
+            "question": "What did Inang Bayan represent?",
+            "options": [
+              "the Philippines",
+              "a queen of Spain",
+              "a farmer",
+              "a teacher"
+            ],
+            "correct_answer": "the Philippines"
+          },
+          {
+            "question": "Who wrote \"Hindi Aco Patay\"?",
+            "options": [
+              "Juan Matapang Cruz",
+              "Aurelio Tolentino",
+              "Juan Abad",
+              "Francisco \"Balagtas\" Baltazar"
+            ],
+            "correct_answer": "Juan Matapang Cruz"
+          },
+          {
+            "question": "What did \"Tanikalang Ginto\" (golden chain) suggest?",
+            "options": [
+              "a pretty but real lack of freedom",
+              "a jewelry shop",
+              "a wedding gift from a rich family",
+              "a prize"
+            ],
+            "correct_answer": "a pretty but real lack of freedom"
+          },
+          {
+            "question": "Who wrote \"Kahapon, Ngayon at Bukas\"?",
+            "options": [
+              "Aurelio Tolentino",
+              "Juan Abad",
+              "Andres Bonifacio",
+              "Emilio Jacinto"
+            ],
+            "correct_answer": "Aurelio Tolentino"
+          },
+          {
+            "question": "Why were some playwrights arrested?",
+            "options": [
+              "their plays urged people to fight for freedom",
+              "they sang badly",
+              "they forgot their lines",
+              "they sold fake tickets to the audience at the town plaza"
+            ],
+            "correct_answer": "their plays urged people to fight for freedom"
+          },
+          {
+            "question": "What did symbols help playwrights do?",
+            "options": [
+              "hide their real message",
+              "make plays longer",
+              "confuse the actors",
+              "skip the ending"
+            ],
+            "correct_answer": "hide their real message"
+          },
+          {
+            "question": "In which period were these plays written?",
+            "options": [
+              "early American period",
+              "pre-colonial period before the Spanish arrived",
+              "today",
+              "Japanese period"
+            ],
+            "correct_answer": "early American period"
+          },
+          {
+            "question": "What is the main lesson of these plays?",
+            "options": [
+              "art can be used to fight for freedom",
+              "art is only for fun",
+              "art has no message",
+              "art is only for rich people who can buy paintings"
+            ],
+            "correct_answer": "art can be used to fight for freedom"
+          },
+          {
+            "question": "What does a playwright do?",
+            "options": [
+              "writes plays",
+              "builds stages",
+              "sells tickets",
+              "fixes lights"
+            ],
+            "correct_answer": "writes plays"
+          },
+          {
+            "question": "What might a rising sun mean in a freedom play?",
+            "options": [
+              "hope for a new free nation",
+              "time to sleep",
+              "a hot day",
+              "sadness"
+            ],
+            "correct_answer": "hope for a new free nation"
+          }
+        ]
+      }
+    }
+  }
+}

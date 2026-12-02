@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "The Four Kinds of Sentences",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence asks a question?",
+          "options": [
+            "Can we go out?",
+            "We can go out.",
+            "Go out now.",
+            "Hooray, we can go out and play!"
+          ],
+          "correct_answer": "Can we go out?"
+        },
+        {
+          "tier": 1,
+          "question": "Which mark ends a command sentence?",
+          "options": [
+            "period (.)",
+            "question mark (?)",
+            "exclamation point (!)",
+            "comma"
+          ],
+          "correct_answer": "period (.)"
+        },
+        {
+          "tier": 2,
+          "question": "\"What a big fish!\" What kind of sentence is this?",
+          "options": [
+            "strong feeling",
+            "asking",
+            "command",
+            "telling"
+          ],
+          "correct_answer": "strong feeling"
+        },
+        {
+          "tier": 2,
+          "question": "\"Feed the cat, please.\" What kind of sentence is this?",
+          "options": [
+            "command",
+            "asking",
+            "strong feeling",
+            "a sentence that asks"
+          ],
+          "correct_answer": "command"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has the wrong end mark?",
+          "options": [
+            "Where do you live.",
+            "I live in Cebu.",
+            "Do you live in Cebu?",
+            "Wow, Cebu is so beautiful!"
+          ],
+          "correct_answer": "Where do you live."
+        },
+        {
+          "tier": 3,
+          "question": "Change to an asking sentence: \"The baby is asleep.\"",
+          "options": [
+            "Is the baby asleep?",
+            "The baby is asleep!",
+            "Baby asleep.",
+            "Sleep, baby."
+          ],
+          "correct_answer": "Is the baby asleep?"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "How Long Does It Take? (Hours)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Start 1:00, end 4:00. How many hours?",
+          "options": [
+            "3 hours",
+            "4 hours",
+            "5 hours",
+            "2 hours"
+          ],
+          "correct_answer": "3 hours"
+        },
+        {
+          "tier": 1,
+          "question": "A nap starts at 2:00 and lasts 1 hour. When does it end?",
+          "options": [
+            "3:00",
+            "1:00",
+            "4:00",
+            "2:30"
+          ],
+          "correct_answer": "3:00"
+        },
+        {
+          "tier": 2,
+          "question": "A fiesta starts at 9:00 and lasts 3 hours. When does it end?",
+          "options": [
+            "12:00",
+            "11:00",
+            "1:00",
+            "6:00"
+          ],
+          "correct_answer": "12:00"
+        },
+        {
+          "tier": 2,
+          "question": "A lesson ended at 10:00. It lasted 2 hours. When did it start?",
+          "options": [
+            "8:00",
+            "12:00",
+            "9:00",
+            "7:00"
+          ],
+          "correct_answer": "8:00"
+        },
+        {
+          "tier": 3,
+          "question": "Ana swims from 3:00 to 5:00. Ben swims from 3:00 to 6:00. Who swims longer?",
+          "options": [
+            "Ben",
+            "Ana",
+            "the same",
+            "nobody swims at all"
+          ],
+          "correct_answer": "Ben"
+        },
+        {
+          "tier": 3,
+          "question": "A bus leaves at 11:00 and arrives 3 hours later. When does it arrive?",
+          "options": [
+            "2:00",
+            "1:00",
+            "3:00",
+            "14:00"
+          ],
+          "correct_answer": "2:00"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagpapalawak ng Pangungusap Gamit ang Pang-uri",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pang-uri?",
+          "options": [
+            "mataba",
+            "kumain",
+            "pusa",
+            "umiyak"
+          ],
+          "correct_answer": "mataba"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa ng pang-uri?",
+          "options": [
+            "naglalarawan",
+            "kumikilos",
+            "nagtatanong",
+            "nagbibilang ng mga bagay"
+          ],
+          "correct_answer": "naglalarawan"
+        },
+        {
+          "tier": 2,
+          "question": "Hanapin ang pang-uri: \"Ang mabait na bata ay tumulong.\"",
+          "options": [
+            "mabait",
+            "bata",
+            "tumulong",
+            "ang"
+          ],
+          "correct_answer": "mabait"
+        },
+        {
+          "tier": 2,
+          "question": "Palawakin: \"May saging sa mesa.\"",
+          "options": [
+            "May hinog na saging sa mesa.",
+            "May saging.",
+            "Mesa saging.",
+            "Saging ang mesa sa."
+          ],
+          "correct_answer": "May hinog na saging sa mesa."
+        },
+        {
+          "tier": 3,
+          "question": "Anong pang-uri ang angkop? \"Ang ___ na araw ay nakakapaso.\"",
+          "options": [
+            "mainit",
+            "malamig",
+            "malambot",
+            "mabait na aso"
+          ],
+          "correct_answer": "mainit"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamahusay na pinalawak na pangungusap?",
+          "options": [
+            "Naglaro kami ng malaking pulang bola.",
+            "Naglaro kami.",
+            "Bola kami.",
+            "Naglaro bola."
+          ],
+          "correct_answer": "Naglaro kami ng malaking pulang bola."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Sun Gives Light and Heat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What gives Earth light in the daytime?",
+          "options": [
+            "the Sun",
+            "the Moon",
+            "the stars",
+            "the clouds in the sky"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "The Sun is a ___.",
+          "options": [
+            "star",
+            "planet",
+            "moon",
+            "rock"
+          ],
+          "correct_answer": "star"
+        },
+        {
+          "tier": 2,
+          "question": "Why do plants need the Sun?",
+          "options": [
+            "to make food",
+            "to sleep",
+            "to move",
+            "to change into animals"
+          ],
+          "correct_answer": "to make food"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the safest spot at noon on a hot day?",
+          "options": [
+            "in the shade",
+            "on a hot road",
+            "on a metal slide",
+            "in the open field"
+          ],
+          "correct_answer": "in the shade"
+        },
+        {
+          "tier": 3,
+          "question": "Why should you never look straight at the Sun?",
+          "options": [
+            "it can hurt your eyes",
+            "it makes you taller",
+            "it turns off the Sun",
+            "it makes it rain"
+          ],
+          "correct_answer": "it can hurt your eyes"
+        },
+        {
+          "tier": 3,
+          "question": "A wet towel is left in the sun all morning. What happens?",
+          "options": [
+            "it dries",
+            "it gets wetter",
+            "it freezes",
+            "it turns into paper"
+          ],
+          "correct_answer": "it dries"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagtutulungan sa Panahon ng Kalamidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang kalamidad?",
+          "options": [
+            "baha",
+            "pista",
+            "kaarawan",
+            "bakasyon"
+          ],
+          "correct_answer": "baha"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang bayanihan?",
+          "options": [
+            "sama-samang pagtutulungan",
+            "pag-aaway",
+            "paglalaro",
+            "pagtulog nang mahaba sa hapon"
+          ],
+          "correct_answer": "sama-samang pagtutulungan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat laman ng go bag?",
+          "options": [
+            "tubig at flashlight",
+            "lobo at regalo",
+            "laruan lang",
+            "mga damit pang-party at sapatos"
+          ],
+          "correct_answer": "tubig at flashlight"
+        },
+        {
+          "tier": 2,
+          "question": "Saan pupunta kapag kailangang lumikas?",
+          "options": [
+            "sa evacuation center",
+            "sa mall",
+            "sa dagat",
+            "sa sinehan malapit sa plaza"
+          ],
+          "correct_answer": "sa evacuation center"
+        },
+        {
+          "tier": 3,
+          "question": "Pagkatapos ng bagyo, ano ang magagawa ng mga bata?",
+          "options": [
+            "tumulong maglinis at magbahagi",
+            "maglaro sa baha",
+            "magkalat",
+            "manood lang ng iba habang naglilinis"
+          ],
+          "correct_answer": "tumulong maglinis at magbahagi"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalagang makinig sa magulang habang may kalamidad?",
+          "options": [
+            "para manatiling ligtas",
+            "para mapagod",
+            "para mainip",
+            "para hindi makapaglaro buong taon"
+          ],
+          "correct_answer": "para manatiling ligtas"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Caring for Computers and Tablets",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What should your hands be like before using a computer?",
+          "options": [
+            "clean and dry",
+            "wet",
+            "muddy",
+            "sticky with candy"
+          ],
+          "correct_answer": "clean and dry"
+        },
+        {
+          "tier": 1,
+          "question": "How should you carry a tablet?",
+          "options": [
+            "with two hands",
+            "with one finger",
+            "by swinging it",
+            "by throwing it to a friend"
+          ],
+          "correct_answer": "with two hands"
+        },
+        {
+          "tier": 2,
+          "question": "Which should NOT be near a laptop?",
+          "options": [
+            "a glass of juice",
+            "a mouse",
+            "a chair",
+            "a notebook"
+          ],
+          "correct_answer": "a glass of juice"
+        },
+        {
+          "tier": 2,
+          "question": "How do you clean a tablet screen?",
+          "options": [
+            "with a soft, dry cloth",
+            "with water",
+            "with a brush",
+            "with sand and soap"
+          ],
+          "correct_answer": "with a soft, dry cloth"
+        },
+        {
+          "tier": 3,
+          "question": "You finish using the computer. What do you do?",
+          "options": [
+            "shut it down properly",
+            "leave it on all week",
+            "hit the screen",
+            "pour water on it to cool it"
+          ],
+          "correct_answer": "shut it down properly"
+        },
+        {
+          "tier": 3,
+          "question": "Why should you not bang the keyboard?",
+          "options": [
+            "it can break the keys",
+            "it makes it faster",
+            "it cleans it",
+            "it charges the battery"
+          ],
+          "correct_answer": "it can break the keys"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikiisa sa Pagtulong sa Nangangailangan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sino ang nangangailangan?",
+          "options": [
+            "taong kulang sa pagkain",
+            "taong maraming laruan",
+            "taong may bagong kotse",
+            "taong laging nagbabakasyon"
+          ],
+          "correct_answer": "taong kulang sa pagkain"
+        },
+        {
+          "tier": 1,
+          "question": "Paano dapat tumulong?",
+          "options": [
+            "bukal sa loob",
+            "napipilitan",
+            "may bayad",
+            "para ipagmayabang sa lahat ng kaibigan"
+          ],
+          "correct_answer": "bukal sa loob"
+        },
+        {
+          "tier": 2,
+          "question": "Walang baon ang kaklase mo. Ano ang gagawin mo?",
+          "options": [
+            "hatian siya ng baon",
+            "pagtawanan siya",
+            "kainin ito sa harap niya",
+            "sabihin sa lahat na wala siyang baon"
+          ],
+          "correct_answer": "hatian siya ng baon"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang maibibigay sa donation drive?",
+          "options": [
+            "damit na maayos pa",
+            "sirang sapatos",
+            "basura",
+            "punit na papel at lumang dyaryo"
+          ],
+          "correct_answer": "damit na maayos pa"
+        },
+        {
+          "tier": 3,
+          "question": "Mahalaga ba ang maliit na tulong?",
+          "options": [
+            "Oo, mahalaga ito",
+            "Hindi",
+            "Kapag malaki lang",
+            "Kapag may nakakakita lang na ibang tao"
+          ],
+          "correct_answer": "Oo, mahalaga ito"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ka makatutulong kahit wala kang maibigay na gamit?",
+          "options": [
+            "magdasal at tumulong sa gawain",
+            "huwag nang tumulong",
+            "magalit",
+            "pagtawanan ang nangangailangan sa daan"
+          ],
+          "correct_answer": "magdasal at tumulong sa gawain"
+        }
+      ]
+    }
+  }
+}

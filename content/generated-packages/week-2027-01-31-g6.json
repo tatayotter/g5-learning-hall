@@ -1,0 +1,2289 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-31",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# ⏳ English — Perfect Tenses\n\n**Perfect tenses** show an action that is **finished before a certain time**. They use **have / has / had / will have** + **past participle**. ✅\n\n## 🕐 Present Perfect\n**has / have + past participle**\n- *She **has finished** her homework.* (done, matters now)\n- *We **have visited** Baguio twice.*\n\n## ⏮️ Past Perfect\n**had + past participle** → finished **before another past action**\n- *The bus **had left** when we arrived.*\n\n## ⏭️ Future Perfect\n**will have + past participle** → will be finished **before a future time**\n- *By 6 p.m., I **will have cleaned** my room.*\n\n## 📝 Past Participles\nwalk → **walked** · eat → **eaten** · go → **gone** · write → **written** · see → **seen**\n\n**Key words:** present perfect, past perfect, future perfect, past participle",
+        "quiz": [
+          {
+            "question": "Which helping verb is used in the past perfect?",
+            "options": [
+              "had",
+              "has",
+              "will have",
+              "is"
+            ],
+            "correct_answer": "had"
+          },
+          {
+            "question": "Which sentence is in the present perfect?",
+            "options": [
+              "She has finished her work.",
+              "She finished her work.",
+              "She will finish her work.",
+              "She is finishing her work."
+            ],
+            "correct_answer": "She has finished her work."
+          },
+          {
+            "question": "Choose the correct verb: \"We ___ eaten lunch already.\"",
+            "options": [
+              "have",
+              "has",
+              "had been",
+              "will"
+            ],
+            "correct_answer": "have"
+          },
+          {
+            "question": "Choose the correct verb: \"Lia ___ seen that movie.\"",
+            "options": [
+              "has",
+              "have",
+              "will",
+              "having"
+            ],
+            "correct_answer": "has"
+          },
+          {
+            "question": "What is the past participle of \"write\"?",
+            "options": [
+              "written",
+              "wrote",
+              "writed",
+              "writing"
+            ],
+            "correct_answer": "written"
+          },
+          {
+            "question": "What is the past participle of \"go\"?",
+            "options": [
+              "gone",
+              "went",
+              "goed",
+              "going"
+            ],
+            "correct_answer": "gone"
+          },
+          {
+            "question": "\"The movie had started when we arrived.\" Which happened FIRST?",
+            "options": [
+              "the movie started",
+              "we arrived",
+              "both at the same time",
+              "neither one happened"
+            ],
+            "correct_answer": "the movie started"
+          },
+          {
+            "question": "Which sentence is in the future perfect?",
+            "options": [
+              "By May, I will have finished Grade 6.",
+              "I will finish Grade 6.",
+              "I finished Grade 6.",
+              "I have been finishing Grade 6 since last year."
+            ],
+            "correct_answer": "By May, I will have finished Grade 6."
+          },
+          {
+            "question": "Complete: \"By tomorrow, she ___ the book.\"",
+            "options": [
+              "will have read",
+              "has read",
+              "had read",
+              "reads every single day"
+            ],
+            "correct_answer": "will have read"
+          },
+          {
+            "question": "Complete: \"They ___ already left before the rain began.\"",
+            "options": [
+              "had",
+              "have",
+              "will have",
+              "has"
+            ],
+            "correct_answer": "had"
+          },
+          {
+            "question": "Which word often goes with the present perfect?",
+            "options": [
+              "already",
+              "yesterday",
+              "tomorrow",
+              "last year"
+            ],
+            "correct_answer": "already"
+          },
+          {
+            "question": "What do all perfect tenses use?",
+            "options": [
+              "a form of have + past participle",
+              "is + -ing verb",
+              "will + base verb",
+              "did + base verb"
+            ],
+            "correct_answer": "a form of have + past participle"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔢 Mathematics — Common Multiples and LCM\n\nA **multiple** is what you get when you **multiply** a number by 1, 2, 3, … ✖️\n- Multiples of 4: **4, 8, 12, 16, 20, 24…**\n- Multiples of 6: **6, 12, 18, 24, 30…**\n\n## 🤝 Common Multiples\nNumbers that are multiples of **both**: **12, 24, 36…**\n\n## ⭐ LCM (Least Common Multiple)\nThe **smallest** common multiple → **LCM of 4 and 6 = 12**\n\n## 🧮 Ways to Find the LCM\n1. **List multiples** until you find the first match\n2. **Prime factorization**: 4 = 2×2, 6 = 2×3 → take the **most** of each prime: 2×2×3 = **12**\n\n## 🚌 Real Life\nBus A comes every 4 min, Bus B every 6 min. Both come together every **12 min** (LCM)!\n\n**Key words:** multiple, common multiple, LCM",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Find the LCM of 6 and 8",
+          "expression": "LCM(6, 8) = ?",
+          "steps": [
+            {
+              "label": "List multiples of 6",
+              "detail": "6, 12, 18, 24, 30…"
+            },
+            {
+              "label": "List multiples of 8",
+              "detail": "8, 16, 24, 32…"
+            },
+            {
+              "label": "Find the first match",
+              "detail": "24 is in both lists"
+            },
+            {
+              "label": "Answer",
+              "detail": "LCM(6, 8) = 24"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is a multiple of 5?",
+            "options": [
+              "35",
+              "32",
+              "21",
+              "14"
+            ],
+            "correct_answer": "35"
+          },
+          {
+            "question": "Which list shows multiples of 3?",
+            "options": [
+              "3, 6, 9, 12",
+              "1, 3, 5, 7",
+              "3, 4, 5, 6",
+              "1, 2, 3, 4"
+            ],
+            "correct_answer": "3, 6, 9, 12"
+          },
+          {
+            "question": "What is the LCM of 4 and 6?",
+            "options": [
+              "12",
+              "24",
+              "2",
+              "10"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "What is the LCM of 3 and 5?",
+            "options": [
+              "15",
+              "8",
+              "30",
+              "1"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "What is the LCM of 6 and 8?",
+            "options": [
+              "24",
+              "48",
+              "14",
+              "2"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Which is a common multiple of 2 and 7?",
+            "options": [
+              "14",
+              "9",
+              "21",
+              "27"
+            ],
+            "correct_answer": "14"
+          },
+          {
+            "question": "What does LCM stand for?",
+            "options": [
+              "Least Common Multiple",
+              "Largest Common Multiple",
+              "Lowest Common Math",
+              "Least Counted Multiplication"
+            ],
+            "correct_answer": "Least Common Multiple"
+          },
+          {
+            "question": "What is the LCM of 5 and 10?",
+            "options": [
+              "10",
+              "50",
+              "5",
+              "15"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Using prime factors, 4 = 2×2 and 10 = 2×5. What is the LCM?",
+            "options": [
+              "20",
+              "40",
+              "10",
+              "2"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "One light blinks every 3 seconds, another every 4 seconds. When do they first blink together?",
+            "options": [
+              "12 seconds",
+              "7 seconds",
+              "24 seconds",
+              "1 second"
+            ],
+            "correct_answer": "12 seconds"
+          },
+          {
+            "question": "What is the LCM of 2, 3 and 4?",
+            "options": [
+              "12",
+              "24",
+              "9",
+              "6"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "How is LCM different from GCF?",
+            "options": [
+              "LCM is the smallest shared multiple",
+              "LCM is the biggest shared factor",
+              "They are the same",
+              "LCM is always 1"
+            ],
+            "correct_answer": "LCM is the smallest shared multiple"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🧭 Filipino — Kaganapan ng Pandiwa: Direksiyonal\n\nAng **kaganapang direksiyonal** ay nagsasaad ng **direksiyon o tinutungo** ng kilos. Sumasagot ito sa tanong na **\"Saan patungo?\"** ➡️\n\n## 🔑 Mga Pananda\nKaraniwang may **sa**, **kay**, **kina**, **papunta sa**, **patungo sa**\n\n## 💬 Mga Halimbawa\n- *Pumunta kami **sa Baguio**.* → tinutungo: Baguio\n- *Nagpadala si Lola ng liham **kay Tita**.* → tinutungo: kay Tita\n- *Tumakbo ang aso **patungo sa bukid**.*\n\n## 🆚 Iba sa Ganapan\n- **Ganapan** — **saan nangyari** ang kilos: *Naglaro kami **sa parke**.*\n- **Direksiyonal** — **saan patungo**: *Naglakad kami **papunta sa parke**.*\n\n**Mahahalagang salita:** kaganapan, direksiyonal, tinutungo, pananda",
+        "quiz": [
+          {
+            "question": "Ano ang isinasaad ng kaganapang direksiyonal?",
+            "options": [
+              "tinutungo ng kilos",
+              "dahilan ng kilos",
+              "gumagawa ng kilos",
+              "panahon kung kailan ginawa ang kilos"
+            ],
+            "correct_answer": "tinutungo ng kilos"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng kaganapang direksiyonal?",
+            "options": [
+              "Saan patungo?",
+              "Bakit?",
+              "Sino?",
+              "Ano ang ginamit?"
+            ],
+            "correct_answer": "Saan patungo?"
+          },
+          {
+            "question": "\"Pumunta kami sa Baguio.\" Ano ang kaganapang direksiyonal?",
+            "options": [
+              "sa Baguio",
+              "pumunta",
+              "kami",
+              "Baguio at Maynila"
+            ],
+            "correct_answer": "sa Baguio"
+          },
+          {
+            "question": "\"Nagpadala si Lola ng liham kay Tita.\" Ano ang tinutungo ng liham?",
+            "options": [
+              "kay Tita",
+              "Lola",
+              "liham",
+              "sa koreo"
+            ],
+            "correct_answer": "kay Tita"
+          },
+          {
+            "question": "Alin ang pananda ng kaganapang direksiyonal?",
+            "options": [
+              "patungo sa",
+              "dahil sa",
+              "para sa",
+              "tungkol sa"
+            ],
+            "correct_answer": "patungo sa"
+          },
+          {
+            "question": "Alin ang may kaganapang direksiyonal?",
+            "options": [
+              "Lumipad ang ibon patungo sa puno.",
+              "Kumain ang ibon.",
+              "Maganda ang ibon.",
+              "Ang ibon ay may pugad sa likod ng bahay."
+            ],
+            "correct_answer": "Lumipad ang ibon patungo sa puno."
+          },
+          {
+            "question": "\"Naglaro kami sa parke.\" Anong kaganapan ang \"sa parke\"?",
+            "options": [
+              "ganapan",
+              "direksiyonal",
+              "sanhi",
+              "tagaganap"
+            ],
+            "correct_answer": "ganapan"
+          },
+          {
+            "question": "\"Naglakad kami papunta sa parke.\" Anong kaganapan ang \"papunta sa parke\"?",
+            "options": [
+              "direksiyonal",
+              "ganapan",
+              "sanhi",
+              "kagamitan"
+            ],
+            "correct_answer": "direksiyonal"
+          },
+          {
+            "question": "\"Tumawag si Ben kina Lolo at Lola.\" Ano ang direksiyonal?",
+            "options": [
+              "kina Lolo at Lola",
+              "Ben",
+              "tumawag",
+              "sa telepono"
+            ],
+            "correct_answer": "kina Lolo at Lola"
+          },
+          {
+            "question": "Ano ang pagkakaiba ng ganapan at direksiyonal?",
+            "options": [
+              "Ganapan: kung saan nangyari; direksiyonal: kung saan patungo",
+              "Pareho sila",
+              "Ganapan: bakit; direksiyonal: sino",
+              "Wala silang pagkakaiba sa gamit"
+            ],
+            "correct_answer": "Ganapan: kung saan nangyari; direksiyonal: kung saan patungo"
+          },
+          {
+            "question": "Kumpletuhin: \"Umuwi si Tatay ___.\" (direksiyonal)",
+            "options": [
+              "sa probinsiya",
+              "dahil sa sakit",
+              "nang mabilis",
+              "kahapon ng hapon"
+            ],
+            "correct_answer": "sa probinsiya"
+          },
+          {
+            "question": "\"Inihagis ni Leo ang bola kay Mark.\" Saan patungo ang bola?",
+            "options": [
+              "kay Mark",
+              "kay Leo",
+              "sa bola",
+              "sa palaruan"
+            ],
+            "correct_answer": "kay Mark"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌍 Science — Earth's Revolution and the Seasons\n\n**Revolution** is Earth's trip **around the Sun**. One revolution takes about **365¼ days = 1 year**. ☀️\n\n## 🔄 Rotation vs Revolution\n- **Rotation** — Earth **spins** on its axis → **day and night** (24 hours)\n- **Revolution** — Earth **goes around** the Sun → **year** and **seasons**\n\n## 🌐 Why Seasons Happen\nEarth's axis is **tilted about 23.5°**. As Earth revolves:\n- The half **tilted toward** the Sun gets **direct rays** → **summer**\n- The half **tilted away** gets **slanted rays** → **winter**\n- **Spring** and **autumn** are in between\n\n## 🇵🇭 The Philippines\nNear the **equator**, so it's warm all year. We have **2 seasons**: **dry (tag-init)** and **wet (tag-ulan)**.\n\n## 📅 Leap Year\nThe extra **¼ day** adds up → every **4 years**, February gets **29 days**.\n\n**Key words:** revolution, rotation, axis, tilt, equator, leap year",
+        "quiz": [
+          {
+            "question": "What is revolution?",
+            "options": [
+              "Earth moving around the Sun",
+              "Earth spinning on its axis",
+              "the Moon spinning",
+              "the Sun moving around Earth"
+            ],
+            "correct_answer": "Earth moving around the Sun"
+          },
+          {
+            "question": "How long does one revolution take?",
+            "options": [
+              "about 365¼ days",
+              "24 hours",
+              "30 days",
+              "about 7 days"
+            ],
+            "correct_answer": "about 365¼ days"
+          },
+          {
+            "question": "What causes day and night?",
+            "options": [
+              "rotation",
+              "revolution",
+              "tilt",
+              "the Moon"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "What causes the seasons?",
+            "options": [
+              "Earth's tilt as it revolves",
+              "Earth's distance from the Moon",
+              "clouds",
+              "the speed of rotation each day"
+            ],
+            "correct_answer": "Earth's tilt as it revolves"
+          },
+          {
+            "question": "About how many degrees is Earth's axis tilted?",
+            "options": [
+              "23.5°",
+              "90°",
+              "45°",
+              "0°"
+            ],
+            "correct_answer": "23.5°"
+          },
+          {
+            "question": "The half of Earth tilted toward the Sun has which season?",
+            "options": [
+              "summer",
+              "winter",
+              "autumn",
+              "the rainy season everywhere"
+            ],
+            "correct_answer": "summer"
+          },
+          {
+            "question": "Why does the half tilted away have winter?",
+            "options": [
+              "it gets slanted rays",
+              "it gets direct rays",
+              "it is closer to the Sun",
+              "the Sun stops shining there"
+            ],
+            "correct_answer": "it gets slanted rays"
+          },
+          {
+            "question": "How many seasons does the Philippines have?",
+            "options": [
+              "2",
+              "4",
+              "1",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Why is the Philippines warm all year?",
+            "options": [
+              "it is near the equator",
+              "it is near the North Pole",
+              "it has many volcanoes",
+              "it is far from the Sun"
+            ],
+            "correct_answer": "it is near the equator"
+          },
+          {
+            "question": "How often is there a leap year?",
+            "options": [
+              "every 4 years",
+              "every year",
+              "every 10 years",
+              "every 100 years"
+            ],
+            "correct_answer": "every 4 years"
+          },
+          {
+            "question": "How many days does February have in a leap year?",
+            "options": [
+              "29",
+              "28",
+              "30",
+              "31"
+            ],
+            "correct_answer": "29"
+          },
+          {
+            "question": "If Earth had no tilt, what would happen to seasons?",
+            "options": [
+              "there would be almost no seasons",
+              "there would be more seasons",
+              "every day would be winter",
+              "night would last a year"
+            ],
+            "correct_answer": "there would be almost no seasons"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# ⚖️ Araling Panlipunan — Karapatang Pantao\n\nAng **karapatang pantao** ay mga karapatang **taglay ng bawat tao** dahil siya ay **tao**, anuman ang lahi, kasarian, relihiyon o yaman. 🌏\n\n## 📜 Mahahalagang Dokumento\n- **Universal Declaration of Human Rights (UDHR)** — ipinahayag ng **United Nations** noong **Disyembre 10, 1948**\n- **Saligang Batas 1987, Artikulo III** — **Katipunan ng mga Karapatan (Bill of Rights)**\n- **Commission on Human Rights (CHR)** — nagbabantay sa karapatang pantao sa Pilipinas\n\n## 🔑 Ilang Karapatang Pantao\n- Karapatang **mabuhay**\n- Karapatan sa **kalayaan sa pananalita**\n- Karapatan sa **edukasyon**\n- Karapatang **hindi pahirapan**\n- Karapatan sa **pantay na pagtrato**\n\n## 💡 Katangian\n**Pangkalahatan** (para sa lahat) · **Hindi maaaring alisin** · **Magkakaugnay**\n\n**Mahahalagang salita:** karapatang pantao, UDHR, CHR, Bill of Rights",
+        "quiz": [
+          {
+            "question": "Ano ang karapatang pantao?",
+            "options": [
+              "karapatang taglay ng bawat tao",
+              "karapatan ng mayayaman lang",
+              "utos ng pangulo",
+              "karapatan ng matatanda lang"
+            ],
+            "correct_answer": "karapatang taglay ng bawat tao"
+          },
+          {
+            "question": "Kailan ipinahayag ang UDHR?",
+            "options": [
+              "Disyembre 10, 1948",
+              "Hunyo 12, 1898",
+              "Pebrero 25, 1986",
+              "Hulyo 4, 1946"
+            ],
+            "correct_answer": "Disyembre 10, 1948"
+          },
+          {
+            "question": "Anong samahan ang naglabas ng UDHR?",
+            "options": [
+              "United Nations",
+              "ASEAN",
+              "DepEd",
+              "Katipunan"
+            ],
+            "correct_answer": "United Nations"
+          },
+          {
+            "question": "Saang bahagi ng Saligang Batas 1987 makikita ang Bill of Rights?",
+            "options": [
+              "Artikulo III",
+              "Artikulo I",
+              "Artikulo X",
+              "Paunang Salita"
+            ],
+            "correct_answer": "Artikulo III"
+          },
+          {
+            "question": "Anong ahensiya ang nagbabantay sa karapatang pantao sa Pilipinas?",
+            "options": [
+              "CHR",
+              "PAGASA",
+              "LTO",
+              "DPWH"
+            ],
+            "correct_answer": "CHR"
+          },
+          {
+            "question": "Alin ang karapatang pantao?",
+            "options": [
+              "karapatan sa edukasyon",
+              "karapatang manakit",
+              "karapatang mandaya",
+              "karapatang magnakaw ng gamit ng iba"
+            ],
+            "correct_answer": "karapatan sa edukasyon"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"pangkalahatan\" ang karapatang pantao?",
+            "options": [
+              "para sa lahat ng tao",
+              "para sa iilan",
+              "para sa Pilipino lang",
+              "para sa may trabaho lang"
+            ],
+            "correct_answer": "para sa lahat ng tao"
+          },
+          {
+            "question": "Maaari bang alisin ang karapatang pantao ng isang tao dahil mahirap siya?",
+            "options": [
+              "Hindi",
+              "Oo",
+              "Kung gusto ng kapitbahay",
+              "Kapag walang pera sa bangko"
+            ],
+            "correct_answer": "Hindi"
+          },
+          {
+            "question": "Hindi pinapasok sa paaralan ang isang bata dahil sa kaniyang relihiyon. Anong karapatan ang nilabag?",
+            "options": [
+              "pantay na pagtrato at edukasyon",
+              "karapatang bumoto",
+              "karapatang magmaneho",
+              "karapatang magtinda"
+            ],
+            "correct_answer": "pantay na pagtrato at edukasyon"
+          },
+          {
+            "question": "Ano ang tawag sa Bill of Rights sa Filipino?",
+            "options": [
+              "Katipunan ng mga Karapatan",
+              "Kartilya",
+              "Saligang Batas ng Biak-na-Bato",
+              "Pahayag ng Kalayaan"
+            ],
+            "correct_answer": "Katipunan ng mga Karapatan"
+          },
+          {
+            "question": "Bakit may karapatang pantao ang bawat tao?",
+            "options": [
+              "dahil siya ay tao",
+              "dahil mayaman siya",
+              "dahil matanda siya",
+              "dahil sikat siya"
+            ],
+            "correct_answer": "dahil siya ay tao"
+          },
+          {
+            "question": "Paano mo igagalang ang karapatang pantao ng iba?",
+            "options": [
+              "Tratuhin nang pantay ang lahat",
+              "Pagtawanan ang naiiba",
+              "Huwag pansinin ang mahihirap",
+              "Pumili lang ng kaibigang mayaman"
+            ],
+            "correct_answer": "Tratuhin nang pantay ang lahat"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔎 EPP (ICT) — Checking Sources Online\n\nYou can search well. Now let's **check** if what you found is **reliable**! 🕵️\n\n## ✅ The 5 W Check\n- **Who** wrote it? Is the author an expert?\n- **What** is it — fact, opinion, or ad?\n- **When** was it posted or updated?\n- **Where** is it from? (.gov.ph, .edu.ph, known news site)\n- **Why** was it made — to inform, to sell, or to trick?\n\n## 🔁 Cross-Check\nCompare with **at least 2–3 reliable sources**. If they agree, it's more likely true.\n\n## 🚩 Fake News Signs\n- **ALL CAPS** or shocking headlines\n- No author or date\n- **\"Share now before it's deleted!\"**\n- Edited or old photos used for new events\n\n## 💡 Before You Share\n**Stop. Check. Then share.**\n\n**Key words:** reliable, source, cross-check, fake news, bias",
+        "quiz": [
+          {
+            "question": "What does \"reliable\" mean?",
+            "options": [
+              "can be trusted",
+              "very colorful",
+              "very long",
+              "easy to share quickly"
+            ],
+            "correct_answer": "can be trusted"
+          },
+          {
+            "question": "Which question checks the author?",
+            "options": [
+              "Who wrote it?",
+              "When was it posted?",
+              "How long is it?",
+              "What color is the page?"
+            ],
+            "correct_answer": "Who wrote it?"
+          },
+          {
+            "question": "Why check WHEN a page was posted?",
+            "options": [
+              "Old facts may be out of date",
+              "To know the time now",
+              "Dates make pages pretty",
+              "Newer pages are always fake and made up"
+            ],
+            "correct_answer": "Old facts may be out of date"
+          },
+          {
+            "question": "What is cross-checking?",
+            "options": [
+              "comparing with other reliable sources",
+              "reading only one site",
+              "drawing a cross",
+              "sharing to many friends"
+            ],
+            "correct_answer": "comparing with other reliable sources"
+          },
+          {
+            "question": "Which is a sign of fake news?",
+            "options": [
+              "\"SHARE NOW BEFORE IT'S DELETED!\"",
+              "a named author",
+              "a clear date",
+              "links to the sources it used"
+            ],
+            "correct_answer": "\"SHARE NOW BEFORE IT'S DELETED!\""
+          },
+          {
+            "question": "Which source is most reliable for school holidays?",
+            "options": [
+              "DepEd's .gov.ph site",
+              "a random meme page",
+              "an anonymous comment",
+              "a pop-up ad"
+            ],
+            "correct_answer": "DepEd's .gov.ph site"
+          },
+          {
+            "question": "A post is meant to sell you something. Which W does that answer?",
+            "options": [
+              "Why",
+              "When",
+              "Who",
+              "Where"
+            ],
+            "correct_answer": "Why"
+          },
+          {
+            "question": "What should you do before sharing a news post?",
+            "options": [
+              "Stop, check, then share",
+              "Share right away",
+              "Add more emojis",
+              "Change the headline to make it funnier"
+            ],
+            "correct_answer": "Stop, check, then share"
+          },
+          {
+            "question": "A photo of a flood from 2009 is posted as \"today.\" What is this?",
+            "options": [
+              "misleading content",
+              "a reliable report",
+              "a weather forecast",
+              "an official notice"
+            ],
+            "correct_answer": "misleading content"
+          },
+          {
+            "question": "Three news sites say the same thing. One blog says the opposite. What is more likely true?",
+            "options": [
+              "the three news sites",
+              "the blog",
+              "neither",
+              "whichever has more likes"
+            ],
+            "correct_answer": "the three news sites"
+          },
+          {
+            "question": "What is bias?",
+            "options": [
+              "favoring one side",
+              "a computer virus",
+              "a type of website ending",
+              "a fast internet"
+            ],
+            "correct_answer": "favoring one side"
+          },
+          {
+            "question": "Which website ending is used by Philippine schools?",
+            "options": [
+              ".edu.ph",
+              ".shop",
+              ".win",
+              ".xyz"
+            ],
+            "correct_answer": ".edu.ph"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔌 EPP (IA) — Splice at Joint ng Kawad\n\nAng **splice** o **joint** ay paraan ng **pagdugtong ng dalawang kawad** (wire) para dumaloy ang kuryente. ⚡\n\n## 🧩 Mga Uri ng Splice\n- **Rat-tail joint (pig-tail)** — pinagpupulupot ang dalawang dulo; ginagamit sa **junction box**\n- **Western Union splice** — **matibay**, para sa kawad na **hinihila**\n- **Tap joint (T-joint)** — **sanga** mula sa pangunahing kawad\n- **Fixture joint** — pagdugtong ng kawad ng **ilaw/fixture**\n\n## 🧰 Kagamitan\n**Long-nose pliers**, **side-cutting pliers**, **wire stripper**, **electrical tape**\n\n## 🪜 Mga Hakbang\n1. **Patayin ang kuryente** sa breaker\n2. **Balatan** ang kawad (mga 5 cm)\n3. **Linisin** ang tanso\n4. **Pagdugtungin** ayon sa uri ng splice\n5. **Balutin ng electrical tape**\n\n## ⚠️ Kaligtasan\nLaging may **kasamang matanda**. Huwag gawin habang **may kuryente** o **basa ang kamay**.\n\n**Mahahalagang salita:** splice, joint, kawad, wire stripper, electrical tape",
+        "quiz": [
+          {
+            "question": "Ano ang splice?",
+            "options": [
+              "pagdudugtong ng dalawang kawad",
+              "pagputol ng kahoy",
+              "pagpipinta ng pader",
+              "pagtatanim ng halaman sa malaking paso"
+            ],
+            "correct_answer": "pagdudugtong ng dalawang kawad"
+          },
+          {
+            "question": "Ano ang unang hakbang bago magdugtong ng kawad?",
+            "options": [
+              "patayin ang kuryente",
+              "balatan agad",
+              "basain ang kamay",
+              "lagyan agad ng tape ang buong kawad"
+            ],
+            "correct_answer": "patayin ang kuryente"
+          },
+          {
+            "question": "Anong kasangkapan ang pambalat ng kawad?",
+            "options": [
+              "wire stripper",
+              "martilyo",
+              "lagari",
+              "distornilyador na de-kahon"
+            ],
+            "correct_answer": "wire stripper"
+          },
+          {
+            "question": "Ano ang ibinabalot sa dinugtong na kawad?",
+            "options": [
+              "electrical tape",
+              "masking tape",
+              "papel",
+              "plastik ng kendi"
+            ],
+            "correct_answer": "electrical tape"
+          },
+          {
+            "question": "Anong splice ang ginagamit sa junction box?",
+            "options": [
+              "rat-tail joint",
+              "Western Union",
+              "tap joint",
+              "fixture joint"
+            ],
+            "correct_answer": "rat-tail joint"
+          },
+          {
+            "question": "Anong splice ang matibay para sa kawad na hinihila?",
+            "options": [
+              "Western Union",
+              "rat-tail",
+              "fixture",
+              "pig-tail"
+            ],
+            "correct_answer": "Western Union"
+          },
+          {
+            "question": "Anong splice ang sanga mula sa pangunahing kawad?",
+            "options": [
+              "tap joint",
+              "rat-tail",
+              "Western Union",
+              "fixture joint"
+            ],
+            "correct_answer": "tap joint"
+          },
+          {
+            "question": "Bakit nililinis ang tanso bago idugtong?",
+            "options": [
+              "para maayos dumaloy ang kuryente",
+              "para kumislap",
+              "para bumigat",
+              "para humaba at bumigat ang kawad"
+            ],
+            "correct_answer": "para maayos dumaloy ang kuryente"
+          },
+          {
+            "question": "Bakit bawal humawak ng kawad kapag basa ang kamay?",
+            "options": [
+              "maaaring makuryente",
+              "madudulas lang",
+              "madudumihan",
+              "masisira ang tape at pliers"
+            ],
+            "correct_answer": "maaaring makuryente"
+          },
+          {
+            "question": "Mga ilang sentimetro ang binabalatan sa dulo ng kawad?",
+            "options": [
+              "mga 5 cm",
+              "mga 50 cm",
+              "mga 1 metro",
+              "wala"
+            ],
+            "correct_answer": "mga 5 cm"
+          },
+          {
+            "question": "Anong pliers ang pamputol ng kawad?",
+            "options": [
+              "side-cutting pliers",
+              "long-nose pliers",
+              "martilyo",
+              "liha"
+            ],
+            "correct_answer": "side-cutting pliers"
+          },
+          {
+            "question": "Sino ang dapat kasama ng bata sa gawaing elektrikal?",
+            "options": [
+              "isang matanda",
+              "walang kasama",
+              "kapatid na sanggol",
+              "alagang aso"
+            ],
+            "correct_answer": "isang matanda"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 👮 GMRC — Paggalang sa mga Awtoridad\n\nAng **awtoridad** ay mga taong may **tungkuling mamuno** at **magpatupad ng tuntunin**: **magulang**, **guro**, **punong-guro**, **pulis**, **barangay officials**, **traffic enforcer**. 🏛️\n\n## 🤝 Paano Igalang?\n- **Sumunod** sa makatwirang utos at tuntunin\n- **Gumamit ng po at opo**\n- **Makinig** kapag sila ay nagsasalita\n- **Magtanong nang magalang** kung may hindi naiintindihan\n- **Ipahayag ang saloobin** nang mahinahon kung hindi sang-ayon\n\n## 💡 Bakit Mahalaga?\n- Para sa **kaayusan** at **kaligtasan** ng lahat\n- Pinoprotektahan nila tayo\n\n## ⚠️ Tandaan\nKung may utos na **mali o mapanganib**, **sabihin agad sa magulang** o pinagkakatiwalaang matanda.\n\n**Mahahalagang salita:** awtoridad, paggalang, tuntunin, kaayusan",
+        "quiz": [
+          {
+            "question": "Alin ang halimbawa ng awtoridad?",
+            "options": [
+              "guro",
+              "kaklase",
+              "kalaro",
+              "nakababatang kapatid"
+            ],
+            "correct_answer": "guro"
+          },
+          {
+            "question": "Paano igalang ang traffic enforcer?",
+            "options": [
+              "sumunod sa kaniyang senyas",
+              "huwag pansinin",
+              "tumawid kahit pinahinto",
+              "sigawan siya mula sa kotse"
+            ],
+            "correct_answer": "sumunod sa kaniyang senyas"
+          },
+          {
+            "question": "Hindi mo naintindihan ang utos ng guro. Ano ang gagawin mo?",
+            "options": [
+              "Magtanong nang magalang",
+              "Hulaan na lang",
+              "Huwag gawin",
+              "Magreklamo sa kaklase tungkol sa guro"
+            ],
+            "correct_answer": "Magtanong nang magalang"
+          },
+          {
+            "question": "Bakit mahalagang igalang ang awtoridad?",
+            "options": [
+              "para sa kaayusan at kaligtasan",
+              "para mapagalitan",
+              "para matakot",
+              "para may maipagmalaki sa iba at sa barkada"
+            ],
+            "correct_answer": "para sa kaayusan at kaligtasan"
+          },
+          {
+            "question": "Hindi ka sang-ayon sa isang tuntunin sa paaralan. Ano ang tamang gawin?",
+            "options": [
+              "Sabihin nang mahinahon sa guro",
+              "Sirain ang tuntunin",
+              "Magwala",
+              "Hikayatin ang iba na lumabag din sa tuntunin"
+            ],
+            "correct_answer": "Sabihin nang mahinahon sa guro"
+          },
+          {
+            "question": "May nagsalitang kagawad sa pulong ng barangay. Ano ang dapat mong gawin?",
+            "options": [
+              "makinig nang mabuti",
+              "makipagkuwentuhan",
+              "umalis",
+              "tumawa nang malakas"
+            ],
+            "correct_answer": "makinig nang mabuti"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang sa magulang?",
+            "options": [
+              "Sumunod agad kapag inutusan",
+              "Magdabog",
+              "Magkunwaring hindi narinig ang utos nila",
+              "Sumagot nang pabalang"
+            ],
+            "correct_answer": "Sumunod agad kapag inutusan"
+          },
+          {
+            "question": "May taong nagpapanggap na awtoridad at nag-uutos ng mapanganib. Ano ang gagawin?",
+            "options": [
+              "Sabihin agad sa magulang",
+              "Sundin na lang",
+              "Ilihim ito",
+              "Sumama sa kaniya"
+            ],
+            "correct_answer": "Sabihin agad sa magulang"
+          },
+          {
+            "question": "Ano ang tungkulin ng pulis?",
+            "options": [
+              "panatilihin ang kaayusan",
+              "magturo ng Math",
+              "magluto sa kantina",
+              "magbenta ng gulay sa palengke tuwing umaga"
+            ],
+            "correct_answer": "panatilihin ang kaayusan"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa awtoridad?",
+            "options": [
+              "Pagtawanan ang guro habang nagtuturo",
+              "Sumunod sa tuntunin",
+              "Gumamit ng po at opo",
+              "Makinig nang mabuti"
+            ],
+            "correct_answer": "Pagtawanan ang guro habang nagtuturo"
+          },
+          {
+            "question": "Bakit sumusunod tayo sa curfew ng barangay?",
+            "options": [
+              "para sa kaligtasan ng mga bata",
+              "para lang mapagod",
+              "para walang maglaro kailanman",
+              "para mapagalitan"
+            ],
+            "correct_answer": "para sa kaligtasan ng mga bata"
+          },
+          {
+            "question": "Paano mo maipapakita ang paggalang sa punong-guro?",
+            "options": [
+              "Bumati at gumamit ng po",
+              "Lampasan lang siya",
+              "Tawagin sa pangalan lang",
+              "Sumigaw ng hoy"
+            ],
+            "correct_answer": "Bumati at gumamit ng po"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎸 MAPEH (Music) — Simple Accompaniment\n\nAn **accompaniment** is music that **supports a melody**. It makes a song sound **fuller**! 🎶\n\n## 🎼 Melody vs Accompaniment\n- **Melody** — the main tune you sing\n- **Accompaniment** — the background part (chords, beat, bass)\n\n## 🎹 Simple Ways to Accompany\n- **Ostinato** — a short pattern **repeated** again and again (e.g., *clap-clap-rest*)\n- **Drone** — one or two notes **held** under the melody\n- **Chords** — three or more notes played **together**, like **I (do-mi-sol)** and **V (sol-ti-re)**\n\n## 🥁 Instruments\n**Guitar**, **ukulele**, **piano**, **rondalla**, and **rhythm instruments** (tambourine, claves, drum)\n\n## 💡 Tips\nKeep a **steady beat** and play **softer** than the melody so the singer is heard.\n\n**Key words:** accompaniment, melody, ostinato, drone, chord",
+        "quiz": [
+          {
+            "question": "What is an accompaniment?",
+            "options": [
+              "music that supports a melody",
+              "the main tune",
+              "the lyrics only",
+              "the name of a song and its singer"
+            ],
+            "correct_answer": "music that supports a melody"
+          },
+          {
+            "question": "What is the melody?",
+            "options": [
+              "the main tune",
+              "the background beat",
+              "a held note",
+              "the drum part"
+            ],
+            "correct_answer": "the main tune"
+          },
+          {
+            "question": "What is an ostinato?",
+            "options": [
+              "a short repeated pattern",
+              "a long solo",
+              "a silent rest",
+              "the loudest note"
+            ],
+            "correct_answer": "a short repeated pattern"
+          },
+          {
+            "question": "What is a drone?",
+            "options": [
+              "a held note under the melody",
+              "a fast drum roll at the end of a song",
+              "a flying toy",
+              "a song's title"
+            ],
+            "correct_answer": "a held note under the melody"
+          },
+          {
+            "question": "What is a chord?",
+            "options": [
+              "three or more notes played together",
+              "one note",
+              "a rest",
+              "a dance step"
+            ],
+            "correct_answer": "three or more notes played together"
+          },
+          {
+            "question": "Which notes make the I chord in C?",
+            "options": [
+              "do-mi-sol",
+              "re-fa-la",
+              "sol-ti-re",
+              "mi-sol-ti"
+            ],
+            "correct_answer": "do-mi-sol"
+          },
+          {
+            "question": "Which notes make the V chord?",
+            "options": [
+              "sol-ti-re",
+              "do-mi-sol",
+              "fa-la-do",
+              "la-do-mi"
+            ],
+            "correct_answer": "sol-ti-re"
+          },
+          {
+            "question": "Which instrument is often used to accompany songs?",
+            "options": [
+              "guitar",
+              "whistle",
+              "megaphone",
+              "doorbell"
+            ],
+            "correct_answer": "guitar"
+          },
+          {
+            "question": "How loud should the accompaniment be?",
+            "options": [
+              "softer than the melody",
+              "louder than the singer",
+              "silent",
+              "as loud as possible"
+            ],
+            "correct_answer": "softer than the melody"
+          },
+          {
+            "question": "\"Clap-clap-rest, clap-clap-rest\" played all through a song is an example of ___.",
+            "options": [
+              "ostinato",
+              "drone",
+              "melody",
+              "lyrics"
+            ],
+            "correct_answer": "ostinato"
+          },
+          {
+            "question": "What should an accompanist keep steady?",
+            "options": [
+              "the beat",
+              "the lyrics",
+              "the costume",
+              "the stage lights"
+            ],
+            "correct_answer": "the beat"
+          },
+          {
+            "question": "What is a Filipino string band that can accompany songs?",
+            "options": [
+              "rondalla",
+              "kulintang only",
+              "brass choir",
+              "drum and lyre"
+            ],
+            "correct_answer": "rondalla"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **Present perfect**: has/have + past participle\n- **Past perfect**: had + past participle (earlier past)\n- **Future perfect**: will have + past participle\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which sentence is in the past perfect?",
+            "options": [
+              "I had eaten before the show.",
+              "I have eaten.",
+              "I will have eaten.",
+              "I am eating breakfast before the show starts."
+            ],
+            "correct_answer": "I had eaten before the show."
+          },
+          {
+            "question": "Choose: \"He ___ visited Cebu three times.\"",
+            "options": [
+              "has",
+              "have",
+              "had been",
+              "will"
+            ],
+            "correct_answer": "has"
+          },
+          {
+            "question": "Choose: \"By next week, we ___ finished the project.\"",
+            "options": [
+              "will have",
+              "have",
+              "had",
+              "has"
+            ],
+            "correct_answer": "will have"
+          },
+          {
+            "question": "What is the past participle of \"eat\"?",
+            "options": [
+              "eaten",
+              "ate",
+              "eated",
+              "eating"
+            ],
+            "correct_answer": "eaten"
+          },
+          {
+            "question": "What is the past participle of \"see\"?",
+            "options": [
+              "seen",
+              "saw",
+              "seed",
+              "seeing"
+            ],
+            "correct_answer": "seen"
+          },
+          {
+            "question": "\"When I woke up, Mom had cooked breakfast.\" What happened first?",
+            "options": [
+              "Mom cooked breakfast",
+              "I woke up",
+              "both at once",
+              "nothing happened at all that morning"
+            ],
+            "correct_answer": "Mom cooked breakfast"
+          },
+          {
+            "question": "Which word fits the present perfect? \"I have ___ finished.\"",
+            "options": [
+              "just",
+              "tomorrow",
+              "yesterday",
+              "next week"
+            ],
+            "correct_answer": "just"
+          },
+          {
+            "question": "Which tense: \"They will have arrived by noon.\"",
+            "options": [
+              "future perfect",
+              "past perfect",
+              "present perfect",
+              "simple past"
+            ],
+            "correct_answer": "future perfect"
+          },
+          {
+            "question": "Which tense: \"She has lost her pen.\"",
+            "options": [
+              "present perfect",
+              "past perfect",
+              "future perfect",
+              "simple present"
+            ],
+            "correct_answer": "present perfect"
+          },
+          {
+            "question": "Find the error: \"I have went to the mall.\"",
+            "options": [
+              "went should be gone",
+              "have should be has",
+              "mall should be malls",
+              "there is no error"
+            ],
+            "correct_answer": "went should be gone"
+          },
+          {
+            "question": "Which uses \"had\" correctly?",
+            "options": [
+              "The plants had died before it rained.",
+              "The plants had die before it rained last week.",
+              "The plants had dying.",
+              "The plants had dies."
+            ],
+            "correct_answer": "The plants had died before it rained."
+          },
+          {
+            "question": "Perfect tenses show that an action is ___.",
+            "options": [
+              "finished by a certain time",
+              "always happening",
+              "never done",
+              "only a wish"
+            ],
+            "correct_answer": "finished by a certain time"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- Multiples: 4 → 4, 8, 12, 16…\n- **LCM** = smallest common multiple\n- List multiples or use prime factors (take the most of each prime)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What is the LCM of 2 and 9?",
+            "options": [
+              "18",
+              "11",
+              "9",
+              "36"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "What is the LCM of 4 and 10?",
+            "options": [
+              "20",
+              "40",
+              "14",
+              "2"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "What is the LCM of 3 and 6?",
+            "options": [
+              "6",
+              "18",
+              "3",
+              "9"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "What is the LCM of 8 and 12?",
+            "options": [
+              "24",
+              "48",
+              "96",
+              "4"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Which is a multiple of 9?",
+            "options": [
+              "54",
+              "56",
+              "47",
+              "19"
+            ],
+            "correct_answer": "54"
+          },
+          {
+            "question": "Which number is a common multiple of 4 and 5?",
+            "options": [
+              "40",
+              "45",
+              "24",
+              "9"
+            ],
+            "correct_answer": "40"
+          },
+          {
+            "question": "6 = 2×3 and 9 = 3×3. What is the LCM?",
+            "options": [
+              "18",
+              "54",
+              "3",
+              "27"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "Hotdogs come in packs of 6, buns in packs of 8. What is the least number of each so none are left over?",
+            "options": [
+              "24",
+              "48",
+              "14",
+              "12"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Two friends visit the library every 5 and 7 days. They meet today. In how many days will they meet again?",
+            "options": [
+              "35",
+              "12",
+              "70",
+              "2"
+            ],
+            "correct_answer": "35"
+          },
+          {
+            "question": "What is the LCM of 2, 5 and 10?",
+            "options": [
+              "10",
+              "20",
+              "100",
+              "17"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "If one number is a multiple of the other, what is their LCM?",
+            "options": [
+              "the bigger number",
+              "the smaller number",
+              "their sum",
+              "always 1"
+            ],
+            "correct_answer": "the bigger number"
+          },
+          {
+            "question": "What is the first common multiple of 3 and 7?",
+            "options": [
+              "21",
+              "10",
+              "42",
+              "37"
+            ],
+            "correct_answer": "21"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- Kaganapang direksiyonal: **tinutungo** ng kilos → \"Saan patungo?\"\n- Pananda: sa, kay, kina, papunta sa, patungo sa\n- **Ganapan** = saan nangyari · **Direksiyonal** = saan patungo\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Nagpadala ako ng mensahe kay Ate.\" Ano ang kaganapang direksiyonal?",
+            "options": [
+              "kay Ate",
+              "ako",
+              "mensahe",
+              "nagpadala"
+            ],
+            "correct_answer": "kay Ate"
+          },
+          {
+            "question": "\"Lumangoy ang bata patungo sa pampang.\" Saan patungo ang bata?",
+            "options": [
+              "sa pampang",
+              "sa dagat",
+              "sa bahay",
+              "sa paaralan"
+            ],
+            "correct_answer": "sa pampang"
+          },
+          {
+            "question": "Alin ang may kaganapang direksiyonal?",
+            "options": [
+              "Umakyat si Ana papunta sa bubong.",
+              "Kumanta si Ana.",
+              "Masaya si Ana.",
+              "Si Ana ay matalino at masipag sa klase."
+            ],
+            "correct_answer": "Umakyat si Ana papunta sa bubong."
+          },
+          {
+            "question": "\"Nagluto si Nanay sa kusina.\" Anong kaganapan ang \"sa kusina\"?",
+            "options": [
+              "ganapan",
+              "direksiyonal",
+              "sanhi",
+              "tagatanggap"
+            ],
+            "correct_answer": "ganapan"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng direksiyonal?",
+            "options": [
+              "Saan patungo?",
+              "Saan nangyari?",
+              "Bakit?",
+              "Ano ang ginamit?"
+            ],
+            "correct_answer": "Saan patungo?"
+          },
+          {
+            "question": "Kumpletuhin: \"Sumakay kami ng barko ___.\" (direksiyonal)",
+            "options": [
+              "patungo sa Cebu",
+              "dahil sa bakasyon",
+              "kahapon",
+              "nang masaya"
+            ],
+            "correct_answer": "patungo sa Cebu"
+          },
+          {
+            "question": "Alin ang pananda ng kaganapang direksiyonal?",
+            "options": [
+              "papunta sa",
+              "dahil sa",
+              "tungkol sa",
+              "ayon sa"
+            ],
+            "correct_answer": "papunta sa"
+          },
+          {
+            "question": "\"Ibinigay ni Leo ang sulat kina Mia at Ben.\" Ano ang direksiyonal?",
+            "options": [
+              "kina Mia at Ben",
+              "Leo",
+              "sulat",
+              "ibinigay"
+            ],
+            "correct_answer": "kina Mia at Ben"
+          },
+          {
+            "question": "\"Nag-aral kami sa aklatan.\" Ito ba ay direksiyonal?",
+            "options": [
+              "Hindi, ganapan ito",
+              "Oo, direksiyonal",
+              "Sanhi ito",
+              "Tagaganap ito ng pandiwa"
+            ],
+            "correct_answer": "Hindi, ganapan ito"
+          },
+          {
+            "question": "\"Lumipat ang pamilya sa Davao.\" Ano ang tinutungo?",
+            "options": [
+              "sa Davao",
+              "pamilya",
+              "lumipat",
+              "bahay"
+            ],
+            "correct_answer": "sa Davao"
+          },
+          {
+            "question": "Ano ang tawag sa salitang nagsasaad ng tinutungo ng kilos?",
+            "options": [
+              "kaganapang direksiyonal",
+              "kaganapang sanhi",
+              "pokus sa aktor",
+              "pang-abay na pamanahon"
+            ],
+            "correct_answer": "kaganapang direksiyonal"
+          },
+          {
+            "question": "\"Tumakbo ang mga bata ___.\" Alin ang direksiyonal?",
+            "options": [
+              "papunta sa palaruan",
+              "sa palaruan kahapon",
+              "dahil sa ulan",
+              "nang mabilis"
+            ],
+            "correct_answer": "papunta sa palaruan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- **Rotation** → day/night · **Revolution** → year (365¼ days)\n- Seasons: Earth's **23.5° tilt** as it revolves\n- PH: near the equator → **dry and wet** seasons · Leap year every 4 years\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call Earth's spin on its axis?",
+            "options": [
+              "rotation",
+              "revolution",
+              "orbit",
+              "tilt"
+            ],
+            "correct_answer": "rotation"
+          },
+          {
+            "question": "What do we call Earth's path around the Sun?",
+            "options": [
+              "orbit",
+              "axis",
+              "equator",
+              "pole"
+            ],
+            "correct_answer": "orbit"
+          },
+          {
+            "question": "One full revolution equals ___.",
+            "options": [
+              "one year",
+              "one day",
+              "one month",
+              "one week"
+            ],
+            "correct_answer": "one year"
+          },
+          {
+            "question": "Which causes the seasons?",
+            "options": [
+              "the tilt of Earth's axis",
+              "Earth's rotation speed",
+              "the Moon's phases",
+              "clouds"
+            ],
+            "correct_answer": "the tilt of Earth's axis"
+          },
+          {
+            "question": "When the Northern Hemisphere tilts toward the Sun, it has ___.",
+            "options": [
+              "summer",
+              "winter",
+              "autumn",
+              "spring"
+            ],
+            "correct_answer": "summer"
+          },
+          {
+            "question": "What are the two seasons in the Philippines?",
+            "options": [
+              "dry and wet",
+              "summer and winter",
+              "spring and fall",
+              "hot and snowy"
+            ],
+            "correct_answer": "dry and wet"
+          },
+          {
+            "question": "Why do places near the poles have long, cold winters?",
+            "options": [
+              "they get very slanted sunlight",
+              "they are close to the Sun",
+              "they get direct rays",
+              "they rotate faster"
+            ],
+            "correct_answer": "they get very slanted sunlight"
+          },
+          {
+            "question": "What happens every 4 years because of the extra ¼ day?",
+            "options": [
+              "a leap year",
+              "a new season",
+              "a solar eclipse",
+              "a full moon"
+            ],
+            "correct_answer": "a leap year"
+          },
+          {
+            "question": "When it is summer in the Northern Hemisphere, what season is it in the Southern Hemisphere?",
+            "options": [
+              "winter",
+              "summer",
+              "spring",
+              "the same season"
+            ],
+            "correct_answer": "winter"
+          },
+          {
+            "question": "Which gets more direct sunlight all year?",
+            "options": [
+              "the equator",
+              "the North Pole",
+              "the South Pole",
+              "Antarctica"
+            ],
+            "correct_answer": "the equator"
+          },
+          {
+            "question": "How long does one rotation take?",
+            "options": [
+              "about 24 hours",
+              "365 days",
+              "30 days",
+              "1 hour"
+            ],
+            "correct_answer": "about 24 hours"
+          },
+          {
+            "question": "What line divides Earth into Northern and Southern Hemispheres?",
+            "options": [
+              "equator",
+              "prime meridian",
+              "axis",
+              "orbit"
+            ],
+            "correct_answer": "equator"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Karapatang pantao: taglay ng **bawat tao**\n- **UDHR** (UN, Dis. 10, 1948) · **Bill of Rights** (Art. III, 1987) · **CHR**\n- Pangkalahatan · hindi maaaring alisin · magkakaugnay\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong araw ang Araw ng Karapatang Pantao?",
+            "options": [
+              "Disyembre 10",
+              "Hunyo 12",
+              "Agosto 21",
+              "Nobyembre 30"
+            ],
+            "correct_answer": "Disyembre 10"
+          },
+          {
+            "question": "Ano ang buong pangalan ng UDHR?",
+            "options": [
+              "Universal Declaration of Human Rights",
+              "United Department of Human Resources",
+              "Union of Rights",
+              "Universal Day of Rights and Responsibilities"
+            ],
+            "correct_answer": "Universal Declaration of Human Rights"
+          },
+          {
+            "question": "Ano ang CHR?",
+            "options": [
+              "Commission on Human Rights",
+              "Council of Health Rules",
+              "Center for Housing",
+              "Commission on Highways and Bridges"
+            ],
+            "correct_answer": "Commission on Human Rights"
+          },
+          {
+            "question": "Alin ang HINDI karapatang pantao?",
+            "options": [
+              "karapatang mang-api ng iba",
+              "karapatang mabuhay",
+              "karapatan sa edukasyon",
+              "kalayaan sa pananalita"
+            ],
+            "correct_answer": "karapatang mang-api ng iba"
+          },
+          {
+            "question": "Saan nakasulat ang Bill of Rights ng Pilipinas?",
+            "options": [
+              "Artikulo III ng Saligang Batas",
+              "Kartilya",
+              "Noli Me Tangere",
+              "UDHR lang at wala sa ating batas"
+            ],
+            "correct_answer": "Artikulo III ng Saligang Batas"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"hindi maaaring alisin\" ang karapatan?",
+            "options": [
+              "walang makakakuha nito sa iyo",
+              "puwedeng ibenta",
+              "puwedeng ipahiram",
+              "nawawala ito habang tumatanda ka"
+            ],
+            "correct_answer": "walang makakakuha nito sa iyo"
+          },
+          {
+            "question": "Pinahirapan ang isang bilanggo. Anong karapatan ang nilabag?",
+            "options": [
+              "karapatang hindi pahirapan",
+              "karapatang bumoto",
+              "karapatang mamili sa mall tuwing Linggo",
+              "karapatang maglaro"
+            ],
+            "correct_answer": "karapatang hindi pahirapan"
+          },
+          {
+            "question": "Sino ang may karapatang pantao?",
+            "options": [
+              "lahat ng tao",
+              "mayayaman lang",
+              "matatanda lang",
+              "Pilipino lang"
+            ],
+            "correct_answer": "lahat ng tao"
+          },
+          {
+            "question": "Hindi tinanggap sa trabaho si Ana dahil babae siya. Anong karapatan ang nilabag?",
+            "options": [
+              "pantay na pagtrato",
+              "karapatang matulog",
+              "karapatang maglakbay",
+              "karapatang mag-aral ng musika"
+            ],
+            "correct_answer": "pantay na pagtrato"
+          },
+          {
+            "question": "Anong samahan ang naglabas ng UDHR?",
+            "options": [
+              "United Nations",
+              "ASEAN",
+              "Senado",
+              "Katipunan"
+            ],
+            "correct_answer": "United Nations"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa karapatang pantao?",
+            "options": [
+              "igalang ang lahat nang pantay",
+              "mang-api ng kaklase",
+              "pagtawanan ang naiiba",
+              "manahimik kapag may nakikitang pang-aapi"
+            ],
+            "correct_answer": "igalang ang lahat nang pantay"
+          },
+          {
+            "question": "Bakit magkakaugnay ang mga karapatan?",
+            "options": [
+              "Nakasalalay ang isa sa iba",
+              "Wala silang kaugnayan",
+              "Isa lang ang mahalaga",
+              "Puwedeng alisin ang ilan"
+            ],
+            "correct_answer": "Nakasalalay ang isa sa iba"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **5 W Check**: Who, What, When, Where, Why\n- Cross-check with 2–3 reliable sources\n- Fake news signs: ALL CAPS, no author/date, \"share now!\", old photos\n- **Stop. Check. Then share.**\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which question checks if a page is up to date?",
+            "options": [
+              "When was it posted?",
+              "Who wrote it?",
+              "Why was it made?",
+              "What color is the page background?"
+            ],
+            "correct_answer": "When was it posted?"
+          },
+          {
+            "question": "What should you do with a shocking headline in ALL CAPS?",
+            "options": [
+              "check it with other sources",
+              "share it right away",
+              "believe it",
+              "copy it into your school report right away"
+            ],
+            "correct_answer": "check it with other sources"
+          },
+          {
+            "question": "Which is a reliable source for health facts?",
+            "options": [
+              "DOH's official site",
+              "an anonymous meme page with many likes",
+              "a chain message",
+              "a pop-up ad"
+            ],
+            "correct_answer": "DOH's official site"
+          },
+          {
+            "question": "A site wants you to buy something. What is its purpose?",
+            "options": [
+              "to sell",
+              "to inform",
+              "to teach",
+              "to entertain only"
+            ],
+            "correct_answer": "to sell"
+          },
+          {
+            "question": "What is \"fake news\"?",
+            "options": [
+              "false information made to look true",
+              "news from yesterday",
+              "a funny cartoon",
+              "a weather report"
+            ],
+            "correct_answer": "false information made to look true"
+          },
+          {
+            "question": "How many reliable sources should you compare?",
+            "options": [
+              "at least 2-3",
+              "only 1",
+              "none",
+              "100"
+            ],
+            "correct_answer": "at least 2-3"
+          },
+          {
+            "question": "Which shows bias?",
+            "options": [
+              "only one side of a story",
+              "facts from both sides of a story",
+              "a clear date",
+              "a named expert"
+            ],
+            "correct_answer": "only one side of a story"
+          },
+          {
+            "question": "A photo looks edited. What should you do?",
+            "options": [
+              "search for the original",
+              "share it",
+              "add a funny caption and post it",
+              "believe it"
+            ],
+            "correct_answer": "search for the original"
+          },
+          {
+            "question": "Which W asks if the author is an expert?",
+            "options": [
+              "Who",
+              "When",
+              "Where",
+              "What"
+            ],
+            "correct_answer": "Who"
+          },
+          {
+            "question": "What are the three steps before sharing?",
+            "options": [
+              "Stop, check, share",
+              "Share, like, comment",
+              "Copy, paste, send",
+              "Read, skip, share"
+            ],
+            "correct_answer": "Stop, check, share"
+          },
+          {
+            "question": "Which ending usually means a Philippine government site?",
+            "options": [
+              ".gov.ph",
+              ".win",
+              ".fun",
+              ".club"
+            ],
+            "correct_answer": ".gov.ph"
+          },
+          {
+            "question": "A post has no author, no date and says \"Forward to 10 friends!\" What is it likely?",
+            "options": [
+              "a chain message or hoax",
+              "an official report",
+              "a school notice",
+              "a science journal from a university"
+            ],
+            "correct_answer": "a chain message or hoax"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- Splice: rat-tail (junction box) · Western Union (matibay) · tap joint (sanga) · fixture joint\n- Gamit: long-nose, side-cutting, wire stripper, electrical tape\n- Patayin ang kuryente → balatan → linisin → idugtong → balutin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa pagdudugtong ng kawad?",
+            "options": [
+              "splice",
+              "solder",
+              "sukat",
+              "sinturon"
+            ],
+            "correct_answer": "splice"
+          },
+          {
+            "question": "Anong splice ang tinatawag ding pig-tail?",
+            "options": [
+              "rat-tail joint",
+              "Western Union",
+              "tap joint",
+              "fixture joint"
+            ],
+            "correct_answer": "rat-tail joint"
+          },
+          {
+            "question": "Ano ang dapat gawin muna bago humawak ng kawad?",
+            "options": [
+              "patayin ang breaker",
+              "basain ang kamay",
+              "hilahin ang kawad",
+              "balutin muna ng papel ang kamay"
+            ],
+            "correct_answer": "patayin ang breaker"
+          },
+          {
+            "question": "Para saan ang wire stripper?",
+            "options": [
+              "pagbabalat ng kawad",
+              "pagpako",
+              "paglilinis ng sahig",
+              "pagsusukat"
+            ],
+            "correct_answer": "pagbabalat ng kawad"
+          },
+          {
+            "question": "Anong splice ang ginagamit kapag kukuha ng sanga ng kawad?",
+            "options": [
+              "tap joint",
+              "rat-tail",
+              "Western Union",
+              "pig-tail"
+            ],
+            "correct_answer": "tap joint"
+          },
+          {
+            "question": "Ano ang huling hakbang sa pagsusplice?",
+            "options": [
+              "balutin ng electrical tape",
+              "patayin ang kuryente sa breaker",
+              "balatan",
+              "linisin"
+            ],
+            "correct_answer": "balutin ng electrical tape"
+          },
+          {
+            "question": "Bakit electrical tape at hindi masking tape?",
+            "options": [
+              "hindi ito dinadaluyan ng kuryente",
+              "mas makulay",
+              "mas mura",
+              "mas madikit ito sa papel at karton"
+            ],
+            "correct_answer": "hindi ito dinadaluyan ng kuryente"
+          },
+          {
+            "question": "Anong splice ang pinakamatibay sa paghila?",
+            "options": [
+              "Western Union",
+              "rat-tail",
+              "fixture",
+              "tap"
+            ],
+            "correct_answer": "Western Union"
+          },
+          {
+            "question": "Anong metal ang nasa loob ng karaniwang kawad?",
+            "options": [
+              "tanso",
+              "ginto",
+              "pilak",
+              "bakal na kalawangin"
+            ],
+            "correct_answer": "tanso"
+          },
+          {
+            "question": "Bakit hindi dapat basa ang kamay sa gawaing elektrikal?",
+            "options": [
+              "maaaring makuryente",
+              "madudulas lang",
+              "maaamoy",
+              "lalamig"
+            ],
+            "correct_answer": "maaaring makuryente"
+          },
+          {
+            "question": "Anong pliers ang may mahabang dulo para sa pagpupulupot?",
+            "options": [
+              "long-nose pliers",
+              "side-cutting pliers",
+              "martilyo",
+              "lagari"
+            ],
+            "correct_answer": "long-nose pliers"
+          },
+          {
+            "question": "Ano ang mangyayari kung maluwag ang splice?",
+            "options": [
+              "maaaring mag-init o magspark",
+              "lalakas ang kuryente",
+              "walang mangyayari",
+              "liliwanag nang husto ang lahat ng ilaw"
+            ],
+            "correct_answer": "maaaring mag-init o magspark"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Awtoridad: magulang, guro, punong-guro, pulis, barangay, traffic enforcer\n- Sumunod sa makatwirang utos · po at opo · makinig · magtanong nang magalang\n- Hindi sang-ayon? Sabihin nang mahinahon · mapanganib na utos? Sabihin sa magulang\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang awtoridad sa loob ng silid-aralan?",
+            "options": [
+              "guro",
+              "kaklase",
+              "bisita",
+              "tindero sa kantina"
+            ],
+            "correct_answer": "guro"
+          },
+          {
+            "question": "Paano igalang ang mga kagawad ng barangay?",
+            "options": [
+              "sumunod sa tuntunin ng barangay",
+              "balewalain sila",
+              "pagtawanan sila",
+              "sirain ang paskil nila sa pader"
+            ],
+            "correct_answer": "sumunod sa tuntunin ng barangay"
+          },
+          {
+            "question": "Pinahinto ka ng traffic enforcer sa tawiran. Ano ang gagawin?",
+            "options": [
+              "Huminto at maghintay",
+              "Tumakbo",
+              "Sumigaw",
+              "Tumawid pa rin nang mabilis"
+            ],
+            "correct_answer": "Huminto at maghintay"
+          },
+          {
+            "question": "Ano ang tamang gawin kapag hindi sang-ayon sa utos ng magulang?",
+            "options": [
+              "Kausapin sila nang mahinahon",
+              "Magdabog",
+              "Sumagot nang pabalang",
+              "Umalis ng bahay nang walang paalam"
+            ],
+            "correct_answer": "Kausapin sila nang mahinahon"
+          },
+          {
+            "question": "Bakit iginagalang ang mga awtoridad?",
+            "options": [
+              "pinapanatili nila ang kaayusan",
+              "mayayaman sila",
+              "sikat sila",
+              "matatangkad at malalakas sila"
+            ],
+            "correct_answer": "pinapanatili nila ang kaayusan"
+          },
+          {
+            "question": "Alin ang paggalang sa punong-guro?",
+            "options": [
+              "Bumati ng \"Magandang umaga po\"",
+              "Lampasan siya",
+              "Tawagin siyang \"Hoy\"",
+              "Magkunwaring hindi siya nakita"
+            ],
+            "correct_answer": "Bumati ng \"Magandang umaga po\""
+          },
+          {
+            "question": "May estrangherong nagsabing pulis siya at pinasasama ka. Ano ang gagawin?",
+            "options": [
+              "Huwag sumama at sabihin sa magulang",
+              "Sumama agad",
+              "Ibigay ang address",
+              "Ilihim ito"
+            ],
+            "correct_answer": "Huwag sumama at sabihin sa magulang"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang gumagalang sa awtoridad?",
+            "options": [
+              "magulo ang pamayanan",
+              "mas aayos ang lahat",
+              "walang epekto",
+              "mas magiging ligtas ang lahat ng tao"
+            ],
+            "correct_answer": "magulo ang pamayanan"
+          },
+          {
+            "question": "Alin ang HINDI paggalang sa awtoridad?",
+            "options": [
+              "Lumabag sa curfew",
+              "Sumunod sa guro",
+              "Makinig sa magulang",
+              "Gumamit ng po at opo"
+            ],
+            "correct_answer": "Lumabag sa curfew"
+          },
+          {
+            "question": "Paano magtanong nang magalang sa guro?",
+            "options": [
+              "Itaas ang kamay at magsabi ng \"Ma'am, puwede po bang magtanong?\"",
+              "Sumigaw ng tanong",
+              "Sumabat habang nagsasalita siya",
+              "Huwag na lang magtanong"
+            ],
+            "correct_answer": "Itaas ang kamay at magsabi ng \"Ma'am, puwede po bang magtanong?\""
+          },
+          {
+            "question": "Ano ang tungkulin ng traffic enforcer?",
+            "options": [
+              "ayusin ang daloy ng trapiko",
+              "magturo sa paaralan",
+              "magluto",
+              "maglinis ng bahay"
+            ],
+            "correct_answer": "ayusin ang daloy ng trapiko"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"makatwirang utos\"?",
+            "options": [
+              "utos na tama at ligtas",
+              "utos na mapanganib",
+              "utos ng estranghero",
+              "utos na labag sa batas"
+            ],
+            "correct_answer": "utos na tama at ligtas"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- Accompaniment supports the **melody**\n- **Ostinato** = repeated pattern · **Drone** = held note · **Chord** = 3+ notes together\n- I = do-mi-sol · V = sol-ti-re · steady beat · softer than the melody\n\nKeep playing! 🌟",
+        "quiz": [
+          {
+            "question": "Which part of a song do you usually sing?",
+            "options": [
+              "melody",
+              "accompaniment",
+              "drone",
+              "rest"
+            ],
+            "correct_answer": "melody"
+          },
+          {
+            "question": "A short pattern repeated again and again is a ___.",
+            "options": [
+              "ostinato",
+              "drone",
+              "chord",
+              "solo"
+            ],
+            "correct_answer": "ostinato"
+          },
+          {
+            "question": "One long note held under a song is a ___.",
+            "options": [
+              "drone",
+              "ostinato",
+              "melody",
+              "rest"
+            ],
+            "correct_answer": "drone"
+          },
+          {
+            "question": "How many notes make a basic chord?",
+            "options": [
+              "3 or more",
+              "1",
+              "2 only",
+              "10"
+            ],
+            "correct_answer": "3 or more"
+          },
+          {
+            "question": "Which is the I chord in C?",
+            "options": [
+              "do-mi-sol",
+              "sol-ti-re",
+              "re-fa-la",
+              "fa-la-do"
+            ],
+            "correct_answer": "do-mi-sol"
+          },
+          {
+            "question": "Which is the V chord in C?",
+            "options": [
+              "sol-ti-re",
+              "do-mi-sol",
+              "mi-sol-ti",
+              "la-do-mi"
+            ],
+            "correct_answer": "sol-ti-re"
+          },
+          {
+            "question": "Why should accompaniment be softer than the melody?",
+            "options": [
+              "so the singer can be heard",
+              "so no one hears it",
+              "so the song is shorter and ends sooner",
+              "so the beat stops"
+            ],
+            "correct_answer": "so the singer can be heard"
+          },
+          {
+            "question": "Which instrument can play chords?",
+            "options": [
+              "ukulele",
+              "triangle",
+              "whistle",
+              "claves"
+            ],
+            "correct_answer": "ukulele"
+          },
+          {
+            "question": "What does a steady beat do for a song?",
+            "options": [
+              "keeps everyone together",
+              "makes it messy",
+              "stops the singer",
+              "changes the lyrics of the song"
+            ],
+            "correct_answer": "keeps everyone together"
+          },
+          {
+            "question": "Which group is a Filipino string ensemble?",
+            "options": [
+              "rondalla",
+              "marching band",
+              "orchestra bells",
+              "drum corps"
+            ],
+            "correct_answer": "rondalla"
+          },
+          {
+            "question": "A tambourine plays \"tap-tap-shake\" all through a song. This is ___.",
+            "options": [
+              "an ostinato",
+              "a melody",
+              "a drone",
+              "a chord"
+            ],
+            "correct_answer": "an ostinato"
+          },
+          {
+            "question": "What makes a song sound fuller?",
+            "options": [
+              "adding an accompaniment",
+              "removing the beat",
+              "singing off-key",
+              "stopping halfway through the song"
+            ],
+            "correct_answer": "adding an accompaniment"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-03",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Words with Blends (CVCC and CCVC)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word begins with the blend \"fr\"?",
+          "options": [
+            "frog",
+            "fog",
+            "rug",
+            "fun"
+          ],
+          "correct_answer": "frog"
+        },
+        {
+          "tier": 1,
+          "question": "Which word ends with the blend \"nd\"?",
+          "options": [
+            "hand",
+            "hat",
+            "hen",
+            "had"
+          ],
+          "correct_answer": "hand"
+        },
+        {
+          "tier": 2,
+          "question": "Add a letter to \"lip\" to make a CCVC word. Which is it?",
+          "options": [
+            "slip",
+            "lips",
+            "lap",
+            "lid"
+          ],
+          "correct_answer": "slip"
+        },
+        {
+          "tier": 2,
+          "question": "Which word fits? \"I can ___ in the pool.\"",
+          "options": [
+            "swim",
+            "sim",
+            "wim",
+            "swam it"
+          ],
+          "correct_answer": "swim"
+        },
+        {
+          "tier": 3,
+          "question": "Which word has a blend at the START and at the END?",
+          "options": [
+            "stamp",
+            "camps",
+            "step",
+            "lamp"
+          ],
+          "correct_answer": "stamp"
+        },
+        {
+          "tier": 3,
+          "question": "Change one letter in \"crab\" to make a word that means \"to take hold of something fast.\"",
+          "options": [
+            "grab",
+            "crib",
+            "crop",
+            "club"
+          ],
+          "correct_answer": "grab"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Missing Numbers, Odd and Even",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "3 × ? = 15. What is the missing number?",
+          "options": [
+            "5",
+            "3",
+            "12",
+            "18"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 1,
+          "question": "Is 9 odd or even?",
+          "options": [
+            "odd",
+            "even",
+            "both"
+          ],
+          "correct_answer": "odd"
+        },
+        {
+          "tier": 2,
+          "question": "? ÷ 2 = 6. What is the missing number?",
+          "options": [
+            "12",
+            "3",
+            "8",
+            "4"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 2,
+          "question": "Which number is EVEN?",
+          "options": [
+            "14",
+            "13",
+            "15",
+            "11"
+          ],
+          "correct_answer": "14"
+        },
+        {
+          "tier": 3,
+          "question": "A bag of candies is shared by 4 kids. Each kid gets 5. How many candies were in the bag?",
+          "options": [
+            "20",
+            "9",
+            "1",
+            "15"
+          ],
+          "correct_answer": "20"
+        },
+        {
+          "tier": 3,
+          "question": "Ben has 7 socks. Can he make pairs with none left over?",
+          "options": [
+            "No, 1 sock is left",
+            "Yes, all in pairs",
+            "Yes, 2 are left"
+          ],
+          "correct_answer": "No, 1 sock is left"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Mga Salitang May Klaster (KKP)",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling salita ang may klaster?",
+          "options": [
+            "prutas",
+            "puno",
+            "bahay",
+            "mesa"
+          ],
+          "correct_answer": "prutas"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang klaster sa salitang \"tren\"?",
+          "options": [
+            "tr",
+            "en",
+            "te",
+            "rn"
+          ],
+          "correct_answer": "tr"
+        },
+        {
+          "tier": 2,
+          "question": "Buuin: \"Sumakay kami ng ___ papuntang Maynila.\"",
+          "options": [
+            "bus",
+            "bas",
+            "bos"
+          ],
+          "correct_answer": "bus"
+        },
+        {
+          "tier": 2,
+          "question": "Aling salita ang may klaster na \"pl\"?",
+          "options": [
+            "plato",
+            "palayok",
+            "lapis",
+            "pula"
+          ],
+          "correct_answer": "plato"
+        },
+        {
+          "tier": 3,
+          "question": "Ilang klaster ang nasa salitang \"drama\"?",
+          "options": [
+            "isa",
+            "dalawa",
+            "tatlo",
+            "wala"
+          ],
+          "correct_answer": "isa"
+        },
+        {
+          "tier": 3,
+          "question": "Aling pangungusap ang may DALAWANG salitang may klaster?",
+          "options": [
+            "May prutas sa plato.",
+            "May saging sa mesa.",
+            "Ang bata ay masaya.",
+            "Kumain ako ng kanin."
+          ],
+          "correct_answer": "May prutas sa plato."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Ramps, Pulleys and Wedges",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which simple machine is a slanted path, like a slide?",
+          "options": [
+            "ramp",
+            "pulley",
+            "wedge"
+          ],
+          "correct_answer": "ramp"
+        },
+        {
+          "tier": 1,
+          "question": "A flag goes up a pole when you pull a rope down. Which machine helps?",
+          "options": [
+            "pulley",
+            "ramp",
+            "wedge"
+          ],
+          "correct_answer": "pulley"
+        },
+        {
+          "tier": 2,
+          "question": "Which tool is a wedge?",
+          "options": [
+            "an axe",
+            "a slide",
+            "a flagpole rope",
+            "a wheelchair path"
+          ],
+          "correct_answer": "an axe"
+        },
+        {
+          "tier": 2,
+          "question": "Why do stores have ramps beside the stairs?",
+          "options": [
+            "to help carts and wheelchairs go up",
+            "to make the stairs look longer and nicer",
+            "to keep the floor wet",
+            "to hold the store's flag"
+          ],
+          "correct_answer": "to help carts and wheelchairs go up"
+        },
+        {
+          "tier": 3,
+          "question": "A long, gentle ramp and a short, steep ramp go to the same truck. Which is EASIER for pushing a heavy box?",
+          "options": [
+            "the long, gentle ramp",
+            "the short, steep ramp",
+            "both are just the same"
+          ],
+          "correct_answer": "the long, gentle ramp"
+        },
+        {
+          "tier": 3,
+          "question": "Lola wants to lift a pail of water up from a deep well. Which machine helps MOST?",
+          "options": [
+            "a pulley with a rope",
+            "a wedge",
+            "a toy slide in the park"
+          ],
+          "correct_answer": "a pulley with a rope"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Mga Paraan ng Pakikilahok sa Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pakikilahok sa komunidad?",
+          "options": [
+            "paglilinis ng kalye",
+            "paglalaro sa gabi",
+            "pagtulog nang maaga"
+          ],
+          "correct_answer": "paglilinis ng kalye"
+        },
+        {
+          "tier": 1,
+          "question": "Saan nagpupulong ang mga tao sa komunidad para magplano?",
+          "options": [
+            "sa barangay hall",
+            "sa ilalim ng kama",
+            "sa loob ng kotse"
+          ],
+          "correct_answer": "sa barangay hall"
+        },
+        {
+          "tier": 2,
+          "question": "May tree planting ang barangay sa Sabado. Ano ang magagawa mo?",
+          "options": [
+            "Sumama at tumulong magtanim",
+            "Manood lang ng TV buong araw sa bahay",
+            "Sirain ang mga punla"
+          ],
+          "correct_answer": "Sumama at tumulong magtanim"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mabuti ang pakikilahok sa komunidad?",
+          "options": [
+            "Gumaganda ang ating lugar",
+            "Dumarami ang basura sa kalye",
+            "Nag-aaway ang magkakapitbahay"
+          ],
+          "correct_answer": "Gumaganda ang ating lugar"
+        },
+        {
+          "tier": 3,
+          "question": "Bata ka pa. Alin ang KAYA mong gawin para sa komunidad?",
+          "options": [
+            "Itapon ang basura sa tamang lalagyan",
+            "Magmaneho ng malaking trak ng basura sa kalye",
+            "Mamuno sa pulong ng barangay"
+          ],
+          "correct_answer": "Itapon ang basura sa tamang lalagyan"
+        },
+        {
+          "tier": 3,
+          "question": "May donation drive para sa nasunugan. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Magbigay ng lumang damit na maayos pa",
+            "Itago ang lahat ng gamit mo",
+            "Pagtawanan ang mga nasunugan"
+          ],
+          "correct_answer": "Magbigay ng lumang damit na maayos pa"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Being Kind Online",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which message is KIND?",
+          "options": [
+            "Great job on your drawing!",
+            "Your drawing is so ugly, start over!",
+            "Nobody likes you!"
+          ],
+          "correct_answer": "Great job on your drawing!"
+        },
+        {
+          "tier": 1,
+          "question": "Someone sends you mean messages online. Who should you tell?",
+          "options": [
+            "a parent or teacher",
+            "nobody at all",
+            "a stranger you met online"
+          ],
+          "correct_answer": "a parent or teacher"
+        },
+        {
+          "tier": 2,
+          "question": "Before you post a photo of your friend, what should you do?",
+          "options": [
+            "Ask your friend first",
+            "Post it right away",
+            "Add a funny mean caption"
+          ],
+          "correct_answer": "Ask your friend first"
+        },
+        {
+          "tier": 2,
+          "question": "A good rule online is to say only things you would say ___.",
+          "options": [
+            "face to face",
+            "very loudly",
+            "to strangers only"
+          ],
+          "correct_answer": "face to face"
+        },
+        {
+          "tier": 3,
+          "question": "Your classmate posts a sad message. What is the KINDEST reply?",
+          "options": [
+            "I'm here if you want to talk.",
+            "Stop being sad, it's boring.",
+            "Ha ha, that's so funny!"
+          ],
+          "correct_answer": "I'm here if you want to talk."
+        },
+        {
+          "tier": 3,
+          "question": "A group chat starts making fun of one kid. What should you do?",
+          "options": [
+            "Don't join in and tell an adult",
+            "Add more funny jokes about the kid",
+            "Share the chat with more kids"
+          ],
+          "correct_answer": "Don't join in and tell an adult"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikilahok ng Pamilya sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ipinapakita ng pamilyang tumutulong sa pamayanan?",
+          "options": [
+            "pananagutan",
+            "katamaran",
+            "pagmamataas"
+          ],
+          "correct_answer": "pananagutan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang gawain ng pamilya para sa pamayanan?",
+          "options": [
+            "paglilinis ng harap ng bahay",
+            "pagtatapon ng basura sa ilog",
+            "pag-iingay sa hatinggabi"
+          ],
+          "correct_answer": "paglilinis ng harap ng bahay"
+        },
+        {
+          "tier": 2,
+          "question": "May bayanihan sa inyong lugar. Paano makatutulong ang pamilya mo?",
+          "options": [
+            "Sumali at magdala ng pagkain",
+            "Magkulong lang sa loob ng bahay",
+            "Pagtawanan ang mga tumutulong"
+          ],
+          "correct_answer": "Sumali at magdala ng pagkain"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalagang sumunod ang pamilya sa iskedyul ng pagkolekta ng basura?",
+          "options": [
+            "Para malinis ang pamayanan",
+            "Para dumami ang langaw sa kalye",
+            "Para mapagalitan ang kapitbahay"
+          ],
+          "correct_answer": "Para malinis ang pamayanan"
+        },
+        {
+          "tier": 3,
+          "question": "Nagkasakit ang matandang kapitbahay. Ano ang PINAKAMABUTING gawin ng pamilya?",
+          "options": [
+            "Dalawin at alukin ng tulong",
+            "Huwag na lang siyang pansinin",
+            "Ipagkalat sa lahat na may sakit siya"
+          ],
+          "correct_answer": "Dalawin at alukin ng tulong"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatutulong ang batang tulad mo sa proyekto ng pamilya para sa pamayanan?",
+          "options": [
+            "Gawin nang masaya ang maliit na bahagi",
+            "Umiyak para hindi na tumulong",
+            "Itago ang mga gamit sa paglilinis"
+          ],
+          "correct_answer": "Gawin nang masaya ang maliit na bahagi"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-02-21",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Making a Timeline",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Mia was born in 2016, started school in 2022 and moved in 2019. Which event goes in the middle of her timeline?",
+          "options": [
+            "moved in 2019",
+            "born in 2016",
+            "started school in 2022",
+            "none of them, they all go at the end"
+          ],
+          "correct_answer": "moved in 2019"
+        },
+        {
+          "tier": 1,
+          "question": "A timeline shows 1898 then 1946. Which word fits between the events?",
+          "options": [
+            "later",
+            "before",
+            "earlier",
+            "long before that, in ancient times"
+          ],
+          "correct_answer": "later"
+        },
+        {
+          "tier": 2,
+          "question": "Which detail does NOT belong on a timeline label?",
+          "options": [
+            "a long description of how everyone felt",
+            "the year",
+            "a short event name",
+            "a few key words about the event"
+          ],
+          "correct_answer": "a long description of how everyone felt"
+        },
+        {
+          "tier": 2,
+          "question": "Why must timeline spaces be evenly measured?",
+          "options": [
+            "so the gaps show how much time passed",
+            "so it looks colorful",
+            "so it uses more paper",
+            "so the title fits on the very top line"
+          ],
+          "correct_answer": "so the gaps show how much time passed"
+        },
+        {
+          "tier": 3,
+          "question": "Which events would you put on a \"Life of a Butterfly\" timeline?",
+          "options": [
+            "egg, caterpillar, pupa, butterfly",
+            "red, blue, green, yellow",
+            "Monday, rainy, happy, school",
+            "rice, fish, bread and some milk"
+          ],
+          "correct_answer": "egg, caterpillar, pupa, butterfly"
+        },
+        {
+          "tier": 3,
+          "question": "You forgot one event from 2020 on a timeline that goes 2018, 2021, 2023. Where should it go?",
+          "options": [
+            "between 2018 and 2021",
+            "after 2023",
+            "before 2018",
+            "between 2021 and 2023, near the end"
+          ],
+          "correct_answer": "between 2018 and 2021"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Decimals on a Number Line",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which decimal is 3 tenths less than 1?",
+          "options": [
+            "0.7",
+            "1.3",
+            "0.3",
+            "1.03"
+          ],
+          "correct_answer": "0.7"
+        },
+        {
+          "tier": 1,
+          "question": "A number line from 0 to 2 is split into tenths. How many tenths are there in all?",
+          "options": [
+            "20",
+            "10",
+            "2",
+            "200"
+          ],
+          "correct_answer": "20"
+        },
+        {
+          "tier": 2,
+          "question": "Which decimal is halfway between 0.4 and 0.6?",
+          "options": [
+            "0.5",
+            "0.10",
+            "1.0",
+            "0.45 or 0.55, they are the same"
+          ],
+          "correct_answer": "0.5"
+        },
+        {
+          "tier": 2,
+          "question": "Ana ran 2.6 km and Ben ran 2.4 km. Who ran farther, and by how much?",
+          "options": [
+            "Ana, by 0.2 km",
+            "Ben, by 0.2 km",
+            "Ana, by 2 km",
+            "they ran the same distance"
+          ],
+          "correct_answer": "Ana, by 0.2 km"
+        },
+        {
+          "tier": 3,
+          "question": "Which number rounds to 6?",
+          "options": [
+            "5.7",
+            "5.2",
+            "6.5",
+            "6.9 or 5.4, both round to 6"
+          ],
+          "correct_answer": "5.7"
+        },
+        {
+          "tier": 3,
+          "question": "Which decimal is NOT between 3 and 4?",
+          "options": [
+            "4.3",
+            "3.3",
+            "3.8",
+            "3.1"
+          ],
+          "correct_answer": "4.3"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Kuwentong Kababalaghan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pinakamainam na simula ng kuwentong kababalaghan?",
+          "options": [
+            "Isang gabing madilim, may narinig na kaluskos sa lumang puno...",
+            "Kahapon, bumili ako ng tinapay.",
+            "Ang mangga ay prutas na matamis.",
+            "Si Ana ay may bagong sapatos para sa paaralan."
+          ],
+          "correct_answer": "Isang gabing madilim, may narinig na kaluskos sa lumang puno..."
+        },
+        {
+          "tier": 1,
+          "question": "Sa isang kuwento, nawala ang batang sumira sa punso. Ano ang aral nito?",
+          "options": [
+            "igalang ang kalikasan",
+            "sirain ang lahat ng punso",
+            "maglaro sa gabi nang walang paalam",
+            "huwag maniwala sa magulang kahit kailan"
+          ],
+          "correct_answer": "igalang ang kalikasan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pagkakaiba ng kuwentong kababalaghan at alamat?",
+          "options": [
+            "ang kababalaghan ay tungkol sa hiwaga; ang alamat ay tungkol sa pinagmulan",
+            "pareho silang totoong nangyari",
+            "ang alamat ay laging may kapre",
+            "ang kababalaghan ay laging tungkol sa pinya"
+          ],
+          "correct_answer": "ang kababalaghan ay tungkol sa hiwaga; ang alamat ay tungkol sa pinagmulan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit madalas sa gabi nangyayari ang kuwentong kababalaghan?",
+          "options": [
+            "mas madilim at mas nakakakaba",
+            "dahil walang pasok",
+            "dahil kumakain ang tao",
+            "dahil maraming tao sa labas tuwing gabi"
+          ],
+          "correct_answer": "mas madilim at mas nakakakaba"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pang-uring angkop sa kuwentong kababalaghan?",
+          "options": [
+            "nakakikilabot",
+            "nakakatawa",
+            "nakakabusog",
+            "nakakaantok tuwing hapon"
+          ],
+          "correct_answer": "nakakikilabot"
+        },
+        {
+          "tier": 3,
+          "question": "Paano dapat tingnan ang mga nilalang sa kuwentong kababalaghan?",
+          "options": [
+            "bilang bahagi ng ating kultura at paniniwala",
+            "bilang totoong kapitbahay",
+            "bilang mga bagong kaibigan sa paaralan",
+            "bilang mga hayop na binibili at ibinebenta sa palengke tuwing Linggo"
+          ],
+          "correct_answer": "bilang bahagi ng ating kultura at paniniwala"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Weather Instruments",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A barometer reading drops quickly all morning. What should a farmer expect?",
+          "options": [
+            "stormy or rainy weather soon",
+            "a very dry, sunny week",
+            "snow on the rice fields",
+            "nothing, barometers do not predict weather"
+          ],
+          "correct_answer": "stormy or rainy weather soon"
+        },
+        {
+          "tier": 1,
+          "question": "The hygrometer shows 90%. How will the air feel?",
+          "options": [
+            "very humid and sticky",
+            "very dry",
+            "icy cold",
+            "like a desert at noon"
+          ],
+          "correct_answer": "very humid and sticky"
+        },
+        {
+          "tier": 2,
+          "question": "Which pair of tools both give information about wind?",
+          "options": [
+            "wind sock and anemometer",
+            "barometer and rain gauge",
+            "thermometer and hygrometer",
+            "ruler and scale"
+          ],
+          "correct_answer": "wind sock and anemometer"
+        },
+        {
+          "tier": 2,
+          "question": "Why do airports use wind socks?",
+          "options": [
+            "pilots need to know wind direction and strength",
+            "to dry clothes",
+            "to decorate the runway",
+            "to measure the rain on the runway"
+          ],
+          "correct_answer": "pilots need to know wind direction and strength"
+        },
+        {
+          "tier": 3,
+          "question": "A weather watcher reads the tools at 8 AM one day and 4 PM the next. What is the problem?",
+          "options": [
+            "the readings cannot be compared fairly",
+            "the tools will break",
+            "nothing is wrong",
+            "the tools only work at night"
+          ],
+          "correct_answer": "the readings cannot be compared fairly"
+        },
+        {
+          "tier": 3,
+          "question": "Which tool would help you decide if laundry will dry fast today?",
+          "options": [
+            "hygrometer",
+            "barometer",
+            "wind vane only",
+            "compass"
+          ],
+          "correct_answer": "hygrometer"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Likas na Yaman ng Bansa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit kilala ang Palawan sa yamang tubig?",
+          "options": [
+            "mayaman ito sa isda, korales at perlas",
+            "dahil marami itong mall",
+            "dahil malamig dito buong taon",
+            "dahil wala itong dagat sa paligid at puro bundok lang ang makikita"
+          ],
+          "correct_answer": "mayaman ito sa isda, korales at perlas"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang nangyayari sa korales kapag gumamit ng cyanide sa pangingisda?",
+          "options": [
+            "namamatay ang korales",
+            "lumalaki ang korales",
+            "dumarami ang korales",
+            "walang nangyayari sa korales"
+          ],
+          "correct_answer": "namamatay ang korales"
+        },
+        {
+          "tier": 2,
+          "question": "Anong likas na yaman ang pinagkukunan ng ginto at tanso sa Benguet?",
+          "options": [
+            "yamang mineral",
+            "yamang tubig",
+            "yamang gubat",
+            "yamang dagat sa baybayin"
+          ],
+          "correct_answer": "yamang mineral"
+        },
+        {
+          "tier": 2,
+          "question": "Paano nakatutulong ang kagubatan sa pagpigil ng baha?",
+          "options": [
+            "sinisipsip ng ugat ng puno ang tubig",
+            "pinapainit nito ang lupa",
+            "pinapabilis nito ang agos ng ilog",
+            "walang naitutulong ang kagubatan sa baha"
+          ],
+          "correct_answer": "sinisipsip ng ugat ng puno ang tubig"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang wastong pangangalaga sa yamang gubat?",
+          "options": [
+            "magtanim ng bagong puno kapalit ng pinutol",
+            "putulin ang lahat ng puno para sa kahoy",
+            "sunugin ang gubat para gawing bukid",
+            "hayaan ang illegal logging sa bundok"
+          ],
+          "correct_answer": "magtanim ng bagong puno kapalit ng pinutol"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang likas na yaman sa kabuhayan ng mga Pilipino?",
+          "options": [
+            "dito kumukuha ng pagkain at hanapbuhay ang marami",
+            "dahil maganda lang itong tingnan",
+            "dahil walang kinalaman ito sa trabaho",
+            "dahil para lang ito sa mga turistang dumadalaw tuwing bakasyon"
+          ],
+          "correct_answer": "dito kumukuha ng pagkain at hanapbuhay ang marami"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Loops: Repeating Blocks",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"repeat 3: [move 10, turn 120]\" — What shape does it draw?",
+          "options": [
+            "triangle",
+            "square",
+            "circle",
+            "star"
+          ],
+          "correct_answer": "triangle"
+        },
+        {
+          "tier": 1,
+          "question": "\"repeat 2: [repeat 3: clap]\" — How many claps in all?",
+          "options": [
+            "6",
+            "5",
+            "3",
+            "2"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 2,
+          "question": "A sprite should blink its eyes the whole game. What is the best code?",
+          "options": [
+            "forever: [blink, wait 1 second]",
+            "repeat 1: blink",
+            "blink once and stop",
+            "no code is needed because sprites blink by themselves"
+          ],
+          "correct_answer": "forever: [blink, wait 1 second]"
+        },
+        {
+          "tier": 2,
+          "question": "Your loop draws a square but it looks open. Which is the likely bug?",
+          "options": [
+            "the repeat number is 3, not 4",
+            "the sprite color is wrong",
+            "the background is blue",
+            "the sound is turned off and the speaker is unplugged"
+          ],
+          "correct_answer": "the repeat number is 3, not 4"
+        },
+        {
+          "tier": 3,
+          "question": "Which task needs a loop the most?",
+          "options": [
+            "drawing a fence with 20 posts",
+            "saying hello once",
+            "changing the background one time",
+            "picking a sprite color"
+          ],
+          "correct_answer": "drawing a fence with 20 posts"
+        },
+        {
+          "tier": 3,
+          "question": "\"repeat 5: [move 20 steps]\" then \"move 10 steps\". How far in all?",
+          "options": [
+            "110 steps",
+            "100 steps",
+            "30 steps",
+            "25 steps"
+          ],
+          "correct_answer": "110 steps"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Paglilinis ng Bahay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit nagpapagpag muna bago magwalis?",
+          "options": [
+            "para ang nahulog na alikabok ay mawalis din",
+            "para lumipad ang alikabok sa labas",
+            "para mapagod agad",
+            "walang dahilan, pareho lang kahit ano ang una"
+          ],
+          "correct_answer": "para ang nahulog na alikabok ay mawalis din"
+        },
+        {
+          "tier": 1,
+          "question": "Basa at may putik ang sahig. Alin ang tamang gamitin?",
+          "options": [
+            "mop at balde ng tubig",
+            "walis tingting",
+            "duster",
+            "kalaykay sa bakuran"
+          ],
+          "correct_answer": "mop at balde ng tubig"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat gawin sa nabubulok na basura?",
+          "options": [
+            "ilagay sa compost o tamang lalagyan",
+            "ihalo sa plastik",
+            "itapon sa kanal",
+            "ilagay sa ilalim ng kama hanggang mapuno ang kuwarto"
+          ],
+          "correct_answer": "ilagay sa compost o tamang lalagyan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit ibinabalik ang kagamitan sa lalagyan pagkatapos maglinis?",
+          "options": [
+            "para madaling hanapin at hindi masira",
+            "para mawala",
+            "para makalat",
+            "para may matisod na kapatid habang naglalakad sa sala"
+          ],
+          "correct_answer": "para madaling hanapin at hindi masira"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang tamang pagkakasunod-sunod?",
+          "options": [
+            "ayusin, pagpagin, walisin, punasan",
+            "punasan, walisin, ayusin, pagpagin",
+            "walisin, ayusin, punasan, pagpagin",
+            "pagpagin, punasan, ayusin, walisin"
+          ],
+          "correct_answer": "ayusin, pagpagin, walisin, punasan"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang maaaring mangyari kung marumi ang bahay?",
+          "options": [
+            "dumami ang ipis, daga at sakit",
+            "mas lumamig ang bahay",
+            "mas dumami ang bisita",
+            "mas sumaya ang buong pamilya araw-araw"
+          ],
+          "correct_answer": "dumami ang ipis, daga at sakit"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Matipid",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "May ₱100 ka mula kay Lola. Ano ang pinakamatipid na gawin?",
+          "options": [
+            "itabi ang bahagi sa alkansiya at gastusin lang ang kailangan",
+            "gastusin lahat sa kendi ngayon din",
+            "ipahiram sa lahat ng kaibigan",
+            "itapon ang barya"
+          ],
+          "correct_answer": "itabi ang bahagi sa alkansiya at gastusin lang ang kailangan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang paraan ng pagtitipid ng tubig?",
+          "options": [
+            "gumamit ng baso sa pagmumumog",
+            "maligo nang isang oras",
+            "iwanang bukas ang gripo",
+            "maglaro ng hose sa bakuran araw-araw"
+          ],
+          "correct_answer": "gumamit ng baso sa pagmumumog"
+        },
+        {
+          "tier": 2,
+          "question": "Gusto mo ng bagong bag pero maayos pa ang luma. Ano ang matipid na pasya?",
+          "options": [
+            "gamitin pa ang lumang bag",
+            "bilhin agad ang bago",
+            "itapon ang luma",
+            "bumili ng dalawang bagong bag"
+          ],
+          "correct_answer": "gamitin pa ang lumang bag"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit sinasabing ang pagtitipid ay pagtulong din sa pamilya?",
+          "options": [
+            "mas may pera para sa pangangailangan ng lahat",
+            "dahil mas maraming gastos",
+            "dahil mas kaunti ang pagkain",
+            "walang kinalaman ito sa pamilya o sa pera ng magulang"
+          ],
+          "correct_answer": "mas may pera para sa pangangailangan ng lahat"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo magagamit muli ang lumang kuwaderno na may blangkong pahina?",
+          "options": [
+            "gamitin bilang scratch o drawing pad",
+            "itapon agad",
+            "sunugin",
+            "ibaon sa lupa sa likod ng bahay kasama ang lumang lapis"
+          ],
+          "correct_answer": "gamitin bilang scratch o drawing pad"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamatipid na baon?",
+          "options": [
+            "baong pagkain mula sa bahay",
+            "pagbili ng chichirya araw-araw",
+            "pagbili ng softdrinks tuwing recess",
+            "pagbili ng kendi tuwing uwian"
+          ],
+          "correct_answer": "baong pagkain mula sa bahay"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Health and Fitness Fads",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A video says: \"Drink only juice for 7 days to clean your body!\" Why is this a bad idea?",
+          "options": [
+            "the body needs protein, fats and other nutrients",
+            "juice is always poisonous",
+            "it makes you too strong",
+            "there is nothing wrong with it, so everyone should try it"
+          ],
+          "correct_answer": "the body needs protein, fats and other nutrients"
+        },
+        {
+          "tier": 1,
+          "question": "Which question should you ask before trying a fitness trend?",
+          "options": [
+            "Is it safe and backed by experts?",
+            "Is it popular this week?",
+            "Does it have a cool song?",
+            "Do famous people and my favorite singer like it?"
+          ],
+          "correct_answer": "Is it safe and backed by experts?"
+        },
+        {
+          "tier": 2,
+          "question": "A friend says skipping breakfast makes you smarter. What is true?",
+          "options": [
+            "breakfast gives energy to learn",
+            "skipping meals improves memory",
+            "breakfast makes you sleepy forever",
+            "only adults need breakfast"
+          ],
+          "correct_answer": "breakfast gives energy to learn"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the healthiest way to get fit?",
+          "options": [
+            "regular active play, good food and sleep",
+            "one pill a day",
+            "eating only one kind of fruit for the whole month",
+            "skipping meals"
+          ],
+          "correct_answer": "regular active play, good food and sleep"
+        },
+        {
+          "tier": 3,
+          "question": "A product promises: \"No exercise needed! Get strong while you sleep!\" What kind of claim is this?",
+          "options": [
+            "too good to be true",
+            "a proven fact",
+            "a doctor's advice",
+            "a school rule"
+          ],
+          "correct_answer": "too good to be true"
+        },
+        {
+          "tier": 3,
+          "question": "Why do fads become popular quickly?",
+          "options": [
+            "people share them online without checking",
+            "doctors require them",
+            "they are always safe",
+            "schools teach them in every class as a rule"
+          ],
+          "correct_answer": "people share them online without checking"
+        }
+      ]
+    }
+  }
+}

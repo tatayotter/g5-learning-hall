@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-07",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔄 English — Synonyms and Antonyms\n\n## 🤝 Synonyms\nWords that mean the **same** (or almost the same).\n- **big** = **large**\n- **happy** = **glad**\n- **fast** = **quick**\n\n## ↔️ Antonyms\nWords that mean the **opposite**.\n- **hot** ↔ **cold**\n- **up** ↔ **down**\n- **open** ↔ **close**\n\n## 💡 Easy Trick\n- **S**ynonym = **S**ame\n- **A**ntonym = **A**gainst (opposite)\n\n**Key words:** synonym, antonym, same, opposite",
+        "quiz": [
+          {
+            "question": "What is a synonym of \"big\"?",
+            "options": [
+              "large",
+              "small",
+              "tiny",
+              "short"
+            ],
+            "correct_answer": "large"
+          },
+          {
+            "question": "What is an antonym of \"hot\"?",
+            "options": [
+              "cold",
+              "warm",
+              "sunny",
+              "spicy"
+            ],
+            "correct_answer": "cold"
+          },
+          {
+            "question": "What is a synonym of \"happy\"?",
+            "options": [
+              "glad",
+              "sad",
+              "angry",
+              "sleepy"
+            ],
+            "correct_answer": "glad"
+          },
+          {
+            "question": "What is an antonym of \"up\"?",
+            "options": [
+              "down",
+              "over",
+              "high",
+              "top"
+            ],
+            "correct_answer": "down"
+          },
+          {
+            "question": "Synonyms are words that mean the ___.",
+            "options": [
+              "same",
+              "opposite",
+              "nothing",
+              "same sound but not the same meaning"
+            ],
+            "correct_answer": "same"
+          },
+          {
+            "question": "Antonyms are words that mean the ___.",
+            "options": [
+              "opposite",
+              "same",
+              "number",
+              "same thing in a different color"
+            ],
+            "correct_answer": "opposite"
+          },
+          {
+            "question": "What is a synonym of \"fast\"?",
+            "options": [
+              "quick",
+              "slow",
+              "late",
+              "lazy"
+            ],
+            "correct_answer": "quick"
+          },
+          {
+            "question": "What is an antonym of \"open\"?",
+            "options": [
+              "close",
+              "door",
+              "wide",
+              "push"
+            ],
+            "correct_answer": "close"
+          },
+          {
+            "question": "Which pair are synonyms?",
+            "options": [
+              "small and little",
+              "big and small",
+              "day and night",
+              "in and out"
+            ],
+            "correct_answer": "small and little"
+          },
+          {
+            "question": "Which pair are antonyms?",
+            "options": [
+              "wet and dry",
+              "glad and happy",
+              "big and large",
+              "quick and fast"
+            ],
+            "correct_answer": "wet and dry"
+          },
+          {
+            "question": "What is an antonym of \"full\"?",
+            "options": [
+              "empty",
+              "big",
+              "heavy",
+              "round"
+            ],
+            "correct_answer": "empty"
+          },
+          {
+            "question": "\"The cat is tiny.\" Which word means the same as tiny?",
+            "options": [
+              "small",
+              "huge",
+              "tall",
+              "long"
+            ],
+            "correct_answer": "small"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🕐 Mathematics — Telling Time: a.m. and p.m.\n\nA day has **24 hours**. The clock goes around **two times**! 🔄\n\n## 🌅 a.m.\nFrom **12 midnight** to **just before 12 noon**\n- 7:00 a.m. — eat breakfast 🍳\n- 9:00 a.m. — class time ✏️\n\n## 🌇 p.m.\nFrom **12 noon** to **just before 12 midnight**\n- 12:00 p.m. — lunch 🍱\n- 8:00 p.m. — bedtime 🛏️\n\n## 💡 Remember\n- **a.m.** = morning\n- **p.m.** = afternoon and night\n\n**Key words:** a.m., p.m., noon, midnight",
+        "quiz": [
+          {
+            "question": "Which is a morning time?",
+            "options": [
+              "7:00 a.m.",
+              "7:00 p.m.",
+              "9:00 p.m.",
+              "11:00 p.m."
+            ],
+            "correct_answer": "7:00 a.m."
+          },
+          {
+            "question": "Which is a night time?",
+            "options": [
+              "9:00 p.m.",
+              "9:00 a.m.",
+              "6:00 a.m.",
+              "10:00 a.m."
+            ],
+            "correct_answer": "9:00 p.m."
+          },
+          {
+            "question": "You eat breakfast at 6:30. Is it a.m. or p.m.?",
+            "options": [
+              "a.m.",
+              "p.m.",
+              "noon",
+              "neither one of them"
+            ],
+            "correct_answer": "a.m."
+          },
+          {
+            "question": "You go to bed at 8:00. Is it a.m. or p.m.?",
+            "options": [
+              "p.m.",
+              "a.m.",
+              "noon",
+              "morning"
+            ],
+            "correct_answer": "p.m."
+          },
+          {
+            "question": "What do we call 12:00 in the daytime?",
+            "options": [
+              "noon",
+              "midnight",
+              "morning",
+              "bedtime"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "What do we call 12:00 at night?",
+            "options": [
+              "midnight",
+              "noon",
+              "lunch",
+              "sunrise"
+            ],
+            "correct_answer": "midnight"
+          },
+          {
+            "question": "How many hours are in one day?",
+            "options": [
+              "24",
+              "12",
+              "60",
+              "7"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "School starts at 7:30. Is it a.m. or p.m.?",
+            "options": [
+              "a.m.",
+              "p.m.",
+              "midnight",
+              "it is both a.m. and p.m."
+            ],
+            "correct_answer": "a.m."
+          },
+          {
+            "question": "Which time is in the afternoon?",
+            "options": [
+              "3:00 p.m.",
+              "3:00 a.m.",
+              "5:00 a.m.",
+              "8:00 a.m."
+            ],
+            "correct_answer": "3:00 p.m."
+          },
+          {
+            "question": "a.m. means ___.",
+            "options": [
+              "morning",
+              "night",
+              "afternoon",
+              "lunch"
+            ],
+            "correct_answer": "morning"
+          },
+          {
+            "question": "We eat dinner at 6:00. Is it a.m. or p.m.?",
+            "options": [
+              "p.m.",
+              "a.m.",
+              "noon",
+              "early morning before sunrise"
+            ],
+            "correct_answer": "p.m."
+          },
+          {
+            "question": "Which comes first in a day?",
+            "options": [
+              "8:00 a.m.",
+              "8:00 p.m.",
+              "they are at the same time",
+              "neither"
+            ],
+            "correct_answer": "8:00 a.m."
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ↔️ Filipino — Magkasalungat\n\nAng **magkasalungat** ay mga salitang **magkaiba o kabaligtaran** ang kahulugan. 🔄\n\n## 📌 Mga Halimbawa\n- **mataas** ↔ **mababa**\n- **malaki** ↔ **maliit**\n- **mainit** ↔ **malamig**\n- **masaya** ↔ **malungkot**\n- **maaga** ↔ **huli**\n- **bukas** ↔ **sarado**\n\n## 💡 Tandaan\nNoong nakaraang linggo, natutuhan natin ang **magkasingkahulugan** (pareho ang kahulugan). Ngayon, **magkasalungat** naman (kabaligtaran)!\n\n**Mahahalagang salita:** magkasalungat, kabaligtaran",
+        "quiz": [
+          {
+            "question": "Ano ang kasalungat ng \"mataas\"?",
+            "options": [
+              "mababa",
+              "matangkad",
+              "malaki",
+              "mahaba"
+            ],
+            "correct_answer": "mababa"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"malaki\"?",
+            "options": [
+              "maliit",
+              "mataba",
+              "mabigat",
+              "malapad"
+            ],
+            "correct_answer": "maliit"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"mainit\"?",
+            "options": [
+              "malamig",
+              "maaraw",
+              "mainit-init",
+              "maalinsangan"
+            ],
+            "correct_answer": "malamig"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"masaya\"?",
+            "options": [
+              "malungkot",
+              "natutuwa",
+              "maligaya",
+              "nakangiti"
+            ],
+            "correct_answer": "malungkot"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng magkasalungat?",
+            "options": [
+              "kabaligtaran",
+              "pareho",
+              "magkamukha",
+              "magkapareho ang tunog"
+            ],
+            "correct_answer": "kabaligtaran"
+          },
+          {
+            "question": "Alin ang magkasalungat?",
+            "options": [
+              "maaga at huli",
+              "masaya at maligaya",
+              "maganda at marikit",
+              "malaki at malawak"
+            ],
+            "correct_answer": "maaga at huli"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"bukas\" (pinto)?",
+            "options": [
+              "sarado",
+              "malaki",
+              "maliwanag",
+              "malapad"
+            ],
+            "correct_answer": "sarado"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"mabilis\"?",
+            "options": [
+              "mabagal",
+              "matulin",
+              "maliksi",
+              "malakas"
+            ],
+            "correct_answer": "mabagal"
+          },
+          {
+            "question": "\"Mabigat ang bato.\" Ano ang kasalungat ng mabigat?",
+            "options": [
+              "magaan",
+              "malaki",
+              "matigas",
+              "makapal"
+            ],
+            "correct_answer": "magaan"
+          },
+          {
+            "question": "Alin ang HINDI magkasalungat?",
+            "options": [
+              "maganda at marikit",
+              "mataas at mababa",
+              "basa at tuyo",
+              "araw at gabi"
+            ],
+            "correct_answer": "maganda at marikit"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"marumi\"?",
+            "options": [
+              "malinis",
+              "maputik",
+              "madumi",
+              "mabaho"
+            ],
+            "correct_answer": "malinis"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"gabi\"?",
+            "options": [
+              "araw",
+              "dilim",
+              "buwan",
+              "bituin"
+            ],
+            "correct_answer": "araw"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ♨️ Science — Drying and Boiling (Water Turns to Vapor)\n\nLast week, water **froze** into ice and ice **melted** into water. Now, water can turn into a **gas** called **water vapor**! 💨\n\n## ☀️ Drying (Evaporation)\n- Wet clothes on a line **dry** in the sun\n- The water goes into the air as **vapor** — we can't see it!\n- **Heat** and **wind** make things dry **faster**\n\n## 🍲 Boiling\n- When water gets **very hot**, it **bubbles** — it is **boiling**\n- **Steam** rises from the pot\n- ⚠️ Steam is **hot**! Stay away.\n\n## 💡 Remember\n**Heat** turns **liquid water** into **water vapor (gas)**.\n\n**Key words:** evaporation, boiling, steam, water vapor",
+        "quiz": [
+          {
+            "question": "Where does the water in wet clothes go when they dry?",
+            "options": [
+              "into the air",
+              "into the ground",
+              "into the shirt",
+              "into the clothesline"
+            ],
+            "correct_answer": "into the air"
+          },
+          {
+            "question": "What makes wet clothes dry faster?",
+            "options": [
+              "sun and wind",
+              "rain",
+              "darkness",
+              "a cold room"
+            ],
+            "correct_answer": "sun and wind"
+          },
+          {
+            "question": "What do we call water that turns into a gas?",
+            "options": [
+              "water vapor",
+              "ice",
+              "snow",
+              "juice"
+            ],
+            "correct_answer": "water vapor"
+          },
+          {
+            "question": "What happens when water gets very hot in a pot?",
+            "options": [
+              "it boils",
+              "it freezes",
+              "it turns to ice",
+              "it turns into sand"
+            ],
+            "correct_answer": "it boils"
+          },
+          {
+            "question": "What rises from boiling water?",
+            "options": [
+              "steam",
+              "smoke",
+              "ice",
+              "sand"
+            ],
+            "correct_answer": "steam"
+          },
+          {
+            "question": "Why should you stay away from steam?",
+            "options": [
+              "it is very hot",
+              "it is cold",
+              "it is sticky",
+              "it smells like flowers"
+            ],
+            "correct_answer": "it is very hot"
+          },
+          {
+            "question": "Which dries faster?",
+            "options": [
+              "a shirt in the sun",
+              "a shirt in a dark box",
+              "a shirt in the rain",
+              "a shirt in a cold room"
+            ],
+            "correct_answer": "a shirt in the sun"
+          },
+          {
+            "question": "What turns water into vapor?",
+            "options": [
+              "heat",
+              "cold",
+              "ice",
+              "shade"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "A puddle disappears on a sunny day. Why?",
+            "options": [
+              "the water evaporates",
+              "a dog drank all of it",
+              "it froze",
+              "it turned into a rock"
+            ],
+            "correct_answer": "the water evaporates"
+          },
+          {
+            "question": "What do bubbles in a pot of water tell you?",
+            "options": [
+              "the water is boiling",
+              "the water is freezing",
+              "the water is cold",
+              "the pot is empty"
+            ],
+            "correct_answer": "the water is boiling"
+          },
+          {
+            "question": "Can we see water vapor in the air?",
+            "options": [
+              "no",
+              "yes, always",
+              "only at night",
+              "only when it is blue"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Water vapor is a ___.",
+            "options": [
+              "gas",
+              "solid",
+              "rock",
+              "plant"
+            ],
+            "correct_answer": "gas"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🎉 Makabansa — Mga Pagdiriwang sa Komunidad\n\nBawat **komunidad** ay may sariling **pagdiriwang**. Dito nagkakaisa ang mga tao! 🥳\n\n## 🎊 Mga Pagdiriwang\n- **Pista ng Bayan** — para sa **patron** ng lugar; may **handaan**, **parada** at **palaro**\n- **Araw ng Barangay** — kaarawan ng barangay\n- **Pista ng Ani** — pasasalamat sa **masaganang ani**\n- **Santacruzan / Flores de Mayo** — tuwing **Mayo**\n- **Pasko** at **Bagong Taon**\n\n## 💡 Bakit Mahalaga?\n- Nagkakaisa at nagtutulungan ang mga tao\n- Napapanatili ang **kultura** at **tradisyon**\n\n**Mahahalagang salita:** pagdiriwang, pista, komunidad, tradisyon",
+        "quiz": [
+          {
+            "question": "Ano ang ipinagdiriwang sa Pista ng Bayan?",
+            "options": [
+              "ang patron ng lugar",
+              "kaarawan ng guro",
+              "unang araw ng klase",
+              "pagbubukas ng bagong tindahan"
+            ],
+            "correct_answer": "ang patron ng lugar"
+          },
+          {
+            "question": "Ano ang karaniwang makikita sa pista?",
+            "options": [
+              "handaan at parada",
+              "pagsusulit",
+              "baha",
+              "tahimik na kalsada"
+            ],
+            "correct_answer": "handaan at parada"
+          },
+          {
+            "question": "Kailan ginaganap ang Flores de Mayo?",
+            "options": [
+              "Mayo",
+              "Disyembre",
+              "Enero",
+              "Agosto"
+            ],
+            "correct_answer": "Mayo"
+          },
+          {
+            "question": "Ano ang ipinagpapasalamat sa Pista ng Ani?",
+            "options": [
+              "masaganang ani",
+              "bagong kotse",
+              "bagong cellphone",
+              "bagong damit pang-eskwela"
+            ],
+            "correct_answer": "masaganang ani"
+          },
+          {
+            "question": "Ano ang Araw ng Barangay?",
+            "options": [
+              "kaarawan ng barangay",
+              "araw ng pasukan",
+              "araw ng bagyo",
+              "araw ng pagsusulit"
+            ],
+            "correct_answer": "kaarawan ng barangay"
+          },
+          {
+            "question": "Bakit mahalaga ang mga pagdiriwang?",
+            "options": [
+              "Nagkakaisa ang mga tao",
+              "Nag-aaway ang mga tao",
+              "Nagkakalat ang mga tao",
+              "Walang nagagawa ang mga tao"
+            ],
+            "correct_answer": "Nagkakaisa ang mga tao"
+          },
+          {
+            "question": "Paano ka makatutulong sa pista?",
+            "options": [
+              "tumulong sa paglilinis",
+              "magkalat",
+              "mag-ingay sa gabi",
+              "sirain ang dekorasyon"
+            ],
+            "correct_answer": "tumulong sa paglilinis"
+          },
+          {
+            "question": "Ano ang tawag sa nakaugaliang gawain ng komunidad?",
+            "options": [
+              "tradisyon",
+              "pagsusulit",
+              "takdang-aralin",
+              "laro sa cellphone"
+            ],
+            "correct_answer": "tradisyon"
+          },
+          {
+            "question": "Alin ang pagdiriwang tuwing Disyembre?",
+            "options": [
+              "Pasko",
+              "Flores de Mayo",
+              "Araw ng Kalayaan",
+              "Pista ng Ani"
+            ],
+            "correct_answer": "Pasko"
+          },
+          {
+            "question": "Ano ang dapat gawin pagkatapos ng handaan?",
+            "options": [
+              "maglinis",
+              "iwan ang kalat",
+              "magtapon sa kalye",
+              "matulog agad"
+            ],
+            "correct_answer": "maglinis"
+          },
+          {
+            "question": "Sino-sino ang nagdiriwang ng pista ng bayan?",
+            "options": [
+              "ang buong komunidad",
+              "isang tao lang",
+              "mga guro lang",
+              "mga hayop lang"
+            ],
+            "correct_answer": "ang buong komunidad"
+          },
+          {
+            "question": "Ano ang nararamdaman ng mga tao tuwing pista?",
+            "options": [
+              "saya",
+              "galit",
+              "takot",
+              "inis"
+            ],
+            "correct_answer": "saya"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# ⌨️ Computer — Typing Practice: Letters and Spaces\n\nThe **keyboard** helps us **type words**. Let's practice! 🖐️\n\n## 🔤 Letter Keys\nPress a letter key to type that letter. **a, b, c…**\n\n## ␣ Space Bar\nThe **long key** at the bottom. It puts a **space between words**.\n- *mycat* ❌ → *my cat* ✅\n\n## ⬆️ Shift Key\nHold **Shift** + a letter = **CAPITAL letter** (A, B, C)\n\n## ⌫ Backspace\nErases the letter **before** the blinking line.\n\n## ↵ Enter\nGoes to a **new line**.\n\n## 💡 Tips\n- Sit up straight 🪑\n- Use **both hands** 🙌\n- Type **slowly** and **carefully** first\n\n**Key words:** keyboard, space bar, shift, backspace, enter",
+        "quiz": [
+          {
+            "question": "Which key puts a space between words?",
+            "options": [
+              "space bar",
+              "Enter",
+              "Shift",
+              "Backspace"
+            ],
+            "correct_answer": "space bar"
+          },
+          {
+            "question": "Which key is the longest on the keyboard?",
+            "options": [
+              "space bar",
+              "Shift",
+              "letter A",
+              "Enter"
+            ],
+            "correct_answer": "space bar"
+          },
+          {
+            "question": "Which key helps make a capital letter?",
+            "options": [
+              "Shift",
+              "space bar",
+              "Backspace",
+              "Enter"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "Which key erases a letter?",
+            "options": [
+              "Backspace",
+              "Shift",
+              "space bar",
+              "letter Z"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "Which key takes you to a new line?",
+            "options": [
+              "Enter",
+              "Shift",
+              "space bar",
+              "letter Q"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Which is typed correctly?",
+            "options": [
+              "my dog",
+              "mydog",
+              "m ydog",
+              "myd og"
+            ],
+            "correct_answer": "my dog"
+          },
+          {
+            "question": "How should you sit when typing?",
+            "options": [
+              "straight",
+              "lying down",
+              "standing on the chair",
+              "slouched with your head on the desk"
+            ],
+            "correct_answer": "straight"
+          },
+          {
+            "question": "How many hands should you use to type?",
+            "options": [
+              "both",
+              "one",
+              "none",
+              "only your thumbs and toes"
+            ],
+            "correct_answer": "both"
+          },
+          {
+            "question": "You typed \"catt.\" Which key fixes it?",
+            "options": [
+              "Backspace",
+              "Shift",
+              "Enter",
+              "space bar"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "To type \"Ana\" with a capital A, what do you hold?",
+            "options": [
+              "Shift",
+              "Enter",
+              "space bar",
+              "Backspace"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "When you start typing, how should you type?",
+            "options": [
+              "slowly and carefully",
+              "as fast as you can",
+              "with your eyes closed",
+              "using only one finger"
+            ],
+            "correct_answer": "slowly and carefully"
+          },
+          {
+            "question": "What do we use to type letters?",
+            "options": [
+              "keyboard",
+              "speaker",
+              "monitor",
+              "printer"
+            ],
+            "correct_answer": "keyboard"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🤝 GMRC — Pagtutulungan ng mga Grupo para sa Pamayanan\n\nKapag **nagtutulungan** ang mga grupo, **mas madali** at **mas mabilis** ang gawain! 💪\n\n## 👥 Mga Grupo sa Pamayanan\n- **Pamilya**\n- **Barangay**\n- **Paaralan** (mga guro at mag-aaral)\n- **Simbahan** o samahang panrelihiyon\n- **Kabataan** (SK)\n\n## 🧹 Halimbawa ng Pagtutulungan\n- **Bayanihan** — sama-samang pagbuhat ng bahay\n- **Clean-up drive** sa barangay\n- **Tree planting**\n- **Pagtulong sa nasalanta** ng bagyo\n\n## 💡 Tandaan\n\"**Ang pagkakaisa ay lakas.**\"\n\n**Mahahalagang salita:** pagtutulungan, bayanihan, pagkakaisa",
+        "quiz": [
+          {
+            "question": "Ano ang bayanihan?",
+            "options": [
+              "sama-samang pagtulong",
+              "pag-aaway",
+              "paglalaro mag-isa",
+              "pagtulog nang maaga tuwing gabi"
+            ],
+            "correct_answer": "sama-samang pagtulong"
+          },
+          {
+            "question": "Ano ang nangyayari kapag nagtutulungan?",
+            "options": [
+              "mas madali ang gawain",
+              "mas mahirap ang gawain",
+              "walang natatapos",
+              "lahat ay nagagalit"
+            ],
+            "correct_answer": "mas madali ang gawain"
+          },
+          {
+            "question": "Alin ang grupo sa pamayanan?",
+            "options": [
+              "barangay",
+              "laruan",
+              "sapatos na pampaaralan",
+              "kendi"
+            ],
+            "correct_answer": "barangay"
+          },
+          {
+            "question": "May clean-up drive sa barangay. Ano ang gagawin mo?",
+            "options": [
+              "tumulong",
+              "manood lang",
+              "magkalat pa",
+              "magtago sa bahay"
+            ],
+            "correct_answer": "tumulong"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"Ang pagkakaisa ay lakas\"?",
+            "options": [
+              "Malakas tayo kapag sama-sama",
+              "Mahina tayo kapag sama-sama",
+              "Mag-isa ang pinakamahusay",
+              "Walang silbi ang tulong"
+            ],
+            "correct_answer": "Malakas tayo kapag sama-sama"
+          },
+          {
+            "question": "Sinalanta ng bagyo ang kabilang barangay. Ano ang magagawa ng inyong grupo?",
+            "options": [
+              "magbigay ng tulong",
+              "pagtawanan sila",
+              "huwag pansinin",
+              "itago ang mga pagkain"
+            ],
+            "correct_answer": "magbigay ng tulong"
+          },
+          {
+            "question": "Ano ang ginagawa sa tree planting?",
+            "options": [
+              "nagtatanim ng puno",
+              "pumuputol ng puno",
+              "nagsusunog ng dahon",
+              "nagtatapon ng basura"
+            ],
+            "correct_answer": "nagtatanim ng puno"
+          },
+          {
+            "question": "Alin ang pagtutulungan sa paaralan?",
+            "options": [
+              "sama-samang paglilinis ng silid",
+              "pag-aaway sa upuan",
+              "pagkopya sa sagot ng kaklase sa pagsusulit",
+              "pagtakbo sa pasilyo"
+            ],
+            "correct_answer": "sama-samang paglilinis ng silid"
+          },
+          {
+            "question": "Alin ang HINDI pagtutulungan?",
+            "options": [
+              "Pabayaan ang gawain sa iba",
+              "Tumulong sa paglilinis",
+              "Magbuhat nang sabay",
+              "Magbahagi ng gamit"
+            ],
+            "correct_answer": "Pabayaan ang gawain sa iba"
+          },
+          {
+            "question": "Ano ang SK?",
+            "options": [
+              "samahan ng kabataan",
+              "samahan ng matatanda",
+              "isang laro",
+              "isang tindahan"
+            ],
+            "correct_answer": "samahan ng kabataan"
+          },
+          {
+            "question": "Paano makatutulong ang pamilya sa pamayanan?",
+            "options": [
+              "sumali sa gawaing pambarangay",
+              "magkulong sa bahay",
+              "magkalat sa kalye",
+              "mag-ingay sa gabi habang tulog ang lahat"
+            ],
+            "correct_answer": "sumali sa gawaing pambarangay"
+          },
+          {
+            "question": "Ano ang nararamdaman pagkatapos ng sama-samang gawain?",
+            "options": [
+              "saya at pagmamalaki",
+              "galit",
+              "inggit",
+              "lungkot"
+            ],
+            "correct_answer": "saya at pagmamalaki"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **Synonyms** = same meaning (big = large)\n- **Antonyms** = opposite meaning (hot ↔ cold)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which word means the same as \"glad\"?",
+            "options": [
+              "happy",
+              "sad",
+              "mad",
+              "tired"
+            ],
+            "correct_answer": "happy"
+          },
+          {
+            "question": "Which word is the opposite of \"day\"?",
+            "options": [
+              "night",
+              "sun",
+              "morning",
+              "noon"
+            ],
+            "correct_answer": "night"
+          },
+          {
+            "question": "Which word means the same as \"large\"?",
+            "options": [
+              "big",
+              "small",
+              "short",
+              "thin"
+            ],
+            "correct_answer": "big"
+          },
+          {
+            "question": "Which word is the opposite of \"wet\"?",
+            "options": [
+              "dry",
+              "cold",
+              "rainy",
+              "soft"
+            ],
+            "correct_answer": "dry"
+          },
+          {
+            "question": "Which pair are antonyms?",
+            "options": [
+              "in and out",
+              "fast and quick",
+              "big and large",
+              "glad and happy"
+            ],
+            "correct_answer": "in and out"
+          },
+          {
+            "question": "Which pair are synonyms?",
+            "options": [
+              "quick and fast",
+              "up and down",
+              "hot and cold",
+              "open and close"
+            ],
+            "correct_answer": "quick and fast"
+          },
+          {
+            "question": "Which word means the same as \"little\"?",
+            "options": [
+              "small",
+              "big",
+              "huge",
+              "tall"
+            ],
+            "correct_answer": "small"
+          },
+          {
+            "question": "Which word is the opposite of \"empty\"?",
+            "options": [
+              "full",
+              "open",
+              "light",
+              "small"
+            ],
+            "correct_answer": "full"
+          },
+          {
+            "question": "\"S\" in synonym can help you remember ___.",
+            "options": [
+              "same",
+              "short",
+              "sad",
+              "sing a song"
+            ],
+            "correct_answer": "same"
+          },
+          {
+            "question": "Which word is the opposite of \"slow\"?",
+            "options": [
+              "fast",
+              "late",
+              "lazy",
+              "sleepy"
+            ],
+            "correct_answer": "fast"
+          },
+          {
+            "question": "Which word means the same as \"shut\"?",
+            "options": [
+              "close",
+              "open",
+              "push",
+              "pull"
+            ],
+            "correct_answer": "close"
+          },
+          {
+            "question": "Which word is the opposite of \"happy\"?",
+            "options": [
+              "sad",
+              "glad",
+              "joyful",
+              "smiling"
+            ],
+            "correct_answer": "sad"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **a.m.** = midnight to before noon (morning)\n- **p.m.** = noon to before midnight (afternoon and night)\n- 24 hours in a day\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "You wake up at 6:00. Is it a.m. or p.m.?",
+            "options": [
+              "a.m.",
+              "p.m.",
+              "noon",
+              "midnight"
+            ],
+            "correct_answer": "a.m."
+          },
+          {
+            "question": "You watch the stars at 8:00. Is it a.m. or p.m.?",
+            "options": [
+              "p.m.",
+              "a.m.",
+              "noon",
+              "early morning"
+            ],
+            "correct_answer": "p.m."
+          },
+          {
+            "question": "Lunch is at 12:00 in the day. What is it called?",
+            "options": [
+              "noon",
+              "midnight",
+              "evening",
+              "dawn"
+            ],
+            "correct_answer": "noon"
+          },
+          {
+            "question": "p.m. means ___.",
+            "options": [
+              "afternoon and night",
+              "morning",
+              "midnight only",
+              "breakfast time"
+            ],
+            "correct_answer": "afternoon and night"
+          },
+          {
+            "question": "Which time is in the morning?",
+            "options": [
+              "10:00 a.m.",
+              "10:00 p.m.",
+              "4:00 p.m.",
+              "7:00 p.m."
+            ],
+            "correct_answer": "10:00 a.m."
+          },
+          {
+            "question": "Which time is at night?",
+            "options": [
+              "10:00 p.m.",
+              "10:00 a.m.",
+              "8:00 a.m.",
+              "11:00 a.m."
+            ],
+            "correct_answer": "10:00 p.m."
+          },
+          {
+            "question": "Recess is at 9:30. Is it a.m. or p.m.?",
+            "options": [
+              "a.m.",
+              "p.m.",
+              "midnight",
+              "evening"
+            ],
+            "correct_answer": "a.m."
+          },
+          {
+            "question": "How many times does the clock go around in one day?",
+            "options": [
+              "2",
+              "1",
+              "12",
+              "24"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which comes later in the day?",
+            "options": [
+              "4:00 p.m.",
+              "4:00 a.m.",
+              "they are the same time",
+              "neither"
+            ],
+            "correct_answer": "4:00 p.m."
+          },
+          {
+            "question": "We go home from school at 4:00. Is it a.m. or p.m.?",
+            "options": [
+              "p.m.",
+              "a.m.",
+              "noon",
+              "midnight"
+            ],
+            "correct_answer": "p.m."
+          },
+          {
+            "question": "What time is midnight?",
+            "options": [
+              "12:00 at night",
+              "12:00 in the day",
+              "6:00 in the morning",
+              "6:00 at night"
+            ],
+            "correct_answer": "12:00 at night"
+          },
+          {
+            "question": "Which is the best time to eat breakfast?",
+            "options": [
+              "7:00 a.m.",
+              "7:00 p.m.",
+              "11:00 p.m.",
+              "midnight"
+            ],
+            "correct_answer": "7:00 a.m."
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- Magkasalungat = **kabaligtaran** ang kahulugan\n- mataas ↔ mababa · malaki ↔ maliit · mainit ↔ malamig · masaya ↔ malungkot\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kasalungat ng \"maliit\"?",
+            "options": [
+              "malaki",
+              "maikli",
+              "manipis",
+              "makitid"
+            ],
+            "correct_answer": "malaki"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"malamig\"?",
+            "options": [
+              "mainit",
+              "maginaw",
+              "malamig-lamig",
+              "mahangin"
+            ],
+            "correct_answer": "mainit"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"malungkot\"?",
+            "options": [
+              "masaya",
+              "umiiyak",
+              "nag-iisa",
+              "tahimik"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"mababa\"?",
+            "options": [
+              "mataas",
+              "maikli",
+              "maliit",
+              "malapit"
+            ],
+            "correct_answer": "mataas"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"huli\"?",
+            "options": [
+              "maaga",
+              "matagal",
+              "mabagal",
+              "gabi"
+            ],
+            "correct_answer": "maaga"
+          },
+          {
+            "question": "Alin ang magkasalungat?",
+            "options": [
+              "basa at tuyo",
+              "maganda at marikit",
+              "masaya at maligaya",
+              "mabilis at matulin"
+            ],
+            "correct_answer": "basa at tuyo"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"sarado\"?",
+            "options": [
+              "bukas",
+              "nakakandado",
+              "madilim",
+              "makitid"
+            ],
+            "correct_answer": "bukas"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"magaan\"?",
+            "options": [
+              "mabigat",
+              "malambot",
+              "maliit",
+              "manipis"
+            ],
+            "correct_answer": "mabigat"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"malinis\"?",
+            "options": [
+              "marumi",
+              "maayos",
+              "makinis",
+              "mabango"
+            ],
+            "correct_answer": "marumi"
+          },
+          {
+            "question": "Ano ang tawag sa salitang kabaligtaran ang kahulugan?",
+            "options": [
+              "magkasalungat",
+              "magkasingkahulugan",
+              "pangngalan",
+              "pandiwa"
+            ],
+            "correct_answer": "magkasalungat"
+          },
+          {
+            "question": "Ano ang kasalungat ng \"mabagal\"?",
+            "options": [
+              "mabilis",
+              "mahina",
+              "matagal",
+              "maingat"
+            ],
+            "correct_answer": "mabilis"
+          },
+          {
+            "question": "\"Madilim sa labas.\" Ano ang kasalungat ng madilim?",
+            "options": [
+              "maliwanag",
+              "malamig",
+              "maulap",
+              "maulan"
+            ],
+            "correct_answer": "maliwanag"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Drying (evaporation):** water goes into the air as vapor\n- **Boiling:** very hot water bubbles and makes steam\n- **Heat** turns water into **water vapor (gas)**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What happens to a wet towel left in the sun?",
+            "options": [
+              "it dries",
+              "it gets wetter",
+              "it freezes",
+              "it turns to ice"
+            ],
+            "correct_answer": "it dries"
+          },
+          {
+            "question": "What makes water boil?",
+            "options": [
+              "a lot of heat",
+              "ice",
+              "wind",
+              "shade under a big tree"
+            ],
+            "correct_answer": "a lot of heat"
+          },
+          {
+            "question": "What do we call the hot gas from boiling water?",
+            "options": [
+              "steam",
+              "ice",
+              "snow from the mountains",
+              "rain"
+            ],
+            "correct_answer": "steam"
+          },
+          {
+            "question": "Water turning into a gas in the sun is called ___.",
+            "options": [
+              "evaporation",
+              "freezing",
+              "melting",
+              "growing"
+            ],
+            "correct_answer": "evaporation"
+          },
+          {
+            "question": "Which will dry first?",
+            "options": [
+              "clothes on a sunny, windy day",
+              "clothes on a rainy day",
+              "clothes inside a bag",
+              "clothes in a dark room"
+            ],
+            "correct_answer": "clothes on a sunny, windy day"
+          },
+          {
+            "question": "What should you NOT do near a pot of boiling water?",
+            "options": [
+              "touch the steam",
+              "stay back",
+              "ask an adult",
+              "be careful and watch from far"
+            ],
+            "correct_answer": "touch the steam"
+          },
+          {
+            "question": "Water vapor is water as a ___.",
+            "options": [
+              "gas",
+              "solid",
+              "liquid",
+              "rock"
+            ],
+            "correct_answer": "gas"
+          },
+          {
+            "question": "Where does a puddle go on a hot day?",
+            "options": [
+              "into the air",
+              "into a box",
+              "into a tree",
+              "into the sky as a bird"
+            ],
+            "correct_answer": "into the air"
+          },
+          {
+            "question": "What do you see when water boils?",
+            "options": [
+              "bubbles and steam",
+              "ice cubes",
+              "snowflakes",
+              "sand and small rocks"
+            ],
+            "correct_answer": "bubbles and steam"
+          },
+          {
+            "question": "Which changes water into vapor?",
+            "options": [
+              "heat",
+              "cold",
+              "ice",
+              "a fan in a cold room"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "Mom hangs clothes outside on a sunny day. Why?",
+            "options": [
+              "so they dry fast",
+              "so they get wet",
+              "so they freeze",
+              "so they get dirty"
+            ],
+            "correct_answer": "so they dry fast"
+          },
+          {
+            "question": "Ice → water → vapor. What makes these changes happen?",
+            "options": [
+              "heat",
+              "cold",
+              "darkness",
+              "noise"
+            ],
+            "correct_answer": "heat"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Pista ng Bayan (patron) · Araw ng Barangay · Pista ng Ani · Flores de Mayo · Pasko\n- Nagkakaisa ang komunidad · napapanatili ang tradisyon\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ipinagdiriwang ng Pista ng Bayan?",
+            "options": [
+              "patron ng lugar",
+              "bagong taon sa paaralan",
+              "kaarawan mo",
+              "araw ng pagsusulit"
+            ],
+            "correct_answer": "patron ng lugar"
+          },
+          {
+            "question": "Anong buwan ang Flores de Mayo?",
+            "options": [
+              "Mayo",
+              "Hunyo",
+              "Marso",
+              "Oktubre"
+            ],
+            "correct_answer": "Mayo"
+          },
+          {
+            "question": "Ano ang ipinagdiriwang sa Pista ng Ani?",
+            "options": [
+              "pasasalamat sa ani",
+              "kaarawan ng kapitan",
+              "unang araw ng klase",
+              "Bagong Taon"
+            ],
+            "correct_answer": "pasasalamat sa ani"
+          },
+          {
+            "question": "Ano ang tawag sa kaarawan ng barangay?",
+            "options": [
+              "Araw ng Barangay",
+              "Araw ng Paaralan",
+              "Araw ng Pasko",
+              "Araw ng Lunes"
+            ],
+            "correct_answer": "Araw ng Barangay"
+          },
+          {
+            "question": "Ano ang karaniwang ginagawa sa pista?",
+            "options": [
+              "handaan, parada at palaro",
+              "pagsusulit",
+              "pagtulog buong araw sa bahay",
+              "pag-aaway"
+            ],
+            "correct_answer": "handaan, parada at palaro"
+          },
+          {
+            "question": "Bakit nagdiriwang ang komunidad?",
+            "options": [
+              "para magkaisa at magpasalamat",
+              "para mag-away",
+              "para magkalat",
+              "para magpahinga mag-isa"
+            ],
+            "correct_answer": "para magkaisa at magpasalamat"
+          },
+          {
+            "question": "Ano ang mabuting gawin sa araw ng pista?",
+            "options": [
+              "tumulong at maglinis",
+              "magkalat",
+              "sirain ang banderitas",
+              "mag-ingay sa hatinggabi"
+            ],
+            "correct_answer": "tumulong at maglinis"
+          },
+          {
+            "question": "Ano ang tradisyon?",
+            "options": [
+              "nakaugaliang gawain",
+              "bagong laruan",
+              "uri ng pagkain",
+              "uri ng sasakyang pandagat"
+            ],
+            "correct_answer": "nakaugaliang gawain"
+          },
+          {
+            "question": "Alin ang pagdiriwang tuwing Enero 1?",
+            "options": [
+              "Bagong Taon",
+              "Pasko",
+              "Flores de Mayo",
+              "Pista ng Ani"
+            ],
+            "correct_answer": "Bagong Taon"
+          },
+          {
+            "question": "Sino ang nagtutulungan sa paghahanda ng pista?",
+            "options": [
+              "ang buong komunidad",
+              "isang tao lang",
+              "mga hayop",
+              "walang tumutulong"
+            ],
+            "correct_answer": "ang buong komunidad"
+          },
+          {
+            "question": "Ano ang dekorasyong karaniwang nakasabit sa kalye tuwing pista?",
+            "options": [
+              "banderitas",
+              "payong",
+              "kumot",
+              "sapatos na pang-eskwela"
+            ],
+            "correct_answer": "banderitas"
+          },
+          {
+            "question": "Ano ang nararamdaman ng mga tao tuwing may pagdiriwang?",
+            "options": [
+              "saya at pagkakaisa",
+              "galit",
+              "takot",
+              "inggit"
+            ],
+            "correct_answer": "saya at pagkakaisa"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- **Space bar** = space between words · **Shift** = capital letter\n- **Backspace** = erase · **Enter** = new line\n- Sit straight, both hands, type slowly first\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which key do you press between two words?",
+            "options": [
+              "space bar",
+              "Shift",
+              "Enter",
+              "Backspace"
+            ],
+            "correct_answer": "space bar"
+          },
+          {
+            "question": "You want a capital B. What do you do?",
+            "options": [
+              "hold Shift and press B",
+              "press B two times",
+              "press Enter",
+              "press space bar"
+            ],
+            "correct_answer": "hold Shift and press B"
+          },
+          {
+            "question": "Which key erases the letter before the blinking line?",
+            "options": [
+              "Backspace",
+              "Enter",
+              "Shift",
+              "space bar"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "You want to start a new line. Which key?",
+            "options": [
+              "Enter",
+              "Backspace",
+              "Shift",
+              "letter E"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Which is typed correctly?",
+            "options": [
+              "I like mangoes.",
+              "Ilikemangoes.",
+              "I likemangoes.",
+              "Ilike mangoes."
+            ],
+            "correct_answer": "I like mangoes."
+          },
+          {
+            "question": "Where is the space bar?",
+            "options": [
+              "at the bottom of the keyboard",
+              "on the screen",
+              "on the mouse",
+              "on the printer"
+            ],
+            "correct_answer": "at the bottom of the keyboard"
+          },
+          {
+            "question": "What should your back be like when typing?",
+            "options": [
+              "straight",
+              "bent low",
+              "twisted",
+              "leaning on the table"
+            ],
+            "correct_answer": "straight"
+          },
+          {
+            "question": "You typed \"dogg.\" What should you press once?",
+            "options": [
+              "Backspace",
+              "Enter",
+              "Shift",
+              "space bar"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "Which part of the computer has letter keys?",
+            "options": [
+              "keyboard",
+              "monitor",
+              "speaker",
+              "mouse pad"
+            ],
+            "correct_answer": "keyboard"
+          },
+          {
+            "question": "Names start with a capital letter. Which key helps?",
+            "options": [
+              "Shift",
+              "Enter",
+              "Backspace",
+              "space bar"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "Why type slowly when learning?",
+            "options": [
+              "to make fewer mistakes",
+              "to make more mistakes",
+              "to break the keys",
+              "to sleep"
+            ],
+            "correct_answer": "to make fewer mistakes"
+          },
+          {
+            "question": "How many hands should be on the keyboard?",
+            "options": [
+              "two",
+              "one",
+              "none",
+              "three"
+            ],
+            "correct_answer": "two"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Pagtutulungan = mas madali at mabilis ang gawain\n- Grupo: pamilya, barangay, paaralan, simbahan, SK\n- Bayanihan · clean-up drive · tree planting · pagtulong sa nasalanta\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa sama-samang pagbuhat ng bahay?",
+            "options": [
+              "bayanihan",
+              "pista",
+              "palaro",
+              "parada ng mga banda"
+            ],
+            "correct_answer": "bayanihan"
+          },
+          {
+            "question": "Ano ang clean-up drive?",
+            "options": [
+              "sama-samang paglilinis",
+              "pagmamaneho ng kotse",
+              "paglalaro sa parke tuwing hapon",
+              "pagtitinda"
+            ],
+            "correct_answer": "sama-samang paglilinis"
+          },
+          {
+            "question": "Bakit mas mabuti ang magtulungan?",
+            "options": [
+              "mas madali ang gawain",
+              "mas mapapagod",
+              "mas matagal matapos ang lahat ng gawain",
+              "mas magulo"
+            ],
+            "correct_answer": "mas madali ang gawain"
+          },
+          {
+            "question": "Alin ang grupo sa pamayanan?",
+            "options": [
+              "paaralan",
+              "bola",
+              "kendi",
+              "lapis na may pambura"
+            ],
+            "correct_answer": "paaralan"
+          },
+          {
+            "question": "May tree planting ang SK. Paano ka makasasali?",
+            "options": [
+              "magtanim kasama nila",
+              "magtago",
+              "pumutol ng puno",
+              "manood lang sa bahay"
+            ],
+            "correct_answer": "magtanim kasama nila"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pagkakaisa?",
+            "options": [
+              "sama-sama at nagtutulungan",
+              "nag-aaway",
+              "nag-iisa",
+              "nagtatampo sa isa't isa"
+            ],
+            "correct_answer": "sama-sama at nagtutulungan"
+          },
+          {
+            "question": "Binaha ang kapitbahay. Ano ang magagawa ng pamilya mo?",
+            "options": [
+              "tumulong sa paglilinis",
+              "pagtawanan sila",
+              "huwag pansinin",
+              "isara ang pinto at bintana ng bahay"
+            ],
+            "correct_answer": "tumulong sa paglilinis"
+          },
+          {
+            "question": "Alin ang HINDI nagpapakita ng pagtutulungan?",
+            "options": [
+              "Iwan ang kaklase sa paglilinis",
+              "Magbuhat nang sabay",
+              "Magbahagi ng walis",
+              "Tumulong sa proyekto"
+            ],
+            "correct_answer": "Iwan ang kaklase sa paglilinis"
+          },
+          {
+            "question": "Ano ang \"Ang pagkakaisa ay lakas\"?",
+            "options": [
+              "Malakas tayo kapag sama-sama",
+              "Mahina tayo kapag sama-sama",
+              "Mas mahusay mag-isa",
+              "Walang kuwenta ang grupo kahit kailan"
+            ],
+            "correct_answer": "Malakas tayo kapag sama-sama"
+          },
+          {
+            "question": "Paano makatutulong ang mga mag-aaral sa paaralan?",
+            "options": [
+              "panatilihing malinis ang silid",
+              "magkalat sa sahig",
+              "sirain ang upuan",
+              "magsulat ng pangalan sa pader ng silid"
+            ],
+            "correct_answer": "panatilihing malinis ang silid"
+          },
+          {
+            "question": "Ano ang mararamdaman ng pamayanang nagtutulungan?",
+            "options": [
+              "masaya at panatag",
+              "galit",
+              "malungkot",
+              "takot"
+            ],
+            "correct_answer": "masaya at panatag"
+          },
+          {
+            "question": "Sino ang maaaring tumulong sa pamayanan?",
+            "options": [
+              "lahat, bata man o matanda",
+              "matatanda lang",
+              "kapitan lang",
+              "walang dapat tumulong sa kahit sino"
+            ],
+            "correct_answer": "lahat, bata man o matanda"
+          }
+        ]
+      }
+    }
+  }
+}

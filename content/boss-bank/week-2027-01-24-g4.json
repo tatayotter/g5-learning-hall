@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-24",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Writing a Recount of a Holiday",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which part of a recount comes FIRST?",
+          "options": [
+            "orientation",
+            "closing",
+            "events",
+            "the writer's feelings at the end"
+          ],
+          "correct_answer": "orientation"
+        },
+        {
+          "tier": 1,
+          "question": "Which tense is used in a recount?",
+          "options": [
+            "past",
+            "future",
+            "present",
+            "no tense at all"
+          ],
+          "correct_answer": "past"
+        },
+        {
+          "tier": 2,
+          "question": "Change to past tense: \"We go to the plaza.\"",
+          "options": [
+            "We went to the plaza.",
+            "We goes to the plaza.",
+            "We will go to the plaza.",
+            "We going to the plaza."
+          ],
+          "correct_answer": "We went to the plaza."
+        },
+        {
+          "tier": 2,
+          "question": "Which is a good closing for a holiday recount?",
+          "options": [
+            "I can't wait for next year!",
+            "First, we woke up.",
+            "Then we ate.",
+            "On New Year's Day, we visited Lolo in Laguna."
+          ],
+          "correct_answer": "I can't wait for next year!"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence uses the sense of taste?",
+          "options": [
+            "The leche flan was sweet.",
+            "The lights were bright.",
+            "The music was loud.",
+            "The blanket felt soft, thick and warm."
+          ],
+          "correct_answer": "The leche flan was sweet."
+        },
+        {
+          "tier": 3,
+          "question": "Which order of time words is correct?",
+          "options": [
+            "first, next, finally",
+            "finally, first, next",
+            "next, finally, first",
+            "after that, first, then finally, next"
+          ],
+          "correct_answer": "first, next, finally"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Making Line Graphs and Solving Problems",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What usually goes on the horizontal axis?",
+          "options": [
+            "time",
+            "amounts",
+            "title",
+            "the colors of the lines"
+          ],
+          "correct_answer": "time"
+        },
+        {
+          "tier": 1,
+          "question": "After plotting dots, what do you do?",
+          "options": [
+            "connect them",
+            "erase them",
+            "color them",
+            "turn them into slices of a pie"
+          ],
+          "correct_answer": "connect them"
+        },
+        {
+          "tier": 2,
+          "question": "Heights: Mon 4 cm, Wed 7 cm, Fri 12 cm. How much did it grow from Mon to Fri?",
+          "options": [
+            "8 cm",
+            "16 cm",
+            "5 cm",
+            "3 cm"
+          ],
+          "correct_answer": "8 cm"
+        },
+        {
+          "tier": 2,
+          "question": "Data goes from 0 to 100. Which scale is BEST?",
+          "options": [
+            "count by 10s",
+            "count by 1s",
+            "count by 1,000s",
+            "count by 500s"
+          ],
+          "correct_answer": "count by 10s"
+        },
+        {
+          "tier": 3,
+          "question": "Sales: Mon ₱40, Tue ₱25, Wed ₱60. Between which days was the biggest change?",
+          "options": [
+            "Tue and Wed",
+            "Mon and Tue",
+            "Mon and Wed",
+            "There was no change at all."
+          ],
+          "correct_answer": "Tue and Wed"
+        },
+        {
+          "tier": 3,
+          "question": "Same data. What is the total sales?",
+          "options": [
+            "₱125",
+            "₱100",
+            "₱85",
+            "₱65"
+          ],
+          "correct_answer": "₱125"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Panghalip Pamanggit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang panghalip pamanggit?",
+          "options": [
+            "kung saan",
+            "tumakbo",
+            "maganda",
+            "silang lahat"
+          ],
+          "correct_answer": "kung saan"
+        },
+        {
+          "tier": 1,
+          "question": "Anong panghalip pamanggit ang para sa panahon?",
+          "options": [
+            "kung kailan",
+            "kung saan",
+            "na",
+            "siyang"
+          ],
+          "correct_answer": "kung kailan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Ito ang bukid ___ nagtatanim si Lolo.\" Ano ang angkop?",
+          "options": [
+            "kung saan",
+            "kung kailan",
+            "siya",
+            "kami"
+          ],
+          "correct_answer": "kung saan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Bumili ako ng sapatos ___ itim.\" Ano ang angkop?",
+          "options": [
+            "na",
+            "kung saan",
+            "kung kailan",
+            "nila"
+          ],
+          "correct_answer": "na"
+        },
+        {
+          "tier": 3,
+          "question": "Pagsamahin: \"May ibon. Ang ibon ay kumakanta.\"",
+          "options": [
+            "May ibong kumakanta.",
+            "May ibon kumakanta.",
+            "May ibon kung saan kumakanta.",
+            "Ang ibon ay may ibon na kumakanta."
+          ],
+          "correct_answer": "May ibong kumakanta."
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang wastong pangungusap?",
+          "options": [
+            "Ito ang araw kung kailan ako isinilang.",
+            "Ito ang araw kung saan ako isinilang.",
+            "Ito ang araw siya ako isinilang.",
+            "Ito ang araw nila ako isinilang."
+          ],
+          "correct_answer": "Ito ang araw kung kailan ako isinilang."
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Types of Soil: Sand, Silt, Clay and Loam",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which soil is best for most plants?",
+          "options": [
+            "loam",
+            "sand",
+            "clay",
+            "pebbles and rocks"
+          ],
+          "correct_answer": "loam"
+        },
+        {
+          "tier": 1,
+          "question": "Which soil has the biggest grains?",
+          "options": [
+            "sandy",
+            "clay",
+            "silt",
+            "loam with humus"
+          ],
+          "correct_answer": "sandy"
+        },
+        {
+          "tier": 2,
+          "question": "Which soil is sticky when wet?",
+          "options": [
+            "clay",
+            "sand",
+            "loam",
+            "dry, gritty beach soil"
+          ],
+          "correct_answer": "clay"
+        },
+        {
+          "tier": 2,
+          "question": "What is humus?",
+          "options": [
+            "decayed plants",
+            "a rock",
+            "sand",
+            "water on top of clay soil"
+          ],
+          "correct_answer": "decayed plants"
+        },
+        {
+          "tier": 3,
+          "question": "Why is sandy soil hard for most vegetables?",
+          "options": [
+            "Water drains too fast",
+            "It is too sticky",
+            "It has too much humus",
+            "It holds water for weeks"
+          ],
+          "correct_answer": "Water drains too fast"
+        },
+        {
+          "tier": 3,
+          "question": "Which crop is best suited to clay soil?",
+          "options": [
+            "rice",
+            "cactus",
+            "peanuts",
+            "coconut growing on a beach"
+          ],
+          "correct_answer": "rice"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Karapatang Panlipunan at Pangkabuhayan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang karapatang panlipunan?",
+          "options": [
+            "edukasyon",
+            "pagboto",
+            "pagtakbo sa halalan",
+            "pagsali sa partidong pampulitika"
+          ],
+          "correct_answer": "edukasyon"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang karapatang pangkabuhayan?",
+          "options": [
+            "trabaho",
+            "pagboto",
+            "relihiyon",
+            "malayang pananalita sa radyo"
+          ],
+          "correct_answer": "trabaho"
+        },
+        {
+          "tier": 2,
+          "question": "Ang libreng bakuna ay para sa karapatan sa ___.",
+          "options": [
+            "kalusugan",
+            "pagboto",
+            "negosyo",
+            "pananampalataya ng bawat isa"
+          ],
+          "correct_answer": "kalusugan"
+        },
+        {
+          "tier": 2,
+          "question": "Nagtayo si Mang Ben ng karinderya. Anong karapatan ito?",
+          "options": [
+            "pagnenegosyo",
+            "pagboto",
+            "edukasyon",
+            "pabahay para sa lahat"
+          ],
+          "correct_answer": "pagnenegosyo"
+        },
+        {
+          "tier": 3,
+          "question": "May karapatan tayo sa malinis na kapaligiran. Ano ang ating tungkulin?",
+          "options": [
+            "Huwag magkalat",
+            "Magsunog ng plastik",
+            "Magtapon sa ilog",
+            "Iwan ang basura sa tabi ng kalsada"
+          ],
+          "correct_answer": "Huwag magkalat"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI karapatang panlipunan o pangkabuhayan?",
+          "options": [
+            "pagboto",
+            "kalusugan",
+            "pabahay",
+            "makatarungang sahod"
+          ],
+          "correct_answer": "pagboto"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Safe Searching: Choosing Keywords",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What are keywords?",
+          "options": [
+            "words you search",
+            "passwords",
+            "keyboard keys",
+            "names of your online friends"
+          ],
+          "correct_answer": "words you search"
+        },
+        {
+          "tier": 1,
+          "question": "Which small words can you skip?",
+          "options": [
+            "a, the, is",
+            "Rizal, Laguna",
+            "eagle, Davao",
+            "mango, Guimaras"
+          ],
+          "correct_answer": "a, the, is"
+        },
+        {
+          "tier": 2,
+          "question": "Why use quotation marks in a search?",
+          "options": [
+            "exact phrase",
+            "bold text",
+            "delete words",
+            "to make the computer play music"
+          ],
+          "correct_answer": "exact phrase"
+        },
+        {
+          "tier": 2,
+          "question": "Which search is more specific?",
+          "options": [
+            "Chocolate Hills Bohol facts",
+            "hills",
+            "nature",
+            "pretty places I want to visit one day"
+          ],
+          "correct_answer": "Chocolate Hills Bohol facts"
+        },
+        {
+          "tier": 3,
+          "question": "A result says \"Free load! Click now!\" What should you do?",
+          "options": [
+            "Don't click",
+            "Click it",
+            "Type your name",
+            "Send it to all your classmates"
+          ],
+          "correct_answer": "Don't click"
+        },
+        {
+          "tier": 3,
+          "question": "Which site is usually more trusted for school facts?",
+          "options": [
+            "a .edu site",
+            "a pop-up ad",
+            "a strange link",
+            "a site that asks for your password first"
+          ],
+          "correct_answer": "a .edu site"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pag-aayos at Pangangalaga sa Sarili",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Gaano kadalas dapat maligo?",
+          "options": [
+            "araw-araw",
+            "lingguhan",
+            "buwanan",
+            "kapag may okasyon lang"
+          ],
+          "correct_answer": "araw-araw"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang HINDI dapat ipahiram?",
+          "options": [
+            "sipilyo",
+            "lapis",
+            "aklat",
+            "bola na ginagamit sa laro"
+          ],
+          "correct_answer": "sipilyo"
+        },
+        {
+          "tier": 2,
+          "question": "Kailan dapat maghugas ng kamay?",
+          "options": [
+            "bago kumain",
+            "minsan lang",
+            "kapag may nakakakita",
+            "isang beses isang linggo lang"
+          ],
+          "correct_answer": "bago kumain"
+        },
+        {
+          "tier": 2,
+          "question": "Humahaba at dumudumi na ang kuko mo. Ano ang dapat gawin?",
+          "options": [
+            "gupitin",
+            "kagatin",
+            "pabayaan",
+            "kulayan nang makapal araw-araw"
+          ],
+          "correct_answer": "gupitin"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hindi dapat ipahiram ang tuwalya?",
+          "options": [
+            "para iwas-sakit",
+            "dahil mahal",
+            "para hindi maluma",
+            "para hindi mawala sa labahan"
+          ],
+          "correct_answer": "para iwas-sakit"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang ipinapakita ng batang malinis at maayos?",
+          "options": [
+            "pagmamahal sa sarili",
+            "katamaran",
+            "pagmamayabang",
+            "kawalan ng pakialam"
+          ],
+          "correct_answer": "pagmamahal sa sarili"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Katapatan sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Sobra ang sukli sa iyo. Ano ang gagawin mo?",
+          "options": [
+            "Ibalik",
+            "Itago",
+            "Ibili ng kendi",
+            "Ipagmalaki sa kaibigan"
+          ],
+          "correct_answer": "Ibalik"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang katapatan?",
+          "options": [
+            "pagsasabi ng totoo",
+            "pandaraya",
+            "pagtatago",
+            "pagkuha ng hindi sa iyo"
+          ],
+          "correct_answer": "pagsasabi ng totoo"
+        },
+        {
+          "tier": 2,
+          "question": "Nakapulot ka ng relo sa parke. Ano ang tama?",
+          "options": [
+            "Isauli sa barangay",
+            "Isuot",
+            "Ibenta",
+            "Ipahiram sa kaibigan hanggang may maghanap"
+          ],
+          "correct_answer": "Isauli sa barangay"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang bunga ng katapatan sa pamayanan?",
+          "options": [
+            "tiwala",
+            "away",
+            "takot",
+            "maraming nawawalang gamit sa kalye"
+          ],
+          "correct_answer": "tiwala"
+        },
+        {
+          "tier": 3,
+          "question": "Walang tanod sa tawiran. Ano ang gagawin mo?",
+          "options": [
+            "Sumunod pa rin sa batas",
+            "Tumawid kahit saan",
+            "Tumakbo",
+            "Sumabit sa dyip"
+          ],
+          "correct_answer": "Sumunod pa rin sa batas"
+        },
+        {
+          "tier": 3,
+          "question": "Kailan dapat maging tapat?",
+          "options": [
+            "lagi",
+            "kapag may nakakakita",
+            "kapag may premyo",
+            "tuwing Lunes lang sa paaralan"
+          ],
+          "correct_answer": "lagi"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Dance Steps in 3/4 Time",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Music in 3/4 time has how many beats per measure?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "6"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 1,
+          "question": "Which beat is strongest in 3/4 time?",
+          "options": [
+            "first",
+            "second",
+            "third",
+            "all are equally soft"
+          ],
+          "correct_answer": "first"
+        },
+        {
+          "tier": 2,
+          "question": "Which step is step, step, close?",
+          "options": [
+            "waltz",
+            "mazurka",
+            "hop",
+            "a fast march around the room"
+          ],
+          "correct_answer": "waltz"
+        },
+        {
+          "tier": 2,
+          "question": "Which step is slide, cut, hop?",
+          "options": [
+            "mazurka",
+            "waltz",
+            "walk",
+            "change step"
+          ],
+          "correct_answer": "mazurka"
+        },
+        {
+          "tier": 3,
+          "question": "How many counts are in 5 measures of 3/4 time?",
+          "options": [
+            "15",
+            "8",
+            "20",
+            "12"
+          ],
+          "correct_answer": "15"
+        },
+        {
+          "tier": 3,
+          "question": "How should a waltz look?",
+          "options": [
+            "smooth",
+            "stiff",
+            "jerky",
+            "loud stomping with big jumps"
+          ],
+          "correct_answer": "smooth"
+        }
+      ]
+    }
+  }
+}

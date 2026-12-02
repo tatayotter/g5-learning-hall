@@ -1,0 +1,646 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-17",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Cause and Effect: Past Events and Today's Celebrations",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word signals an effect?",
+          "options": [
+            "so",
+            "and",
+            "or",
+            "the very first word in a sentence"
+          ],
+          "correct_answer": "so"
+        },
+        {
+          "tier": 1,
+          "question": "\"The bell rang, so the pupils went home.\" What is the cause?",
+          "options": [
+            "The bell rang",
+            "the pupils went home",
+            "so",
+            "the pupils walked home together after class"
+          ],
+          "correct_answer": "The bell rang"
+        },
+        {
+          "tier": 2,
+          "question": "Why do we celebrate Rizal Day on December 30?",
+          "options": [
+            "Rizal was executed on that day in 1896",
+            "It is the last day of school",
+            "Rizal was born on that day",
+            "It is the start of the rainy season in the country"
+          ],
+          "correct_answer": "Rizal was executed on that day in 1896"
+        },
+        {
+          "tier": 2,
+          "question": "\"Because the people stood together peacefully at EDSA, ___.\" Which effect fits?",
+          "options": [
+            "democracy returned",
+            "school started early",
+            "the flag changed colors",
+            "the rains stopped for a whole year everywhere"
+          ],
+          "correct_answer": "democracy returned"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has the cause and effect in the RIGHT order with the right signal word?",
+          "options": [
+            "Our heroes fought bravely, so we are free.",
+            "We are free, so our heroes fought bravely.",
+            "Our heroes fought bravely, but we are free.",
+            "We are free because we have holidays every month."
+          ],
+          "correct_answer": "Our heroes fought bravely, so we are free."
+        },
+        {
+          "tier": 3,
+          "question": "One cause: \"A typhoon hit the town.\" Which shows TWO effects?",
+          "options": [
+            "Trees fell and classes were cancelled.",
+            "The typhoon was strong.",
+            "It was a typhoon.",
+            "PAGASA named the storm."
+          ],
+          "correct_answer": "Trees fell and classes were cancelled."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Reading Line Graphs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A line graph is BEST for showing ___.",
+          "options": [
+            "change over time",
+            "parts of a whole",
+            "names in a list",
+            "the shapes of different fruits in a basket"
+          ],
+          "correct_answer": "change over time"
+        },
+        {
+          "tier": 1,
+          "question": "Water in a tank: 6 AM 40 L, 9 AM 30 L, 12 NN 20 L. What is happening?",
+          "options": [
+            "decreasing",
+            "increasing",
+            "no change",
+            "going up then going down again"
+          ],
+          "correct_answer": "decreasing"
+        },
+        {
+          "tier": 2,
+          "question": "Same tank. How much water was used from 6 AM to 12 NN?",
+          "options": [
+            "20 L",
+            "40 L",
+            "10 L",
+            "60 L"
+          ],
+          "correct_answer": "20 L"
+        },
+        {
+          "tier": 2,
+          "question": "Kites sold: Mon 12, Tue 18, Wed 18, Thu 25. Between which days was there no change?",
+          "options": [
+            "Tue to Wed",
+            "Mon to Tue",
+            "Wed to Thu",
+            "Mon to Thu"
+          ],
+          "correct_answer": "Tue to Wed"
+        },
+        {
+          "tier": 3,
+          "question": "Same kites. Which day-to-day change was the BIGGEST?",
+          "options": [
+            "Wed to Thu (+7)",
+            "Mon to Tue (+6)",
+            "Tue to Wed (0)",
+            "Mon to Thu (+13)"
+          ],
+          "correct_answer": "Wed to Thu (+7)"
+        },
+        {
+          "tier": 3,
+          "question": "A line graph of a plant's height goes up every week. What can you predict for next week?",
+          "options": [
+            "It will probably be taller",
+            "It will shrink to zero",
+            "It will stop forever",
+            "It will turn into a tree overnight"
+          ],
+          "correct_answer": "It will probably be taller"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pang-uri: Kaantasang Lantay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang nasa kaantasang lantay?",
+          "options": [
+            "Matapang si Lapu-Lapu.",
+            "Mas matapang si Lapu-Lapu.",
+            "Pinakamatapang si Lapu-Lapu.",
+            "Kasintapang ni Lapu-Lapu si Bonifacio."
+          ],
+          "correct_answer": "Matapang si Lapu-Lapu."
+        },
+        {
+          "tier": 1,
+          "question": "\"Maalat ang tuyo.\" Ano ang pang-uri?",
+          "options": [
+            "maalat",
+            "tuyo",
+            "ang",
+            "isdang tuyo"
+          ],
+          "correct_answer": "maalat"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang palatandaan ng kaantasang lantay?",
+          "options": [
+            "isa lang ang inilalarawan at walang paghahambing",
+            "may salitang mas",
+            "may salitang pinaka-",
+            "may salitang kasing-"
+          ],
+          "correct_answer": "isa lang ang inilalarawan at walang paghahambing"
+        },
+        {
+          "tier": 2,
+          "question": "Gawing lantay: \"Mas malamig sa Baguio kaysa Maynila.\"",
+          "options": [
+            "Malamig sa Baguio.",
+            "Pinakamalamig sa Baguio.",
+            "Kasinlamig ng Baguio ang Maynila.",
+            "Lubhang mas malamig sa Baguio kaysa sa lahat."
+          ],
+          "correct_answer": "Malamig sa Baguio."
+        },
+        {
+          "tier": 3,
+          "question": "Ilang pang-uring lantay ang nasa \"Malinis at maayos ang silid\"?",
+          "options": [
+            "dalawa",
+            "isa",
+            "tatlo",
+            "wala"
+          ],
+          "correct_answer": "dalawa"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang MALI ang pagkakakilanlan?",
+          "options": [
+            "\"Pinakamaganda ang tanawin\" — lantay",
+            "\"Maganda ang tanawin\" — lantay",
+            "\"Mas maganda ang tanawin dito\" — pahambing",
+            "\"Pinakamaganda ang tanawin dito\" — pasukdol"
+          ],
+          "correct_answer": "\"Pinakamaganda ang tanawin\" — lantay"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Staying Safe Around Bright Light and Loud Sound",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What protects your ears at a very noisy event?",
+          "options": [
+            "earplugs",
+            "sunglasses",
+            "a hat",
+            "a thick jacket and gloves"
+          ],
+          "correct_answer": "earplugs"
+        },
+        {
+          "tier": 1,
+          "question": "Which should you never look at directly?",
+          "options": [
+            "the Sun",
+            "the sky at night",
+            "a painting",
+            "a tree in the park near your school"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 2,
+          "question": "Why should you keep earphone volume low?",
+          "options": [
+            "Loud sound can damage hearing",
+            "Low volume uses more battery",
+            "Loud sound helps you study",
+            "Soft sound hurts your eyes"
+          ],
+          "correct_answer": "Loud sound can damage hearing"
+        },
+        {
+          "tier": 2,
+          "question": "Lia reads in a dark room and her eyes feel tired. What should she do?",
+          "options": [
+            "Turn on a good light",
+            "Read even closer in the dark",
+            "Read faster",
+            "Close one eye and keep reading in the dark room"
+          ],
+          "correct_answer": "Turn on a good light"
+        },
+        {
+          "tier": 3,
+          "question": "A neighbor plays loud music every night until 2 AM. What problem does this cause?",
+          "options": [
+            "noise pollution that affects sleep",
+            "air pollution from smoke",
+            "water pollution in rivers",
+            "no problem at all for anyone"
+          ],
+          "correct_answer": "noise pollution that affects sleep"
+        },
+        {
+          "tier": 3,
+          "question": "Which list shows ONE way to protect eyes and ONE way to protect ears?",
+          "options": [
+            "sunglasses; low volume",
+            "earplugs; loud speakers",
+            "staring at the Sun; earplugs",
+            "laser pointer; firecrackers near your ears"
+          ],
+          "correct_answer": "sunglasses; low volume"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Karapatang Sibil at Pampulitika",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang karapatang pampulitika?",
+          "options": [
+            "bumoto",
+            "maglakbay",
+            "magsalita",
+            "pumili ng relihiyon na gusto ng pamilya"
+          ],
+          "correct_answer": "bumoto"
+        },
+        {
+          "tier": 1,
+          "question": "Saan nakasulat ang Bill of Rights?",
+          "options": [
+            "Saligang Batas",
+            "diyaryo",
+            "kalendaryo",
+            "aklat ng mga awiting pambata"
+          ],
+          "correct_answer": "Saligang Batas"
+        },
+        {
+          "tier": 2,
+          "question": "Malayang nagsimba ang pamilya sa gusto nilang simbahan. Anong karapatan ito?",
+          "options": [
+            "malayang pananampalataya",
+            "pagboto",
+            "pagkahalal",
+            "pagpetisyon"
+          ],
+          "correct_answer": "malayang pananampalataya"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pagkakaiba ng karapatang sibil at pampulitika?",
+          "options": [
+            "Sibil para sa kalayaan sa araw-araw; pampulitika para makilahok sa pamamahala",
+            "Magkapareho lang sila",
+            "Sibil ay para sa pinuno lang",
+            "Pampulitika ay para sa mga bata lamang"
+          ],
+          "correct_answer": "Sibil para sa kalayaan sa araw-araw; pampulitika para makilahok sa pamamahala"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto ng mga taga-barangay na magkaroon ng ilaw sa daan. Paano nila magagamit ang karapatang pampulitika?",
+          "options": [
+            "Magpasa ng petisyon sa pamahalaan",
+            "Sirain ang poste",
+            "Huwag nang magsalita",
+            "Lumipat sa ibang barangay na lang at kalimutan ito"
+          ],
+          "correct_answer": "Magpasa ng petisyon sa pamahalaan"
+        },
+        {
+          "tier": 3,
+          "question": "Malaya kang magsalita, pero nagpakalat ka ng kasinungalingan tungkol sa kaklase. Ano ang mali?",
+          "options": [
+            "Hindi mo iginalang ang karapatan ng iba",
+            "Wala, malaya kang magsalita",
+            "Dapat mas malakas mong sinabi",
+            "Dapat ipinost mo rin online para mas marami ang makaalam"
+          ],
+          "correct_answer": "Hindi mo iginalang ang karapatan ng iba"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making a Simple Chart",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which chart shows parts of a whole?",
+          "options": [
+            "pie chart",
+            "line chart",
+            "column chart",
+            "a long table with only numbers"
+          ],
+          "correct_answer": "pie chart"
+        },
+        {
+          "tier": 1,
+          "question": "Which menu has the Chart button?",
+          "options": [
+            "Insert",
+            "File",
+            "Help",
+            "Window and Exit"
+          ],
+          "correct_answer": "Insert"
+        },
+        {
+          "tier": 2,
+          "question": "You want to compare the number of books read by 5 friends. Which chart?",
+          "options": [
+            "column chart",
+            "pie chart",
+            "line chart",
+            "no chart at all, only a long paragraph"
+          ],
+          "correct_answer": "column chart"
+        },
+        {
+          "tier": 2,
+          "question": "What is the legend in a chart?",
+          "options": [
+            "the key to the colors",
+            "the chart title",
+            "the biggest number",
+            "the name of the person who made the chart"
+          ],
+          "correct_answer": "the key to the colors"
+        },
+        {
+          "tier": 3,
+          "question": "Ana made a pie chart of her height each month. What is wrong?",
+          "options": [
+            "A line chart fits change over time better",
+            "Pie charts cannot have colors",
+            "Her height has no numbers",
+            "Charts cannot show height at all"
+          ],
+          "correct_answer": "A line chart fits change over time better"
+        },
+        {
+          "tier": 3,
+          "question": "Put in order: (1) Insert chart (2) Type data (3) Add title (4) Select data",
+          "options": [
+            "2, 4, 1, 3",
+            "1, 2, 3, 4",
+            "4, 2, 3, 1",
+            "3, 1, 4, 2"
+          ],
+          "correct_answer": "2, 4, 1, 3"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagbasa ng Gradwasyon ng Ruler at Metro",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ilang milimetro ang 1 sentimetro?",
+          "options": [
+            "10",
+            "100",
+            "1,000",
+            "12"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 1,
+          "question": "Saan nagsisimula ang pagsukat sa ruler?",
+          "options": [
+            "sa 0",
+            "sa 1",
+            "sa 10",
+            "sa dulo ng kahoy ng ruler kahit walang guhit"
+          ],
+          "correct_answer": "sa 0"
+        },
+        {
+          "tier": 2,
+          "question": "Ang dulo ng krayola ay nasa 8 cm at 3 maliit na guhit. Ano ang sukat?",
+          "options": [
+            "8.3 cm",
+            "83 cm",
+            "3.8 cm",
+            "11 cm"
+          ],
+          "correct_answer": "8.3 cm"
+        },
+        {
+          "tier": 2,
+          "question": "Ilang sentimetro ang 2 metro?",
+          "options": [
+            "200",
+            "20",
+            "2,000",
+            "120"
+          ],
+          "correct_answer": "200"
+        },
+        {
+          "tier": 3,
+          "question": "Sinukat ni Lea ang lapis simula sa 1 cm at natapos sa 15 cm. Ano ang tunay na haba?",
+          "options": [
+            "14 cm",
+            "15 cm",
+            "16 cm",
+            "1 cm"
+          ],
+          "correct_answer": "14 cm"
+        },
+        {
+          "tier": 3,
+          "question": "Sa English ruler, ilang 1/4 pulgada ang nasa 1 pulgada?",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "16"
+          ],
+          "correct_answer": "4"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Katangian ng Mabuting Lider-Estudyante",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ginagawa ng mabuting lider?",
+          "options": [
+            "naglilingkod",
+            "nag-uutos lang",
+            "nagmamayabang",
+            "nagpapahinga habang gumagawa ang buong pangkat"
+          ],
+          "correct_answer": "naglilingkod"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang katangian ng mabuting lider?",
+          "options": [
+            "patas",
+            "madaya",
+            "mayabang",
+            "tamad sa lahat ng gawain sa paaralan"
+          ],
+          "correct_answer": "patas"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat makinig ang lider sa kaniyang pangkat?",
+          "options": [
+            "Para makakuha ng magagandang ideya",
+            "Para mapagod ang pangkat",
+            "Para siya lang ang masunod",
+            "Para may dahilan siyang magalit sa mga kasapi niya"
+          ],
+          "correct_answer": "Para makakuha ng magagandang ideya"
+        },
+        {
+          "tier": 2,
+          "question": "Nagkamali ang lider sa plano. Ano ang tamang gawin?",
+          "options": [
+            "Aminin at itama ito",
+            "Itago ang mali",
+            "Sisihin ang kasapi",
+            "Magalit sa guro at sa buong klase dahil sa mali"
+          ],
+          "correct_answer": "Aminin at itama ito"
+        },
+        {
+          "tier": 3,
+          "question": "Ikaw ang lider. Gusto ng kaibigan mo ang pinakamadaling gawain, pero mas kailangan ito ng kaklaseng may sakit. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Ibigay sa may sakit at ipaliwanag sa kaibigan",
+            "Ibigay sa kaibigan dahil kaibigan mo siya",
+            "Ikaw na ang kumuha ng madali",
+            "Huwag nang hatiin ang gawain at hayaan silang mag-agawan"
+          ],
+          "correct_answer": "Ibigay sa may sakit at ipaliwanag sa kaibigan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng LAHAT: responsable, patas at mapagpakumbaba?",
+          "options": [
+            "Tinatapos ang gawain, hinahati nang pantay at nagpapasalamat sa pangkat",
+            "Tinatapos ang gawain pero nagmamayabang",
+            "Patas pero laging huli sa gawain",
+            "Mapagpakumbaba pero iniiwan ang gawain"
+          ],
+          "correct_answer": "Tinatapos ang gawain, hinahati nang pantay at nagpapasalamat sa pangkat"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Colors and Materials for Festivals",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which are warm colors?",
+          "options": [
+            "red and orange",
+            "blue and green",
+            "violet and blue",
+            "gray, black and very light silver"
+          ],
+          "correct_answer": "red and orange"
+        },
+        {
+          "tier": 1,
+          "question": "Which festival uses colorful kiping?",
+          "options": [
+            "Pahiyas",
+            "MassKara",
+            "Panagbenga",
+            "Ati-Atihan dancing in the streets of Kalibo"
+          ],
+          "correct_answer": "Pahiyas"
+        },
+        {
+          "tier": 2,
+          "question": "Why do festival artists like natural materials such as abaca and bamboo?",
+          "options": [
+            "They are local and show our culture",
+            "They are made of plastic",
+            "They are very expensive",
+            "They come only from other countries far away"
+          ],
+          "correct_answer": "They are local and show our culture"
+        },
+        {
+          "tier": 2,
+          "question": "Which festival is known for flower floats?",
+          "options": [
+            "Panagbenga",
+            "MassKara",
+            "Pahiyas",
+            "Sinulog with its Santo Niño procession"
+          ],
+          "correct_answer": "Panagbenga"
+        },
+        {
+          "tier": 3,
+          "question": "A class wants a lively festival banner that people can see from far away. Which plan is BEST?",
+          "options": [
+            "Bright contrasting colors and big shapes",
+            "Pale gray letters on white",
+            "Tiny dark drawings",
+            "Only one light color everywhere on the banner"
+          ],
+          "correct_answer": "Bright contrasting colors and big shapes"
+        },
+        {
+          "tier": 3,
+          "question": "Which costume uses BOTH natural and recycled materials?",
+          "options": [
+            "abaca skirt with bottle-cap trim",
+            "plastic skirt with plastic trim",
+            "new satin with new sequins",
+            "foil hat with styrofoam beads glued all over it"
+          ],
+          "correct_answer": "abaca skirt with bottle-cap trim"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-02-28",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔠 English — Capital Letters and End Marks\n\nSentences need a **capital letter** at the start and an **end mark** at the end! ✍️\n\n## 🔠 Use a Capital Letter For\n- The **first word** of a sentence: ***T***he cat is soft.\n- The word **I**: Mom and ***I*** cook.\n- **Names** of people, pets and places: ***A***na, ***B***antay, ***C***ebu\n- **Days** and **months**: ***M***onday, ***J***une\n\n## ❗ End Marks\n- **Period ( . )** — telling sentence: *I like mangoes.*\n- **Question mark ( ? )** — asking sentence: *Do you like mangoes?*\n- **Exclamation point ( ! )** — strong feeling: *Wow, a big mango!*\n\n**Key words:** capital letter, period, question mark, exclamation point",
+        "quiz": [
+          {
+            "question": "What should the first word of a sentence start with?",
+            "options": [
+              "a capital letter",
+              "a small letter",
+              "a number",
+              "a period at the front"
+            ],
+            "correct_answer": "a capital letter"
+          },
+          {
+            "question": "Which end mark goes after a telling sentence?",
+            "options": [
+              "period",
+              "question mark",
+              "exclamation point",
+              "comma in the middle"
+            ],
+            "correct_answer": "period"
+          },
+          {
+            "question": "Which end mark goes after an asking sentence?",
+            "options": [
+              "question mark",
+              "period",
+              "exclamation point",
+              "no end mark at all"
+            ],
+            "correct_answer": "question mark"
+          },
+          {
+            "question": "Which end mark shows a strong feeling?",
+            "options": [
+              "exclamation point",
+              "period",
+              "question mark",
+              "a small dot in the middle"
+            ],
+            "correct_answer": "exclamation point"
+          },
+          {
+            "question": "Which sentence is written correctly?",
+            "options": [
+              "My dog is brown.",
+              "my dog is brown.",
+              "My dog is brown",
+              "my dog is brown"
+            ],
+            "correct_answer": "My dog is brown."
+          },
+          {
+            "question": "Which name is written correctly?",
+            "options": [
+              "Maria",
+              "maria",
+              "mARIA",
+              "maRia"
+            ],
+            "correct_answer": "Maria"
+          },
+          {
+            "question": "Which day is written correctly?",
+            "options": [
+              "Monday",
+              "monday",
+              "MONday",
+              "mondaY"
+            ],
+            "correct_answer": "Monday"
+          },
+          {
+            "question": "Which end mark fits? \"Where is my bag___\"",
+            "options": [
+              "?",
+              ".",
+              "!",
+              ","
+            ],
+            "correct_answer": "?"
+          },
+          {
+            "question": "Which end mark fits? \"I have a red ball___\"",
+            "options": [
+              ".",
+              "?",
+              "!",
+              ","
+            ],
+            "correct_answer": "."
+          },
+          {
+            "question": "Which end mark fits? \"Wow, we won___\"",
+            "options": [
+              "!",
+              "?",
+              ".",
+              ","
+            ],
+            "correct_answer": "!"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "Ben and I play.",
+              "Ben and i play.",
+              "ben and I play.",
+              "ben and i play."
+            ],
+            "correct_answer": "Ben and I play."
+          },
+          {
+            "question": "Which place name is written correctly?",
+            "options": [
+              "Davao",
+              "davao",
+              "dAvao",
+              "davaO"
+            ],
+            "correct_answer": "Davao"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⚖️ Mathematics — Measuring Mass: Grams and Kilograms\n\n**Mass** tells us **how heavy** something is! 🏋️\n\n## 🪶 Gram (g)\nFor **light** things: a paper clip, a pencil, a candy\n- About **1 g** = 1 paper clip\n\n## 🍉 Kilogram (kg)\nFor **heavy** things: rice, a watermelon, a bag of sugar\n- **1 kg = 1,000 g**\n\n## ⚖️ Tools\n- **Weighing scale** — at the market or at home\n- **Balance** — compares two things\n\n## 💡 On a Balance\n- The **heavier** side goes **down**\n- The **lighter** side goes **up**\n\n**Key words:** mass, gram, kilogram, scale, balance",
+        "quiz": [
+          {
+            "question": "Which unit is best for a paper clip?",
+            "options": [
+              "gram",
+              "kilogram",
+              "meter",
+              "liter"
+            ],
+            "correct_answer": "gram"
+          },
+          {
+            "question": "Which unit is best for a sack of rice?",
+            "options": [
+              "kilogram",
+              "gram",
+              "centimeter",
+              "cup"
+            ],
+            "correct_answer": "kilogram"
+          },
+          {
+            "question": "How many grams are in 1 kilogram?",
+            "options": [
+              "1,000",
+              "100",
+              "10",
+              "10,000"
+            ],
+            "correct_answer": "1,000"
+          },
+          {
+            "question": "Which tool measures how heavy a thing is?",
+            "options": [
+              "weighing scale",
+              "ruler",
+              "clock",
+              "thermometer"
+            ],
+            "correct_answer": "weighing scale"
+          },
+          {
+            "question": "On a balance, which side goes down?",
+            "options": [
+              "the heavier side",
+              "the lighter side",
+              "both sides go up",
+              "the side with the bigger color"
+            ],
+            "correct_answer": "the heavier side"
+          },
+          {
+            "question": "Which is heavier?",
+            "options": [
+              "a watermelon",
+              "a pencil",
+              "a feather",
+              "a leaf"
+            ],
+            "correct_answer": "a watermelon"
+          },
+          {
+            "question": "Which is lighter?",
+            "options": [
+              "a candy",
+              "a chair",
+              "a bag of rice",
+              "a big dog"
+            ],
+            "correct_answer": "a candy"
+          },
+          {
+            "question": "What does \"kg\" stand for?",
+            "options": [
+              "kilogram",
+              "kitchen gram",
+              "kilometer",
+              "king's gram"
+            ],
+            "correct_answer": "kilogram"
+          },
+          {
+            "question": "A bag of sugar is 2 kg. Another bag is 3 kg. How heavy are they together?",
+            "options": [
+              "5 kg",
+              "1 kg",
+              "6 kg",
+              "23 kg"
+            ],
+            "correct_answer": "5 kg"
+          },
+          {
+            "question": "A box is 8 kg. A bag is 5 kg. How much heavier is the box?",
+            "options": [
+              "3 kg",
+              "13 kg",
+              "2 kg",
+              "40 kg"
+            ],
+            "correct_answer": "3 kg"
+          },
+          {
+            "question": "Which would you measure in grams?",
+            "options": [
+              "an eraser",
+              "a car",
+              "a cow",
+              "a sack of flour"
+            ],
+            "correct_answer": "an eraser"
+          },
+          {
+            "question": "What does \"mass\" tell us?",
+            "options": [
+              "how heavy something is",
+              "how long something is",
+              "how hot something is",
+              "how much water is inside"
+            ],
+            "correct_answer": "how heavy something is"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📖 Filipino — Pagsunod-sunod ng Pangyayari at Aral ng Kuwento\n\nAng bawat kuwento ay may **simula, gitna at wakas**. May **aral** din itong itinuturo! 📚\n\n## 🔢 Pagkakasunod-sunod\n- **Una**, ...\n- **Pagkatapos**, ...\n- **Sumunod**, ...\n- **Sa huli**, ...\n\n## 📖 Halimbawa: *Ang Langgam at ang Tipaklong*\n1. **Una**, masipag na nag-ipon ng pagkain ang langgam.\n2. **Pagkatapos**, naglaro lang ang tipaklong.\n3. **Sumunod**, dumating ang tag-ulan.\n4. **Sa huli**, nagutom ang tipaklong at humingi ng tulong.\n\n## 💡 Aral\n**Maging masipag** at **maghanda** para sa kinabukasan.\n\n**Mahahalagang salita:** pangyayari, simula, wakas, aral",
+        "quiz": [
+          {
+            "question": "Ano ang tatlong bahagi ng kuwento?",
+            "options": [
+              "simula, gitna, wakas",
+              "pamagat, tauhan, aklat",
+              "umaga, tanghali, gabi",
+              "isa, dalawa, tatlo, apat"
+            ],
+            "correct_answer": "simula, gitna, wakas"
+          },
+          {
+            "question": "Aling salita ang ginagamit sa unang pangyayari?",
+            "options": [
+              "Una",
+              "Sa huli",
+              "Pagkatapos",
+              "Sumunod na araw"
+            ],
+            "correct_answer": "Una"
+          },
+          {
+            "question": "Aling salita ang ginagamit sa huling pangyayari?",
+            "options": [
+              "Sa huli",
+              "Una",
+              "Pagkatapos",
+              "Noong una pa man"
+            ],
+            "correct_answer": "Sa huli"
+          },
+          {
+            "question": "Ano ang ginawa ng langgam sa simula ng kuwento?",
+            "options": [
+              "nag-ipon ng pagkain",
+              "natulog buong araw",
+              "naglaro at kumanta",
+              "lumipad papunta sa ulap"
+            ],
+            "correct_answer": "nag-ipon ng pagkain"
+          },
+          {
+            "question": "Ano ang ginawa ng tipaklong?",
+            "options": [
+              "naglaro lang",
+              "nag-ipon ng pagkain",
+              "nagtanim ng palay",
+              "naglinis ng bahay ng langgam"
+            ],
+            "correct_answer": "naglaro lang"
+          },
+          {
+            "question": "Ano ang nangyari nang dumating ang tag-ulan?",
+            "options": [
+              "nagutom ang tipaklong",
+              "nagutom ang langgam",
+              "nagpista ang lahat",
+              "umalis ang langgam"
+            ],
+            "correct_answer": "nagutom ang tipaklong"
+          },
+          {
+            "question": "Ano ang aral ng kuwento ng langgam at tipaklong?",
+            "options": [
+              "maging masipag at maghanda",
+              "laging maglaro",
+              "matulog nang matagal",
+              "huwag nang tumulong kahit kanino"
+            ],
+            "correct_answer": "maging masipag at maghanda"
+          },
+          {
+            "question": "Ano ang aral?",
+            "options": [
+              "ang natutuhan natin sa kuwento",
+              "ang pamagat ng kuwento",
+              "ang pangalan ng tauhan",
+              "ang larawan sa pabalat"
+            ],
+            "correct_answer": "ang natutuhan natin sa kuwento"
+          },
+          {
+            "question": "Ayusin: (1) Kumain siya. (2) Nagising si Ana. (3) Pumasok siya sa paaralan. Ano ang una?",
+            "options": [
+              "Nagising si Ana.",
+              "Kumain siya.",
+              "Pumasok siya sa paaralan.",
+              "Wala sa mga ito ang una"
+            ],
+            "correct_answer": "Nagising si Ana."
+          },
+          {
+            "question": "Bakit mahalaga ang tamang pagkakasunod-sunod?",
+            "options": [
+              "para maintindihan ang kuwento",
+              "para humaba ang kuwento",
+              "para magulo ang kuwento",
+              "para walang makabasa nito"
+            ],
+            "correct_answer": "para maintindihan ang kuwento"
+          },
+          {
+            "question": "Aling salita ang nasa gitna ng kuwento?",
+            "options": [
+              "Pagkatapos",
+              "Una",
+              "Sa huli",
+              "Wakas na ng lahat"
+            ],
+            "correct_answer": "Pagkatapos"
+          },
+          {
+            "question": "Saan madalas makita ang aral ng kuwento?",
+            "options": [
+              "sa wakas ng kuwento",
+              "sa pamagat lang",
+              "sa pabalat ng aklat",
+              "sa unang salita ng kuwento"
+            ],
+            "correct_answer": "sa wakas ng kuwento"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌙 Science — The Moon and the Stars\n\nAt night we can see the **Moon** and many **stars**! ✨\n\n## 🌙 The Moon\n- Goes **around Earth** (one trip takes about a **month**)\n- **Does not make its own light** — it **reflects** the Sun's light\n- Its shape seems to **change** — these are **phases**\n\n## 🌗 Moon Phases\n- **New Moon** 🌑 — we can't see it\n- **Crescent** 🌒 — thin curve\n- **Half Moon** 🌓 — half lit\n- **Full Moon** 🌕 — round and bright\n\n## ⭐ Stars\n- **Make their own light**\n- Look tiny because they are **very far away**\n- The **Sun** is our nearest star!\n\n**Key words:** Moon, phases, reflect, star, full moon",
+        "quiz": [
+          {
+            "question": "What does the Moon go around?",
+            "options": [
+              "Earth",
+              "the Sun only",
+              "Mars",
+              "a star far away"
+            ],
+            "correct_answer": "Earth"
+          },
+          {
+            "question": "Does the Moon make its own light?",
+            "options": [
+              "No, it reflects the Sun's light",
+              "Yes, like a lamp",
+              "Yes, it has fire inside",
+              "Only on Sundays"
+            ],
+            "correct_answer": "No, it reflects the Sun's light"
+          },
+          {
+            "question": "What are the changing shapes of the Moon called?",
+            "options": [
+              "phases",
+              "seasons",
+              "colors",
+              "stars"
+            ],
+            "correct_answer": "phases"
+          },
+          {
+            "question": "Which Moon phase is round and bright?",
+            "options": [
+              "full moon",
+              "new moon",
+              "crescent",
+              "half moon"
+            ],
+            "correct_answer": "full moon"
+          },
+          {
+            "question": "Which Moon phase can we NOT see?",
+            "options": [
+              "new moon",
+              "full moon",
+              "half moon",
+              "crescent moon"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "What do we call a thin, curved Moon?",
+            "options": [
+              "crescent",
+              "full moon",
+              "new moon",
+              "round moon"
+            ],
+            "correct_answer": "crescent"
+          },
+          {
+            "question": "About how long does the Moon take to go around Earth?",
+            "options": [
+              "a month",
+              "a day",
+              "an hour",
+              "ten years"
+            ],
+            "correct_answer": "a month"
+          },
+          {
+            "question": "Do stars make their own light?",
+            "options": [
+              "Yes",
+              "No",
+              "Only the small ones",
+              "Only in the morning"
+            ],
+            "correct_answer": "Yes"
+          },
+          {
+            "question": "Why do stars look tiny?",
+            "options": [
+              "they are very far away",
+              "they are really tiny",
+              "they are behind the Moon",
+              "they are made of glass"
+            ],
+            "correct_answer": "they are very far away"
+          },
+          {
+            "question": "What is our nearest star?",
+            "options": [
+              "the Sun",
+              "the Moon",
+              "Mars",
+              "a shooting star"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Where does moonlight come from?",
+            "options": [
+              "sunlight bouncing off the Moon",
+              "fire on the Moon",
+              "lamps on the Moon",
+              "stars inside the Moon"
+            ],
+            "correct_answer": "sunlight bouncing off the Moon"
+          },
+          {
+            "question": "Which is bigger and brighter in our sky at night?",
+            "options": [
+              "the full Moon",
+              "a far star",
+              "a firefly",
+              "a tiny streetlight on a far hill"
+            ],
+            "correct_answer": "the full Moon"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🧺 Makabansa — Mga Produkto ng Aming Komunidad\n\nAng bawat **komunidad** ay may **produktong** ipinagmamalaki! 🛍️\n\n## 🌾 Mga Halimbawa\n| Lugar | Produkto |\n|---|---|\n| Malapit sa dagat | **isda**, **asin**, **tuyo** |\n| Bukid | **bigas**, **gulay**, **prutas** |\n| Bundok | **kape**, **strawberry**, **gulay** |\n| Bayan ng mga manlilikha | **banig**, **palayok**, **basket** |\n\n## 👩‍🌾 Sino ang Gumagawa?\n- **Magsasaka**, **mangingisda**, **manlilikha**\n\n## 💡 Bakit Mahalaga?\n- Nagbibigay ng **hanapbuhay**\n- **Nakikilala** ang komunidad\n- **Tangkilikin** natin ang sariling produkto!\n\n**Mahahalagang salita:** produkto, komunidad, hanapbuhay, tangkilikin",
+        "quiz": [
+          {
+            "question": "Ano ang produkto ng komunidad na malapit sa dagat?",
+            "options": [
+              "isda at asin",
+              "kape at strawberry",
+              "banig at palayok",
+              "bigas at mais sa bundok"
+            ],
+            "correct_answer": "isda at asin"
+          },
+          {
+            "question": "Ano ang produkto ng bukid?",
+            "options": [
+              "bigas at gulay",
+              "isda at hipon",
+              "perlas at korales",
+              "asin at tuyo"
+            ],
+            "correct_answer": "bigas at gulay"
+          },
+          {
+            "question": "Ano ang produkto ng komunidad sa bundok?",
+            "options": [
+              "kape at strawberry",
+              "isda at asin",
+              "tuyo at hipon",
+              "perlas at kabibe"
+            ],
+            "correct_answer": "kape at strawberry"
+          },
+          {
+            "question": "Sino ang nagtatanim ng palay?",
+            "options": [
+              "magsasaka",
+              "mangingisda",
+              "panadero",
+              "drayber ng jeep sa bayan"
+            ],
+            "correct_answer": "magsasaka"
+          },
+          {
+            "question": "Sino ang nanghuhuli ng isda?",
+            "options": [
+              "mangingisda",
+              "magsasaka",
+              "guro",
+              "doktor sa ospital"
+            ],
+            "correct_answer": "mangingisda"
+          },
+          {
+            "question": "Ano ang ginagawa ng manlilikha?",
+            "options": [
+              "banig, palayok at basket",
+              "isda at hipon",
+              "bigas at mais",
+              "kape at tsaa sa bundok"
+            ],
+            "correct_answer": "banig, palayok at basket"
+          },
+          {
+            "question": "Paano nakatutulong ang produkto sa komunidad?",
+            "options": [
+              "nagbibigay ito ng hanapbuhay",
+              "nagdudulot ito ng gulo",
+              "nagpapalungkot sa mga tao",
+              "wala itong naitutulong kahit kailan"
+            ],
+            "correct_answer": "nagbibigay ito ng hanapbuhay"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"tangkilikin\"?",
+            "options": [
+              "bilhin at gamitin ang sariling produkto",
+              "itapon ang produkto",
+              "pagtawanan ang produkto",
+              "itago ang produkto sa kahon"
+            ],
+            "correct_answer": "bilhin at gamitin ang sariling produkto"
+          },
+          {
+            "question": "Saan karaniwang ibinebenta ang mga produkto ng komunidad?",
+            "options": [
+              "sa palengke",
+              "sa ilalim ng dagat",
+              "sa loob ng ulap",
+              "sa buwan"
+            ],
+            "correct_answer": "sa palengke"
+          },
+          {
+            "question": "Alin ang gawa ng kamay ng manlilikha?",
+            "options": [
+              "palayok",
+              "isda",
+              "mangga",
+              "kalabaw"
+            ],
+            "correct_answer": "palayok"
+          },
+          {
+            "question": "Bakit nakikilala ang isang komunidad dahil sa produkto nito?",
+            "options": [
+              "dahil espesyal at kakaiba ang produkto",
+              "dahil walang produkto doon",
+              "dahil maliit lang ang lugar",
+              "dahil malayo ang lugar sa lungsod"
+            ],
+            "correct_answer": "dahil espesyal at kakaiba ang produkto"
+          },
+          {
+            "question": "Paano mo maipagmamalaki ang produkto ng komunidad mo?",
+            "options": [
+              "bilhin at ikuwento ito sa iba",
+              "itago ito",
+              "sabihing pangit ito",
+              "huwag itong gamitin kahit kailan"
+            ],
+            "correct_answer": "bilhin at ikuwento ito sa iba"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 📁 Computer — Saving Your Work in a Folder\n\nA **folder** keeps your files **neat** and **easy to find**! 🗂️\n\n## 💾 How to Save\n1. Click **File** → **Save** (or press **Ctrl + S**)\n2. Choose a **folder**\n3. Type a **good file name**\n4. Click **Save**\n\n## 📁 Folders\n- Like a **drawer** for your files\n- Make folders like **Math**, **Art**, **Stories**\n- You can **make a new folder** for each subject\n\n## 🏷️ Good File Names\n- **Short** and **clear**: *my-family-drawing*\n- Not: *aaaa* or *untitled*\n\n## 💡 Tip\n**Save often** so you don't lose your work!\n\n**Key words:** save, folder, file name, Ctrl + S",
+        "quiz": [
+          {
+            "question": "What does a folder do?",
+            "options": [
+              "keeps files neat and easy to find",
+              "makes the computer faster",
+              "deletes old files",
+              "plays music and videos all day long"
+            ],
+            "correct_answer": "keeps files neat and easy to find"
+          },
+          {
+            "question": "Which keys save your work quickly?",
+            "options": [
+              "Ctrl + S",
+              "Ctrl + P",
+              "Ctrl + Z",
+              "Alt + F4"
+            ],
+            "correct_answer": "Ctrl + S"
+          },
+          {
+            "question": "Which is a good file name?",
+            "options": [
+              "my-pet-cat",
+              "aaaa",
+              "untitled",
+              "12345678"
+            ],
+            "correct_answer": "my-pet-cat"
+          },
+          {
+            "question": "Where do you click first to save?",
+            "options": [
+              "File",
+              "Help",
+              "View",
+              "the close button"
+            ],
+            "correct_answer": "File"
+          },
+          {
+            "question": "Why should you save often?",
+            "options": [
+              "so you don't lose your work",
+              "so the computer gets tired",
+              "to make the file bigger",
+              "to delete your drawing when you are done"
+            ],
+            "correct_answer": "so you don't lose your work"
+          },
+          {
+            "question": "A folder is like a ___.",
+            "options": [
+              "drawer for your files",
+              "pencil",
+              "chair",
+              "window"
+            ],
+            "correct_answer": "drawer for your files"
+          },
+          {
+            "question": "You made a drawing for Art class. Which folder should you save it in?",
+            "options": [
+              "Art",
+              "Math",
+              "Music",
+              "Games"
+            ],
+            "correct_answer": "Art"
+          },
+          {
+            "question": "What should you type when saving a file?",
+            "options": [
+              "a good file name",
+              "your password",
+              "your home address",
+              "a random long word"
+            ],
+            "correct_answer": "a good file name"
+          },
+          {
+            "question": "What can you make for each subject?",
+            "options": [
+              "a new folder",
+              "a new computer",
+              "a new mouse",
+              "a new keyboard"
+            ],
+            "correct_answer": "a new folder"
+          },
+          {
+            "question": "Which file name tells you what is inside?",
+            "options": [
+              "science-plants",
+              "file1",
+              "asdf",
+              "new"
+            ],
+            "correct_answer": "science-plants"
+          },
+          {
+            "question": "After typing the file name, what do you click?",
+            "options": [
+              "Save",
+              "Delete",
+              "Close",
+              "Print"
+            ],
+            "correct_answer": "Save"
+          },
+          {
+            "question": "What might happen if you never save?",
+            "options": [
+              "you might lose your work",
+              "your work gets better",
+              "the file gets a name",
+              "nothing ever happens to your work at all"
+            ],
+            "correct_answer": "you might lose your work"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 👴 GMRC — Paggalang sa Nakatatanda sa Pamayanan\n\nIgalang natin ang mga **nakatatanda** sa ating **pamayanan**! 🙏\n\n## ✅ Mga Paraan ng Paggalang\n- **Magmano** o bumati ng **\"Magandang umaga po\"**\n- Gumamit ng **po** at **opo**\n- **Paupuin** sila sa sasakyan o pila 🚌\n- **Tulungan** silang magbuhat o tumawid 🚶\n- **Makinig** kapag sila ay nagsasalita\n- **Huwag sumabat** sa kanilang usapan\n\n## 👥 Sino ang Nakatatanda sa Pamayanan?\n- **Kapitbahay** na matanda\n- **Kapitan** at mga opisyal\n- **Tindera**, **drayber**, **guwardiya**\n\n## 💡 Bakit Mahalaga?\nSila ay may **karanasan** at **nag-aalaga** sa pamayanan.\n\n**Mahahalagang salita:** paggalang, nakatatanda, magmano, po at opo",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa natin bilang paggalang sa matanda?",
+            "options": [
+              "nagmamano",
+              "sumisigaw",
+              "tumatalikod",
+              "nagkukunwaring hindi sila nakikita"
+            ],
+            "correct_answer": "nagmamano"
+          },
+          {
+            "question": "Anong salita ang ginagamit natin sa pakikipag-usap sa nakatatanda?",
+            "options": [
+              "po at opo",
+              "hoy",
+              "uy",
+              "ano ba yan"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "May matandang nakatayo sa jeep. Ano ang gagawin mo?",
+            "options": [
+              "paupuin siya",
+              "huwag pansinin",
+              "tumawa",
+              "matulog at magkunwaring hindi nakita"
+            ],
+            "correct_answer": "paupuin siya"
+          },
+          {
+            "question": "May lolang may dalang mabigat na bayong. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang magbuhat",
+              "tumakbo palayo",
+              "tumawa sa kanya",
+              "kunin ang bayong at itago"
+            ],
+            "correct_answer": "tulungan siyang magbuhat"
+          },
+          {
+            "question": "Paano bumati sa kapitbahay na matanda sa umaga?",
+            "options": [
+              "Magandang umaga po!",
+              "Hoy!",
+              "Ano?",
+              "Bakit ka nandito?"
+            ],
+            "correct_answer": "Magandang umaga po!"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag nagsasalita ang matanda?",
+            "options": [
+              "makinig",
+              "sumabat",
+              "maglaro",
+              "umalis nang hindi nagpapaalam"
+            ],
+            "correct_answer": "makinig"
+          },
+          {
+            "question": "Sino ang nakatatanda sa pamayanan?",
+            "options": [
+              "kapitbahay na matanda",
+              "sanggol",
+              "tuta",
+              "bagong silang na kuting"
+            ],
+            "correct_answer": "kapitbahay na matanda"
+          },
+          {
+            "question": "May matandang tatawid sa kalsada. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siyang tumawid nang ligtas",
+              "tumakbo sa harap niya",
+              "hayaan siya kahit mabagal",
+              "sigawan siyang bilisan"
+            ],
+            "correct_answer": "tulungan siyang tumawid nang ligtas"
+          },
+          {
+            "question": "Bakit dapat igalang ang nakatatanda?",
+            "options": [
+              "may karanasan sila at nag-aalaga sa pamayanan",
+              "dahil mayaman sila",
+              "dahil marami silang laruan at kendi sa bahay",
+              "dahil wala silang ginagawa"
+            ],
+            "correct_answer": "may karanasan sila at nag-aalaga sa pamayanan"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "pagsabat sa usapan ng matanda",
+              "pagmamano",
+              "paggamit ng po at opo",
+              "pagtulong sa pagbubuhat"
+            ],
+            "correct_answer": "pagsabat sa usapan ng matanda"
+          },
+          {
+            "question": "Nauna sa pila ang isang lolo. Ano ang gagawin mo?",
+            "options": [
+              "hintayin ang iyong turno",
+              "sumingit sa harap niya",
+              "itulak siya",
+              "magreklamo nang malakas sa buong pila"
+            ],
+            "correct_answer": "hintayin ang iyong turno"
+          },
+          {
+            "question": "Paano mo babatiin ang kapitan ng barangay?",
+            "options": [
+              "Magandang hapon po, Kapitan.",
+              "Uy, Kap!",
+              "Hoy, ikaw!",
+              "Huwag na lang siyang batiin."
+            ],
+            "correct_answer": "Magandang hapon po, Kapitan."
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- Capital letters: first word, **I**, names, places, days, months\n- End marks: **.** telling · **?** asking · **!** strong feeling\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which sentence starts correctly?",
+            "options": [
+              "The sun is hot.",
+              "the sun is hot.",
+              "tHe sun is hot.",
+              "the Sun Is hot."
+            ],
+            "correct_answer": "The sun is hot."
+          },
+          {
+            "question": "Which word always needs a capital letter?",
+            "options": [
+              "I",
+              "the",
+              "and",
+              "is"
+            ],
+            "correct_answer": "I"
+          },
+          {
+            "question": "Which month is written correctly?",
+            "options": [
+              "June",
+              "june",
+              "jUNE",
+              "junE"
+            ],
+            "correct_answer": "June"
+          },
+          {
+            "question": "Which end mark goes after \"Can you help me\"?",
+            "options": [
+              "?",
+              ".",
+              "!",
+              ","
+            ],
+            "correct_answer": "?"
+          },
+          {
+            "question": "Which end mark goes after \"The baby is asleep\"?",
+            "options": [
+              ".",
+              "?",
+              "!",
+              ","
+            ],
+            "correct_answer": "."
+          },
+          {
+            "question": "Which end mark goes after \"Look out, a snake\"?",
+            "options": [
+              "!",
+              "?",
+              ".",
+              ","
+            ],
+            "correct_answer": "!"
+          },
+          {
+            "question": "Which pet name is written correctly?",
+            "options": [
+              "Bantay",
+              "bantay",
+              "bANTAY",
+              "banTay"
+            ],
+            "correct_answer": "Bantay"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "Lito lives in Iloilo.",
+              "lito lives in iloilo.",
+              "Lito lives in iloilo.",
+              "lito lives in Iloilo."
+            ],
+            "correct_answer": "Lito lives in Iloilo."
+          },
+          {
+            "question": "What end mark does a telling sentence use?",
+            "options": [
+              "period",
+              "question mark",
+              "exclamation point",
+              "a comma"
+            ],
+            "correct_answer": "period"
+          },
+          {
+            "question": "What end mark does an asking sentence use?",
+            "options": [
+              "question mark",
+              "period",
+              "exclamation point",
+              "a comma"
+            ],
+            "correct_answer": "question mark"
+          },
+          {
+            "question": "Which is correct?",
+            "options": [
+              "Mom and I sing.",
+              "Mom and i sing.",
+              "mom and i sing.",
+              "mom and I sing."
+            ],
+            "correct_answer": "Mom and I sing."
+          },
+          {
+            "question": "Which day is written correctly?",
+            "options": [
+              "Friday",
+              "friday",
+              "fRIDAY",
+              "fridaY"
+            ],
+            "correct_answer": "Friday"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **g** for light things · **kg** for heavy things · **1 kg = 1,000 g**\n- Scale measures mass · on a balance, heavier side goes **down**\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which unit is best for a coin?",
+            "options": [
+              "gram",
+              "kilogram",
+              "meter",
+              "liter"
+            ],
+            "correct_answer": "gram"
+          },
+          {
+            "question": "Which unit is best for a big pumpkin?",
+            "options": [
+              "kilogram",
+              "gram",
+              "centimeter",
+              "cup"
+            ],
+            "correct_answer": "kilogram"
+          },
+          {
+            "question": "1 kilogram = ___ grams.",
+            "options": [
+              "1,000",
+              "100",
+              "10",
+              "500"
+            ],
+            "correct_answer": "1,000"
+          },
+          {
+            "question": "Which tool tells how heavy a melon is?",
+            "options": [
+              "weighing scale",
+              "ruler",
+              "clock",
+              "calendar on the wall"
+            ],
+            "correct_answer": "weighing scale"
+          },
+          {
+            "question": "A balance tips down on the left. Which side is heavier?",
+            "options": [
+              "left",
+              "right",
+              "both are the same",
+              "the side that is up"
+            ],
+            "correct_answer": "left"
+          },
+          {
+            "question": "Which is the heaviest?",
+            "options": [
+              "a sack of rice",
+              "a spoon",
+              "a pencil",
+              "a leaf"
+            ],
+            "correct_answer": "a sack of rice"
+          },
+          {
+            "question": "Which is the lightest?",
+            "options": [
+              "a feather",
+              "a book",
+              "a chair",
+              "a dog"
+            ],
+            "correct_answer": "a feather"
+          },
+          {
+            "question": "A bag of flour is 4 kg. Another is 3 kg. Together?",
+            "options": [
+              "7 kg",
+              "1 kg",
+              "12 kg",
+              "43 kg"
+            ],
+            "correct_answer": "7 kg"
+          },
+          {
+            "question": "A melon is 6 kg. A papaya is 2 kg. How much heavier is the melon?",
+            "options": [
+              "4 kg",
+              "8 kg",
+              "3 kg",
+              "12 kg"
+            ],
+            "correct_answer": "4 kg"
+          },
+          {
+            "question": "Which would you weigh in kilograms?",
+            "options": [
+              "a sack of potatoes",
+              "a tiny paper clip on a page",
+              "a crayon",
+              "a coin"
+            ],
+            "correct_answer": "a sack of potatoes"
+          },
+          {
+            "question": "What does \"g\" stand for in mass?",
+            "options": [
+              "gram",
+              "gallon",
+              "green",
+              "giant"
+            ],
+            "correct_answer": "gram"
+          },
+          {
+            "question": "What does a scale measure?",
+            "options": [
+              "mass (how heavy)",
+              "length (how long)",
+              "time",
+              "temperature"
+            ],
+            "correct_answer": "mass (how heavy)"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- Simula · Gitna · Wakas\n- Una · Pagkatapos · Sumunod · Sa huli\n- Aral: ang natutuhan sa kuwento\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Aling bahagi ng kuwento ang nauuna?",
+            "options": [
+              "simula",
+              "gitna",
+              "wakas",
+              "pamagat sa likod ng aklat"
+            ],
+            "correct_answer": "simula"
+          },
+          {
+            "question": "Anong salita ang hudyat ng huling pangyayari?",
+            "options": [
+              "Sa huli",
+              "Una",
+              "Pagkatapos",
+              "Noong unang panahon"
+            ],
+            "correct_answer": "Sa huli"
+          },
+          {
+            "question": "Anong salita ang hudyat ng unang pangyayari?",
+            "options": [
+              "Una",
+              "Sa huli",
+              "Sumunod",
+              "Pagkatapos ng lahat"
+            ],
+            "correct_answer": "Una"
+          },
+          {
+            "question": "Ano ang aral ng kuwentong \"Ang Langgam at ang Tipaklong\"?",
+            "options": [
+              "maging masipag at maghanda",
+              "laging maglaro",
+              "matulog nang matagal",
+              "huwag tumulong sa iba kahit kailangan"
+            ],
+            "correct_answer": "maging masipag at maghanda"
+          },
+          {
+            "question": "Sino ang nagutom sa tag-ulan?",
+            "options": [
+              "tipaklong",
+              "langgam",
+              "ibon",
+              "isda"
+            ],
+            "correct_answer": "tipaklong"
+          },
+          {
+            "question": "Ano ang natutuhan natin sa isang kuwento?",
+            "options": [
+              "aral",
+              "pamagat",
+              "pahina",
+              "pabalat"
+            ],
+            "correct_answer": "aral"
+          },
+          {
+            "question": "Ayusin: (1) Nagtanim si Lolo. (2) Namunga ang puno. (3) Diniligan niya ito. Ano ang ikalawa?",
+            "options": [
+              "Diniligan niya ito.",
+              "Nagtanim si Lolo.",
+              "Namunga ang puno.",
+              "Wala sa mga ito ang ikalawa"
+            ],
+            "correct_answer": "Diniligan niya ito."
+          },
+          {
+            "question": "Ano ang huling pangyayari? (1) Nagluto si Nanay. (2) Kumain kami. (3) Naghugas kami ng plato.",
+            "options": [
+              "Naghugas kami ng plato.",
+              "Nagluto si Nanay.",
+              "Kumain kami.",
+              "Wala sa mga ito ang huli"
+            ],
+            "correct_answer": "Naghugas kami ng plato."
+          },
+          {
+            "question": "Bakit inaayos ang pangyayari sa tamang pagkakasunod?",
+            "options": [
+              "para maintindihan ang kuwento",
+              "para magulo",
+              "para humaba",
+              "para walang bumasa ng kuwento kailanman"
+            ],
+            "correct_answer": "para maintindihan ang kuwento"
+          },
+          {
+            "question": "Aling salita ang ginagamit sa gitna?",
+            "options": [
+              "Pagkatapos",
+              "Una",
+              "Sa huli",
+              "Wakas"
+            ],
+            "correct_answer": "Pagkatapos"
+          },
+          {
+            "question": "Ano ang ginawa ng langgam bago umulan?",
+            "options": [
+              "nag-ipon ng pagkain",
+              "naglaro",
+              "natulog",
+              "umalis"
+            ],
+            "correct_answer": "nag-ipon ng pagkain"
+          },
+          {
+            "question": "Saan madalas makita ang aral?",
+            "options": [
+              "sa wakas ng kuwento",
+              "sa pamagat",
+              "sa pabalat",
+              "sa unang pahina lang"
+            ],
+            "correct_answer": "sa wakas ng kuwento"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- The Moon goes around Earth (about a month) and **reflects** sunlight\n- Phases: new · crescent · half · full\n- Stars make their own light · the Sun is our nearest star\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What does the Moon travel around?",
+            "options": [
+              "Earth",
+              "the Sun only",
+              "Jupiter",
+              "a far star"
+            ],
+            "correct_answer": "Earth"
+          },
+          {
+            "question": "Where does the Moon get its light?",
+            "options": [
+              "from the Sun",
+              "from inside",
+              "from lamps",
+              "from the stars"
+            ],
+            "correct_answer": "from the Sun"
+          },
+          {
+            "question": "What do we call the Moon's changing shapes?",
+            "options": [
+              "phases",
+              "seasons",
+              "rainbows",
+              "clouds"
+            ],
+            "correct_answer": "phases"
+          },
+          {
+            "question": "When can we see the whole round face of the Moon?",
+            "options": [
+              "full moon",
+              "new moon",
+              "crescent",
+              "half moon"
+            ],
+            "correct_answer": "full moon"
+          },
+          {
+            "question": "Which phase is dark and hard to see?",
+            "options": [
+              "new moon",
+              "full moon",
+              "half moon",
+              "crescent"
+            ],
+            "correct_answer": "new moon"
+          },
+          {
+            "question": "A thin curved Moon is called a ___.",
+            "options": [
+              "crescent",
+              "full moon",
+              "new moon",
+              "round moon"
+            ],
+            "correct_answer": "crescent"
+          },
+          {
+            "question": "How long does the Moon take to circle Earth?",
+            "options": [
+              "about a month",
+              "one hour",
+              "one day",
+              "one year"
+            ],
+            "correct_answer": "about a month"
+          },
+          {
+            "question": "Which make their own light?",
+            "options": [
+              "stars",
+              "the Moon",
+              "planets",
+              "clouds"
+            ],
+            "correct_answer": "stars"
+          },
+          {
+            "question": "Why do stars look small?",
+            "options": [
+              "they are very far away",
+              "they are tiny",
+              "they are cold",
+              "they are behind clouds"
+            ],
+            "correct_answer": "they are very far away"
+          },
+          {
+            "question": "Which star is closest to Earth?",
+            "options": [
+              "the Sun",
+              "the North Star",
+              "a shooting star",
+              "the Moon"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "Moonlight is really ___.",
+            "options": [
+              "sunlight bouncing off the Moon",
+              "fire from the Moon",
+              "light from lamps on the Moon",
+              "light from inside the Moon"
+            ],
+            "correct_answer": "sunlight bouncing off the Moon"
+          },
+          {
+            "question": "Which looks biggest in the night sky?",
+            "options": [
+              "the full Moon",
+              "a far star",
+              "a planet",
+              "a cloud of stars"
+            ],
+            "correct_answer": "the full Moon"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Dagat: isda, asin · Bukid: bigas, gulay · Bundok: kape, strawberry\n- Manlilikha: banig, palayok, basket\n- Tangkilikin ang sariling produkto!\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong produkto ang galing sa dagat?",
+            "options": [
+              "isda",
+              "kape",
+              "bigas",
+              "strawberry mula sa bundok"
+            ],
+            "correct_answer": "isda"
+          },
+          {
+            "question": "Anong produkto ang galing sa bukid?",
+            "options": [
+              "gulay",
+              "asin",
+              "perlas",
+              "tuyo na galing sa dagat"
+            ],
+            "correct_answer": "gulay"
+          },
+          {
+            "question": "Anong produkto ang galing sa bundok?",
+            "options": [
+              "kape",
+              "isda",
+              "asin",
+              "hipon na galing sa dagat"
+            ],
+            "correct_answer": "kape"
+          },
+          {
+            "question": "Sino ang nagtatanim ng gulay?",
+            "options": [
+              "magsasaka",
+              "mangingisda",
+              "guro",
+              "drayber ng tricycle sa bayan"
+            ],
+            "correct_answer": "magsasaka"
+          },
+          {
+            "question": "Sino ang nanghuhuli ng isda sa dagat?",
+            "options": [
+              "mangingisda",
+              "magsasaka",
+              "panadero",
+              "tindera ng tinapay sa kanto"
+            ],
+            "correct_answer": "mangingisda"
+          },
+          {
+            "question": "Alin ang gawa ng manlilikha?",
+            "options": [
+              "basket",
+              "isda",
+              "palay",
+              "kalabaw na nag-aararo"
+            ],
+            "correct_answer": "basket"
+          },
+          {
+            "question": "Ano ang naibibigay ng produkto sa mga tao?",
+            "options": [
+              "hanapbuhay",
+              "gulo",
+              "lungkot",
+              "wala itong naibibigay kahit ano"
+            ],
+            "correct_answer": "hanapbuhay"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng tangkilikin?",
+            "options": [
+              "bilhin at gamitin",
+              "itapon",
+              "pagtawanan",
+              "itago sa kahon"
+            ],
+            "correct_answer": "bilhin at gamitin"
+          },
+          {
+            "question": "Saan mabibili ang produkto ng komunidad?",
+            "options": [
+              "palengke",
+              "ulap",
+              "dagat",
+              "buwan"
+            ],
+            "correct_answer": "palengke"
+          },
+          {
+            "question": "Bakit nakikilala ang komunidad sa produkto nito?",
+            "options": [
+              "dahil espesyal ang produkto",
+              "dahil walang produkto",
+              "dahil maliit",
+              "dahil malayo ito sa lungsod at sa dagat"
+            ],
+            "correct_answer": "dahil espesyal ang produkto"
+          },
+          {
+            "question": "Alin ang gawa sa luwad?",
+            "options": [
+              "palayok",
+              "banig",
+              "basket",
+              "kape"
+            ],
+            "correct_answer": "palayok"
+          },
+          {
+            "question": "Paano mo ipagmamalaki ang produkto ng komunidad?",
+            "options": [
+              "bilhin at ikuwento sa iba",
+              "itago",
+              "sabihing pangit",
+              "huwag gamitin kahit libre pa"
+            ],
+            "correct_answer": "bilhin at ikuwento sa iba"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- File → Save (Ctrl + S) → choose folder → good name → Save\n- Folders keep files neat · save often\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "What are the keys for quick saving?",
+            "options": [
+              "Ctrl + S",
+              "Ctrl + C",
+              "Ctrl + V",
+              "Ctrl + Z"
+            ],
+            "correct_answer": "Ctrl + S"
+          },
+          {
+            "question": "What keeps files neat?",
+            "options": [
+              "folders",
+              "stickers",
+              "pens",
+              "cups"
+            ],
+            "correct_answer": "folders"
+          },
+          {
+            "question": "Which is the best file name?",
+            "options": [
+              "math-homework",
+              "zzzz",
+              "untitled-document",
+              "123"
+            ],
+            "correct_answer": "math-homework"
+          },
+          {
+            "question": "Which menu has the Save button?",
+            "options": [
+              "File",
+              "Help",
+              "View",
+              "Window"
+            ],
+            "correct_answer": "File"
+          },
+          {
+            "question": "Why save often?",
+            "options": [
+              "to not lose your work",
+              "to make the PC slow",
+              "to delete files",
+              "to change the colors of the screen"
+            ],
+            "correct_answer": "to not lose your work"
+          },
+          {
+            "question": "A folder is like a ___.",
+            "options": [
+              "drawer",
+              "spoon",
+              "ball",
+              "shoe"
+            ],
+            "correct_answer": "drawer"
+          },
+          {
+            "question": "You wrote a story. Which folder fits it best?",
+            "options": [
+              "Stories",
+              "Math",
+              "Music",
+              "Games"
+            ],
+            "correct_answer": "Stories"
+          },
+          {
+            "question": "What do you type before clicking Save?",
+            "options": [
+              "a file name",
+              "a password",
+              "your address",
+              "a long random word"
+            ],
+            "correct_answer": "a file name"
+          },
+          {
+            "question": "What can you make for each subject?",
+            "options": [
+              "a folder",
+              "a mouse",
+              "a monitor",
+              "a keyboard"
+            ],
+            "correct_answer": "a folder"
+          },
+          {
+            "question": "Which file name tells what is inside?",
+            "options": [
+              "my-garden-drawing",
+              "file2",
+              "qwerty",
+              "new"
+            ],
+            "correct_answer": "my-garden-drawing"
+          },
+          {
+            "question": "What is the last step to save?",
+            "options": [
+              "click Save",
+              "click Delete",
+              "click Close",
+              "click Print"
+            ],
+            "correct_answer": "click Save"
+          },
+          {
+            "question": "What can happen if you don't save?",
+            "options": [
+              "you may lose your work",
+              "your work improves",
+              "the file grows",
+              "nothing at all will ever happen"
+            ],
+            "correct_answer": "you may lose your work"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Magmano · po at opo · paupuin · tulungan · makinig · huwag sumabat\n- Nakatatanda: kapitbahay, kapitan, tindera, drayber, guwardiya\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Paano ipakita ang paggalang sa lolo?",
+            "options": [
+              "magmano",
+              "sigawan",
+              "talikuran",
+              "huwag pansinin kahit tinatawag ka"
+            ],
+            "correct_answer": "magmano"
+          },
+          {
+            "question": "Anong salita ang magalang?",
+            "options": [
+              "po at opo",
+              "hoy",
+              "uy",
+              "ano ba"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Puno ang upuan sa bus at may lolong sumakay. Ano ang tamang gawin?",
+            "options": [
+              "paupuin siya",
+              "huwag pansinin",
+              "tumawa",
+              "matulog at magkunwaring hindi nakita"
+            ],
+            "correct_answer": "paupuin siya"
+          },
+          {
+            "question": "May lolang nahihirapang magbuhat. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siya",
+              "tumakbo",
+              "tumawa",
+              "kunin at itago ang dala"
+            ],
+            "correct_answer": "tulungan siya"
+          },
+          {
+            "question": "Paano batiin ang matanda sa hapon?",
+            "options": [
+              "Magandang hapon po!",
+              "Hoy!",
+              "Ano?",
+              "Bakit?"
+            ],
+            "correct_answer": "Magandang hapon po!"
+          },
+          {
+            "question": "Ano ang gagawin habang nagsasalita ang matanda?",
+            "options": [
+              "makinig",
+              "sumabat",
+              "maglaro",
+              "umalis nang walang paalam"
+            ],
+            "correct_answer": "makinig"
+          },
+          {
+            "question": "Sino ang nakatatanda sa pamayanan?",
+            "options": [
+              "guwardiya na matanda",
+              "sanggol",
+              "tuta",
+              "kuting"
+            ],
+            "correct_answer": "guwardiya na matanda"
+          },
+          {
+            "question": "May lolong tatawid. Ano ang gagawin mo?",
+            "options": [
+              "tulungan siya",
+              "tumakbo sa harap",
+              "hayaan",
+              "sigawan siyang bilisan"
+            ],
+            "correct_answer": "tulungan siya"
+          },
+          {
+            "question": "Bakit iginagalang ang nakatatanda?",
+            "options": [
+              "may karanasan sila",
+              "mayaman sila",
+              "marami silang laruan",
+              "wala silang ginagawa"
+            ],
+            "correct_answer": "may karanasan sila"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "pagsabat",
+              "pagmamano",
+              "pagsasabi ng po",
+              "pagtulong"
+            ],
+            "correct_answer": "pagsabat"
+          },
+          {
+            "question": "Nauna sa pila ang matanda. Ano ang gagawin mo?",
+            "options": [
+              "maghintay ng turno",
+              "sumingit",
+              "itulak siya",
+              "magreklamo"
+            ],
+            "correct_answer": "maghintay ng turno"
+          },
+          {
+            "question": "Paano batiin ang tindera na matanda?",
+            "options": [
+              "Magandang umaga po!",
+              "Uy, ikaw!",
+              "Hoy, bilis!",
+              "Huwag na lang siyang batiin."
+            ],
+            "correct_answer": "Magandang umaga po!"
+          }
+        ]
+      }
+    }
+  }
+}

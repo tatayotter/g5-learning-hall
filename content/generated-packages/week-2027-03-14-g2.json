@@ -1,0 +1,1766 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-03-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📚 English — Text Types: Time-Order, Procedure, Description\n\nTexts come in different **types**. Each type has a **job**! 📝\n\n## ⏰ Time-Order Text\nTells events **in the order they happened**.\n- Signal words: **first, next, then, after that, finally**\n- *First, I woke up. Then, I ate breakfast. Finally, I went to school.*\n\n## 🛠️ Procedure Text\nTells **how to do or make** something, **step by step**.\n- Has **materials** and **steps** (often numbered)\n- *How to Make a Sandwich: 1. Get bread. 2. Spread jam. 3. Close it.* 🥪\n\n## 🎨 Description Text\nTells **what something is like** — how it **looks, sounds, smells, feels, tastes**.\n- *The mango is yellow, soft, and sweet.* 🥭\n\n**Key words:** time-order, procedure, description, steps",
+        "quiz": [
+          {
+            "question": "Which text tells events in the order they happened?",
+            "options": [
+              "time-order",
+              "description",
+              "a list of names in ABC order",
+              "a poem"
+            ],
+            "correct_answer": "time-order"
+          },
+          {
+            "question": "Which text tells how to make something?",
+            "options": [
+              "procedure",
+              "description",
+              "time-order story about a trip",
+              "a joke"
+            ],
+            "correct_answer": "procedure"
+          },
+          {
+            "question": "Which text tells what something is like?",
+            "options": [
+              "description",
+              "procedure",
+              "time-order",
+              "a recipe"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "Which word is a time-order signal word?",
+            "options": [
+              "first",
+              "yellow",
+              "soft",
+              "sweet"
+            ],
+            "correct_answer": "first"
+          },
+          {
+            "question": "\"The puppy is small, brown, and fluffy.\" What type of text is this?",
+            "options": [
+              "description",
+              "procedure",
+              "time-order",
+              "a question"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "\"1. Get bread. 2. Spread jam. 3. Close it.\" What type is this?",
+            "options": [
+              "procedure",
+              "description",
+              "time-order story",
+              "a poem"
+            ],
+            "correct_answer": "procedure"
+          },
+          {
+            "question": "\"First, I woke up. Then, I ate.\" What type is this?",
+            "options": [
+              "time-order",
+              "description",
+              "procedure",
+              "a list of toys"
+            ],
+            "correct_answer": "time-order"
+          },
+          {
+            "question": "What does a procedure text usually have?",
+            "options": [
+              "materials and steps",
+              "only describing words like big and red",
+              "a sad ending with no steps",
+              "rhymes"
+            ],
+            "correct_answer": "materials and steps"
+          },
+          {
+            "question": "Which word tells the last step?",
+            "options": [
+              "finally",
+              "first",
+              "next",
+              "then"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Which words describe how something feels?",
+            "options": [
+              "soft and smooth",
+              "first and next",
+              "one, two, three",
+              "then and after"
+            ],
+            "correct_answer": "soft and smooth"
+          },
+          {
+            "question": "Why are steps in a procedure numbered?",
+            "options": [
+              "so you follow them in order",
+              "so the page looks colorful and bright",
+              "so you can skip all the steps",
+              "no reason"
+            ],
+            "correct_answer": "so you follow them in order"
+          },
+          {
+            "question": "Which title fits a procedure text?",
+            "options": [
+              "How to Plant a Seed",
+              "My Pet Cat Is Cute",
+              "The Day I Went to the Beach",
+              "A Red Ball"
+            ],
+            "correct_answer": "How to Plant a Seed"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🖼️ Mathematics — Reading Pictographs\n\nA **pictograph** uses **pictures** to show **data** (information). 📊\n\n## 🔑 The Key\nThe **key** tells **how much each picture stands for**.\n- 🍎 = **1** apple · or 🍎 = **2** apples!\n\n## 📖 Example: Fruits We Ate (🍎 = 1)\n| Fruit | Pictures |\n|---|---|\n| Mango | 🍎🍎🍎🍎🍎 (5) |\n| Banana | 🍎🍎🍎 (3) |\n| Apple | 🍎🍎 (2) |\n\n## 🔍 How to Read\n- **Count** the pictures in each row\n- **Use the key** to find the amount\n- **Most** = longest row · **Least** = shortest row\n\n**Key words:** pictograph, key, data, most, least",
+        "quiz": [
+          {
+            "question": "What does a pictograph use to show data?",
+            "options": [
+              "pictures",
+              "only long sentences",
+              "only letters in ABC order",
+              "sounds"
+            ],
+            "correct_answer": "pictures"
+          },
+          {
+            "question": "What tells how much each picture stands for?",
+            "options": [
+              "the key",
+              "the title only",
+              "the first row",
+              "the last picture"
+            ],
+            "correct_answer": "the key"
+          },
+          {
+            "question": "In the fruit pictograph, how many mangoes were eaten?",
+            "options": [
+              "5",
+              "3",
+              "2",
+              "10"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "How many bananas were eaten?",
+            "options": [
+              "3",
+              "5",
+              "2",
+              "1"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which fruit was eaten the most?",
+            "options": [
+              "mango",
+              "banana",
+              "apple",
+              "they are equal"
+            ],
+            "correct_answer": "mango"
+          },
+          {
+            "question": "Which fruit was eaten the least?",
+            "options": [
+              "apple",
+              "mango",
+              "banana",
+              "they are equal"
+            ],
+            "correct_answer": "apple"
+          },
+          {
+            "question": "How many more mangoes than apples?",
+            "options": [
+              "3",
+              "5",
+              "2",
+              "7"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "How many fruits were eaten in all?",
+            "options": [
+              "10",
+              "8",
+              "5",
+              "12"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "If 🍎 = 2, how many do 3 pictures show?",
+            "options": [
+              "6",
+              "3",
+              "5",
+              "2"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "If ⭐ = 1 and a row has 4 stars, how many is that?",
+            "options": [
+              "4",
+              "1",
+              "8",
+              "5"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Which row shows the most?",
+            "options": [
+              "the longest row",
+              "the shortest row",
+              "the row at the top",
+              "the row with no pictures"
+            ],
+            "correct_answer": "the longest row"
+          },
+          {
+            "question": "Why do we use pictographs?",
+            "options": [
+              "to see data quickly",
+              "to make data harder to read",
+              "to hide the numbers from everyone",
+              "no reason"
+            ],
+            "correct_answer": "to see data quickly"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 📰 Filipino — Balitang Pambata: Sino, Ano, Saan, Kailan, Bakit\n\nAng **balita** ay nagsasabi ng **totoong pangyayari**. Sinasagot nito ang **5 tanong**! ❓\n\n## ❓ Ang Limang Tanong\n- **Sino?** — ang tao o hayop sa balita 👦\n- **Ano?** — ang nangyari\n- **Saan?** — ang lugar 📍\n- **Kailan?** — ang oras o araw 📅\n- **Bakit?** — ang dahilan\n\n## 📖 Halimbawa\n*Nagtanim ng 50 puno ang mga mag-aaral ng Baitang 2 sa likod ng paaralan noong Lunes para maging malamig ang paligid.* 🌳\n- **Sino?** mga mag-aaral ng Baitang 2\n- **Ano?** nagtanim ng 50 puno\n- **Saan?** sa likod ng paaralan\n- **Kailan?** noong Lunes\n- **Bakit?** para maging malamig ang paligid\n\n**Mahahalagang salita:** balita, sino, ano, saan, kailan, bakit",
+        "quiz": [
+          {
+            "question": "Ano ang balita?",
+            "options": [
+              "totoong pangyayari",
+              "isang kuwentong kathang-isip tungkol sa diwata",
+              "isang bugtong na may sagot",
+              "isang awit"
+            ],
+            "correct_answer": "totoong pangyayari"
+          },
+          {
+            "question": "Anong tanong ang sumasagot sa tao sa balita?",
+            "options": [
+              "Sino?",
+              "Saan?",
+              "Kailan?",
+              "Bakit?"
+            ],
+            "correct_answer": "Sino?"
+          },
+          {
+            "question": "Anong tanong ang sumasagot sa lugar?",
+            "options": [
+              "Saan?",
+              "Sino?",
+              "Ano?",
+              "Kailan?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Anong tanong ang sumasagot sa oras o araw?",
+            "options": [
+              "Kailan?",
+              "Saan?",
+              "Sino?",
+              "Ano?"
+            ],
+            "correct_answer": "Kailan?"
+          },
+          {
+            "question": "Anong tanong ang sumasagot sa dahilan?",
+            "options": [
+              "Bakit?",
+              "Saan?",
+              "Sino?",
+              "Kailan?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Sa halimbawa, SINO ang nagtanim?",
+            "options": [
+              "mga mag-aaral ng Baitang 2",
+              "mga guro at magulang ng Baitang 6",
+              "mga magsasaka sa bukid",
+              "mga hayop"
+            ],
+            "correct_answer": "mga mag-aaral ng Baitang 2"
+          },
+          {
+            "question": "Sa halimbawa, ANO ang ginawa nila?",
+            "options": [
+              "nagtanim ng 50 puno",
+              "naglaro ng bola sa plaza buong araw",
+              "kumain ng tanghalian sa kantina",
+              "natulog"
+            ],
+            "correct_answer": "nagtanim ng 50 puno"
+          },
+          {
+            "question": "Sa halimbawa, SAAN sila nagtanim?",
+            "options": [
+              "sa likod ng paaralan",
+              "sa loob ng silid-aralan sa ikalawang palapag",
+              "sa gitna ng dagat",
+              "sa palengke"
+            ],
+            "correct_answer": "sa likod ng paaralan"
+          },
+          {
+            "question": "Sa halimbawa, KAILAN sila nagtanim?",
+            "options": [
+              "noong Lunes",
+              "noong Pasko ng nakaraang taon",
+              "bukas ng gabi",
+              "hindi alam"
+            ],
+            "correct_answer": "noong Lunes"
+          },
+          {
+            "question": "Sa halimbawa, BAKIT sila nagtanim?",
+            "options": [
+              "para maging malamig ang paligid",
+              "para may maputol silang kahoy bukas",
+              "para maglaro sa ilalim ng ulan",
+              "walang dahilan"
+            ],
+            "correct_answer": "para maging malamig ang paligid"
+          },
+          {
+            "question": "Ilan ang tanong na sinasagot ng balita?",
+            "options": [
+              "lima",
+              "dalawa",
+              "sampu",
+              "isa"
+            ],
+            "correct_answer": "lima"
+          },
+          {
+            "question": "Saan mo maririnig ang balita?",
+            "options": [
+              "sa radyo at TV",
+              "sa loob ng aparador",
+              "sa ilalim ng kama",
+              "sa ulap"
+            ],
+            "correct_answer": "sa radyo at TV"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 💧 Science — Saving Water\n\n**Water** is precious! We need it to **drink, cook, clean, and grow food**. 🚰\n\n## 🌍 Why Save Water?\n- Only a **small part** of Earth's water is **fresh and clean** to drink\n- **Droughts** can make water **scarce**\n\n## ✅ Ways to Save Water\n- **Turn off the faucet** while brushing your teeth 🪥\n- Use a **cup** when brushing\n- Take **short showers** or use a **pail and dipper** (tabo) 🪣\n- **Fix leaking** faucets 🔧\n- **Reuse** rice-washing water to water plants 🌱\n- **Collect rainwater** for cleaning ☔\n\n## ❌ Wasting Water\n- Leaving the faucet **running**\n- **Playing** with the hose for a long time\n\n**Key words:** water, save, faucet, leak, reuse",
+        "quiz": [
+          {
+            "question": "Why do we need water?",
+            "options": [
+              "to drink, cook and clean",
+              "to make our toys run faster",
+              "to charge our tablets",
+              "we don't need it"
+            ],
+            "correct_answer": "to drink, cook and clean"
+          },
+          {
+            "question": "Is most of Earth's water fresh and clean to drink?",
+            "options": [
+              "no, only a small part",
+              "yes, all of it",
+              "yes, even sea water",
+              "nobody knows"
+            ],
+            "correct_answer": "no, only a small part"
+          },
+          {
+            "question": "What should you do while brushing your teeth?",
+            "options": [
+              "turn off the faucet",
+              "leave the faucet running the whole time",
+              "fill the sink up to the top",
+              "use the hose"
+            ],
+            "correct_answer": "turn off the faucet"
+          },
+          {
+            "question": "What can you use to rinse when brushing?",
+            "options": [
+              "a cup",
+              "a big bucket full of water",
+              "the garden hose",
+              "a running faucet"
+            ],
+            "correct_answer": "a cup"
+          },
+          {
+            "question": "Which way of bathing saves water?",
+            "options": [
+              "using a pail and dipper",
+              "a very long shower for an hour",
+              "filling a big tub twice",
+              "leaving the shower on"
+            ],
+            "correct_answer": "using a pail and dipper"
+          },
+          {
+            "question": "What should you do with a leaking faucet?",
+            "options": [
+              "fix it",
+              "leave it dripping all day and night",
+              "open it wider",
+              "put a toy under it"
+            ],
+            "correct_answer": "fix it"
+          },
+          {
+            "question": "How can you reuse rice-washing water?",
+            "options": [
+              "water the plants",
+              "pour it down the drain right away",
+              "throw it on the street",
+              "drink it"
+            ],
+            "correct_answer": "water the plants"
+          },
+          {
+            "question": "What can rainwater be used for?",
+            "options": [
+              "cleaning and watering plants",
+              "nothing at all, throw it away",
+              "filling up a swimming pool every day",
+              "cooking rice"
+            ],
+            "correct_answer": "cleaning and watering plants"
+          },
+          {
+            "question": "Which is wasting water?",
+            "options": [
+              "playing with the hose for a long time",
+              "turning off the faucet",
+              "fixing a leak",
+              "using a cup"
+            ],
+            "correct_answer": "playing with the hose for a long time"
+          },
+          {
+            "question": "What is a drought?",
+            "options": [
+              "a long time with very little rain",
+              "a day with heavy rain and floods",
+              "a big wave in the sea",
+              "a rainbow"
+            ],
+            "correct_answer": "a long time with very little rain"
+          },
+          {
+            "question": "Why fix leaks quickly?",
+            "options": [
+              "drips waste a lot of water",
+              "drips make the water cleaner",
+              "drips are fun to listen to",
+              "no reason"
+            ],
+            "correct_answer": "drips waste a lot of water"
+          },
+          {
+            "question": "Who should save water?",
+            "options": [
+              "everyone",
+              "only grown-ups at work",
+              "only people in the city",
+              "nobody"
+            ],
+            "correct_answer": "everyone"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🏘️ Makabansa — Pagmamalaki sa Sariling Komunidad\n\nAng **komunidad** ay ang **lugar kung saan tayo nakatira** kasama ang ating **kapitbahay**. 🏡\n\n## 🌟 Ano ang Maipagmamalaki?\n- **Magagandang tanawin** — bundok, ilog, dagat 🏞️\n- **Produkto** — hal., **mangga ng Guimaras**, **pinya ng Bukidnon**, **bibingka** 🥭\n- **Pista at tradisyon** 🎉\n- **Mababait at matulunging tao**\n- **Mga bayani** mula sa inyong lugar\n\n## 💚 Paano Ipakita ang Pagmamalaki?\n- **Alagaan** ang kalinisan ng komunidad\n- **Ikuwento** sa iba ang ganda ng inyong lugar\n- **Suportahan** ang lokal na produkto\n- **Makilahok** sa pista at gawain\n\n**Mahahalagang salita:** komunidad, pagmamalaki, produkto, tradisyon",
+        "quiz": [
+          {
+            "question": "Ano ang komunidad?",
+            "options": [
+              "lugar kung saan tayo nakatira kasama ang kapitbahay",
+              "isang laruan na gawa sa plastik",
+              "isang uri ng pagkain sa pista",
+              "isang hayop"
+            ],
+            "correct_answer": "lugar kung saan tayo nakatira kasama ang kapitbahay"
+          },
+          {
+            "question": "Alin ang maaaring ipagmalaki sa komunidad?",
+            "options": [
+              "magagandang tanawin",
+              "basurang nakakalat sa kalsada",
+              "baradong kanal sa kanto",
+              "sirang daan"
+            ],
+            "correct_answer": "magagandang tanawin"
+          },
+          {
+            "question": "Saan kilala ang matamis na mangga?",
+            "options": [
+              "Guimaras",
+              "Baguio",
+              "Batanes",
+              "Tagaytay"
+            ],
+            "correct_answer": "Guimaras"
+          },
+          {
+            "question": "Paano mo maipapakita ang pagmamalaki sa komunidad?",
+            "options": [
+              "alagaan ang kalinisan nito",
+              "magkalat sa kalsada at parke",
+              "sirain ang mga halaman sa plaza",
+              "magreklamo palagi"
+            ],
+            "correct_answer": "alagaan ang kalinisan nito"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng suportahan ang lokal na produkto?",
+            "options": [
+              "bumili ng gawa sa inyong lugar",
+              "bumili lang ng gawa sa ibang bansa",
+              "huwag bumili ng kahit ano kailanman",
+              "itapon"
+            ],
+            "correct_answer": "bumili ng gawa sa inyong lugar"
+          },
+          {
+            "question": "Ano ang pista?",
+            "options": [
+              "pagdiriwang ng komunidad",
+              "isang uri ng sakit sa tiyan",
+              "isang paaralan sa lungsod",
+              "isang tindahan"
+            ],
+            "correct_answer": "pagdiriwang ng komunidad"
+          },
+          {
+            "question": "Paano mo maikukuwento ang ganda ng inyong lugar?",
+            "options": [
+              "sabihin sa bisita ang magagandang lugar dito",
+              "itago sa lahat ang inyong lugar",
+              "sabihing pangit ang inyong lugar",
+              "wala"
+            ],
+            "correct_answer": "sabihin sa bisita ang magagandang lugar dito"
+          },
+          {
+            "question": "Alin ang tradisyon?",
+            "options": [
+              "pagdiriwang ng pista taon-taon",
+              "paglalaro ng cellphone buong araw",
+              "pagtulog nang tanghali",
+              "pagbili ng kendi"
+            ],
+            "correct_answer": "pagdiriwang ng pista taon-taon"
+          },
+          {
+            "question": "Bakit dapat ipagmalaki ang sariling komunidad?",
+            "options": [
+              "dahil dito tayo lumaki at nakatira",
+              "dahil ito ang pinakamalaki sa mundo",
+              "dahil wala tayong ibang mapupuntahan",
+              "hindi dapat"
+            ],
+            "correct_answer": "dahil dito tayo lumaki at nakatira"
+          },
+          {
+            "question": "May bisita kayo mula sa ibang lugar. Ano ang gagawin mo?",
+            "options": [
+              "ipakilala ang magagandang bagay sa inyong lugar",
+              "huwag silang kausapin buong araw",
+              "sabihing umalis na sila agad",
+              "magtago"
+            ],
+            "correct_answer": "ipakilala ang magagandang bagay sa inyong lugar"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa komunidad?",
+            "options": [
+              "sumali sa gawain tulad ng paglilinis",
+              "magkalat para may trabaho ang iba",
+              "manood lang at magreklamo",
+              "wala"
+            ],
+            "correct_answer": "sumali sa gawain tulad ng paglilinis"
+          },
+          {
+            "question": "Ano ang produkto ng isang lugar?",
+            "options": [
+              "bagay na gawa o tanim doon",
+              "pangalan ng kapitan ng barangay",
+              "kulay ng mga bahay doon",
+              "hayop sa zoo"
+            ],
+            "correct_answer": "bagay na gawa o tanim doon"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🎤 Computer — Showing What You Made\n\nYou made something on the computer! Now let's **share** it with others. 🌟\n\n## 🖥️ What You Can Show\n- A **drawing** you made in a paint app 🎨\n- A **story** or **card** you typed\n- A **slideshow** or a simple **animation**\n\n## 🗣️ How to Present\n1. **Say your name** and **what you made**\n2. **Show** your work on the screen\n3. **Tell** how you made it (what tools you used)\n4. **Say** what you **like** about it\n5. **Thank** your audience 🙏\n\n## 👂 Be a Good Audience\n- **Listen** quietly\n- **Clap** at the end 👏\n- Say something **kind**: *\"I like your colors!\"*\n\n## 🔒 Stay Safe\nOnly share online **with a parent's help**. Don't show your **full name, address, or school** online.\n\n**Key words:** present, share, audience, feedback",
+        "quiz": [
+          {
+            "question": "What can you show from the computer?",
+            "options": [
+              "a drawing you made",
+              "your parent's password",
+              "your home address online",
+              "nothing"
+            ],
+            "correct_answer": "a drawing you made"
+          },
+          {
+            "question": "What should you say first when presenting?",
+            "options": [
+              "your name and what you made",
+              "nothing, just sit down quietly",
+              "your password and address",
+              "goodbye"
+            ],
+            "correct_answer": "your name and what you made"
+          },
+          {
+            "question": "What should you tell about your work?",
+            "options": [
+              "how you made it",
+              "the price of the computer you used",
+              "your friend's secret",
+              "nothing"
+            ],
+            "correct_answer": "how you made it"
+          },
+          {
+            "question": "What should you say at the end of your talk?",
+            "options": [
+              "thank you",
+              "bye, I'm leaving now without a word",
+              "nothing at all",
+              "you are wrong"
+            ],
+            "correct_answer": "thank you"
+          },
+          {
+            "question": "How should the audience act?",
+            "options": [
+              "listen quietly",
+              "talk loudly while someone presents",
+              "walk around and play",
+              "laugh at the speaker"
+            ],
+            "correct_answer": "listen quietly"
+          },
+          {
+            "question": "What can the audience do at the end?",
+            "options": [
+              "clap",
+              "boo the speaker",
+              "leave the room",
+              "sleep"
+            ],
+            "correct_answer": "clap"
+          },
+          {
+            "question": "Which is a kind thing to say?",
+            "options": [
+              "\"I like your colors!\"",
+              "\"That is ugly and boring.\"",
+              "\"I can do much better than you.\"",
+              "\"Sit down.\""
+            ],
+            "correct_answer": "\"I like your colors!\""
+          },
+          {
+            "question": "Who should help you share your work online?",
+            "options": [
+              "a parent",
+              "a stranger online",
+              "a person you met in a game",
+              "nobody"
+            ],
+            "correct_answer": "a parent"
+          },
+          {
+            "question": "Which should you NOT share online?",
+            "options": [
+              "your home address",
+              "a drawing of a flower",
+              "a picture of a tree you drew",
+              "a story about a cat"
+            ],
+            "correct_answer": "your home address"
+          },
+          {
+            "question": "Why do we show our work to others?",
+            "options": [
+              "to share and learn from each other",
+              "to make others feel bad",
+              "to waste time in class",
+              "no reason"
+            ],
+            "correct_answer": "to share and learn from each other"
+          },
+          {
+            "question": "Your friend presents a drawing. What should you do?",
+            "options": [
+              "listen and say something kind",
+              "talk to your seatmate the whole time",
+              "laugh at the drawing",
+              "look away"
+            ],
+            "correct_answer": "listen and say something kind"
+          },
+          {
+            "question": "What is feedback?",
+            "options": [
+              "what others say about your work",
+              "the food you eat at recess",
+              "the name of a computer key",
+              "a game"
+            ],
+            "correct_answer": "what others say about your work"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🌟 GMRC — Pagiging Mabuting Halimbawa\n\nAng **mabuting halimbawa** ay taong **ginagaya** ng iba dahil **mabuti ang kaniyang ginagawa**. 👍\n\n## 👀 Bakit Mahalaga?\nAng **nakababatang kapatid**, **kaklase**, at **kaibigan** ay **tumitingin** at **gumagaya** sa atin!\n\n## ✅ Paano Maging Mabuting Halimbawa?\n- **Magsalita nang magalang** — gumamit ng **po at opo**\n- **Sumunod** sa mga patakaran\n- **Itapon** ang basura sa tamang lugar 🗑️\n- **Tumulong** sa gawaing-bahay\n- **Maging tapat** — magsabi ng totoo\n- **Mag-aral** nang mabuti 📖\n\n## 💬 Tandaan\n*\"Ang ginagawa mo ay mas malakas kaysa sa sinasabi mo.\"*\n\n**Mahahalagang salita:** halimbawa, ginagaya, magalang, tapat",
+        "quiz": [
+          {
+            "question": "Ano ang mabuting halimbawa?",
+            "options": [
+              "taong ginagaya dahil mabuti ang ginagawa",
+              "taong laging nag-aaway sa kalye",
+              "taong hindi sumusunod sa patakaran",
+              "laruan"
+            ],
+            "correct_answer": "taong ginagaya dahil mabuti ang ginagawa"
+          },
+          {
+            "question": "Sino ang madalas gumagaya sa atin?",
+            "options": [
+              "nakababatang kapatid",
+              "mga ibon sa puno",
+              "mga isda sa ilog",
+              "ang ulap"
+            ],
+            "correct_answer": "nakababatang kapatid"
+          },
+          {
+            "question": "Paano magsalita ang mabuting halimbawa?",
+            "options": [
+              "nang magalang, may po at opo",
+              "nang pasigaw at walang galang",
+              "nang pabulong na hindi marinig",
+              "hindi nagsasalita"
+            ],
+            "correct_answer": "nang magalang, may po at opo"
+          },
+          {
+            "question": "Saan itinatapon ng mabuting halimbawa ang basura?",
+            "options": [
+              "sa tamang basurahan",
+              "sa kalsada sa harap ng bahay",
+              "sa ilog para tangayin",
+              "sa ilalim ng upuan"
+            ],
+            "correct_answer": "sa tamang basurahan"
+          },
+          {
+            "question": "Nakita ka ng kapatid mong nagliligpit ng laruan. Ano ang maaaring mangyari?",
+            "options": [
+              "gagayahin ka niya",
+              "magkakalat siya nang mas marami",
+              "iiyak siya buong araw",
+              "wala"
+            ],
+            "correct_answer": "gagayahin ka niya"
+          },
+          {
+            "question": "Ano ang ginagawa ng tapat na bata?",
+            "options": [
+              "nagsasabi ng totoo",
+              "nagsisinungaling para hindi mapagalitan",
+              "nagtatago ng gamit ng iba",
+              "nandadaya"
+            ],
+            "correct_answer": "nagsasabi ng totoo"
+          },
+          {
+            "question": "Alin ang HINDI mabuting halimbawa?",
+            "options": [
+              "pagsingit sa pila",
+              "pagsunod sa patakaran",
+              "pagtulong sa gawaing-bahay",
+              "pagsasabi ng totoo"
+            ],
+            "correct_answer": "pagsingit sa pila"
+          },
+          {
+            "question": "\"Ang ginagawa mo ay mas malakas kaysa sa sinasabi mo.\" Ano ang ibig sabihin?",
+            "options": [
+              "mas ginagaya ang gawa kaysa salita",
+              "mas malakas ang boses mo kaysa sa iba",
+              "dapat sumigaw kapag nagsasalita",
+              "wala"
+            ],
+            "correct_answer": "mas ginagaya ang gawa kaysa salita"
+          },
+          {
+            "question": "Paano ka magiging mabuting halimbawa sa paaralan?",
+            "options": [
+              "makinig sa guro",
+              "mag-ingay habang nagtuturo ang guro",
+              "tumakbo sa loob ng silid-aralan",
+              "matulog"
+            ],
+            "correct_answer": "makinig sa guro"
+          },
+          {
+            "question": "Ano ang gagawin mo kung may nalaglag na pera ang kaklase?",
+            "options": [
+              "ibalik ito sa kaniya",
+              "itago ito sa iyong bag",
+              "ibili ng kendi para sa sarili",
+              "wala"
+            ],
+            "correct_answer": "ibalik ito sa kaniya"
+          },
+          {
+            "question": "Bakit dapat maging mabuting halimbawa?",
+            "options": [
+              "dahil may gumagaya sa atin",
+              "para lang mapuri ng lahat ng tao",
+              "para makakuha ng maraming regalo",
+              "hindi dapat"
+            ],
+            "correct_answer": "dahil may gumagaya sa atin"
+          },
+          {
+            "question": "Paano ka makatutulong sa bahay bilang mabuting halimbawa?",
+            "options": [
+              "tumulong sa paghuhugas ng pinggan",
+              "manood lang ng TV buong araw",
+              "magkalat sa sala at kuwarto",
+              "magreklamo"
+            ],
+            "correct_answer": "tumulong sa paghuhugas ng pinggan"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **Time-order:** events in order (first, next, then, finally)\n- **Procedure:** how to do or make something, step by step\n- **Description:** what something is like (looks, sounds, feels)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "\"How to Wash Your Hands\" is what type of text?",
+            "options": [
+              "procedure",
+              "description",
+              "time-order story about a party",
+              "a poem"
+            ],
+            "correct_answer": "procedure"
+          },
+          {
+            "question": "\"The sea is blue, wide, and noisy.\" What type of text is this?",
+            "options": [
+              "description",
+              "procedure",
+              "time-order",
+              "a list of steps"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "\"After school, we played. Then we had dinner.\" What type of text is this?",
+            "options": [
+              "time-order",
+              "description",
+              "procedure",
+              "a riddle"
+            ],
+            "correct_answer": "time-order"
+          },
+          {
+            "question": "Which word comes at the start of a time-order text?",
+            "options": [
+              "first",
+              "finally",
+              "last",
+              "end"
+            ],
+            "correct_answer": "first"
+          },
+          {
+            "question": "Which word tells what comes after?",
+            "options": [
+              "next",
+              "blue",
+              "round",
+              "soft"
+            ],
+            "correct_answer": "next"
+          },
+          {
+            "question": "What do describing words tell?",
+            "options": [
+              "what something is like",
+              "which step comes first in a recipe",
+              "the time on the clock",
+              "the page number"
+            ],
+            "correct_answer": "what something is like"
+          },
+          {
+            "question": "What does a procedure text list first?",
+            "options": [
+              "materials",
+              "the ending of a story",
+              "a describing word",
+              "a riddle"
+            ],
+            "correct_answer": "materials"
+          },
+          {
+            "question": "Which is a describing word?",
+            "options": [
+              "shiny",
+              "first",
+              "then",
+              "step"
+            ],
+            "correct_answer": "shiny"
+          },
+          {
+            "question": "Which sentence is from a procedure text?",
+            "options": [
+              "2. Pour water into the cup.",
+              "The cup is red and round.",
+              "Yesterday I broke a cup.",
+              "Cups are nice."
+            ],
+            "correct_answer": "2. Pour water into the cup."
+          },
+          {
+            "question": "Which sentence is from a description text?",
+            "options": [
+              "The kitten is tiny and soft.",
+              "1. Feed the kitten.",
+              "Then the kitten slept.",
+              "First, find a kitten."
+            ],
+            "correct_answer": "The kitten is tiny and soft."
+          },
+          {
+            "question": "What happens if you skip a step in a procedure?",
+            "options": [
+              "it may not turn out right",
+              "it always turns out even better than before",
+              "nothing changes at all",
+              "it becomes a poem"
+            ],
+            "correct_answer": "it may not turn out right"
+          },
+          {
+            "question": "Which title fits a time-order text?",
+            "options": [
+              "My Trip to Lola's House",
+              "How to Fold a Paper Boat",
+              "The Big Green Tree",
+              "A Soft Pillow"
+            ],
+            "correct_answer": "My Trip to Lola's House"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **Pictograph:** pictures show data\n- **Key:** tells how much each picture stands for\n- Count pictures, use the key, compare rows\n\nPets in Class 2-A (🐾 = 1): Dog 🐾🐾🐾🐾 · Cat 🐾🐾🐾 · Fish 🐾🐾🐾🐾🐾🐾 · Bird 🐾\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "How many pupils have a dog?",
+            "options": [
+              "4",
+              "3",
+              "6",
+              "1"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "How many pupils have a cat?",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "1"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which pet do the most pupils have?",
+            "options": [
+              "fish",
+              "dog",
+              "cat",
+              "bird"
+            ],
+            "correct_answer": "fish"
+          },
+          {
+            "question": "Which pet do the fewest pupils have?",
+            "options": [
+              "bird",
+              "fish",
+              "dog",
+              "cat"
+            ],
+            "correct_answer": "bird"
+          },
+          {
+            "question": "How many more fish than dogs?",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "10"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "How many pets in all?",
+            "options": [
+              "14",
+              "12",
+              "10",
+              "16"
+            ],
+            "correct_answer": "14"
+          },
+          {
+            "question": "How many dogs and cats together?",
+            "options": [
+              "7",
+              "4",
+              "3",
+              "1"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "If 🐾 = 2, how many would 4 paws show?",
+            "options": [
+              "8",
+              "4",
+              "6",
+              "2"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "What does the key in a pictograph tell?",
+            "options": [
+              "how much each picture means",
+              "the name of the class",
+              "the teacher's name",
+              "the date"
+            ],
+            "correct_answer": "how much each picture means"
+          },
+          {
+            "question": "Which pets have fewer than 4?",
+            "options": [
+              "cat and bird",
+              "dog and fish",
+              "fish and cat",
+              "dog and bird"
+            ],
+            "correct_answer": "cat and bird"
+          },
+          {
+            "question": "If 2 more birds join, how many birds will there be?",
+            "options": [
+              "3",
+              "2",
+              "1",
+              "4"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "What do we call the information in a pictograph?",
+            "options": [
+              "data",
+              "a story",
+              "a song",
+              "a key"
+            ],
+            "correct_answer": "data"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Sino?** tao · **Ano?** nangyari · **Saan?** lugar · **Kailan?** oras/araw · **Bakit?** dahilan\n- Ang balita ay totoong pangyayari\n\n*Halimbawa: Nakahuli ng malaking isda si Mang Tonyo sa ilog noong Sabado ng umaga dahil maaga siyang nangisda.*\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sa halimbawa, sino ang nakahuli ng isda?",
+            "options": [
+              "Mang Tonyo",
+              "Aling Rosa na tindera",
+              "isang bata sa paaralan",
+              "isang pusa"
+            ],
+            "correct_answer": "Mang Tonyo"
+          },
+          {
+            "question": "Ano ang nahuli niya?",
+            "options": [
+              "malaking isda",
+              "maliit na alimango sa dagat",
+              "isang lumang sapatos",
+              "wala"
+            ],
+            "correct_answer": "malaking isda"
+          },
+          {
+            "question": "Saan siya nangisda?",
+            "options": [
+              "sa ilog",
+              "sa loob ng bahay",
+              "sa paaralan",
+              "sa palengke"
+            ],
+            "correct_answer": "sa ilog"
+          },
+          {
+            "question": "Kailan siya nakahuli?",
+            "options": [
+              "noong Sabado ng umaga",
+              "noong Pasko ng gabi",
+              "bukas ng hapon",
+              "hindi alam"
+            ],
+            "correct_answer": "noong Sabado ng umaga"
+          },
+          {
+            "question": "Bakit siya nakahuli ng malaking isda?",
+            "options": [
+              "maaga siyang nangisda",
+              "dahil natulog siya buong araw",
+              "dahil binili niya sa tindahan",
+              "walang dahilan"
+            ],
+            "correct_answer": "maaga siyang nangisda"
+          },
+          {
+            "question": "Aling tanong ang sumasagot sa lugar?",
+            "options": [
+              "Saan?",
+              "Sino?",
+              "Kailan?",
+              "Bakit?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "Aling tanong ang sumasagot sa dahilan?",
+            "options": [
+              "Bakit?",
+              "Ano?",
+              "Saan?",
+              "Sino?"
+            ],
+            "correct_answer": "Bakit?"
+          },
+          {
+            "question": "Totoo ba o kathang-isip ang balita?",
+            "options": [
+              "totoo",
+              "kathang-isip tulad ng diwata",
+              "laging nakakatawa at hindi totoo",
+              "hindi alam"
+            ],
+            "correct_answer": "totoo"
+          },
+          {
+            "question": "\"Bukas ng umaga\" — anong tanong ang sinasagot nito?",
+            "options": [
+              "Kailan?",
+              "Saan?",
+              "Sino?",
+              "Ano?"
+            ],
+            "correct_answer": "Kailan?"
+          },
+          {
+            "question": "\"Sa plaza ng bayan\" — anong tanong ang sinasagot nito?",
+            "options": [
+              "Saan?",
+              "Kailan?",
+              "Bakit?",
+              "Sino?"
+            ],
+            "correct_answer": "Saan?"
+          },
+          {
+            "question": "\"Si Kapitan Cruz\" — anong tanong ang sinasagot nito?",
+            "options": [
+              "Sino?",
+              "Saan?",
+              "Kailan?",
+              "Bakit?"
+            ],
+            "correct_answer": "Sino?"
+          },
+          {
+            "question": "Saan mo mababasa ang balita?",
+            "options": [
+              "sa diyaryo",
+              "sa loob ng sapatos",
+              "sa ilalim ng kama",
+              "sa ulap"
+            ],
+            "correct_answer": "sa diyaryo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- Water is precious — only a small part is fresh\n- Turn off the faucet · use a cup · short bath with a pail and dipper\n- Fix leaks · reuse rice-washing water · collect rainwater\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which habit saves water?",
+            "options": [
+              "turning off the faucet",
+              "leaving the faucet open while playing",
+              "washing one spoon under running water for long",
+              "filling a pool every day"
+            ],
+            "correct_answer": "turning off the faucet"
+          },
+          {
+            "question": "What do you use to brush your teeth and save water?",
+            "options": [
+              "a cup of water",
+              "a running hose",
+              "a full bathtub",
+              "a big pail"
+            ],
+            "correct_answer": "a cup of water"
+          },
+          {
+            "question": "What is a tabo used for?",
+            "options": [
+              "bathing with less water",
+              "playing in the sand at the beach",
+              "cooking rice",
+              "carrying books"
+            ],
+            "correct_answer": "bathing with less water"
+          },
+          {
+            "question": "A faucet keeps dripping. What should you do?",
+            "options": [
+              "tell an adult so it gets fixed",
+              "ignore it for many weeks",
+              "open it wider",
+              "play with the drips"
+            ],
+            "correct_answer": "tell an adult so it gets fixed"
+          },
+          {
+            "question": "What can you do with water used to wash rice?",
+            "options": [
+              "water the plants",
+              "throw it on the floor",
+              "pour it into the sea",
+              "drink it"
+            ],
+            "correct_answer": "water the plants"
+          },
+          {
+            "question": "What can you catch during rain to use for cleaning?",
+            "options": [
+              "rainwater",
+              "sand",
+              "leaves from the mango tree",
+              "rocks"
+            ],
+            "correct_answer": "rainwater"
+          },
+          {
+            "question": "Which wastes water?",
+            "options": [
+              "a long shower",
+              "a short bath",
+              "using a cup",
+              "fixing leaks"
+            ],
+            "correct_answer": "a long shower"
+          },
+          {
+            "question": "Why should we save water?",
+            "options": [
+              "clean water is limited",
+              "water never runs out and is free forever",
+              "water is useless",
+              "no reason"
+            ],
+            "correct_answer": "clean water is limited"
+          },
+          {
+            "question": "Which is clean, fresh water?",
+            "options": [
+              "drinking water from a faucet",
+              "salty sea water near the beach",
+              "muddy floodwater",
+              "dirty canal water"
+            ],
+            "correct_answer": "drinking water from a faucet"
+          },
+          {
+            "question": "Ana washes dishes with the faucet running the whole time. What is a better way?",
+            "options": [
+              "fill a basin and wash",
+              "run the faucet even longer",
+              "use the hose",
+              "wash one plate a day"
+            ],
+            "correct_answer": "fill a basin and wash"
+          },
+          {
+            "question": "When there is a drought, there is ___.",
+            "options": [
+              "very little water",
+              "too much rain that floods the streets",
+              "snow",
+              "floods"
+            ],
+            "correct_answer": "very little water"
+          },
+          {
+            "question": "Who can help save water at home?",
+            "options": [
+              "everyone in the family",
+              "only the baby in the house",
+              "only the pets",
+              "no one"
+            ],
+            "correct_answer": "everyone in the family"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Maipagmamalaki: tanawin, produkto, pista, tradisyon, mababait na tao, bayani\n- Ipakita: alagaan ang kalinisan, ikuwento ang ganda, suportahan ang lokal na produkto, makilahok\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang maipagmamalaki sa inyong komunidad?",
+            "options": [
+              "mababait na kapitbahay",
+              "basurang nakatambak sa kanto",
+              "maingay na away sa kalye",
+              "sirang tulay"
+            ],
+            "correct_answer": "mababait na kapitbahay"
+          },
+          {
+            "question": "Ano ang lokal na produkto?",
+            "options": [
+              "bagay na gawa o tanim sa inyong lugar",
+              "laruan na binili sa ibang bansa",
+              "cellphone na gawa sa pabrika sa malayo",
+              "wala"
+            ],
+            "correct_answer": "bagay na gawa o tanim sa inyong lugar"
+          },
+          {
+            "question": "Paano mo maaalagaan ang inyong komunidad?",
+            "options": [
+              "panatilihin itong malinis",
+              "magtapon ng basura kahit saan",
+              "sirain ang mga halaman sa plaza",
+              "wala"
+            ],
+            "correct_answer": "panatilihin itong malinis"
+          },
+          {
+            "question": "Kilala ang Bukidnon sa anong produkto?",
+            "options": [
+              "pinya",
+              "mansanas",
+              "ubas",
+              "niyebe"
+            ],
+            "correct_answer": "pinya"
+          },
+          {
+            "question": "Ano ang ginagawa ng komunidad tuwing pista?",
+            "options": [
+              "nagdiriwang nang sama-sama",
+              "nagtatago sa loob ng bahay buong araw",
+              "nag-aaway ang magkakapitbahay",
+              "natutulog"
+            ],
+            "correct_answer": "nagdiriwang nang sama-sama"
+          },
+          {
+            "question": "Paano mo ipakikilala ang inyong lugar sa bisita?",
+            "options": [
+              "ipakita ang magagandang lugar at pagkain",
+              "huwag silang pansinin",
+              "sabihing pangit ang lahat dito",
+              "wala"
+            ],
+            "correct_answer": "ipakita ang magagandang lugar at pagkain"
+          },
+          {
+            "question": "Bakit dapat bumili ng lokal na produkto?",
+            "options": [
+              "para matulungan ang mga taga-rito",
+              "para malugi ang mga taga-rito",
+              "para mawala ang mga tindahan",
+              "walang dahilan"
+            ],
+            "correct_answer": "para matulungan ang mga taga-rito"
+          },
+          {
+            "question": "Ano ang tradisyon?",
+            "options": [
+              "gawaing ipinapasa sa bawat henerasyon",
+              "bagong laro na kalalabas lang",
+              "isang uri ng sasakyan",
+              "pagkain sa fastfood"
+            ],
+            "correct_answer": "gawaing ipinapasa sa bawat henerasyon"
+          },
+          {
+            "question": "Alin ang nagpapakita ng pagmamalaki?",
+            "options": [
+              "pagkukuwento ng ganda ng inyong bayan",
+              "pagsasabing nakakahiya ang inyong bayan",
+              "pagkakalat sa parke ng bayan",
+              "pag-iwas sa pista"
+            ],
+            "correct_answer": "pagkukuwento ng ganda ng inyong bayan"
+          },
+          {
+            "question": "Sino ang dapat magmalaki sa komunidad?",
+            "options": [
+              "lahat ng nakatira dito",
+              "ang mga turista lamang",
+              "ang mga hayop lamang",
+              "walang dapat"
+            ],
+            "correct_answer": "lahat ng nakatira dito"
+          },
+          {
+            "question": "May paglilinis ng plaza para sa pista. Ano ang gagawin mo?",
+            "options": [
+              "tumulong sa paglilinis",
+              "manood lang habang kumakain",
+              "magkalat pa para may trabaho sila",
+              "magtago"
+            ],
+            "correct_answer": "tumulong sa paglilinis"
+          },
+          {
+            "question": "Ano ang mararamdaman mo kapag malinis at maganda ang inyong komunidad?",
+            "options": [
+              "masaya at proud",
+              "malungkot at galit",
+              "takot at inis",
+              "wala"
+            ],
+            "correct_answer": "masaya at proud"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Present: name and what you made → show it → how you made it → what you like → thank you\n- Audience: listen, clap, say something kind\n- Online: only with a parent; never share your address\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What do you do before showing your work?",
+            "options": [
+              "say your name and what you made",
+              "hide your work under the desk",
+              "turn off the computer",
+              "run away"
+            ],
+            "correct_answer": "say your name and what you made"
+          },
+          {
+            "question": "While a classmate presents, you should ___.",
+            "options": [
+              "listen quietly",
+              "talk with your seatmate",
+              "play a game on your tablet",
+              "sleep"
+            ],
+            "correct_answer": "listen quietly"
+          },
+          {
+            "question": "What can you say after a classmate presents?",
+            "options": [
+              "\"Great job!\"",
+              "\"That was bad.\"",
+              "\"Boring!\"",
+              "\"Sit down now.\""
+            ],
+            "correct_answer": "\"Great job!\""
+          },
+          {
+            "question": "Which of these is safe to share with a parent's help?",
+            "options": [
+              "a drawing of your pet",
+              "your home address",
+              "your password",
+              "your school's gate code"
+            ],
+            "correct_answer": "a drawing of your pet"
+          },
+          {
+            "question": "Why do you tell how you made your work?",
+            "options": [
+              "so others can learn",
+              "so others feel confused",
+              "so the talk is very long",
+              "no reason"
+            ],
+            "correct_answer": "so others can learn"
+          },
+          {
+            "question": "What do you do at the very end of your talk?",
+            "options": [
+              "thank your audience",
+              "leave without a word",
+              "ask for money",
+              "shout"
+            ],
+            "correct_answer": "thank your audience"
+          },
+          {
+            "question": "What is the audience?",
+            "options": [
+              "the people listening",
+              "the computer screen",
+              "the mouse and keyboard",
+              "the printer"
+            ],
+            "correct_answer": "the people listening"
+          },
+          {
+            "question": "Someone gives you kind feedback. What do you say?",
+            "options": [
+              "\"Thank you!\"",
+              "\"Go away!\"",
+              "\"I don't care.\"",
+              "Nothing"
+            ],
+            "correct_answer": "\"Thank you!\""
+          },
+          {
+            "question": "Which is NOT safe to share online?",
+            "options": [
+              "your full name and school",
+              "a picture of a flower you drew",
+              "a story about a dog",
+              "a card you made"
+            ],
+            "correct_answer": "your full name and school"
+          },
+          {
+            "question": "Ben is shy about presenting. What can help him?",
+            "options": [
+              "practice first at home",
+              "skip school on that day",
+              "read nothing and just stand",
+              "cry"
+            ],
+            "correct_answer": "practice first at home"
+          },
+          {
+            "question": "What does clapping show?",
+            "options": [
+              "you liked their work",
+              "you are angry",
+              "you want them to stop early",
+              "nothing"
+            ],
+            "correct_answer": "you liked their work"
+          },
+          {
+            "question": "Who should be with you when you share something online?",
+            "options": [
+              "a parent or guardian",
+              "a stranger",
+              "nobody at all",
+              "a person from a game"
+            ],
+            "correct_answer": "a parent or guardian"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Ang mabuting halimbawa ay ginagaya ng iba\n- Magalang · sumusunod · tapat · tumutulong · nag-aaral\n- \"Ang ginagawa mo ay mas malakas kaysa sa sinasabi mo.\"\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang ginagaya ng nakababatang kapatid?",
+            "options": [
+              "ang nakatatandang kapatid",
+              "ang mga hayop sa kagubatan",
+              "ang mga sasakyan sa daan",
+              "walang ginagaya"
+            ],
+            "correct_answer": "ang nakatatandang kapatid"
+          },
+          {
+            "question": "Alin ang mabuting halimbawa?",
+            "options": [
+              "pagsunod sa pila",
+              "pagsingit sa pila",
+              "pagsigaw sa matanda",
+              "pagsisinungaling"
+            ],
+            "correct_answer": "pagsunod sa pila"
+          },
+          {
+            "question": "Ano ang sinasabi ng magalang na bata sa matanda?",
+            "options": [
+              "po at opo",
+              "hoy at ano ba",
+              "wala, hindi siya sumasagot",
+              "bahala ka"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Nakita mong may basura sa sahig ng silid-aralan. Ano ang gagawin mo?",
+            "options": [
+              "pulutin at itapon sa basurahan",
+              "sipain sa ilalim ng upuan",
+              "hayaan para iba ang pumulot",
+              "dagdagan pa"
+            ],
+            "correct_answer": "pulutin at itapon sa basurahan"
+          },
+          {
+            "question": "Nabasag mo ang plato. Ano ang gagawin ng tapat na bata?",
+            "options": [
+              "sabihin ang totoo",
+              "itago ang bubog",
+              "isisi sa pusa na nasa kusina",
+              "umalis"
+            ],
+            "correct_answer": "sabihin ang totoo"
+          },
+          {
+            "question": "Ano ang mangyayari kung laging mabait ka sa kapatid mo?",
+            "options": [
+              "magiging mabait din siya",
+              "magiging masama siya",
+              "magagalit siya sa iyo at sa buong pamilya",
+              "wala"
+            ],
+            "correct_answer": "magiging mabait din siya"
+          },
+          {
+            "question": "Alin ang HINDI dapat gayahin?",
+            "options": [
+              "pagtatapon ng basura sa kalsada",
+              "paghuhugas ng kamay",
+              "pagsasabi ng salamat",
+              "pagtulong sa nanay"
+            ],
+            "correct_answer": "pagtatapon ng basura sa kalsada"
+          },
+          {
+            "question": "Paano maging mabuting halimbawa sa pagkain?",
+            "options": [
+              "kumain ng gulay at huwag mag-aksaya",
+              "itapon ang pagkain kapag ayaw mo",
+              "magreklamo sa luto ng nanay tuwing hapunan",
+              "wala"
+            ],
+            "correct_answer": "kumain ng gulay at huwag mag-aksaya"
+          },
+          {
+            "question": "Ano ang ginagawa ng mabuting halimbawa sa paaralan?",
+            "options": [
+              "sumusunod sa guro",
+              "nang-aasar ng kaklase",
+              "tumatakbo sa pasilyo",
+              "nagtatago"
+            ],
+            "correct_answer": "sumusunod sa guro"
+          },
+          {
+            "question": "Bakit mahalaga ang ginagawa mo, hindi lang ang sinasabi?",
+            "options": [
+              "mas ginagaya ng iba ang ginagawa mo",
+              "dahil walang nakakakita sa ginagawa mo",
+              "dahil mas mahalaga ang salita lang",
+              "wala"
+            ],
+            "correct_answer": "mas ginagaya ng iba ang ginagawa mo"
+          },
+          {
+            "question": "Nakita ka ng kaibigan mong nagdarasal bago kumain. Ano ang maaaring mangyari?",
+            "options": [
+              "gagayahin ka niya",
+              "pagtatawanan ka niya palagi",
+              "aalis siya agad",
+              "wala"
+            ],
+            "correct_answer": "gagayahin ka niya"
+          },
+          {
+            "question": "Sino ang maaaring maging mabuting halimbawa?",
+            "options": [
+              "kahit sino, pati bata",
+              "ang mga matatanda lamang",
+              "ang mga guro lamang",
+              "walang maaari"
+            ],
+            "correct_answer": "kahit sino, pati bata"
+          }
+        ]
+      }
+    }
+  }
+}

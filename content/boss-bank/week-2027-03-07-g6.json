@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-03-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Diamond Outlining",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which part of an essay holds the main idea?",
+          "options": [
+            "thesis",
+            "the hook question at the very start",
+            "a detail under point III",
+            "the list of sources at the end"
+          ],
+          "correct_answer": "thesis"
+        },
+        {
+          "tier": 1,
+          "question": "Where does the hook belong?",
+          "options": [
+            "the introduction",
+            "the middle of the body paragraphs",
+            "after the very last sentence",
+            "inside the title only"
+          ],
+          "correct_answer": "the introduction"
+        },
+        {
+          "tier": 2,
+          "question": "Why is the body the widest part of the diamond?",
+          "options": [
+            "it holds the main points and details",
+            "it is where the essay ends",
+            "it has only one short sentence",
+            "it repeats the hook"
+          ],
+          "correct_answer": "it holds the main points and details"
+        },
+        {
+          "tier": 2,
+          "question": "Thesis: \"Recess helps pupils learn better.\" Which body point fits?",
+          "options": [
+            "Play helps the brain rest.",
+            "My favorite color is green.",
+            "Phones are expensive.",
+            "The sky is blue today."
+          ],
+          "correct_answer": "Play helps the brain rest."
+        },
+        {
+          "tier": 3,
+          "question": "Which outline line shows a detail, not a main point?",
+          "options": [
+            "B. Shade cools the school yard.",
+            "II. Trees give shade.",
+            "III. Trees are homes for animals.",
+            "I. Trees clean the air."
+          ],
+          "correct_answer": "B. Shade cools the school yard."
+        },
+        {
+          "tier": 3,
+          "question": "A conclusion only says \"The end.\" How can it be improved?",
+          "options": [
+            "restate the thesis and add a call to action",
+            "add a brand-new topic that was never discussed",
+            "make it even shorter with one word",
+            "copy the hook word for word"
+          ],
+          "correct_answer": "restate the thesis and add a call to action"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Integers",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is an integer?",
+          "options": [
+            "−4",
+            "½",
+            "0.5",
+            "2.75"
+          ],
+          "correct_answer": "−4"
+        },
+        {
+          "tier": 1,
+          "question": "What is the opposite of 15?",
+          "options": [
+            "−15",
+            "15",
+            "0",
+            "1.5"
+          ],
+          "correct_answer": "−15"
+        },
+        {
+          "tier": 2,
+          "question": "Which is greater?",
+          "options": [
+            "−3",
+            "−8",
+            "−10",
+            "−20"
+          ],
+          "correct_answer": "−3"
+        },
+        {
+          "tier": 2,
+          "question": "Find −7 + 3.",
+          "options": [
+            "−4",
+            "4",
+            "−10",
+            "10"
+          ],
+          "correct_answer": "−4"
+        },
+        {
+          "tier": 3,
+          "question": "The temperature was −2°C at night and rose 7 degrees by noon. What was the noon temperature?",
+          "options": [
+            "5°C",
+            "−9°C",
+            "9°C",
+            "−5°C"
+          ],
+          "correct_answer": "5°C"
+        },
+        {
+          "tier": 3,
+          "question": "Ana had ₱20. She bought a ₱35 snack on credit. Which integer shows her money now?",
+          "options": [
+            "−15",
+            "15",
+            "55",
+            "−55"
+          ],
+          "correct_answer": "−15"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagsulat ng Editoryal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang editoryal?",
+          "options": [
+            "artikulong may opinyon sa isang isyu",
+            "balitang walang anumang opinyon",
+            "tula tungkol sa pag-ibig at kalikasan",
+            "anunsiyo ng tindahan"
+          ],
+          "correct_answer": "artikulong may opinyon sa isang isyu"
+        },
+        {
+          "tier": 1,
+          "question": "Saang bahagi inilalahad ang isyu?",
+          "options": [
+            "panimula",
+            "wakas na may panawagan",
+            "katawan na may datos",
+            "pamagat ng pahayagan"
+          ],
+          "correct_answer": "panimula"
+        },
+        {
+          "tier": 2,
+          "question": "Anong uri ng editoryal ang humihikayat na kumilos ang mambabasa?",
+          "options": [
+            "nanghihikayat",
+            "nagpaparangal sa isang tao",
+            "nagpapaliwanag ng isyu",
+            "namumuna sa mali"
+          ],
+          "correct_answer": "nanghihikayat"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit kailangan ng datos sa katawan ng editoryal?",
+          "options": [
+            "para patunayan ang paninindigan",
+            "para humaba ang artikulo nang walang saysay",
+            "para malito ang mambabasa",
+            "walang dahilan"
+          ],
+          "correct_answer": "para patunayan ang paninindigan"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang angkop na panawagan sa editoryal tungkol sa basura sa paaralan?",
+          "options": [
+            "Itapon natin ang basura sa tamang lalagyan.",
+            "May 30 upuan sa silid-aralan.",
+            "Lunes ngayon at maaraw.",
+            "Masarap ang meryenda kahapon."
+          ],
+          "correct_answer": "Itapon natin ang basura sa tamang lalagyan."
+        },
+        {
+          "tier": 3,
+          "question": "Pinupuna ng editoryal ang maruming kantina. Paano ito dapat isulat?",
+          "options": [
+            "magalang, may datos at may mungkahi",
+            "pasigaw at puno ng insulto sa tindera",
+            "walang batayan at puro hula",
+            "huwag na lang isulat"
+          ],
+          "correct_answer": "magalang, may datos at may mungkahi"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Climate Change",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is climate change?",
+          "options": [
+            "long-term change in Earth's weather and temperature",
+            "one hot afternoon in April during the dry season",
+            "the change from day to night",
+            "a change of seasons in one week"
+          ],
+          "correct_answer": "long-term change in Earth's weather and temperature"
+        },
+        {
+          "tier": 1,
+          "question": "Which gas traps heat in the air?",
+          "options": [
+            "carbon dioxide",
+            "oxygen we breathe in",
+            "helium in balloons",
+            "neon in signs"
+          ],
+          "correct_answer": "carbon dioxide"
+        },
+        {
+          "tier": 2,
+          "question": "Which activity releases the most greenhouse gases?",
+          "options": [
+            "burning fossil fuels",
+            "planting trees in the park",
+            "riding a bike to school",
+            "using solar panels"
+          ],
+          "correct_answer": "burning fossil fuels"
+        },
+        {
+          "tier": 2,
+          "question": "Why do melting glaciers matter?",
+          "options": [
+            "sea levels rise and flood coasts",
+            "the oceans become smaller and turn into land",
+            "it makes the Earth cooler",
+            "it has no effect at all"
+          ],
+          "correct_answer": "sea levels rise and flood coasts"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best way for a family to cut CO₂?",
+          "options": [
+            "use less electricity and walk short trips",
+            "leave all lights and fans on all day in the house, even when nobody is home",
+            "drive a car even for very short trips",
+            "burn leaves every afternoon"
+          ],
+          "correct_answer": "use less electricity and walk short trips"
+        },
+        {
+          "tier": 3,
+          "question": "A town plants 1,000 mangroves. How does this help with climate change?",
+          "options": [
+            "the trees absorb CO₂ and protect the coast",
+            "the trees release extra heat into the air",
+            "the trees make typhoons much stronger",
+            "it does not help at all"
+          ],
+          "correct_answer": "the trees absorb CO₂ and protect the coast"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Programa ng Pamahalaan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling programa ang tumutulong sa mahihirap na pamilya?",
+          "options": [
+            "4Ps",
+            "PhilHealth para sa ospital",
+            "RA 10931 sa kolehiyo",
+            "DPWH sa kalsada"
+          ],
+          "correct_answer": "4Ps"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang PhilHealth?",
+          "options": [
+            "tulong sa gastos sa ospital",
+            "libreng kotse sa bawat pamilya",
+            "libreng tiket sa eroplano",
+            "isang paaralan"
+          ],
+          "correct_answer": "tulong sa gastos sa ospital"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang halimbawa ng imprastraktura?",
+          "options": [
+            "tulay",
+            "bakuna sa health center",
+            "binhi para sa magsasaka",
+            "tulong-pinansiyal sa pamilya"
+          ],
+          "correct_answer": "tulay"
+        },
+        {
+          "tier": 2,
+          "question": "Saan nanggagaling ang pondo ng mga programa?",
+          "options": [
+            "buwis ng mamamayan",
+            "perang napulot sa kalsada",
+            "laro sa casino",
+            "mga artista lamang"
+          ],
+          "correct_answer": "buwis ng mamamayan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit may kondisyon ang 4Ps tulad ng pag-aaral ng mga anak?",
+          "options": [
+            "para maputol ang kahirapan sa susunod na henerasyon",
+            "para mahirapan ang mga pamilya",
+            "para mas kaunti ang makatanggap",
+            "walang dahilan"
+          ],
+          "correct_answer": "para maputol ang kahirapan sa susunod na henerasyon"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong sinisira ng ilang mag-aaral ang libreng aklat ng paaralan. Ano ang mabuting gawin?",
+          "options": [
+            "paalalahanan silang ingatan ito dahil buwis ang ipinambili",
+            "sumali sa pagsira para hindi ka maiba",
+            "itago ang mga aklat para sa sarili",
+            "manahimik na lang"
+          ],
+          "correct_answer": "paalalahanan silang ingatan ito dahil buwis ang ipinambili"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making a Quiz Game",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which block asks the player a question?",
+          "options": [
+            "ask and wait",
+            "move 10 steps",
+            "next costume",
+            "play sound"
+          ],
+          "correct_answer": "ask and wait"
+        },
+        {
+          "tier": 1,
+          "question": "Where is the player's reply stored?",
+          "options": [
+            "answer",
+            "costume number",
+            "x position",
+            "the backdrop"
+          ],
+          "correct_answer": "answer"
+        },
+        {
+          "tier": 2,
+          "question": "What does a score variable do?",
+          "options": [
+            "keeps points",
+            "changes the sprite's color",
+            "plays background music",
+            "hides the sprite"
+          ],
+          "correct_answer": "keeps points"
+        },
+        {
+          "tier": 2,
+          "question": "Which block adds one point for a right answer?",
+          "options": [
+            "change score by 1",
+            "set score to 0",
+            "hide variable score",
+            "stop all"
+          ],
+          "correct_answer": "change score by 1"
+        },
+        {
+          "tier": 3,
+          "question": "Why put \"set score to 0\" right after the green flag block?",
+          "options": [
+            "so every new game starts at zero",
+            "so the score is always 100",
+            "so the game never starts",
+            "so the answer is hidden"
+          ],
+          "correct_answer": "so every new game starts at zero"
+        },
+        {
+          "tier": 3,
+          "question": "A quiz asks \"What is 6 × 7?\" Which check marks the right answer?",
+          "options": [
+            "if answer = 42 then",
+            "if answer = 13 then",
+            "if answer = 67 then",
+            "if answer = 1 then"
+          ],
+          "correct_answer": "if answer = 42 then"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagbebenta ng Produkto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang dapat gawin kapag may lumapit na mamimili?",
+          "options": [
+            "bumati at ngumiti",
+            "sumimangot at tumalikod",
+            "sabihing sarado kahit bukas",
+            "huwag pansinin"
+          ],
+          "correct_answer": "bumati at ngumiti"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang promo?",
+          "options": [
+            "espesyal na alok sa mamimili",
+            "pagtataas ng presyo tuwing may sale",
+            "pagsasara ng tindahan",
+            "utang sa supplier"
+          ],
+          "correct_answer": "espesyal na alok sa mamimili"
+        },
+        {
+          "tier": 2,
+          "question": "Bumili ang mamimili ng ₱42 at nagbayad ng ₱100. Magkano ang sukli?",
+          "options": [
+            "₱58",
+            "₱42",
+            "₱142",
+            "₱68"
+          ],
+          "correct_answer": "₱58"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nagtatala ng benta at gastos araw-araw?",
+          "options": [
+            "para malaman kung may tubo",
+            "para may maisulat lang sa kuwaderno",
+            "para malito ka sa pera",
+            "walang dahilan"
+          ],
+          "correct_answer": "para malaman kung may tubo"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit dapat kasama ang magulang sa online na pagbebenta?",
+          "options": [
+            "para ligtas sa mga estranghero at panloloko",
+            "para mas mabagal ang benta",
+            "para hindi ka kumita",
+            "walang dahilan"
+          ],
+          "correct_answer": "para ligtas sa mga estranghero at panloloko"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong may sira ang isang produktong ibinenta mo. Ano ang tamang gawin?",
+          "options": [
+            "ipaalam at palitan o ibalik ang bayad",
+            "manahimik at umasang hindi mapansin",
+            "sabihing kasalanan ng mamimili",
+            "itaas ang presyo"
+          ],
+          "correct_answer": "ipaalam at palitan o ibalik ang bayad"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Isyung Pangkapaligiran sa Pamayanan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong batas ang tungkol sa wastong pamamahala ng basura?",
+          "options": [
+            "RA 9003",
+            "RA 10931 sa edukasyon",
+            "RA 1425 kay Rizal",
+            "RA 7610 sa bata"
+          ],
+          "correct_answer": "RA 9003"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang isyung pangkapaligiran?",
+          "options": [
+            "polusyon sa hangin",
+            "pista sa plaza ng bayan",
+            "paligsahan sa pagkanta",
+            "kaarawan ng kapitbahay"
+          ],
+          "correct_answer": "polusyon sa hangin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang mabuting kapalit ng plastik na supot?",
+          "options": [
+            "eco bag",
+            "mas maraming plastik",
+            "styrofoam na lalagyan",
+            "papel na itinatapon sa ilog"
+          ],
+          "correct_answer": "eco bag"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit masama ang illegal logging?",
+          "options": [
+            "nawawala ang gubat at tirahan ng hayop",
+            "dahil dumarami ang puno sa bundok at sa buong probinsiya",
+            "dahil lumalamig ang paligid",
+            "hindi ito masama"
+          ],
+          "correct_answer": "nawawala ang gubat at tirahan ng hayop"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo mahihikayat ang kapitbahay na paghiwalayin ang basura?",
+          "options": [
+            "ipakita ang sariling halimbawa at ipaliwanag nang magalang",
+            "sigawan sila araw-araw",
+            "itapon ang basura nila sa kalye",
+            "huwag silang kausapin"
+          ],
+          "correct_answer": "ipakita ang sariling halimbawa at ipaliwanag nang magalang"
+        },
+        {
+          "tier": 3,
+          "question": "Laging may usok mula sa sinusunog na basura sa inyong kalye. Ano ang pinakamabuting gawin?",
+          "options": [
+            "ipaalam sa barangay at imungkahi ang tamang pagtatapon",
+            "sumali sa pagsusunog para mabilis",
+            "isara lang ang bintana at hayaan",
+            "magsunog din ng sariling basura"
+          ],
+          "correct_answer": "ipaalam sa barangay at imungkahi ang tamang pagtatapon"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Vaccination and Immunization",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a vaccine do?",
+          "options": [
+            "trains the body to fight a germ",
+            "makes you grow taller overnight like a magic potion",
+            "cleans your teeth",
+            "cures a broken bone"
+          ],
+          "correct_answer": "trains the body to fight a germ"
+        },
+        {
+          "tier": 1,
+          "question": "What are antibodies?",
+          "options": [
+            "germ fighters made by the body",
+            "germs that live in water and rivers near the farm",
+            "bones in the legs",
+            "vitamins in fruit"
+          ],
+          "correct_answer": "germ fighters made by the body"
+        },
+        {
+          "tier": 2,
+          "question": "Which vaccine protects against measles?",
+          "options": [
+            "MMR",
+            "BCG",
+            "Td",
+            "HPV"
+          ],
+          "correct_answer": "MMR"
+        },
+        {
+          "tier": 2,
+          "question": "Why are vaccines often given before a person gets sick?",
+          "options": [
+            "so the body is ready if the germ comes",
+            "so the person gets sick sooner and spreads it to others",
+            "so the germ grows stronger",
+            "no reason at all"
+          ],
+          "correct_answer": "so the body is ready if the germ comes"
+        },
+        {
+          "tier": 3,
+          "question": "Why does herd immunity protect newborn babies?",
+          "options": [
+            "fewer people can pass the germ to them",
+            "babies make all their own vaccines",
+            "germs only attack adults",
+            "babies never get sick"
+          ],
+          "correct_answer": "fewer people can pass the germ to them"
+        },
+        {
+          "tier": 3,
+          "question": "A town's vaccination rate drops and measles cases rise. What is the best action?",
+          "options": [
+            "encourage families to complete vaccines at the health center",
+            "tell everyone to stop washing hands",
+            "close the health center",
+            "ignore the cases"
+          ],
+          "correct_answer": "encourage families to complete vaccines at the health center"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-07",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Intransitive Verbs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence has an intransitive verb?",
+          "options": [
+            "The puppy yawned.",
+            "The puppy chewed a shoe.",
+            "The puppy found a bone.",
+            "The puppy dragged the blanket outside."
+          ],
+          "correct_answer": "The puppy yawned."
+        },
+        {
+          "tier": 1,
+          "question": "An intransitive verb has no ___.",
+          "options": [
+            "direct object",
+            "subject",
+            "action",
+            "tense"
+          ],
+          "correct_answer": "direct object"
+        },
+        {
+          "tier": 2,
+          "question": "\"The kite flew over the hill.\" What is \"over the hill\"?",
+          "options": [
+            "a prepositional phrase",
+            "the direct object",
+            "the verb",
+            "the subject of the sentence"
+          ],
+          "correct_answer": "a prepositional phrase"
+        },
+        {
+          "tier": 2,
+          "question": "In which sentence is \"grow\" intransitive?",
+          "options": [
+            "Weeds grow fast.",
+            "Farmers grow rice.",
+            "We grow tomatoes.",
+            "They grow corn in the big field."
+          ],
+          "correct_answer": "Weeds grow fast."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence is wrong because it gives an intransitive verb an object?",
+          "options": [
+            "She arrived the station.",
+            "She arrived late.",
+            "She arrived at noon.",
+            "She arrived with her little brother."
+          ],
+          "correct_answer": "She arrived the station."
+        },
+        {
+          "tier": 3,
+          "question": "\"The choir sang beautifully, and the crowd cheered.\" How many intransitive verbs are there?",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "3"
+          ],
+          "correct_answer": "2"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Problems with GCF and LCM",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Splitting things into the largest equal groups uses the ___.",
+          "options": [
+            "GCF",
+            "LCM",
+            "sum",
+            "difference of the numbers"
+          ],
+          "correct_answer": "GCF"
+        },
+        {
+          "tier": 1,
+          "question": "Finding when two things happen together again uses the ___.",
+          "options": [
+            "LCM",
+            "GCF",
+            "product only",
+            "quotient"
+          ],
+          "correct_answer": "LCM"
+        },
+        {
+          "tier": 2,
+          "question": "32 red beads and 48 blue beads go into identical bracelets with none left. What is the most bracelets?",
+          "options": [
+            "16",
+            "8",
+            "96",
+            "4"
+          ],
+          "correct_answer": "16"
+        },
+        {
+          "tier": 2,
+          "question": "One light blinks every 9 seconds, another every 12 seconds. They blink together now. In how many seconds will they blink together again?",
+          "options": [
+            "36",
+            "108",
+            "21",
+            "3"
+          ],
+          "correct_answer": "36"
+        },
+        {
+          "tier": 3,
+          "question": "A garden is 42 m by 56 m. It is split into the largest equal square plots. How long is each side?",
+          "options": [
+            "14 m",
+            "7 m",
+            "28 m",
+            "168 m"
+          ],
+          "correct_answer": "14 m"
+        },
+        {
+          "tier": 3,
+          "question": "Buses leave every 10, 15 and 20 minutes. All leave at 8:00. When do they next leave together?",
+          "options": [
+            "9:00",
+            "8:30",
+            "8:45",
+            "10:00"
+          ],
+          "correct_answer": "9:00"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pananaw ng Tagapagsalita",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong panauhan ang gumagamit ng \"ako\" at \"kami\"?",
+          "options": [
+            "unang panauhan",
+            "ikalawang panauhan",
+            "ikatlong panauhan",
+            "walang panauhan"
+          ],
+          "correct_answer": "unang panauhan"
+        },
+        {
+          "tier": 1,
+          "question": "Anong panauhan ang gumagamit ng \"siya\" at \"sila\"?",
+          "options": [
+            "ikatlong panauhan",
+            "unang panauhan",
+            "ikalawang panauhan",
+            "panauhan ng hayop"
+          ],
+          "correct_answer": "ikatlong panauhan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Tumakbo ka nang mabilis at narating mo ang dulo.\" Anong pananaw ito?",
+          "options": [
+            "ikalawang panauhan",
+            "unang panauhan",
+            "ikatlong panauhan",
+            "walang pananaw"
+          ],
+          "correct_answer": "ikalawang panauhan"
+        },
+        {
+          "tier": 2,
+          "question": "Gawing unang panauhan: \"Sila ay nagdasal.\"",
+          "options": [
+            "Kami ay nagdasal.",
+            "Siya ay nagdasal.",
+            "Kayo ay nagdasal.",
+            "Ikaw ay nagdasal sa simbahan."
+          ],
+          "correct_answer": "Kami ay nagdasal."
+        },
+        {
+          "tier": 3,
+          "question": "Sa anong pananaw HINDI kasali ang tagapagsalaysay sa kuwento?",
+          "options": [
+            "ikatlong panauhan",
+            "unang panauhan",
+            "pareho ang lahat",
+            "sa unang panauhan na maramihan lang"
+          ],
+          "correct_answer": "ikatlong panauhan"
+        },
+        {
+          "tier": 3,
+          "question": "Isinulat ni Lea ang \"Natakot ako sa kulog kagabi.\" Bakit unang panauhan ito?",
+          "options": [
+            "si Lea mismo ang nagkukuwento ng nangyari sa kaniya",
+            "may kulog",
+            "gabi nangyari",
+            "walang tauhan sa kuwento"
+          ],
+          "correct_answer": "si Lea mismo ang nagkukuwento ng nangyari sa kaniya"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Longitudinal and Transverse Waves",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which is a longitudinal wave?",
+          "options": [
+            "sound",
+            "light",
+            "rope wave",
+            "ripples on a pond surface"
+          ],
+          "correct_answer": "sound"
+        },
+        {
+          "tier": 1,
+          "question": "The top of a transverse wave is the ___.",
+          "options": [
+            "crest",
+            "trough",
+            "compression",
+            "rarefaction"
+          ],
+          "correct_answer": "crest"
+        },
+        {
+          "tier": 2,
+          "question": "In a longitudinal wave, the spread-out parts are called ___.",
+          "options": [
+            "rarefactions",
+            "compressions",
+            "crests",
+            "troughs"
+          ],
+          "correct_answer": "rarefactions"
+        },
+        {
+          "tier": 2,
+          "question": "A wave with a bigger amplitude has ___.",
+          "options": [
+            "more energy",
+            "less energy",
+            "no energy",
+            "a different medium every time"
+          ],
+          "correct_answer": "more energy"
+        },
+        {
+          "tier": 3,
+          "question": "Why can't astronauts hear each other talk in space without radios?",
+          "options": [
+            "sound needs a medium",
+            "space is too bright",
+            "their mouths are covered",
+            "sound is too fast in space"
+          ],
+          "correct_answer": "sound needs a medium"
+        },
+        {
+          "tier": 3,
+          "question": "A floating leaf bobs up and down as a water wave passes. What does this show?",
+          "options": [
+            "the wave moves energy, not the water forward",
+            "the leaf is swimming",
+            "the wave is longitudinal",
+            "the water flows to the shore with the leaf"
+          ],
+          "correct_answer": "the wave moves energy, not the water forward"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Kahirapan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pangunahing pangangailangan?",
+          "options": [
+            "damit",
+            "alahas",
+            "laruan",
+            "mamahaling relo"
+          ],
+          "correct_answer": "damit"
+        },
+        {
+          "tier": 1,
+          "question": "Anong programa ang nagbibigay ng tulong pinansiyal sa mahihirap na pamilya?",
+          "options": [
+            "4Ps",
+            "PAGASA",
+            "LTO",
+            "PhilPost"
+          ],
+          "correct_answer": "4Ps"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang sanhi ng kahirapan?",
+          "options": [
+            "kawalan ng trabaho",
+            "pag-iipon",
+            "pag-aaral",
+            "pagtatanim ng gulay sa bakuran ng bahay"
+          ],
+          "correct_answer": "kawalan ng trabaho"
+        },
+        {
+          "tier": 2,
+          "question": "Anong ahensiya ang nagtuturo ng kasanayan para makahanap ng trabaho?",
+          "options": [
+            "TESDA",
+            "PAGASA",
+            "DOH",
+            "COMELEC"
+          ],
+          "correct_answer": "TESDA"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit hinihiling ng 4Ps na pumasok sa paaralan ang mga bata?",
+          "options": [
+            "para may mas magandang kinabukasan sila",
+            "para lang may gawin",
+            "para mapagod sila",
+            "para hindi sila makapaglaro kailanman"
+          ],
+          "correct_answer": "para may mas magandang kinabukasan sila"
+        },
+        {
+          "tier": 3,
+          "question": "Paano nagpapalala ng kahirapan ang korapsiyon?",
+          "options": [
+            "napupunta sa bulsa ang pondong para sa serbisyo",
+            "dumarami ang paaralan",
+            "gumaganda ang ospital",
+            "bumababa ang presyo ng lahat ng bilihin"
+          ],
+          "correct_answer": "napupunta sa bulsa ang pondong para sa serbisyo"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Intro to Block Coding",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which block repeats until the program stops?",
+          "options": [
+            "forever",
+            "repeat 4",
+            "wait 1",
+            "say Hello for 2 seconds"
+          ],
+          "correct_answer": "forever"
+        },
+        {
+          "tier": 1,
+          "question": "Blocks in a script run in what order?",
+          "options": [
+            "top to bottom",
+            "bottom to top",
+            "randomly",
+            "from the last block added"
+          ],
+          "correct_answer": "top to bottom"
+        },
+        {
+          "tier": 2,
+          "question": "Which block starts a script when the green flag is clicked?",
+          "options": [
+            "when green flag clicked",
+            "move 10 steps",
+            "next costume",
+            "change size by 10"
+          ],
+          "correct_answer": "when green flag clicked"
+        },
+        {
+          "tier": 2,
+          "question": "To draw a triangle, how many times should the loop repeat?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "8"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "A square-drawing script uses \"repeat 4 (move 100, turn 60)\". What is the bug?",
+          "options": [
+            "the turn should be 90",
+            "the repeat should be 5",
+            "move should be 60",
+            "nothing, it draws a perfect square"
+          ],
+          "correct_answer": "the turn should be 90"
+        },
+        {
+          "tier": 3,
+          "question": "Why is a loop better than copying the same blocks 20 times?",
+          "options": [
+            "the code is shorter and easier to fix",
+            "it adds more bugs",
+            "it makes the sprite bigger",
+            "it changes the backdrop color by itself"
+          ],
+          "correct_answer": "the code is shorter and easier to fix"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Kaligtasan sa Gawaing Elektrikal",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang gagawin bago magkumpuni ng saksakan?",
+          "options": [
+            "patayin ang breaker",
+            "basain ang kamay",
+            "hawakan agad ang kawad",
+            "tumayo sa basang sahig habang nag-aayos"
+          ],
+          "correct_answer": "patayin ang breaker"
+        },
+        {
+          "tier": 1,
+          "question": "Bakit dapat tuyo ang kamay bago humawak ng saksakan?",
+          "options": [
+            "mas madaling makuryente kapag basa",
+            "para hindi madumihan",
+            "para kumintab ang plug",
+            "para hindi lumamig ang kamay sa umaga"
+          ],
+          "correct_answer": "mas madaling makuryente kapag basa"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang overloading?",
+          "options": [
+            "maraming saksak sa iisang outlet",
+            "walang saksak",
+            "patay na ilaw",
+            "paggamit ng flashlight na may baterya"
+          ],
+          "correct_answer": "maraming saksak sa iisang outlet"
+        },
+        {
+          "tier": 2,
+          "question": "Paano ang tamang pagtanggal ng plug?",
+          "options": [
+            "hawakan at hilahin ang plug",
+            "hilahin ang kurdon",
+            "sipain ang kurdon",
+            "basain muna ang plug bago hilahin"
+          ],
+          "correct_answer": "hawakan at hilahin ang plug"
+        },
+        {
+          "tier": 3,
+          "question": "May taong nakuryente at nakadikit pa sa kawad. Ano ang tamang gawin?",
+          "options": [
+            "patayin ang kuryente o itulak siya gamit ang tuyong kahoy",
+            "hilahin siya gamit ang kamay",
+            "buhusan siya ng tubig",
+            "itulak siya gamit ang bakal na tubo"
+          ],
+          "correct_answer": "patayin ang kuryente o itulak siya gamit ang tuyong kahoy"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mapanganib ang short circuit?",
+          "options": [
+            "maaari itong magdulot ng sunog",
+            "pinapalamig nito ang bahay",
+            "pinapamura nito ang kuryente",
+            "pinaliliwanag nito ang mga ilaw sa buong bahay"
+          ],
+          "correct_answer": "maaari itong magdulot ng sunog"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pakikipagtulungan sa Panahon ng Kalamidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa sama-samang pagtulong ng mga Pilipino?",
+          "options": [
+            "bayanihan",
+            "pista",
+            "palaro",
+            "parada sa plaza tuwing Mayo"
+          ],
+          "correct_answer": "bayanihan"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang dapat ihanda ng pamilya bago ang bagyo?",
+          "options": [
+            "go bag",
+            "party hat",
+            "bagong laruan",
+            "lobo at banderitas para sa pista"
+          ],
+          "correct_answer": "go bag"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang uunahing tulungan sa paglikas?",
+          "options": [
+            "matatanda, bata at may kapansanan",
+            "ang pinakamalakas",
+            "ang may pinakamaraming gamit",
+            "ang mga huling dumating sa evacuation center"
+          ],
+          "correct_answer": "matatanda, bata at may kapansanan"
+        },
+        {
+          "tier": 2,
+          "question": "May kumakalat na balitang hindi tiyak tungkol sa lindol. Ano ang gagawin mo?",
+          "options": [
+            "huwag itong ikalat at alamin ang totoo",
+            "ikalat agad",
+            "dagdagan ang kuwento",
+            "i-post kasama ng nakakatakot na larawan at video"
+          ],
+          "correct_answer": "huwag itong ikalat at alamin ang totoo"
+        },
+        {
+          "tier": 3,
+          "question": "Ang klase ninyo ay may donation drive para sa nasalanta ng bagyo. Ano ang pinakamabuting ibigay?",
+          "options": [
+            "malinis na damit at de-latang pagkain",
+            "sirang laruan",
+            "basurang papel",
+            "mga gamit na hindi na mapapakinabangan ng kahit sino"
+          ],
+          "correct_answer": "malinis na damit at de-latang pagkain"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mahalaga ang pagtutulungan tuwing may kalamidad?",
+          "options": [
+            "mas mabilis makabangon ang lahat",
+            "para may pag-awayan",
+            "para mapagod lang",
+            "para may maipagmayabang sa social media"
+          ],
+          "correct_answer": "mas mabilis makabangon ang lahat"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Symbolic and Seditious Plays",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does \"seditious\" mean?",
+          "options": [
+            "urging rebellion against the government",
+            "very funny",
+            "about nature",
+            "about animals living in the forest"
+          ],
+          "correct_answer": "urging rebellion against the government"
+        },
+        {
+          "tier": 1,
+          "question": "What did \"Inang Bayan\" stand for in symbolic plays?",
+          "options": [
+            "the Philippines",
+            "a teacher",
+            "a queen",
+            "a farmer in the province"
+          ],
+          "correct_answer": "the Philippines"
+        },
+        {
+          "tier": 2,
+          "question": "Who wrote \"Kahapon, Ngayon at Bukas\"?",
+          "options": [
+            "Aurelio Tolentino",
+            "Juan Abad",
+            "José Rizal",
+            "Francisco \"Balagtas\" Baltazar"
+          ],
+          "correct_answer": "Aurelio Tolentino"
+        },
+        {
+          "tier": 2,
+          "question": "What law was used to stop seditious plays?",
+          "options": [
+            "Sedition Law",
+            "Traffic Law",
+            "Tax Law",
+            "School Law for all children"
+          ],
+          "correct_answer": "Sedition Law"
+        },
+        {
+          "tier": 3,
+          "question": "Why did playwrights hide their message in symbols?",
+          "options": [
+            "to avoid arrest by the authorities",
+            "to make plays shorter",
+            "to confuse the actors",
+            "to sell more tickets to rich families in the city"
+          ],
+          "correct_answer": "to avoid arrest by the authorities"
+        },
+        {
+          "tier": 3,
+          "question": "\"Tanikalang Ginto\" means golden chain. What message does it suggest?",
+          "options": [
+            "freedom taken away, even if it looks pretty",
+            "a gift of jewelry",
+            "a rich wedding",
+            "a prize for winning a contest in school"
+          ],
+          "correct_answer": "freedom taken away, even if it looks pretty"
+        }
+      ]
+    }
+  }
+}

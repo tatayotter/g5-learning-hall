@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-02-28",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Problem and Solution in Stories",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In \"The Three Little Pigs,\" what is the main problem?",
+          "options": [
+            "a wolf wants to blow down their houses",
+            "the pigs want to go to school",
+            "the pigs are building a boat on the beach near their old farm",
+            "the wolf is looking for his lost cap"
+          ],
+          "correct_answer": "a wolf wants to blow down their houses"
+        },
+        {
+          "tier": 1,
+          "question": "In \"The Three Little Pigs,\" how is the problem solved?",
+          "options": [
+            "the brick house is too strong for the wolf",
+            "the pigs move to the city and open a bakery",
+            "the wolf becomes their best friend at school",
+            "the straw house keeps the wolf away"
+          ],
+          "correct_answer": "the brick house is too strong for the wolf"
+        },
+        {
+          "tier": 2,
+          "question": "Which sentence tells a problem?",
+          "options": [
+            "The bridge broke, so the villagers couldn't reach the market.",
+            "The villagers sang a happy song at the fiesta and danced until the moon came out.",
+            "The market sold fresh fish and fruits.",
+            "The sun was shining over the green hills."
+          ],
+          "correct_answer": "The bridge broke, so the villagers couldn't reach the market."
+        },
+        {
+          "tier": 2,
+          "question": "A girl can't reach a high shelf. Which is the safest solution?",
+          "options": [
+            "ask a grown-up for help",
+            "climb on a wobbly chair",
+            "jump as high as she can",
+            "pull the whole shelf down to the floor"
+          ],
+          "correct_answer": "ask a grown-up for help"
+        },
+        {
+          "tier": 3,
+          "question": "What usually happens between the problem and the solution?",
+          "options": [
+            "the characters try to fix the problem",
+            "the story ends right away",
+            "the title is repeated",
+            "the author writes the date and the page number at the bottom"
+          ],
+          "correct_answer": "the characters try to fix the problem"
+        },
+        {
+          "tier": 3,
+          "question": "Why might a story have more than one try before the solution?",
+          "options": [
+            "to make the story exciting and show effort",
+            "because the author forgot the ending",
+            "because stories must be long",
+            "to confuse the reader on purpose"
+          ],
+          "correct_answer": "to make the story exciting and show effort"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Repeating and Growing Patterns",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the 10th shape? circle, square, circle, square, ...",
+          "options": [
+            "square",
+            "circle",
+            "triangle",
+            "star"
+          ],
+          "correct_answer": "square"
+        },
+        {
+          "tier": 1,
+          "question": "A pattern starts at 4 and adds 3 each time. What is the 5th number?",
+          "options": [
+            "16",
+            "15",
+            "19",
+            "12"
+          ],
+          "correct_answer": "16"
+        },
+        {
+          "tier": 2,
+          "question": "Row 1 has 2 chairs, row 2 has 4 chairs, row 3 has 6 chairs. How many chairs in row 6?",
+          "options": [
+            "12",
+            "10",
+            "8",
+            "14"
+          ],
+          "correct_answer": "12"
+        },
+        {
+          "tier": 2,
+          "question": "Which number is missing? 11, 15, ___, 23, 27",
+          "options": [
+            "19",
+            "18",
+            "20",
+            "21"
+          ],
+          "correct_answer": "19"
+        },
+        {
+          "tier": 3,
+          "question": "A pattern goes A, B, C, A, B, C. What is the 8th letter?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "D"
+          ],
+          "correct_answer": "B"
+        },
+        {
+          "tier": 3,
+          "question": "Which rule makes this pattern: 64, 32, 16, 8?",
+          "options": [
+            "divide by 2",
+            "subtract 16",
+            "add 32",
+            "subtract 8"
+          ],
+          "correct_answer": "divide by 2"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Sanhi at Bunga",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "\"Maagang natulog si Ana, kaya masigla siya kinaumagahan.\" Alin ang sanhi at alin ang bunga?",
+          "options": [
+            "sanhi: maagang natulog; bunga: masigla kinaumagahan",
+            "sanhi: masigla; bunga: maagang natulog",
+            "pareho silang sanhi ng iisang pangyayari",
+            "pareho silang bunga ng iisang pangyayari"
+          ],
+          "correct_answer": "sanhi: maagang natulog; bunga: masigla kinaumagahan"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang pangungusap na may sanhi at bunga?",
+          "options": [
+            "Nasunog ang sinaing dahil nakalimutan itong hanguin.",
+            "Masarap ang sinaing ni Nanay.",
+            "Ang kanin ay puti.",
+            "Kumain kami ng kanin at isda kagabi kasama ang buong pamilya sa bahay ni Lola."
+          ],
+          "correct_answer": "Nasunog ang sinaing dahil nakalimutan itong hanguin."
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang posibleng sanhi? \"Nalanta ang mga halaman.\"",
+          "options": [
+            "hindi ito nadiligan nang ilang araw",
+            "dinilig ito araw-araw",
+            "inalagaan ito nang mabuti",
+            "binigyan ito ng pataba at tubig ng magsasaka tuwing umaga at hapon"
+          ],
+          "correct_answer": "hindi ito nadiligan nang ilang araw"
+        },
+        {
+          "tier": 2,
+          "question": "Pagsamahin gamit ang tamang pang-ugnay: \"Nagbasa si Ben ng maraming aklat. Lumawak ang kanyang kaalaman.\"",
+          "options": [
+            "Nagbasa si Ben ng maraming aklat kaya lumawak ang kanyang kaalaman.",
+            "Nagbasa si Ben ng maraming aklat dahil lumawak ang kanyang kaalaman.",
+            "Lumawak ang kanyang kaalaman kaya nagbasa si Ben.",
+            "Nagbasa si Ben ngunit lumawak ang kaalaman."
+          ],
+          "correct_answer": "Nagbasa si Ben ng maraming aklat kaya lumawak ang kanyang kaalaman."
+        },
+        {
+          "tier": 3,
+          "question": "Maaari bang magkaroon ng maraming bunga ang isang sanhi?",
+          "options": [
+            "Oo, gaya ng bagyo na nagdudulot ng baha at brownout",
+            "Hindi, isa lang palagi",
+            "Oo, pero sa kuwento lang",
+            "Hindi, walang bunga ang sanhi"
+          ],
+          "correct_answer": "Oo, gaya ng bagyo na nagdudulot ng baha at brownout"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong ang pag-alam ng sanhi sa paglutas ng problema?",
+          "options": [
+            "matutukoy at maaayos ang ugat ng problema",
+            "mas lalaki ang problema",
+            "walang naitutulong ito sa problema",
+            "para lang may maisulat sa kuwaderno at maipakita sa guro bukas ng umaga"
+          ],
+          "correct_answer": "matutukoy at maaayos ang ugat ng problema"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "How the Sun Seems to Move Across the Sky",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "You stand outside at 7 AM facing the Sun. Which direction are you facing?",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "straight up"
+          ],
+          "correct_answer": "east"
+        },
+        {
+          "tier": 1,
+          "question": "A tree's shadow is very short. About what time is it?",
+          "options": [
+            "around noon",
+            "early morning",
+            "late afternoon",
+            "right before sunset"
+          ],
+          "correct_answer": "around noon"
+        },
+        {
+          "tier": 2,
+          "question": "Why are morning shadows long?",
+          "options": [
+            "the Sun is low in the sky",
+            "the Sun is directly overhead",
+            "the Sun is behind the Moon",
+            "shadows grow at night"
+          ],
+          "correct_answer": "the Sun is low in the sky"
+        },
+        {
+          "tier": 2,
+          "question": "In the afternoon, your shadow points east. Why?",
+          "options": [
+            "the Sun is in the west and shadows point away from it",
+            "the Sun is in the east",
+            "shadows always point east",
+            "the wind blows shadows east"
+          ],
+          "correct_answer": "the Sun is in the west and shadows point away from it"
+        },
+        {
+          "tier": 3,
+          "question": "How does a sundial tell the time?",
+          "options": [
+            "the shadow moves as the Sun's position changes",
+            "it has a battery inside",
+            "it rings every hour",
+            "it measures the wind blowing across the open field"
+          ],
+          "correct_answer": "the shadow moves as the Sun's position changes"
+        },
+        {
+          "tier": 3,
+          "question": "If Earth stopped spinning, what would happen to the Sun's path in our sky?",
+          "options": [
+            "the Sun would stop seeming to move",
+            "the Sun would move faster",
+            "the Sun would move north",
+            "nothing would change"
+          ],
+          "correct_answer": "the Sun would stop seeming to move"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagtangkilik sa Sariling Produkto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Pareho ang kalidad at presyo ng lokal at imported na sapatos. Alin ang mas mainam piliin para makatulong sa bansa?",
+          "options": [
+            "ang lokal na sapatos",
+            "ang imported na sapatos",
+            "wala, huwag bumili ng sapatos kahit kailangan",
+            "ang pinakamahal na sapatos sa tindahan"
+          ],
+          "correct_answer": "ang lokal na sapatos"
+        },
+        {
+          "tier": 1,
+          "question": "Paano nakatutulong ang pagbili ng kape mula sa Batangas sa mga magsasaka roon?",
+          "options": [
+            "kumikita sila at nakapagpapatuloy ng pagtatanim",
+            "nawawalan sila ng kita",
+            "napipilitan silang umalis sa bukid at lumipat sa lungsod para magtrabaho sa pabrika",
+            "walang epekto sa kanilang kabuhayan"
+          ],
+          "correct_answer": "kumikita sila at nakapagpapatuloy ng pagtatanim"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang maaaring mangyari kung puro imported ang binibili ng mga Pilipino?",
+          "options": [
+            "maaaring malugi ang mga lokal na gumagawa",
+            "mas yayaman ang lokal na magsasaka",
+            "dadami ang trabaho sa bansa",
+            "walang mangyayari sa ating ekonomiya"
+          ],
+          "correct_answer": "maaaring malugi ang mga lokal na gumagawa"
+        },
+        {
+          "tier": 2,
+          "question": "Paano mo maipapakilala ang lokal na produkto sa iyong mga kaibigan?",
+          "options": [
+            "ikuwento kung saan ito gawa at bakit maganda",
+            "itago ito para walang makakita",
+            "sabihing gawa ito sa ibang bansa para mas magustuhan ng mga kaibigan mo",
+            "huwag itong gamitin sa paaralan"
+          ],
+          "correct_answer": "ikuwento kung saan ito gawa at bakit maganda"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit ipinagmamalaki sa ibang bansa ang tela ng piña?",
+          "options": [
+            "maganda at maingat itong hinabi ng kamay",
+            "dahil gawa ito sa plastik",
+            "dahil ito ang pinakamurang tela",
+            "dahil gawa ito sa makina sa ibang bansa"
+          ],
+          "correct_answer": "maganda at maingat itong hinabi ng kamay"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang pinakamabuting gawin sa isang trade fair ng bayan?",
+          "options": [
+            "bumili at suportahan ang mga lokal na manlilikha",
+            "pagtawanan ang mga produkto",
+            "maglaro lang at huwag tumingin sa mga tindahan buong araw kasama ang barkada",
+            "guluhin ang mga paninda"
+          ],
+          "correct_answer": "bumili at suportahan ang mga lokal na manlilikha"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Presenting Your Project",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Your slide has 8 long sentences. How can you make it better?",
+          "options": [
+            "keep only key words and add a picture",
+            "add more sentences",
+            "make the letters smaller",
+            "remove all words and pictures"
+          ],
+          "correct_answer": "keep only key words and add a picture"
+        },
+        {
+          "tier": 1,
+          "question": "Your classmates in the back can't read your slide. What should you change?",
+          "options": [
+            "make the letters bigger",
+            "make the letters lighter in color",
+            "add more words",
+            "talk faster"
+          ],
+          "correct_answer": "make the letters bigger"
+        },
+        {
+          "tier": 2,
+          "question": "You feel nervous before presenting. What helps most?",
+          "options": [
+            "practice a few times before the class",
+            "skip practicing",
+            "read every word without looking up from the screen the whole time",
+            "hide behind the screen"
+          ],
+          "correct_answer": "practice a few times before the class"
+        },
+        {
+          "tier": 2,
+          "question": "Which order of slides makes sense?",
+          "options": [
+            "title, main points, thank you",
+            "thank you, title, main points",
+            "main points, thank you, title",
+            "thank you, main points, title"
+          ],
+          "correct_answer": "title, main points, thank you"
+        },
+        {
+          "tier": 3,
+          "question": "A classmate asks a question you don't know. What is the best answer?",
+          "options": [
+            "\"I'm not sure, but I can find out.\"",
+            "make up an answer",
+            "ignore the question",
+            "say the question is silly"
+          ],
+          "correct_answer": "\"I'm not sure, but I can find out.\""
+        },
+        {
+          "tier": 3,
+          "question": "Why should pictures on slides match the topic?",
+          "options": [
+            "so they help the audience understand",
+            "so the slide looks crowded",
+            "so people get confused",
+            "pictures should never match the topic, so they look more surprising"
+          ],
+          "correct_answer": "so they help the audience understand"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagpapasalamat",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Binigyan ka ng regalong hindi mo gusto. Ano ang pinakamagalang na gawin?",
+          "options": [
+            "magpasalamat pa rin dahil inalala ka",
+            "sabihing ayaw mo ito",
+            "ibalik agad sa harap niya",
+            "itapon sa harap ng nagbigay para malaman niyang hindi mo ito nagustuhan"
+          ],
+          "correct_answer": "magpasalamat pa rin dahil inalala ka"
+        },
+        {
+          "tier": 1,
+          "question": "Bukod sa pagsasabi ng salamat, paano pa maipapakita ang pasasalamat sa guro?",
+          "options": [
+            "makinig nang mabuti at mag-aral nang masipag",
+            "maingay sa klase",
+            "huwag gawin ang takdang-aralin",
+            "laging lumiban sa klase at hindi na gumawa ng anumang proyekto"
+          ],
+          "correct_answer": "makinig nang mabuti at mag-aral nang masipag"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit dapat ding magpasalamat sa mga manggagawa gaya ng tagalinis ng paaralan?",
+          "options": [
+            "mahalaga rin ang kanilang trabaho para sa atin",
+            "dahil wala silang ginagawa",
+            "dahil mayaman sila",
+            "hindi kailangang pasalamatan sila dahil trabaho naman nila iyon at may sahod sila"
+          ],
+          "correct_answer": "mahalaga rin ang kanilang trabaho para sa atin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang maaaring mangyari kung hindi tayo marunong magpasalamat?",
+          "options": [
+            "maaaring masaktan ang damdamin ng tumulong",
+            "mas maraming tutulong sa atin",
+            "mas sasaya ang lahat",
+            "walang mangyayari kahit kailan"
+          ],
+          "correct_answer": "maaaring masaktan ang damdamin ng tumulong"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ka makapagpapasalamat sa Diyos sa araw-araw?",
+          "options": [
+            "manalangin at alagaan ang mga biyaya",
+            "sayangin ang pagkain",
+            "magreklamo palagi",
+            "huwag pansinin ang mga biyaya dahil wala naman tayong dapat ipagpasalamat"
+          ],
+          "correct_answer": "manalangin at alagaan ang mga biyaya"
+        },
+        {
+          "tier": 3,
+          "question": "Tinulungan ka ng kapitbahay noong may sakit ka. Ano ang magandang paraan ng pasasalamat?",
+          "options": [
+            "sumulat ng card o tumulong din sa kanya",
+            "kalimutan na lang",
+            "huwag na siyang batiin",
+            "sabihing hindi mo kailangan ang tulong"
+          ],
+          "correct_answer": "sumulat ng card o tumulong din sa kanya"
+        }
+      ]
+    }
+  }
+}

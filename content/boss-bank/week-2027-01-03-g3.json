@@ -1,0 +1,504 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-03",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Synonyms and Antonyms",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word is a SYNONYM of \"glad\"?",
+          "options": [
+            "happy",
+            "angry",
+            "sleepy",
+            "hungry"
+          ],
+          "correct_answer": "happy"
+        },
+        {
+          "tier": 1,
+          "question": "Which word is an ANTONYM of \"noisy\"?",
+          "options": [
+            "quiet",
+            "loud",
+            "busy",
+            "crowded"
+          ],
+          "correct_answer": "quiet"
+        },
+        {
+          "tier": 2,
+          "question": "\"The giant tree gave us shade.\" Which word means the SAME as \"giant\"?",
+          "options": [
+            "huge",
+            "tiny",
+            "young",
+            "green"
+          ],
+          "correct_answer": "huge"
+        },
+        {
+          "tier": 2,
+          "question": "What is the root word of \"unhappy\"?",
+          "options": [
+            "happy",
+            "un",
+            "happ",
+            "unhap"
+          ],
+          "correct_answer": "happy"
+        },
+        {
+          "tier": 3,
+          "question": "Which pair are ANTONYMS?",
+          "options": [
+            "early and late",
+            "big and large",
+            "fast and quick",
+            "small and little"
+          ],
+          "correct_answer": "early and late"
+        },
+        {
+          "tier": 3,
+          "question": "\"The soup was too hot, so Mia waited for it to get ___.\" Which antonym of \"hot\" fits?",
+          "options": [
+            "cool",
+            "warmer",
+            "spicy",
+            "boiling"
+          ],
+          "correct_answer": "cool"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Division with Remainders",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is 13 ÷ 4?",
+          "options": [
+            "3 R1",
+            "3 R2",
+            "4 R1",
+            "2 R5"
+          ],
+          "correct_answer": "3 R1"
+        },
+        {
+          "tier": 1,
+          "question": "In 19 ÷ 5 = 3 R4, what is the remainder?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "19"
+          ],
+          "correct_answer": "4"
+        },
+        {
+          "tier": 2,
+          "question": "What is 29 ÷ 6?",
+          "options": [
+            "4 R5",
+            "5 R1",
+            "4 R3",
+            "3 R11"
+          ],
+          "correct_answer": "4 R5"
+        },
+        {
+          "tier": 2,
+          "question": "Can the remainder be bigger than the number you divide by?",
+          "options": [
+            "No, it must be smaller",
+            "Yes, always bigger",
+            "Yes, sometimes bigger",
+            "Only on Fridays"
+          ],
+          "correct_answer": "No, it must be smaller"
+        },
+        {
+          "tier": 3,
+          "question": "26 pupils ride tricycles. Each tricycle takes 4 pupils. How many tricycles are needed so everyone rides?",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "correct_answer": "7"
+        },
+        {
+          "tier": 3,
+          "question": "Ana packs 35 eggs into trays of 6. How many eggs are left over?",
+          "options": [
+            "5",
+            "6",
+            "1",
+            "3"
+          ],
+          "correct_answer": "5"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Mga Pananda sa Teksto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling pananda ang nagsasabi ng HULING hakbang?",
+          "options": [
+            "sa huli",
+            "una",
+            "halimbawa",
+            "gaya ng"
+          ],
+          "correct_answer": "sa huli"
+        },
+        {
+          "tier": 1,
+          "question": "Aling pananda ang ginagamit sa pagbibigay ng halimbawa?",
+          "options": [
+            "tulad ng",
+            "pagkatapos",
+            "sa huli",
+            "una sa lahat"
+          ],
+          "correct_answer": "tulad ng"
+        },
+        {
+          "tier": 2,
+          "question": "\"___, hugasan ang kamay. Pagkatapos, kumain na.\" Anong pananda ang angkop?",
+          "options": [
+            "Una",
+            "Sa huli",
+            "Kaya",
+            "Gaya ng"
+          ],
+          "correct_answer": "Una"
+        },
+        {
+          "tier": 2,
+          "question": "\"Nag-aral siya nang mabuti ___ mataas ang kaniyang marka.\" Anong pananda ang angkop?",
+          "options": [
+            "kaya",
+            "una",
+            "halimbawa",
+            "sa simula"
+          ],
+          "correct_answer": "kaya"
+        },
+        {
+          "tier": 3,
+          "question": "Ayusin: (A) Sa huli, kainin ang sandwich. (B) Una, kumuha ng tinapay. (C) Pagkatapos, lagyan ng palaman.",
+          "options": [
+            "B, C, A",
+            "A, B, C",
+            "C, A, B",
+            "B, A, C"
+          ],
+          "correct_answer": "B, C, A"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong ang pananda sa pagbasa?",
+          "options": [
+            "Ipinapakita nito ang ayos ng mga ideya",
+            "Pinahahaba nito ang lahat ng teksto",
+            "Pinapalitan nito ang mga larawan",
+            "Itinatago nito ang paksa ng teksto"
+          ],
+          "correct_answer": "Ipinapakita nito ang ayos ng mga ideya"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Watching the Weather Change",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What tool measures how hot or cold the air is?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "ruler"
+          ],
+          "correct_answer": "thermometer"
+        },
+        {
+          "tier": 1,
+          "question": "Dark, heavy clouds in the sky usually mean ___.",
+          "options": [
+            "rain may come",
+            "it will snow",
+            "the sun is hot",
+            "no wind at all"
+          ],
+          "correct_answer": "rain may come"
+        },
+        {
+          "tier": 2,
+          "question": "Which weather agency in the Philippines gives weather reports?",
+          "options": [
+            "PAGASA",
+            "PHIVOLCS",
+            "DepEd",
+            "DOH"
+          ],
+          "correct_answer": "PAGASA"
+        },
+        {
+          "tier": 2,
+          "question": "The morning is sunny, but by afternoon the sky is gray and windy. What does this show?",
+          "options": [
+            "Weather can change in one day",
+            "Weather never changes at all",
+            "The sun turned into gray clouds forever",
+            "Wind only blows at night"
+          ],
+          "correct_answer": "Weather can change in one day"
+        },
+        {
+          "tier": 3,
+          "question": "Leo records the weather for 5 days: sunny, sunny, cloudy, rainy, rainy. How many days were NOT sunny?",
+          "options": [
+            "3",
+            "2",
+            "5",
+            "1"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "PAGASA says a storm is coming tomorrow. What should your family do TODAY?",
+          "options": [
+            "Prepare food, water and a flashlight",
+            "Plan a big family picnic at the beach",
+            "Leave the windows wide open",
+            "Do nothing until it arrives"
+          ],
+          "correct_answer": "Prepare food, water and a flashlight"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Ang Panatang Makabayan Bilang Gabay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Kailan karaniwang binibigkas ang Panatang Makabayan sa paaralan?",
+          "options": [
+            "sa flag ceremony",
+            "sa oras ng recess",
+            "sa pag-uwi sa hapon",
+            "sa oras ng tanghalian"
+          ],
+          "correct_answer": "sa flag ceremony"
+        },
+        {
+          "tier": 1,
+          "question": "Ayon sa Panata, ano ang tawag sa bansang kinalakhan natin?",
+          "options": [
+            "lupang sinilangan",
+            "bayang dayuhan sa malayo",
+            "isla ng iba",
+            "bansang malayo"
+          ],
+          "correct_answer": "lupang sinilangan"
+        },
+        {
+          "tier": 2,
+          "question": "\"Aaralin ko ang aking mga aralin.\" Alin ang pagsunod dito?",
+          "options": [
+            "Gawin ang takdang-aralin",
+            "Matulog sa oras ng klase",
+            "Kopyahin ang sagot ng iba",
+            "Laktawan ang pagbabasa"
+          ],
+          "correct_answer": "Gawin ang takdang-aralin"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat gawin habang binibigkas ang Panatang Makabayan?",
+          "options": [
+            "Tumayo nang tuwid at bigkasin nang taimtim",
+            "Makipagkuwentuhan sa katabi",
+            "Maglaro ng cellphone nang palihim",
+            "Tumakbo palabas ng pila"
+          ],
+          "correct_answer": "Tumayo nang tuwid at bigkasin nang taimtim"
+        },
+        {
+          "tier": 3,
+          "question": "Paano mo maisasabuhay ang \"Diringgin ko ang payo ng aking magulang\"?",
+          "options": [
+            "Sumunod sa mabuting payo nila",
+            "Magtakip ng tainga kapag nagsasalita",
+            "Gawin ang gusto mo lagi",
+            "Sumagot nang pabalang sa kanila"
+          ],
+          "correct_answer": "Sumunod sa mabuting payo nila"
+        },
+        {
+          "tier": 3,
+          "question": "Ang Panata ay nagsasabing magiging \"malakas, masipag at marangal\" tayo. Alin ang pagiging MASIPAG?",
+          "options": [
+            "Tapusin ang gawain nang maayos",
+            "Ipagawa sa iba ang gawain mo",
+            "Iwan ang gawain nang kalahati lamang",
+            "Magreklamo sa bawat gawain"
+          ],
+          "correct_answer": "Tapusin ang gawain nang maayos"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Handy Keyboard Keys and Shortcuts",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which key makes a space between words?",
+          "options": [
+            "Space bar",
+            "Enter",
+            "Shift",
+            "Tab"
+          ],
+          "correct_answer": "Space bar"
+        },
+        {
+          "tier": 1,
+          "question": "Which key starts a new line?",
+          "options": [
+            "Enter",
+            "Caps Lock",
+            "Space bar",
+            "Backspace"
+          ],
+          "correct_answer": "Enter"
+        },
+        {
+          "tier": 2,
+          "question": "You typed \"catt\". Your cursor is at the end. Which key removes the last \"t\"?",
+          "options": [
+            "Backspace",
+            "Enter",
+            "Shift",
+            "Caps Lock"
+          ],
+          "correct_answer": "Backspace"
+        },
+        {
+          "tier": 2,
+          "question": "Which shortcut UNDOES your last action?",
+          "options": [
+            "Ctrl + Z",
+            "Ctrl + B",
+            "Shift + A",
+            "Alt + Tab"
+          ],
+          "correct_answer": "Ctrl + Z"
+        },
+        {
+          "tier": 3,
+          "question": "You want to type just ONE capital letter at the start of a name. What is the BEST way?",
+          "options": [
+            "Hold Shift and press the letter",
+            "Turn on Caps Lock for the whole name",
+            "Press Enter two times",
+            "Press Backspace first"
+          ],
+          "correct_answer": "Hold Shift and press the letter"
+        },
+        {
+          "tier": 3,
+          "question": "Everything you type is coming out in CAPITALS. What should you check first?",
+          "options": [
+            "Caps Lock",
+            "the Space bar",
+            "the mouse",
+            "the screen brightness"
+          ],
+          "correct_answer": "Caps Lock"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mga Alituntunin sa Aming Barangay",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit may mga alituntunin sa barangay?",
+          "options": [
+            "Para ligtas at maayos ang lahat",
+            "Para magalit ang mga tao",
+            "Para mahirapan ang mga bata",
+            "Para walang makalabas ng bahay"
+          ],
+          "correct_answer": "Para ligtas at maayos ang lahat"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang halimbawa ng alituntunin sa barangay?",
+          "options": [
+            "Bawal magtapon ng basura sa kalye",
+            "Bawal kumain ng almusal tuwing umaga",
+            "Bawal matulog sa gabi",
+            "Bawal magsuot ng sapatos"
+          ],
+          "correct_answer": "Bawal magtapon ng basura sa kalye"
+        },
+        {
+          "tier": 2,
+          "question": "May curfew para sa mga bata sa inyong barangay. Ano ang dapat gawin?",
+          "options": [
+            "Umuwi bago ang takdang oras",
+            "Magtago para hindi mahuli",
+            "Maglaro sa kalye hanggang hatinggabi",
+            "Hikayatin ang iba na lumabas"
+          ],
+          "correct_answer": "Umuwi bago ang takdang oras"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang ipinapakita ng batang sumusunod sa alituntunin kahit walang nakatingin?",
+          "options": [
+            "pakikiisa at disiplina",
+            "takot at pagtatago",
+            "katamaran at inis",
+            "pagmamayabang sa ibang bata"
+          ],
+          "correct_answer": "pakikiisa at disiplina"
+        },
+        {
+          "tier": 3,
+          "question": "Nakita mong sinusulatan ng kaibigan mo ang pader ng barangay hall. Ano ang PINAKAMABUTING gawin?",
+          "options": [
+            "Pigilan siya nang mahinahon at ipaalam sa nakatatanda",
+            "Tumulong sa pagsulat sa pader",
+            "Kunan ng litrato at ipagyabang online",
+            "Tumakbo palayo at kalimutan na lang"
+          ],
+          "correct_answer": "Pigilan siya nang mahinahon at ipaalam sa nakatatanda"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang mangyayari kung walang susunod sa alituntunin ng barangay?",
+          "options": [
+            "Magiging magulo at hindi ligtas ang lugar",
+            "Mas magiging malinis ang paligid",
+            "Mas magiging masaya at tahimik ang lahat ng tao",
+            "Walang anumang magbabago"
+          ],
+          "correct_answer": "Magiging magulo at hindi ligtas ang lugar"
+        }
+      ]
+    }
+  }
+}

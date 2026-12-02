@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-03-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Presenting Research Clearly",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which part of a talk states your topic?",
+          "options": [
+            "introduction",
+            "conclusion at the very end",
+            "the list of sources after",
+            "the question time later"
+          ],
+          "correct_answer": "introduction"
+        },
+        {
+          "tier": 1,
+          "question": "What should the body of your talk include?",
+          "options": [
+            "main findings with facts",
+            "a long story about your weekend trip",
+            "only jokes and funny faces",
+            "your password and email"
+          ],
+          "correct_answer": "main findings with facts"
+        },
+        {
+          "tier": 2,
+          "question": "Why mention your sources?",
+          "options": [
+            "to show facts are trustworthy",
+            "to make the talk much longer",
+            "to confuse your classmates",
+            "no reason at all"
+          ],
+          "correct_answer": "to show facts are trustworthy"
+        },
+        {
+          "tier": 2,
+          "question": "Why use note cards instead of a full script?",
+          "options": [
+            "so you can look at the audience more",
+            "so you can read every word with your head down",
+            "so you forget your points",
+            "so the talk gets longer"
+          ],
+          "correct_answer": "so you can look at the audience more"
+        },
+        {
+          "tier": 3,
+          "question": "Your chart has tiny labels nobody can read. What should you do?",
+          "options": [
+            "make the labels bigger",
+            "add more tiny labels to it",
+            "remove the title of the chart",
+            "show it for just one second"
+          ],
+          "correct_answer": "make the labels bigger"
+        },
+        {
+          "tier": 3,
+          "question": "A classmate asks something you don't know. Which reply is best?",
+          "options": [
+            "\"Good question. I'll look it up and tell you.\"",
+            "\"That question is silly, sit down.\"",
+            "\"I don't care about that at all.\"",
+            "Make up an answer."
+          ],
+          "correct_answer": "\"Good question. I'll look it up and tell you.\""
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Plotting Points on a Grid",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the point (0, 0) called?",
+          "options": [
+            "origin",
+            "x-axis line",
+            "y-axis line",
+            "the top corner"
+          ],
+          "correct_answer": "origin"
+        },
+        {
+          "tier": 1,
+          "question": "In (x, y), which number tells how far to move right?",
+          "options": [
+            "x",
+            "y",
+            "the bigger one",
+            "the smaller one"
+          ],
+          "correct_answer": "x"
+        },
+        {
+          "tier": 2,
+          "question": "Which point is on the y-axis?",
+          "options": [
+            "(0, 5)",
+            "(5, 0)",
+            "(5, 5)",
+            "(1, 5)"
+          ],
+          "correct_answer": "(0, 5)"
+        },
+        {
+          "tier": 2,
+          "question": "Which ordered pair means 6 right and 1 up?",
+          "options": [
+            "(6, 1)",
+            "(1, 6)",
+            "(6, 6)",
+            "(7, 0)"
+          ],
+          "correct_answer": "(6, 1)"
+        },
+        {
+          "tier": 3,
+          "question": "From (3, 2), move 4 right and 3 up. Where are you?",
+          "options": [
+            "(7, 5)",
+            "(5, 7)",
+            "(4, 3)",
+            "(1, 1)"
+          ],
+          "correct_answer": "(7, 5)"
+        },
+        {
+          "tier": 3,
+          "question": "A rectangle has corners at (1, 1), (5, 1), (5, 3). What is the fourth corner?",
+          "options": [
+            "(1, 3)",
+            "(3, 1)",
+            "(5, 5)",
+            "(3, 3)"
+          ],
+          "correct_answer": "(1, 3)"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Handbook Bilang Sanggunian",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang handbook?",
+          "options": [
+            "aklat ng gabay at patakaran",
+            "nobela tungkol sa isang prinsesa",
+            "koleksiyon ng mga tula at awit",
+            "komiks ng superhero"
+          ],
+          "correct_answer": "aklat ng gabay at patakaran"
+        },
+        {
+          "tier": 1,
+          "question": "Saan makikita ang patakaran tungkol sa uniporme?",
+          "options": [
+            "Student Handbook",
+            "First Aid Handbook para sa sugat",
+            "aklat ng mga kuwentong bayan",
+            "kalendaryo sa dingding"
+          ],
+          "correct_answer": "Student Handbook"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang unang titingnan para malaman ang mga bahagi ng handbook?",
+          "options": [
+            "talaan ng nilalaman",
+            "huling pahina ng pabalat",
+            "larawan sa harap ng aklat",
+            "pangalan ng tagapaglimbag"
+          ],
+          "correct_answer": "talaan ng nilalaman"
+        },
+        {
+          "tier": 2,
+          "question": "Saan karaniwang nakalagay ang indeks?",
+          "options": [
+            "sa hulihan",
+            "sa unang pahina ng aklat",
+            "sa gitna ng unang kabanata",
+            "sa likod ng pabalat sa harap"
+          ],
+          "correct_answer": "sa hulihan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit mabilis gamitin ang handbook?",
+          "options": [
+            "may talaan at indeks para sa paksa",
+            "dahil iisa lang ang pahina nito",
+            "dahil walang nakasulat dito",
+            "walang dahilan"
+          ],
+          "correct_answer": "may talaan at indeks para sa paksa"
+        },
+        {
+          "tier": 3,
+          "question": "Nasugatan ang kaklase mo sa field trip at may dala kayong handbook. Alin ang pinakamabuting gawin?",
+          "options": [
+            "hanapin ang bahaging pangunang lunas at tumawag ng guro",
+            "basahin ang buong handbook mula sa unang pahina",
+            "hulaan na lang ang gagawin",
+            "huwag pansinin ang sugat"
+          ],
+          "correct_answer": "hanapin ang bahaging pangunang lunas at tumawag ng guro"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Phases of the Moon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Where does moonlight come from?",
+          "options": [
+            "the Sun",
+            "the Moon's own fire",
+            "street lights on Earth",
+            "the stars nearby"
+          ],
+          "correct_answer": "the Sun"
+        },
+        {
+          "tier": 1,
+          "question": "Which phase shows a fully lit Moon?",
+          "options": [
+            "full moon",
+            "new moon with no light",
+            "waxing crescent sliver",
+            "last quarter half"
+          ],
+          "correct_answer": "full moon"
+        },
+        {
+          "tier": 2,
+          "question": "What does waxing mean?",
+          "options": [
+            "growing",
+            "shrinking every night",
+            "disappearing forever",
+            "staying the same"
+          ],
+          "correct_answer": "growing"
+        },
+        {
+          "tier": 2,
+          "question": "Which phase comes right after the waxing crescent?",
+          "options": [
+            "first quarter",
+            "waning gibbous",
+            "last quarter",
+            "waning crescent"
+          ],
+          "correct_answer": "first quarter"
+        },
+        {
+          "tier": 3,
+          "question": "Why do we see the Moon's phases change?",
+          "options": [
+            "the Moon's position around Earth changes",
+            "the Moon changes shape every night",
+            "clouds cover parts of the Moon",
+            "the Sun turns off at night"
+          ],
+          "correct_answer": "the Moon's position around Earth changes"
+        },
+        {
+          "tier": 3,
+          "question": "Tonight is a full moon. About when will the next full moon be?",
+          "options": [
+            "in about 29½ days",
+            "tomorrow night",
+            "in exactly one year",
+            "in one week"
+          ],
+          "correct_answer": "in about 29½ days"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Kumbensiyon sa Tejeros",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Saan ginanap ang Kumbensiyon sa Tejeros?",
+          "options": [
+            "Cavite",
+            "Bulacan sa Malolos",
+            "Laguna sa Calamba",
+            "Maynila sa Tondo"
+          ],
+          "correct_answer": "Cavite"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang nahalal na pangulo sa kumbensiyon?",
+          "options": [
+            "Emilio Aguinaldo",
+            "Andres Bonifacio ng Magdiwang",
+            "Daniel Tirona ng Magdalo",
+            "Jose Rizal ng La Liga"
+          ],
+          "correct_answer": "Emilio Aguinaldo"
+        },
+        {
+          "tier": 2,
+          "question": "Anong posisyon ang napunta kay Bonifacio?",
+          "options": [
+            "Direktor ng Interyor",
+            "Pangulo ng buong rebolusyon",
+            "Heneral ng hukbong-dagat",
+            "Kalihim ng Pananalapi"
+          ],
+          "correct_answer": "Direktor ng Interyor"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nainsulto si Bonifacio?",
+          "options": [
+            "kinuwestiyon ang kaniyang kakayahan",
+            "dahil nanalo siya bilang pangulo ng rebolusyon",
+            "dahil binigyan siya ng parangal",
+            "walang dahilan"
+          ],
+          "correct_answer": "kinuwestiyon ang kaniyang kakayahan"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang naging epekto ng pagpapawalang-bisa ni Bonifacio sa halalan?",
+          "options": [
+            "lalong nahati ang mga rebolusyonaryo",
+            "nagkaisa agad ang lahat ng pangkat",
+            "natapos agad ang digmaan",
+            "walang naging epekto"
+          ],
+          "correct_answer": "lalong nahati ang mga rebolusyonaryo"
+        },
+        {
+          "tier": 3,
+          "question": "Kung ikaw ay nasa Kumbensiyon sa Tejeros, ano ang pinakamabuting gawin para maiwasan ang away?",
+          "options": [
+            "mag-usap nang mahinahon at igalang ang bawat isa",
+            "insultuhin ang mga hindi kapangkat",
+            "umalis at huwag nang bumalik",
+            "sumigaw para manalo"
+          ],
+          "correct_answer": "mag-usap nang mahinahon at igalang ang bawat isa"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Sharing Your Project",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which format is best for a video project?",
+          "options": [
+            "MP4",
+            "PDF for documents",
+            "PNG for pictures",
+            "TXT for plain text"
+          ],
+          "correct_answer": "MP4"
+        },
+        {
+          "tier": 1,
+          "question": "What does export mean?",
+          "options": [
+            "save in a format to share",
+            "delete the file from the computer",
+            "change the screen's brightness",
+            "turn off the printer"
+          ],
+          "correct_answer": "save in a format to share"
+        },
+        {
+          "tier": 2,
+          "question": "What should you check before sharing?",
+          "options": [
+            "errors and spelling",
+            "how many likes it might get",
+            "your friend's password",
+            "nothing at all"
+          ],
+          "correct_answer": "errors and spelling"
+        },
+        {
+          "tier": 2,
+          "question": "Why use your school's learning site to share?",
+          "options": [
+            "it is safer and meant for school",
+            "strangers can see it more easily",
+            "it asks for your home address",
+            "it deletes your work"
+          ],
+          "correct_answer": "it is safer and meant for school"
+        },
+        {
+          "tier": 3,
+          "question": "Your teacher says your slides have spelling mistakes. What should you do?",
+          "options": [
+            "fix them and share again",
+            "ignore the comment and do nothing",
+            "delete the whole project forever",
+            "argue with the teacher"
+          ],
+          "correct_answer": "fix them and share again"
+        },
+        {
+          "tier": 3,
+          "question": "You used a song from a free music site in your video. What should you add?",
+          "options": [
+            "a credit with the song title and site",
+            "nothing because it was free",
+            "your home address and phone",
+            "a fake name for the song"
+          ],
+          "correct_answer": "a credit with the song title and site"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagtataya ng Gastos sa Pagkukumpuni",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang unang hakbang sa pagtataya ng gastos?",
+          "options": [
+            "ilista ang materyales",
+            "bumili agad ng lahat ng makita",
+            "humiram ng pera sa kapitbahay",
+            "itapon ang lumang upuan"
+          ],
+          "correct_answer": "ilista ang materyales"
+        },
+        {
+          "tier": 1,
+          "question": "Paano kinukuwenta ang halaga ng isang uri ng materyales?",
+          "options": [
+            "dami × presyo",
+            "dami + presyo ng tindahan",
+            "presyo − dami ng gamit",
+            "dami ÷ presyo ng isa"
+          ],
+          "correct_answer": "dami × presyo"
+        },
+        {
+          "tier": 2,
+          "question": "4 na turnilyo na tig-₱5. Magkano lahat?",
+          "options": [
+            "₱20",
+            "₱9",
+            "₱45",
+            "₱1"
+          ],
+          "correct_answer": "₱20"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nagdadagdag ng reserba sa tantiyang gastos?",
+          "options": [
+            "para sa hindi inaasahang gastos",
+            "para gumastos nang walang dahilan",
+            "para ibigay sa tindero bilang tip",
+            "walang dahilan"
+          ],
+          "correct_answer": "para sa hindi inaasahang gastos"
+        },
+        {
+          "tier": 3,
+          "question": "Pako ₱20, pandikit ₱45, liha ₱30, pintura ₱120. Ano ang kabuuan?",
+          "options": [
+            "₱215",
+            "₱205",
+            "₱195",
+            "₱225"
+          ],
+          "correct_answer": "₱215"
+        },
+        {
+          "tier": 3,
+          "question": "May ₱250 kang badyet at ₱215 ang gastos. Kung magdadagdag ka ng ₱30 na reserba, sapat ba ang badyet?",
+          "options": [
+            "oo, ₱245 lang ang kailangan",
+            "hindi, kulang ng ₱30",
+            "hindi, kulang ng ₱100",
+            "oo, may sobra pang ₱100"
+          ],
+          "correct_answer": "oo, ₱245 lang ang kailangan"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagmamalasakit sa Kapuwa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang pagmamalasakit?",
+          "options": [
+            "taos-pusong pagtulong sa iba",
+            "pagtulong lang kapag may kapalit",
+            "pag-iwas sa mga may problema",
+            "pagtawa sa kapuwang nadapa"
+          ],
+          "correct_answer": "taos-pusong pagtulong sa iba"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang ibig sabihin ng magboluntaryo?",
+          "options": [
+            "tumulong nang kusa",
+            "tumulong lang kapag binayaran",
+            "tumanggi sa lahat ng gawain",
+            "magreklamo sa lahat ng gawain"
+          ],
+          "correct_answer": "tumulong nang kusa"
+        },
+        {
+          "tier": 2,
+          "question": "May kaklase kang laging inaasar. Ano ang pinakamabuting gawin?",
+          "options": [
+            "samahan siya at sabihan ang guro",
+            "sumali sa pang-aasar",
+            "manood lang at tumawa",
+            "iwasan siya para hindi ka madamay"
+          ],
+          "correct_answer": "samahan siya at sabihan ang guro"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit hindi tunay na pagmamalasakit ang pagtulong para lang ipagmalaki?",
+          "options": [
+            "dapat bukal sa loob ang pagtulong",
+            "dahil masama ang tumulong sa iba",
+            "dahil bawal ang tumulong sa paaralan",
+            "walang dahilan"
+          ],
+          "correct_answer": "dapat bukal sa loob ang pagtulong"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ka makatutulong sa outreach kahit bata ka pa?",
+          "options": [
+            "magbahagi ng maayos na gamit at oras",
+            "magbigay ng sirang laruan",
+            "huwag sumali dahil bata ka",
+            "manood lang sa gilid"
+          ],
+          "correct_answer": "magbahagi ng maayos na gamit at oras"
+        },
+        {
+          "tier": 3,
+          "question": "Napansin mong ilang araw nang malungkot at tahimik ang kaibigan mo. Ano ang pinakamabuting gawin?",
+          "options": [
+            "kumustahin siya at makinig; sabihan ang nakatatanda kung kailangan",
+            "pagtawanan siya para sumaya",
+            "huwag siyang pansinin hanggang bumalik sa dati",
+            "sabihin sa lahat na malungkot siya"
+          ],
+          "correct_answer": "kumustahin siya at makinig; sabihan ang nakatatanda kung kailangan"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Creating Art Inspired by the Colonial Period",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "When was the Spanish colonial period?",
+          "options": [
+            "1565 to 1898",
+            "1946 to 1972",
+            "1200 to 1300",
+            "2000 to 2010"
+          ],
+          "correct_answer": "1565 to 1898"
+        },
+        {
+          "tier": 1,
+          "question": "Which art style do many old Philippine churches show?",
+          "options": [
+            "Baroque",
+            "pop art with comic dots",
+            "pixel art from games",
+            "street graffiti"
+          ],
+          "correct_answer": "Baroque"
+        },
+        {
+          "tier": 2,
+          "question": "What were bahay na bato windows made of?",
+          "options": [
+            "capiz shells",
+            "plastic bottles",
+            "cardboard boxes",
+            "bubble wrap"
+          ],
+          "correct_answer": "capiz shells"
+        },
+        {
+          "tier": 2,
+          "question": "What are santos?",
+          "options": [
+            "carved religious statues",
+            "modern cartoon toys",
+            "woven rice baskets",
+            "paper lanterns"
+          ],
+          "correct_answer": "carved religious statues"
+        },
+        {
+          "tier": 3,
+          "question": "Why use earth tones in colonial-inspired art?",
+          "options": [
+            "they match old stone and wood",
+            "they glow brightly in the dark",
+            "they look like neon signs",
+            "they are the only colors allowed"
+          ],
+          "correct_answer": "they match old stone and wood"
+        },
+        {
+          "tier": 3,
+          "question": "You want to draw a bahay na bato. Which detail should you include?",
+          "options": [
+            "stone lower floor and capiz windows above",
+            "glass walls and a rooftop pool",
+            "a bamboo hut on stilts by the sea",
+            "a tall steel tower with antennas"
+          ],
+          "correct_answer": "stone lower floor and capiz windows above"
+        }
+      ]
+    }
+  }
+}

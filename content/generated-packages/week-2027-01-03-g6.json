@@ -1,0 +1,2311 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-03",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📣 English — Persuasive Texts and Author's Purpose\n\nWelcome back to **Term 3, Week 1**! Every text is written for a **reason**. Today we learn to spot that reason, especially when a writer wants to **change your mind**. 🧠\n\n## 🎯 Author's Purpose (remember **PIE**)\n- **P**ersuade — to make you **believe or do** something (ads, speeches, opinion pieces)\n- **I**nform — to **teach facts** (news reports, textbooks)\n- **E**ntertain — to **amuse** (stories, comics, jokes)\n\n## 📣 Parts of a Persuasive Text\n1. **Claim** — the writer's main opinion (*Our school should have a garden.*)\n2. **Reasons** — why the claim is right\n3. **Evidence** — facts, numbers, examples, expert quotes\n4. **Call to action** — what the reader should do (*Join the garden club today!*)\n\n## 🛠️ Persuasive Techniques\n- **Bandwagon** — *Everyone is buying it!*\n- **Facts and statistics** — *9 out of 10 dentists agree...*\n- **Emotional appeal** — makes you feel sad, proud or scared\n- **Loaded words** — *amazing*, *disgusting*, *best ever*\n\n## 🔍 Fact or Opinion?\nA **fact** can be **checked**. An **opinion** is what someone **thinks or feels**.\n\n**Key words:** persuade, inform, entertain, claim, evidence, call to action",
+        "quiz": [
+          {
+            "question": "What is the purpose of a text that tries to make you buy a product?",
+            "options": [
+              "to persuade",
+              "to inform",
+              "to entertain",
+              "to describe"
+            ],
+            "correct_answer": "to persuade"
+          },
+          {
+            "question": "A news report about a typhoon's path is mainly written to ___.",
+            "options": [
+              "persuade readers",
+              "inform readers",
+              "entertain readers",
+              "scare readers"
+            ],
+            "correct_answer": "inform readers"
+          },
+          {
+            "question": "What is the CLAIM in a persuasive text?",
+            "options": [
+              "the writer's main opinion",
+              "a funny story at the start",
+              "the list of sources at the end",
+              "the title of the newspaper"
+            ],
+            "correct_answer": "the writer's main opinion"
+          },
+          {
+            "question": "\"Join the clean-up drive this Saturday!\" What part of a persuasive text is this?",
+            "options": [
+              "claim",
+              "evidence",
+              "call to action",
+              "fact"
+            ],
+            "correct_answer": "call to action"
+          },
+          {
+            "question": "\"Everyone in Grade 6 already has this bag. Don't be left out!\" Which technique is used?",
+            "options": [
+              "bandwagon",
+              "statistics",
+              "expert quote",
+              "fair comparison"
+            ],
+            "correct_answer": "bandwagon"
+          },
+          {
+            "question": "Which sentence is a FACT?",
+            "options": [
+              "Mangoes are the tastiest fruit in the whole world.",
+              "The Philippines has more than 7,000 islands.",
+              "Summer is the best season.",
+              "Math is boring for everyone."
+            ],
+            "correct_answer": "The Philippines has more than 7,000 islands."
+          },
+          {
+            "question": "Which is the BEST evidence for the claim \"Our school needs more water stations\"?",
+            "options": [
+              "Water is very nice to drink.",
+              "A survey: 80% of pupils get thirsty in class.",
+              "I think water stations look cool and would be fun to use.",
+              "My friend likes cold water a lot."
+            ],
+            "correct_answer": "A survey: 80% of pupils get thirsty in class."
+          },
+          {
+            "question": "A comic strip about a clumsy cat is mostly written to ___.",
+            "options": [
+              "persuade",
+              "inform",
+              "entertain",
+              "argue"
+            ],
+            "correct_answer": "entertain"
+          },
+          {
+            "question": "\"This disgusting junk food will ruin your health!\" Which words are LOADED words?",
+            "options": [
+              "disgusting, ruin",
+              "food, health",
+              "this, will",
+              "your, junk"
+            ],
+            "correct_answer": "disgusting, ruin"
+          },
+          {
+            "question": "An ad shows a sad, hungry puppy and asks you to donate. Which technique is used?",
+            "options": [
+              "emotional appeal",
+              "statistics",
+              "bandwagon",
+              "a list of plain facts"
+            ],
+            "correct_answer": "emotional appeal"
+          },
+          {
+            "question": "Why should a careful reader look for evidence in a persuasive text?",
+            "options": [
+              "to check if the claim is supported",
+              "to count how many words it has",
+              "to find the funniest part",
+              "to copy the writer's style for their own essays"
+            ],
+            "correct_answer": "to check if the claim is supported"
+          },
+          {
+            "question": "Which would be the STRONGEST call to action for a tree-planting article?",
+            "options": [
+              "Sign up at the barangay hall by Friday!",
+              "Trees are green and tall.",
+              "Many people like trees because they are green and pretty.",
+              "Some trees grow in forests."
+            ],
+            "correct_answer": "Sign up at the barangay hall by Friday!"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🧊 Mathematics — Volume and Capacity\n\nWelcome back to **Term 3, Week 1**! Last term we found the **volume** of solids. Now we connect **volume** (space inside) to **capacity** (how much liquid fits). 💧\n\n## 🔄 Review: Volume\n- **Cube**: V = s × s × s\n- **Rectangular prism**: V = l × w × h\n- Measured in **cubic units** (cm³, m³)\n\n## 💧 The Magic Link\n- **1 cm³ = 1 mL**\n- **1,000 cm³ = 1 L**\n- **1 m³ = 1,000 L**\n\n## 🧠 Example\nAn aquarium is 50 cm × 20 cm × 30 cm.\n- V = 50 × 20 × 30 = **30,000 cm³**\n- 30,000 ÷ 1,000 = **30 L** of water when full\n\n## ⚠️ Watch Out\n- Change all measures to the **same unit** first (m and cm don't mix!)\n- **Half full** means divide the capacity by 2\n\n**Key words:** volume, capacity, cubic centimeter, milliliter, liter",
+        "visual_aid": {
+          "type": "steps",
+          "title": "How many liters fill the aquarium?",
+          "expression": "50 cm × 20 cm × 30 cm",
+          "steps": [
+            {
+              "label": "Find the volume",
+              "detail": "50 × 20 × 30 = 30,000 cm³"
+            },
+            {
+              "label": "Use the link",
+              "detail": "1,000 cm³ = 1 L"
+            },
+            {
+              "label": "Divide",
+              "detail": "30,000 ÷ 1,000 = 30"
+            },
+            {
+              "label": "Answer",
+              "detail": "The aquarium holds 30 L"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "How many mL are equal to 1 cm³?",
+            "options": [
+              "1 mL",
+              "10 mL",
+              "100 mL",
+              "1,000 mL"
+            ],
+            "correct_answer": "1 mL"
+          },
+          {
+            "question": "How many cm³ make 1 liter?",
+            "options": [
+              "10 cm³",
+              "100 cm³",
+              "1,000 cm³",
+              "10,000 cm³"
+            ],
+            "correct_answer": "1,000 cm³"
+          },
+          {
+            "question": "A box is 10 cm × 10 cm × 10 cm. How many liters can it hold?",
+            "options": [
+              "1 L",
+              "10 L",
+              "100 L",
+              "1,000 L"
+            ],
+            "correct_answer": "1 L"
+          },
+          {
+            "question": "An aquarium is 40 cm × 25 cm × 20 cm. What is its capacity in liters?",
+            "options": [
+              "2 L",
+              "20 L",
+              "200 L",
+              "85 L"
+            ],
+            "correct_answer": "20 L"
+          },
+          {
+            "question": "1 m³ holds how many liters?",
+            "options": [
+              "10 L",
+              "100 L",
+              "1,000 L",
+              "1,000,000 L"
+            ],
+            "correct_answer": "1,000 L"
+          },
+          {
+            "question": "A carton holds 250 mL of juice. What is its volume in cm³?",
+            "options": [
+              "25 cm³",
+              "250 cm³",
+              "2,500 cm³",
+              "2.5 cm³"
+            ],
+            "correct_answer": "250 cm³"
+          },
+          {
+            "question": "A water tank is 2 m × 1 m × 1 m. How many liters fill it?",
+            "options": [
+              "200 L",
+              "2,000 L",
+              "20 L",
+              "4 L"
+            ],
+            "correct_answer": "2,000 L"
+          },
+          {
+            "question": "Which is the BEST unit for the capacity of a drinking glass?",
+            "options": [
+              "milliliters",
+              "cubic meters",
+              "kilograms",
+              "kilometers"
+            ],
+            "correct_answer": "milliliters"
+          },
+          {
+            "question": "A container is 30 cm × 20 cm × 10 cm. It is HALF full. How many liters of water are inside?",
+            "options": [
+              "6 L",
+              "3 L",
+              "60 L",
+              "30 L"
+            ],
+            "correct_answer": "3 L"
+          },
+          {
+            "question": "A box is 0.5 m long, 20 cm wide and 10 cm high. What should you do FIRST?",
+            "options": [
+              "Change all measures to the same unit",
+              "Multiply 0.5 × 20 × 10 right away",
+              "Add all the numbers together",
+              "Divide everything by 1,000"
+            ],
+            "correct_answer": "Change all measures to the same unit"
+          },
+          {
+            "question": "Pail A holds 12 L. Box B is 30 cm × 20 cm × 25 cm. Which holds MORE?",
+            "options": [
+              "Pail A",
+              "Box B",
+              "They hold the same",
+              "It cannot be known"
+            ],
+            "correct_answer": "Box B"
+          },
+          {
+            "question": "A 1.5 L bottle fills cups of 250 mL each. How many cups can be filled?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "15"
+            ],
+            "correct_answer": "6"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 💬 Filipino — Idyoma bilang Pahiwatig ng Kahulugan\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang **idyoma** (sawikain) ay grupo ng mga salita na may **ibang kahulugan** kaysa sa literal na kahulugan ng bawat salita. 🎭\n\n## 🔎 Halimbawa ng Idyoma\n| Idyoma | Kahulugan |\n|---|---|\n| **balat-sibuyas** | madaling masaktan ang damdamin |\n| **kapit-tuko** | mahigpit ang hawak, ayaw bumitaw |\n| **nagbibilang ng poste** | walang trabaho |\n| **itaga sa bato** | tandaan; tiyak na tutuparin |\n| **mabigat ang kamay** | tamad magtrabaho |\n| **magaan ang loob** | madaling makapalagayang-loob |\n| **ilaw ng tahanan** | ina |\n| **haligi ng tahanan** | ama |\n\n## 🧩 Paano Malalaman ang Kahulugan?\nGamitin ang **pahiwatig** sa pangungusap (**context clues**). Basahin ang mga salitang nasa **paligid** ng idyoma.\n- *Dahil **balat-sibuyas** si Lito, umiyak siya kahit maliit na biro lang.* → Ang \"umiyak kahit maliit na biro\" ang pahiwatig.\n\n## 💡 Tip\nHuwag basahin nang literal! Walang sibuyas sa \"balat-sibuyas.\"\n\n**Mahahalagang salita:** idyoma, sawikain, pahiwatig, literal",
+        "quiz": [
+          {
+            "question": "Ano ang idyoma?",
+            "options": [
+              "grupo ng salita na may ibang kahulugan",
+              "isang uri ng pangngalan",
+              "salitang may iisang pantig lamang",
+              "tanong na walang sagot"
+            ],
+            "correct_answer": "grupo ng salita na may ibang kahulugan"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"balat-sibuyas\"?",
+            "options": [
+              "madaling masaktan ang damdamin",
+              "mahilig magluto ng ulam",
+              "manipis ang balat sa kamay",
+              "maputi, makinis at manipis ang kutis"
+            ],
+            "correct_answer": "madaling masaktan ang damdamin"
+          },
+          {
+            "question": "\"Kapit-tuko si Ben sa kaniyang upuan sa jeep.\" Ano ang ibig sabihin?",
+            "options": [
+              "mahigpit ang hawak niya",
+              "natutulog siya nang mahimbing",
+              "may tuko sa upuan ng jeep",
+              "bumaba siya agad sa jeep"
+            ],
+            "correct_answer": "mahigpit ang hawak niya"
+          },
+          {
+            "question": "Sino ang tinutukoy na \"ilaw ng tahanan\"?",
+            "options": [
+              "ina",
+              "ama",
+              "bunso",
+              "lolo"
+            ],
+            "correct_answer": "ina"
+          },
+          {
+            "question": "\"Nagbibilang ng poste ang tiyo ko mula nang magsara ang pabrika.\" Ano ang kahulugan?",
+            "options": [
+              "walang trabaho",
+              "nagtatrabaho sa Meralco",
+              "mahilig magbilang",
+              "naglalakad tuwing umaga"
+            ],
+            "correct_answer": "walang trabaho"
+          },
+          {
+            "question": "\"Itaga mo sa bato, babalik ako.\" Ano ang ibig sabihin ng idyoma?",
+            "options": [
+              "tandaan at tiyak na tutuparin",
+              "magtapon ng bato sa ilog",
+              "gumawa ng estatwang bato",
+              "mag-ukit ng pangalan sa pader"
+            ],
+            "correct_answer": "tandaan at tiyak na tutuparin"
+          },
+          {
+            "question": "Ano ang tawag sa mga salita sa paligid ng idyoma na tumutulong alamin ang kahulugan nito?",
+            "options": [
+              "pahiwatig",
+              "pamagat",
+              "bantas",
+              "talata"
+            ],
+            "correct_answer": "pahiwatig"
+          },
+          {
+            "question": "\"Mabigat ang kamay ni Toto kaya hindi natapos ang gawaing-bahay.\" Ano ang pahiwatig sa kahulugan?",
+            "options": [
+              "hindi natapos ang gawaing-bahay",
+              "si Toto ang pangalan ng bata",
+              "may gawaing-bahay sa umaga",
+              "ang kamay ay bahagi ng katawan ng tao"
+            ],
+            "correct_answer": "hindi natapos ang gawaing-bahay"
+          },
+          {
+            "question": "\"Magaan ang loob ko kay Aling Rosa.\" Ano ang ibig sabihin?",
+            "options": [
+              "madali akong makapalagayang-loob sa kaniya",
+              "magaan ang bag na dala ko",
+              "wala akong kinain buong araw",
+              "pumayat ako nang husto ngayon"
+            ],
+            "correct_answer": "madali akong makapalagayang-loob sa kaniya"
+          },
+          {
+            "question": "Bakit hindi dapat basahin nang literal ang idyoma?",
+            "options": [
+              "Iba ang tunay na kahulugan nito",
+              "Masyadong mahaba ang mga salita",
+              "Wala itong kahulugan talaga",
+              "Ingles ang lahat ng idyoma"
+            ],
+            "correct_answer": "Iba ang tunay na kahulugan nito"
+          },
+          {
+            "question": "Aling pangungusap ang gumamit nang TAMA sa idyomang \"haligi ng tahanan\"?",
+            "options": [
+              "Masipag magtrabaho ang aming haligi ng tahanan, si Itay.",
+              "Pininturahan namin ang haligi ng tahanan na kahoy.",
+              "Ang haligi ng tahanan ay ang aming aso.",
+              "Bumili kami ng bagong haligi ng tahanan sa tindahan ng kahoy."
+            ],
+            "correct_answer": "Masipag magtrabaho ang aming haligi ng tahanan, si Itay."
+          },
+          {
+            "question": "Kaibigan mong balat-sibuyas ang nalungkot sa biro ng klase. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Kausapin siya nang mahinahon",
+              "Biruin pa siya nang mas malakas",
+              "Iwasan na siya habambuhay",
+              "Pagtawanan kasama ng iba"
+            ],
+            "correct_answer": "Kausapin siya nang mahinahon"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌏 Science — Earthquakes: Causes and Safety\n\nWelcome back to **Term 3, Week 1**! Last term we studied **volcanoes**. This term we look at another powerful force under our feet: **earthquakes**. The Philippines sits on the **Pacific Ring of Fire**, so earthquakes happen here often. 🔥\n\n## 🧩 What Causes an Earthquake?\nThe Earth's crust is broken into huge pieces called **plates**. They move very slowly. When rocks along a **fault** (a crack in the crust) suddenly **slip**, energy is released as **shaking**.\n- **Tectonic earthquakes** — caused by moving plates and faults (most common)\n- **Volcanic earthquakes** — caused by magma moving inside a volcano\n\n## 🎯 Important Words\n- **Focus** — where the slip starts, **underground**\n- **Epicenter** — the spot on the **surface** directly above the focus\n- **Magnitude** — the **strength** (energy) of the quake\n- **Intensity** — how strongly it is **felt** in a place\n\n## 🛡️ DUCK, COVER and HOLD\n- **Before**: prepare a **go bag**, know the exits, secure heavy items\n- **During**: **Duck, Cover and Hold** under a sturdy table; stay away from windows\n- **After**: go to an **open area**; watch for aftershocks; if near the coast, move to **high ground** (tsunami risk)\n\n**PHIVOLCS** monitors earthquakes in the Philippines.\n\n**Key words:** fault, plate, focus, epicenter, magnitude, intensity",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Duck, Cover and Hold",
+          "steps": [
+            {
+              "label": "Duck",
+              "detail": "Drop low to the floor"
+            },
+            {
+              "label": "Cover",
+              "detail": "Get under a sturdy table, protect your head"
+            },
+            {
+              "label": "Hold",
+              "detail": "Hold on until the shaking stops"
+            },
+            {
+              "label": "Go out",
+              "detail": "Walk calmly to an open area"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What causes most earthquakes?",
+            "options": [
+              "sudden slipping of rocks along faults",
+              "heavy rain falling on mountains",
+              "strong winds blowing hard over the open sea",
+              "the moon pulling the ocean tides"
+            ],
+            "correct_answer": "sudden slipping of rocks along faults"
+          },
+          {
+            "question": "What is a fault?",
+            "options": [
+              "a crack in the Earth's crust",
+              "a kind of volcano",
+              "a deep ocean wave",
+              "a type of cloud"
+            ],
+            "correct_answer": "a crack in the Earth's crust"
+          },
+          {
+            "question": "Where is the epicenter of an earthquake?",
+            "options": [
+              "on the surface above the focus",
+              "deep inside the Earth's core",
+              "at the top of a volcano",
+              "in the middle of the ocean always"
+            ],
+            "correct_answer": "on the surface above the focus"
+          },
+          {
+            "question": "Which word means the STRENGTH or energy of an earthquake?",
+            "options": [
+              "intensity",
+              "magnitude",
+              "epicenter",
+              "fault line"
+            ],
+            "correct_answer": "magnitude"
+          },
+          {
+            "question": "What should you do DURING an earthquake inside a classroom?",
+            "options": [
+              "Duck, cover and hold under a desk",
+              "Run to the window to look outside",
+              "Use the elevator to go down",
+              "Stand near the tall cabinet"
+            ],
+            "correct_answer": "Duck, cover and hold under a desk"
+          },
+          {
+            "question": "Why does the Philippines have many earthquakes?",
+            "options": [
+              "It lies on the Pacific Ring of Fire",
+              "It has many rivers and lakes",
+              "It is very near the North Pole and the Arctic",
+              "It has a lot of rice fields"
+            ],
+            "correct_answer": "It lies on the Pacific Ring of Fire"
+          },
+          {
+            "question": "Which agency monitors earthquakes in the Philippines?",
+            "options": [
+              "PHIVOLCS",
+              "PAGASA",
+              "DepEd",
+              "DOH"
+            ],
+            "correct_answer": "PHIVOLCS"
+          },
+          {
+            "question": "Magma moving inside Taal causes shaking nearby. What kind of earthquake is this?",
+            "options": [
+              "volcanic",
+              "tectonic",
+              "tidal",
+              "seasonal"
+            ],
+            "correct_answer": "volcanic"
+          },
+          {
+            "question": "After strong shaking, you live near the beach and the sea suddenly pulls back. What should you do?",
+            "options": [
+              "Move to high ground right away",
+              "Walk out to collect the shells",
+              "Wait on the beach to watch",
+              "Swim out to check the water"
+            ],
+            "correct_answer": "Move to high ground right away"
+          },
+          {
+            "question": "The same quake is felt strongly in Town A (near) but weakly in Town B (far). What is different?",
+            "options": [
+              "the intensity",
+              "the magnitude",
+              "the focus",
+              "the fault"
+            ],
+            "correct_answer": "the intensity"
+          },
+          {
+            "question": "Which item belongs in a family go bag?",
+            "options": [
+              "flashlight, water and first aid kit",
+              "video game console and charger",
+              "heavy glass vase and framed family photos",
+              "a big bag of toys and comics"
+            ],
+            "correct_answer": "flashlight, water and first aid kit"
+          },
+          {
+            "question": "Why should heavy cabinets be tied to the wall at home?",
+            "options": [
+              "so they won't fall during shaking",
+              "so they will look much nicer",
+              "so the room will feel cooler",
+              "so they will be easier to open"
+            ],
+            "correct_answer": "so they won't fall during shaking"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏛️ Araling Panlipunan — Mga Hamon sa Bansa Matapos ang EDSA\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Natapos natin ang **Rebolusyong EDSA (1986)** na nagbalik ng **demokrasya**. Pero hindi natapos doon ang trabaho. Kilalanin natin ang mga **hamon** na hinaharap pa rin ng bansa. 🇵🇭\n\n## ⚖️ Mga Pangunahing Hamon\n- **Katiwalian (korupsiyon)** — paggamit ng pera o kapangyarihan ng bayan para sa sariling interes\n- **Dinastiyang pampolitika** — iisang pamilya ang humahawak ng maraming posisyon nang matagal\n- **Kahirapan** — maraming pamilya ang kulang sa pangunahing pangangailangan\n- **Kawalan ng trabaho** — kaya maraming **OFW** ang nangingibang-bansa\n- **Kapayapaan at kaayusan** — mga armadong grupo at krimen\n\n## 📜 Saligang Batas ng 1987\nIsinulat matapos ang EDSA. Pinoprotektahan nito ang **karapatan** ng tao at nililimitahan ang **termino** ng Pangulo sa **isang 6 na taong termino**.\n\n## 🙋 Ano ang Magagawa ng Mamamayan?\n- **Bumoto nang matalino** at tapat\n- **Alamin** ang tamang impormasyon (iwasan ang fake news)\n- **Makilahok** sa barangay at Sangguniang Kabataan\n- **Isumbong** ang katiwalian sa tamang ahensiya\n\n**Mahahalagang salita:** katiwalian, dinastiya, demokrasya, Saligang Batas, mamamayan",
+        "quiz": [
+          {
+            "question": "Anong pangyayari noong 1986 ang nagbalik ng demokrasya sa Pilipinas?",
+            "options": [
+              "Rebolusyong EDSA",
+              "Sigaw ng Pugad Lawin",
+              "Labanan sa Mactan",
+              "Kasunduan sa Paris"
+            ],
+            "correct_answer": "Rebolusyong EDSA"
+          },
+          {
+            "question": "Ano ang katiwalian?",
+            "options": [
+              "paggamit ng pera ng bayan para sa sarili",
+              "pagbabayad ng tamang buwis sa takdang panahon",
+              "pagboto sa araw ng halalan",
+              "pagtulong sa mga nasalanta"
+            ],
+            "correct_answer": "paggamit ng pera ng bayan para sa sarili"
+          },
+          {
+            "question": "Ano ang dinastiyang pampolitika?",
+            "options": [
+              "iisang pamilya sa maraming posisyon nang matagal",
+              "isang uri ng halalan sa paaralan",
+              "samahan ng mga magsasaka sa bukid",
+              "pista ng isang bayan tuwing Mayo"
+            ],
+            "correct_answer": "iisang pamilya sa maraming posisyon nang matagal"
+          },
+          {
+            "question": "Anong Saligang Batas ang isinulat matapos ang EDSA?",
+            "options": [
+              "Saligang Batas ng 1987",
+              "Saligang Batas ng 1935",
+              "Saligang Batas ng 1973",
+              "Saligang Batas ng Malolos"
+            ],
+            "correct_answer": "Saligang Batas ng 1987"
+          },
+          {
+            "question": "Ayon sa Saligang Batas ng 1987, gaano katagal ang termino ng Pangulo?",
+            "options": [
+              "isang 6 na taong termino",
+              "dalawang 4 na taong termino",
+              "habambuhay na termino",
+              "isang 3 taong termino"
+            ],
+            "correct_answer": "isang 6 na taong termino"
+          },
+          {
+            "question": "Bakit maraming Pilipino ang nagiging OFW?",
+            "options": [
+              "kakulangan ng trabaho sa bansa",
+              "gusto lang nilang mamasyal",
+              "bawal silang manatili sa bansa",
+              "walang paaralan sa Pilipinas"
+            ],
+            "correct_answer": "kakulangan ng trabaho sa bansa"
+          },
+          {
+            "question": "Paano makatutulong ang isang mamamayan laban sa katiwalian?",
+            "options": [
+              "Isumbong ito sa tamang ahensiya",
+              "Makisali sa katiwalian",
+              "Ipagwalang-bahala ito",
+              "Ikalat ang tsismis online"
+            ],
+            "correct_answer": "Isumbong ito sa tamang ahensiya"
+          },
+          {
+            "question": "Bakit hamon sa demokrasya ang dinastiyang pampolitika?",
+            "options": [
+              "Nababawasan ang pagkakataon ng iba",
+              "Dumarami ang mga kandidato",
+              "Mas gumagaan ang halalan",
+              "Bumababa ang presyo ng lahat ng bilihin sa palengke"
+            ],
+            "correct_answer": "Nababawasan ang pagkakataon ng iba"
+          },
+          {
+            "question": "Sa anong samahan maaaring makilahok ang mga kabataan sa barangay?",
+            "options": [
+              "Sangguniang Kabataan",
+              "Korte Suprema",
+              "Senado ng Pilipinas",
+              "Gabinete ng Pangulo"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Nakabasa ka ng balitang walang pinagmulan tungkol sa isang kandidato. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Suriin muna sa mapagkakatiwalaang balita",
+              "Ibahagi agad sa lahat ng kaibigan",
+              "Paniwalaan agad dahil maraming nag-like at nag-share",
+              "Gumawa ng sariling bersiyon nito"
+            ],
+            "correct_answer": "Suriin muna sa mapagkakatiwalaang balita"
+          },
+          {
+            "question": "Bakit mahalaga ang matalinong pagboto?",
+            "options": [
+              "Pipili tayo ng tapat na pinuno",
+              "Makakukuha tayo ng libreng pagkain",
+              "Matatapos agad ang klase",
+              "Mananalo ang pinakasikat lagi"
+            ],
+            "correct_answer": "Pipili tayo ng tapat na pinuno"
+          },
+          {
+            "question": "Bilang mag-aaral, alin ang maaari mong gawin para sa bayan NGAYON?",
+            "options": [
+              "Mag-aral nang mabuti at maging tapat",
+              "Hintaying tumanda muna bago tumulong sa bayan",
+              "Iwan ang lahat sa mga pulitiko",
+              "Huwag makialam sa barangay"
+            ],
+            "correct_answer": "Mag-aral nang mabuti at maging tapat"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📊 EPP (ICT) — Spreadsheets: Cells, Rows, Columns and Formulas\n\nWelcome back to **Term 3, Week 1**! This term you become a **spreadsheet pro**. A spreadsheet (like **Google Sheets** or **Excel**) is a grid that organizes data and does math for you. 🧮\n\n## 🗺️ The Grid\n- **Columns** go **up and down** and are named with **letters** (A, B, C...)\n- **Rows** go **left to right** and are named with **numbers** (1, 2, 3...)\n- A **cell** is where a column and row meet. Its name is the **cell address**: **B3** = column B, row 3\n\n## ✍️ What Can Go in a Cell?\n- **Text** (labels like *Name*, *Item*)\n- **Numbers** (scores, prices)\n- **Formulas** (calculations)\n\n## ➕ Simple Formulas\nEvery formula starts with **=**.\n- **=B2+C2** add · **=B2-C2** subtract\n- **=B2*C2** multiply · **=B2/C2** divide\n- **=SUM(B2:B6)** adds a whole range\n\n## ✨ Why Use Formulas?\nIf you change a number, the formula **updates automatically**!\n\n**Key words:** spreadsheet, cell, row, column, cell address, formula",
+        "quiz": [
+          {
+            "question": "In a spreadsheet, columns are named with ___.",
+            "options": [
+              "letters",
+              "numbers",
+              "colors",
+              "pictures"
+            ],
+            "correct_answer": "letters"
+          },
+          {
+            "question": "In a spreadsheet, rows are named with ___.",
+            "options": [
+              "letters",
+              "numbers",
+              "symbols",
+              "shapes"
+            ],
+            "correct_answer": "numbers"
+          },
+          {
+            "question": "What is the cell address where column D meets row 5?",
+            "options": [
+              "5D",
+              "D5",
+              "DD5",
+              "D-5"
+            ],
+            "correct_answer": "D5"
+          },
+          {
+            "question": "Which symbol must start every formula?",
+            "options": [
+              "=",
+              "+",
+              "#",
+              "*"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "Which formula MULTIPLIES the values in B2 and C2?",
+            "options": [
+              "=B2+C2",
+              "=B2*C2",
+              "=B2/C2",
+              "=B2-C2"
+            ],
+            "correct_answer": "=B2*C2"
+          },
+          {
+            "question": "B2 has 15 and C2 has 5. What does =B2-C2 show?",
+            "options": [
+              "20",
+              "10",
+              "75",
+              "3"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "B2 has 20 and C2 has 4. What does =B2/C2 show?",
+            "options": [
+              "5",
+              "80",
+              "16",
+              "24"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "What is a cell?",
+            "options": [
+              "where a row and a column meet",
+              "the name of the whole file",
+              "a picture inside a chart",
+              "the menu at the very top"
+            ],
+            "correct_answer": "where a row and a column meet"
+          },
+          {
+            "question": "An item costs ₱12 (in B2) and you buy 3 (in C2). Which formula gives the total cost?",
+            "options": [
+              "=B2+C2",
+              "=B2*C2",
+              "=B2-C2",
+              "=SUM(B2)"
+            ],
+            "correct_answer": "=B2*C2"
+          },
+          {
+            "question": "B2 has 10. C2 has =B2*2. You change B2 to 25. What does C2 show now?",
+            "options": [
+              "20",
+              "50",
+              "25",
+              "27"
+            ],
+            "correct_answer": "50"
+          },
+          {
+            "question": "Why are formulas better than typing answers by hand?",
+            "options": [
+              "They update when the numbers change",
+              "They make the file look colorful",
+              "They hide the numbers from others",
+              "They print the file faster"
+            ],
+            "correct_answer": "They update when the numbers change"
+          },
+          {
+            "question": "Your class records daily savings in B2 to B6. Which formula gives the week's total?",
+            "options": [
+              "=SUM(B2:B6)",
+              "=B2*B6",
+              "=B2-B6",
+              "=B6/B2"
+            ],
+            "correct_answer": "=SUM(B2:B6)"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔩 EPP (IA) — Gawaing Metal: Pagputol, Pagbaluktot at Pagdugtong\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ngayong termino, gagawa tayo ng mga **proyektong metal** tulad ng lalagyan ng lapis, dustpan at hanger. 🛠️\n\n## 🧱 Mga Karaniwang Materyales\n- **Yero (G.I. sheet)** — manipis na metal na pambubong\n- **Alambre (kawad)** — metal na parang sinulid\n- **Lata** — mula sa mga gamit nang lata (recycled)\n\n## ✂️ Pagputol\n- **Tin snips (gunting pang-yero)** — pantabas ng manipis na yero at lata\n- **Hacksaw** — panlagari ng tubo at bakal\n- **Plais na may pamutol** — pamputol ng alambre\n\n## 🔄 Pagbaluktot\n- **Plais** (long nose) — pambaluktot ng alambre\n- **Maso (mallet)** at **bise (vise)** — pambaluktot ng yero nang tuwid\n\n## 🔗 Pagdugtong\n- **Rivet** — pako na pinipitpit para pagdugtungin ang dalawang metal\n- **Turnilyo at bolt**\n- **Soldering** — pagdugtong gamit ang tinunaw na **solder** (para sa nakatatanda o may gabay)\n\n## ⚠️ Kaligtasan\nMatalim ang gilid ng **pinutol na metal**! Magsuot ng **guwantes** at **salaming pangkaligtasan**, at **liha** o **i-fold** ang matatalim na gilid.\n\n**Mahahalagang salita:** yero, alambre, tin snips, rivet, solder",
+        "quiz": [
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagputol ng manipis na yero?",
+            "options": [
+              "tin snips",
+              "martilyo",
+              "distornilyador",
+              "metro"
+            ],
+            "correct_answer": "tin snips"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa paglagari ng tubong bakal?",
+            "options": [
+              "hacksaw",
+              "gunting pantela",
+              "liha",
+              "pandikit"
+            ],
+            "correct_answer": "hacksaw"
+          },
+          {
+            "question": "Ano ang rivet?",
+            "options": [
+              "pakong pinipitpit para pagdugtungin ang metal",
+              "kasangkapan sa pagsukat ng haba",
+              "pintura para sa yero",
+              "uri ng kahoy na matibay"
+            ],
+            "correct_answer": "pakong pinipitpit para pagdugtungin ang metal"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagbaluktot ng alambre?",
+            "options": [
+              "long nose na plais",
+              "lagaring kahoy",
+              "katam",
+              "brotsa"
+            ],
+            "correct_answer": "long nose na plais"
+          },
+          {
+            "question": "Bakit kailangang magsuot ng guwantes sa gawaing metal?",
+            "options": [
+              "Matalim ang gilid ng pinutol na metal",
+              "Para hindi madumihan ang kuko",
+              "Para mas gumanda at kuminang ang proyekto",
+              "Para hindi lamigin ang kamay"
+            ],
+            "correct_answer": "Matalim ang gilid ng pinutol na metal"
+          },
+          {
+            "question": "Ano ang tawag sa pagdugtong ng metal gamit ang tinunaw na solder?",
+            "options": [
+              "soldering",
+              "pagliha",
+              "pagpipinta",
+              "pagsusukat"
+            ],
+            "correct_answer": "soldering"
+          },
+          {
+            "question": "Alin ang halimbawa ng proyektong metal?",
+            "options": [
+              "dustpan na yero",
+              "unan na tela",
+              "basket na yantok",
+              "plorera na luad"
+            ],
+            "correct_answer": "dustpan na yero"
+          },
+          {
+            "question": "Ano ang dapat gawin sa matatalim na gilid ng pinutol na yero?",
+            "options": [
+              "Lihain o i-fold ang gilid",
+              "Hayaan lang na matalim ang gilid nito",
+              "Pinturahan nang makapal",
+              "Basain ng tubig at iwan"
+            ],
+            "correct_answer": "Lihain o i-fold ang gilid"
+          },
+          {
+            "question": "Anong kasangkapan ang humahawak nang mahigpit sa yero habang binabaluktot?",
+            "options": [
+              "bise (vise)",
+              "metro",
+              "lapis",
+              "timba"
+            ],
+            "correct_answer": "bise (vise)"
+          },
+          {
+            "question": "Paano makatutulong sa kalikasan ang paggamit ng lumang lata sa proyekto?",
+            "options": [
+              "Nababawasan ang basura",
+              "Dumarami ang basura",
+              "Nasisira ang lupa sa bakuran",
+              "Nauubos ang tubig"
+            ],
+            "correct_answer": "Nababawasan ang basura"
+          },
+          {
+            "question": "Gusto mong pagdugtungin ang dalawang piraso ng yero sa iyong dustpan nang walang apoy. Alin ang PINAKAANGKOP?",
+            "options": [
+              "rivet",
+              "soldering",
+              "pandikit na papel",
+              "sinulid at karayom"
+            ],
+            "correct_answer": "rivet"
+          },
+          {
+            "question": "Bakit dapat may gabay ng nakatatanda sa soldering?",
+            "options": [
+              "Mainit at maaaring makapaso",
+              "Masyado itong madali",
+              "Bawal ito sa lahat ng paaralan",
+              "Masyado itong tahimik"
+            ],
+            "correct_answer": "Mainit at maaaring makapaso"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌳 GMRC — Mabuting Katiwala ng Kalikasan\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang **katiwala** ay taong pinagkakatiwalaang mag-alaga ng isang bagay na hindi lamang para sa kaniya. Ang **kalikasan** ay ipinagkatiwala sa atin para sa **susunod na henerasyon**. 🌍\n\n## 💚 Ano ang Mabuting Katiwala?\nIsang taong **nag-iingat**, **nagtitipid** at **nagmamalasakit** sa kalikasan, kahit walang nakatingin.\n\n## ♻️ Mga Gawi ng Mabuting Katiwala\n- **Reduce, Reuse, Recycle** — bawasan ang basura, gamitin muli, i-recycle\n- **Paghihiwalay ng basura** — nabubulok at di-nabubulok\n- **Pagtitipid** ng tubig at kuryente\n- **Pagtatanim** at pag-aalaga ng puno\n- **Hindi pagtatapon** ng basura sa ilog at dagat\n\n## 📜 Batas na Tumutulong\nAng **RA 9003 (Ecological Solid Waste Management Act)** ay nag-uutos ng **paghihiwalay ng basura**.\n\n## 💡 Tandaan\nMaliit na gawa ng marami = **malaking pagbabago**.\n\n**Mahahalagang salita:** katiwala, kalikasan, malasakit, henerasyon, RA 9003",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng pagiging katiwala ng kalikasan?",
+            "options": [
+              "pag-aalaga sa kalikasan para sa lahat",
+              "pag-aari ng lahat ng puno at lupa sa bayan",
+              "pagbebenta ng mga likas na yaman",
+              "pag-iwas sa paglabas ng bahay"
+            ],
+            "correct_answer": "pag-aalaga sa kalikasan para sa lahat"
+          },
+          {
+            "question": "Alin ang halimbawa ng REUSE?",
+            "options": [
+              "Gawing paso ang lumang bote",
+              "Itapon ang bote sa ilog",
+              "Sunugin ang mga plastik",
+              "Bumili ng bagong bote araw-araw"
+            ],
+            "correct_answer": "Gawing paso ang lumang bote"
+          },
+          {
+            "question": "Anong batas ang nag-uutos ng paghihiwalay ng basura?",
+            "options": [
+              "RA 9003",
+              "RA 10533",
+              "RA 7610",
+              "RA 8749"
+            ],
+            "correct_answer": "RA 9003"
+          },
+          {
+            "question": "Alin ang NABUBULOK na basura?",
+            "options": [
+              "balat ng saging",
+              "bote ng plastik",
+              "lata ng sardinas",
+              "basag na baso"
+            ],
+            "correct_answer": "balat ng saging"
+          },
+          {
+            "question": "Paano makatitipid ng tubig sa pagsisipilyo?",
+            "options": [
+              "Gumamit ng baso ng tubig",
+              "Iwanang bukas ang gripo",
+              "Maligo habang nagsisipilyo",
+              "Hugasan ang sipilyo nang matagal"
+            ],
+            "correct_answer": "Gumamit ng baso ng tubig"
+          },
+          {
+            "question": "Walang nakakakita, at may balot ng kendi ka sa kamay. Ano ang gagawin ng mabuting katiwala?",
+            "options": [
+              "Ibulsa at itapon sa basurahan mamaya",
+              "Ihulog sa damuhan nang palihim habang walang tao",
+              "Itapon sa kanal sa tabi",
+              "Iwan sa upuan ng parke"
+            ],
+            "correct_answer": "Ibulsa at itapon sa basurahan mamaya"
+          },
+          {
+            "question": "Bakit kailangang alagaan ang kalikasan para sa susunod na henerasyon?",
+            "options": [
+              "Sila rin ay mangangailangan nito",
+              "Para tayo lamang ang makinabang sa lahat ng ito",
+              "Para maubos na ang mga puno",
+              "Dahil walang ibang gagawa nito"
+            ],
+            "correct_answer": "Sila rin ay mangangailangan nito"
+          },
+          {
+            "question": "Alin ang pagtitipid sa kuryente?",
+            "options": [
+              "Patayin ang ilaw kapag aalis",
+              "Iwanang bukas ang TV buong araw",
+              "Buksan ang ref nang matagal",
+              "Isaksak ang charger kahit puno"
+            ],
+            "correct_answer": "Patayin ang ilaw kapag aalis"
+          },
+          {
+            "question": "Ano ang mangyayari kung maraming tao ang gagawa ng maliliit na mabuting gawi para sa kalikasan?",
+            "options": [
+              "Malaking pagbabago para sa kalikasan",
+              "Walang mangyayari kailanman",
+              "Mas dadami ang basura",
+              "Mas iinit ang mundo"
+            ],
+            "correct_answer": "Malaking pagbabago para sa kalikasan"
+          },
+          {
+            "question": "Nakita mong nagtatapon ng basura sa ilog ang kapitbahay. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Magalang na paalalahanan o ipaalam sa barangay",
+              "Gayahin din siya sa susunod",
+              "Sigawan siya sa harap ng lahat",
+              "Huwag na lang pansinin"
+            ],
+            "correct_answer": "Magalang na paalalahanan o ipaalam sa barangay"
+          },
+          {
+            "question": "Alin ang HINDI gawain ng mabuting katiwala?",
+            "options": [
+              "Pagsunog ng plastik sa bakuran",
+              "Pagtatanim ng puno",
+              "Paghihiwalay ng basura",
+              "Pagdadala ng sariling bayong"
+            ],
+            "correct_answer": "Pagsunog ng plastik sa bakuran"
+          },
+          {
+            "question": "Paano maipapakita ng klase ang pagiging katiwala sa paaralan?",
+            "options": [
+              "Mag-alaga ng halamanan ng paaralan",
+              "Magkalat ng papel sa pasilyo",
+              "Iwanang bukas ang mga electric fan",
+              "Magtapon ng pagkain sa sahig"
+            ],
+            "correct_answer": "Mag-alaga ng halamanan ng paaralan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎶 MAPEH (Music) — Texture: Monophony, Homophony and Polyphony\n\nWelcome back to **Term 3, Week 1**! In music, **texture** describes how many **layers** of sound we hear and how they **fit together**, like threads in a woven cloth. 🧵\n\n## 1️⃣ Monophony\n**One melody only**, with **no** accompaniment. Everyone sings the **same tune**.\n- A single voice singing alone\n- A class singing the **same melody in unison**\n\n## 🎸 Homophony\n**One main melody** with **chords** or accompaniment underneath.\n- A singer with **guitar strumming**\n- Most pop songs and the **Lupang Hinirang** with a band\n\n## 🔀 Polyphony\n**Two or more independent melodies** at the **same time**.\n- A **round** like *Row, Row, Row Your Boat* (each group starts at a different time)\n- A choir where each part sings its own tune\n\n## 🎧 Listening Tip\nAsk: **How many tunes do I hear?**\n- One tune alone → **monophony**\n- One tune + chords → **homophony**\n- Many tunes at once → **polyphony**\n\n**Key words:** texture, monophony, homophony, polyphony, round, unison",
+        "quiz": [
+          {
+            "question": "What does TEXTURE in music describe?",
+            "options": [
+              "how many layers of sound fit together",
+              "how fast the song is played",
+              "how loud the singer sings",
+              "how long the song lasts"
+            ],
+            "correct_answer": "how many layers of sound fit together"
+          },
+          {
+            "question": "One person sings a song alone with no instrument. What texture is this?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "harmony"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "A singer sings a melody while a guitarist strums chords. What texture is this?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "unison"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "Two groups sing different melodies at the same time. What texture is this?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "solo"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A song sung as a ROUND, where groups start at different times, has what texture?",
+            "options": [
+              "polyphony",
+              "monophony",
+              "homophony",
+              "rest"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "What does \"unison\" mean?",
+            "options": [
+              "everyone sings the same melody",
+              "everyone sings a different melody",
+              "only drums are played",
+              "the song has no words"
+            ],
+            "correct_answer": "everyone sings the same melody"
+          },
+          {
+            "question": "Which texture has ONE main melody with chords underneath?",
+            "options": [
+              "homophony",
+              "monophony",
+              "polyphony",
+              "silence"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "Which texture is the THINNEST (fewest layers)?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "all are equal"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "The whole class sings the Lupang Hinirang in unison without a band. What texture is this?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "a round"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "A band plays chords while the class sings the Lupang Hinirang melody. What texture is this?",
+            "options": [
+              "homophony",
+              "monophony",
+              "polyphony",
+              "a solo"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "Which question helps you name a song's texture?",
+            "options": [
+              "How many tunes do I hear?",
+              "Who wrote the song?",
+              "When was it recorded?",
+              "What color is the CD?"
+            ],
+            "correct_answer": "How many tunes do I hear?"
+          },
+          {
+            "question": "Your group wants to sing a song with POLYPHONY. Which plan works?",
+            "options": [
+              "Sing it as a round in three groups",
+              "Everyone sings the same melody",
+              "One person sings alone softly",
+              "Only clap the beat, no singing"
+            ],
+            "correct_answer": "Sing it as a round in three groups"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 6)\n\n- **PIE**: Persuade, Inform, Entertain\n- Persuasive text = **claim + reasons + evidence + call to action**\n- Techniques: bandwagon, statistics, emotional appeal, loaded words\n- **Facts** can be checked; **opinions** cannot\n\nGreat reading! 🌟",
+        "quiz": [
+          {
+            "question": "A science textbook chapter on the water cycle is written mainly to ___.",
+            "options": [
+              "inform",
+              "persuade",
+              "entertain",
+              "complain"
+            ],
+            "correct_answer": "inform"
+          },
+          {
+            "question": "A campaign poster that says \"Vote for Ana for class president!\" is written to ___.",
+            "options": [
+              "persuade",
+              "inform",
+              "entertain",
+              "describe"
+            ],
+            "correct_answer": "persuade"
+          },
+          {
+            "question": "Which sentence is an OPINION?",
+            "options": [
+              "Mount Apo is the best place to visit.",
+              "Mount Apo is in Mindanao.",
+              "Mount Apo is over 2,900 meters above sea level.",
+              "Mount Apo is a volcano."
+            ],
+            "correct_answer": "Mount Apo is the best place to visit."
+          },
+          {
+            "question": "\"Studies show students who sleep 9 hours score higher.\" What technique is this?",
+            "options": [
+              "facts and statistics",
+              "bandwagon",
+              "loaded words",
+              "a funny story about a pet"
+            ],
+            "correct_answer": "facts and statistics"
+          },
+          {
+            "question": "\"All the cool kids drink Zoom Juice!\" Which technique is this?",
+            "options": [
+              "bandwagon",
+              "expert opinion",
+              "statistics",
+              "plain facts"
+            ],
+            "correct_answer": "bandwagon"
+          },
+          {
+            "question": "What usually comes at the END of a persuasive text?",
+            "options": [
+              "a call to action",
+              "the table of contents",
+              "a list of characters",
+              "a weather report"
+            ],
+            "correct_answer": "a call to action"
+          },
+          {
+            "question": "Which detail supports the claim \"We should ban plastic straws in our canteen\"?",
+            "options": [
+              "Straws can harm sea turtles.",
+              "Straws come in many colors, shapes and sizes.",
+              "Some drinks are cold.",
+              "I like using spoons."
+            ],
+            "correct_answer": "Straws can harm sea turtles."
+          },
+          {
+            "question": "A funny poem about a dancing carabao is mainly written to ___.",
+            "options": [
+              "entertain",
+              "inform",
+              "persuade",
+              "instruct"
+            ],
+            "correct_answer": "entertain"
+          },
+          {
+            "question": "In \"Our heroic, hardworking farmers deserve better prices,\" which words are loaded words?",
+            "options": [
+              "heroic, hardworking",
+              "our, better",
+              "farmers, prices",
+              "deserve, our"
+            ],
+            "correct_answer": "heroic, hardworking"
+          },
+          {
+            "question": "An ad shows a smiling family eating together and says \"Make every meal a memory.\" Which technique is this?",
+            "options": [
+              "emotional appeal",
+              "statistics",
+              "expert quote",
+              "a fact table"
+            ],
+            "correct_answer": "emotional appeal"
+          },
+          {
+            "question": "A writer gives a strong claim but NO evidence. What should a smart reader do?",
+            "options": [
+              "Question it and look for proof",
+              "Believe it right away",
+              "Share it with everyone",
+              "Stop reading every text forever after"
+            ],
+            "correct_answer": "Question it and look for proof"
+          },
+          {
+            "question": "You are writing to convince your principal to add more trash bins. Which is the BEST claim?",
+            "options": [
+              "Our school needs more trash bins.",
+              "Trash bins are usually made of plastic or metal.",
+              "Some bins are green or blue.",
+              "The principal has an office."
+            ],
+            "correct_answer": "Our school needs more trash bins."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 6)\n\n- **1 cm³ = 1 mL** · **1,000 cm³ = 1 L** · **1 m³ = 1,000 L**\n- Volume of a box: **l × w × h**\n- Use the **same unit** before multiplying\n\nGreat measuring! 🌟",
+        "quiz": [
+          {
+            "question": "How many liters is 5,000 cm³?",
+            "options": [
+              "5 L",
+              "50 L",
+              "500 L",
+              "0.5 L"
+            ],
+            "correct_answer": "5 L"
+          },
+          {
+            "question": "How many cm³ is 3 L?",
+            "options": [
+              "30 cm³",
+              "300 cm³",
+              "3,000 cm³",
+              "30,000 cm³"
+            ],
+            "correct_answer": "3,000 cm³"
+          },
+          {
+            "question": "A box is 20 cm × 10 cm × 5 cm. What is its capacity in liters?",
+            "options": [
+              "1 L",
+              "10 L",
+              "100 L",
+              "35 L"
+            ],
+            "correct_answer": "1 L"
+          },
+          {
+            "question": "A pool is 10 m × 5 m × 2 m. How many liters does it hold when full?",
+            "options": [
+              "100 L",
+              "1,000 L",
+              "100,000 L",
+              "17 L"
+            ],
+            "correct_answer": "100,000 L"
+          },
+          {
+            "question": "What is 750 mL in cm³?",
+            "options": [
+              "7.5 cm³",
+              "75 cm³",
+              "750 cm³",
+              "7,500 cm³"
+            ],
+            "correct_answer": "750 cm³"
+          },
+          {
+            "question": "Which unit is BEST for the capacity of a water tank for a whole building?",
+            "options": [
+              "liters or cubic meters",
+              "milliliters only",
+              "centimeters",
+              "grams"
+            ],
+            "correct_answer": "liters or cubic meters"
+          },
+          {
+            "question": "A cube-shaped tank has 1 m sides. How many liters fill it?",
+            "options": [
+              "1 L",
+              "100 L",
+              "1,000 L",
+              "10 L"
+            ],
+            "correct_answer": "1,000 L"
+          },
+          {
+            "question": "A jug holds 2 L. How many 200 mL glasses can it fill?",
+            "options": [
+              "10",
+              "100",
+              "4",
+              "20"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "A tank is 50 cm × 40 cm × 30 cm. It is filled to only one-third of its height. How many liters are inside?",
+            "options": [
+              "20 L",
+              "60 L",
+              "10 L",
+              "40 L"
+            ],
+            "correct_answer": "20 L"
+          },
+          {
+            "question": "Lia multiplied 1 m × 50 cm × 20 cm and got 1,000. What mistake did she make?",
+            "options": [
+              "She mixed meters and centimeters",
+              "She should have added instead",
+              "She used too many numbers",
+              "She made no mistake at all"
+            ],
+            "correct_answer": "She mixed meters and centimeters"
+          },
+          {
+            "question": "Container X is 20 cm × 20 cm × 20 cm. Container Y holds 7 L. Which holds MORE?",
+            "options": [
+              "Container X",
+              "Container Y",
+              "They hold the same",
+              "It cannot be found"
+            ],
+            "correct_answer": "Container X"
+          },
+          {
+            "question": "A water dispenser bottle holds 18 L. A family drinks 1,500 mL a day. How many days will it last?",
+            "options": [
+              "12 days",
+              "18 days",
+              "9 days",
+              "15 days"
+            ],
+            "correct_answer": "12 days"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 6)\n\n- Ang **idyoma** ay may **ibang kahulugan** kaysa sa literal\n- Gamitin ang **pahiwatig** sa pangungusap\n- balat-sibuyas, kapit-tuko, nagbibilang ng poste, itaga sa bato\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang kahulugan ng \"haligi ng tahanan\"?",
+            "options": [
+              "ama",
+              "ina",
+              "kapatid",
+              "kapitbahay"
+            ],
+            "correct_answer": "ama"
+          },
+          {
+            "question": "\"Balat-sibuyas si Mila kaya madali siyang umiyak.\" Ano ang pahiwatig?",
+            "options": [
+              "madali siyang umiyak",
+              "si Mila ang tauhan",
+              "may sibuyas sa kusina",
+              "balat ang nasa kamay"
+            ],
+            "correct_answer": "madali siyang umiyak"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"nagbibilang ng poste\"?",
+            "options": [
+              "walang trabaho",
+              "masipag mag-aral",
+              "mahilig maglakad",
+              "nagtatayo ng bahay"
+            ],
+            "correct_answer": "walang trabaho"
+          },
+          {
+            "question": "\"Kapit-tuko si Lola sa kaniyang lumang radyo; ayaw niya itong ipamigay.\" Ano ang kahulugan?",
+            "options": [
+              "ayaw bumitaw sa isang bagay",
+              "mahilig makinig ng balita",
+              "may tuko sa likod ng lumang radyo",
+              "sira na ang radyo ni Lola"
+            ],
+            "correct_answer": "ayaw bumitaw sa isang bagay"
+          },
+          {
+            "question": "Ano pa ang ibang tawag sa idyoma?",
+            "options": [
+              "sawikain",
+              "salawikain",
+              "bugtong",
+              "tugma"
+            ],
+            "correct_answer": "sawikain"
+          },
+          {
+            "question": "\"Mabigat ang kamay\" ay nangangahulugang ___.",
+            "options": [
+              "tamad magtrabaho",
+              "malakas sumuntok",
+              "may sugat sa kamay",
+              "may hawak na bato"
+            ],
+            "correct_answer": "tamad magtrabaho"
+          },
+          {
+            "question": "Paano malalaman ang kahulugan ng idyoma na hindi mo alam?",
+            "options": [
+              "Basahin ang mga salita sa paligid nito",
+              "Hulaan nang walang batayan",
+              "Bilangin ang mga titik nito",
+              "Laktawan na lang ang buong pangungusap at talata"
+            ],
+            "correct_answer": "Basahin ang mga salita sa paligid nito"
+          },
+          {
+            "question": "\"Magaan ang loob ng mga bata sa bagong guro.\" Ano ang ibig sabihin?",
+            "options": [
+              "Madali silang nakapalagayang-loob sa guro",
+              "Magaan ang bag ng mga bata",
+              "Pumayat ang bagong guro",
+              "Walang laman ang silid-aralan"
+            ],
+            "correct_answer": "Madali silang nakapalagayang-loob sa guro"
+          },
+          {
+            "question": "Alin ang LITERAL (hindi idyoma) na pangungusap?",
+            "options": [
+              "Bumili si Nanay ng isang kilong sibuyas.",
+              "Balat-sibuyas ang bunso namin.",
+              "Itaga mo sa bato ang pangako ko.",
+              "Siya ang ilaw ng aming tahanan."
+            ],
+            "correct_answer": "Bumili si Nanay ng isang kilong sibuyas."
+          },
+          {
+            "question": "\"Itaga mo sa bato: tatapusin ko ang proyekto bukas.\" Ano ang ipinapakita ng nagsasalita?",
+            "options": [
+              "matibay na pangako",
+              "galit sa bato",
+              "pagod sa proyekto",
+              "hilig sa paglililok"
+            ],
+            "correct_answer": "matibay na pangako"
+          },
+          {
+            "question": "Aling pangungusap ang TAMANG paggamit ng \"kapit-tuko\"?",
+            "options": [
+              "Kapit-tuko si Jun sa lubid habang tumatawid sa ilog.",
+              "Kapit-tuko ang lasa ng adobong manok na niluto ni Lola.",
+              "Kapit-tuko ang kulay ng langit ngayon.",
+              "Kapit-tuko ang tunog ng kampana."
+            ],
+            "correct_answer": "Kapit-tuko si Jun sa lubid habang tumatawid sa ilog."
+          },
+          {
+            "question": "Bakit makulay ang wika kapag gumagamit ng idyoma?",
+            "options": [
+              "Nagbibigay ito ng larawan at damdamin",
+              "Mas maikli ang lahat ng salita",
+              "Wala itong tiyak na kahulugan sa sinuman",
+              "Ingles ang tunog ng mga ito"
+            ],
+            "correct_answer": "Nagbibigay ito ng larawan at damdamin"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 6)\n\n- Earthquakes happen when rocks along **faults** suddenly slip\n- **Focus** (underground) · **Epicenter** (surface above)\n- **Magnitude** = strength · **Intensity** = how strongly it is felt\n- **Duck, Cover and Hold**; then go to an open area\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "Where does an earthquake START underground?",
+            "options": [
+              "the focus",
+              "the epicenter",
+              "the summit",
+              "the crater"
+            ],
+            "correct_answer": "the focus"
+          },
+          {
+            "question": "Which type of earthquake is caused by moving plates and faults?",
+            "options": [
+              "tectonic",
+              "volcanic",
+              "seasonal",
+              "tidal"
+            ],
+            "correct_answer": "tectonic"
+          },
+          {
+            "question": "What are the huge moving pieces of the Earth's crust called?",
+            "options": [
+              "plates",
+              "craters",
+              "layers of air",
+              "clouds"
+            ],
+            "correct_answer": "plates"
+          },
+          {
+            "question": "Which word describes how strongly a quake is FELT in a place?",
+            "options": [
+              "intensity",
+              "magnitude",
+              "focus",
+              "fault"
+            ],
+            "correct_answer": "intensity"
+          },
+          {
+            "question": "What should you do RIGHT AFTER the shaking stops in school?",
+            "options": [
+              "Walk calmly to an open area",
+              "Run back inside for your bag",
+              "Use the elevator quickly",
+              "Stand under a tall wall"
+            ],
+            "correct_answer": "Walk calmly to an open area"
+          },
+          {
+            "question": "What are smaller quakes that follow a big earthquake called?",
+            "options": [
+              "aftershocks",
+              "eruptions",
+              "typhoons",
+              "landslides only"
+            ],
+            "correct_answer": "aftershocks"
+          },
+          {
+            "question": "Why should you stay away from windows during an earthquake?",
+            "options": [
+              "Glass can break and cut you",
+              "Windows make it shake more",
+              "You can see the quake outside",
+              "Windows are always cold"
+            ],
+            "correct_answer": "Glass can break and cut you"
+          },
+          {
+            "question": "You are outdoors when an earthquake starts. Where is the SAFEST place to be?",
+            "options": [
+              "an open field away from buildings",
+              "under a tall billboard",
+              "next to a power post",
+              "beside an old wall"
+            ],
+            "correct_answer": "an open field away from buildings"
+          },
+          {
+            "question": "A coastal town feels a very strong quake. What danger should people watch for next?",
+            "options": [
+              "a tsunami",
+              "a snowstorm",
+              "a drought",
+              "a sandstorm"
+            ],
+            "correct_answer": "a tsunami"
+          },
+          {
+            "question": "One earthquake has ONE magnitude but many intensities. Why?",
+            "options": [
+              "It is felt differently in each place",
+              "It happens many times a day",
+              "Each town has its own fault",
+              "Magnitude changes every hour"
+            ],
+            "correct_answer": "It is felt differently in each place"
+          },
+          {
+            "question": "Your school holds an earthquake drill every quarter. Why is this helpful?",
+            "options": [
+              "Pupils learn what to do without panic",
+              "It makes the school building stronger",
+              "It stops earthquakes from happening",
+              "It lets pupils skip class time"
+            ],
+            "correct_answer": "Pupils learn what to do without panic"
+          },
+          {
+            "question": "Which is the BEST way to prepare your bedroom for earthquakes?",
+            "options": [
+              "Put heavy things on low shelves",
+              "Hang heavy frames over the bed",
+              "Stack books high on the cabinet",
+              "Keep glass jars on the top shelf"
+            ],
+            "correct_answer": "Put heavy things on low shelves"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 6)\n\n- Matapos ang **EDSA 1986**, bumalik ang demokrasya\n- Hamon: **katiwalian**, **dinastiyang pampolitika**, **kahirapan**, kawalan ng trabaho\n- **Saligang Batas ng 1987**: isang 6 na taong termino ng Pangulo\n- Mamamayan: bumoto nang matalino, makilahok, isumbong ang katiwalian\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong taon naganap ang Rebolusyong EDSA na nagpabagsak sa diktadura?",
+            "options": [
+              "1986",
+              "1898",
+              "1946",
+              "2001"
+            ],
+            "correct_answer": "1986"
+          },
+          {
+            "question": "Ano ang tawag sa pamilyang humahawak ng maraming posisyon sa gobyerno nang matagal?",
+            "options": [
+              "dinastiyang pampolitika",
+              "samahang pangkabuhayan",
+              "kooperatiba ng barangay",
+              "pamilyang Pilipino"
+            ],
+            "correct_answer": "dinastiyang pampolitika"
+          },
+          {
+            "question": "Alin ang halimbawa ng katiwalian?",
+            "options": [
+              "pagkuha ng pondo ng proyekto para sa sarili",
+              "pagbabayad ng tamang buwis taon-taon",
+              "pagboto nang tapat sa halalan",
+              "pagtulong sa mga biktima ng baha at bagyo sa probinsiya"
+            ],
+            "correct_answer": "pagkuha ng pondo ng proyekto para sa sarili"
+          },
+          {
+            "question": "Ilang termino ang maaaring hawakan ng isang Pangulo ayon sa Saligang Batas ng 1987?",
+            "options": [
+              "isa",
+              "dalawa",
+              "tatlo",
+              "walang hangganan"
+            ],
+            "correct_answer": "isa"
+          },
+          {
+            "question": "Ano ang ipinapakita ng maraming OFW sa ibang bansa?",
+            "options": [
+              "kakulangan ng trabaho dito sa bansa",
+              "sobrang daming trabaho sa bansa",
+              "pagbabawal ng pamahalaan na manatili sa bansa",
+              "kawalan ng pamilya sa Pilipinas"
+            ],
+            "correct_answer": "kakulangan ng trabaho dito sa bansa"
+          },
+          {
+            "question": "Ano ang tawag sa samahan ng kabataan sa barangay?",
+            "options": [
+              "Sangguniang Kabataan",
+              "Sangguniang Panlalawigan",
+              "Kongreso",
+              "Korte Suprema"
+            ],
+            "correct_answer": "Sangguniang Kabataan"
+          },
+          {
+            "question": "Ano ang dapat gawin bago magbahagi ng balita online?",
+            "options": [
+              "Suriin kung totoo at saan galing",
+              "Ibahagi agad para mauna",
+              "Lagyan ng sariling dagdag",
+              "Basahin lang ang pamagat at ibahagi agad"
+            ],
+            "correct_answer": "Suriin kung totoo at saan galing"
+          },
+          {
+            "question": "Anong uri ng pamahalaan ang ibinalik ng EDSA 1986?",
+            "options": [
+              "demokrasya",
+              "diktadura",
+              "monarkiya",
+              "kolonyal na pamahalaan"
+            ],
+            "correct_answer": "demokrasya"
+          },
+          {
+            "question": "Bakit hamon sa bansa ang kahirapan?",
+            "options": [
+              "Maraming pamilya ang kulang sa pangangailangan",
+              "Masyadong maraming pagkain at pera sa buong bansa",
+              "Mayaman ang lahat ng mamamayan",
+              "Walang gustong mag-aral sa bansa"
+            ],
+            "correct_answer": "Maraming pamilya ang kulang sa pangangailangan"
+          },
+          {
+            "question": "Paano nakatutulong ang tapat na pagboto sa paglaban sa katiwalian?",
+            "options": [
+              "Nakapipili ng pinunong hindi kurakot",
+              "Dumarami ang mga kandidato",
+              "Lumalaki ang sahod ng pulitiko",
+              "Nawawala ang halalan"
+            ],
+            "correct_answer": "Nakapipili ng pinunong hindi kurakot"
+          },
+          {
+            "question": "May nakita kang nagbebenta ng boto bago ang halalan. Ano ang tamang gawin?",
+            "options": [
+              "Isumbong sa COMELEC o pulis",
+              "Sumali para kumita rin",
+              "Ipagwalang-bahala na lang",
+              "Ikalat ang tsismis online"
+            ],
+            "correct_answer": "Isumbong sa COMELEC o pulis"
+          },
+          {
+            "question": "Bilang batang mamamayan, alin ang PINAKAMAHUSAY na paraan ng pakikilahok sa pamayanan?",
+            "options": [
+              "Sumali sa mga proyekto ng barangay",
+              "Manood lang sa bahay",
+              "Hintaying matapos ang lahat",
+              "Magreklamo online nang walang ginagawang tulong"
+            ],
+            "correct_answer": "Sumali sa mga proyekto ng barangay"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 6)\n\n- **Columns** = letters · **Rows** = numbers\n- **Cell address** = column + row (B3)\n- Formulas start with **=** and use + - * /\n- Formulas **update automatically**\n\nSpreadsheet pro! 🌟",
+        "quiz": [
+          {
+            "question": "What is the cell address of column A, row 10?",
+            "options": [
+              "10A",
+              "A10",
+              "AA10",
+              "A-10"
+            ],
+            "correct_answer": "A10"
+          },
+          {
+            "question": "Which formula ADDS the values in C3 and D3?",
+            "options": [
+              "=C3+D3",
+              "=C3*D3",
+              "=C3-D3",
+              "=C3/D3"
+            ],
+            "correct_answer": "=C3+D3"
+          },
+          {
+            "question": "Which symbol is used for DIVISION in a spreadsheet formula?",
+            "options": [
+              "/",
+              "÷",
+              "x",
+              ":"
+            ],
+            "correct_answer": "/"
+          },
+          {
+            "question": "Which symbol is used for MULTIPLICATION in a spreadsheet formula?",
+            "options": [
+              "*",
+              "x",
+              "×",
+              "#"
+            ],
+            "correct_answer": "*"
+          },
+          {
+            "question": "A2 has 9 and B2 has 6. What does =A2+B2 show?",
+            "options": [
+              "15",
+              "3",
+              "54",
+              "96"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "A2 has 8 and B2 has 7. What does =A2*B2 show?",
+            "options": [
+              "15",
+              "56",
+              "1",
+              "87"
+            ],
+            "correct_answer": "56"
+          },
+          {
+            "question": "Which goes DOWN the sheet: rows or columns?",
+            "options": [
+              "columns",
+              "rows",
+              "both",
+              "neither"
+            ],
+            "correct_answer": "columns"
+          },
+          {
+            "question": "What appears if you type 5+3 without the = sign?",
+            "options": [
+              "the text 5+3",
+              "the number 8",
+              "an error message",
+              "a blank cell"
+            ],
+            "correct_answer": "the text 5+3"
+          },
+          {
+            "question": "Price per notebook is in B2 (₱25) and the number of notebooks is in C2 (4). Which formula gives the total?",
+            "options": [
+              "=B2*C2",
+              "=B2+C2",
+              "=B2-C2",
+              "=B2/C2"
+            ],
+            "correct_answer": "=B2*C2"
+          },
+          {
+            "question": "D2 has =B2-C2. B2 has 100 and C2 has 35. What is in D2?",
+            "options": [
+              "65",
+              "135",
+              "35",
+              "100"
+            ],
+            "correct_answer": "65"
+          },
+          {
+            "question": "Your budget is in B2 and spending is in C2. Which formula shows money LEFT?",
+            "options": [
+              "=B2-C2",
+              "=B2+C2",
+              "=C2*B2",
+              "=SUM(C2)"
+            ],
+            "correct_answer": "=B2-C2"
+          },
+          {
+            "question": "Weekly scores are in B2 to B5. You change B3. What happens to =SUM(B2:B5)?",
+            "options": [
+              "It updates by itself",
+              "It stays the old total",
+              "It deletes B3",
+              "It shows an error"
+            ],
+            "correct_answer": "It updates by itself"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 6)\n\n- Pagputol: **tin snips**, **hacksaw**, plais na may pamutol\n- Pagbaluktot: **long nose na plais**, maso at **bise**\n- Pagdugtong: **rivet**, turnilyo, bolt, **soldering**\n- Lihain o i-fold ang matatalim na gilid\n\nMagaling na manggagawa! 🌟",
+        "quiz": [
+          {
+            "question": "Anong materyales ang manipis na metal na karaniwang ginagamit na pambubong?",
+            "options": [
+              "yero",
+              "kawayan",
+              "pawid",
+              "luad"
+            ],
+            "correct_answer": "yero"
+          },
+          {
+            "question": "Ano ang alambre?",
+            "options": [
+              "metal na parang sinulid",
+              "uri ng makapal na kahoy",
+              "isang klase ng pintura",
+              "kasangkapang pansukat"
+            ],
+            "correct_answer": "metal na parang sinulid"
+          },
+          {
+            "question": "Anong kasangkapan ang pamputol ng alambre?",
+            "options": [
+              "plais na may pamutol",
+              "liha",
+              "brotsa",
+              "metro"
+            ],
+            "correct_answer": "plais na may pamutol"
+          },
+          {
+            "question": "Anong paraan ng pagdugtong ang gumagamit ng pakong pinipitpit?",
+            "options": [
+              "pag-rivet",
+              "pagtatahi",
+              "pagdidikit ng tape",
+              "pagbubuhol"
+            ],
+            "correct_answer": "pag-rivet"
+          },
+          {
+            "question": "Ano ang dapat isuot para protektahan ang mata sa gawaing metal?",
+            "options": [
+              "salaming pangkaligtasan",
+              "sumbrero",
+              "kuwintas",
+              "relo"
+            ],
+            "correct_answer": "salaming pangkaligtasan"
+          },
+          {
+            "question": "Saan karaniwang galing ang lata na ginagamit sa mga proyekto sa paaralan?",
+            "options": [
+              "mga gamit nang lata (recycled)",
+              "bagong biling yero mula sa hardware lamang",
+              "minahan ng ginto",
+              "punong kahoy"
+            ],
+            "correct_answer": "mga gamit nang lata (recycled)"
+          },
+          {
+            "question": "Anong kasangkapan ang pinakamainam sa pagputol ng isang tubong bakal?",
+            "options": [
+              "hacksaw",
+              "tin snips",
+              "gunting na papel",
+              "kutsilyo"
+            ],
+            "correct_answer": "hacksaw"
+          },
+          {
+            "question": "Alin ang tamang hakbang matapos putulin ang lata para sa lalagyan ng lapis?",
+            "options": [
+              "Lihain ang matatalim na gilid",
+              "Hawakan agad ang gilid nang walang guwantes",
+              "Ibigay sa bunsong kapatid",
+              "Ilagay agad ang mga lapis"
+            ],
+            "correct_answer": "Lihain ang matatalim na gilid"
+          },
+          {
+            "question": "Bakit kailangan ng bise (vise) sa pagbaluktot ng yero?",
+            "options": [
+              "Para hindi gumalaw ang yero",
+              "Para lumambot at gumaan ang yero",
+              "Para kuminang ang yero",
+              "Para lumaki ang yero"
+            ],
+            "correct_answer": "Para hindi gumalaw ang yero"
+          },
+          {
+            "question": "Paano iligpit ang mga natirang piraso ng metal pagkatapos ng proyekto?",
+            "options": [
+              "Ilagay sa matibay na lalagyan",
+              "Ikalat sa sahig ng silid-aralan",
+              "Itapon sa damuhan",
+              "Ilagay sa bulsa"
+            ],
+            "correct_answer": "Ilagay sa matibay na lalagyan"
+          },
+          {
+            "question": "Gagawa ka ng hanger mula sa alambre. Anong kasangkapan ang PINAKAKAILANGAN?",
+            "options": [
+              "long nose na plais",
+              "hacksaw",
+              "lagaring kahoy",
+              "katam"
+            ],
+            "correct_answer": "long nose na plais"
+          },
+          {
+            "question": "Alin ang HINDI ligtas na gawi sa gawaing metal?",
+            "options": [
+              "Paglalaro habang may hawak na tin snips",
+              "Pagsusuot ng guwantes",
+              "Pagliha ng matatalim na gilid ng lata at yero",
+              "Pagsunod sa gabay ng guro"
+            ],
+            "correct_answer": "Paglalaro habang may hawak na tin snips"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 6)\n\n- Ang **katiwala** ay nag-aalaga ng kalikasan para sa lahat at sa susunod na henerasyon\n- Reduce, Reuse, Recycle; paghihiwalay ng basura (**RA 9003**)\n- Tipid sa tubig at kuryente; magtanim ng puno\n\nMabuhay ang kalikasan! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng REDUCE?",
+            "options": [
+              "bawasan ang nagagamit at basura",
+              "gamitin muli ang lumang gamit",
+              "sunugin ang lahat ng basura",
+              "bumili ng mas maraming bagong gamit araw-araw"
+            ],
+            "correct_answer": "bawasan ang nagagamit at basura"
+          },
+          {
+            "question": "Alin ang DI-NABUBULOK na basura?",
+            "options": [
+              "plastik na supot",
+              "tirang kanin",
+              "dahon ng puno",
+              "balat ng mangga"
+            ],
+            "correct_answer": "plastik na supot"
+          },
+          {
+            "question": "Para kanino inaalagaan ng katiwala ang kalikasan?",
+            "options": [
+              "para sa lahat at sa susunod na henerasyon",
+              "para sa sarili at sa pamilya lamang ngayong araw",
+              "para sa mga turista lamang",
+              "para sa mga hayop lamang"
+            ],
+            "correct_answer": "para sa lahat at sa susunod na henerasyon"
+          },
+          {
+            "question": "Alin ang halimbawa ng RECYCLE?",
+            "options": [
+              "Gawing bagong papel ang lumang papel",
+              "Itapon ang papel sa ilog",
+              "Sunugin ang papel sa bakuran",
+              "Itago ang lumang papel sa ilalim ng kama nang matagal"
+            ],
+            "correct_answer": "Gawing bagong papel ang lumang papel"
+          },
+          {
+            "question": "Ano ang nag-uutos ng RA 9003?",
+            "options": [
+              "paghihiwalay ng basura",
+              "pagboto sa halalan",
+              "pagbabayad ng buwis sa munisipyo",
+              "pag-aaral ng Ingles"
+            ],
+            "correct_answer": "paghihiwalay ng basura"
+          },
+          {
+            "question": "Alin ang pagtitipid sa tubig?",
+            "options": [
+              "Isara ang gripo habang nagsasabon",
+              "Hayaang tumulo ang gripo",
+              "Diligan ang halaman sa tanghaling tapat araw-araw",
+              "Hugasan ang kotse araw-araw"
+            ],
+            "correct_answer": "Isara ang gripo habang nagsasabon"
+          },
+          {
+            "question": "Bakit mahalaga ang pagtatanim ng puno?",
+            "options": [
+              "Nagbibigay ito ng hangin at lilim",
+              "Nagpapainit ito ng mundo",
+              "Nagdudulot ito ng baha at pagguho ng lupa",
+              "Nagpaparami ito ng basura"
+            ],
+            "correct_answer": "Nagbibigay ito ng hangin at lilim"
+          },
+          {
+            "question": "Ano ang ipinapakita ng batang nag-aalaga ng kalikasan kahit walang nakatingin?",
+            "options": [
+              "tunay na malasakit",
+              "pagpapasikat",
+              "takot sa guro",
+              "pagiging tamad"
+            ],
+            "correct_answer": "tunay na malasakit"
+          },
+          {
+            "question": "Nagdala ka ng sariling baunan at tumbler sa paaralan. Anong gawi ito?",
+            "options": [
+              "pagbabawas ng basura",
+              "pag-aaksaya ng pera",
+              "pagpapasikat sa kaklase",
+              "pagdumi sa paaralan"
+            ],
+            "correct_answer": "pagbabawas ng basura"
+          },
+          {
+            "question": "Nakita mong bukas ang mga ilaw sa bakanteng silid-aralan. Ano ang gagawin mo?",
+            "options": [
+              "Patayin ang mga ilaw",
+              "Hayaan lang na bukas",
+              "Buksan pa ang electric fan",
+              "Isara ang pinto at umalis"
+            ],
+            "correct_answer": "Patayin ang mga ilaw"
+          },
+          {
+            "question": "Maraming plastik na bote sa inyong bahay. Alin ang PINAKAMABUTING gawin?",
+            "options": [
+              "Ihiwalay at dalhin sa recycling",
+              "Sunugin sa likod ng bahay",
+              "Itapon sa kanal",
+              "Ibaon lahat sa ilalim ng puno sa bakuran"
+            ],
+            "correct_answer": "Ihiwalay at dalhin sa recycling"
+          },
+          {
+            "question": "Paano makapagsisimula ang buong klase ng proyektong pangkalikasan?",
+            "options": [
+              "Magtayo ng ipunan ng recyclables",
+              "Magtapon ng papel sa bintana",
+              "Iwanang bukas ang gripo",
+              "Pumitas ng lahat ng bulaklak sa halamanan"
+            ],
+            "correct_answer": "Magtayo ng ipunan ng recyclables"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 6)\n\n- **Monophony** = one tune alone\n- **Homophony** = one tune + chords\n- **Polyphony** = many tunes at once (like a round)\n- Ask: **How many tunes do I hear?**\n\nGreat listening! 🌟",
+        "quiz": [
+          {
+            "question": "Which texture is ONE tune with NO accompaniment?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "harmony"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "Which texture has SEVERAL independent tunes at the same time?",
+            "options": [
+              "polyphony",
+              "monophony",
+              "homophony",
+              "unison"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A rondalla plays chords while one guitar plays the melody. Which texture is this?",
+            "options": [
+              "homophony",
+              "monophony",
+              "polyphony",
+              "silence"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "In music, texture is often compared to ___.",
+            "options": [
+              "threads in a woven cloth",
+              "colors in a rainbow",
+              "pages in a book",
+              "steps on a ladder"
+            ],
+            "correct_answer": "threads in a woven cloth"
+          },
+          {
+            "question": "Singing the same tune together with no instrument is called singing in ___.",
+            "options": [
+              "unison",
+              "harmony",
+              "a round",
+              "chords"
+            ],
+            "correct_answer": "unison"
+          },
+          {
+            "question": "Which song arrangement creates polyphony?",
+            "options": [
+              "a round sung in groups",
+              "one voice humming alone",
+              "one singer with a ukulele",
+              "everyone clapping the beat"
+            ],
+            "correct_answer": "a round sung in groups"
+          },
+          {
+            "question": "Which texture has the MOST layers?",
+            "options": [
+              "polyphony",
+              "monophony",
+              "a solo",
+              "unison"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A vendor calls out a short tune to sell taho, with no instrument. What texture is this?",
+            "options": [
+              "monophony",
+              "homophony",
+              "polyphony",
+              "a round"
+            ],
+            "correct_answer": "monophony"
+          },
+          {
+            "question": "A pop singer sings with a piano playing chords. What texture is this?",
+            "options": [
+              "homophony",
+              "monophony",
+              "polyphony",
+              "a duet round"
+            ],
+            "correct_answer": "homophony"
+          },
+          {
+            "question": "Group A starts a song. Group B starts the same song 2 measures later. What texture do you hear?",
+            "options": [
+              "polyphony",
+              "monophony",
+              "homophony",
+              "silence"
+            ],
+            "correct_answer": "polyphony"
+          },
+          {
+            "question": "A class sings in unison, then a guitar joins with chords. How does the texture change?",
+            "options": [
+              "monophony to homophony",
+              "homophony to monophony",
+              "polyphony to monophony",
+              "it does not change"
+            ],
+            "correct_answer": "monophony to homophony"
+          },
+          {
+            "question": "Your choir wants a THICKER texture for the finale. What should it do?",
+            "options": [
+              "Add more parts and layers",
+              "Have only one person sing",
+              "Stop all the instruments",
+              "Sing more softly"
+            ],
+            "correct_answer": "Add more parts and layers"
+          }
+        ]
+      }
+    }
+  }
+}

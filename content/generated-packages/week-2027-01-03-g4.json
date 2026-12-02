@@ -1,0 +1,2285 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-03",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 📚 English — Recount, Procedure or Description?\n\nWelcome back! It's **Term 3, Week 1**. Last term we wrote **recounts** about gatherings and national holidays. Today we learn to tell a recount apart from two other kinds of texts. 🔍\n\n## 🕰️ Recount\nRetells **past events in order**.\n- Uses **past tense**: *went, watched, ate*\n- Uses **time words**: *first, then, after that, finally*\n- Example: *Last June 12, we **went** to the plaza. **First**, we **watched** the flag rising.*\n\n## 🧾 Procedure\nTells **how to do** something, step by step.\n- Starts with **materials** or **ingredients**\n- Uses **commands**: *Mix the flour. Cut the paper.*\n- Example: *1. Fold the paper in half. 2. Draw a star.*\n\n## 🖼️ Description\nTells **what something is like**.\n- Uses many **adjectives** and the senses\n- Example: *The parol is **bright**, **star-shaped** and covered in **red** paper.*\n\n## 💡 Quick Test\nAsk: Is it **what happened**? (recount) **How to do it**? (procedure) **What it is like**? (description)\n\n**Key words:** recount, procedure, description, past tense, command",
+        "quiz": [
+          {
+            "question": "Which kind of text retells past events in order?",
+            "options": [
+              "procedure",
+              "recount",
+              "description",
+              "poem"
+            ],
+            "correct_answer": "recount"
+          },
+          {
+            "question": "\"Mix two cups of flour with one egg.\" What kind of text is this from?",
+            "options": [
+              "recount",
+              "description",
+              "procedure",
+              "letter"
+            ],
+            "correct_answer": "procedure"
+          },
+          {
+            "question": "\"The parol is bright, star-shaped and covered in red paper.\" What kind of text is this?",
+            "options": [
+              "procedure",
+              "recount",
+              "description",
+              "invitation"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "Which words show that a text is a recount?",
+            "options": [
+              "Cut, fold, then glue it.",
+              "Last Sunday, we visited Lola.",
+              "It is round and shiny.",
+              "You will need scissors."
+            ],
+            "correct_answer": "Last Sunday, we visited Lola."
+          },
+          {
+            "question": "A procedure usually begins with ___.",
+            "options": [
+              "a list of materials",
+              "a happy ending",
+              "the writer's feelings",
+              "a funny past event"
+            ],
+            "correct_answer": "a list of materials"
+          },
+          {
+            "question": "Which verb tense is used most in a recount?",
+            "options": [
+              "future tense",
+              "past tense",
+              "present tense",
+              "no verbs at all"
+            ],
+            "correct_answer": "past tense"
+          },
+          {
+            "question": "\"Finally, we went home tired but happy.\" Which part of a recount is this?",
+            "options": [
+              "the beginning",
+              "the ending",
+              "the materials",
+              "the title"
+            ],
+            "correct_answer": "the ending"
+          },
+          {
+            "question": "Which sentence is a command, like in a procedure?",
+            "options": [
+              "We sang the anthem.",
+              "The flag is colorful.",
+              "Pour the water slowly.",
+              "I felt very proud."
+            ],
+            "correct_answer": "Pour the water slowly."
+          },
+          {
+            "question": "Ana wants to explain how to make a paper boat. Which text type should she write?",
+            "options": [
+              "a recount",
+              "a procedure",
+              "a description",
+              "a poem"
+            ],
+            "correct_answer": "a procedure"
+          },
+          {
+            "question": "Which text uses many adjectives and the five senses?",
+            "options": [
+              "a list of steps",
+              "a description",
+              "a timeline of events",
+              "a set of rules"
+            ],
+            "correct_answer": "a description"
+          },
+          {
+            "question": "Which sentence would you find in a recount of Rizal Day?",
+            "options": [
+              "Rizal Park is wide and green.",
+              "Place the flowers by the statue.",
+              "We offered flowers at the statue.",
+              "Bring one flower per pupil."
+            ],
+            "correct_answer": "We offered flowers at the statue."
+          },
+          {
+            "question": "What is the BEST way to tell a recount from a procedure?",
+            "options": [
+              "Recounts have more pictures",
+              "Recounts tell what happened",
+              "Recounts are always shorter",
+              "Recounts never have a title"
+            ],
+            "correct_answer": "Recounts tell what happened"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔁 Mathematics — Patterns and Number Sentences\n\nWelcome back to **Term 3, Week 1**! Mathematicians love finding **rules**. Let's find the rule behind patterns and number sentences. 🧠\n\n## 🔢 Finding a Pattern Rule\nLook at how each number **changes** to the next.\n- **3, 7, 11, 15, …** → **add 4** → next is **19**\n- **2, 6, 18, 54, …** → **multiply by 3** → next is **162**\n- **100, 91, 82, …** → **subtract 9** → next is **73**\n\n## 🔄 Properties in Number Sentences\n- **Commutative**: order can change → **8 × 7 = 7 × 8**\n- **Associative**: grouping can change → **(2 × 5) × 9 = 2 × (5 × 9)**\n- **Distributive**: break a number apart → **6 × 13 = 6 × 10 + 6 × 3**\n- **Identity**: × 1 keeps the number → **45 × 1 = 45**\n- **Zero**: × 0 gives 0 → **999 × 0 = 0**\n\n## 💡 Why It Helps\nProperties make mental math **easier**: 4 × 17 × 25 = (4 × 25) × 17 = 100 × 17 = **1,700**.\n\n**Key words:** pattern, rule, commutative, associative, distributive, identity",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Finding a pattern rule",
+          "expression": "3, 7, 11, 15, ?",
+          "steps": [
+            {
+              "label": "Compare neighbors",
+              "detail": "7 − 3 = 4, 11 − 7 = 4"
+            },
+            {
+              "label": "Name the rule",
+              "detail": "Add 4 each time"
+            },
+            {
+              "label": "Apply the rule",
+              "detail": "15 + 4 = 19"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What comes next? 3, 7, 11, 15, ___",
+            "options": [
+              "18",
+              "19",
+              "20",
+              "21"
+            ],
+            "correct_answer": "19"
+          },
+          {
+            "question": "What is the rule? 2, 6, 18, 54",
+            "options": [
+              "add 4",
+              "multiply by 3",
+              "add 12",
+              "multiply by 2"
+            ],
+            "correct_answer": "multiply by 3"
+          },
+          {
+            "question": "What comes next? 100, 91, 82, ___",
+            "options": [
+              "72",
+              "74",
+              "73",
+              "71"
+            ],
+            "correct_answer": "73"
+          },
+          {
+            "question": "8 × 7 = 7 × ___",
+            "options": [
+              "7",
+              "56",
+              "15",
+              "8"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "Which property is shown? (2 × 5) × 9 = 2 × (5 × 9)",
+            "options": [
+              "commutative",
+              "associative",
+              "identity",
+              "zero"
+            ],
+            "correct_answer": "associative"
+          },
+          {
+            "question": "6 × 13 = 6 × 10 + 6 × ___",
+            "options": [
+              "13",
+              "6",
+              "3",
+              "10"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which number sentence shows the identity property?",
+            "options": [
+              "45 × 0 = 0",
+              "45 + 0 = 0",
+              "45 × 1 = 45",
+              "45 × 2 = 90"
+            ],
+            "correct_answer": "45 × 1 = 45"
+          },
+          {
+            "question": "What comes next? 5, 10, 20, 40, ___",
+            "options": [
+              "45",
+              "60",
+              "80",
+              "50"
+            ],
+            "correct_answer": "80"
+          },
+          {
+            "question": "What is 999 × 0?",
+            "options": [
+              "999",
+              "1",
+              "9,990",
+              "0"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "What is the EASIEST way to find 4 × 17 × 25?",
+            "options": [
+              "(4 × 17) × 25",
+              "(4 × 25) × 17",
+              "17 + 4 + 25",
+              "(17 × 25) × 4"
+            ],
+            "correct_answer": "(4 × 25) × 17"
+          },
+          {
+            "question": "A pattern starts at 1 and the rule is \"multiply by 2, then add 1\". What is the 3rd number?",
+            "options": [
+              "5",
+              "6",
+              "7",
+              "9"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Which pair of number sentences shows the commutative property?",
+            "options": [
+              "12 + 9 = 9 + 12",
+              "12 − 9 = 9 − 12",
+              "12 × 1 = 12",
+              "12 + 0 = 12"
+            ],
+            "correct_answer": "12 + 9 = 9 + 12"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ❓ Filipino — Panghalip Pananong at Panaklaw\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Sa nakaraang aralin, sumulat tayo ng **talambuhay**. Ngayon, gagamit tayo ng mga panghalip para **magtanong** at **sumaklaw**. 🧐\n\n## ❓ Panghalip Pananong\nGinagamit sa **pagtatanong**.\n- **Sino** → tao: *Sino ang ating pambansang bayani?*\n- **Ano** → bagay o pangyayari\n- **Saan** → lugar · **Kailan** → panahon\n- **Bakit** → dahilan · **Paano** → paraan\n- **Ilan** → bilang · **Magkano** → halaga\n- **Alin** → pagpili · **Kanino** → may-ari\n\n## 🌐 Panghalip Panaklaw\nSumasaklaw sa **kabuuan** o **bahagi** ng pangkat, o sa hindi tiyak na bilang.\n- **lahat**, **sinuman**, **anuman**, **saanman**, **kailanman**, **alinman**, **iba**, **pawang**\n- *Lahat ng mag-aaral ay sumali sa programa.*\n- *Sinuman ay puwedeng maging bayani.*\n\n## 💡 Tip\nKung **nagtatanong** at may tandang pananong (?), pananong. Kung **sumasaklaw** sa marami o hindi tiyak, panaklaw.\n\n**Mahahalagang salita:** panghalip, pananong, panaklaw",
+        "quiz": [
+          {
+            "question": "Anong panghalip pananong ang ginagamit sa pagtatanong tungkol sa TAO?",
+            "options": [
+              "Ano",
+              "Sino",
+              "Saan",
+              "Kailan"
+            ],
+            "correct_answer": "Sino"
+          },
+          {
+            "question": "\"___ ipinanganak si Jose Rizal?\" Kung petsa ang sagot, anong pananong ang angkop?",
+            "options": [
+              "Kailan",
+              "Saan",
+              "Sino",
+              "Paano"
+            ],
+            "correct_answer": "Kailan"
+          },
+          {
+            "question": "\"___ ang halaga ng aklat na ito?\"",
+            "options": [
+              "Ilan",
+              "Magkano",
+              "Kanino",
+              "Alin"
+            ],
+            "correct_answer": "Magkano"
+          },
+          {
+            "question": "Aling salita ang panghalip panaklaw?",
+            "options": [
+              "sino",
+              "bakit",
+              "lahat",
+              "saan"
+            ],
+            "correct_answer": "lahat"
+          },
+          {
+            "question": "\"Sinuman ay puwedeng tumulong sa kapuwa.\" Anong uri ng panghalip ang \"sinuman\"?",
+            "options": [
+              "pananong",
+              "panaklaw",
+              "panao",
+              "pamatlig"
+            ],
+            "correct_answer": "panaklaw"
+          },
+          {
+            "question": "\"___ ka pumunta noong bakasyon?\" Kung lugar ang sagot, anong pananong ang angkop?",
+            "options": [
+              "Kailan",
+              "Saan",
+              "Bakit",
+              "Sino"
+            ],
+            "correct_answer": "Saan"
+          },
+          {
+            "question": "Alin ang tamang tanong kung ang sagot ay \"Dahil umuulan\"?",
+            "options": [
+              "Sino ang umuwi nang maaga?",
+              "Bakit ka umuwi nang maaga?",
+              "Saan ka umuwi nang maaga?",
+              "Ilan ang umuwi nang maaga?"
+            ],
+            "correct_answer": "Bakit ka umuwi nang maaga?"
+          },
+          {
+            "question": "\"___ sa dalawang damit ang gusto mo?\"",
+            "options": [
+              "Alin",
+              "Sino",
+              "Kailan",
+              "Saan"
+            ],
+            "correct_answer": "Alin"
+          },
+          {
+            "question": "Aling pangungusap ang gumagamit ng panghalip panaklaw?",
+            "options": [
+              "Sino ang bayani mo?",
+              "Ano ang dala mo?",
+              "Lahat kami ay nagsaya.",
+              "Saan ka nakatira?"
+            ],
+            "correct_answer": "Lahat kami ay nagsaya."
+          },
+          {
+            "question": "\"___ ang lapis na ito?\" Kung may-ari ang tinatanong, alin ang angkop?",
+            "options": [
+              "Kanino",
+              "Magkano",
+              "Paano",
+              "Bakit"
+            ],
+            "correct_answer": "Kanino"
+          },
+          {
+            "question": "Sumusulat ka ng talambuhay ni Gabriela Silang. Aling tanong ang makatutulong para malaman ang ginawa niya?",
+            "options": [
+              "Magkano ang kaniyang baon?",
+              "Ano ang kaniyang ipinaglaban?",
+              "Ilan ang kaniyang sapatos?",
+              "Alin ang paborito niyang kulay?"
+            ],
+            "correct_answer": "Ano ang kaniyang ipinaglaban?"
+          },
+          {
+            "question": "\"Hindi ko malilimutan ang aral na ito ___.\" Anong panghalip panaklaw ang angkop?",
+            "options": [
+              "kailanman",
+              "kanino",
+              "saan",
+              "magkano"
+            ],
+            "correct_answer": "kailanman"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ☀️ Science — Sound, Light and Heat Energy\n\nWelcome back to **Term 3, Week 1**! Last term we explored forces and magnets. Now let's explore **energy**. ⚡\n\n## ⚡ What Is Energy?\n**Energy** is something that can **cause change**: it can make things move, light up, warm up or make noise.\n\n## 💡 Light Energy\n- **Sources**: the **Sun**, light bulbs, flashlights, fire, fireflies\n- **Uses**: helps us **see**, helps plants make food\n\n## 🔊 Sound Energy\n- Sound is made when something **vibrates** (moves back and forth quickly).\n- **Sources**: a drum, a guitar string, our **vocal cords**, a bell\n- **Uses**: talking, music, alarms and warnings\n\n## 🔥 Heat Energy\n- **Sources**: the **Sun**, a stove, fire, and **rubbing** your hands together (friction)\n- **Uses**: cooking, drying clothes, keeping warm\n\n## ⚠️ Safety\nNever look straight at the Sun. Very **loud** sounds can hurt our ears. Hot objects can **burn**.\n\n**Key words:** energy, light, sound, heat, vibrate, source",
+        "quiz": [
+          {
+            "question": "What is energy?",
+            "options": [
+              "something that causes change",
+              "a kind of rock or soil",
+              "a color of light",
+              "the weight of a heavy object"
+            ],
+            "correct_answer": "something that causes change"
+          },
+          {
+            "question": "What is the main natural source of light and heat on Earth?",
+            "options": [
+              "the Moon",
+              "the Sun",
+              "the clouds",
+              "the ocean"
+            ],
+            "correct_answer": "the Sun"
+          },
+          {
+            "question": "How is sound made?",
+            "options": [
+              "when things get hotter",
+              "when things vibrate",
+              "when things are colorful",
+              "when things stop moving"
+            ],
+            "correct_answer": "when things vibrate"
+          },
+          {
+            "question": "You rub your hands together quickly. What do you feel?",
+            "options": [
+              "cold",
+              "heat",
+              "light",
+              "wetness"
+            ],
+            "correct_answer": "heat"
+          },
+          {
+            "question": "Which one gives off BOTH light and heat?",
+            "options": [
+              "a candle flame",
+              "a guitar",
+              "a mirror",
+              "a glass window"
+            ],
+            "correct_answer": "a candle flame"
+          },
+          {
+            "question": "Which is a source of sound energy?",
+            "options": [
+              "a flashlight",
+              "a ringing bell",
+              "a hot stove",
+              "a firefly"
+            ],
+            "correct_answer": "a ringing bell"
+          },
+          {
+            "question": "How do plants use light energy?",
+            "options": [
+              "to make their own food",
+              "to make loud sounds",
+              "to keep insects away",
+              "to grow under the ground"
+            ],
+            "correct_answer": "to make their own food"
+          },
+          {
+            "question": "Which use of heat energy happens at home?",
+            "options": [
+              "reading at night",
+              "cooking rice",
+              "ringing the doorbell",
+              "watching TV shows"
+            ],
+            "correct_answer": "cooking rice"
+          },
+          {
+            "question": "Why should you NOT look straight at the Sun?",
+            "options": [
+              "It can hurt your eyes",
+              "It makes you sleepy",
+              "It makes the Sun dim",
+              "It is too far away to see well"
+            ],
+            "correct_answer": "It can hurt your eyes"
+          },
+          {
+            "question": "You put your hand on a guitar string while it plays. The sound stops. Why?",
+            "options": [
+              "The string got hotter",
+              "The string stopped vibrating",
+              "The string became lighter",
+              "The string changed color"
+            ],
+            "correct_answer": "The string stopped vibrating"
+          },
+          {
+            "question": "Wet clothes dry faster under the Sun. Which energy helps most?",
+            "options": [
+              "sound energy",
+              "heat energy",
+              "magnet energy",
+              "light only"
+            ],
+            "correct_answer": "heat energy"
+          },
+          {
+            "question": "Which safety rule is about sound energy?",
+            "options": [
+              "Use a mitt for hot pots",
+              "Turn down very loud music",
+              "Wear a hat under the Sun",
+              "Turn off unused lights"
+            ],
+            "correct_answer": "Turn down very loud music"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 💰 Araling Panlipunan — Ang Pambansang Badyet\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Natutunan natin ang mga **serbisyo ng pamahalaan**. Pero saan nanggagaling ang pera para rito? 🤔\n\n## 📒 Ano ang Badyet?\nAng **badyet** ay **plano** kung paano gagastusin ang pera. Ang **pambansang badyet** ang plano ng pamahalaan para sa buong taon.\n\n## 🪙 Saan Nanggagaling ang Pera?\nPangunahing galing sa **buwis** na ibinabayad ng mga **mamamayan** at **negosyo**.\n\n## 🏛️ Paano Ginagawa ang Badyet?\n1. **Inihahanda** ng sangay ng **ehekutibo** sa pamumuno ng **Pangulo**.\n2. **Pinag-aaralan at inaaprubahan** ng **Kongreso** (Senado at Kapulungan ng mga Kinatawan).\n3. **Nilalagdaan** ng **Pangulo** para maging batas.\n\n## 🏫 Saan Ito Napupunta?\n- **Edukasyon** — mga paaralan at guro (ito ang may **pinakamalaking** bahagi)\n- **Kalusugan** — ospital at bakuna\n- **Imprastraktura** — daan, tulay, paliparan\n- **Kaligtasan** — pulis at sundalo\n\n**Mahahalagang salita:** badyet, buwis, Kongreso, imprastraktura",
+        "quiz": [
+          {
+            "question": "Ano ang pambansang badyet?",
+            "options": [
+              "Plano ng paggastos ng pamahalaan",
+              "Listahan ng mga bayani ng bansa",
+              "Mapa ng mga lalawigan sa bansa",
+              "Awit tungkol sa ating watawat"
+            ],
+            "correct_answer": "Plano ng paggastos ng pamahalaan"
+          },
+          {
+            "question": "Saan pangunahing nanggagaling ang pera ng pamahalaan?",
+            "options": [
+              "sa buwis",
+              "sa laro",
+              "sa ulan",
+              "sa ilog"
+            ],
+            "correct_answer": "sa buwis"
+          },
+          {
+            "question": "Aling sangay ng pamahalaan ang nag-aaprubahan ng pambansang badyet?",
+            "options": [
+              "Hudikatura",
+              "Lehislatura o Kongreso",
+              "Mga barangay",
+              "Mga paaralan"
+            ],
+            "correct_answer": "Lehislatura o Kongreso"
+          },
+          {
+            "question": "Sino ang lumalagda sa badyet para ito ay maging batas?",
+            "options": [
+              "ang Pangulo",
+              "ang punong-guro",
+              "ang kapitan",
+              "ang hukom"
+            ],
+            "correct_answer": "ang Pangulo"
+          },
+          {
+            "question": "Aling serbisyo ang karaniwang may pinakamalaking bahagi ng badyet?",
+            "options": [
+              "edukasyon",
+              "palaro at piyesta",
+              "paglalakbay ng mga pinuno",
+              "pagpapaganda ng plaza"
+            ],
+            "correct_answer": "edukasyon"
+          },
+          {
+            "question": "Ang pagpapagawa ng daan at tulay ay bahagi ng anong serbisyo?",
+            "options": [
+              "kalusugan",
+              "imprastraktura",
+              "edukasyon",
+              "kultura"
+            ],
+            "correct_answer": "imprastraktura"
+          },
+          {
+            "question": "Bakit mahalaga ang pagbabayad ng tamang buwis?",
+            "options": [
+              "Para may pondo ang serbisyo",
+              "Para yumaman ang iilan lamang",
+              "Para tumaas ang presyo ng bilihin",
+              "Para walang gumawa ng daan"
+            ],
+            "correct_answer": "Para may pondo ang serbisyo"
+          },
+          {
+            "question": "Saang serbisyo kabilang ang libreng bakuna sa health center?",
+            "options": [
+              "kaligtasan",
+              "kalusugan",
+              "imprastraktura",
+              "agrikultura"
+            ],
+            "correct_answer": "kalusugan"
+          },
+          {
+            "question": "Ano ang tamang ayos ng paggawa ng badyet?",
+            "options": [
+              "Kongreso → Pangulo → Ehekutibo",
+              "Ehekutibo → Kongreso → Pangulo",
+              "Pangulo → Hukom → Kongreso",
+              "Barangay → Paaralan → Pangulo"
+            ],
+            "correct_answer": "Ehekutibo → Kongreso → Pangulo"
+          },
+          {
+            "question": "May P100 ang isang pamilya: P40 sa pagkain, P30 sa pag-aaral, P20 sa bahay, P10 sa ipon. Saan napunta ang pinakamalaking bahagi?",
+            "options": [
+              "ipon",
+              "pag-aaral",
+              "pagkain",
+              "bahay"
+            ],
+            "correct_answer": "pagkain"
+          },
+          {
+            "question": "Paano nakatutulong sa iyo ang pambansang badyet bilang mag-aaral?",
+            "options": [
+              "May aklat at silid-aralan",
+              "May bagong laruan araw-araw",
+              "Wala itong kinalaman sa akin",
+              "Mas mahaba ang bakasyon"
+            ],
+            "correct_answer": "May aklat at silid-aralan"
+          },
+          {
+            "question": "Bilang batang mamamayan, paano ka makatutulong sa wastong paggamit ng pondo ng bayan?",
+            "options": [
+              "Sirain ang pampublikong gamit",
+              "Ingatan ang gamit ng paaralan",
+              "Sayangin ang tubig sa paaralan",
+              "Iwan na bukas ang mga ilaw"
+            ],
+            "correct_answer": "Ingatan ang gamit ng paaralan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📊 EPP (ICT) — Entering and Sorting Data in a Spreadsheet\n\nWelcome back to **Term 3, Week 1**! Last term we peeked at spreadsheets. Now let's **type in** data and **sort** it like a pro. 🗂️\n\n## 🧱 Parts of a Spreadsheet\n- **Columns** go **up and down** and are named with **letters** (A, B, C…)\n- **Rows** go **across** and are named with **numbers** (1, 2, 3…)\n- A **cell** is the box where a column and a row meet.\n- A **cell address** names a cell: **B3** = column **B**, row **3**.\n\n## ⌨️ Entering Data\n- Click a cell, type, then press **Enter** (moves down) or **Tab** (moves right).\n- Put **labels** (headings) in **row 1**, like *Name* and *Score*.\n\n## 🔃 Sorting Data\n- **A → Z**: puts words in **alphabetical order**\n- **Smallest → Largest**: puts numbers in **increasing order**\n- **Largest → Smallest**: shows the **highest** first\n- Select the **whole table** before sorting so each name stays with its score!\n\n## 💡 Example\nSort a class quiz table **Largest → Smallest** by Score to see the top scorers.\n\n**Key words:** spreadsheet, cell, row, column, cell address, sort",
+        "quiz": [
+          {
+            "question": "In a spreadsheet, columns are named with ___.",
+            "options": [
+              "numbers",
+              "letters",
+              "colors",
+              "pictures"
+            ],
+            "correct_answer": "letters"
+          },
+          {
+            "question": "What is a cell?",
+            "options": [
+              "a whole page of data",
+              "where a row and column meet",
+              "the name of the file",
+              "a type of chart"
+            ],
+            "correct_answer": "where a row and column meet"
+          },
+          {
+            "question": "What does the cell address C5 mean?",
+            "options": [
+              "row C, column 5",
+              "column C, row 5",
+              "5 cells in column C",
+              "the 5th chart"
+            ],
+            "correct_answer": "column C, row 5"
+          },
+          {
+            "question": "You type a name in a cell. Which key moves you to the cell BELOW?",
+            "options": [
+              "Tab",
+              "Enter",
+              "Shift",
+              "Esc"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Which row is best for labels like \"Name\" and \"Score\"?",
+            "options": [
+              "row 1",
+              "row 10",
+              "the last row",
+              "any empty row"
+            ],
+            "correct_answer": "row 1"
+          },
+          {
+            "question": "Sorting names A → Z puts them in ___ order.",
+            "options": [
+              "random",
+              "alphabetical",
+              "reverse",
+              "size"
+            ],
+            "correct_answer": "alphabetical"
+          },
+          {
+            "question": "You want the highest score at the TOP. Which sort do you choose?",
+            "options": [
+              "Smallest → Largest",
+              "Largest → Smallest",
+              "A → Z",
+              "Z → A"
+            ],
+            "correct_answer": "Largest → Smallest"
+          },
+          {
+            "question": "Rows in a spreadsheet run ___.",
+            "options": [
+              "up and down",
+              "across",
+              "in circles",
+              "diagonally"
+            ],
+            "correct_answer": "across"
+          },
+          {
+            "question": "Why should you select the WHOLE table before sorting by score?",
+            "options": [
+              "So each name stays with its score",
+              "So the font becomes bigger",
+              "So the file saves faster",
+              "So the colors change"
+            ],
+            "correct_answer": "So each name stays with its score"
+          },
+          {
+            "question": "Scores 7, 10, 4 are sorted Smallest → Largest. What is the order?",
+            "options": [
+              "10, 7, 4",
+              "4, 7, 10",
+              "7, 4, 10",
+              "4, 10, 7"
+            ],
+            "correct_answer": "4, 7, 10"
+          },
+          {
+            "question": "Names in A2 to A4 are Lito, Ana, Mia. After sorting A → Z, which name is in A2?",
+            "options": [
+              "Ana",
+              "Lito",
+              "Mia",
+              "It stays empty"
+            ],
+            "correct_answer": "Ana"
+          },
+          {
+            "question": "Which job is a spreadsheet BEST for?",
+            "options": [
+              "drawing a portrait",
+              "recording class scores",
+              "writing a long story",
+              "recording a song"
+            ],
+            "correct_answer": "recording class scores"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 📏 EPP (IA) — Sistema ng Pagsukat: English at Metric\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Bago tayo gumuhit o gumawa ng proyekto, kailangan nating **sumukat nang tama**. 📐\n\n## 🌍 Dalawang Sistema ng Pagsukat\n**1. Metric System** (ginagamit sa karamihan ng bansa)\n- **milimetro (mm)**, **sentimetro (cm)**, **metro (m)**\n- **10 mm = 1 cm** · **100 cm = 1 m**\n\n**2. English System**\n- **pulgada (inch, in)**, **talampakan (foot, ft)**, **yarda (yard, yd)**\n- **12 pulgada = 1 talampakan** · **3 talampakan = 1 yarda**\n\n## 🔁 Pagpapalit (Unit Conversion)\n- **1 pulgada = 2.54 cm**\n- **1 metro ≈ 39.37 pulgada**\n- Halimbawa: **2 pulgada = 2 × 2.54 = 5.08 cm**\n\n## 📏 Pagbasa ng Gradwasyon\nSa ruler, ang **mahahabang guhit** ay sentimetro at ang **maiikling guhit** sa pagitan ay milimetro.\n\n## ✅ Tip\nLaging magsimula sa **zero (0)** ng ruler, at tumingin nang **diretso** sa guhit.\n\n**Mahahalagang salita:** metric, English, sentimetro, pulgada, gradwasyon",
+        "quiz": [
+          {
+            "question": "Ilang sentimetro ang nasa isang metro?",
+            "options": [
+              "10",
+              "100",
+              "1,000",
+              "12"
+            ],
+            "correct_answer": "100"
+          },
+          {
+            "question": "Ilang pulgada ang nasa isang talampakan?",
+            "options": [
+              "10",
+              "3",
+              "12",
+              "100"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "Aling yunit ang kabilang sa Metric System?",
+            "options": [
+              "pulgada",
+              "talampakan",
+              "sentimetro",
+              "yarda"
+            ],
+            "correct_answer": "sentimetro"
+          },
+          {
+            "question": "Aling yunit ang kabilang sa English System?",
+            "options": [
+              "metro",
+              "milimetro",
+              "pulgada",
+              "sentimetro"
+            ],
+            "correct_answer": "pulgada"
+          },
+          {
+            "question": "Ilang milimetro ang nasa 1 sentimetro?",
+            "options": [
+              "10",
+              "100",
+              "12",
+              "2.54"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "Ang 1 pulgada ay katumbas ng ilang sentimetro?",
+            "options": [
+              "1.00 cm",
+              "2.54 cm",
+              "10.0 cm",
+              "12.0 cm"
+            ],
+            "correct_answer": "2.54 cm"
+          },
+          {
+            "question": "Ilang talampakan ang nasa isang yarda?",
+            "options": [
+              "3",
+              "12",
+              "10",
+              "100"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Ilang sentimetro ang 2 pulgada?",
+            "options": [
+              "4.54 cm",
+              "5.08 cm",
+              "2.54 cm",
+              "24 cm"
+            ],
+            "correct_answer": "5.08 cm"
+          },
+          {
+            "question": "Saan dapat magsimula ang pagsukat sa ruler?",
+            "options": [
+              "sa numero 1",
+              "sa zero (0)",
+              "kahit saan",
+              "sa dulo ng ruler"
+            ],
+            "correct_answer": "sa zero (0)"
+          },
+          {
+            "question": "Ilang pulgada ang 3 talampakan?",
+            "options": [
+              "15",
+              "30",
+              "36",
+              "24"
+            ],
+            "correct_answer": "36"
+          },
+          {
+            "question": "Sinukat ni Lino ang mesa: 150 cm. Ilang metro ito?",
+            "options": [
+              "15 m",
+              "1.5 m",
+              "0.15 m",
+              "150 m"
+            ],
+            "correct_answer": "1.5 m"
+          },
+          {
+            "question": "Bakit mahalaga ang tamang pagsukat sa paggawa ng proyekto?",
+            "options": [
+              "Para magkasya nang tama ang mga piyesa",
+              "Para mas mabilis matapos kahit mali",
+              "Para gumamit ng mas maraming materyales",
+              "Para hindi na kailangan ng plano"
+            ],
+            "correct_answer": "Para magkasya nang tama ang mga piyesa"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ♿ GMRC — Pagkilala sa mga Taong May Kapansanan (PWD)\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Kilalanin at pahalagahan natin ang mga **Persons with Disability (PWD)** sa ating pamayanan. 💙\n\n## 🙋 Sino ang mga PWD?\nSila ang mga taong may **kapansanan** sa paningin, pandinig, pagsasalita, paggalaw o pag-iisip. Sila ay **kapuwa** natin na may parehong **dangal** at **karapatan**.\n\n## 🌟 Ang Kanilang mga Ambag\n- Maraming PWD ang mahusay na **guro**, **atleta**, **pintor**, **musikero** at **manggagawa**.\n- Ipinapakita nila na ang **sipag at tiyaga** ay mas malakas kaysa sa anumang hadlang.\n\n## 🤝 Paano Tayo Makatutulong?\n- **Igalang** sila at huwag tuksuhin\n- **Magtanong muna**: \"Kailangan mo ba ng tulong?\"\n- Huwag harangan ang **rampa** at mga upuang para sa PWD\n- **Isali** sila sa laro at gawain\n\n## 🙏 Pagpapahalaga: Mapagpasalamat\nMagpasalamat sa kanilang **halimbawa** ng tapang at tiyaga, at gamitin ito bilang **gabay** sa ating mga pasiya.\n\n**Mahahalagang salita:** PWD, kapansanan, dangal, paggalang, mapagpasalamat",
+        "quiz": [
+          {
+            "question": "Ano ang ibig sabihin ng PWD?",
+            "options": [
+              "Persons with Disability",
+              "People Who Dance",
+              "Pupils with Diplomas",
+              "Police Watch Department"
+            ],
+            "correct_answer": "Persons with Disability"
+          },
+          {
+            "question": "Ano ang tamang pakikitungo sa mga PWD?",
+            "options": [
+              "Tuksuhin at pagtawanan sila",
+              "Igalang at ituring na kapuwa",
+              "Iwasan at huwag kausapin",
+              "Kaawaan lamang mula sa malayo"
+            ],
+            "correct_answer": "Igalang at ituring na kapuwa"
+          },
+          {
+            "question": "May kaklase kang naka-wheelchair. Bago tumulong, ano ang dapat mong gawin?",
+            "options": [
+              "Itulak agad ang wheelchair",
+              "Magtanong muna kung kailangan niya",
+              "Hayaan na lang siya palagi",
+              "Tawagin ang lahat ng kaklase para manood"
+            ],
+            "correct_answer": "Magtanong muna kung kailangan niya"
+          },
+          {
+            "question": "Para kanino ang rampa sa pasukan ng paaralan?",
+            "options": [
+              "para sa naka-wheelchair",
+              "para sa mga bisikleta lang",
+              "para sa paglalaro ng bata",
+              "para sa mga paninda"
+            ],
+            "correct_answer": "para sa naka-wheelchair"
+          },
+          {
+            "question": "Ano ang ipinapakita ng mga PWD na nagtatagumpay sa kanilang larangan?",
+            "options": [
+              "Na madali ang lahat ng bagay",
+              "Na mahalaga ang sipag at tiyaga",
+              "Na dapat silang kaawaan lang",
+              "Na hindi na kailangan ng tulong"
+            ],
+            "correct_answer": "Na mahalaga ang sipag at tiyaga"
+          },
+          {
+            "question": "Alin ang HINDI magandang gawin sa PWD?",
+            "options": [
+              "Isali sila sa laro",
+              "Gayahin ang kanilang kilos",
+              "Kausapin nang magalang",
+              "Tulungan kung kailangan"
+            ],
+            "correct_answer": "Gayahin ang kanilang kilos"
+          },
+          {
+            "question": "Anong pagpapahalaga ang ipinapakita kapag nagpapasalamat tayo sa halimbawa ng mga PWD?",
+            "options": [
+              "mapagpasalamat",
+              "mapagmataas sa iba",
+              "mainggitin",
+              "madamot"
+            ],
+            "correct_answer": "mapagpasalamat"
+          },
+          {
+            "question": "Nakita mong may nakaparadang motor sa rampa ng PWD. Ano ang nararapat?",
+            "options": [
+              "Hayaan dahil wala namang dumadaan",
+              "Ipaalam sa nakatatanda o guwardiya",
+              "Paglaruan ang nakaparadang motor",
+              "Iparada rin ang bisikleta mo roon"
+            ],
+            "correct_answer": "Ipaalam sa nakatatanda o guwardiya"
+          },
+          {
+            "question": "Paano makikipag-usap nang mas mabuti sa kaibigang bingi?",
+            "options": [
+              "Sumigaw nang malakas",
+              "Gumamit ng sulat o senyas",
+              "Tumalikod habang nagsasalita",
+              "Huwag na lang siyang kausapin"
+            ],
+            "correct_answer": "Gumamit ng sulat o senyas"
+          },
+          {
+            "question": "Ang mga PWD ay may parehong ___ tulad ng ibang tao.",
+            "options": [
+              "dangal at karapatan",
+              "kulay at taas",
+              "pangalan at edad",
+              "damit at sapatos"
+            ],
+            "correct_answer": "dangal at karapatan"
+          },
+          {
+            "question": "May bagong kaklase kang bulag. Paano mo siya matutulungan sa unang araw?",
+            "options": [
+              "Ilarawan ang silid at gabayan siya",
+              "Ilipat ang mga upuan nang tahimik",
+              "Iwan siya para matuto nang mag-isa",
+              "Sabihan ang iba na lumayo sa kaniya"
+            ],
+            "correct_answer": "Ilarawan ang silid at gabayan siya"
+          },
+          {
+            "question": "Paano magagamit na gabay ang halimbawa ng isang PWD na atleta?",
+            "options": [
+              "Hindi na ako magsisikap",
+              "Magsisikap ako kahit mahirap",
+              "Susuko ako kapag may hadlang",
+              "Maiinggit ako sa kaniya"
+            ],
+            "correct_answer": "Magsisikap ako kahit mahirap"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎵 MAPEH (Music) — Form and Texture in Celebration Music\n\nWelcome back to **Term 3, Week 1**! Songs at fiestas and celebrations are fun to sing. Let's learn how they are **built** (form) and how **full** they sound (texture). 🎶\n\n## 🏗️ Form: How a Song Is Built\n- **Strophic form** — every verse uses the **same melody**, only the words change. Many folk songs like **\"Leron, Leron Sinta\"** work this way.\n- **Free form** — the music **keeps changing** and does not repeat a set pattern, like some chants or a story told in music.\n\n## 🧶 Texture: How Full the Music Sounds\n- **Thin texture** — **few** sounds at once, like **one singer** with no instruments\n- **Thick texture** — **many** layers at once, like a **rondalla** playing while a **choir** sings\n\n## 🎧 Listening Tip\nCount the layers: one voice? Many voices? Instruments too? More layers = **thicker** texture.\n\n## 🎉 At Celebrations\nA fiesta band with drums, brass and singers makes a **thick** texture. A lullaby sung softly by Nanay has a **thin** texture.\n\n**Key words:** form, strophic, free form, texture, thin, thick",
+        "quiz": [
+          {
+            "question": "What do we call a song where every verse uses the same melody?",
+            "options": [
+              "free form",
+              "strophic form",
+              "thin texture",
+              "thick texture"
+            ],
+            "correct_answer": "strophic form"
+          },
+          {
+            "question": "Which music has a THIN texture?",
+            "options": [
+              "one child singing alone",
+              "a choir with a full band",
+              "a marching band at a fiesta",
+              "a rondalla with many singers"
+            ],
+            "correct_answer": "one child singing alone"
+          },
+          {
+            "question": "Which music has a THICK texture?",
+            "options": [
+              "a soft solo whistle",
+              "Nanay humming a lullaby",
+              "a choir with a rondalla",
+              "one flute playing alone"
+            ],
+            "correct_answer": "a choir with a rondalla"
+          },
+          {
+            "question": "In free form music, the melody ___.",
+            "options": [
+              "repeats every verse",
+              "keeps changing",
+              "is always slow",
+              "has no sound"
+            ],
+            "correct_answer": "keeps changing"
+          },
+          {
+            "question": "What does \"texture\" describe in music?",
+            "options": [
+              "how loud the song is",
+              "how many layers of sound",
+              "how long the song is",
+              "how fast the beat goes"
+            ],
+            "correct_answer": "how many layers of sound"
+          },
+          {
+            "question": "A song has 3 verses with new words, but the tune never changes. What is its form?",
+            "options": [
+              "free form",
+              "strophic",
+              "round",
+              "no form"
+            ],
+            "correct_answer": "strophic"
+          },
+          {
+            "question": "A singer is joined by guitars, drums and a choir. What happens to the texture?",
+            "options": [
+              "It gets thinner",
+              "It gets thicker",
+              "It stays exactly the same",
+              "It disappears"
+            ],
+            "correct_answer": "It gets thicker"
+          },
+          {
+            "question": "What does \"form\" describe in music?",
+            "options": [
+              "how the song is built",
+              "how loud the singer is",
+              "what instrument is used",
+              "what color the notes are"
+            ],
+            "correct_answer": "how the song is built"
+          },
+          {
+            "question": "Which is the BEST way to find the texture of a song?",
+            "options": [
+              "Count the layers of sound",
+              "Count the words in the title",
+              "Check the song's length",
+              "Look at the singer's clothes"
+            ],
+            "correct_answer": "Count the layers of sound"
+          },
+          {
+            "question": "Why do many folk songs use strophic form?",
+            "options": [
+              "The same tune is easy to remember",
+              "The tune is always very difficult",
+              "There are no words to sing",
+              "They are only played by drums"
+            ],
+            "correct_answer": "The same tune is easy to remember"
+          },
+          {
+            "question": "A fiesta band plays with drums, trumpets and many singers. Which word describes it?",
+            "options": [
+              "thin",
+              "thick",
+              "silent",
+              "solo"
+            ],
+            "correct_answer": "thick"
+          },
+          {
+            "question": "A storyteller chants a legend and the music changes with each part of the story. What form is this closest to?",
+            "options": [
+              "strophic form",
+              "free form",
+              "thin texture",
+              "a round"
+            ],
+            "correct_answer": "free form"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Recount**: what happened (past tense, time words)\n- **Procedure**: how to do it (materials, commands)\n- **Description**: what it is like (adjectives, senses)\n\nGreat reading this week! 🌟",
+        "quiz": [
+          {
+            "question": "\"Yesterday, our class visited the museum.\" Which text type does this begin?",
+            "options": [
+              "procedure",
+              "description",
+              "recount",
+              "recipe"
+            ],
+            "correct_answer": "recount"
+          },
+          {
+            "question": "Which sentence belongs in a procedure?",
+            "options": [
+              "The kite was red and blue.",
+              "We flew our kite last May.",
+              "Tie the string to the frame.",
+              "My kite flew very high."
+            ],
+            "correct_answer": "Tie the string to the frame."
+          },
+          {
+            "question": "Which text type answers \"What is it like?\"",
+            "options": [
+              "recount",
+              "procedure",
+              "description",
+              "timeline of events"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "Which time word is common in recounts?",
+            "options": [
+              "afterwards",
+              "carefully done",
+              "beautiful",
+              "measure"
+            ],
+            "correct_answer": "afterwards"
+          },
+          {
+            "question": "What do procedures use to tell the reader what to do?",
+            "options": [
+              "past-tense verbs",
+              "commands",
+              "rhyming words",
+              "dialogue"
+            ],
+            "correct_answer": "commands"
+          },
+          {
+            "question": "\"The sampaguita is small, white and sweet-smelling.\" Which text type is this?",
+            "options": [
+              "recount",
+              "procedure",
+              "description",
+              "letter"
+            ],
+            "correct_answer": "description"
+          },
+          {
+            "question": "Which part usually comes FIRST in a procedure?",
+            "options": [
+              "the ending",
+              "the materials needed",
+              "the writer's feelings",
+              "a funny story"
+            ],
+            "correct_answer": "the materials needed"
+          },
+          {
+            "question": "You want to tell your pen pal about your Christmas party. Which text type fits?",
+            "options": [
+              "a procedure",
+              "a recount",
+              "a description",
+              "a list of rules"
+            ],
+            "correct_answer": "a recount"
+          },
+          {
+            "question": "Which sentence is written in the past tense?",
+            "options": [
+              "We sing the anthem.",
+              "We sang the anthem.",
+              "We will sing the anthem.",
+              "Sing the anthem."
+            ],
+            "correct_answer": "We sang the anthem."
+          },
+          {
+            "question": "A text says \"Step 1, Step 2, Step 3.\" What kind of text is it MOST likely?",
+            "options": [
+              "recount",
+              "description",
+              "procedure",
+              "poem"
+            ],
+            "correct_answer": "procedure"
+          },
+          {
+            "question": "Which detail would make a description stronger?",
+            "options": [
+              "First, we left home.",
+              "Mix it for 2 to 3 minutes.",
+              "The drum was loud and deep.",
+              "Then we ate lunch."
+            ],
+            "correct_answer": "The drum was loud and deep."
+          },
+          {
+            "question": "A recount and a procedure both use order words. What is the main DIFFERENCE?",
+            "options": [
+              "A recount tells past events",
+              "A recount has no order words",
+              "A procedure tells past events",
+              "A procedure has no steps"
+            ],
+            "correct_answer": "A recount tells past events"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Find a pattern's **rule** by comparing neighbors\n- Commutative, associative, distributive, identity and zero properties\n- Use properties to make **mental math** easier\n\nGreat thinking this week! 🌟",
+        "quiz": [
+          {
+            "question": "What comes next? 4, 9, 14, 19, ___",
+            "options": [
+              "23",
+              "24",
+              "25",
+              "29"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "What is the rule? 1, 4, 16, 64",
+            "options": [
+              "add 3",
+              "multiply by 4",
+              "add 12",
+              "multiply by 3"
+            ],
+            "correct_answer": "multiply by 4"
+          },
+          {
+            "question": "What comes next? 81, 72, 63, ___",
+            "options": [
+              "53",
+              "55",
+              "54",
+              "45"
+            ],
+            "correct_answer": "54"
+          },
+          {
+            "question": "15 + 26 = 26 + ___",
+            "options": [
+              "26",
+              "41",
+              "15",
+              "11"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Which property is shown? 9 × 6 = 6 × 9",
+            "options": [
+              "associative",
+              "commutative",
+              "distributive",
+              "identity"
+            ],
+            "correct_answer": "commutative"
+          },
+          {
+            "question": "7 × 12 = 7 × 10 + 7 × ___",
+            "options": [
+              "12",
+              "7",
+              "10",
+              "2"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which number sentence shows the zero property of multiplication?",
+            "options": [
+              "58 × 1 = 58",
+              "58 + 0 = 58",
+              "58 × 0 = 0",
+              "58 − 58 = 1"
+            ],
+            "correct_answer": "58 × 0 = 0"
+          },
+          {
+            "question": "What comes next? 3, 6, 12, 24, ___",
+            "options": [
+              "30",
+              "36",
+              "27",
+              "48"
+            ],
+            "correct_answer": "48"
+          },
+          {
+            "question": "(3 + 8) + 2 = 3 + (8 + ___)",
+            "options": [
+              "3",
+              "2",
+              "11",
+              "13"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "What is the EASIEST way to find 5 × 19 × 2?",
+            "options": [
+              "(5 × 19) × 2",
+              "(5 × 2) × 19",
+              "5 + 19 + 2",
+              "(19 × 2) × 5"
+            ],
+            "correct_answer": "(5 × 2) × 19"
+          },
+          {
+            "question": "A pattern starts at 2. The rule is \"add 5\". What is the 5th number?",
+            "options": [
+              "17",
+              "22",
+              "27",
+              "20"
+            ],
+            "correct_answer": "22"
+          },
+          {
+            "question": "Which sentence is TRUE?",
+            "options": [
+              "10 − 4 = 4 − 10",
+              "10 ÷ 2 = 2 ÷ 10",
+              "10 × 4 = 4 × 10",
+              "10 − 0 = 0"
+            ],
+            "correct_answer": "10 × 4 = 4 × 10"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **Pananong**: sino, ano, saan, kailan, bakit, paano, ilan, magkano, alin, kanino\n- **Panaklaw**: lahat, sinuman, anuman, saanman, kailanman, alinman\n\nMagaling! 🌟",
+        "quiz": [
+          {
+            "question": "Anong pananong ang ginagamit kung PARAAN ang hinahanap na sagot?",
+            "options": [
+              "Paano",
+              "Kailan",
+              "Sino",
+              "Ilan"
+            ],
+            "correct_answer": "Paano"
+          },
+          {
+            "question": "\"___ ang kapatid mo?\" Kung bilang ang sagot, alin ang angkop?",
+            "options": [
+              "Magkano",
+              "Ilan",
+              "Kanino",
+              "Saan"
+            ],
+            "correct_answer": "Ilan"
+          },
+          {
+            "question": "Alin ang panghalip panaklaw?",
+            "options": [
+              "kailan",
+              "sinuman",
+              "paano",
+              "magkano"
+            ],
+            "correct_answer": "sinuman"
+          },
+          {
+            "question": "\"___ ang sumulat ng Noli Me Tangere?\"",
+            "options": [
+              "Ano",
+              "Saan",
+              "Sino",
+              "Kailan"
+            ],
+            "correct_answer": "Sino"
+          },
+          {
+            "question": "\"Handa akong tumulong ___ ka man pumunta.\" Anong panaklaw ang angkop?",
+            "options": [
+              "saanman",
+              "sino",
+              "magkano",
+              "bakit"
+            ],
+            "correct_answer": "saanman"
+          },
+          {
+            "question": "Alin ang tamang tanong kung ang sagot ay \"Sa Calamba, Laguna\"?",
+            "options": [
+              "Kailan ipinanganak si Rizal?",
+              "Saan ipinanganak si Rizal?",
+              "Bakit ipinanganak si Rizal?",
+              "Sino ang ipinanganak?"
+            ],
+            "correct_answer": "Saan ipinanganak si Rizal?"
+          },
+          {
+            "question": "\"Pawang masisipag ang mga magsasaka.\" Anong uri ng panghalip ang \"pawang\"?",
+            "options": [
+              "pananong",
+              "panaklaw",
+              "panao",
+              "paari"
+            ],
+            "correct_answer": "panaklaw"
+          },
+          {
+            "question": "\"___ sa mga prutas na ito ang hinog na?\"",
+            "options": [
+              "Kanino",
+              "Alin",
+              "Sino",
+              "Ilan"
+            ],
+            "correct_answer": "Alin"
+          },
+          {
+            "question": "\"___ ang bayad sa pamasahe?\" Kung halaga ang sagot, alin ang angkop?",
+            "options": [
+              "Ilan",
+              "Magkano",
+              "Alin",
+              "Kailan"
+            ],
+            "correct_answer": "Magkano"
+          },
+          {
+            "question": "Aling pangungusap ang may panghalip pananong?",
+            "options": [
+              "Lahat ay masaya.",
+              "Sinuman ay puwede.",
+              "Bakit ka malungkot?",
+              "Iba ang gusto ko."
+            ],
+            "correct_answer": "Bakit ka malungkot?"
+          },
+          {
+            "question": "Iniinterbyu mo ang isang guro para sa talambuhay. Aling tanong ang makakukuha ng DAHILAN?",
+            "options": [
+              "Kailan po kayo nagturo?",
+              "Bakit po kayo naging guro?",
+              "Saan po kayo nagturo?",
+              "Ilan po ang inyong estudyante?"
+            ],
+            "correct_answer": "Bakit po kayo naging guro?"
+          },
+          {
+            "question": "\"___ ay malugod na tinatanggap sa aming tahanan.\" Anong panaklaw ang angkop?",
+            "options": [
+              "Sinuman",
+              "Kanino",
+              "Magkano",
+              "Bakit"
+            ],
+            "correct_answer": "Sinuman"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Energy** causes change\n- **Light**: Sun, bulbs, fire · **Sound**: vibrations · **Heat**: Sun, stove, friction\n- Stay safe around bright light, loud sound and hot things\n\nYou're full of energy! 🌟",
+        "quiz": [
+          {
+            "question": "Which shows that energy causes change?",
+            "options": [
+              "Ice melts in the sun",
+              "A rock sits still",
+              "A book stays closed on a desk",
+              "A chair stays dry"
+            ],
+            "correct_answer": "Ice melts in the sun"
+          },
+          {
+            "question": "Which is a source of light energy?",
+            "options": [
+              "a drum",
+              "a flashlight",
+              "a pillow",
+              "a spoon"
+            ],
+            "correct_answer": "a flashlight"
+          },
+          {
+            "question": "What must happen for a bell to make a sound?",
+            "options": [
+              "It must get hot",
+              "It must vibrate",
+              "It must be painted",
+              "It must be wet"
+            ],
+            "correct_answer": "It must vibrate"
+          },
+          {
+            "question": "Which is a source of heat at home?",
+            "options": [
+              "a gas stove",
+              "a ruler",
+              "a pencil case",
+              "a bell"
+            ],
+            "correct_answer": "a gas stove"
+          },
+          {
+            "question": "What part of our body vibrates when we talk?",
+            "options": [
+              "our elbows and knees",
+              "our vocal cords",
+              "our knees",
+              "our toes"
+            ],
+            "correct_answer": "our vocal cords"
+          },
+          {
+            "question": "Which one gives off light but very little heat?",
+            "options": [
+              "a campfire",
+              "a firefly",
+              "a hot iron",
+              "a stove"
+            ],
+            "correct_answer": "a firefly"
+          },
+          {
+            "question": "Why do we wear dark sunglasses at the beach?",
+            "options": [
+              "to protect our eyes from strong light",
+              "to hear the waves better",
+              "to keep our feet warm",
+              "to make the sand cooler"
+            ],
+            "correct_answer": "to protect our eyes from strong light"
+          },
+          {
+            "question": "Which kind of energy does a radio mostly give us?",
+            "options": [
+              "heat",
+              "sound",
+              "magnetic",
+              "wind"
+            ],
+            "correct_answer": "sound"
+          },
+          {
+            "question": "You pull a rope fast through your hands. Your palms get warm. What caused this?",
+            "options": [
+              "sound energy",
+              "rubbing (friction)",
+              "light from the rope",
+              "the rope's color"
+            ],
+            "correct_answer": "rubbing (friction)"
+          },
+          {
+            "question": "Which is a use of LIGHT energy?",
+            "options": [
+              "drying fish",
+              "reading at night",
+              "ringing an alarm",
+              "boiling water"
+            ],
+            "correct_answer": "reading at night"
+          },
+          {
+            "question": "A loud siren hurts your ears. What can you do to stay safe?",
+            "options": [
+              "Cover your ears",
+              "Go closer to it",
+              "Shout at the siren",
+              "Close your eyes"
+            ],
+            "correct_answer": "Cover your ears"
+          },
+          {
+            "question": "A solar lamp charges in the day and glows at night. Which energy does it collect?",
+            "options": [
+              "sound energy",
+              "light from the Sun",
+              "heat from a kitchen stove",
+              "energy from wind"
+            ],
+            "correct_answer": "light from the Sun"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- Ang **pambansang badyet** ay plano ng paggastos ng pamahalaan\n- Galing ito sa **buwis**\n- Ehekutibo → **Kongreso** → **Pangulo**\n- Edukasyon, kalusugan, imprastraktura, kaligtasan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa perang ibinabayad ng mamamayan sa pamahalaan?",
+            "options": [
+              "sahod",
+              "buwis",
+              "baon",
+              "regalo"
+            ],
+            "correct_answer": "buwis"
+          },
+          {
+            "question": "Aling dalawang kapulungan ang bumubuo sa Kongreso?",
+            "options": [
+              "Senado at Kapulungan ng mga Kinatawan",
+              "Pangulo at Pangalawang Pangulo ng bansa",
+              "Korte Suprema at Senado",
+              "Kapitan at mga kagawad"
+            ],
+            "correct_answer": "Senado at Kapulungan ng mga Kinatawan"
+          },
+          {
+            "question": "Ang pagbili ng gamot para sa mga ospital ng bayan ay bahagi ng anong serbisyo?",
+            "options": [
+              "edukasyon",
+              "kalusugan",
+              "imprastraktura",
+              "turismo"
+            ],
+            "correct_answer": "kalusugan"
+          },
+          {
+            "question": "Sino ang nanguna sa paghahanda ng panukalang badyet?",
+            "options": [
+              "ang Pangulo at ehekutibo",
+              "ang mga mag-aaral sa paaralan",
+              "ang mga hukom",
+              "ang mga turista"
+            ],
+            "correct_answer": "ang Pangulo at ehekutibo"
+          },
+          {
+            "question": "Ang pagpapagawa ng bagong silid-aralan ay galing sa badyet para sa ___.",
+            "options": [
+              "kalusugan",
+              "edukasyon",
+              "kaligtasan",
+              "palakasan"
+            ],
+            "correct_answer": "edukasyon"
+          },
+          {
+            "question": "Ano ang mangyayari kung kulang ang buwis na nakokolekta?",
+            "options": [
+              "Mas maraming serbisyo para sa lahat",
+              "Kulang ang pondo sa serbisyo",
+              "Lalaki ang badyet",
+              "Walang magbabago"
+            ],
+            "correct_answer": "Kulang ang pondo sa serbisyo"
+          },
+          {
+            "question": "Ang pagbabantay ng pulis sa kalye ay bahagi ng anong serbisyo?",
+            "options": [
+              "kaligtasan",
+              "edukasyon",
+              "kalusugan",
+              "agrikultura"
+            ],
+            "correct_answer": "kaligtasan"
+          },
+          {
+            "question": "Bakit pinag-aaralan ng Kongreso ang badyet bago aprubahan?",
+            "options": [
+              "Para masigurong wasto ang gastos",
+              "Para matagalan ang pag-apruba",
+              "Para maging lihim ang badyet",
+              "Para walang pondo ang serbisyo"
+            ],
+            "correct_answer": "Para masigurong wasto ang gastos"
+          },
+          {
+            "question": "Alin ang halimbawa ng imprastraktura?",
+            "options": [
+              "isang bagong tulay",
+              "isang libreng bakuna",
+              "isang aklat-aralin",
+              "isang uniporme"
+            ],
+            "correct_answer": "isang bagong tulay"
+          },
+          {
+            "question": "May P200 ka: P80 pamasahe, P60 pagkain, P40 gamit sa paaralan, P20 ipon. Magkano ang natira kung susundin mo ito?",
+            "options": [
+              "P0",
+              "P20",
+              "P40",
+              "P60"
+            ],
+            "correct_answer": "P0"
+          },
+          {
+            "question": "Bakit mahalaga sa mamamayan na malaman kung saan napupunta ang badyet?",
+            "options": [
+              "Para mabantayan ang pera ng bayan",
+              "Para makahingi ng sariling pera",
+              "Para hindi na magbayad ng anumang buwis",
+              "Para makapagreklamo lang palagi"
+            ],
+            "correct_answer": "Para mabantayan ang pera ng bayan"
+          },
+          {
+            "question": "Alin ang mabuting halimbawa ng wastong paggamit ng pampublikong pondo?",
+            "options": [
+              "Daan na madaling masira",
+              "Matibay na paaralang ginamit nang maayos",
+              "Ospital na walang gamit",
+              "Tulay na hindi natapos"
+            ],
+            "correct_answer": "Matibay na paaralang ginamit nang maayos"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- Columns = **letters**, rows = **numbers**, cell address like **B3**\n- **Enter** moves down, **Tab** moves right\n- Sort **A → Z**, **Smallest → Largest**, **Largest → Smallest**\n\nSpreadsheet star! 🌟",
+        "quiz": [
+          {
+            "question": "In a spreadsheet, rows are named with ___.",
+            "options": [
+              "letters",
+              "numbers",
+              "emojis",
+              "colors"
+            ],
+            "correct_answer": "numbers"
+          },
+          {
+            "question": "What is the cell address of column A, row 7?",
+            "options": [
+              "7A",
+              "A7",
+              "AA7",
+              "A-row-7"
+            ],
+            "correct_answer": "A7"
+          },
+          {
+            "question": "Which key moves you to the cell on the RIGHT after typing?",
+            "options": [
+              "Enter",
+              "Tab",
+              "Shift",
+              "Delete"
+            ],
+            "correct_answer": "Tab"
+          },
+          {
+            "question": "Names sorted Z → A will start with a name beginning with ___.",
+            "options": [
+              "A",
+              "M",
+              "Z",
+              "any letter"
+            ],
+            "correct_answer": "Z"
+          },
+          {
+            "question": "Scores 15, 8, 12 are sorted Largest → Smallest. What is the order?",
+            "options": [
+              "8, 12, 15",
+              "15, 12, 8",
+              "12, 15, 8",
+              "15, 8, 12"
+            ],
+            "correct_answer": "15, 12, 8"
+          },
+          {
+            "question": "Where is cell D2?",
+            "options": [
+              "column 2, row D",
+              "column D, row 2",
+              "the 2nd sheet",
+              "the 4th file"
+            ],
+            "correct_answer": "column D, row 2"
+          },
+          {
+            "question": "What happens if you sort ONLY the Name column, not the Score column?",
+            "options": [
+              "Names and scores get mixed up",
+              "The scores get bigger",
+              "The file gets deleted",
+              "Nothing changes at all"
+            ],
+            "correct_answer": "Names and scores get mixed up"
+          },
+          {
+            "question": "Columns in a spreadsheet run ___.",
+            "options": [
+              "across",
+              "up and down",
+              "in circles",
+              "in zigzags"
+            ],
+            "correct_answer": "up and down"
+          },
+          {
+            "question": "Which data is BEST to sort A → Z?",
+            "options": [
+              "a list of pupils' names",
+              "a list of test scores",
+              "a list of heights",
+              "a list of prices"
+            ],
+            "correct_answer": "a list of pupils' names"
+          },
+          {
+            "question": "Your table has labels in row 1 and data in rows 2 to 6. How many pupils are listed?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "Which sort helps you find the LOWEST price first?",
+            "options": [
+              "Largest → Smallest",
+              "Smallest → Largest",
+              "Z → A",
+              "No sorting"
+            ],
+            "correct_answer": "Smallest → Largest"
+          },
+          {
+            "question": "Why put labels like \"Name\" and \"Score\" at the top of a table?",
+            "options": [
+              "So readers know what each column means",
+              "So the spreadsheet looks longer",
+              "So the numbers get bigger",
+              "So the computer turns off"
+            ],
+            "correct_answer": "So readers know what each column means"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 4)\n\n- **Metric**: mm, cm, m (10 mm = 1 cm, 100 cm = 1 m)\n- **English**: pulgada, talampakan, yarda (12 in = 1 ft, 3 ft = 1 yd)\n- **1 pulgada = 2.54 cm**\n\nMagaling sa pagsukat! 🌟",
+        "quiz": [
+          {
+            "question": "Aling yunit ang pinakamaliit?",
+            "options": [
+              "metro",
+              "sentimetro",
+              "milimetro",
+              "yarda"
+            ],
+            "correct_answer": "milimetro"
+          },
+          {
+            "question": "Ilang pulgada ang 2 talampakan?",
+            "options": [
+              "12",
+              "24",
+              "20",
+              "36"
+            ],
+            "correct_answer": "24"
+          },
+          {
+            "question": "Ilang sentimetro ang 3 metro?",
+            "options": [
+              "30",
+              "300",
+              "3,000",
+              "36"
+            ],
+            "correct_answer": "300"
+          },
+          {
+            "question": "Ilang milimetro ang 5 sentimetro?",
+            "options": [
+              "5",
+              "50",
+              "500",
+              "15"
+            ],
+            "correct_answer": "50"
+          },
+          {
+            "question": "Ilang talampakan ang 2 yarda?",
+            "options": [
+              "6",
+              "24",
+              "5",
+              "12"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Ilang sentimetro ang 10 pulgada?",
+            "options": [
+              "10 cm",
+              "25.4 cm",
+              "254 cm",
+              "12.54 cm"
+            ],
+            "correct_answer": "25.4 cm"
+          },
+          {
+            "question": "Sa ruler, ano ang ibig sabihin ng maiikling guhit sa pagitan ng mga numero ng sentimetro?",
+            "options": [
+              "milimetro",
+              "metro",
+              "yarda",
+              "talampakan"
+            ],
+            "correct_answer": "milimetro"
+          },
+          {
+            "question": "Alin ang mas mahaba: 1 metro o 1 yarda?",
+            "options": [
+              "1 metro",
+              "1 yarda",
+              "Magkasinghaba",
+              "Hindi masusukat"
+            ],
+            "correct_answer": "1 metro"
+          },
+          {
+            "question": "Anong sistema ng pagsukat ang gumagamit ng metro at sentimetro?",
+            "options": [
+              "English System",
+              "Metric System",
+              "Lumang Sistema",
+              "Sistemang Pandagat"
+            ],
+            "correct_answer": "Metric System"
+          },
+          {
+            "question": "Ang haba ng kahoy ay 2.5 m. Ilang sentimetro ito?",
+            "options": [
+              "25 cm",
+              "250 cm",
+              "2,500 cm",
+              "205 cm"
+            ],
+            "correct_answer": "250 cm"
+          },
+          {
+            "question": "Bakit dapat tumingin nang diretso sa guhit habang sumusukat?",
+            "options": [
+              "Para tama ang mababasang sukat",
+              "Para mabilis matapos ang trabaho",
+              "Para hindi mapagod ang mata",
+              "Para maganda ang litrato"
+            ],
+            "correct_answer": "Para tama ang mababasang sukat"
+          },
+          {
+            "question": "Kailangan mo ng 12 pulgadang kahoy, pero cm ang nasa ruler. Ilang sentimetro ang susukatin mo?",
+            "options": [
+              "12 cm",
+              "24 cm",
+              "30.48 cm",
+              "120 cm"
+            ],
+            "correct_answer": "30.48 cm"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Ang **PWD** ay may parehong **dangal at karapatan**\n- **Magtanong muna** bago tumulong, igalang at isali sila\n- Maging **mapagpasalamat** sa kanilang halimbawa ng tiyaga\n\nIpagpatuloy ang malasakit! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang dapat gawin kapag may kaklaseng PWD na gustong sumali sa laro?",
+            "options": [
+              "Huwag siyang isali",
+              "Isali at iangkop ang laro",
+              "Pagtawanan ang kaniyang kilos",
+              "Paupuin na lang siya"
+            ],
+            "correct_answer": "Isali at iangkop ang laro"
+          },
+          {
+            "question": "Alin ang nagpapakita ng paggalang sa PWD?",
+            "options": [
+              "Paggaya sa kanilang lakad",
+              "Pagbibigay ng upuan sa bus",
+              "Pagtingin nang matagal",
+              "Pagbulong tungkol sa kanila"
+            ],
+            "correct_answer": "Pagbibigay ng upuan sa bus"
+          },
+          {
+            "question": "Ang upuang may simbolo ng wheelchair sa jeep o bus ay para kanino?",
+            "options": [
+              "para sa PWD",
+              "para sa drayber",
+              "para sa bagahe",
+              "para sa pinakamaagang pasahero"
+            ],
+            "correct_answer": "para sa PWD"
+          },
+          {
+            "question": "Ano ang matututuhan natin sa mga PWD na nagtatagumpay?",
+            "options": [
+              "Na dapat sumuko agad",
+              "Na kaya ang pangarap sa tiyaga",
+              "Na swerte lang ang lahat",
+              "Na hindi mahalaga ang sipag at tiyaga"
+            ],
+            "correct_answer": "Na kaya ang pangarap sa tiyaga"
+          },
+          {
+            "question": "Paano mo matutulungan ang kaklaseng mahina ang paningin sa pagbasa?",
+            "options": [
+              "Basahin nang malakas para sa kaniya",
+              "Itago ang aklat niya",
+              "Pagtawanan ang kaniyang makapal na salamin",
+              "Hayaan siyang mahirapan"
+            ],
+            "correct_answer": "Basahin nang malakas para sa kaniya"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pagiging mapagpasalamat?",
+            "options": [
+              "Pagkilala sa kabutihang natanggap",
+              "Pagkainggit sa ibang tao",
+              "Pagmamataas sa sarili",
+              "Pagwawalang-bahala sa iba"
+            ],
+            "correct_answer": "Pagkilala sa kabutihang natanggap"
+          },
+          {
+            "question": "May tinutukso ang kaibigan mong may kapansanan. Ano ang gagawin mo?",
+            "options": [
+              "Sasali sa panunukso",
+              "Ipagtatanggol at sasamahan siya",
+              "Tatawa na lang nang tahimik sa gilid",
+              "Aalis at hindi papansin"
+            ],
+            "correct_answer": "Ipagtatanggol at sasamahan siya"
+          },
+          {
+            "question": "Bakit kailangang magtanong muna bago tumulong sa PWD?",
+            "options": [
+              "Para igalang ang kaniyang kagustuhan",
+              "Para matagalan ang pagtulong",
+              "Para makita ng maraming tao sa paligid",
+              "Para hindi na tumulong pa"
+            ],
+            "correct_answer": "Para igalang ang kaniyang kagustuhan"
+          },
+          {
+            "question": "Aling lugar ang dapat may rampa para sa mga naka-wheelchair?",
+            "options": [
+              "pasukan ng paaralan at ospital",
+              "itaas ng bubong",
+              "loob ng aparador",
+              "gitna ng ilog"
+            ],
+            "correct_answer": "pasukan ng paaralan at ospital"
+          },
+          {
+            "question": "Alin ang TAMANG pananaw tungkol sa PWD?",
+            "options": [
+              "Wala silang maitutulong",
+              "May kakayahan silang mag-ambag",
+              "Dapat silang itago lamang sa loob ng bahay",
+              "Hindi sila dapat mag-aral"
+            ],
+            "correct_answer": "May kakayahan silang mag-ambag"
+          },
+          {
+            "question": "Paano mo maipapakita ang malasakit sa kapitbahay na bulag na mamimili?",
+            "options": [
+              "Samahan siya sa tindahan kung gusto niya",
+              "Ilipat ang kaniyang tungkod",
+              "Hayaan siyang maligaw",
+              "Pagtawanan ang kaniyang lakad"
+            ],
+            "correct_answer": "Samahan siya sa tindahan kung gusto niya"
+          },
+          {
+            "question": "Ano ang pinakamainam na gawin para maging patas ang laro sa lahat?",
+            "options": [
+              "Iangkop ang tuntunin para makasali ang lahat",
+              "Ang malalakas lang ang pasalihin",
+              "Ang may kapansanan ay manood na lang sa gilid ng laro",
+              "Laging ipatalo ang ibang kalaro"
+            ],
+            "correct_answer": "Iangkop ang tuntunin para makasali ang lahat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- **Strophic**: same melody every verse · **Free form**: music keeps changing\n- **Thin texture**: few layers · **Thick texture**: many layers\n\nKeep the music going! 🌟",
+        "quiz": [
+          {
+            "question": "A song repeats the SAME tune for verse 1, 2 and 3. Which form is it?",
+            "options": [
+              "free form",
+              "strophic",
+              "thin",
+              "thick"
+            ],
+            "correct_answer": "strophic"
+          },
+          {
+            "question": "Which group makes the THICKEST texture?",
+            "options": [
+              "one guitar",
+              "a solo singer",
+              "a band with a choir",
+              "one hand clapping a beat"
+            ],
+            "correct_answer": "a band with a choir"
+          },
+          {
+            "question": "Which group makes a THIN texture?",
+            "options": [
+              "a full orchestra",
+              "a single flute",
+              "a fiesta brass band",
+              "a choir and drums"
+            ],
+            "correct_answer": "a single flute"
+          },
+          {
+            "question": "Music that keeps changing and does not repeat a set pattern is in ___.",
+            "options": [
+              "strophic form",
+              "free form",
+              "thick form",
+              "solo form"
+            ],
+            "correct_answer": "free form"
+          },
+          {
+            "question": "To find the texture of a song, what should you listen for?",
+            "options": [
+              "the number of sound layers",
+              "the name of the song's composer",
+              "how old the song is",
+              "the color of the stage"
+            ],
+            "correct_answer": "the number of sound layers"
+          },
+          {
+            "question": "A choir starts singing with one voice, then more voices join. The texture becomes ___.",
+            "options": [
+              "thinner",
+              "thicker",
+              "silent",
+              "slower"
+            ],
+            "correct_answer": "thicker"
+          },
+          {
+            "question": "Which is a good reason folk songs are easy to learn?",
+            "options": [
+              "They often repeat the same tune",
+              "They never have a melody",
+              "They are always very long",
+              "They change keys on every single line"
+            ],
+            "correct_answer": "They often repeat the same tune"
+          },
+          {
+            "question": "\"Form\" in music is about ___.",
+            "options": [
+              "how loud it is",
+              "how the music is built",
+              "who is singing",
+              "how fast it is"
+            ],
+            "correct_answer": "how the music is built"
+          },
+          {
+            "question": "Nanay softly hums a lullaby alone. Which word describes its texture?",
+            "options": [
+              "thick",
+              "thin",
+              "loud",
+              "crowded"
+            ],
+            "correct_answer": "thin"
+          },
+          {
+            "question": "A rondalla plays, then a choir and drums join for the fiesta finale. What happens?",
+            "options": [
+              "The texture gets thinner",
+              "The texture gets thicker",
+              "The form becomes strophic",
+              "The music stops"
+            ],
+            "correct_answer": "The texture gets thicker"
+          },
+          {
+            "question": "Which music is MOST likely in free form?",
+            "options": [
+              "a song with 4 same-tune verses",
+              "a chant that changes with the story",
+              "a short nursery rhyme",
+              "a school hymn"
+            ],
+            "correct_answer": "a chant that changes with the story"
+          },
+          {
+            "question": "You are making a fiesta song. You want it easy for the crowd to sing along. Which form should you choose?",
+            "options": [
+              "free form",
+              "strophic form",
+              "no form",
+              "a silent form"
+            ],
+            "correct_answer": "strophic form"
+          }
+        ]
+      }
+    }
+  }
+}

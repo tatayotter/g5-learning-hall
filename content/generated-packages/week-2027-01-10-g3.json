@@ -1,0 +1,1785 @@
+{
+  "grade": 3,
+  "week_starting_date": "2027-01-10",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🔁 English — Root Words and Prefixes (un-, re-)\n\nA long word is often a **short word** with a **helper** in front! 🧩\n\n## 🌱 Root Word\nThe **root word** is the main word: **happy**, **do**, **lock**.\n\n## ➕ Prefix\nA **prefix** is a small part added to the **front** of a root word. It **changes the meaning**.\n\n| Prefix | Meaning | Example |\n|---|---|---|\n| **un-** | **not** or **opposite** | **un**happy = not happy, **un**lock = opposite of lock |\n| **re-** | **again** | **re**read = read again, **re**fill = fill again |\n\n## 🔍 How to Find the Meaning\n1. **Cover** the prefix and read the root word\n2. **Add** the prefix's meaning\n- **re**paint → paint + again → *paint again*\n\n**Key words:** root word, prefix, un-, re-",
+        "quiz": [
+          {
+            "question": "What is the root word of \"unlock\"?",
+            "options": [
+              "lock",
+              "un",
+              "unl",
+              "lo"
+            ],
+            "correct_answer": "lock"
+          },
+          {
+            "question": "What does the prefix \"re-\" mean?",
+            "options": [
+              "again",
+              "not",
+              "before",
+              "very small"
+            ],
+            "correct_answer": "again"
+          },
+          {
+            "question": "What does \"unkind\" mean?",
+            "options": [
+              "not kind",
+              "kind again",
+              "very kind",
+              "kind before"
+            ],
+            "correct_answer": "not kind"
+          },
+          {
+            "question": "Which word means \"fill again\"?",
+            "options": [
+              "refill",
+              "unfill",
+              "filled",
+              "filling"
+            ],
+            "correct_answer": "refill"
+          },
+          {
+            "question": "Which word has a prefix?",
+            "options": [
+              "redo",
+              "door",
+              "read",
+              "rain"
+            ],
+            "correct_answer": "redo"
+          },
+          {
+            "question": "Complete: \"My shoelace came ___, so I tied it again.\"",
+            "options": [
+              "untied",
+              "retied",
+              "tied",
+              "tying"
+            ],
+            "correct_answer": "untied"
+          },
+          {
+            "question": "What is the prefix in \"rewrite\"?",
+            "options": [
+              "re-",
+              "write",
+              "-ite",
+              "wr-"
+            ],
+            "correct_answer": "re-"
+          },
+          {
+            "question": "Which word means the OPPOSITE of \"pack\"?",
+            "options": [
+              "unpack",
+              "repack",
+              "packed",
+              "packing"
+            ],
+            "correct_answer": "unpack"
+          },
+          {
+            "question": "\"Please reread the story.\" What should you do?",
+            "options": [
+              "read it again",
+              "not read it",
+              "read it fast",
+              "stop reading forever"
+            ],
+            "correct_answer": "read it again"
+          },
+          {
+            "question": "Which pair shows a root word and its prefix word?",
+            "options": [
+              "safe — unsafe",
+              "safe — safely",
+              "safe — safer",
+              "safe — save"
+            ],
+            "correct_answer": "safe — unsafe"
+          },
+          {
+            "question": "Mia's drawing got wet, so she drew it again. What did she do?",
+            "options": [
+              "redrew it",
+              "undrew it",
+              "drawed it",
+              "drawing it"
+            ],
+            "correct_answer": "redrew it"
+          },
+          {
+            "question": "Which sentence uses \"un-\" correctly?",
+            "options": [
+              "The water was unsafe to drink.",
+              "I will unplay the game later.",
+              "She unran to school today.",
+              "We unate our lunch early."
+            ],
+            "correct_answer": "The water was unsafe to drink."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🔟 Mathematics — Dividing by 10, 100 and 1,000\n\nDividing by **10**, **100** or **1,000** has a fast trick when the number ends in **zeros**! ⚡\n\n## ✂️ The Zero Trick\n- **÷ 10** → take away **one** zero: 350 ÷ 10 = **35**\n- **÷ 100** → take away **two** zeros: 4,200 ÷ 100 = **42**\n- **÷ 1,000** → take away **three** zeros: 6,000 ÷ 1,000 = **6**\n\n## 🔄 Why It Works\nDividing is the **opposite** of multiplying. Since **35 × 10 = 350**, then **350 ÷ 10 = 35**.\n\n## 💰 Money Example\n₱500 is shared equally by **10** kids. Each gets **₱50**.\n\n## ⚠️ Check\nYou can only take away zeros that are at the **end** of the number.\n\n**Key words:** divide, quotient, zeros, place value",
+        "visual_aid": {
+          "type": "steps",
+          "title": "4,200 ÷ 100",
+          "expression": "4,200 ÷ 100 = ?",
+          "steps": [
+            {
+              "label": "Count the zeros in 100",
+              "detail": "100 has 2 zeros"
+            },
+            {
+              "label": "Take 2 zeros off the end",
+              "detail": "4,200 → 42"
+            },
+            {
+              "label": "Check",
+              "detail": "42 × 100 = 4,200 ✔"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is 80 ÷ 10?",
+            "options": [
+              "8",
+              "800",
+              "80",
+              "18"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "What is 3,000 ÷ 1,000?",
+            "options": [
+              "3",
+              "30",
+              "300",
+              "3,000"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "What is 700 ÷ 100?",
+            "options": [
+              "7",
+              "70",
+              "17",
+              "700"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "What is 450 ÷ 10?",
+            "options": [
+              "45",
+              "4",
+              "405",
+              "4,500"
+            ],
+            "correct_answer": "45"
+          },
+          {
+            "question": "What is 5,600 ÷ 100?",
+            "options": [
+              "56",
+              "560",
+              "5",
+              "506"
+            ],
+            "correct_answer": "56"
+          },
+          {
+            "question": "How many zeros do you take away when you divide by 1,000?",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "4"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Which multiplication checks 920 ÷ 10 = 92?",
+            "options": [
+              "92 × 10 = 920",
+              "92 + 10 = 102",
+              "920 × 10 = 9,200",
+              "10 × 10 = 100"
+            ],
+            "correct_answer": "92 × 10 = 920"
+          },
+          {
+            "question": "₱200 is shared equally by 10 children. How much does each child get?",
+            "options": [
+              "₱20",
+              "₱2",
+              "₱210",
+              "₱190"
+            ],
+            "correct_answer": "₱20"
+          },
+          {
+            "question": "A farmer packs 4,000 eggs in boxes of 1,000. How many boxes?",
+            "options": [
+              "4",
+              "40",
+              "400",
+              "4,000"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Which is the SAME as 9,000 ÷ 100?",
+            "options": [
+              "90",
+              "9",
+              "900",
+              "9,100"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "1,500 sheets of paper are put in packs of 100. How many packs?",
+            "options": [
+              "15",
+              "150",
+              "1,400",
+              "105"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Leo says 6,060 ÷ 10 = 66. What is wrong?",
+            "options": [
+              "He took away a middle zero",
+              "He divided the right way",
+              "He should get 6,060",
+              "He forgot to add 10"
+            ],
+            "correct_answer": "He took away a middle zero"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🌱 Filipino — Salitang-ugat at Panlapi\n\nMaraming salita ang binubuo ng **salitang-ugat** at **panlapi**! 🧩\n\n## 🌱 Salitang-ugat\nAng **payak** o pinakasimpleng anyo ng salita.\n- **laro**, **kain**, **ganda**, **sulat**\n\n## ➕ Panlapi\nMaliit na bahagi na **idinadagdag** sa salitang-ugat.\n- **Unlapi** — sa **unahan**: **mag**laro, **ma**ganda\n- **Gitlapi** — sa **gitna**: k**um**ain, s**um**ulat\n- **Hulapi** — sa **hulihan**: laru**an**, sulat**in**\n\n## 🔍 Paano Hanapin ang Salitang-ugat?\nAlisin ang panlapi.\n- **pag**lalaro → laro\n- t**um**akbo → takbo\n- kain**an** → kain\n\n## 💡 Bakit Mahalaga?\nKapag alam mo ang **salitang-ugat**, mas madali mong mauunawaan ang **kahulugan** ng mahabang salita.\n\n**Mahahalagang salita:** salitang-ugat, panlapi, unlapi, gitlapi, hulapi",
+        "quiz": [
+          {
+            "question": "Ano ang salitang-ugat ng \"kumain\"?",
+            "options": [
+              "kain",
+              "um",
+              "kumai",
+              "kainan"
+            ],
+            "correct_answer": "kain"
+          },
+          {
+            "question": "Ano ang tawag sa panlaping nasa UNAHAN ng salita?",
+            "options": [
+              "unlapi",
+              "gitlapi",
+              "hulapi",
+              "salitang-ugat"
+            ],
+            "correct_answer": "unlapi"
+          },
+          {
+            "question": "Ano ang panlapi sa \"maganda\"?",
+            "options": [
+              "ma-",
+              "-ganda",
+              "-an",
+              "-um-"
+            ],
+            "correct_answer": "ma-"
+          },
+          {
+            "question": "Saan nakalagay ang gitlapi?",
+            "options": [
+              "sa gitna",
+              "sa unahan",
+              "sa hulihan",
+              "sa labas ng salita"
+            ],
+            "correct_answer": "sa gitna"
+          },
+          {
+            "question": "Ano ang salitang-ugat ng \"laruan\"?",
+            "options": [
+              "laro",
+              "an",
+              "laru",
+              "laruan"
+            ],
+            "correct_answer": "laro"
+          },
+          {
+            "question": "Aling salita ang may HULAPI?",
+            "options": [
+              "sulatin",
+              "sumulat",
+              "magsulat",
+              "sulat"
+            ],
+            "correct_answer": "sulatin"
+          },
+          {
+            "question": "Aling salita ang may gitlapi na -um-?",
+            "options": [
+              "tumakbo",
+              "takbuhan",
+              "magtakbo",
+              "takbo"
+            ],
+            "correct_answer": "tumakbo"
+          },
+          {
+            "question": "Ano ang salitang-ugat ng \"naglalaba\"?",
+            "options": [
+              "laba",
+              "nag",
+              "lalaba",
+              "labahan"
+            ],
+            "correct_answer": "laba"
+          },
+          {
+            "question": "Ano ang mabubuong salita kapag idinagdag ang \"mag-\" sa \"luto\"?",
+            "options": [
+              "magluto",
+              "lutuan",
+              "lumuto",
+              "lutuin"
+            ],
+            "correct_answer": "magluto"
+          },
+          {
+            "question": "Aling salita ang salitang-ugat lamang (walang panlapi)?",
+            "options": [
+              "bahay",
+              "bahayan",
+              "magbahay",
+              "kabahayan"
+            ],
+            "correct_answer": "bahay"
+          },
+          {
+            "question": "\"Pumunta kami sa kainan.\" Ano ang ibig sabihin ng \"kainan\"?",
+            "options": [
+              "lugar kung saan kumakain",
+              "isang uri ng pagkain",
+              "taong kumakain lagi",
+              "oras ng pagkain sa umaga"
+            ],
+            "correct_answer": "lugar kung saan kumakain"
+          },
+          {
+            "question": "Bakit nakatutulong ang pag-alam ng salitang-ugat?",
+            "options": [
+              "Mas madaling maunawaan ang mahabang salita",
+              "Mas humahaba ang lahat ng salita",
+              "Nawawala ang kahulugan ng salita",
+              "Hindi na kailangang magbasa pa"
+            ],
+            "correct_answer": "Mas madaling maunawaan ang mahabang salita"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# ⛈️ Science — Weather Can Be Dangerous\n\nLast week we watched the **weather change**. Some weather can be **dangerous**. Let's learn to stay safe! 🛡️\n\n## 🌀 Dangerous Weather\n- **Typhoon (bagyo)** — very **strong winds** and **heavy rain**\n- **Flood (baha)** — too much water covers streets and homes\n- **Thunderstorm** — **lightning** and thunder\n- **Very hot days** — can cause **heat stroke**\n\n## 🛡️ How to Stay Safe\n- **Listen** to **PAGASA** reports on TV or radio\n- **Stay indoors** during strong winds and lightning\n- **Never** play or swim in floodwater\n- **Drink water** and stay in the shade on hot days\n- Prepare a **go bag**: water, food, flashlight, first-aid kit\n\n## 💡 Remember\n**When thunder roars, go indoors!**\n\n**Key words:** typhoon, flood, lightning, PAGASA, heat stroke",
+        "quiz": [
+          {
+            "question": "Which weather has very strong winds and heavy rain?",
+            "options": [
+              "typhoon",
+              "sunny day",
+              "light breeze",
+              "cloudy morning"
+            ],
+            "correct_answer": "typhoon"
+          },
+          {
+            "question": "Where should you be during a thunderstorm?",
+            "options": [
+              "indoors",
+              "under a tall tree",
+              "in an open field",
+              "swimming at the beach"
+            ],
+            "correct_answer": "indoors"
+          },
+          {
+            "question": "Why should you NOT play in floodwater?",
+            "options": [
+              "It can be dirty and deep",
+              "It is too clean to play in",
+              "It is always warm and safe",
+              "Floodwater makes you taller"
+            ],
+            "correct_answer": "It can be dirty and deep"
+          },
+          {
+            "question": "Who gives weather reports in the Philippines?",
+            "options": [
+              "PAGASA",
+              "the barber",
+              "the school canteen",
+              "the jeepney driver"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "What should you do on a very hot day?",
+            "options": [
+              "Drink water and stay in the shade",
+              "Run outside at noon for hours",
+              "Wear a thick jacket all day",
+              "Stop drinking water"
+            ],
+            "correct_answer": "Drink water and stay in the shade"
+          },
+          {
+            "question": "Which belongs in a go bag?",
+            "options": [
+              "flashlight",
+              "a big TV",
+              "a heavy chair",
+              "a glass vase"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "\"When thunder roars, ___.\"",
+            "options": [
+              "go indoors",
+              "go swimming",
+              "climb a tree",
+              "fly a kite"
+            ],
+            "correct_answer": "go indoors"
+          },
+          {
+            "question": "What is heat stroke?",
+            "options": [
+              "sickness from too much heat",
+              "a kind of rain cloud",
+              "a happy sunny feeling",
+              "a strong cold wind"
+            ],
+            "correct_answer": "sickness from too much heat"
+          },
+          {
+            "question": "PAGASA says a typhoon is coming tonight. What should your family do NOW?",
+            "options": [
+              "Prepare the go bag and stay informed",
+              "Plan a trip to the beach tonight",
+              "Open all the windows wide",
+              "Wait and do nothing at all"
+            ],
+            "correct_answer": "Prepare the go bag and stay informed"
+          },
+          {
+            "question": "Lightning flashes while Ben is under a tall tree. Is he safe?",
+            "options": [
+              "No, he should go indoors",
+              "Yes, trees stop lightning",
+              "Yes, if he holds a metal pole",
+              "Yes, lightning is not dangerous"
+            ],
+            "correct_answer": "No, he should go indoors"
+          },
+          {
+            "question": "Why do schools sometimes close during typhoons?",
+            "options": [
+              "To keep children safe",
+              "So kids can play in the rain",
+              "Because teachers are on vacation",
+              "Because books get too hot"
+            ],
+            "correct_answer": "To keep children safe"
+          },
+          {
+            "question": "After a flood, which is the SAFEST water to drink?",
+            "options": [
+              "clean bottled or boiled water",
+              "water from the flooded street",
+              "rainwater from a dirty drum",
+              "water from the canal"
+            ],
+            "correct_answer": "clean bottled or boiled water"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🧒 Makabansa — Mga Katangian ng Mabuting Mamamayang Bata\n\nKahit **bata**, maaari ka nang maging **mabuting mamamayan** ng Pilipinas! 🇵🇭\n\n## 🌟 Mga Katangian\n- **Masunurin** — sumusunod sa batas, alituntunin at magulang\n- **Matapat** — nagsasabi ng totoo at hindi nandaraya\n- **Magalang** — gumagamit ng **po** at **opo**, gumagalang sa kapuwa\n- **Masipag** — tinatapos ang gawain at nag-aaral nang mabuti\n- **Matulungin** — tumutulong sa nangangailangan\n- **Makakalikasan** — nag-aalaga sa kapaligiran\n\n## 🏠 Saan Ito Ipinapakita?\n- Sa **tahanan** — pagtulong sa gawaing-bahay\n- Sa **paaralan** — pagsunod sa guro at sa alituntunin\n- Sa **komunidad** — pagtatapon ng basura sa tamang lalagyan\n\n## 💡 Tandaan\nAng mabuting **bata** ngayon ay mabuting **mamamayan** bukas!\n\n**Mahahalagang salita:** mamamayan, masunurin, matapat, magalang, matulungin",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng batang MATAPAT?",
+            "options": [
+              "nagsasabi ng totoo",
+              "nandaraya sa laro",
+              "nagtatago ng gamit ng iba",
+              "nagsisinungaling palagi"
+            ],
+            "correct_answer": "nagsasabi ng totoo"
+          },
+          {
+            "question": "Aling salita ang ginagamit ng batang magalang sa nakatatanda?",
+            "options": [
+              "po at opo",
+              "hoy at ano",
+              "ewan ko sa iyo",
+              "bahala ka na diyan"
+            ],
+            "correct_answer": "po at opo"
+          },
+          {
+            "question": "Alin ang katangian ng batang masipag?",
+            "options": [
+              "tinatapos ang gawain",
+              "laging natutulog sa klase",
+              "iniiwan ang gawain sa iba",
+              "nagrereklamo sa bawat utos"
+            ],
+            "correct_answer": "tinatapos ang gawain"
+          },
+          {
+            "question": "Paano maipapakita ang pagiging makakalikasan?",
+            "options": [
+              "Itapon ang basura sa tamang lalagyan",
+              "Magtapon ng plastik sa ilog",
+              "Pumitas ng lahat ng bulaklak",
+              "Sirain ang mga halaman sa parke"
+            ],
+            "correct_answer": "Itapon ang basura sa tamang lalagyan"
+          },
+          {
+            "question": "Alin ang pagiging masunurin sa paaralan?",
+            "options": [
+              "Pumila nang maayos",
+              "Tumakbo sa pasilyo",
+              "Mag-ingay habang nagtuturo",
+              "Lumabas nang walang paalam"
+            ],
+            "correct_answer": "Pumila nang maayos"
+          },
+          {
+            "question": "Nakita mong nahulog ang aklat ng kaklase. Ano ang gagawin ng batang matulungin?",
+            "options": [
+              "Pulutin at iabot ito",
+              "Tapakan ang aklat",
+              "Tumawa nang malakas",
+              "Itago ang aklat niya"
+            ],
+            "correct_answer": "Pulutin at iabot ito"
+          },
+          {
+            "question": "Saan maipapakita ang pagiging mabuting mamamayan?",
+            "options": [
+              "sa tahanan, paaralan at komunidad",
+              "sa paaralan lamang tuwing Lunes",
+              "sa bahay lamang kapag may bisita",
+              "wala sa kahit saang lugar"
+            ],
+            "correct_answer": "sa tahanan, paaralan at komunidad"
+          },
+          {
+            "question": "Nakapulot ka ng pitaka sa daan. Ano ang gagawin ng matapat na bata?",
+            "options": [
+              "Ibigay sa guro o barangay",
+              "Itago ang pera para sa sarili",
+              "Ibili ng kendi ang laman",
+              "Itapon ang pitaka sa basurahan"
+            ],
+            "correct_answer": "Ibigay sa guro o barangay"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"mamamayan\"?",
+            "options": [
+              "taong kasapi ng isang bansa",
+              "isang uri ng halaman",
+              "isang laruang pambata",
+              "isang lugar sa bundok"
+            ],
+            "correct_answer": "taong kasapi ng isang bansa"
+          },
+          {
+            "question": "Alin ang HINDI katangian ng mabuting mamamayang bata?",
+            "options": [
+              "pandaraya sa pagsusulit",
+              "pagtulong sa kapuwa",
+              "pagsunod sa magulang",
+              "paggalang sa nakatatanda"
+            ],
+            "correct_answer": "pandaraya sa pagsusulit"
+          },
+          {
+            "question": "Paano nagiging mabuting mamamayan bukas ang mabuting bata ngayon?",
+            "options": [
+              "Nadadala niya ang mabuting ugali paglaki",
+              "Nawawala ang ugali niya paglaki",
+              "Hindi na niya kailangang matuto",
+              "Iba na ang bansa niya paglaki"
+            ],
+            "correct_answer": "Nadadala niya ang mabuting ugali paglaki"
+          },
+          {
+            "question": "Naglalaro kayo at may batang gustong sumali. Ano ang gagawin ng mabuting mamamayang bata?",
+            "options": [
+              "Isali siya sa laro",
+              "Paalisin siya agad",
+              "Pagtawanan ang suot niya",
+              "Itago ang mga laruan"
+            ],
+            "correct_answer": "Isali siya sa laro"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# ⌨️ Computer — Typing a Short Paragraph\n\nNow that you know the **handy keys**, let's type a whole **paragraph**! 📝\n\n## 📝 What Is a Paragraph?\nA **paragraph** is a group of **sentences** about **one idea**.\n\n## ⌨️ Typing Tips\n- Start each sentence with a **capital letter** (hold **Shift**)\n- Press the **Space bar once** between words\n- End each sentence with a **period (.)**, **question mark (?)** or **exclamation point (!)**\n- Press **Enter** only when you start a **new paragraph**\n\n## 🖐️ Good Habits\n- Sit up **straight** and keep wrists **relaxed**\n- Look at the **screen** to check your work\n- Use **Backspace** to fix mistakes\n\n## ✅ Check Before You're Done\nRead your paragraph again. Fix **spelling**, **spaces** and **capital letters**.\n\n**Key words:** paragraph, sentence, capital letter, period, Space bar",
+        "quiz": [
+          {
+            "question": "What is a paragraph?",
+            "options": [
+              "sentences about one idea",
+              "one single letter",
+              "a picture on the screen",
+              "a list of numbers only"
+            ],
+            "correct_answer": "sentences about one idea"
+          },
+          {
+            "question": "How many times do you press the Space bar between words?",
+            "options": [
+              "once",
+              "three times",
+              "five times",
+              "never"
+            ],
+            "correct_answer": "once"
+          },
+          {
+            "question": "Which key do you hold to type a capital letter?",
+            "options": [
+              "Shift",
+              "Enter",
+              "Space bar",
+              "Backspace"
+            ],
+            "correct_answer": "Shift"
+          },
+          {
+            "question": "What should end a sentence that tells something?",
+            "options": [
+              "a period",
+              "a comma",
+              "a space only",
+              "nothing at all"
+            ],
+            "correct_answer": "a period"
+          },
+          {
+            "question": "When should you press Enter?",
+            "options": [
+              "to start a new paragraph",
+              "after every word you type",
+              "to make a capital letter",
+              "to erase a mistake"
+            ],
+            "correct_answer": "to start a new paragraph"
+          },
+          {
+            "question": "Which key fixes a typing mistake?",
+            "options": [
+              "Backspace",
+              "Caps Lock",
+              "Shift",
+              "Tab"
+            ],
+            "correct_answer": "Backspace"
+          },
+          {
+            "question": "Which sentence is typed correctly?",
+            "options": [
+              "My dog is brown.",
+              "my dog is brown",
+              "My  dog is  brown",
+              "MY dog is brown,"
+            ],
+            "correct_answer": "My dog is brown."
+          },
+          {
+            "question": "What punctuation ends a question?",
+            "options": [
+              "?",
+              ".",
+              ",",
+              ":"
+            ],
+            "correct_answer": "?"
+          },
+          {
+            "question": "What is a good typing habit?",
+            "options": [
+              "Sit up straight",
+              "Slouch very low",
+              "Type with one finger only",
+              "Press keys as hard as you can"
+            ],
+            "correct_answer": "Sit up straight"
+          },
+          {
+            "question": "You typed \"Ilove mangoes.\" What should you fix?",
+            "options": [
+              "Add a space after I",
+              "Remove the period",
+              "Make every letter small",
+              "Press Enter after each letter"
+            ],
+            "correct_answer": "Add a space after I"
+          },
+          {
+            "question": "What should you do when you finish typing?",
+            "options": [
+              "Read it again and fix mistakes",
+              "Close it without reading",
+              "Delete everything right away",
+              "Type the same thing again"
+            ],
+            "correct_answer": "Read it again and fix mistakes"
+          },
+          {
+            "question": "Ana typed a paragraph about her pet and a paragraph about her school. How many times did she press Enter between them?",
+            "options": [
+              "once, to start the new paragraph",
+              "after every single word",
+              "never, it is all one line",
+              "after every letter"
+            ],
+            "correct_answer": "once, to start the new paragraph"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🏘️ GMRC — Mga Tungkulin ng Mamamayan sa Barangay\n\nNoong nakaraang linggo, natutuhan natin ang mga **alituntunin** ng barangay. Ngayon, alamin natin ang mga **tungkulin** ng bawat taong nakatira rito! 🤝\n\n## 📋 Mga Tungkulin\n- **Panatilihing malinis** ang paligid\n- **Sumunod** sa mga alituntunin at ordinansa\n- **Makilahok** sa mga gawain at proyekto ng barangay\n- **Igalang** ang mga opisyal at kapuwa\n- **Tumulong** sa panahon ng kalamidad\n- **Mag-ulat** ng panganib o krimen sa barangay\n\n## 🧒 Tungkulin ng Bata\n- Pagtatapon ng **basura sa tamang lalagyan**\n- Pagsunod sa **curfew**\n- Paggalang sa **tanod** at **kapitan**\n- Paghikayat sa **kaibigan** na sumunod din\n\n## 💡 Pagpapahalaga: Pananagutan\nKapag **lahat** ay tumutupad sa tungkulin, nakakamit ang **kabutihang panlahat**.\n\n**Mahahalagang salita:** tungkulin, mamamayan, barangay, kabutihang panlahat",
+        "quiz": [
+          {
+            "question": "Alin ang tungkulin ng mamamayan sa barangay?",
+            "options": [
+              "Panatilihing malinis ang paligid",
+              "Magkalat sa daan araw-araw",
+              "Sirain ang mga poste ng ilaw",
+              "Mag-ingay tuwing hatinggabi"
+            ],
+            "correct_answer": "Panatilihing malinis ang paligid"
+          },
+          {
+            "question": "Sino ang mga opisyal ng barangay na dapat igalang?",
+            "options": [
+              "kapitan at mga kagawad",
+              "mga sikat na artista sa telebisyon",
+              "mga turista sa mall",
+              "mga karakter sa laro"
+            ],
+            "correct_answer": "kapitan at mga kagawad"
+          },
+          {
+            "question": "Ano ang tawag sa kabutihang para sa lahat?",
+            "options": [
+              "kabutihang panlahat",
+              "pansariling interes",
+              "kasakiman ng iilan",
+              "away ng magkakapitbahay"
+            ],
+            "correct_answer": "kabutihang panlahat"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag may nakitang panganib sa barangay?",
+            "options": [
+              "Iulat ito sa barangay",
+              "Huwag na lang pansinin",
+              "Paglaruan ang panganib",
+              "Itago ito sa iba"
+            ],
+            "correct_answer": "Iulat ito sa barangay"
+          },
+          {
+            "question": "Alin ang tungkulin ng BATA sa barangay?",
+            "options": [
+              "Sumunod sa curfew",
+              "Mamuno sa pulong ng konseho",
+              "Maglagay ng bagong batas",
+              "Magmaneho ng trak ng basura"
+            ],
+            "correct_answer": "Sumunod sa curfew"
+          },
+          {
+            "question": "Paano makatutulong ang mamamayan sa panahon ng kalamidad?",
+            "options": [
+              "Magbahagi ng pagkain o damit",
+              "Magtago ng lahat ng pagkain",
+              "Pagtawanan ang mga biktima",
+              "Magpakalat ng maling balita"
+            ],
+            "correct_answer": "Magbahagi ng pagkain o damit"
+          },
+          {
+            "question": "Bakit dapat tuparin ng lahat ang tungkulin sa barangay?",
+            "options": [
+              "Para sa kabutihan ng lahat",
+              "Para mapagalitan ang iba",
+              "Para walang magkaibigan",
+              "Para dumami ang problema sa buong barangay"
+            ],
+            "correct_answer": "Para sa kabutihan ng lahat"
+          },
+          {
+            "question": "Ano ang pagpapahalagang ipinapakita ng batang tumutupad sa tungkulin?",
+            "options": [
+              "pananagutan",
+              "katamaran",
+              "pagkamakasarili",
+              "pagmamataas"
+            ],
+            "correct_answer": "pananagutan"
+          },
+          {
+            "question": "Nakita mong itinatapon ng kaibigan mo ang balat ng kendi sa kalye. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Paalalahanan siya nang mahinahon",
+              "Gayahin din siya",
+              "Sigawan siya nang malakas",
+              "Ikalat ang tsismis tungkol sa kaniya"
+            ],
+            "correct_answer": "Paalalahanan siya nang mahinahon"
+          },
+          {
+            "question": "May proyektong pagtatanim ang barangay sa Linggo. Ano ang tungkulin mo?",
+            "options": [
+              "Makilahok kasama ang pamilya",
+              "Bunutin ang mga itinanim ng ibang tao",
+              "Matulog buong araw",
+              "Magreklamo sa kapitbahay"
+            ],
+            "correct_answer": "Makilahok kasama ang pamilya"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin ng mamamayan?",
+            "options": [
+              "Pagsusulat sa pader ng barangay hall",
+              "Paggalang sa tanod",
+              "Pagsunod sa ordinansa",
+              "Paglilinis ng kanal"
+            ],
+            "correct_answer": "Pagsusulat sa pader ng barangay hall"
+          },
+          {
+            "question": "Ano ang mangyayari kung walang tutupad sa tungkulin sa barangay?",
+            "options": [
+              "Magiging magulo at marumi ito",
+              "Magiging malinis at tahimik ito",
+              "Mas magiging masaya ang lahat",
+              "Walang anumang magbabago"
+            ],
+            "correct_answer": "Magiging magulo at marumi ito"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 3)\n\n- **Root word**: the main word (happy, lock)\n- **un-** = not / opposite (unhappy, unlock)\n- **re-** = again (reread, refill)\n\nGreat word building! 🌟",
+        "quiz": [
+          {
+            "question": "What does \"unfair\" mean?",
+            "options": [
+              "not fair",
+              "fair again",
+              "very fair",
+              "fair before"
+            ],
+            "correct_answer": "not fair"
+          },
+          {
+            "question": "What is the root word of \"rebuild\"?",
+            "options": [
+              "build",
+              "re",
+              "rebui",
+              "ild"
+            ],
+            "correct_answer": "build"
+          },
+          {
+            "question": "Which word means \"use again\"?",
+            "options": [
+              "reuse",
+              "unuse",
+              "used",
+              "useful"
+            ],
+            "correct_answer": "reuse"
+          },
+          {
+            "question": "Which prefix means \"not\"?",
+            "options": [
+              "un-",
+              "re-",
+              "-ful",
+              "-ing"
+            ],
+            "correct_answer": "un-"
+          },
+          {
+            "question": "\"The box is open.\" Which word means the box is NOT locked?",
+            "options": [
+              "unlocked",
+              "relocked",
+              "locking",
+              "lockful"
+            ],
+            "correct_answer": "unlocked"
+          },
+          {
+            "question": "Which word has the prefix \"re-\"?",
+            "options": [
+              "replay",
+              "red",
+              "real",
+              "read"
+            ],
+            "correct_answer": "replay"
+          },
+          {
+            "question": "The teacher said, \"Please retell the story.\" What will you do?",
+            "options": [
+              "tell it again",
+              "not tell it",
+              "tell it very fast",
+              "forget the story"
+            ],
+            "correct_answer": "tell it again"
+          },
+          {
+            "question": "Which word means the OPPOSITE of \"zip\"?",
+            "options": [
+              "unzip",
+              "rezip",
+              "zipped",
+              "zipper"
+            ],
+            "correct_answer": "unzip"
+          },
+          {
+            "question": "Complete: \"The milk smells bad. It is ___ to drink.\"",
+            "options": [
+              "unsafe",
+              "resafe",
+              "safer",
+              "safety"
+            ],
+            "correct_answer": "unsafe"
+          },
+          {
+            "question": "Which pair is CORRECT?",
+            "options": [
+              "reheat — heat again",
+              "unhappy — happy again",
+              "redo — do not",
+              "unlock — lock again"
+            ],
+            "correct_answer": "reheat — heat again"
+          },
+          {
+            "question": "Ben's paper tore, so he copied his work again. Which word fits?",
+            "options": [
+              "recopied",
+              "uncopied",
+              "copying",
+              "copier"
+            ],
+            "correct_answer": "recopied"
+          },
+          {
+            "question": "Which sentence uses \"re-\" correctly?",
+            "options": [
+              "We will repaint the old fence.",
+              "I am very rehappy today.",
+              "The dog rebarked at night.",
+              "She is resad about it."
+            ],
+            "correct_answer": "We will repaint the old fence."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 3)\n\n- **÷ 10** → take off **1** zero\n- **÷ 100** → take off **2** zeros\n- **÷ 1,000** → take off **3** zeros\n- Only zeros at the **end**! Check by multiplying.\n\nGreat dividing! 🌟",
+        "quiz": [
+          {
+            "question": "What is 60 ÷ 10?",
+            "options": [
+              "6",
+              "60",
+              "600",
+              "16"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "What is 8,000 ÷ 1,000?",
+            "options": [
+              "8",
+              "80",
+              "800",
+              "8,000"
+            ],
+            "correct_answer": "8"
+          },
+          {
+            "question": "What is 300 ÷ 100?",
+            "options": [
+              "3",
+              "30",
+              "300",
+              "13"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "What is 270 ÷ 10?",
+            "options": [
+              "27",
+              "2",
+              "207",
+              "2,700"
+            ],
+            "correct_answer": "27"
+          },
+          {
+            "question": "What is 7,100 ÷ 100?",
+            "options": [
+              "71",
+              "710",
+              "7",
+              "701"
+            ],
+            "correct_answer": "71"
+          },
+          {
+            "question": "Which is TRUE?",
+            "options": [
+              "500 ÷ 10 = 50",
+              "500 ÷ 10 = 5",
+              "500 ÷ 10 = 500",
+              "500 ÷ 10 = 5,000"
+            ],
+            "correct_answer": "500 ÷ 10 = 50"
+          },
+          {
+            "question": "How many zeros do you take off when dividing by 100?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "0"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "₱1,000 is shared equally by 10 people. How much does each get?",
+            "options": [
+              "₱100",
+              "₱10",
+              "₱1,010",
+              "₱990"
+            ],
+            "correct_answer": "₱100"
+          },
+          {
+            "question": "2,000 pencils are packed 100 per box. How many boxes?",
+            "options": [
+              "20",
+              "200",
+              "2",
+              "1,900"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Which checks 6,000 ÷ 1,000 = 6?",
+            "options": [
+              "6 × 1,000 = 6,000",
+              "6 + 1,000 = 1,006",
+              "6,000 × 1,000",
+              "1,000 − 6 = 994"
+            ],
+            "correct_answer": "6 × 1,000 = 6,000"
+          },
+          {
+            "question": "A school collects 900 bottles. Every 10 bottles fill a sack. How many sacks?",
+            "options": [
+              "90",
+              "9",
+              "900",
+              "890"
+            ],
+            "correct_answer": "90"
+          },
+          {
+            "question": "Which division CANNOT use the simple zero trick?",
+            "options": [
+              "305 ÷ 10",
+              "350 ÷ 10",
+              "3,500 ÷ 100",
+              "3,000 ÷ 1,000"
+            ],
+            "correct_answer": "305 ÷ 10"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 3)\n\n- **Salitang-ugat**: payak na anyo (laro, kain)\n- **Unlapi**: unahan (maglaro) · **Gitlapi**: gitna (kumain) · **Hulapi**: hulihan (laruan)\n- Alisin ang panlapi para makita ang salitang-ugat\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang salitang-ugat ng \"sumayaw\"?",
+            "options": [
+              "sayaw",
+              "sum",
+              "suma",
+              "sayawan"
+            ],
+            "correct_answer": "sayaw"
+          },
+          {
+            "question": "Ano ang tawag sa panlaping nasa HULIHAN ng salita?",
+            "options": [
+              "hulapi",
+              "unlapi",
+              "gitlapi",
+              "salitang-ugat"
+            ],
+            "correct_answer": "hulapi"
+          },
+          {
+            "question": "Ano ang panlapi sa \"tulungan\"?",
+            "options": [
+              "-an",
+              "tulong",
+              "-ung-",
+              "ma-"
+            ],
+            "correct_answer": "-an"
+          },
+          {
+            "question": "Aling salita ang may UNLAPI?",
+            "options": [
+              "maglinis",
+              "linisin",
+              "luminis",
+              "linis"
+            ],
+            "correct_answer": "maglinis"
+          },
+          {
+            "question": "Ano ang salitang-ugat ng \"pagkain\"?",
+            "options": [
+              "kain",
+              "pag",
+              "pagka",
+              "kainan"
+            ],
+            "correct_answer": "kain"
+          },
+          {
+            "question": "Aling salita ang may gitlapi?",
+            "options": [
+              "bumasa",
+              "basahin",
+              "magbasa",
+              "basa"
+            ],
+            "correct_answer": "bumasa"
+          },
+          {
+            "question": "Ano ang mabubuo kapag idinagdag ang \"-an\" sa \"aral\"?",
+            "options": [
+              "aralan",
+              "mag-aral",
+              "umaral",
+              "aralin"
+            ],
+            "correct_answer": "aralan"
+          },
+          {
+            "question": "Alin ang salitang-ugat lamang?",
+            "options": [
+              "ganda",
+              "maganda",
+              "gumanda",
+              "pagandahin"
+            ],
+            "correct_answer": "ganda"
+          },
+          {
+            "question": "Ano ang salitang-ugat ng \"naglalakad\"?",
+            "options": [
+              "lakad",
+              "nag",
+              "lalakad",
+              "lakaran"
+            ],
+            "correct_answer": "lakad"
+          },
+          {
+            "question": "Sa salitang \"sumulat\", ano ang gitlapi?",
+            "options": [
+              "-um-",
+              "sulat",
+              "-at",
+              "s-"
+            ],
+            "correct_answer": "-um-"
+          },
+          {
+            "question": "\"Nasa palaruan ang mga bata.\" Ano ang ibig sabihin ng \"palaruan\"?",
+            "options": [
+              "lugar kung saan naglalaro",
+              "taong mahilig maglaro",
+              "isang uri ng laruan",
+              "oras ng paglalaro sa gabi"
+            ],
+            "correct_answer": "lugar kung saan naglalaro"
+          },
+          {
+            "question": "Aling pangkat ang may PAREHONG salitang-ugat?",
+            "options": [
+              "luto, magluto, lutuin",
+              "luto, laro, lakad",
+              "kain, sulat, basa",
+              "takbo, tulog, tawa"
+            ],
+            "correct_answer": "luto, magluto, lutuin"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 3)\n\n- Dangerous weather: **typhoon**, **flood**, **thunderstorm**, **very hot days**\n- Listen to **PAGASA**; stay indoors; no playing in floods; drink water\n- **When thunder roars, go indoors!**\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "What should you NEVER do during a flood?",
+            "options": [
+              "swim in floodwater",
+              "stay in a high place",
+              "listen to the radio",
+              "follow your parents"
+            ],
+            "correct_answer": "swim in floodwater"
+          },
+          {
+            "question": "What do we call a storm with very strong winds and lots of rain in the Philippines?",
+            "options": [
+              "bagyo",
+              "hamog",
+              "ambon",
+              "simoy"
+            ],
+            "correct_answer": "bagyo"
+          },
+          {
+            "question": "Which item is MOST useful if the power goes out during a storm?",
+            "options": [
+              "flashlight",
+              "electric fan",
+              "television",
+              "hair dryer"
+            ],
+            "correct_answer": "flashlight"
+          },
+          {
+            "question": "You hear thunder while playing outside. What should you do?",
+            "options": [
+              "Go indoors",
+              "Climb a tree",
+              "Stand in an open field",
+              "Hold a metal rod up high"
+            ],
+            "correct_answer": "Go indoors"
+          },
+          {
+            "question": "How do we know a typhoon is coming?",
+            "options": [
+              "PAGASA reports",
+              "a friend's guess",
+              "the color of our shirt",
+              "a dream at night"
+            ],
+            "correct_answer": "PAGASA reports"
+          },
+          {
+            "question": "Which helps prevent heat stroke?",
+            "options": [
+              "drinking water",
+              "running at noon",
+              "wearing a thick coat",
+              "skipping meals"
+            ],
+            "correct_answer": "drinking water"
+          },
+          {
+            "question": "Why can floodwater make you sick?",
+            "options": [
+              "It can carry germs and dirt",
+              "It is always very clean",
+              "It has too much sugar",
+              "It is too cold to touch"
+            ],
+            "correct_answer": "It can carry germs and dirt"
+          },
+          {
+            "question": "Which is a sign of a coming thunderstorm?",
+            "options": [
+              "dark clouds and thunder",
+              "a clear blue sky",
+              "a bright rainbow at noon",
+              "a calm sunny morning"
+            ],
+            "correct_answer": "dark clouds and thunder"
+          },
+          {
+            "question": "Why do families prepare a go bag?",
+            "options": [
+              "To be ready to leave quickly",
+              "To carry toys to the mall",
+              "To bring snacks to school",
+              "To store old clothes forever"
+            ],
+            "correct_answer": "To be ready to leave quickly"
+          },
+          {
+            "question": "Strong winds are blowing. Where is the SAFEST place?",
+            "options": [
+              "inside a strong building",
+              "under a tall tree",
+              "on the roof",
+              "near the shore"
+            ],
+            "correct_answer": "inside a strong building"
+          },
+          {
+            "question": "It is very hot and Lea feels dizzy while playing. What should she do?",
+            "options": [
+              "Rest in the shade and drink water",
+              "Keep running in the sun",
+              "Eat spicy food quickly",
+              "Put on a jacket and hat"
+            ],
+            "correct_answer": "Rest in the shade and drink water"
+          },
+          {
+            "question": "How can dangerous weather change our daily plans?",
+            "options": [
+              "Classes and trips may be cancelled",
+              "We must go swimming at the beach",
+              "We always go to school early",
+              "Nothing ever changes our plans"
+            ],
+            "correct_answer": "Classes and trips may be cancelled"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 3)\n\n- Mabuting mamamayang bata: **masunurin**, **matapat**, **magalang**, **masipag**, **matulungin**, **makakalikasan**\n- Ipakita sa **tahanan**, **paaralan** at **komunidad**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng batang MASUNURIN?",
+            "options": [
+              "sumusunod sa alituntunin",
+              "lumalabag sa bawat utos",
+              "nagtatago kapag tinatawag",
+              "sumasagot nang pabalang"
+            ],
+            "correct_answer": "sumusunod sa alituntunin"
+          },
+          {
+            "question": "Alin ang pagiging matulungin sa tahanan?",
+            "options": [
+              "Pagliligpit ng pinagkainan",
+              "Paglalaro habang naglilinis ang iba",
+              "Pag-iwan ng kalat sa sala",
+              "Pagtulog habang may gawain"
+            ],
+            "correct_answer": "Pagliligpit ng pinagkainan"
+          },
+          {
+            "question": "Ano ang ginagawa ng batang matapat sa pagsusulit?",
+            "options": [
+              "sumasagot nang sarili",
+              "kumokopya sa katabi",
+              "nagtatanong ng sagot",
+              "nagdadala ng kodigo"
+            ],
+            "correct_answer": "sumasagot nang sarili"
+          },
+          {
+            "question": "Paano ipinapakita ang paggalang sa nakatatanda?",
+            "options": [
+              "pagmamano at paggamit ng po",
+              "pagsigaw sa kanila",
+              "hindi pagpansin sa kanila",
+              "pagtalikod habang nagsasalita"
+            ],
+            "correct_answer": "pagmamano at paggamit ng po"
+          },
+          {
+            "question": "Alin ang gawain ng batang makakalikasan?",
+            "options": [
+              "pagdidilig ng halaman",
+              "pagsunog ng plastik",
+              "pagtapon ng basura sa ilog",
+              "pagputol ng batang puno"
+            ],
+            "correct_answer": "pagdidilig ng halaman"
+          },
+          {
+            "question": "Alin ang nagpapakita ng kasipagan sa paaralan?",
+            "options": [
+              "Paggawa ng takdang-aralin",
+              "Pagpapagawa sa kaklase",
+              "Pagliban nang walang dahilan",
+              "Pagtulog habang nagtuturo"
+            ],
+            "correct_answer": "Paggawa ng takdang-aralin"
+          },
+          {
+            "question": "Bakit mahalaga ang mabuting mamamayang bata?",
+            "options": [
+              "Siya ang magiging mabuting mamamayan paglaki",
+              "Wala siyang maitutulong sa bansa",
+              "Matatanda lang ang mahalaga",
+              "Para lang siya sa kaniyang sarili"
+            ],
+            "correct_answer": "Siya ang magiging mabuting mamamayan paglaki"
+          },
+          {
+            "question": "Nakakita ka ng batang umiiyak dahil nawawala ang nanay niya. Ano ang gagawin mo?",
+            "options": [
+              "Samahan siya sa guwardiya o tanod",
+              "Iwan siya at umuwi agad",
+              "Pagtawanan siya nang malakas",
+              "Kunin ang kaniyang laruan"
+            ],
+            "correct_answer": "Samahan siya sa guwardiya o tanod"
+          },
+          {
+            "question": "Alin ang HINDI ugali ng mabuting mamamayang bata?",
+            "options": [
+              "pagsisinungaling",
+              "pagtulong",
+              "pagsunod",
+              "paggalang"
+            ],
+            "correct_answer": "pagsisinungaling"
+          },
+          {
+            "question": "Paano maipapakita ang pagiging mabuting mamamayan sa komunidad?",
+            "options": [
+              "Pagsunod sa batas trapiko",
+              "Pagtawid kahit pula ang ilaw",
+              "Pagsira ng halaman sa parke",
+              "Pagsusulat sa pader ng plaza"
+            ],
+            "correct_answer": "Pagsunod sa batas trapiko"
+          },
+          {
+            "question": "May bago kang kaklase na galing sa ibang rehiyon. Ano ang dapat gawin?",
+            "options": [
+              "Batiin at kaibiganin siya",
+              "Pagtawanan ang punto niya",
+              "Huwag siyang pansinin",
+              "Sabihing umuwi na siya"
+            ],
+            "correct_answer": "Batiin at kaibiganin siya"
+          },
+          {
+            "question": "Saan nagsisimula ang pagiging mabuting mamamayan?",
+            "options": [
+              "sa tahanan",
+              "sa trabaho paglaki",
+              "sa ibang bansa",
+              "sa TV lamang"
+            ],
+            "correct_answer": "sa tahanan"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 3)\n\n- A **paragraph** = sentences about one idea\n- **Shift** for capitals, **Space bar** once between words, **period** at the end\n- **Enter** for a new paragraph, **Backspace** to fix\n- Read again before you finish!\n\nGreat typing! 🌟",
+        "quiz": [
+          {
+            "question": "Which key makes a space between words?",
+            "options": [
+              "Space bar",
+              "Enter",
+              "Shift",
+              "Caps Lock"
+            ],
+            "correct_answer": "Space bar"
+          },
+          {
+            "question": "How should every sentence begin?",
+            "options": [
+              "with a capital letter",
+              "with a number",
+              "with a space",
+              "with a period"
+            ],
+            "correct_answer": "with a capital letter"
+          },
+          {
+            "question": "What punctuation ends an excited sentence like \"We won\"?",
+            "options": [
+              "!",
+              "?",
+              ",",
+              ";"
+            ],
+            "correct_answer": "!"
+          },
+          {
+            "question": "Which key starts a new paragraph?",
+            "options": [
+              "Enter",
+              "Shift",
+              "Backspace",
+              "Space bar"
+            ],
+            "correct_answer": "Enter"
+          },
+          {
+            "question": "Which is typed correctly?",
+            "options": [
+              "We went to Cebu.",
+              "we went to cebu",
+              "We  went to Cebu",
+              "We went to Cebu,"
+            ],
+            "correct_answer": "We went to Cebu."
+          },
+          {
+            "question": "Where should your eyes look to check your typing?",
+            "options": [
+              "at the screen",
+              "at the ceiling",
+              "at the floor",
+              "out the window"
+            ],
+            "correct_answer": "at the screen"
+          },
+          {
+            "question": "You typed \"cat sat\" but meant \"cats at\". What should you use?",
+            "options": [
+              "Backspace and retype",
+              "Enter many times",
+              "Caps Lock",
+              "the mouse wheel only"
+            ],
+            "correct_answer": "Backspace and retype"
+          },
+          {
+            "question": "Which shows good posture while typing?",
+            "options": [
+              "Back straight, feet flat",
+              "Lying on the floor",
+              "Head on the desk",
+              "Leaning far to one side"
+            ],
+            "correct_answer": "Back straight, feet flat"
+          },
+          {
+            "question": "How many ideas should one paragraph be about?",
+            "options": [
+              "one",
+              "ten",
+              "zero",
+              "every idea you know"
+            ],
+            "correct_answer": "one"
+          },
+          {
+            "question": "Rico typed: \"my name is Rico.\" What must he fix?",
+            "options": [
+              "Capitalize the m in my",
+              "Remove the period",
+              "Make Rico small letters",
+              "Add Enter after my"
+            ],
+            "correct_answer": "Capitalize the m in my"
+          },
+          {
+            "question": "What is the LAST thing to do before saying your paragraph is done?",
+            "options": [
+              "Read it again and fix mistakes",
+              "Delete it to start over",
+              "Close the computer quickly",
+              "Add random letters"
+            ],
+            "correct_answer": "Read it again and fix mistakes"
+          },
+          {
+            "question": "Lia's paragraph has words stuck together like \"Ilikemangoes\". What did she forget?",
+            "options": [
+              "to press the Space bar",
+              "to press Caps Lock",
+              "to press Enter after each letter",
+              "to turn on the screen"
+            ],
+            "correct_answer": "to press the Space bar"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 3)\n\n- Tungkulin sa barangay: kalinisan, pagsunod, pakikilahok, paggalang, pagtulong, pag-uulat\n- Tungkulin ng bata: basura sa tamang lalagyan, curfew, paggalang sa tanod at kapitan\n- **Pananagutan** → **kabutihang panlahat**\n\nMabuhay ang responsableng bata! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tungkulin ng bata sa kalinisan ng barangay?",
+            "options": [
+              "Itapon ang basura sa tamang lalagyan",
+              "Magtapon ng balat ng kendi sa kalye",
+              "Sirain ang basurahan sa plaza",
+              "Ikalat ang dahon sa daan"
+            ],
+            "correct_answer": "Itapon ang basura sa tamang lalagyan"
+          },
+          {
+            "question": "Sino ang tumutulong sa kaayusan at kaligtasan ng barangay sa gabi?",
+            "options": [
+              "tanod",
+              "tindero ng ice cream",
+              "artista sa pelikula",
+              "manlalaro ng basketbol"
+            ],
+            "correct_answer": "tanod"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng tungkulin?",
+            "options": [
+              "gawaing dapat gampanan",
+              "laruang pambata",
+              "pagkaing paborito",
+              "lugar na pasyalan tuwing bakasyon"
+            ],
+            "correct_answer": "gawaing dapat gampanan"
+          },
+          {
+            "question": "May baha at kailangan ng tulong ang kapitbahay. Ano ang tungkulin ng pamilya mo?",
+            "options": [
+              "Tumulong ayon sa kakayahan",
+              "Pagtawanan ang kapitbahay",
+              "Isara ang pinto at magtago",
+              "Kunan ng video para sa likes"
+            ],
+            "correct_answer": "Tumulong ayon sa kakayahan"
+          },
+          {
+            "question": "Bakit sinusunod ang curfew ng barangay?",
+            "options": [
+              "Para ligtas ang mga bata sa gabi",
+              "Para mapagalitan ang mga bata",
+              "Para walang makapaglaro kahit kailan",
+              "Para magalit ang mga magulang"
+            ],
+            "correct_answer": "Para ligtas ang mga bata sa gabi"
+          },
+          {
+            "question": "Alin ang paggalang sa opisyal ng barangay?",
+            "options": [
+              "Pakikinig nang maayos sa kanila",
+              "Pagsigaw habang nagsasalita sila",
+              "Pagtalikod sa kanilang pagbati",
+              "Pagtawa sa kanilang anunsiyo"
+            ],
+            "correct_answer": "Pakikinig nang maayos sa kanila"
+          },
+          {
+            "question": "May sirang poste ng kuryente sa inyong kalye. Ano ang dapat gawin?",
+            "options": [
+              "Iulat sa barangay",
+              "Akyatin ang poste",
+              "Hawakan ang kawad",
+              "Paglaruan ang poste"
+            ],
+            "correct_answer": "Iulat sa barangay"
+          },
+          {
+            "question": "Paano mo mahihikayat ang kaibigan na tumupad sa tungkulin?",
+            "options": [
+              "Maging mabuting halimbawa",
+              "Pilitin at saktan siya",
+              "Huwag na siyang kausapin",
+              "Pagtawanan siya sa harap ng iba"
+            ],
+            "correct_answer": "Maging mabuting halimbawa"
+          },
+          {
+            "question": "Ano ang tawag sa kabutihang tinatamasa ng lahat ng tao sa barangay?",
+            "options": [
+              "kabutihang panlahat",
+              "pansariling kapakanan",
+              "kabutihan ng iilan",
+              "kayamanan ng kapitan"
+            ],
+            "correct_answer": "kabutihang panlahat"
+          },
+          {
+            "question": "Alin ang HINDI tumutupad sa tungkulin?",
+            "options": [
+              "Pagtatapon ng basura sa ilog",
+              "Pagdalo sa clean-up drive",
+              "Pagsunod sa ordinansa",
+              "Paggalang sa tanod"
+            ],
+            "correct_answer": "Pagtatapon ng basura sa ilog"
+          },
+          {
+            "question": "Bakit mahalaga ang pakikilahok sa proyekto ng barangay?",
+            "options": [
+              "Mas mabilis matatapos at gaganda ang lugar",
+              "Mas maraming basura ang maiipon",
+              "Mas magiging magulo ang barangay",
+              "Wala itong naitutulong sa lahat"
+            ],
+            "correct_answer": "Mas mabilis matatapos at gaganda ang lugar"
+          },
+          {
+            "question": "Ano ang ipinapakita ng batang tumutupad sa tungkulin kahit walang nakatingin?",
+            "options": [
+              "tunay na pananagutan",
+              "pagpapakitang-tao sa mga kapitbahay",
+              "takot sa tanod",
+              "pagmamadali"
+            ],
+            "correct_answer": "tunay na pananagutan"
+          }
+        ]
+      }
+    }
+  }
+}

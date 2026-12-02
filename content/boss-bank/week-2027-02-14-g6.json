@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-02-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Prepositional Phrases as Adverbs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which word is a preposition?",
+          "options": [
+            "across",
+            "quickly",
+            "loud",
+            "jumped over the fence"
+          ],
+          "correct_answer": "across"
+        },
+        {
+          "tier": 1,
+          "question": "In \"The ball rolled under the car,\" what is the prepositional phrase?",
+          "options": [
+            "under the car",
+            "the ball",
+            "rolled",
+            "rolled under"
+          ],
+          "correct_answer": "under the car"
+        },
+        {
+          "tier": 2,
+          "question": "\"We swam before breakfast.\" What does the phrase tell?",
+          "options": [
+            "when",
+            "where",
+            "how",
+            "who we swam with"
+          ],
+          "correct_answer": "when"
+        },
+        {
+          "tier": 2,
+          "question": "\"She answered with confidence.\" What does the phrase tell?",
+          "options": [
+            "how",
+            "where",
+            "when",
+            "why she was asked"
+          ],
+          "correct_answer": "how"
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has an adjective phrase, not an adverb phrase?",
+          "options": [
+            "The house near the river is old.",
+            "He slept on the sofa.",
+            "They left at sunrise.",
+            "She spoke with kindness."
+          ],
+          "correct_answer": "The house near the river is old."
+        },
+        {
+          "tier": 3,
+          "question": "\"After the game, the team rested in the shade.\" How many adverb phrases are there?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "correct_answer": "2"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Making a Pie Graph",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many degrees are in a full pie graph?",
+          "options": [
+            "360°",
+            "100°",
+            "180°",
+            "90°"
+          ],
+          "correct_answer": "360°"
+        },
+        {
+          "tier": 1,
+          "question": "What percent of a pie graph is 180°?",
+          "options": [
+            "50%",
+            "18%",
+            "25%",
+            "100%"
+          ],
+          "correct_answer": "50%"
+        },
+        {
+          "tier": 2,
+          "question": "What is 25% of a pie graph in degrees?",
+          "options": [
+            "90°",
+            "25°",
+            "45°",
+            "180°"
+          ],
+          "correct_answer": "90°"
+        },
+        {
+          "tier": 2,
+          "question": "12 out of 48 pupils chose basketball. How many degrees is that sector?",
+          "options": [
+            "90°",
+            "12°",
+            "48°",
+            "120°"
+          ],
+          "correct_answer": "90°"
+        },
+        {
+          "tier": 3,
+          "question": "A sector is 72°. What percent of the graph is it?",
+          "options": [
+            "20%",
+            "72%",
+            "7.2%",
+            "25%"
+          ],
+          "correct_answer": "20%"
+        },
+        {
+          "tier": 3,
+          "question": "A budget pie graph has 40% food, 35% bills and the rest savings. How many degrees is savings?",
+          "options": [
+            "90°",
+            "25°",
+            "100°",
+            "144°"
+          ],
+          "correct_answer": "90°"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Pagbabago ng Wakas ng Kuwento",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang wakas ng kuwento?",
+          "options": [
+            "ang katapusan ng kuwento",
+            "ang simula",
+            "ang pamagat",
+            "ang pangalan ng may-akda ng aklat"
+          ],
+          "correct_answer": "ang katapusan ng kuwento"
+        },
+        {
+          "tier": 1,
+          "question": "Anong uri ng wakas ang hinahayaang mag-isip ang mambabasa?",
+          "options": [
+            "bitin (open ending)",
+            "masaya",
+            "malungkot",
+            "wakas na may listahan ng aral"
+          ],
+          "correct_answer": "bitin (open ending)"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang unang gagawin bago baguhin ang wakas?",
+          "options": [
+            "unawain ang buong kuwento",
+            "burahin ang mga tauhan",
+            "palitan ang pamagat",
+            "isulat agad ang bagong wakas nang hindi nagbabasa"
+          ],
+          "correct_answer": "unawain ang buong kuwento"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang dapat na katangian ng bagong wakas?",
+          "options": [
+            "angkop sa ugali ng tauhan",
+            "walang kinalaman sa kuwento",
+            "may bagong tauhang hindi kilala",
+            "mas mahaba kaysa sa buong kuwento"
+          ],
+          "correct_answer": "angkop sa ugali ng tauhan"
+        },
+        {
+          "tier": 3,
+          "question": "Ang tauhan ay matapat. Alin ang angkop na bagong wakas?",
+          "options": [
+            "Isinauli niya ang napulot na pitaka.",
+            "Itinago niya ang pitaka.",
+            "Nagsinungaling siya sa pulis.",
+            "Ninakaw niya ang pera at tumakbo palayo sa bayan."
+          ],
+          "correct_answer": "Isinauli niya ang napulot na pitaka."
+        },
+        {
+          "tier": 3,
+          "question": "Bakit nakatutulong sa mag-aaral ang pagbabago ng wakas?",
+          "options": [
+            "nahahasa ang pagkamalikhain at pag-unawa",
+            "nasasayang ang oras",
+            "nawawala ang aral",
+            "humahaba lang ang kuwento nang walang dahilan"
+          ],
+          "correct_answer": "nahahasa ang pagkamalikhain at pag-unawa"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Pulleys and Their Uses",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a pulley?",
+          "options": [
+            "a wheel with a groove and a rope",
+            "a slanted ramp",
+            "a seesaw",
+            "a screw that holds wood together"
+          ],
+          "correct_answer": "a wheel with a groove and a rope"
+        },
+        {
+          "tier": 1,
+          "question": "Lola pulls a rope down to lift a bucket from the well. What kind of pulley is she using?",
+          "options": [
+            "fixed",
+            "movable",
+            "compound",
+            "a lever with no wheel"
+          ],
+          "correct_answer": "fixed"
+        },
+        {
+          "tier": 2,
+          "question": "What does a fixed pulley change?",
+          "options": [
+            "the direction of the force",
+            "the weight of the load",
+            "the color of the rope",
+            "the size of the wheel and axle"
+          ],
+          "correct_answer": "the direction of the force"
+        },
+        {
+          "tier": 2,
+          "question": "Which pulley moves with the load?",
+          "options": [
+            "movable",
+            "fixed",
+            "broken",
+            "a pulley nailed to the ceiling"
+          ],
+          "correct_answer": "movable"
+        },
+        {
+          "tier": 3,
+          "question": "Why do cranes use compound pulleys?",
+          "options": [
+            "they need much less force to lift heavy loads",
+            "they are prettier",
+            "they make more noise",
+            "they use no rope at all"
+          ],
+          "correct_answer": "they need much less force to lift heavy loads"
+        },
+        {
+          "tier": 3,
+          "question": "When a pulley lets you use less force, what is the trade-off?",
+          "options": [
+            "you pull the rope a longer distance",
+            "the load gets heavier",
+            "the rope gets shorter",
+            "the load floats away by itself"
+          ],
+          "correct_answer": "you pull the rope a longer distance"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Globalisasyon",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang globalisasyon?",
+          "options": [
+            "mabilis na ugnayan ng mga bansa",
+            "pagsasara ng mga bansa",
+            "pag-iwas sa ibang bansa",
+            "pagbabawal ng internet sa buong mundo"
+          ],
+          "correct_answer": "mabilis na ugnayan ng mga bansa"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang halimbawa ng globalisasyong kultural?",
+          "options": [
+            "pagkahilig sa K-pop",
+            "pag-aani ng palay",
+            "pagbabayad ng buwis",
+            "pagboto sa halalan ng barangay"
+          ],
+          "correct_answer": "pagkahilig sa K-pop"
+        },
+        {
+          "tier": 2,
+          "question": "Sino ang OFW?",
+          "options": [
+            "Pilipinong nagtatrabaho sa ibang bansa",
+            "dayuhang turista",
+            "pulis",
+            "guro sa maliit na paaralan sa probinsiya"
+          ],
+          "correct_answer": "Pilipinong nagtatrabaho sa ibang bansa"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang brain drain?",
+          "options": [
+            "pag-alis ng mga propesyonal sa bansa",
+            "sakit sa ulo",
+            "pagbaha",
+            "pagdami ng aklat sa silid-aklatan ng paaralan"
+          ],
+          "correct_answer": "pag-alis ng mga propesyonal sa bansa"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang hindi mabuting epekto ng globalisasyon?",
+          "options": [
+            "napapabayaan ang lokal na produkto",
+            "mas mabilis na komunikasyon",
+            "mas maraming trabaho",
+            "mas maraming pagpipiliang produkto sa tindahan"
+          ],
+          "correct_answer": "napapabayaan ang lokal na produkto"
+        },
+        {
+          "tier": 3,
+          "question": "Paano makatutulong ang mag-aaral sa sariling bansa sa panahon ng globalisasyon?",
+          "options": [
+            "tangkilikin ang sariling produkto at kultura",
+            "itapon ang lokal na produkto",
+            "kalimutan ang sariling wika",
+            "huwag nang matuto tungkol sa ibang bansa kailanman"
+          ],
+          "correct_answer": "tangkilikin ang sariling produkto at kultura"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Variables",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is a variable?",
+          "options": [
+            "a labeled box that stores a value",
+            "a sprite costume",
+            "a sound effect",
+            "a picture used as the backdrop"
+          ],
+          "correct_answer": "a labeled box that stores a value"
+        },
+        {
+          "tier": 1,
+          "question": "Which block replaces a variable's value?",
+          "options": [
+            "set",
+            "change",
+            "show",
+            "say Hello for 2 seconds"
+          ],
+          "correct_answer": "set"
+        },
+        {
+          "tier": 2,
+          "question": "score is 7. After \"change score by 3,\" what is score?",
+          "options": [
+            "10",
+            "7",
+            "3",
+            "73"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 2,
+          "question": "lives is 3. After \"set lives to 5,\" what is lives?",
+          "options": [
+            "5",
+            "8",
+            "3",
+            "2"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best name for a variable that counts gems?",
+          "options": [
+            "gems",
+            "x",
+            "thing",
+            "abc"
+          ],
+          "correct_answer": "gems"
+        },
+        {
+          "tier": 3,
+          "question": "timer starts at 60 and changes by -1 each second. What is it after 15 seconds?",
+          "options": [
+            "45",
+            "75",
+            "15",
+            "60"
+          ],
+          "correct_answer": "45"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagpaplano ng Proyekto",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang dapat gawin bago magsimula ng proyekto?",
+          "options": [
+            "gumawa ng plano",
+            "bumili agad",
+            "simulan nang walang plano",
+            "hiramin ang proyekto ng kaklase"
+          ],
+          "correct_answer": "gumawa ng plano"
+        },
+        {
+          "tier": 1,
+          "question": "Anong bahagi ng plano ang may guhit at sukat?",
+          "options": [
+            "disenyo",
+            "layunin",
+            "pagtataya",
+            "pangalan ng tindahan na pagbibilhan"
+          ],
+          "correct_answer": "disenyo"
+        },
+        {
+          "tier": 2,
+          "question": "Saang bahagi ng plano nakalista ang presyo ng bawat materyales?",
+          "options": [
+            "talaan ng gastos",
+            "layunin",
+            "disenyo",
+            "pangalan ng proyekto at ng gumawa"
+          ],
+          "correct_answer": "talaan ng gastos"
+        },
+        {
+          "tier": 2,
+          "question": "5 piraso ng kahoy na tig-₱12. Magkano lahat?",
+          "options": [
+            "₱60",
+            "₱17",
+            "₱50",
+            "₱512"
+          ],
+          "correct_answer": "₱60"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang pagtataya sa plano ng proyekto?",
+          "options": [
+            "pagsukat kung maganda ang natapos na gawa",
+            "pagbili ng pako",
+            "paglilinis ng mesa",
+            "pagkuha ng larawan ng sarili kasama ang gawa"
+          ],
+          "correct_answer": "pagsukat kung maganda ang natapos na gawa"
+        },
+        {
+          "tier": 3,
+          "question": "2 lata ng pintura na tig-₱55 at 3 brush na tig-₱20. Magkano lahat?",
+          "options": [
+            "₱170",
+            "₱75",
+            "₱130",
+            "₱150"
+          ],
+          "correct_answer": "₱170"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Kawanggawa Bunga ng Pananampalataya",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kawanggawa?",
+          "options": [
+            "pagtulong nang walang hinihintay na kapalit",
+            "pagtulong na may bayad",
+            "pagtulong para sumikat",
+            "pagbebenta ng lumang gamit sa kapitbahay"
+          ],
+          "correct_answer": "pagtulong nang walang hinihintay na kapalit"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang zakat sa Islam?",
+          "options": [
+            "pagbibigay ng bahagi ng yaman sa mahihirap",
+            "isang pista",
+            "isang pagkain",
+            "isang laro ng mga bata tuwing pista"
+          ],
+          "correct_answer": "pagbibigay ng bahagi ng yaman sa mahihirap"
+        },
+        {
+          "tier": 2,
+          "question": "Paano dapat gawin ang kawanggawa?",
+          "options": [
+            "bukal sa loob",
+            "napipilitan",
+            "may bayad",
+            "para i-post at ipagmayabang online"
+          ],
+          "correct_answer": "bukal sa loob"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang halimbawa ng kawanggawa?",
+          "options": [
+            "pagdalaw sa matandang maysakit",
+            "pagbili ng laruan para sa sarili",
+            "pagtulog maghapon",
+            "paglalaro ng online games buong gabi"
+          ],
+          "correct_answer": "pagdalaw sa matandang maysakit"
+        },
+        {
+          "tier": 3,
+          "question": "Paano nauugnay ang pananampalataya sa kawanggawa?",
+          "options": [
+            "itinuturo nito ang pagmamahal sa kapuwa",
+            "walang kaugnayan",
+            "pinipigilan nito ang pagtulong",
+            "para lang ito sa mga pari, pastor at imam"
+          ],
+          "correct_answer": "itinuturo nito ang pagmamahal sa kapuwa"
+        },
+        {
+          "tier": 3,
+          "question": "May kaklase kang nawalan ng bahay sa sunog. Anong kawanggawa ang pinakamainam?",
+          "options": [
+            "magbahagi ng gamit at damayan siya",
+            "pagtawanan siya",
+            "iwasan siya",
+            "sabihing kasalanan ng pamilya niya ang nangyari"
+          ],
+          "correct_answer": "magbahagi ng gamit at damayan siya"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Elements of Drama: Character, Plot, Setting",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Who is the protagonist?",
+          "options": [
+            "the main character",
+            "the villain",
+            "the audience",
+            "the person who sells the tickets"
+          ],
+          "correct_answer": "the main character"
+        },
+        {
+          "tier": 1,
+          "question": "What is the setting?",
+          "options": [
+            "where and when the story happens",
+            "the main problem",
+            "the most exciting part",
+            "the list of actors' names"
+          ],
+          "correct_answer": "where and when the story happens"
+        },
+        {
+          "tier": 2,
+          "question": "What is the climax?",
+          "options": [
+            "the most exciting or tense part",
+            "the beginning",
+            "the title",
+            "the costume of the main character"
+          ],
+          "correct_answer": "the most exciting or tense part"
+        },
+        {
+          "tier": 2,
+          "question": "Which part of the plot comes first?",
+          "options": [
+            "exposition",
+            "climax",
+            "resolution",
+            "falling action"
+          ],
+          "correct_answer": "exposition"
+        },
+        {
+          "tier": 3,
+          "question": "What do we call the words characters say?",
+          "options": [
+            "dialogue",
+            "setting",
+            "plot",
+            "the props used on stage"
+          ],
+          "correct_answer": "dialogue"
+        },
+        {
+          "tier": 3,
+          "question": "Put the plot in order: climax, exposition, resolution, rising action, falling action.",
+          "options": [
+            "exposition, rising action, climax, falling action, resolution",
+            "climax, exposition, resolution, rising action, falling action",
+            "resolution, climax, exposition, falling action, rising action",
+            "rising action, exposition, falling action, climax, resolution"
+          ],
+          "correct_answer": "exposition, rising action, climax, falling action, resolution"
+        }
+      ]
+    }
+  }
+}

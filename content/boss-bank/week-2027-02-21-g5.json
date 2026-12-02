@@ -1,0 +1,646 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-21",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Pronoun and Adjective Complements",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which sentence uses the correct pronoun complement?",
+          "options": [
+            "The ones who won the prize were they.",
+            "The ones who won the prize were them.",
+            "The ones who won the prize were their.",
+            "The ones who won the prize were themself."
+          ],
+          "correct_answer": "The ones who won the prize were they."
+        },
+        {
+          "tier": 1,
+          "question": "\"Her voice sounds lovely.\" Which word is the complement, and what kind is it?",
+          "options": [
+            "lovely, adjective complement",
+            "voice, pronoun complement",
+            "sounds, action verb",
+            "her, adjective complement used as a subject"
+          ],
+          "correct_answer": "lovely, adjective complement"
+        },
+        {
+          "tier": 2,
+          "question": "In which sentence is \"looks\" a linking verb?",
+          "options": [
+            "The cake looks delicious.",
+            "She looks at the map.",
+            "He looks for his keys.",
+            "They look out the window every morning."
+          ],
+          "correct_answer": "The cake looks delicious."
+        },
+        {
+          "tier": 2,
+          "question": "Fix the sentence: \"The person in the photo is me.\" (formal English)",
+          "options": [
+            "The person in the photo is I.",
+            "The person in the photo is mine.",
+            "The person in the photo is myself.",
+            "The person in the photo am me."
+          ],
+          "correct_answer": "The person in the photo is I."
+        },
+        {
+          "tier": 3,
+          "question": "Which sentence has BOTH a linking verb and an adjective complement?",
+          "options": [
+            "The weather became stormy.",
+            "The storm hit the town.",
+            "We watched the storm.",
+            "The wind blew the leaves across the yard."
+          ],
+          "correct_answer": "The weather became stormy."
+        },
+        {
+          "tier": 3,
+          "question": "Why is \"The winner was she\" correct?",
+          "options": [
+            "a subject pronoun follows a linking verb",
+            "\"she\" is an object pronoun",
+            "\"was\" is an action verb",
+            "pronouns never follow verbs in English sentences"
+          ],
+          "correct_answer": "a subject pronoun follows a linking verb"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Rate and Speed",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "A car travels 210 km in 3 hours. At the same speed, how far will it go in 5 hours?",
+          "options": [
+            "350 km",
+            "630 km",
+            "1,050 km",
+            "70 km"
+          ],
+          "correct_answer": "350 km"
+        },
+        {
+          "tier": 1,
+          "question": "Lea walks 4 km/h. Paolo walks 6 km/h. After 2 hours, how much farther has Paolo walked?",
+          "options": [
+            "4 km",
+            "2 km",
+            "12 km",
+            "10 km"
+          ],
+          "correct_answer": "4 km"
+        },
+        {
+          "tier": 2,
+          "question": "A plane flies 900 km in 1.5 hours. What is its speed?",
+          "options": [
+            "600 km/h",
+            "1,350 km/h",
+            "450 km/h",
+            "900 km/h"
+          ],
+          "correct_answer": "600 km/h"
+        },
+        {
+          "tier": 2,
+          "question": "Store A: 4 kg for ₱180. Store B: 5 kg for ₱200. Which is cheaper per kg?",
+          "options": [
+            "Store B, ₱40 per kg",
+            "Store A, ₱45 per kg",
+            "they cost the same per kg",
+            "Store A, ₱40 per kg"
+          ],
+          "correct_answer": "Store B, ₱40 per kg"
+        },
+        {
+          "tier": 3,
+          "question": "A bus leaves at 8:00 AM and travels 150 km at 50 km/h. What time does it arrive?",
+          "options": [
+            "11:00 AM",
+            "10:00 AM",
+            "8:50 AM",
+            "1:00 PM"
+          ],
+          "correct_answer": "11:00 AM"
+        },
+        {
+          "tier": 3,
+          "question": "A faucet fills 12 liters in 3 minutes. How long to fill 60 liters?",
+          "options": [
+            "15 minutes",
+            "20 minutes",
+            "5 minutes",
+            "180 minutes"
+          ],
+          "correct_answer": "15 minutes"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Liham-kahilingan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Alin ang pinakamagalang na pangungusap para sa katawan ng liham-kahilingan?",
+          "options": [
+            "Nais ko po sanang hilingin na mapahiram kami ng silid sa Biyernes.",
+            "Pahiram ng silid, Biyernes.",
+            "Kailangan namin ng silid, ibigay n'yo na.",
+            "Sige na po, pahiramin n'yo na kami."
+          ],
+          "correct_answer": "Nais ko po sanang hilingin na mapahiram kami ng silid sa Biyernes."
+        },
+        {
+          "tier": 1,
+          "question": "Nawawala ang petsa sa liham. Saang bahagi ito dapat idagdag?",
+          "options": [
+            "pamuhatan",
+            "katawan",
+            "bating pangwakas",
+            "lagda"
+          ],
+          "correct_answer": "pamuhatan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit isinasama ang dahilan sa liham-kahilingan?",
+          "options": [
+            "para maunawaan ng babasa kung bakit ito kailangan",
+            "para humaba lang ang liham",
+            "para malito ang babasa",
+            "dahil walang ibang maisulat sa liham"
+          ],
+          "correct_answer": "para maunawaan ng babasa kung bakit ito kailangan"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang tamang ayos ng mga bahagi?",
+          "options": [
+            "pamuhatan, patunguhan, bating panimula, katawan, bating pangwakas, lagda",
+            "lagda, katawan, pamuhatan, patunguhan, bating panimula, bating pangwakas",
+            "katawan, lagda, pamuhatan, patunguhan, bating pangwakas, bating panimula",
+            "bating pangwakas, pamuhatan, katawan, lagda, patunguhan, bating panimula"
+          ],
+          "correct_answer": "pamuhatan, patunguhan, bating panimula, katawan, bating pangwakas, lagda"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang angkop na bantas pagkatapos ng \"Mahal na Gng. Cruz\" sa pormal na liham?",
+          "options": [
+            "tutuldok (:)",
+            "tandang pananong (?)",
+            "tuldok (.)",
+            "tandang padamdam (!)"
+          ],
+          "correct_answer": "tutuldok (:)"
+        },
+        {
+          "tier": 3,
+          "question": "Susulat ka sa kapitan para humiling ng basurahan sa kalye ninyo. Alin ang pinakamahalagang ilagay?",
+          "options": [
+            "ang kahilingan, dahilan at lugar",
+            "ang paborito mong ulam",
+            "ang kuwento ng bakasyon mo",
+            "ang listahan ng mga kaibigan mo sa paaralan"
+          ],
+          "correct_answer": "ang kahilingan, dahilan at lugar"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "The Solar System",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Why are Mercury, Venus, Earth and Mars called rocky planets?",
+          "options": [
+            "they have hard, solid surfaces",
+            "they are made mostly of gas",
+            "they have the most rings",
+            "they are the farthest from the Sun"
+          ],
+          "correct_answer": "they have hard, solid surfaces"
+        },
+        {
+          "tier": 1,
+          "question": "Which planet lies between Mars and Saturn?",
+          "options": [
+            "Jupiter",
+            "Earth",
+            "Uranus",
+            "Venus"
+          ],
+          "correct_answer": "Jupiter"
+        },
+        {
+          "tier": 2,
+          "question": "Mercury is closer to the Sun, yet Venus is hotter. Why?",
+          "options": [
+            "Venus has thick clouds that trap heat",
+            "Venus is bigger than the Sun and gives off its own light",
+            "Mercury has no sunlight",
+            "Mercury is covered in ice"
+          ],
+          "correct_answer": "Venus has thick clouds that trap heat"
+        },
+        {
+          "tier": 2,
+          "question": "Which is the correct order from the Sun?",
+          "options": [
+            "Earth, Mars, Jupiter, Saturn",
+            "Mars, Earth, Saturn, Jupiter",
+            "Jupiter, Earth, Mars, Saturn",
+            "Saturn, Jupiter, Mars, Earth"
+          ],
+          "correct_answer": "Earth, Mars, Jupiter, Saturn"
+        },
+        {
+          "tier": 3,
+          "question": "What keeps the planets moving in orbit around the Sun?",
+          "options": [
+            "the Sun's gravity",
+            "the wind in space",
+            "the Moon's light",
+            "rockets pushing them"
+          ],
+          "correct_answer": "the Sun's gravity"
+        },
+        {
+          "tier": 3,
+          "question": "Why does Earth have living things while other planets don't (as far as we know)?",
+          "options": [
+            "it has liquid water, air and the right temperature",
+            "it is the biggest planet",
+            "it is the closest to the Sun",
+            "it has rings like Saturn and more moons than any other planet"
+          ],
+          "correct_answer": "it has liquid water, air and the right temperature"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Ang Sigaw ng Pugad Lawin",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit itinuturing na mahalagang sandali ang pagpunit ng sedula?",
+          "options": [
+            "hayag na itinakwil ng mga Katipunero ang pamamahala ng Espanya",
+            "dahil nagbayad sila ng buwis",
+            "dahil nagkasundo sila ng Espanya na magbayad pa ng mas mataas na buwis",
+            "dahil natapos na ang himagsikan"
+          ],
+          "correct_answer": "hayag na itinakwil ng mga Katipunero ang pamamahala ng Espanya"
+        },
+        {
+          "tier": 1,
+          "question": "Paano natuklasan ng mga Espanyol ang Katipunan?",
+          "options": [
+            "may nagsumbong at nakita ang mga dokumento ng samahan",
+            "dahil inanunsiyo ito sa diyaryo",
+            "dahil si Bonifacio mismo ang nagsabi sa gobernador-heneral sa isang liham",
+            "dahil nakita ito sa TV"
+          ],
+          "correct_answer": "may nagsumbong at nakita ang mga dokumento ng samahan"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang naging tugon ng Katipunan matapos itong matuklasan?",
+          "options": [
+            "sinimulan nila agad ang paghihimagsik",
+            "nagtago na lang sila habambuhay",
+            "sumuko sila agad sa Espanya",
+            "bumuo sila ng bagong paaralan at tumigil na sa pakikipaglaban"
+          ],
+          "correct_answer": "sinimulan nila agad ang paghihimagsik"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang pagkakaiba ng Katipunan sa mga naunang kilusang reporma?",
+          "options": [
+            "armadong paglaban ang pinili ng Katipunan",
+            "pareho silang sumulat lang sa Espanya",
+            "walang naging layunin ang Katipunan",
+            "ang Katipunan ay samahan ng mga Espanyol"
+          ],
+          "correct_answer": "armadong paglaban ang pinili ng Katipunan"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit lihim ang Katipunan noong una?",
+          "options": [
+            "para hindi sila mahuli ng mga Espanyol",
+            "dahil nahihiya sila",
+            "dahil walang miyembro",
+            "dahil bawal ang pagsasalita noon sa lahat ng tao"
+          ],
+          "correct_answer": "para hindi sila mahuli ng mga Espanyol"
+        },
+        {
+          "tier": 3,
+          "question": "Anong aral ang makukuha natin sa Sigaw ng Pugad Lawin?",
+          "options": [
+            "ipaglaban ang kalayaan nang may tapang at pagkakaisa",
+            "laging sumuko sa mahirap",
+            "umasa lang sa iba para sa lahat",
+            "kalimutan ang nakaraan ng bansa"
+          ],
+          "correct_answer": "ipaglaban ang kalayaan nang may tapang at pagkakaisa"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Making a Simple Animation",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "An animation looks jumpy and fast. What is the best fix?",
+          "options": [
+            "add more frames and a longer wait between them",
+            "delete half the frames",
+            "make the colors darker and the background brighter",
+            "turn off the computer"
+          ],
+          "correct_answer": "add more frames and a longer wait between them"
+        },
+        {
+          "tier": 1,
+          "question": "A 2-second animation runs at 12 fps. How many frames does it need?",
+          "options": [
+            "24",
+            "12",
+            "14",
+            "6"
+          ],
+          "correct_answer": "24"
+        },
+        {
+          "tier": 2,
+          "question": "Your Scratch cat walks but doesn't move across the stage. What block is missing?",
+          "options": [
+            "move 10 steps",
+            "next costume",
+            "wait 0.2 seconds",
+            "say hello"
+          ],
+          "correct_answer": "move 10 steps"
+        },
+        {
+          "tier": 2,
+          "question": "Why make a storyboard before animating?",
+          "options": [
+            "to plan the scenes and save time later",
+            "to make the animation longer",
+            "to choose a password for the computer before you begin",
+            "to delete old files"
+          ],
+          "correct_answer": "to plan the scenes and save time later"
+        },
+        {
+          "tier": 3,
+          "question": "Which shows the smoothest motion?",
+          "options": [
+            "a ball drawn moving a little in each of 20 frames",
+            "a ball drawn in 2 frames far apart",
+            "one photo of a ball",
+            "a ball with no frames"
+          ],
+          "correct_answer": "a ball drawn moving a little in each of 20 frames"
+        },
+        {
+          "tier": 3,
+          "question": "You want the animation to repeat over and over. Which Scratch block should hold the steps?",
+          "options": [
+            "forever",
+            "repeat 1",
+            "stop all",
+            "when this sprite clicked only"
+          ],
+          "correct_answer": "forever"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Pagsusuri ng Kordon at Plug",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Bakit kailangang hugutin muna ang plug bago suriin ang kordon?",
+          "options": [
+            "para walang dumadaloy na kuryente habang hinahawakan",
+            "para lumamig ang bahay",
+            "para bumilis ang pagsusuri",
+            "para hindi marinig ang ingay ng appliance habang sinusuri ang kordon"
+          ],
+          "correct_answer": "para walang dumadaloy na kuryente habang hinahawakan"
+        },
+        {
+          "tier": 1,
+          "question": "Napansin mong may maliit na hiwa ang insulasyon at kita ang tanso. Ano ang pinakaligtas na pasya?",
+          "options": [
+            "huwag gamitin hanggang mapalitan o maayos ng elektrisyan",
+            "balutin ng papel at gamitin",
+            "gamitin pero huwag hawakan",
+            "isaksak sa ibang saksakan na mas malayo sa tubig at gamitin pa rin"
+          ],
+          "correct_answer": "huwag gamitin hanggang mapalitan o maayos ng elektrisyan"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mapanganib ang pagtanggal ng ground pin para lang magkasya ang plug?",
+          "options": [
+            "nawawala ang proteksiyon laban sa kuryente",
+            "mas bibilis ang appliance",
+            "mas gaganda ang plug",
+            "walang panganib ang pagtanggal nito"
+          ],
+          "correct_answer": "nawawala ang proteksiyon laban sa kuryente"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang tamang paraan ng paghugot ng plug?",
+          "options": [
+            "hawakan ang plug mismo at hilahin nang diretso",
+            "hilahin ang kordon nang malakas",
+            "sipain ang kordon",
+            "hugutin habang basa ang kamay para mas madulas at madaling mahila"
+          ],
+          "correct_answer": "hawakan ang plug mismo at hilahin nang diretso"
+        },
+        {
+          "tier": 3,
+          "question": "Saan HINDI dapat ilagay ang kordon?",
+          "options": [
+            "sa ilalim ng alpombra o karpet na nilalakaran",
+            "sa tabi ng pader na tuyo",
+            "sa maayos na lalagyan",
+            "nakaikot nang maluwag sa kabinet"
+          ],
+          "correct_answer": "sa ilalim ng alpombra o karpet na nilalakaran"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit umiinit ang kordon kapag maraming appliance ang nakasaksak sa iisang extension?",
+          "options": [
+            "sobra ang kuryenteng dumadaan dito",
+            "dahil malamig ang panahon",
+            "dahil bago ang kordon",
+            "walang kinalaman ang dami ng appliance"
+          ],
+          "correct_answer": "sobra ang kuryenteng dumadaan dito"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Paghingi ng Payo sa Matatanda",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Gusto mong sumali sa dalawang club pero baka hindi mo kayanin. Ano ang matalinong unang hakbang?",
+          "options": [
+            "humingi ng payo sa magulang o guro",
+            "sumali agad sa dalawa nang walang tanong",
+            "huwag na lang sumali kailanman",
+            "magtanong sa estranghero sa internet"
+          ],
+          "correct_answer": "humingi ng payo sa magulang o guro"
+        },
+        {
+          "tier": 1,
+          "question": "Abala si Tatay sa trabaho. May itatanong ka. Ano ang gagawin mo?",
+          "options": [
+            "hintayin ang tamang oras at magtanong nang magalang",
+            "sumigaw para mapansin ka",
+            "guluhin siya habang nagtatrabaho",
+            "magalit at magmaktol dahil hindi ka agad pinapansin ni Tatay"
+          ],
+          "correct_answer": "hintayin ang tamang oras at magtanong nang magalang"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalagang sabihin ang buong totoo kapag humihingi ng payo?",
+          "options": [
+            "para tama at angkop ang payong maibigay",
+            "para mas mabilis matapos ang usapan",
+            "para mapagalitan ka",
+            "walang kinalaman ang katapatan sa payo kaya puwedeng magdagdag ng kuwento"
+          ],
+          "correct_answer": "para tama at angkop ang payong maibigay"
+        },
+        {
+          "tier": 2,
+          "question": "Iba ang payo ni Lola at ni Nanay. Ano ang tamang gawin?",
+          "options": [
+            "pag-isipan ang dalawa at magtanong pa nang magalang",
+            "pagsabungin sila",
+            "huwag na lang sundin ang dalawa",
+            "sigawan ang dalawa"
+          ],
+          "correct_answer": "pag-isipan ang dalawa at magtanong pa nang magalang"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang nagpapakita ng pagpapahalaga sa payo?",
+          "options": [
+            "isinasabuhay ang payo at nagpapasalamat",
+            "kinakalimutan agad",
+            "pinagtatawanan",
+            "sinasabi sa ibang tao na mali at walang silbi ang payo"
+          ],
+          "correct_answer": "isinasabuhay ang payo at nagpapasalamat"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasabing kayamanan ang karanasan ng matatanda?",
+          "options": [
+            "natututo tayo sa kanilang mga tagumpay at pagkakamali",
+            "dahil marami silang pera",
+            "dahil matanda na sila kaya laging tama",
+            "dahil wala na silang ginagawa"
+          ],
+          "correct_answer": "natututo tayo sa kanilang mga tagumpay at pagkakamali"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Preventing Injuries During Play",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Why does warming up help prevent injuries?",
+          "options": [
+            "it gets muscles ready so they stretch without tearing",
+            "it makes you sleepy",
+            "it uses up all your energy so you play slower and safer",
+            "it makes your bones softer"
+          ],
+          "correct_answer": "it gets muscles ready so they stretch without tearing"
+        },
+        {
+          "tier": 1,
+          "question": "You see broken glass on the basketball court. What should you do first?",
+          "options": [
+            "stop playing and tell an adult",
+            "kick it to the side with bare feet",
+            "keep playing carefully",
+            "pick it up with your hands"
+          ],
+          "correct_answer": "stop playing and tell an adult"
+        },
+        {
+          "tier": 2,
+          "question": "A friend twists an ankle and it swells. Which first aid is right?",
+          "options": [
+            "rest it, apply a cold compress and tell an adult",
+            "run it off",
+            "put hot water on it",
+            "ignore it, tie your shoe tighter and keep playing the game"
+          ],
+          "correct_answer": "rest it, apply a cold compress and tell an adult"
+        },
+        {
+          "tier": 2,
+          "question": "Why are helmets important when biking?",
+          "options": [
+            "they protect the head and brain in a fall",
+            "they make you faster",
+            "they keep your hair neat",
+            "they help you see better and hear cars coming from behind"
+          ],
+          "correct_answer": "they protect the head and brain in a fall"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the safest way to play tag?",
+          "options": [
+            "play on flat ground away from roads with agreed rules",
+            "play near a busy street",
+            "play on wet stairs",
+            "play in the dark without a grown-up"
+          ],
+          "correct_answer": "play on flat ground away from roads with agreed rules"
+        },
+        {
+          "tier": 3,
+          "question": "Why should you drink water during active play?",
+          "options": [
+            "to replace water lost in sweat",
+            "to make you heavier",
+            "to stop you from playing",
+            "water makes muscles weak"
+          ],
+          "correct_answer": "to replace water lost in sweat"
+        }
+      ]
+    }
+  }
+}

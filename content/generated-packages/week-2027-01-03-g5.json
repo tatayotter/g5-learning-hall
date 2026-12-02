@@ -1,0 +1,2311 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-03",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🪞 English — Reflexive Pronouns\n\nWelcome back! It's **Term 3, Week 1**. Today we learn pronouns that **reflect back** to the subject, like a mirror. 🪞\n\n## 🔄 Review\nPronouns replace nouns: *Ana → she*, *the boys → they*.\n\n## 🪞 What Is a Reflexive Pronoun?\nA **reflexive pronoun** ends in **-self** or **-selves**. We use it when the **subject and the object are the same person or thing**.\n- *I hurt **myself**.* (I = myself)\n- *The cat cleaned **itself**.*\n\n## 📋 The Complete List\n| Subject | Reflexive |\n|---|---|\n| I | **myself** |\n| you (one) | **yourself** |\n| he / she / it | **himself / herself / itself** |\n| we | **ourselves** |\n| you (many) | **yourselves** |\n| they | **themselves** |\n\n## ⚠️ Common Mistakes\n- ❌ *hisself* → ✅ **himself**\n- ❌ *theirselves* → ✅ **themselves**\n- ❌ *Ana and myself went home.* → ✅ *Ana and **I** went home.* (no reflexive needed: the subject is not doing anything to itself)\n\n## 💪 For Emphasis\n*The mayor **herself** opened the fiesta.* (shows it was really her)\n\n**Key words:** reflexive pronoun, subject, object, emphasis",
+        "quiz": [
+          {
+            "question": "Which word is a reflexive pronoun?",
+            "options": [
+              "them",
+              "themselves",
+              "their",
+              "they"
+            ],
+            "correct_answer": "themselves"
+          },
+          {
+            "question": "Complete: \"I taught ___ how to fold a paper boat.\"",
+            "options": [
+              "me",
+              "myself",
+              "mine",
+              "I"
+            ],
+            "correct_answer": "myself"
+          },
+          {
+            "question": "Complete: \"The pupils prepared ___ for the quiz bee.\"",
+            "options": [
+              "theirselves",
+              "themself",
+              "themselves",
+              "them"
+            ],
+            "correct_answer": "themselves"
+          },
+          {
+            "question": "Which sentence uses a reflexive pronoun correctly?",
+            "options": [
+              "He fixed the bike hisself.",
+              "He fixed the bike himself.",
+              "He fixed the bike themself.",
+              "He fixed the bike itself."
+            ],
+            "correct_answer": "He fixed the bike himself."
+          },
+          {
+            "question": "\"The puppy scratched ___.\" Which pronoun fits?",
+            "options": [
+              "itself",
+              "herselves",
+              "it",
+              "himselves"
+            ],
+            "correct_answer": "itself"
+          },
+          {
+            "question": "\"Lina, please help ___ to some rice.\" Which pronoun fits?",
+            "options": [
+              "you",
+              "yourself",
+              "yourselves",
+              "yours"
+            ],
+            "correct_answer": "yourself"
+          },
+          {
+            "question": "When do we use a reflexive pronoun?",
+            "options": [
+              "when the subject and object are the same",
+              "when we talk about many places",
+              "when the sentence is a question",
+              "when the verb is in the past tense"
+            ],
+            "correct_answer": "when the subject and object are the same"
+          },
+          {
+            "question": "Which sentence has a MISTAKE?",
+            "options": [
+              "We enjoyed ourselves at the fiesta.",
+              "Ana and myself joined the contest.",
+              "She reminded herself to drink water.",
+              "You should be proud of yourselves."
+            ],
+            "correct_answer": "Ana and myself joined the contest."
+          },
+          {
+            "question": "\"The principal herself gave the awards.\" Why is \"herself\" used?",
+            "options": [
+              "to show who received the award",
+              "to stress it was really the principal",
+              "because the principal hurt herself",
+              "because \"she\" is not allowed here"
+            ],
+            "correct_answer": "to stress it was really the principal"
+          },
+          {
+            "question": "\"Children, behave ___ during the program.\" Which pronoun fits?",
+            "options": [
+              "yourself",
+              "yourselves",
+              "themselves",
+              "ourself"
+            ],
+            "correct_answer": "yourselves"
+          },
+          {
+            "question": "Which sentence does NOT need a reflexive pronoun?",
+            "options": [
+              "Rico cut ___ while slicing mango.",
+              "Rico gave ___ a pat on the back.",
+              "Rico and ___ walked to school.",
+              "Rico looked at ___ in the mirror."
+            ],
+            "correct_answer": "Rico and ___ walked to school."
+          },
+          {
+            "question": "\"We built the bamboo raft by ___ with no adult help.\" Which pronoun fits?",
+            "options": [
+              "us",
+              "ourself",
+              "ourselves",
+              "themselves"
+            ],
+            "correct_answer": "ourselves"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📦 Mathematics — Surface Area Word Problems\n\nWelcome back to **Term 3, Week 1**! Last term we found the **surface area** of prisms. Now let's use it to solve **real-life problems**: wrapping gifts, painting boxes and making packages. 🎁\n\n## 🔄 Review\n**Surface area** = the **total area of all the faces** of a solid. It is measured in **square units** (cm², m²).\n\n## 🧊 Cube\nA cube has **6 equal square faces**.\n- **SA = 6 × side × side**\n- Side 3 cm → 6 × 3 × 3 = **54 cm²**\n\n## 📦 Rectangular Prism\nThere are **3 pairs** of matching faces.\n- **SA = 2 × (l×w + l×h + w×h)**\n- 5 cm × 4 cm × 2 cm → 2 × (20 + 10 + 8) = 2 × 38 = **76 cm²**\n\n## 🧠 Problem-Solving Steps\n1. **Read**: what solid? which faces are covered?\n2. **Draw** or picture the net\n3. **Compute** each face, then **add**\n4. **Check the trick**: An **open box** (no lid) has only **5 faces**!\n\n## 💡 Example\nA box with no lid is 10 cm × 10 cm × 5 cm. Bottom = 100; 4 sides = 4 × 50 = 200. **SA = 300 cm²**.\n\n**Key words:** surface area, face, net, square units, open box",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Surface area of a 5 × 4 × 2 box",
+          "expression": "SA = 2 × (lw + lh + wh)",
+          "steps": [
+            {
+              "label": "Top and bottom",
+              "detail": "5 × 4 = 20, two of them = 40"
+            },
+            {
+              "label": "Front and back",
+              "detail": "5 × 2 = 10, two of them = 20"
+            },
+            {
+              "label": "Left and right",
+              "detail": "4 × 2 = 8, two of them = 16"
+            },
+            {
+              "label": "Add",
+              "detail": "40 + 20 + 16 = 76 cm²"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is the surface area of a cube with sides of 4 cm?",
+            "options": [
+              "64 cm²",
+              "96 cm²",
+              "24 cm²",
+              "16 cm²"
+            ],
+            "correct_answer": "96 cm²"
+          },
+          {
+            "question": "A box is 6 cm long, 3 cm wide and 2 cm high. What is its surface area?",
+            "options": [
+              "36 cm²",
+              "72 cm²",
+              "66 cm²",
+              "11 cm²"
+            ],
+            "correct_answer": "72 cm²"
+          },
+          {
+            "question": "Surface area is measured in ___.",
+            "options": [
+              "cubic units",
+              "square units",
+              "meters only",
+              "liters"
+            ],
+            "correct_answer": "square units"
+          },
+          {
+            "question": "How many faces does an open box (no lid) have?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "8"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "A cube-shaped gift has 10 cm sides. How much paper covers it exactly, with no overlap?",
+            "options": [
+              "100 cm²",
+              "1,000 cm²",
+              "600 cm²",
+              "400 cm²"
+            ],
+            "correct_answer": "600 cm²"
+          },
+          {
+            "question": "An open box is 10 cm × 10 cm × 5 cm. What is its surface area?",
+            "options": [
+              "400 cm²",
+              "300 cm²",
+              "500 cm²",
+              "250 cm²"
+            ],
+            "correct_answer": "300 cm²"
+          },
+          {
+            "question": "Which formula gives the surface area of a rectangular prism?",
+            "options": [
+              "l × w × h",
+              "2 × (lw + lh + wh)",
+              "l + w + h",
+              "6 × l × w"
+            ],
+            "correct_answer": "2 × (lw + lh + wh)"
+          },
+          {
+            "question": "Mia paints all 6 faces of a block that is 8 cm × 5 cm × 5 cm. How many cm² does she paint?",
+            "options": [
+              "210 cm²",
+              "200 cm²",
+              "400 cm²",
+              "105 cm²"
+            ],
+            "correct_answer": "210 cm²"
+          },
+          {
+            "question": "A cube's surface area is 150 cm². How long is one side?",
+            "options": [
+              "25 cm",
+              "6 cm",
+              "5 cm",
+              "15 cm"
+            ],
+            "correct_answer": "5 cm"
+          },
+          {
+            "question": "Gift paper costs ₱2 for every 100 cm². You wrap a cube with a surface area of 54 cm² two times. How much paper do you pay for?",
+            "options": [
+              "₱1.08",
+              "₱2.16",
+              "₱1.00",
+              "₱10.80"
+            ],
+            "correct_answer": "₱2.16"
+          },
+          {
+            "question": "Two boxes: A is 4×4×4 cm, B is 8×4×2 cm. Which needs MORE wrapping paper?",
+            "options": [
+              "Box A",
+              "Box B",
+              "They need the same",
+              "It cannot be found"
+            ],
+            "correct_answer": "Box B"
+          },
+          {
+            "question": "Ben says a 3 cm cube has surface area 27 cm². What mistake did he make?",
+            "options": [
+              "He used 6 faces instead of 5",
+              "He found volume, not surface area",
+              "He forgot to add the base",
+              "He measured the wrong side"
+            ],
+            "correct_answer": "He found volume, not surface area"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔗 Filipino — Sanhi at Bunga sa Tekstong Eksposisyon\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang **tekstong eksposisyon** ay nagpapaliwanag ng impormasyon. Madalas, ipinapaliwanag nito **kung bakit** nangyari ang isang bagay. 🧩\n\n## 🌧️ Sanhi\nAng **sanhi** ay ang **dahilan** kung bakit may nangyari.\n- Pananda: **dahil**, **sapagkat**, **kasi**, **bunsod ng**\n\n## 🌊 Bunga\nAng **bunga** ay ang **resulta** o epekto.\n- Pananda: **kaya**, **kaya naman**, **bunga nito**, **dahil dito**, **tuloy**\n\n## 📖 Halimbawa\n*Pinutol ang maraming puno sa bundok. **Bunga nito**, gumuho ang lupa nang umulan nang malakas.*\n- **Sanhi**: pinutol ang maraming puno\n- **Bunga**: gumuho ang lupa\n\n## 🔁 Kadena ng Sanhi at Bunga\nMinsan, ang isang **bunga** ay nagiging **sanhi** ng iba pa:\n*Barado ang kanal → bumaha → nasira ang mga pananim.*\n\n## 💡 Tip\nItanong: **\"Bakit?\"** para sa sanhi, at **\"Ano ang nangyari?\"** para sa bunga.\n\n**Mahahalagang salita:** sanhi, bunga, eksposisyon, pananda",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa dahilan kung bakit may nangyari?",
+            "options": [
+              "bunga",
+              "sanhi",
+              "buod",
+              "tauhan"
+            ],
+            "correct_answer": "sanhi"
+          },
+          {
+            "question": "\"Hindi kumain ng almusal si Leo kaya nanghina siya sa klase.\" Ano ang BUNGA?",
+            "options": [
+              "hindi kumain ng almusal",
+              "nanghina siya sa klase",
+              "si Leo ay mag-aaral",
+              "may klase sa umaga"
+            ],
+            "correct_answer": "nanghina siya sa klase"
+          },
+          {
+            "question": "Aling pananda ang nagpapakilala ng SANHI?",
+            "options": [
+              "kaya naman",
+              "bunga nito",
+              "sapagkat",
+              "tuloy"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "Aling pananda ang nagpapakilala ng BUNGA?",
+            "options": [
+              "dahil",
+              "kasi",
+              "sapagkat",
+              "dahil dito"
+            ],
+            "correct_answer": "dahil dito"
+          },
+          {
+            "question": "\"Bumaha sa bayan dahil barado ang mga kanal.\" Ano ang SANHI?",
+            "options": [
+              "bumaha sa bayan",
+              "barado ang mga kanal",
+              "may bayan sa lugar",
+              "umaagos ang tubig sa ilog"
+            ],
+            "correct_answer": "barado ang mga kanal"
+          },
+          {
+            "question": "\"Nagtanim ng bakawan ang barangay. ___, nabawasan ang pagguho ng baybayin.\" Anong pananda ang angkop?",
+            "options": [
+              "Sapagkat",
+              "Bunga nito",
+              "Dahil",
+              "Kasi"
+            ],
+            "correct_answer": "Bunga nito"
+          },
+          {
+            "question": "Ano ang layunin ng tekstong eksposisyon?",
+            "options": [
+              "magpaliwanag ng impormasyon",
+              "magkuwento ng alamat",
+              "magpatawa sa lahat ng mambabasa",
+              "umawit ng tula"
+            ],
+            "correct_answer": "magpaliwanag ng impormasyon"
+          },
+          {
+            "question": "Aling tanong ang tumutulong hanapin ang SANHI?",
+            "options": [
+              "Ano ang nangyari pagkatapos?",
+              "Bakit ito nangyari?",
+              "Sino ang may-akda?",
+              "Saan ito nangyari?"
+            ],
+            "correct_answer": "Bakit ito nangyari?"
+          },
+          {
+            "question": "\"Barado ang kanal → bumaha → nasira ang pananim.\" Sa kadenang ito, ano ang \"bumaha\"?",
+            "options": [
+              "sanhi lamang",
+              "bunga lamang",
+              "parehong sanhi at bunga",
+              "hindi ito sanhi at hindi bunga"
+            ],
+            "correct_answer": "parehong sanhi at bunga"
+          },
+          {
+            "question": "Alin ang wastong pares ng sanhi at bunga?",
+            "options": [
+              "Umulan nang malakas — tuyo ang daan",
+              "Nag-ensayo nang mabuti — nanalo sa paligsahan",
+              "Natulog nang maaga — napuyat",
+              "Kumain nang marami — nagutom agad"
+            ],
+            "correct_answer": "Nag-ensayo nang mabuti — nanalo sa paligsahan"
+          },
+          {
+            "question": "Ayon sa teksto: \"Dumami ang plastik sa dagat. Bunga nito, maraming pawikan ang namamatay.\" Ano ang maaaring solusyon sa SANHI?",
+            "options": [
+              "Bawasan ang paggamit ng plastik",
+              "Hulihin ang lahat ng pawikan",
+              "Itapon ang plastik sa ilog",
+              "Gumawa pa ng mas maraming plastik"
+            ],
+            "correct_answer": "Bawasan ang paggamit ng plastik"
+          },
+          {
+            "question": "\"Mataas ang presyo ng gulay sapagkat ___.\" Alin ang pinakaangkop na sanhi?",
+            "options": [
+              "masarap ang gulay",
+              "nasalanta ng bagyo ang mga taniman",
+              "maraming kumakain ng gulay araw-araw",
+              "berde ang kulay ng gulay"
+            ],
+            "correct_answer": "nasalanta ng bagyo ang mga taniman"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🪨 Science — How Soil Forms: Weathering and Erosion\n\nWelcome back to **Term 3, Week 1**! Last term we classified **rocks**. But where does **soil** come from? It starts with rocks! 🌍\n\n## 🔨 Weathering: Breaking Rocks Apart\n**Weathering** is the slow **breaking down** of rocks into smaller pieces. It happens **in place**.\n- **Water** seeps into cracks\n- **Heating and cooling** (hot days, cool nights) make rocks crack\n- **Plant roots** grow into cracks and split rocks\n- **Living things and chemicals** slowly wear rocks down\n\n## 🌱 How Soil Forms\nTiny rock pieces + decayed plants and animals (**humus**) + air + water = **soil**. This takes **hundreds to thousands of years**.\n\n## 🌊 Erosion: Moving It Away\n**Erosion** is when soil and rock pieces are **carried away** by **water**, **wind** or **ice**.\n\n## ⚡ What Speeds Up or Slows Down Erosion?\n- **Faster**: heavy rain, steep slopes, **cutting trees**, bare ground\n- **Slower**: **planting trees and grass**, **terraces** (like the Banaue Rice Terraces), riprap walls\n\n## 💡 Remember\n**Weathering breaks. Erosion takes.**\n\n**Key words:** weathering, erosion, soil, humus, terrace",
+        "visual_aid": {
+          "type": "cycle",
+          "title": "From rock to soil (and away)",
+          "nodes": [
+            {
+              "label": "Big rock",
+              "icon": "🪨"
+            },
+            {
+              "label": "Weathering breaks it",
+              "icon": "🔨"
+            },
+            {
+              "label": "Pieces + humus = soil",
+              "icon": "🌱"
+            },
+            {
+              "label": "Erosion carries soil away",
+              "icon": "🌊"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is weathering?",
+            "options": [
+              "moving soil and rocks to a new place",
+              "breaking rocks into smaller pieces",
+              "forming clouds in the sky",
+              "melting rocks into lava"
+            ],
+            "correct_answer": "breaking rocks into smaller pieces"
+          },
+          {
+            "question": "What is erosion?",
+            "options": [
+              "breaking rocks in place",
+              "carrying soil and rock away",
+              "turning soil into rock",
+              "growing new plants in rich soil"
+            ],
+            "correct_answer": "carrying soil and rock away"
+          },
+          {
+            "question": "Which is NOT an agent of erosion?",
+            "options": [
+              "water",
+              "wind",
+              "ice",
+              "sunlight alone"
+            ],
+            "correct_answer": "sunlight alone"
+          },
+          {
+            "question": "How do plant roots cause weathering?",
+            "options": [
+              "They grow into cracks and split rocks",
+              "They carry rocks all the way to the sea",
+              "They make rocks hotter",
+              "They turn rocks into water"
+            ],
+            "correct_answer": "They grow into cracks and split rocks"
+          },
+          {
+            "question": "What is humus?",
+            "options": [
+              "broken glass in soil",
+              "decayed plants and animals",
+              "a kind of hard rock",
+              "water found deep underground"
+            ],
+            "correct_answer": "decayed plants and animals"
+          },
+          {
+            "question": "How long does it take for soil to form?",
+            "options": [
+              "a few days",
+              "just one rainy season of the year",
+              "hundreds to thousands of years",
+              "exactly ten years"
+            ],
+            "correct_answer": "hundreds to thousands of years"
+          },
+          {
+            "question": "Which practice SLOWS DOWN erosion on a hillside?",
+            "options": [
+              "cutting down trees",
+              "planting grass and trees",
+              "burning the grass",
+              "removing all the plants and roots"
+            ],
+            "correct_answer": "planting grass and trees"
+          },
+          {
+            "question": "How do the Banaue Rice Terraces help the mountain soil?",
+            "options": [
+              "They make the slope steeper",
+              "Steps slow down running water",
+              "They remove all the soil",
+              "They stop rain from falling on the mountain"
+            ],
+            "correct_answer": "Steps slow down running water"
+          },
+          {
+            "question": "Hot days and cool nights repeat for many years on a rock. What will MOST likely happen?",
+            "options": [
+              "The rock cracks and breaks",
+              "The rock grows bigger",
+              "The rock turns into metal",
+              "Nothing will ever change"
+            ],
+            "correct_answer": "The rock cracks and breaks"
+          },
+          {
+            "question": "After a logging operation, a town had landslides during typhoons. What is the BEST explanation?",
+            "options": [
+              "Fewer roots held the soil in place",
+              "The trees made the rain heavier",
+              "The soil became harder to move",
+              "The typhoons were caused by soil"
+            ],
+            "correct_answer": "Fewer roots held the soil in place"
+          },
+          {
+            "question": "Brown, muddy water flows in a river after heavy rain. What does the mud show?",
+            "options": [
+              "erosion of soil upstream",
+              "weathering of clouds",
+              "new rocks forming",
+              "the river is getting cleaner"
+            ],
+            "correct_answer": "erosion of soil upstream"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "Weathering takes, erosion breaks",
+              "Weathering breaks, erosion takes",
+              "Both only happen in deserts",
+              "Both only happen in one day"
+            ],
+            "correct_answer": "Weathering breaks, erosion takes"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📰 Araling Panlipunan — Ang Kilusang Propaganda at La Solidaridad\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Natapos natin ang **Cavite Mutiny at GOMBURZA (1872)**. Dahil sa pagbitay sa tatlong pari, nagising ang damdaming makabayan. Ngayon, kilalanin natin ang mga **ilustradong** gumamit ng **panulat** para sa reporma. ✍️\n\n## 🎯 Ano ang Kilusang Propaganda?\nIsang **mapayapang kilusan** ng mga ilustradong Pilipino sa **Espanya** na humingi ng **reporma** (pagbabago), hindi pa kalayaan.\n\n## 📋 Mga Layunin\n- Gawing **lalawigan ng Espanya** ang Pilipinas (asimilasyon)\n- **Representasyon** sa **Cortes** (parlamento ng Espanya)\n- **Sekularisasyon** ng mga parokya (Pilipinong pari)\n- **Kalayaan** sa pamamahayag at pagkakapantay-pantay sa batas\n\n## 🗞️ La Solidaridad (1889)\nAng **opisyal na pahayagan** ng kilusan. Itinatag ni **Graciano López Jaena** sa **Barcelona**; kalaunan ay pinamatnugutan ni **Marcelo H. del Pilar**.\n\n## ✒️ Mga Propagandista at Sagisag-panulat\n- **José Rizal** — *Laong Laan*, *Dimasalang*; sumulat ng *Noli Me Tangere* at *El Filibusterismo*\n- **Marcelo H. del Pilar** — *Plaridel*\n- **Graciano López Jaena** — mahusay na **orador**\n\n## 📉 Kinalabasan\nHindi pinakinggan ng Espanya ang mga hiling. Dahil dito, may mga Pilipinong naniwalang kailangan na ng **himagsikan**.\n\n**Mahahalagang salita:** propaganda, reporma, ilustrado, La Solidaridad, asimilasyon",
+        "quiz": [
+          {
+            "question": "Ano ang pangunahing hiling ng Kilusang Propaganda?",
+            "options": [
+              "reporma sa pamamahala",
+              "agarang digmaan",
+              "pag-alis ng lahat ng Espanyol",
+              "pagsara ng mga paaralan"
+            ],
+            "correct_answer": "reporma sa pamamahala"
+          },
+          {
+            "question": "Ano ang opisyal na pahayagan ng Kilusang Propaganda?",
+            "options": [
+              "Kalayaan",
+              "La Solidaridad",
+              "Noli Me Tangere",
+              "La Liga Filipina"
+            ],
+            "correct_answer": "La Solidaridad"
+          },
+          {
+            "question": "Sino ang nagtatag ng La Solidaridad noong 1889?",
+            "options": [
+              "Andres Bonifacio",
+              "Graciano López Jaena",
+              "Emilio Aguinaldo",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Graciano López Jaena"
+          },
+          {
+            "question": "Ano ang sagisag-panulat ni Marcelo H. del Pilar?",
+            "options": [
+              "Laong Laan",
+              "Plaridel",
+              "Dimasalang",
+              "Taga-ilog"
+            ],
+            "correct_answer": "Plaridel"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng asimilasyon sa layunin ng Propaganda?",
+            "options": [
+              "Gawing lalawigan ng Espanya ang Pilipinas",
+              "Gawing malayang bansa agad ang Pilipinas",
+              "Ibenta ang Pilipinas sa ibang bansa",
+              "Hatiin ang Pilipinas sa maliliit na bansa"
+            ],
+            "correct_answer": "Gawing lalawigan ng Espanya ang Pilipinas"
+          },
+          {
+            "question": "Saan isinagawa ang karamihan ng gawain ng mga propagandista?",
+            "options": [
+              "sa Espanya",
+              "sa Tsina",
+              "sa Amerika",
+              "sa Japan"
+            ],
+            "correct_answer": "sa Espanya"
+          },
+          {
+            "question": "Anong mahalagang pangyayari ang nagpagising sa damdaming makabayan bago ang Propaganda?",
+            "options": [
+              "ang pagbitay sa GOMBURZA",
+              "ang pagbubukas ng Suez Canal lamang",
+              "ang pagdating ni Magellan",
+              "ang Labanan sa Mactan"
+            ],
+            "correct_answer": "ang pagbitay sa GOMBURZA"
+          },
+          {
+            "question": "Anong paraan ang ginamit ng mga propagandista para makamit ang kanilang layunin?",
+            "options": [
+              "panulat at talumpati",
+              "armas at digmaan",
+              "pagnanakaw ng barko",
+              "pagtatago sa kabundukan"
+            ],
+            "correct_answer": "panulat at talumpati"
+          },
+          {
+            "question": "Bakit hiniling ng Propaganda ang representasyon sa Cortes?",
+            "options": [
+              "Para may boses ang Pilipinas sa batas",
+              "Para makapaglaro sa Espanya",
+              "Para makabili ng murang barko",
+              "Para mapalitan ang wika ng bansa"
+            ],
+            "correct_answer": "Para may boses ang Pilipinas sa batas"
+          },
+          {
+            "question": "Aling akda ni Rizal ang naglantad ng pang-aabuso sa lipunan noong panahon ng Espanyol?",
+            "options": [
+              "Noli Me Tangere",
+              "La Solidaridad",
+              "Kartilya ng Katipunan",
+              "Lupang Hinirang"
+            ],
+            "correct_answer": "Noli Me Tangere"
+          },
+          {
+            "question": "Hindi pinakinggan ng Espanya ang mga hiling ng Propaganda. Ano ang naging BUNGA nito?",
+            "options": [
+              "Lumakas ang paniniwala sa himagsikan",
+              "Tumigil ang lahat sa pagsusulat",
+              "Naging lalawigan agad ng Espanya",
+              "Umalis ang mga Espanyol sa bansa"
+            ],
+            "correct_answer": "Lumakas ang paniniwala sa himagsikan"
+          },
+          {
+            "question": "Kung ikaw ay propagandista, aling gawain ang PINAKAANGKOP sa layunin ng kilusan?",
+            "options": [
+              "Sumulat ng artikulo para sa reporma",
+              "Mamuno ng lihim na pag-aalsa",
+              "Sunugin ang mga simbahan",
+              "Manahimik at huwag makialam"
+            ],
+            "correct_answer": "Sumulat ng artikulo para sa reporma"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 📈 EPP (ICT) — MIN, MAX and COUNT Functions\n\nWelcome back to **Term 3, Week 1**! You already know **SUM** and **AVERAGE**. Let's add three more power tools to your spreadsheet toolbox. 🧰\n\n## 🔧 How a Function Works\nEvery function starts with **=**, then the **name**, then the **range** in parentheses.\n- **=SUM(B2:B6)** adds cells **B2 to B6**\n\n## ⬇️ MIN\nFinds the **smallest** number.\n- **=MIN(B2:B6)** → the lowest score\n\n## ⬆️ MAX\nFinds the **largest** number.\n- **=MAX(B2:B6)** → the highest score\n\n## 🔢 COUNT\nCounts how many cells contain **numbers**. Blank cells and words are **not** counted.\n- **=COUNT(B2:B6)** → how many pupils have a score\n\n## 💡 Example\nQuiz scores in B2:B6 are **8, 10, (blank), 6, 9**.\n- =MAX → **10** · =MIN → **6** · =COUNT → **4** · =SUM → **33**\n\n## ⚠️ Common Errors\n- Forgetting the **=** sign → the cell just shows the text\n- Using the wrong **range** → wrong answer!\n\n**Key words:** function, range, MIN, MAX, COUNT, cell",
+        "quiz": [
+          {
+            "question": "Which function finds the LARGEST number in a range?",
+            "options": [
+              "=MIN",
+              "=MAX",
+              "=COUNT",
+              "=SUM"
+            ],
+            "correct_answer": "=MAX"
+          },
+          {
+            "question": "Which function finds the SMALLEST number in a range?",
+            "options": [
+              "=MIN",
+              "=MAX",
+              "=AVERAGE",
+              "=COUNT"
+            ],
+            "correct_answer": "=MIN"
+          },
+          {
+            "question": "What does =COUNT(B2:B6) do?",
+            "options": [
+              "adds all numbers in B2 to B6",
+              "counts cells with numbers in B2 to B6",
+              "finds the biggest number in B2 to B6",
+              "counts every cell, even blank ones"
+            ],
+            "correct_answer": "counts cells with numbers in B2 to B6"
+          },
+          {
+            "question": "Every spreadsheet function must start with which symbol?",
+            "options": [
+              "+",
+              "#",
+              "=",
+              "@"
+            ],
+            "correct_answer": "="
+          },
+          {
+            "question": "What does the range A1:A5 include?",
+            "options": [
+              "only A1 and A5",
+              "A1, A2, A3, A4 and A5",
+              "A1 to E1",
+              "A5 only"
+            ],
+            "correct_answer": "A1, A2, A3, A4 and A5"
+          },
+          {
+            "question": "Scores in C2:C5 are 7, 9, 5, 8. What does =MAX(C2:C5) show?",
+            "options": [
+              "5",
+              "9",
+              "29",
+              "4"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "Scores in C2:C5 are 7, 9, 5, 8. What does =MIN(C2:C5) show?",
+            "options": [
+              "7",
+              "8",
+              "5",
+              "9"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "B2:B6 holds 8, 10, (blank), 6, 9. What does =COUNT(B2:B6) show?",
+            "options": [
+              "5",
+              "4",
+              "33",
+              "10"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "A cell shows the words MAX(B2:B6) instead of a number. What is the MOST likely mistake?",
+            "options": [
+              "The = sign is missing",
+              "The range is too small",
+              "The numbers are too big",
+              "The file was not saved"
+            ],
+            "correct_answer": "The = sign is missing"
+          },
+          {
+            "question": "A teacher wants to know how many pupils took the test. Which function helps?",
+            "options": [
+              "=MAX",
+              "=COUNT",
+              "=MIN",
+              "=SUM"
+            ],
+            "correct_answer": "=COUNT"
+          },
+          {
+            "question": "Daily sales are in D2:D8. Which formula shows the best day's sales?",
+            "options": [
+              "=MIN(D2:D8)",
+              "=COUNT(D2:D8)",
+              "=MAX(D2:D8)",
+              "=SUM(D2)"
+            ],
+            "correct_answer": "=MAX(D2:D8)"
+          },
+          {
+            "question": "Temperatures are in E2:E8. How can you find the DIFFERENCE between the hottest and coldest day?",
+            "options": [
+              "=MAX(E2:E8)-MIN(E2:E8)",
+              "=COUNT(E2:E8)-1",
+              "=SUM(E2:E8)",
+              "=MIN(E2:E8)+MAX(E2:E8)"
+            ],
+            "correct_answer": "=MAX(E2:E8)-MIN(E2:E8)"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🔧 EPP (IA) — Mga Karaniwang Sira at Kasangkapan sa Pagkukumpuni\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ngayong termino, matututo tayong **magkumpuni** ng mga gamit sa bahay. Mas matipid ito kaysa bumili ng bago! 🏠\n\n## 🪑 Mga Karaniwang Sira\n- **Kahoy** — maluwag na paa ng upuan, natanggal na pako o turnilyo, bitak\n- **Kawayan** — nabiyak o nabulok na bahagi, maluwag na tali\n- **Metal** — **kalawang**, baluktot na bahagi, maluwag na bisagra\n- **De-kuryente** — **gasgas o punit na kordon**, maluwag na plug, sirang switch\n\n## 🧰 Mga Kasangkapan\n- **Martilyo** — pagpukpok ng pako\n- **Distornilyador** — paghigpit o pagluwag ng turnilyo\n- **Plais** — paghawak, pagbaluktot at pagputol ng kawad\n- **Lagari** — pagputol ng kahoy\n- **Liha** — pagpapakinis ng kahoy at pagtanggal ng kalawang\n- **Electrical tape** — pagbabalot ng kawad\n\n## ⚠️ Pag-iingat\n- **Tanggalin sa saksakan** bago kumpunihin ang de-kuryenteng gamit\n- Gamitin ang **tamang kasangkapan** sa tamang gawain\n- Magsuot ng **guwantes** at **salaming pangkaligtasan** kung kailangan\n- **Magpatulong sa nakatatanda** sa mabibigat o delikadong sira\n\n**Mahahalagang salita:** pagkukumpuni, kasangkapan, kalawang, kordon, kaligtasan",
+        "quiz": [
+          {
+            "question": "Anong kasangkapan ang ginagamit sa paghigpit ng turnilyo?",
+            "options": [
+              "martilyo",
+              "distornilyador",
+              "lagari",
+              "liha"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago kumpunihin ang bentilador na may sira?",
+            "options": [
+              "Buksan ito agad",
+              "Tanggalin sa saksakan",
+              "Basain ang kordon",
+              "Paikutin nang mabilis"
+            ],
+            "correct_answer": "Tanggalin sa saksakan"
+          },
+          {
+            "question": "Ano ang karaniwang sira ng mga gamit na metal?",
+            "options": [
+              "kalawang",
+              "pagkabulok",
+              "pagkatunaw ng kulay",
+              "pagtubo ng halaman"
+            ],
+            "correct_answer": "kalawang"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagpapakinis ng kahoy?",
+            "options": [
+              "plais",
+              "liha",
+              "martilyo",
+              "distornilyador"
+            ],
+            "correct_answer": "liha"
+          },
+          {
+            "question": "Maluwag ang paa ng upuang kahoy. Ano ang maaaring gawin?",
+            "options": [
+              "Higpitan o palitan ang pako o turnilyo",
+              "Itapon agad ang buong upuan",
+              "Pinturahan lang ang upuan",
+              "Upuan pa rin hanggang masira nang tuluyan"
+            ],
+            "correct_answer": "Higpitan o palitan ang pako o turnilyo"
+          },
+          {
+            "question": "Para saan ang plais?",
+            "options": [
+              "pagputol ng makapal na troso at kahoy",
+              "paghawak at pagbaluktot ng kawad",
+              "pagpapakinis ng pader",
+              "paglilinis ng sahig"
+            ],
+            "correct_answer": "paghawak at pagbaluktot ng kawad"
+          },
+          {
+            "question": "May gasgas ang kordon ng plantsa at kita na ang kawad. Ano ang tamang gawin?",
+            "options": [
+              "Gamitin pa rin nang maingat",
+              "Ipaayos o palitan ang kordon",
+              "Basain para lumamig",
+              "Balutin ng papel at gamitin"
+            ],
+            "correct_answer": "Ipaayos o palitan ang kordon"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagputol ng kahoy?",
+            "options": [
+              "lagari",
+              "liha",
+              "plais",
+              "electrical tape"
+            ],
+            "correct_answer": "lagari"
+          },
+          {
+            "question": "Bakit mahalagang gamitin ang tamang kasangkapan sa tamang gawain?",
+            "options": [
+              "Para ligtas at maayos ang trabaho",
+              "Para mas mabilis masira ang gamit",
+              "Para dumami ang gagastusin",
+              "Para mapagod nang husto"
+            ],
+            "correct_answer": "Para ligtas at maayos ang trabaho"
+          },
+          {
+            "question": "Alin ang mabuting dulot ng pagkukumpuni sa halip na pagbili ng bago?",
+            "options": [
+              "Nakatitipid at nababawasan ang basura",
+              "Mas maraming basura ang nalilikha",
+              "Mas mahal ang nagagastos lagi",
+              "Walang natututuhang kasanayan"
+            ],
+            "correct_answer": "Nakatitipid at nababawasan ang basura"
+          },
+          {
+            "question": "Nabiyak ang isang baitang ng hagdang kawayan. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Palitan ang biyak na baitang",
+              "Lagyan lang ng sticker",
+              "Akyatin pa rin nang mabilis",
+              "Pinturahan para hindi halata"
+            ],
+            "correct_answer": "Palitan ang biyak na baitang"
+          },
+          {
+            "question": "Kailan dapat humingi ng tulong sa nakatatanda o eksperto sa pagkukumpuni?",
+            "options": [
+              "Kapag mabigat o delikado ang sira",
+              "Kapag madali at napakaliit lang ang sira",
+              "Kapag gusto mong maglaro",
+              "Hindi kailanman kailangan"
+            ],
+            "correct_answer": "Kapag mabigat o delikado ang sira"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ⚠️ GMRC — Pag-iingat Laban sa Aksidente\n\nMaligayang pagbabalik sa **Term 3, Week 1**! Ang **pag-iingat** (carefulness) ay pagmamahal sa **sarili** at sa **kapuwa**. 💛\n\n## 🏠 Mga Panganib sa Tahanan\n- **Madulas na sahig** → punasan agad ang natapon na tubig\n- **Nakalantad na kawad** o sobrang saksak sa iisang saksakan → ipaayos\n- **Gamot at kemikal** na abot ng bata → itago sa mataas at saradong lalagyan\n- **Matatalim na bagay** → ibalik sa tamang lalagyan\n\n## 🏫 Sa Paaralan\n- **Huwag tumakbo** sa pasilyo at hagdan\n- Iligpit ang **bag** sa daanan para walang matapilok\n\n## 🏘️ Sa Pamayanan\n- Tumawid sa **tamang tawiran** at sundin ang ilaw-trapiko\n- **Lumayo** sa mga butas, sirang kable at baha\n\n## 🤝 Pag-iingat para sa Kapuwa\nKapag may nakita kang panganib, **ayusin** kung kaya, o **ipaalam** sa nakatatanda.\n\n## 💡 Tandaan\nMas mabuti ang **mag-ingat** kaysa magsisi.\n\n**Mahahalagang salita:** pag-iingat, panganib, aksidente, kaligtasan",
+        "quiz": [
+          {
+            "question": "May natapong tubig sa sahig ng kusina. Ano ang dapat gawin?",
+            "options": [
+              "Hayaan itong matuyo nang kusa",
+              "Punasan agad para walang madulas",
+              "Lagyan ng tuwalya at iwan",
+              "Tumalon sa ibabaw nito"
+            ],
+            "correct_answer": "Punasan agad para walang madulas"
+          },
+          {
+            "question": "Saan dapat itago ang gamot at panlinis na kemikal?",
+            "options": [
+              "sa sahig ng sala",
+              "sa mataas at saradong lalagyan",
+              "sa tabi ng mga laruan ng bunsong kapatid",
+              "sa ibabaw ng mesa-kainan"
+            ],
+            "correct_answer": "sa mataas at saradong lalagyan"
+          },
+          {
+            "question": "Ano ang ipinapakita ng batang nag-iingat para hindi maaksidente?",
+            "options": [
+              "pagmamahal sa sarili at kapuwa",
+              "pagiging duwag sa lahat",
+              "pagiging tamad kumilos",
+              "pagiging mainipin"
+            ],
+            "correct_answer": "pagmamahal sa sarili at kapuwa"
+          },
+          {
+            "question": "Bakit hindi dapat tumakbo sa pasilyo at hagdan ng paaralan?",
+            "options": [
+              "Para hindi madapa o makabangga",
+              "Para mapagalitan ng guro",
+              "Para mapagalitan ng guro at magulang",
+              "Para walang makapaglaro"
+            ],
+            "correct_answer": "Para hindi madapa o makabangga"
+          },
+          {
+            "question": "Napansin mong may nakalaylay na kable ng kuryente sa daan. Ano ang gagawin mo?",
+            "options": [
+              "Hawakan para itaas ito",
+              "Lumayo at ipaalam sa nakatatanda",
+              "Paglaruan ito kasama ng kaibigan",
+              "Lagyan ng tubig para lumamig"
+            ],
+            "correct_answer": "Lumayo at ipaalam sa nakatatanda"
+          },
+          {
+            "question": "Alin ang ligtas na paraan ng pagtawid sa kalsada?",
+            "options": [
+              "Tumawid sa tamang tawiran",
+              "Tumakbo sa pagitan ng mga sasakyan",
+              "Tumawid habang naglalaro ng cellphone",
+              "Tumawid kahit pula ang ilaw"
+            ],
+            "correct_answer": "Tumawid sa tamang tawiran"
+          },
+          {
+            "question": "Maraming saksak ang nasa iisang saksakan sa bahay. Ano ang panganib nito?",
+            "options": [
+              "maaaring magliyab",
+              "lalakas ang signal",
+              "lalamig ang bahay",
+              "titipid sa kuryente"
+            ],
+            "correct_answer": "maaaring magliyab"
+          },
+          {
+            "question": "Iniwan mo ang bag sa daanan ng silid-aralan. Ano ang maaaring mangyari?",
+            "options": [
+              "May matapilok at masaktan",
+              "Mas lilinis ang silid",
+              "Mas bibilis ang klase",
+              "Walang mangyayari kailanman"
+            ],
+            "correct_answer": "May matapilok at masaktan"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"Mas mabuti ang mag-ingat kaysa magsisi\"?",
+            "options": [
+              "Iwasan ang panganib bago pa mangyari",
+              "Magsisi muna bago kumilos",
+              "Huwag nang gumawa ng kahit ano",
+              "Hintaying may maaksidente muna"
+            ],
+            "correct_answer": "Iwasan ang panganib bago pa mangyari"
+          },
+          {
+            "question": "Naglalaro ang bunso mong kapatid malapit sa kalan na may niluluto. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Ilayo siya at bantayan",
+              "Pagalitan siya nang malakas",
+              "Hayaan siyang matuto sa sarili",
+              "Iwan siya at manood ng TV"
+            ],
+            "correct_answer": "Ilayo siya at bantayan"
+          },
+          {
+            "question": "May malaking butas sa kalsada malapit sa paaralan. Paano mo maipapakita ang malasakit sa kapuwa?",
+            "options": [
+              "Ipaalam sa barangay o guro",
+              "Tumalon sa ibabaw ng butas",
+              "Itago ito gamit ang dahon",
+              "Huwag na lang itong pansinin"
+            ],
+            "correct_answer": "Ipaalam sa barangay o guro"
+          },
+          {
+            "question": "Alin ang HINDI pag-iingat?",
+            "options": [
+              "Pagsusuot ng helmet sa bisikleta",
+              "Pag-akyat sa bubong nang mag-isa",
+              "Pagbabasa ng label ng gamot",
+              "Paggamit ng tamang tawiran"
+            ],
+            "correct_answer": "Pag-akyat sa bubong nang mag-isa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎼 MAPEH (Music) — Harmony: Melodic and Harmonic Intervals\n\nWelcome back to **Term 3, Week 1**! This term we explore music and arts from the **Spanish colonial period**. During that time, **church choirs** sang hymns in **parts**, bringing **harmony** to Filipino music. 🎶\n\n## 🎵 What Is an Interval?\nAn **interval** is the **distance between two notes**. We name it by **counting** the lines and spaces from the lower note to the higher note, **including both notes**.\n- **C to E** → C, D, E → a **3rd**\n- **C to G** → C, D, E, F, G → a **5th**\n\n## ↗️ Melodic Interval\nTwo notes played **one after the other**, like steps in a melody.\n\n## 🎹 Harmonic Interval\nTwo notes played **at the same time**. This creates **harmony**.\n\n## ⛪ Harmony in Colonial Times\nFriars taught choirs to sing hymns with **two or more parts**. Bands and **rondalla** groups later played melodies with harmony at fiestas.\n\n## 🎧 Listening Tip\nOne note at a time? **Melodic.** Two notes together? **Harmonic.**\n\n**Key words:** interval, melodic, harmonic, harmony, third, fifth",
+        "quiz": [
+          {
+            "question": "What is an interval in music?",
+            "options": [
+              "the distance between two notes",
+              "the speed of a song",
+              "the loudness of a sound",
+              "the name of a dance"
+            ],
+            "correct_answer": "the distance between two notes"
+          },
+          {
+            "question": "Two notes played one AFTER the other form a ___ interval.",
+            "options": [
+              "harmonic",
+              "melodic",
+              "rhythmic",
+              "silent"
+            ],
+            "correct_answer": "melodic"
+          },
+          {
+            "question": "Two notes played at the SAME time form a ___ interval.",
+            "options": [
+              "melodic",
+              "harmonic",
+              "dynamic",
+              "tempo"
+            ],
+            "correct_answer": "harmonic"
+          },
+          {
+            "question": "What interval is C to E?",
+            "options": [
+              "2nd",
+              "3rd",
+              "4th",
+              "5th"
+            ],
+            "correct_answer": "3rd"
+          },
+          {
+            "question": "What interval is C to G?",
+            "options": [
+              "3rd",
+              "4th",
+              "5th",
+              "6th"
+            ],
+            "correct_answer": "5th"
+          },
+          {
+            "question": "What do harmonic intervals create when sung together?",
+            "options": [
+              "harmony",
+              "tempo",
+              "silence",
+              "rhythm only"
+            ],
+            "correct_answer": "harmony"
+          },
+          {
+            "question": "During the Spanish colonial period, where did many Filipinos first learn to sing in parts?",
+            "options": [
+              "in church choirs",
+              "in online videos",
+              "in modern concerts",
+              "in radio contests"
+            ],
+            "correct_answer": "in church choirs"
+          },
+          {
+            "question": "When counting an interval, what do you include?",
+            "options": [
+              "only the top note",
+              "both the starting and ending notes",
+              "only the notes in between",
+              "only the lines, not spaces"
+            ],
+            "correct_answer": "both the starting and ending notes"
+          },
+          {
+            "question": "What interval is D to A?",
+            "options": [
+              "4th",
+              "6th",
+              "5th",
+              "3rd"
+            ],
+            "correct_answer": "5th"
+          },
+          {
+            "question": "A choir's sopranos sing E while altos sing C at the same time. What do you hear?",
+            "options": [
+              "a melodic 3rd",
+              "a harmonic 3rd",
+              "a melodic 5th",
+              "a harmonic 5th"
+            ],
+            "correct_answer": "a harmonic 3rd"
+          },
+          {
+            "question": "A melody goes F then A then F. Which intervals are used?",
+            "options": [
+              "melodic 3rds",
+              "harmonic 3rds",
+              "melodic 5ths",
+              "harmonic 2nds"
+            ],
+            "correct_answer": "melodic 3rds"
+          },
+          {
+            "question": "Why did colonial-era hymns sung in parts sound fuller than one voice alone?",
+            "options": [
+              "Harmony adds layers of sound",
+              "The singers sang faster",
+              "There were no instruments",
+              "The songs were shorter"
+            ],
+            "correct_answer": "Harmony adds layers of sound"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- Reflexive pronouns end in **-self / -selves**\n- Use them when the **subject and object are the same**, or for **emphasis**\n- ❌ hisself, theirselves · ✅ himself, themselves\n\nGreat grammar work! 🌟",
+        "quiz": [
+          {
+            "question": "Which reflexive pronoun goes with \"we\"?",
+            "options": [
+              "ourself",
+              "ourselves",
+              "us",
+              "weselves"
+            ],
+            "correct_answer": "ourselves"
+          },
+          {
+            "question": "Complete: \"She was proud of ___ after the recital.\"",
+            "options": [
+              "her",
+              "herself",
+              "hers",
+              "she"
+            ],
+            "correct_answer": "herself"
+          },
+          {
+            "question": "Complete: \"The players cooled ___ down with cold water.\"",
+            "options": [
+              "themself",
+              "theirselves",
+              "themselves",
+              "them"
+            ],
+            "correct_answer": "themselves"
+          },
+          {
+            "question": "Which sentence is correct?",
+            "options": [
+              "Carlo dressed hisself.",
+              "Carlo dressed himself.",
+              "Carlo dressed itself.",
+              "Carlo dressed themself."
+            ],
+            "correct_answer": "Carlo dressed himself."
+          },
+          {
+            "question": "\"The robot turned ___ off.\" Which pronoun fits?",
+            "options": [
+              "itself",
+              "himself",
+              "it",
+              "its"
+            ],
+            "correct_answer": "itself"
+          },
+          {
+            "question": "Complete: \"Boys, did you hurt ___ in the game?\"",
+            "options": [
+              "yourself",
+              "yourselves",
+              "themselves",
+              "ourselves"
+            ],
+            "correct_answer": "yourselves"
+          },
+          {
+            "question": "In \"I cooked the pancit myself,\" what does \"myself\" add?",
+            "options": [
+              "It shows emphasis that I did it",
+              "It shows that the pancit belongs to me",
+              "It shows I ate it all",
+              "It shows I am the object"
+            ],
+            "correct_answer": "It shows emphasis that I did it"
+          },
+          {
+            "question": "Which sentence has an ERROR?",
+            "options": [
+              "Teacher and myself checked papers.",
+              "I reminded myself to study.",
+              "They introduced themselves to the class.",
+              "You can do it yourself."
+            ],
+            "correct_answer": "Teacher and myself checked papers."
+          },
+          {
+            "question": "\"The governor ___ visited our school.\" Which pronoun adds emphasis?",
+            "options": [
+              "herself",
+              "her",
+              "hers",
+              "she's"
+            ],
+            "correct_answer": "herself"
+          },
+          {
+            "question": "Which pair matches CORRECTLY?",
+            "options": [
+              "he — hisself",
+              "they — themselves",
+              "I — meself",
+              "it — itselves"
+            ],
+            "correct_answer": "they — themselves"
+          },
+          {
+            "question": "Which sentence uses a reflexive pronoun because the subject and object are the same?",
+            "options": [
+              "Nina saw herself in the river.",
+              "Nina saw her friend in the river.",
+              "Nina and I swam in the river.",
+              "Nina gave us fish from the river."
+            ],
+            "correct_answer": "Nina saw herself in the river."
+          },
+          {
+            "question": "Fix the sentence: \"Me and myself cleaned the room.\"",
+            "options": [
+              "I cleaned the room myself.",
+              "Myself cleaned the room.",
+              "Me cleaned the room myself.",
+              "I cleaned myself the room."
+            ],
+            "correct_answer": "I cleaned the room myself."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- Cube: **SA = 6 × s × s**\n- Rectangular prism: **SA = 2 × (lw + lh + wh)**\n- Open box: leave out the lid (5 faces)\n- Surface area is in **square units**\n\nGreat problem solving! 🌟",
+        "quiz": [
+          {
+            "question": "What is the surface area of a cube with 5 cm sides?",
+            "options": [
+              "125 cm²",
+              "150 cm²",
+              "25 cm²",
+              "100 cm²"
+            ],
+            "correct_answer": "150 cm²"
+          },
+          {
+            "question": "A box is 7 cm × 2 cm × 3 cm. What is its surface area?",
+            "options": [
+              "42 cm²",
+              "82 cm²",
+              "41 cm²",
+              "12 cm²"
+            ],
+            "correct_answer": "82 cm²"
+          },
+          {
+            "question": "Which unit could describe surface area?",
+            "options": [
+              "cm",
+              "cm²",
+              "cm³",
+              "kg"
+            ],
+            "correct_answer": "cm²"
+          },
+          {
+            "question": "How many faces does a closed rectangular box have?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "8"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "An open box is 6 cm × 6 cm × 4 cm. What is its surface area?",
+            "options": [
+              "132 cm²",
+              "168 cm²",
+              "144 cm²",
+              "96 cm²"
+            ],
+            "correct_answer": "132 cm²"
+          },
+          {
+            "question": "A cube's surface area is 24 cm². How long is one side?",
+            "options": [
+              "4 cm",
+              "2 cm",
+              "6 cm",
+              "3 cm"
+            ],
+            "correct_answer": "2 cm"
+          },
+          {
+            "question": "To wrap a gift box, which measure do you need?",
+            "options": [
+              "its volume",
+              "its surface area",
+              "its weight",
+              "its perimeter only"
+            ],
+            "correct_answer": "its surface area"
+          },
+          {
+            "question": "A water tank is a cube with 2 m sides. Only its 4 side walls are painted. How many m² are painted?",
+            "options": [
+              "24 m²",
+              "16 m²",
+              "8 m²",
+              "20 m²"
+            ],
+            "correct_answer": "16 m²"
+          },
+          {
+            "question": "Box P is 10 × 5 × 2 cm. Box Q is 5 × 5 × 4 cm. Which has the LARGER surface area?",
+            "options": [
+              "Box P",
+              "Box Q",
+              "They are equal",
+              "Not enough information"
+            ],
+            "correct_answer": "Box P"
+          },
+          {
+            "question": "Paint covers 50 cm² per spoonful. How many spoonfuls cover a 4 cm cube?",
+            "options": [
+              "2",
+              "1",
+              "4",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Lea found the surface area of a 2 × 3 × 4 cm box as 24 cm². What did she actually find?",
+            "options": [
+              "the volume",
+              "the area of one face",
+              "the perimeter",
+              "the correct surface area"
+            ],
+            "correct_answer": "the volume"
+          },
+          {
+            "question": "If you double the side of a cube from 3 cm to 6 cm, what happens to its surface area?",
+            "options": [
+              "It doubles",
+              "It becomes 4 times bigger",
+              "It stays the same",
+              "It becomes 8 times bigger"
+            ],
+            "correct_answer": "It becomes 4 times bigger"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- **Sanhi** = dahilan (dahil, sapagkat, kasi)\n- **Bunga** = resulta (kaya, bunga nito, dahil dito)\n- Ang isang bunga ay maaaring maging sanhi ng iba pa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang tawag sa resulta o epekto ng isang pangyayari?",
+            "options": [
+              "sanhi",
+              "bunga",
+              "tagpuan",
+              "paksa"
+            ],
+            "correct_answer": "bunga"
+          },
+          {
+            "question": "\"Nagpuyat si Ana kaya inantok siya sa klase.\" Ano ang SANHI?",
+            "options": [
+              "inantok siya sa klase",
+              "nagpuyat si Ana",
+              "may klase kinabukasan",
+              "si Ana ay mag-aaral"
+            ],
+            "correct_answer": "nagpuyat si Ana"
+          },
+          {
+            "question": "Aling salita ang pananda ng sanhi?",
+            "options": [
+              "kaya",
+              "bunga nito",
+              "kasi",
+              "tuloy"
+            ],
+            "correct_answer": "kasi"
+          },
+          {
+            "question": "\"Nag-ipon si Ben araw-araw. ___, nakabili siya ng bisikleta.\"",
+            "options": [
+              "Sapagkat",
+              "Kaya naman",
+              "Dahil",
+              "Kasi"
+            ],
+            "correct_answer": "Kaya naman"
+          },
+          {
+            "question": "\"Natuyo ang mga palay dahil walang ulan nang ilang buwan.\" Ano ang BUNGA?",
+            "options": [
+              "walang ulan nang ilang buwan",
+              "natuyo ang mga palay",
+              "ilang buwan ang lumipas",
+              "may palayan sa bukid"
+            ],
+            "correct_answer": "natuyo ang mga palay"
+          },
+          {
+            "question": "Anong tanong ang tumutulong hanapin ang BUNGA?",
+            "options": [
+              "Bakit ito nangyari?",
+              "Ano ang naging resulta?",
+              "Sino ang sumulat nito?",
+              "Kailan ito isinulat?"
+            ],
+            "correct_answer": "Ano ang naging resulta?"
+          },
+          {
+            "question": "Alin ang HINDI pananda ng bunga?",
+            "options": [
+              "kaya",
+              "dahil dito",
+              "sapagkat",
+              "bunga nito"
+            ],
+            "correct_answer": "sapagkat"
+          },
+          {
+            "question": "\"Nagkalat ang basura → dumami ang lamok → nagkasakit ang mga tao.\" Ano ang \"dumami ang lamok\"?",
+            "options": [
+              "sanhi lamang",
+              "bunga lamang",
+              "sanhi at bunga",
+              "pangalan ng tauhan lamang"
+            ],
+            "correct_answer": "sanhi at bunga"
+          },
+          {
+            "question": "Alin ang wastong pares ng sanhi at bunga?",
+            "options": [
+              "Nag-aral nang mabuti — bumagsak sa pagsusulit",
+              "Naglinis ng kanal — hindi na bumaha",
+              "Kumain ng gulay — humina ang katawan",
+              "Nagtanim ng puno — uminit ang paligid"
+            ],
+            "correct_answer": "Naglinis ng kanal — hindi na bumaha"
+          },
+          {
+            "question": "Saan karaniwang makikita ang ugnayang sanhi at bunga?",
+            "options": [
+              "sa tekstong eksposisyon",
+              "sa listahan ng bibilhin",
+              "sa kalendaryo lamang",
+              "sa pangalan ng tao"
+            ],
+            "correct_answer": "sa tekstong eksposisyon"
+          },
+          {
+            "question": "\"Dumami ang sasakyan sa lungsod. Bunga nito, lumala ang polusyon.\" Alin ang PINAKAMAHUSAY na solusyon sa sanhi?",
+            "options": [
+              "Gumamit ng pampublikong sasakyan",
+              "Magdagdag ng mas maraming kotse",
+              "Isara ang lahat ng bintana",
+              "Magsunog ng basura sa kalye"
+            ],
+            "correct_answer": "Gumamit ng pampublikong sasakyan"
+          },
+          {
+            "question": "\"Lumiban si Rico sa klase ___ nilagnat siya.\" Anong pananda ang angkop?",
+            "options": [
+              "kaya",
+              "sapagkat",
+              "bunga nito",
+              "tuloy"
+            ],
+            "correct_answer": "sapagkat"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Weathering** breaks rocks (water, heat and cold, roots)\n- Rock bits + **humus** + air + water = **soil**\n- **Erosion** carries soil away (water, wind, ice)\n- Trees, grass and terraces **slow** erosion\n\nRock on! 🌟",
+        "quiz": [
+          {
+            "question": "Which process breaks rocks into smaller pieces where they are?",
+            "options": [
+              "erosion",
+              "weathering",
+              "evaporation",
+              "melting"
+            ],
+            "correct_answer": "weathering"
+          },
+          {
+            "question": "Wind blows sand away from a beach. What process is this?",
+            "options": [
+              "weathering",
+              "erosion",
+              "condensation",
+              "freezing"
+            ],
+            "correct_answer": "erosion"
+          },
+          {
+            "question": "Which makes soil rich for plants?",
+            "options": [
+              "plastic bits",
+              "humus",
+              "broken glass",
+              "salt water"
+            ],
+            "correct_answer": "humus"
+          },
+          {
+            "question": "A tree root grows inside a crack and the rock splits. What kind of change is this?",
+            "options": [
+              "weathering",
+              "erosion",
+              "a volcano",
+              "a landslide"
+            ],
+            "correct_answer": "weathering"
+          },
+          {
+            "question": "Which hillside will erode FASTEST in heavy rain?",
+            "options": [
+              "a bare, steep slope",
+              "a slope with many trees",
+              "a gentle slope with grass",
+              "a terraced slope"
+            ],
+            "correct_answer": "a bare, steep slope"
+          },
+          {
+            "question": "Which helps prevent soil erosion along a riverbank?",
+            "options": [
+              "planting trees and bamboo",
+              "removing all the plants",
+              "dumping garbage there",
+              "cutting the grass short"
+            ],
+            "correct_answer": "planting trees and bamboo"
+          },
+          {
+            "question": "Which is made mostly of tiny rock pieces mixed with decayed matter?",
+            "options": [
+              "soil",
+              "lava",
+              "glass",
+              "sand dollar"
+            ],
+            "correct_answer": "soil"
+          },
+          {
+            "question": "Water freezes in a rock crack on a high mountain and expands. What happens over time?",
+            "options": [
+              "The crack gets wider",
+              "The rock gets heavier",
+              "The crack disappears",
+              "The rock turns to soil at once"
+            ],
+            "correct_answer": "The crack gets wider"
+          },
+          {
+            "question": "Why do farmers on mountains build terraces?",
+            "options": [
+              "to slow water and keep soil",
+              "to make the slope steeper",
+              "to collect rocks for sale",
+              "to stop the sun from shining"
+            ],
+            "correct_answer": "to slow water and keep soil"
+          },
+          {
+            "question": "A school yard has bare ground where kids always walk. After rain, gullies form. What should the school do?",
+            "options": [
+              "Plant grass and make a path",
+              "Dig the ground deeper",
+              "Pour more water on it",
+              "Remove the remaining plants"
+            ],
+            "correct_answer": "Plant grass and make a path"
+          },
+          {
+            "question": "Which statement is TRUE?",
+            "options": [
+              "Soil forms in just a few days",
+              "Erosion moves soil to new places",
+              "Weathering only happens at night",
+              "Roots never affect rocks"
+            ],
+            "correct_answer": "Erosion moves soil to new places"
+          },
+          {
+            "question": "A coastal town lost its mangroves. What effect on the shore is MOST likely?",
+            "options": [
+              "More erosion of the shoreline",
+              "Less erosion of the shoreline",
+              "More soil forming quickly",
+              "No change to the shoreline"
+            ],
+            "correct_answer": "More erosion of the shoreline"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **Kilusang Propaganda**: mapayapang paghingi ng **reporma**\n- **La Solidaridad** (1889): itinatag ni **López Jaena**, pinamatnugutan ni **del Pilar**\n- Rizal (*Laong Laan*), del Pilar (*Plaridel*)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong uri ng kilusan ang Kilusang Propaganda?",
+            "options": [
+              "mapayapang kilusan",
+              "armadong himagsikan",
+              "kilusang pang-isports",
+              "kilusang pang-negosyo"
+            ],
+            "correct_answer": "mapayapang kilusan"
+          },
+          {
+            "question": "Sino ang naging patnugot ng La Solidaridad pagkatapos ni López Jaena?",
+            "options": [
+              "Andres Bonifacio",
+              "Marcelo H. del Pilar",
+              "Emilio Jacinto",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Marcelo H. del Pilar"
+          },
+          {
+            "question": "Ano ang isa sa mga sagisag-panulat ni José Rizal?",
+            "options": [
+              "Plaridel",
+              "Laong Laan",
+              "Pingkian",
+              "Bayani ng Bayan"
+            ],
+            "correct_answer": "Laong Laan"
+          },
+          {
+            "question": "Saang lungsod sa Espanya unang inilathala ang La Solidaridad?",
+            "options": [
+              "Barcelona",
+              "Maynila",
+              "Hong Kong",
+              "Cebu"
+            ],
+            "correct_answer": "Barcelona"
+          },
+          {
+            "question": "Ano ang \"sekularisasyon\" na hiniling ng Propaganda?",
+            "options": [
+              "Pilipinong pari ang mamahala sa parokya",
+              "Pagpapasara sa lahat ng simbahan",
+              "Pagbabawal sa lahat ng relihiyon",
+              "Pagdadala ng mga pari sa Espanya"
+            ],
+            "correct_answer": "Pilipinong pari ang mamahala sa parokya"
+          },
+          {
+            "question": "Ano ang tawag sa mga edukadong Pilipino na nag-aral sa Europa?",
+            "options": [
+              "ilustrado",
+              "katipunero",
+              "prayle",
+              "gobernadorcillo"
+            ],
+            "correct_answer": "ilustrado"
+          },
+          {
+            "question": "Bakit sa Espanya inilathala ang La Solidaridad at hindi sa Pilipinas?",
+            "options": [
+              "Mas malaya silang magsulat doon",
+              "Mas mura ang papel sa Espanya",
+              "Walang Pilipinong marunong bumasa",
+              "Gusto nilang matuto ng Espanyol"
+            ],
+            "correct_answer": "Mas malaya silang magsulat doon"
+          },
+          {
+            "question": "Aling hiling ang tungkol sa pantay na karapatan?",
+            "options": [
+              "pagkakapantay-pantay sa harap ng batas",
+              "pagtatayo ng bagong palengke",
+              "pagbabago ng watawat ng Espanya",
+              "pagtanggal ng mga paaralan"
+            ],
+            "correct_answer": "pagkakapantay-pantay sa harap ng batas"
+          },
+          {
+            "question": "Anong nobela ni Rizal ang inilathala noong 1891 at inialay sa GOMBURZA?",
+            "options": [
+              "Noli Me Tangere",
+              "El Filibusterismo",
+              "Florante at Laura",
+              "Ibong Adarna"
+            ],
+            "correct_answer": "El Filibusterismo"
+          },
+          {
+            "question": "Kilala si Graciano López Jaena bilang mahusay na ___.",
+            "options": [
+              "orador",
+              "heneral",
+              "magsasaka",
+              "pintor"
+            ],
+            "correct_answer": "orador"
+          },
+          {
+            "question": "Paano naging tulay ang Propaganda tungo sa Himagsikan?",
+            "options": [
+              "Ginising nito ang damdaming makabayan",
+              "Pinahinto nito ang pagsusulat",
+              "Ginawa nitong lalawigan ng Espanya ang bansa",
+              "Pinaalis nito ang mga Pilipino"
+            ],
+            "correct_answer": "Ginising nito ang damdaming makabayan"
+          },
+          {
+            "question": "Ngayon, paano mo magagamit ang \"panulat\" tulad ng mga propagandista para sa kabutihan ng bayan?",
+            "options": [
+              "Sumulat ng sanaysay laban sa katiwalian",
+              "Magpakalat ng pekeng balita",
+              "Manira ng kapuwa sa social media",
+              "Huwag nang magsulat kailanman"
+            ],
+            "correct_answer": "Sumulat ng sanaysay laban sa katiwalian"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **=MIN(range)** smallest · **=MAX(range)** largest\n- **=COUNT(range)** counts cells with numbers\n- Always start with **=** and check your **range**\n\nFunction master! 🌟",
+        "quiz": [
+          {
+            "question": "Which formula finds the LOWEST score in B2:B10?",
+            "options": [
+              "=MAX(B2:B10)",
+              "=MIN(B2:B10)",
+              "=COUNT(B2:B10)",
+              "=SUM(B2:B10)"
+            ],
+            "correct_answer": "=MIN(B2:B10)"
+          },
+          {
+            "question": "Which formula finds the HIGHEST score in B2:B10?",
+            "options": [
+              "=MIN(B2:B10)",
+              "=MAX(B2:B10)",
+              "=AVG(B2:B10)",
+              "=TOP(B2:B10)"
+            ],
+            "correct_answer": "=MAX(B2:B10)"
+          },
+          {
+            "question": "C2:C6 holds 4, \"absent\", 7, 9, 3. What does =COUNT(C2:C6) show?",
+            "options": [
+              "5",
+              "4",
+              "23",
+              "1"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "What does the colon mean in A2:A9?",
+            "options": [
+              "only A2 and A9",
+              "all cells from A2 to A9",
+              "divide A2 by A9",
+              "skip A2 to A9"
+            ],
+            "correct_answer": "all cells from A2 to A9"
+          },
+          {
+            "question": "Values in D2:D4 are 12, 3, 20. What does =MAX(D2:D4) show?",
+            "options": [
+              "3",
+              "12",
+              "20",
+              "35"
+            ],
+            "correct_answer": "20"
+          },
+          {
+            "question": "Values in D2:D4 are 12, 3, 20. What does =MIN(D2:D4) show?",
+            "options": [
+              "3",
+              "12",
+              "20",
+              "35"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "You want to know how many days have recorded rainfall. Which function do you use?",
+            "options": [
+              "=MAX",
+              "=MIN",
+              "=COUNT",
+              "=SUM"
+            ],
+            "correct_answer": "=COUNT"
+          },
+          {
+            "question": "Which is written CORRECTLY?",
+            "options": [
+              "MAX(A1:A5)=",
+              "=MAX(A1:A5)",
+              "=MAX A1:A5",
+              "=MAX(A1-A5)"
+            ],
+            "correct_answer": "=MAX(A1:A5)"
+          },
+          {
+            "question": "A pupil's score changes from 6 to 10. What happens to =MAX if 10 is now the top score?",
+            "options": [
+              "It updates to 10",
+              "It stays the same",
+              "It shows an error",
+              "It deletes the score"
+            ],
+            "correct_answer": "It updates to 10"
+          },
+          {
+            "question": "Prices are in E2:E7. Which formula finds the cheapest item's price?",
+            "options": [
+              "=MAX(E2:E7)",
+              "=COUNT(E2:E7)",
+              "=MIN(E2:E7)",
+              "=SUM(E2:E7)"
+            ],
+            "correct_answer": "=MIN(E2:E7)"
+          },
+          {
+            "question": "B2:B5 holds 5, 8, 2, 9. What is =MAX(B2:B5)-MIN(B2:B5)?",
+            "options": [
+              "7",
+              "3",
+              "6",
+              "24"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "Your class sold 0 items on Monday. Will =COUNT include Monday's cell with 0?",
+            "options": [
+              "Yes, 0 is a number",
+              "No, 0 is ignored",
+              "Only if it is bold",
+              "Only on Mondays"
+            ],
+            "correct_answer": "Yes, 0 is a number"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- Karaniwang sira: maluwag na turnilyo, kalawang, biyak na kawayan, punit na kordon\n- Kasangkapan: martilyo, distornilyador, plais, lagari, liha, electrical tape\n- **Tanggalin sa saksakan** bago kumpunihin ang de-kuryente\n\nMagaling na tagapag-ayos! 🌟",
+        "quiz": [
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagpukpok ng pako?",
+            "options": [
+              "martilyo",
+              "plais",
+              "liha",
+              "lagari"
+            ],
+            "correct_answer": "martilyo"
+          },
+          {
+            "question": "Ano ang ginagamit sa pagbalot ng nakalantad na kawad ng kuryente?",
+            "options": [
+              "electrical tape",
+              "masking tape lamang",
+              "papel de liha",
+              "tela at sinulid"
+            ],
+            "correct_answer": "electrical tape"
+          },
+          {
+            "question": "Anong sira ang madalas sa bisagra ng pintong metal?",
+            "options": [
+              "kalawang at pagluwag",
+              "pagkabulok ng kahoy",
+              "pagkapunit ng tela",
+              "pagkabasag ng salamin"
+            ],
+            "correct_answer": "kalawang at pagluwag"
+          },
+          {
+            "question": "Anong kasangkapan ang tutulong sa pagtanggal ng kalawang?",
+            "options": [
+              "liha",
+              "distornilyador",
+              "martilyo",
+              "lagari"
+            ],
+            "correct_answer": "liha"
+          },
+          {
+            "question": "Bakit dapat tanggalin sa saksakan ang lampara bago ayusin?",
+            "options": [
+              "Para hindi makuryente",
+              "Para lumiwanag ito",
+              "Para uminit ang bombilya",
+              "Para mas mabilis maayos"
+            ],
+            "correct_answer": "Para hindi makuryente"
+          },
+          {
+            "question": "Anong kasangkapan ang ginagamit sa pagluwag ng turnilyo?",
+            "options": [
+              "lagari",
+              "distornilyador",
+              "liha",
+              "metro"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Ano ang dapat isuot kapag nagliliha o naglalagari para protektahan ang mata?",
+            "options": [
+              "salaming pangkaligtasan",
+              "sumbrerong pang-araw",
+              "kuwintas na metal",
+              "tsinelas na goma"
+            ],
+            "correct_answer": "salaming pangkaligtasan"
+          },
+          {
+            "question": "Nabulok ang dulo ng isang poste ng bakod na kawayan. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Palitan ang bulok na bahagi",
+              "Pinturahan lamang ito",
+              "Diligan ng tubig araw-araw para tumibay",
+              "Hayaan hanggang bumagsak"
+            ],
+            "correct_answer": "Palitan ang bulok na bahagi"
+          },
+          {
+            "question": "Paano dapat iligpit ang mga kasangkapan pagkatapos gamitin?",
+            "options": [
+              "Linisin at ibalik sa lalagyan",
+              "Iwan sa sahig ng bakuran",
+              "Ibaon sa lupa para hindi mawala",
+              "Ihalo sa mga laruan"
+            ],
+            "correct_answer": "Linisin at ibalik sa lalagyan"
+          },
+          {
+            "question": "Lumuluwag ang hawakan ng kaserola dahil sa maluwag na turnilyo. Anong kasangkapan ang kailangan?",
+            "options": [
+              "distornilyador",
+              "lagari",
+              "liha",
+              "electrical tape"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "Alin ang HINDI ligtas na gawi sa pagkukumpuni?",
+            "options": [
+              "Pag-aayos ng bentilador habang nakasaksak",
+              "Paggamit ng guwantes",
+              "Paghingi ng tulong sa nakatatanda",
+              "Paglilinis ng kasangkapan"
+            ],
+            "correct_answer": "Pag-aayos ng bentilador habang nakasaksak"
+          },
+          {
+            "question": "Ano ang mabuting dulot ng marunong magkumpuni sa pamilya?",
+            "options": [
+              "Nakatitipid at tumatagal ang mga gamit",
+              "Mas madalas bumili ng bago",
+              "Mas maraming basura sa bahay",
+              "Mas madaling masira ang lahat ng mga gamit"
+            ],
+            "correct_answer": "Nakatitipid at tumatagal ang mga gamit"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Kilalanin ang **panganib** sa tahanan, paaralan at pamayanan\n- **Iwasan** ito o **ipaalam** sa nakatatanda\n- Ang pag-iingat ay **pagmamahal** sa sarili at sa kapuwa\n\nMag-ingat palagi! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang panganib sa tahanan?",
+            "options": [
+              "nakalantad na kawad ng kuryente",
+              "malinis na sahig",
+              "nakaayos na aparador",
+              "nakasarang gamot"
+            ],
+            "correct_answer": "nakalantad na kawad ng kuryente"
+          },
+          {
+            "question": "Ano ang dapat gawin sa matatalim na gamit pagkatapos gamitin?",
+            "options": [
+              "Iwan sa ibabaw ng kama",
+              "Ibalik sa tamang lalagyan",
+              "Ibigay sa maliit na kapatid",
+              "Ilagay sa sahig ng sala"
+            ],
+            "correct_answer": "Ibalik sa tamang lalagyan"
+          },
+          {
+            "question": "Bakit nagsusuot ng helmet ang nagbibisikleta?",
+            "options": [
+              "Para protektahan ang ulo",
+              "Para mas bumilis ang takbo",
+              "Para hindi mainitan ng araw",
+              "Para gumanda ang larawan"
+            ],
+            "correct_answer": "Para protektahan ang ulo"
+          },
+          {
+            "question": "May baha sa kalye pauwi mula sa paaralan. Ano ang tamang gawin?",
+            "options": [
+              "Lumusong at maglaro sa baha kasama ng kaibigan",
+              "Maghintay at sumunod sa nakatatanda",
+              "Tumakbo nang mabilis sa tubig",
+              "Lumangoy papunta sa bahay"
+            ],
+            "correct_answer": "Maghintay at sumunod sa nakatatanda"
+          },
+          {
+            "question": "Ano ang dapat basahin bago uminom ng gamot?",
+            "options": [
+              "ang label at tamang dosis",
+              "ang presyo lamang",
+              "ang kulay ng kahon",
+              "ang pangalan ng tindahan"
+            ],
+            "correct_answer": "ang label at tamang dosis"
+          },
+          {
+            "question": "Nakita mong basa ang hagdan ng paaralan. Paano mo maipapakita ang malasakit?",
+            "options": [
+              "Babalaan ang iba at sabihan ang guro",
+              "Magpadulas para masaya",
+              "Takbuhin pababa ang hagdan",
+              "Hindi na lang papansinin at uuwi na lang"
+            ],
+            "correct_answer": "Babalaan ang iba at sabihan ang guro"
+          },
+          {
+            "question": "Alin ang tamang gawi sa paggamit ng kalan?",
+            "options": [
+              "Bantayan ang niluluto",
+              "Iwan habang naglalaro",
+              "Patayin ang apoy gamit ang papel",
+              "Ipagamit sa maliit na bata"
+            ],
+            "correct_answer": "Bantayan ang niluluto"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng pag-iingat?",
+            "options": [
+              "Pag-iwas sa panganib bago maaksidente",
+              "Pagmamadali sa lahat ng gawain",
+              "Pagwawalang-bahala sa lahat ng nasa paligid",
+              "Pagsisi pagkatapos maaksidente"
+            ],
+            "correct_answer": "Pag-iwas sa panganib bago maaksidente"
+          },
+          {
+            "question": "Alin ang ligtas na lugar para maglaro?",
+            "options": [
+              "sa palaruan ng paaralan",
+              "sa gitna ng highway",
+              "malapit sa poste ng kuryente",
+              "sa gilid ng bangin"
+            ],
+            "correct_answer": "sa palaruan ng paaralan"
+          },
+          {
+            "question": "May sirang saksakan sa silid-aralan na umuusok. Ano ang PINAKAMABUTING gawin?",
+            "options": [
+              "Lumayo at ipaalam agad sa guro",
+              "Buhusan ito ng tubig",
+              "Isaksak pa ang charger",
+              "Hawakan para tingnan"
+            ],
+            "correct_answer": "Lumayo at ipaalam agad sa guro"
+          },
+          {
+            "question": "Paano makatutulong sa kapuwa ang pag-iingat mo?",
+            "options": [
+              "Naiiwasan din nilang maaksidente",
+              "Wala itong epekto sa iba",
+              "Mas mapapagod sila",
+              "Mas mapapagalitan sila ng kanilang magulang"
+            ],
+            "correct_answer": "Naiiwasan din nilang maaksidente"
+          },
+          {
+            "question": "Alin ang HINDI pag-iingat sa kalsada?",
+            "options": [
+              "Pagtawid sa pedestrian lane",
+              "Paghinto kapag pula ang ilaw",
+              "Paglalaro ng bola sa kalsada",
+              "Paglakad sa bangketa"
+            ],
+            "correct_answer": "Paglalaro ng bola sa kalsada"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- **Interval** = distance between two notes (count both notes)\n- **Melodic**: one after another · **Harmonic**: at the same time\n- Church choirs in the colonial period brought **harmony** to Filipino music\n\nKeep singing in harmony! 🌟",
+        "quiz": [
+          {
+            "question": "Which describes a HARMONIC interval?",
+            "options": [
+              "two notes at the same time",
+              "two notes one after another",
+              "one note held very long",
+              "a note played very loudly"
+            ],
+            "correct_answer": "two notes at the same time"
+          },
+          {
+            "question": "Which describes a MELODIC interval?",
+            "options": [
+              "two notes at the same time",
+              "two notes one after another",
+              "a chord with four notes",
+              "a drum beat"
+            ],
+            "correct_answer": "two notes one after another"
+          },
+          {
+            "question": "Which interval is shown by the notes A and C (A is lower)?",
+            "options": [
+              "2nd",
+              "3rd",
+              "4th",
+              "5th"
+            ],
+            "correct_answer": "3rd"
+          },
+          {
+            "question": "A singer starts on G and climbs up to D. How big is the jump?",
+            "options": [
+              "a 3rd",
+              "a 4th",
+              "a 5th",
+              "a 6th"
+            ],
+            "correct_answer": "a 5th"
+          },
+          {
+            "question": "What interval is C to D?",
+            "options": [
+              "1st",
+              "2nd",
+              "3rd",
+              "4th"
+            ],
+            "correct_answer": "2nd"
+          },
+          {
+            "question": "What do we hear when two or more notes blend together pleasantly?",
+            "options": [
+              "harmony",
+              "silence",
+              "tempo",
+              "a rest"
+            ],
+            "correct_answer": "harmony"
+          },
+          {
+            "question": "During the colonial period, which group helped spread singing in parts?",
+            "options": [
+              "church choirs",
+              "TV singers",
+              "rap groups",
+              "online gamers"
+            ],
+            "correct_answer": "church choirs"
+          },
+          {
+            "question": "A pianist plays C and G together. What interval is this?",
+            "options": [
+              "melodic 5th",
+              "harmonic 5th",
+              "harmonic 3rd",
+              "melodic 3rd"
+            ],
+            "correct_answer": "harmonic 5th"
+          },
+          {
+            "question": "A singer sings E, then G. What interval is this?",
+            "options": [
+              "melodic 3rd",
+              "harmonic 3rd",
+              "melodic 5th",
+              "harmonic 2nd"
+            ],
+            "correct_answer": "melodic 3rd"
+          },
+          {
+            "question": "To name an interval from D to F, how many letter names do you count?",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "A rondalla plays the melody while guitars strum notes together underneath. What do the guitars add?",
+            "options": [
+              "harmony",
+              "a faster tempo",
+              "silence",
+              "only rhythm"
+            ],
+            "correct_answer": "harmony"
+          },
+          {
+            "question": "Your group sings a hymn in two parts. One part sings C while the other sings E. What are you creating?",
+            "options": [
+              "a harmonic 3rd",
+              "a melodic 5th",
+              "a unison",
+              "a rest"
+            ],
+            "correct_answer": "a harmonic 3rd"
+          }
+        ]
+      }
+    }
+  }
+}

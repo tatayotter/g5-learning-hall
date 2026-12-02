@@ -1,0 +1,504 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-03-14",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Text Types: Time-Order, Procedure, Description",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which text gives steps to make something?",
+          "options": [
+            "procedure",
+            "description of a pet",
+            "time-order story of a trip",
+            "a poem about rain"
+          ],
+          "correct_answer": "procedure"
+        },
+        {
+          "tier": 1,
+          "question": "Which text tells what a thing is like?",
+          "options": [
+            "description",
+            "procedure with numbered steps",
+            "time-order with first and then",
+            "a list of rules"
+          ],
+          "correct_answer": "description"
+        },
+        {
+          "tier": 2,
+          "question": "\"First, we packed. Then, we rode the bus.\" What type is this?",
+          "options": [
+            "time-order",
+            "description of a bus",
+            "procedure for a game",
+            "a riddle about a bus"
+          ],
+          "correct_answer": "time-order"
+        },
+        {
+          "tier": 2,
+          "question": "Which word fits a description text?",
+          "options": [
+            "fluffy",
+            "first",
+            "next",
+            "finally"
+          ],
+          "correct_answer": "fluffy"
+        },
+        {
+          "tier": 3,
+          "question": "Why does a procedure text need steps in order?",
+          "options": [
+            "so it turns out right",
+            "so it looks longer on the page",
+            "so readers skip steps",
+            "so it rhymes"
+          ],
+          "correct_answer": "so it turns out right"
+        },
+        {
+          "tier": 3,
+          "question": "Which is the best last line for a time-order text about a picnic?",
+          "options": [
+            "Finally, we went home happy.",
+            "First, we packed sandwiches.",
+            "The basket is brown.",
+            "1. Get a mat."
+          ],
+          "correct_answer": "Finally, we went home happy."
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Reading Pictographs",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What does a pictograph show?",
+          "options": [
+            "data using pictures",
+            "a story with no numbers",
+            "a map of the barangay",
+            "a song with notes"
+          ],
+          "correct_answer": "data using pictures"
+        },
+        {
+          "tier": 1,
+          "question": "What tells what each picture means?",
+          "options": [
+            "the key",
+            "the biggest picture",
+            "the last row",
+            "the title only"
+          ],
+          "correct_answer": "the key"
+        },
+        {
+          "tier": 2,
+          "question": "A row has 6 ★. If ★ = 1, how many is that?",
+          "options": [
+            "6",
+            "1",
+            "12",
+            "3"
+          ],
+          "correct_answer": "6"
+        },
+        {
+          "tier": 2,
+          "question": "If ● = 2, how many do 5 ● show?",
+          "options": [
+            "10",
+            "5",
+            "7",
+            "2"
+          ],
+          "correct_answer": "10"
+        },
+        {
+          "tier": 3,
+          "question": "Red has 4 pictures and Blue has 7 pictures (each = 1). How many more for Blue?",
+          "options": [
+            "3",
+            "11",
+            "4",
+            "7"
+          ],
+          "correct_answer": "3"
+        },
+        {
+          "tier": 3,
+          "question": "Rice: 3 pictures, Bread: 5 pictures, Corn: 2 pictures (each = 2). How many in all?",
+          "options": [
+            "20",
+            "10",
+            "15",
+            "5"
+          ],
+          "correct_answer": "20"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Balitang Pambata: Sino, Ano, Saan, Kailan, Bakit",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Aling tanong ang sumasagot sa tao?",
+          "options": [
+            "Sino?",
+            "Saan ito nangyari?",
+            "Kailan ito nangyari?",
+            "Bakit ito nangyari?"
+          ],
+          "correct_answer": "Sino?"
+        },
+        {
+          "tier": 1,
+          "question": "Aling tanong ang sumasagot sa lugar?",
+          "options": [
+            "Saan?",
+            "Sino ang gumawa?",
+            "Ano ang nangyari?",
+            "Kailan ito nangyari?"
+          ],
+          "correct_answer": "Saan?"
+        },
+        {
+          "tier": 2,
+          "question": "\"Noong Biyernes ng hapon\" ay sagot sa anong tanong?",
+          "options": [
+            "Kailan?",
+            "Saan ito nangyari?",
+            "Sino ang naroon?",
+            "Bakit ito nangyari?"
+          ],
+          "correct_answer": "Kailan?"
+        },
+        {
+          "tier": 2,
+          "question": "\"Dahil malakas ang ulan\" ay sagot sa anong tanong?",
+          "options": [
+            "Bakit?",
+            "Saan ito nangyari?",
+            "Sino ang naroon?",
+            "Kailan ito nangyari?"
+          ],
+          "correct_answer": "Bakit?"
+        },
+        {
+          "tier": 3,
+          "question": "Bakit sinasagot ng balita ang limang tanong?",
+          "options": [
+            "para buo ang impormasyon",
+            "para humaba lang ang balita nang walang saysay",
+            "para malito ang mambabasa",
+            "walang dahilan"
+          ],
+          "correct_answer": "para buo ang impormasyon"
+        },
+        {
+          "tier": 3,
+          "question": "\"Naglinis ang mga bata sa parke noong Linggo para gumanda ito.\" Ano ang sagot sa Bakit?",
+          "options": [
+            "para gumanda ito",
+            "noong Linggo ng umaga",
+            "sa parke ng barangay",
+            "ang mga bata"
+          ],
+          "correct_answer": "para gumanda ito"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Saving Water",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Why should we save water?",
+          "options": [
+            "clean water is limited",
+            "water never runs out anywhere",
+            "water is not useful to people",
+            "to make floods bigger"
+          ],
+          "correct_answer": "clean water is limited"
+        },
+        {
+          "tier": 1,
+          "question": "Which habit saves water?",
+          "options": [
+            "using a cup when brushing",
+            "leaving the faucet running",
+            "playing with the hose all day",
+            "filling a big tub twice"
+          ],
+          "correct_answer": "using a cup when brushing"
+        },
+        {
+          "tier": 2,
+          "question": "What should you do with a leaking faucet?",
+          "options": [
+            "have it fixed",
+            "open it wider every day",
+            "let it drip all week",
+            "put a toy under it"
+          ],
+          "correct_answer": "have it fixed"
+        },
+        {
+          "tier": 2,
+          "question": "How can rice-washing water be reused?",
+          "options": [
+            "to water plants",
+            "to wash your face",
+            "to cook more rice",
+            "to make juice"
+          ],
+          "correct_answer": "to water plants"
+        },
+        {
+          "tier": 3,
+          "question": "Why is a pail and dipper better than a long shower?",
+          "options": [
+            "it uses less water",
+            "it makes the water much hotter",
+            "it makes you take longer",
+            "it makes more bubbles"
+          ],
+          "correct_answer": "it uses less water"
+        },
+        {
+          "tier": 3,
+          "question": "During a drought, which family plan is best?",
+          "options": [
+            "save and reuse water every day",
+            "wash the car every day with a hose",
+            "water the street to cool it",
+            "fill a pool for fun"
+          ],
+          "correct_answer": "save and reuse water every day"
+        }
+      ]
+    },
+    "Makabansa": {
+      "topic": "Pagmamalaki sa Sariling Komunidad",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang komunidad?",
+          "options": [
+            "lugar na tinitirhan natin kasama ang kapitbahay",
+            "isang laruan na gawa sa kahoy na binili sa tindahan",
+            "isang uri ng pagkain sa pista",
+            "isang hayop sa gubat"
+          ],
+          "correct_answer": "lugar na tinitirhan natin kasama ang kapitbahay"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang maipagmamalaki ng isang komunidad?",
+          "options": [
+            "masarap na lokal na produkto",
+            "basurang nakatambak sa kanto",
+            "sirang daan sa gitna ng bayan",
+            "baradong kanal"
+          ],
+          "correct_answer": "masarap na lokal na produkto"
+        },
+        {
+          "tier": 2,
+          "question": "Paano mo maipapakita ang pagmamalaki sa komunidad?",
+          "options": [
+            "panatilihin itong malinis",
+            "magkalat sa plaza ng bayan",
+            "sirain ang mga halaman sa parke",
+            "magreklamo palagi"
+          ],
+          "correct_answer": "panatilihin itong malinis"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nakatutulong ang pagbili ng lokal na produkto?",
+          "options": [
+            "kumikita ang mga taga-roon",
+            "nalulugi ang mga magsasaka sa bayan",
+            "nawawala ang mga tindahan",
+            "wala itong epekto"
+          ],
+          "correct_answer": "kumikita ang mga taga-roon"
+        },
+        {
+          "tier": 3,
+          "question": "Ano ang tradisyon ng komunidad?",
+          "options": [
+            "gawaing ginagawa taon-taon tulad ng pista",
+            "bagong laro sa cellphone",
+            "pagbili ng bagong sapatos",
+            "pagtulog nang maaga"
+          ],
+          "correct_answer": "gawaing ginagawa taon-taon tulad ng pista"
+        },
+        {
+          "tier": 3,
+          "question": "May bisitang dayuhan sa inyong bayan. Paano mo sila matutulungan na makilala ang lugar?",
+          "options": [
+            "ipakita ang magagandang lugar at lokal na pagkain",
+            "huwag silang kausapin kahit kailan",
+            "sabihing walang maganda rito",
+            "magtago sa bahay"
+          ],
+          "correct_answer": "ipakita ang magagandang lugar at lokal na pagkain"
+        }
+      ]
+    },
+    "Computer": {
+      "topic": "Showing What You Made",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What do you say first when you present?",
+          "options": [
+            "your name and what you made",
+            "your password and your parent's phone number",
+            "your home address",
+            "nothing at all"
+          ],
+          "correct_answer": "your name and what you made"
+        },
+        {
+          "tier": 1,
+          "question": "How should the audience act?",
+          "options": [
+            "listen quietly",
+            "talk loudly with friends",
+            "play with tablets",
+            "walk around the room"
+          ],
+          "correct_answer": "listen quietly"
+        },
+        {
+          "tier": 2,
+          "question": "Which is kind feedback?",
+          "options": [
+            "\"I like how you used colors!\"",
+            "\"That looks bad.\"",
+            "\"Mine is better.\"",
+            "\"Sit down now.\""
+          ],
+          "correct_answer": "\"I like how you used colors!\""
+        },
+        {
+          "tier": 2,
+          "question": "Who should help you share work online?",
+          "options": [
+            "a parent or guardian",
+            "a stranger in a game",
+            "nobody at all",
+            "an online friend you never met"
+          ],
+          "correct_answer": "a parent or guardian"
+        },
+        {
+          "tier": 3,
+          "question": "Why should you not share your address online?",
+          "options": [
+            "strangers could find you",
+            "it makes your drawing prettier",
+            "it makes the computer faster",
+            "it is fine to share"
+          ],
+          "correct_answer": "strangers could find you"
+        },
+        {
+          "tier": 3,
+          "question": "You feel nervous before presenting. What can help most?",
+          "options": [
+            "practice first and take a deep breath",
+            "skip the presentation",
+            "read with your back to the class",
+            "whisper so no one hears"
+          ],
+          "correct_answer": "practice first and take a deep breath"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Pagiging Mabuting Halimbawa",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang mabuting halimbawa?",
+          "options": [
+            "taong ginagaya dahil mabuti ang gawa",
+            "taong laging nag-aaway sa kalye",
+            "taong nagkakalat sa paaralan",
+            "laruan"
+          ],
+          "correct_answer": "taong ginagaya dahil mabuti ang gawa"
+        },
+        {
+          "tier": 1,
+          "question": "Sino ang madalas gumaya sa atin?",
+          "options": [
+            "nakababatang kapatid",
+            "mga isda sa ilog sa likod ng bahay",
+            "mga ibon sa puno",
+            "ang ulap sa langit"
+          ],
+          "correct_answer": "nakababatang kapatid"
+        },
+        {
+          "tier": 2,
+          "question": "Alin ang mabuting halimbawa?",
+          "options": [
+            "pagsasabi ng po at opo",
+            "pagsigaw sa nakatatanda",
+            "pagsingit sa pila",
+            "pagtatapon ng basura sa daan"
+          ],
+          "correct_answer": "pagsasabi ng po at opo"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit gumagaya ang mga bata sa nakatatanda?",
+          "options": [
+            "natututo sila sa nakikita nila",
+            "dahil ayaw nilang matuto sa paaralan",
+            "dahil wala silang mata",
+            "walang dahilan"
+          ],
+          "correct_answer": "natututo sila sa nakikita nila"
+        },
+        {
+          "tier": 3,
+          "question": "Paano ka magiging mabuting halimbawa sa kantina?",
+          "options": [
+            "pumila at magsabi ng salamat",
+            "sumingit at sumigaw sa tindera",
+            "magtapon ng balat ng kendi sa sahig",
+            "agawin ang pagkain"
+          ],
+          "correct_answer": "pumila at magsabi ng salamat"
+        },
+        {
+          "tier": 3,
+          "question": "Nakita mong ginagaya ka ng kapatid mo sa pagsasalita ng hindi magalang. Ano ang gagawin mo?",
+          "options": [
+            "magsalita nang magalang para tama ang gayahin niya",
+            "pagalitan siya pero ituloy mo ang ginagawa",
+            "tawanan siya",
+            "huwag pansinin"
+          ],
+          "correct_answer": "magsalita nang magalang para tama ang gayahin niya"
+        }
+      ]
+    }
+  }
+}

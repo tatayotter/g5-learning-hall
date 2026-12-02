@@ -1,0 +1,2288 @@
+{
+  "grade": 4,
+  "week_starting_date": "2027-01-24",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# ✍️ English — Writing a Recount of a Holiday\n\nYou've read recounts. Now it's your turn to **write** one about a holiday! 🎉\n\n## 🧱 Parts of a Recount\n1. **Orientation** — Who? Where? When? *On New Year's Eve, my family went to Lola's house in Batangas.*\n2. **Events in order** — What happened first, next, then?\n3. **Closing** — How did you feel? *It was the best New Year ever!*\n\n## 🔗 Time Words\n**first**, **next**, **then**, **after that**, **later**, **finally**\n\n## ⏪ Use Past Tense\n*We **cooked**, **ate**, **watched** fireworks.*\n\n## 🌈 Add Details\nUse your **senses**: what you **saw**, **heard**, **smelled**, **tasted**.\n\n**Key words:** recount, orientation, events, closing, time words, past tense",
+        "quiz": [
+          {
+            "question": "What part of a recount tells who, where and when?",
+            "options": [
+              "orientation",
+              "closing",
+              "title",
+              "the list of every event in the story"
+            ],
+            "correct_answer": "orientation"
+          },
+          {
+            "question": "Which tense should a recount use?",
+            "options": [
+              "past tense",
+              "future tense",
+              "present tense",
+              "no verbs at all"
+            ],
+            "correct_answer": "past tense"
+          },
+          {
+            "question": "Which is a time word?",
+            "options": [
+              "finally",
+              "happy",
+              "loud",
+              "the fireworks were bright"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Which is a good closing sentence?",
+            "options": [
+              "It was the best Christmas ever!",
+              "First, we woke up.",
+              "Next, we ate.",
+              "On December 25, we went to church in the town plaza."
+            ],
+            "correct_answer": "It was the best Christmas ever!"
+          },
+          {
+            "question": "Which sentence uses the past tense?",
+            "options": [
+              "We watched fireworks.",
+              "We watch fireworks.",
+              "We will watch fireworks.",
+              "We are watching fireworks."
+            ],
+            "correct_answer": "We watched fireworks."
+          },
+          {
+            "question": "Which is the best orientation?",
+            "options": [
+              "On Rizal Day, my class visited Luneta Park.",
+              "It was fun.",
+              "Then we ate.",
+              "Finally, we went home."
+            ],
+            "correct_answer": "On Rizal Day, my class visited Luneta Park."
+          },
+          {
+            "question": "Which time word comes FIRST in a recount?",
+            "options": [
+              "first",
+              "finally",
+              "after that",
+              "at the very end of the day"
+            ],
+            "correct_answer": "first"
+          },
+          {
+            "question": "Which sentence adds a sense detail?",
+            "options": [
+              "The lechon smelled delicious.",
+              "We went home.",
+              "It was Sunday.",
+              "We ate."
+            ],
+            "correct_answer": "The lechon smelled delicious."
+          },
+          {
+            "question": "In what order should events be written?",
+            "options": [
+              "the order they happened",
+              "any order",
+              "backwards",
+              "from shortest to longest sentence"
+            ],
+            "correct_answer": "the order they happened"
+          },
+          {
+            "question": "Change to past tense: \"We sing carols.\"",
+            "options": [
+              "We sang carols.",
+              "We sings carols.",
+              "We will sing carols.",
+              "We singing carols."
+            ],
+            "correct_answer": "We sang carols."
+          },
+          {
+            "question": "What does the closing of a recount usually tell?",
+            "options": [
+              "how you felt",
+              "the date",
+              "the place",
+              "a list of people who were not there"
+            ],
+            "correct_answer": "how you felt"
+          },
+          {
+            "question": "Which detail does NOT belong in a recount of a New Year party?",
+            "options": [
+              "My favorite school subject is Math.",
+              "We ate fruits at midnight.",
+              "We made noise with pots.",
+              "We watched fireworks from the roof."
+            ],
+            "correct_answer": "My favorite school subject is Math."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 📈 Mathematics — Making Line Graphs and Solving Problems\n\nLast week you **read** line graphs. Now let's **make** one! ✏️\n\n## 🪜 Steps\n1. Draw the **horizontal axis** (time: days, months, hours)\n2. Draw the **vertical axis** (amounts) with a good **scale** (like 0, 5, 10, 15)\n3. **Plot** a dot for each piece of data\n4. **Connect** the dots with straight lines\n5. Add a **title** and **labels**\n\n## 🔍 Solving Problems\n- **Highest point** = greatest amount\n- **Steepest line** = biggest change\n- **Difference** = subtract two values\n\n## ✏️ Example\nPlants grew: Week 1 = 2 cm, Week 2 = 5 cm, Week 3 = 9 cm. Growth from Week 1 to 3 = 9 − 2 = **7 cm**.\n\n**Key words:** axis, scale, plot, title, label, trend",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Make a line graph",
+          "steps": [
+            {
+              "label": "Draw the axes",
+              "detail": "Time goes across, amounts go up"
+            },
+            {
+              "label": "Choose a scale",
+              "detail": "Count by 1s, 2s, 5s or 10s"
+            },
+            {
+              "label": "Plot and connect",
+              "detail": "Put a dot for each value, then join the dots"
+            },
+            {
+              "label": "Add title and labels",
+              "detail": "Tell what the graph shows"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What usually goes on the horizontal axis of a line graph?",
+            "options": [
+              "time",
+              "amounts",
+              "the title",
+              "the names of the colors used"
+            ],
+            "correct_answer": "time"
+          },
+          {
+            "question": "After plotting the dots, what do you do?",
+            "options": [
+              "connect them with lines",
+              "erase them",
+              "color them",
+              "turn them into a pie chart"
+            ],
+            "correct_answer": "connect them with lines"
+          },
+          {
+            "question": "Data goes from 0 to 50. Which scale is BEST?",
+            "options": [
+              "count by 10s",
+              "count by 1s",
+              "count by 100s",
+              "count by 1,000s"
+            ],
+            "correct_answer": "count by 10s"
+          },
+          {
+            "question": "Heights: Week 1 = 3 cm, Week 2 = 6 cm, Week 3 = 10 cm. How much did it grow from Week 1 to Week 3?",
+            "options": [
+              "7 cm",
+              "13 cm",
+              "10 cm",
+              "3 cm"
+            ],
+            "correct_answer": "7 cm"
+          },
+          {
+            "question": "Same data. Which week was the plant tallest?",
+            "options": [
+              "Week 3",
+              "Week 1",
+              "Week 2",
+              "All weeks were the same height"
+            ],
+            "correct_answer": "Week 3"
+          },
+          {
+            "question": "What does the steepest part of a line show?",
+            "options": [
+              "the biggest change",
+              "no change",
+              "the smallest change",
+              "the title of the graph"
+            ],
+            "correct_answer": "the biggest change"
+          },
+          {
+            "question": "Sales: Mon ₱20, Tue ₱35, Wed ₱35, Thu ₱50. Between which days was there NO change?",
+            "options": [
+              "Tue and Wed",
+              "Mon and Tue",
+              "Wed and Thu",
+              "Mon and Thu"
+            ],
+            "correct_answer": "Tue and Wed"
+          },
+          {
+            "question": "Same data. What is the total sales from Monday to Thursday?",
+            "options": [
+              "₱140",
+              "₱120",
+              "₱50",
+              "₱105"
+            ],
+            "correct_answer": "₱140"
+          },
+          {
+            "question": "Why does a line graph need a title?",
+            "options": [
+              "to tell what it shows",
+              "to make it colorful",
+              "to fill space",
+              "so the dots can be connected faster"
+            ],
+            "correct_answer": "to tell what it shows"
+          },
+          {
+            "question": "Temperature: 6 AM 24°C, 9 AM 27°C, 12 NN 32°C, 3 PM 30°C. When was it hottest?",
+            "options": [
+              "12 NN",
+              "6 AM",
+              "9 AM",
+              "3 PM"
+            ],
+            "correct_answer": "12 NN"
+          },
+          {
+            "question": "Same data. By how much did it drop from 12 NN to 3 PM?",
+            "options": [
+              "2°C",
+              "8°C",
+              "5°C",
+              "3°C"
+            ],
+            "correct_answer": "2°C"
+          },
+          {
+            "question": "Which data is BEST shown with a line graph?",
+            "options": [
+              "a puppy's weight each month",
+              "favorite colors of a class",
+              "kinds of fruit in a basket",
+              "number of boys and girls"
+            ],
+            "correct_answer": "a puppy's weight each month"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🔗 Filipino — Panghalip Pamanggit\n\nAng **panghalip pamanggit** ay nag-uugnay sa **pangngalan** at sa **sugnay** na naglalarawan dito. 🧩\n\n## 📌 Mga Panghalip Pamanggit\n- **na** / **-ng**\n- **kung saan**\n- **kung kailan**\n- **na siyang**\n\n## ✏️ Halimbawa\n- *Ang batang **na** tumulong sa akin ay si Ben.*\n- *Ito ang bahay **kung saan** ako lumaki.*\n- *Hindi ko malilimutan ang araw **kung kailan** ako nanalo.*\n- *Si Lolo ang **siyang** nagturo sa akin.*\n\n## 💡 Gamit\nPinagdudugtong nito ang **dalawang ideya** para hindi na ulitin ang pangngalan.\n- *May aso. Ang aso ay mabait.* → *May aso **na** mabait.*\n\n**Mahahalagang salita:** panghalip pamanggit, sugnay, kung saan, kung kailan",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng panghalip pamanggit?",
+            "options": [
+              "nag-uugnay ng pangngalan at sugnay",
+              "nagsasabi ng kilos",
+              "nagtatapos ng tanong",
+              "nagbibilang ng bagay sa pangungusap"
+            ],
+            "correct_answer": "nag-uugnay ng pangngalan at sugnay"
+          },
+          {
+            "question": "Alin ang panghalip pamanggit?",
+            "options": [
+              "kung saan",
+              "tumakbo",
+              "maganda",
+              "silang lahat na magkakaibigan"
+            ],
+            "correct_answer": "kung saan"
+          },
+          {
+            "question": "\"Ito ang paaralan ___ ako nag-aaral.\" Ano ang angkop?",
+            "options": [
+              "kung saan",
+              "kung kailan",
+              "siya",
+              "kami"
+            ],
+            "correct_answer": "kung saan"
+          },
+          {
+            "question": "\"Naaalala ko ang araw ___ umulan nang malakas.\" Ano ang angkop?",
+            "options": [
+              "kung kailan",
+              "kung saan",
+              "sila",
+              "ako"
+            ],
+            "correct_answer": "kung kailan"
+          },
+          {
+            "question": "\"May pusa ___ itim.\" Ano ang angkop?",
+            "options": [
+              "na",
+              "kung saan",
+              "kung kailan",
+              "siya ay"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Pagsamahin: \"May puno. Ang puno ay mataas.\"",
+            "options": [
+              "May punong mataas.",
+              "May puno mataas.",
+              "May puno kung kailan mataas.",
+              "Ang puno ay may puno na mataas."
+            ],
+            "correct_answer": "May punong mataas."
+          },
+          {
+            "question": "Ano ang panghalip pamanggit sa \"Ito ang aklat na binili ko.\"?",
+            "options": [
+              "na",
+              "aklat",
+              "binili",
+              "ko"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "\"Si Nanay ang ___ nagluto ng adobo.\" Ano ang angkop?",
+            "options": [
+              "siyang",
+              "kung saan",
+              "kung kailan",
+              "nila"
+            ],
+            "correct_answer": "siyang"
+          },
+          {
+            "question": "Bakit ginagamit ang panghalip pamanggit?",
+            "options": [
+              "para hindi ulitin ang pangngalan",
+              "para humaba ang tanong",
+              "para magbilang",
+              "para magdagdag ng maraming tauhan sa kuwento"
+            ],
+            "correct_answer": "para hindi ulitin ang pangngalan"
+          },
+          {
+            "question": "Alin ang wastong pangungusap?",
+            "options": [
+              "Ito ang parke kung saan kami naglaro.",
+              "Ito ang parke kung kailan kami naglaro.",
+              "Ito ang parke siya kami naglaro.",
+              "Ito ang parke na kung kailan kami naglaro."
+            ],
+            "correct_answer": "Ito ang parke kung saan kami naglaro."
+          },
+          {
+            "question": "Anong panghalip pamanggit ang tumutukoy sa lugar?",
+            "options": [
+              "kung saan",
+              "kung kailan",
+              "na",
+              "siyang"
+            ],
+            "correct_answer": "kung saan"
+          },
+          {
+            "question": "Anong panghalip pamanggit ang tumutukoy sa panahon?",
+            "options": [
+              "kung kailan",
+              "kung saan",
+              "na",
+              "siyang"
+            ],
+            "correct_answer": "kung kailan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🪴 Science — Types of Soil: Sand, Silt, Clay and Loam\n\nNot all soil is the same! Let's meet **four types**. 🔍\n\n## 🏖️ Sandy Soil\n- **Large grains**, feels **gritty**\n- Water **drains fast**; dries quickly\n- Good for: **cactus**, **coconut**, **peanuts**\n\n## 🌊 Silt\n- **Smooth** and **floury** when dry, **slippery** when wet\n- Holds water **well**; found near **rivers**\n\n## 🏺 Clay Soil\n- **Tiny grains**, **sticky** when wet, **hard** when dry\n- Holds water **too long**; drains **slowly**\n- Good for: **rice** (palay)\n\n## 🌱 Loam\n- A **mix** of sand, silt and clay + **humus** (decayed plants)\n- **Best soil** for most plants and vegetables!\n\n**Key words:** sandy, silt, clay, loam, humus, drainage",
+        "quiz": [
+          {
+            "question": "Which soil has the largest grains?",
+            "options": [
+              "sandy soil",
+              "clay soil",
+              "silt",
+              "loam with lots of humus"
+            ],
+            "correct_answer": "sandy soil"
+          },
+          {
+            "question": "Which soil is sticky when wet?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "a dry, gritty soil from the beach"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil is best for most plants?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "rocks"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "In which soil does water drain FASTEST?",
+            "options": [
+              "sandy soil",
+              "clay soil",
+              "silt",
+              "loam"
+            ],
+            "correct_answer": "sandy soil"
+          },
+          {
+            "question": "What is humus?",
+            "options": [
+              "decayed plants and animals",
+              "a kind of rock",
+              "a type of sand",
+              "water that stays on top of clay soil"
+            ],
+            "correct_answer": "decayed plants and animals"
+          },
+          {
+            "question": "Which soil feels smooth like flour when dry?",
+            "options": [
+              "silt",
+              "sand",
+              "gravel",
+              "pebbles"
+            ],
+            "correct_answer": "silt"
+          },
+          {
+            "question": "Rice grows well in soil that holds water. Which soil?",
+            "options": [
+              "clay",
+              "sand",
+              "gravel",
+              "dry sandy soil by the sea"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Where is silt often found?",
+            "options": [
+              "near rivers",
+              "on mountaintops",
+              "in deserts",
+              "inside rocks"
+            ],
+            "correct_answer": "near rivers"
+          },
+          {
+            "question": "Which plant grows well in sandy soil?",
+            "options": [
+              "cactus",
+              "rice",
+              "water lily",
+              "taro"
+            ],
+            "correct_answer": "cactus"
+          },
+          {
+            "question": "Loam is a mix of ___.",
+            "options": [
+              "sand, silt, clay and humus",
+              "only sand",
+              "only clay",
+              "rocks and water"
+            ],
+            "correct_answer": "sand, silt, clay and humus"
+          },
+          {
+            "question": "Why is clay soil bad for most vegetables?",
+            "options": [
+              "It stays too wet",
+              "It dries too fast",
+              "It has big grains",
+              "It is full of air pockets"
+            ],
+            "correct_answer": "It stays too wet"
+          },
+          {
+            "question": "How can a farmer make sandy soil better?",
+            "options": [
+              "add compost",
+              "add more sand",
+              "pour oil",
+              "remove all the plants"
+            ],
+            "correct_answer": "add compost"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🏥 Araling Panlipunan — Mga Karapatang Panlipunan at Pangkabuhayan\n\nNoong nakaraang linggo, natutuhan natin ang **karapatang sibil at pampulitika**. Ngayon, alamin natin ang karapatan para sa **maayos na pamumuhay**! 🏠\n\n## 🤝 Karapatang Panlipunan\nKarapatan sa:\n- **Edukasyon** 🏫\n- **Kalusugan** 🏥\n- **Pabahay** 🏠\n- **Malinis na kapaligiran** 🌳\n\n## 💼 Karapatang Pangkabuhayan\nKarapatan sa:\n- **Trabaho** at **makatarungang sahod** 💰\n- **Pagmamay-ari** ng ari-arian\n- **Pagnenegosyo**\n- **Ligtas na lugar ng trabaho**\n\n## ⚖️ Kasama ng Karapatan ang Tungkulin\nHal. May karapatan ka sa edukasyon → **tungkulin mong mag-aral nang mabuti**.\n\n**Mahahalagang salita:** karapatang panlipunan, karapatang pangkabuhayan, edukasyon, sahod",
+        "quiz": [
+          {
+            "question": "Alin ang karapatang panlipunan?",
+            "options": [
+              "karapatan sa edukasyon",
+              "karapatang bumoto",
+              "karapatang magtayo ng partido",
+              "karapatang tumakbo bilang pangulo"
+            ],
+            "correct_answer": "karapatan sa edukasyon"
+          },
+          {
+            "question": "Alin ang karapatang pangkabuhayan?",
+            "options": [
+              "karapatan sa trabaho",
+              "karapatang bumoto",
+              "karapatan sa relihiyon",
+              "karapatang magsalita sa radyo"
+            ],
+            "correct_answer": "karapatan sa trabaho"
+          },
+          {
+            "question": "Ang libreng bakuna sa health center ay tumutugon sa karapatan sa ___.",
+            "options": [
+              "kalusugan",
+              "pagboto",
+              "pagnenegosyo",
+              "malayang pananalita"
+            ],
+            "correct_answer": "kalusugan"
+          },
+          {
+            "question": "Ano ang makatarungang sahod?",
+            "options": [
+              "sapat na bayad sa trabaho",
+              "walang bayad",
+              "napakaliit na bayad",
+              "bayad na ibinibigay lang kapag Pasko"
+            ],
+            "correct_answer": "sapat na bayad sa trabaho"
+          },
+          {
+            "question": "Nagbukas si Aling Rosa ng sari-sari store. Anong karapatan ito?",
+            "options": [
+              "pagnenegosyo",
+              "pagboto",
+              "edukasyon",
+              "kalusugan"
+            ],
+            "correct_answer": "pagnenegosyo"
+          },
+          {
+            "question": "Ano ang tungkulin ng batang may karapatan sa edukasyon?",
+            "options": [
+              "mag-aral nang mabuti",
+              "lumiban sa klase",
+              "maglaro lang",
+              "matulog sa klase araw-araw"
+            ],
+            "correct_answer": "mag-aral nang mabuti"
+          },
+          {
+            "question": "May karapatan tayo sa malinis na kapaligiran. Ano ang ating tungkulin?",
+            "options": [
+              "huwag magkalat",
+              "magtapon kahit saan",
+              "magsunog ng plastik",
+              "itapon ang basura sa ilog"
+            ],
+            "correct_answer": "huwag magkalat"
+          },
+          {
+            "question": "Alin ang tumutugon sa karapatan sa pabahay?",
+            "options": [
+              "proyektong pabahay ng pamahalaan",
+              "pagbebenta ng laruan",
+              "pagpapatayo ng mall",
+              "paligsahan sa pagkanta"
+            ],
+            "correct_answer": "proyektong pabahay ng pamahalaan"
+          },
+          {
+            "question": "Bakit dapat ligtas ang lugar ng trabaho?",
+            "options": [
+              "para hindi masaktan ang manggagawa",
+              "para mas mahal ang produkto",
+              "para mas kaunti ang trabaho",
+              "para walang pumasok"
+            ],
+            "correct_answer": "para hindi masaktan ang manggagawa"
+          },
+          {
+            "question": "Ano ang kasama ng bawat karapatan?",
+            "options": [
+              "tungkulin",
+              "parusa",
+              "regalo",
+              "bayad sa pamahalaan tuwing buwan"
+            ],
+            "correct_answer": "tungkulin"
+          },
+          {
+            "question": "Alin ang HINDI karapatang panlipunan o pangkabuhayan?",
+            "options": [
+              "karapatang bumoto",
+              "karapatan sa kalusugan",
+              "karapatan sa trabaho",
+              "karapatan sa edukasyon"
+            ],
+            "correct_answer": "karapatang bumoto"
+          },
+          {
+            "question": "May libreng pampublikong paaralan sa bayan. Anong karapatan ito?",
+            "options": [
+              "edukasyon",
+              "pabahay",
+              "pagnenegosyo",
+              "pagboto"
+            ],
+            "correct_answer": "edukasyon"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔎 EPP (ICT) — Safe Searching: Choosing Keywords\n\nA **search engine** finds information online. **Good keywords** help you find the **right** answers fast! ⚡\n\n## 🔑 What Are Keywords?\nThe **important words** you type in the search box.\n\n## ✅ Tips for Good Keywords\n- Use **specific** words: *Philippine eagle food* instead of *bird*\n- **Skip** small words like *the*, *a*, *is*\n- Use **quotation marks** for exact phrases: *\"Lupang Hinirang\"*\n- **Spell** words correctly\n\n## 🛡️ Search Safely\n- Use **kid-friendly** search engines when you can\n- Click only **trusted** results (.gov, .edu, known sites)\n- **Don't click** strange ads or pop-ups\n- Tell a **grown-up** if you see something that makes you uncomfortable\n\n**Key words:** search engine, keyword, specific, quotation marks, trusted",
+        "quiz": [
+          {
+            "question": "What are keywords?",
+            "options": [
+              "important words you type to search",
+              "passwords",
+              "keyboard keys",
+              "the names of your friends online"
+            ],
+            "correct_answer": "important words you type to search"
+          },
+          {
+            "question": "Which keywords are BEST to find what Philippine eagles eat?",
+            "options": [
+              "Philippine eagle food",
+              "bird",
+              "animals",
+              "What is the best thing in the whole world to eat?"
+            ],
+            "correct_answer": "Philippine eagle food"
+          },
+          {
+            "question": "Which small words can you usually skip in a search?",
+            "options": [
+              "the, a, is",
+              "eagle, food",
+              "rice, farm",
+              "Mindanao, river"
+            ],
+            "correct_answer": "the, a, is"
+          },
+          {
+            "question": "Why use quotation marks in a search?",
+            "options": [
+              "to find an exact phrase",
+              "to make it bold",
+              "to delete words",
+              "to make the computer louder"
+            ],
+            "correct_answer": "to find an exact phrase"
+          },
+          {
+            "question": "Which result is usually more trusted?",
+            "options": [
+              "a .gov site",
+              "a strange pop-up",
+              "a flashing ad",
+              "a site that asks for your password first"
+            ],
+            "correct_answer": "a .gov site"
+          },
+          {
+            "question": "You see something online that makes you uncomfortable. What should you do?",
+            "options": [
+              "Tell a grown-up",
+              "Keep watching",
+              "Share it",
+              "Send it to your classmates"
+            ],
+            "correct_answer": "Tell a grown-up"
+          },
+          {
+            "question": "What happens if you misspell a keyword?",
+            "options": [
+              "You may get wrong results",
+              "The computer breaks",
+              "Nothing ever changes",
+              "You win a prize"
+            ],
+            "correct_answer": "You may get wrong results"
+          },
+          {
+            "question": "What is a search engine?",
+            "options": [
+              "a tool that finds information online",
+              "a car engine",
+              "a game",
+              "a printer"
+            ],
+            "correct_answer": "a tool that finds information online"
+          },
+          {
+            "question": "Which keyword search is more specific?",
+            "options": [
+              "Mayon Volcano height",
+              "volcano",
+              "mountain",
+              "big things in the Philippines and the world"
+            ],
+            "correct_answer": "Mayon Volcano height"
+          },
+          {
+            "question": "A search result says \"Click to win a free tablet!\" What should you do?",
+            "options": [
+              "Don't click it",
+              "Click it now",
+              "Type your address",
+              "Give your parent's card number"
+            ],
+            "correct_answer": "Don't click it"
+          },
+          {
+            "question": "What kind of search engine is best for kids?",
+            "options": [
+              "kid-friendly",
+              "any random one",
+              "one with many ads",
+              "one that shows only games and videos"
+            ],
+            "correct_answer": "kid-friendly"
+          },
+          {
+            "question": "You need the words of the national anthem. Which search is best?",
+            "options": [
+              "\"Lupang Hinirang\" lyrics",
+              "song",
+              "music",
+              "a very nice song from our country that we sing"
+            ],
+            "correct_answer": "\"Lupang Hinirang\" lyrics"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🪥 EPP (FCS) — Pag-aayos at Pangangalaga sa Sarili\n\nAng malinis at maayos na katawan ay tanda ng **pagmamahal sa sarili**! 🌟\n\n## 🛁 Kalinisan ng Katawan\n- **Maligo** araw-araw\n- **Magsipilyo** pagkatapos kumain at bago matulog\n- **Maghugas ng kamay** bago kumain at pagkatapos gumamit ng CR\n- **Gupitin** ang kuko nang regular\n\n## 💇 Pag-aayos\n- **Suklayin** ang buhok\n- Magsuot ng **malinis** at **plantsadong** damit\n- **Linisin** ang sapatos\n\n## 🧴 Sariling Gamit\n- Huwag **ipahiram** ang suklay, sipilyo at tuwalya (para iwas-sakit)\n\n## 💡 Bakit Mahalaga?\n- **Iwas sakit**\n- **Tiwala sa sarili**\n- Kaaya-aya sa **kapuwa**\n\n**Mahahalagang salita:** kalinisan, pag-aayos, sipilyo, kuko, personal na gamit",
+        "quiz": [
+          {
+            "question": "Gaano kadalas dapat maligo?",
+            "options": [
+              "araw-araw",
+              "isang beses isang linggo",
+              "isang beses isang buwan",
+              "kapag may okasyon lang"
+            ],
+            "correct_answer": "araw-araw"
+          },
+          {
+            "question": "Kailan dapat magsipilyo?",
+            "options": [
+              "pagkatapos kumain at bago matulog",
+              "isang beses isang linggo",
+              "kapag may sakit lang",
+              "kapag may bisita lang"
+            ],
+            "correct_answer": "pagkatapos kumain at bago matulog"
+          },
+          {
+            "question": "Bakit hindi dapat ipahiram ang sipilyo?",
+            "options": [
+              "para iwas-sakit",
+              "para hindi maluma",
+              "para hindi mawala",
+              "dahil mahal ito"
+            ],
+            "correct_answer": "para iwas-sakit"
+          },
+          {
+            "question": "Ano ang gagawin sa mahabang kuko?",
+            "options": [
+              "gupitin",
+              "kagatin",
+              "pabayaan",
+              "kulayan nang makapal araw-araw"
+            ],
+            "correct_answer": "gupitin"
+          },
+          {
+            "question": "Kailan dapat maghugas ng kamay?",
+            "options": [
+              "bago kumain",
+              "pagkatapos kumain lang",
+              "minsan isang linggo",
+              "kapag may nakakakita lang"
+            ],
+            "correct_answer": "bago kumain"
+          },
+          {
+            "question": "Alin ang tanda ng maayos na pananamit?",
+            "options": [
+              "malinis at plantsado",
+              "gusot at marumi",
+              "punit at mabaho",
+              "basa pa mula sa labahan"
+            ],
+            "correct_answer": "malinis at plantsado"
+          },
+          {
+            "question": "Alin ang personal na gamit na hindi dapat ipahiram?",
+            "options": [
+              "suklay",
+              "lapis",
+              "aklat",
+              "bola"
+            ],
+            "correct_answer": "suklay"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng malinis na katawan?",
+            "options": [
+              "tiwala sa sarili",
+              "mas maraming sakit",
+              "walang kaibigan",
+              "mas mabilis mapagod sa paglalaro"
+            ],
+            "correct_answer": "tiwala sa sarili"
+          },
+          {
+            "question": "Ano ang ginagamit sa pagsuklay?",
+            "options": [
+              "suklay",
+              "sipilyo",
+              "tuwalya",
+              "gunting"
+            ],
+            "correct_answer": "suklay"
+          },
+          {
+            "question": "Pawisan ka pagkatapos maglaro. Ano ang mabuting gawin?",
+            "options": [
+              "magpalit ng damit",
+              "matulog agad",
+              "magpabango lang",
+              "hayaang matuyo sa katawan ang pawis"
+            ],
+            "correct_answer": "magpalit ng damit"
+          },
+          {
+            "question": "Bakit nililinis ang sapatos?",
+            "options": [
+              "para maayos at matibay",
+              "para mabasa",
+              "para lumaki",
+              "para mas madaling mapunit"
+            ],
+            "correct_answer": "para maayos at matibay"
+          },
+          {
+            "question": "Ano ang ipinapakita ng batang malinis at maayos?",
+            "options": [
+              "pagmamahal sa sarili",
+              "katamaran",
+              "pagmamayabang",
+              "kawalan ng pakialam sa iba"
+            ],
+            "correct_answer": "pagmamahal sa sarili"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🤝 GMRC — Katapatan sa Pamayanan\n\nAng **katapatan** ay pagsasabi ng **totoo** at paggawa ng **tama** kahit walang nakakakita. Mahalaga ito sa **pamayanan**! 🏘️\n\n## ✅ Halimbawa ng Katapatan\n- **Ibalik** ang sobrang sukli sa tindera\n- **Isauli** ang napulot na pitaka\n- **Bayaran** ang utang sa tamang oras\n- **Sundin** ang batas kahit walang tanod\n- **Huwag mandaya** sa laro o paligsahan\n\n## 💡 Bakit Mahalaga?\n- Nagtitiwala ang mga tao sa isa't isa\n- **Ligtas** at **mapayapa** ang pamayanan\n- Ikaw ay nagiging **huwaran**\n\n**Mahahalagang salita:** katapatan, totoo, tiwala, pamayanan",
+        "quiz": [
+          {
+            "question": "Ano ang katapatan?",
+            "options": [
+              "pagsasabi ng totoo",
+              "pagtatago ng mali",
+              "pandaraya",
+              "pagkuha ng hindi sa iyo"
+            ],
+            "correct_answer": "pagsasabi ng totoo"
+          },
+          {
+            "question": "Sobra ang sukli ng tindera sa iyo. Ano ang gagawin mo?",
+            "options": [
+              "Ibalik ang sobra",
+              "Itago ito",
+              "Ibili ng kendi",
+              "Ipagmalaki sa mga kaibigan na may sobra ka"
+            ],
+            "correct_answer": "Ibalik ang sobra"
+          },
+          {
+            "question": "Nakapulot ka ng pitaka sa daan. Ano ang tama?",
+            "options": [
+              "Isauli sa may-ari o sa barangay",
+              "Kunin ang pera",
+              "Itapon",
+              "Iwan na lang sa daan"
+            ],
+            "correct_answer": "Isauli sa may-ari o sa barangay"
+          },
+          {
+            "question": "Walang tanod sa tawiran. Ano ang gagawin mo?",
+            "options": [
+              "Sumunod pa rin sa batas",
+              "Tumawid kahit saan",
+              "Tumakbo sa kalsada",
+              "Sumabit sa dyip"
+            ],
+            "correct_answer": "Sumunod pa rin sa batas"
+          },
+          {
+            "question": "Ano ang nangyayari kapag tapat ang mga tao?",
+            "options": [
+              "nagtitiwala sila sa isa't isa",
+              "nag-aaway sila",
+              "natatakot sila",
+              "nagtatago sila ng mga gamit nila"
+            ],
+            "correct_answer": "nagtitiwala sila sa isa't isa"
+          },
+          {
+            "question": "May utang kang ₱10 sa kaklase. Ano ang tama?",
+            "options": [
+              "Bayaran sa tamang oras",
+              "Kalimutan",
+              "Iwasan siya",
+              "Sabihing nabayaran mo na kahit hindi pa"
+            ],
+            "correct_answer": "Bayaran sa tamang oras"
+          },
+          {
+            "question": "Alin ang HINDI katapatan?",
+            "options": [
+              "Mandaya sa laro",
+              "Ibalik ang sukli",
+              "Isauli ang napulot",
+              "Sabihin ang totoo"
+            ],
+            "correct_answer": "Mandaya sa laro"
+          },
+          {
+            "question": "Ano ang tawag sa taong tapat na tinutularan ng iba?",
+            "options": [
+              "huwaran",
+              "pabaya",
+              "duwag",
+              "mayabang"
+            ],
+            "correct_answer": "huwaran"
+          },
+          {
+            "question": "Nabasag mo ang paso ng kapitbahay. Ano ang gagawin mo?",
+            "options": [
+              "Aminin at humingi ng tawad",
+              "Tumakbo palayo",
+              "Isisi sa pusa",
+              "Magkunwaring walang nangyari sa harap nila"
+            ],
+            "correct_answer": "Aminin at humingi ng tawad"
+          },
+          {
+            "question": "Bakit mahalaga ang katapatan sa pamayanan?",
+            "options": [
+              "Nagiging ligtas at mapayapa",
+              "Nagiging magulo",
+              "Nagiging malungkot",
+              "Dumarami ang nawawalang gamit sa kalye"
+            ],
+            "correct_answer": "Nagiging ligtas at mapayapa"
+          },
+          {
+            "question": "Kailan dapat maging tapat?",
+            "options": [
+              "lagi, kahit walang nakakakita",
+              "kapag may nakakakita lang",
+              "kapag may premyo lang",
+              "tuwing Lunes lang"
+            ],
+            "correct_answer": "lagi, kahit walang nakakakita"
+          },
+          {
+            "question": "Ano ang mararamdaman ng may-ari ng pitakang isinauli mo?",
+            "options": [
+              "masaya at nagpapasalamat",
+              "galit",
+              "malungkot",
+              "takot sa iyo"
+            ],
+            "correct_answer": "masaya at nagpapasalamat"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 💃 MAPEH (PE) — Dance Steps in 3/4 Time\n\nSome dances follow music with **3 beats** in each measure. This is **3/4 time**! 🎵\n\n## 🎶 Counting in 3/4\n**1-2-3, 1-2-3** — the **first beat is strong**\n\n## 👣 Common Steps\n- **Waltz step**: step (1), step (2), close (3)\n- **Change step**: step, close, step\n- **Mazurka step**: slide, cut, hop\n- **Step-swing**: step (1), swing (2-3)\n\n## 🇵🇭 Filipino Dances in 3/4\nMany Philippine folk dances use 3/4 time, like **Cariñosa** and **Polka sa Nayon**-style waltz parts.\n\n## 💡 Tips\n- **Listen** for the strong first beat\n- Keep your **posture** tall\n- Move **smoothly**, not stiffly\n\n**Key words:** 3/4 time, waltz, change step, mazurka, strong beat",
+        "quiz": [
+          {
+            "question": "How many beats are in each measure of 3/4 time?",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "6"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "How do you count 3/4 time?",
+            "options": [
+              "1-2-3, 1-2-3",
+              "1-2, 1-2",
+              "1-2-3-4",
+              "1-2-3-4-5-6-7-8"
+            ],
+            "correct_answer": "1-2-3, 1-2-3"
+          },
+          {
+            "question": "Which beat is the strongest in 3/4 time?",
+            "options": [
+              "the first",
+              "the second",
+              "the third",
+              "all beats are equally soft"
+            ],
+            "correct_answer": "the first"
+          },
+          {
+            "question": "What are the counts of a waltz step?",
+            "options": [
+              "step, step, close",
+              "hop, hop, hop",
+              "jump, clap, jump, clap",
+              "run, run, run, stop"
+            ],
+            "correct_answer": "step, step, close"
+          },
+          {
+            "question": "Which step uses slide, cut, hop?",
+            "options": [
+              "mazurka",
+              "waltz",
+              "walk",
+              "march"
+            ],
+            "correct_answer": "mazurka"
+          },
+          {
+            "question": "Which Filipino folk dance uses 3/4 time?",
+            "options": [
+              "Cariñosa",
+              "Tinikling in 2/4",
+              "a fast march",
+              "a hip-hop routine"
+            ],
+            "correct_answer": "Cariñosa"
+          },
+          {
+            "question": "How should you move in a waltz?",
+            "options": [
+              "smoothly",
+              "stiffly",
+              "very fast",
+              "by jumping as high as you can"
+            ],
+            "correct_answer": "smoothly"
+          },
+          {
+            "question": "What should you listen for in 3/4 music?",
+            "options": [
+              "the strong first beat",
+              "the singer's name",
+              "the drum's color",
+              "the number of people dancing"
+            ],
+            "correct_answer": "the strong first beat"
+          },
+          {
+            "question": "What is a step-swing?",
+            "options": [
+              "step, then swing the other foot",
+              "jump and clap",
+              "sit and stand",
+              "run in a circle"
+            ],
+            "correct_answer": "step, then swing the other foot"
+          },
+          {
+            "question": "How many counts in 4 measures of 3/4 time?",
+            "options": [
+              "12",
+              "7",
+              "16",
+              "3"
+            ],
+            "correct_answer": "12"
+          },
+          {
+            "question": "What posture is good for dancing a waltz?",
+            "options": [
+              "tall and straight",
+              "bent over",
+              "slouched",
+              "lying down on the floor"
+            ],
+            "correct_answer": "tall and straight"
+          },
+          {
+            "question": "What are the counts of a change step?",
+            "options": [
+              "step, close, step",
+              "hop, hop, hop",
+              "clap, clap, clap",
+              "slide, slide, slide, slide"
+            ],
+            "correct_answer": "step, close, step"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 4)\n\n- **Orientation** (who, where, when) → **events in order** → **closing** (feelings)\n- Time words: first, next, then, after that, finally\n- Use **past tense** and **sense details**\n\nGreat writing! 🌟",
+        "quiz": [
+          {
+            "question": "What are the three parts of a recount?",
+            "options": [
+              "orientation, events, closing",
+              "title, picture, price",
+              "question, answer, guess",
+              "beginning, middle, a list of people"
+            ],
+            "correct_answer": "orientation, events, closing"
+          },
+          {
+            "question": "Which sentence is a good orientation?",
+            "options": [
+              "Last Christmas Eve, we visited Tito Ben in Cebu.",
+              "It was fun!",
+              "Then we ate.",
+              "Finally, we slept."
+            ],
+            "correct_answer": "Last Christmas Eve, we visited Tito Ben in Cebu."
+          },
+          {
+            "question": "Which time word shows the LAST event?",
+            "options": [
+              "finally",
+              "first",
+              "next",
+              "then"
+            ],
+            "correct_answer": "finally"
+          },
+          {
+            "question": "Change to past tense: \"We eat bibingka.\"",
+            "options": [
+              "We ate bibingka.",
+              "We eats bibingka.",
+              "We will eat bibingka.",
+              "We eating bibingka."
+            ],
+            "correct_answer": "We ate bibingka."
+          },
+          {
+            "question": "Which sentence uses the sense of hearing?",
+            "options": [
+              "The firecrackers were very loud.",
+              "The cake was sweet.",
+              "The lights were red.",
+              "The blanket felt soft, thick and very warm."
+            ],
+            "correct_answer": "The firecrackers were very loud."
+          },
+          {
+            "question": "What does the closing usually share?",
+            "options": [
+              "feelings or thoughts",
+              "a new event",
+              "the date",
+              "the names of all the guests"
+            ],
+            "correct_answer": "feelings or thoughts"
+          },
+          {
+            "question": "Which word helps show order?",
+            "options": [
+              "after that",
+              "beautiful",
+              "quickly",
+              "the big house"
+            ],
+            "correct_answer": "after that"
+          },
+          {
+            "question": "Which detail fits a recount of a fiesta?",
+            "options": [
+              "We watched the parade.",
+              "Cats have whiskers.",
+              "Math is fun.",
+              "The Earth is round."
+            ],
+            "correct_answer": "We watched the parade."
+          },
+          {
+            "question": "Who is usually telling a personal recount?",
+            "options": [
+              "the writer (I or we)",
+              "a robot",
+              "a narrator from the future",
+              "nobody"
+            ],
+            "correct_answer": "the writer (I or we)"
+          },
+          {
+            "question": "Which is in the right order?",
+            "options": [
+              "We woke up, ate breakfast, then went to the beach.",
+              "We went to the beach, woke up, then ate breakfast.",
+              "We ate breakfast, then woke up.",
+              "Then we woke up first."
+            ],
+            "correct_answer": "We woke up, ate breakfast, then went to the beach."
+          },
+          {
+            "question": "Which verb is in the past tense?",
+            "options": [
+              "danced",
+              "dance",
+              "dancing",
+              "will dance"
+            ],
+            "correct_answer": "danced"
+          },
+          {
+            "question": "Why do writers add sense details?",
+            "options": [
+              "to help readers picture it",
+              "to make it shorter",
+              "to confuse readers",
+              "to skip the events and the closing part"
+            ],
+            "correct_answer": "to help readers picture it"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 4)\n\n- Horizontal axis = **time** · vertical axis = **amounts**\n- Choose a good **scale** · **plot** dots · **connect** · add **title** and **labels**\n- Highest point = greatest · steepest line = biggest change\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "What goes on the vertical axis of a line graph?",
+            "options": [
+              "amounts",
+              "time",
+              "the title",
+              "the name of the person who made it"
+            ],
+            "correct_answer": "amounts"
+          },
+          {
+            "question": "Data goes from 0 to 20. Which scale is BEST?",
+            "options": [
+              "count by 2s",
+              "count by 100s",
+              "count by 50s",
+              "count by 1,000s"
+            ],
+            "correct_answer": "count by 2s"
+          },
+          {
+            "question": "What do you put for each piece of data?",
+            "options": [
+              "a dot",
+              "a bar",
+              "a slice",
+              "a long paragraph"
+            ],
+            "correct_answer": "a dot"
+          },
+          {
+            "question": "Savings: Jan ₱50, Feb ₱80, Mar ₱120. How much more in March than January?",
+            "options": [
+              "₱70",
+              "₱40",
+              "₱30",
+              "₱170"
+            ],
+            "correct_answer": "₱70"
+          },
+          {
+            "question": "Same data. Between which months was the change bigger?",
+            "options": [
+              "Feb to Mar",
+              "Jan to Feb",
+              "They are the same.",
+              "There was no change."
+            ],
+            "correct_answer": "Feb to Mar"
+          },
+          {
+            "question": "Rain: Mon 10 mm, Tue 4 mm, Wed 8 mm. Which day had the least rain?",
+            "options": [
+              "Tue",
+              "Mon",
+              "Wed",
+              "All days had the same rain"
+            ],
+            "correct_answer": "Tue"
+          },
+          {
+            "question": "Same data. What is the total rain?",
+            "options": [
+              "22 mm",
+              "18 mm",
+              "14 mm",
+              "12 mm"
+            ],
+            "correct_answer": "22 mm"
+          },
+          {
+            "question": "A line goes down from left to right. What does it show?",
+            "options": [
+              "a decrease",
+              "an increase",
+              "no change",
+              "a mistake in the graph"
+            ],
+            "correct_answer": "a decrease"
+          },
+          {
+            "question": "A line is flat. What does it show?",
+            "options": [
+              "no change",
+              "a big increase",
+              "a big decrease",
+              "the graph is finished"
+            ],
+            "correct_answer": "no change"
+          },
+          {
+            "question": "What should every line graph have?",
+            "options": [
+              "a title and labels",
+              "many colors",
+              "a picture",
+              "slices"
+            ],
+            "correct_answer": "a title and labels"
+          },
+          {
+            "question": "Visitors: Week 1 = 15, Week 2 = 25, Week 3 = 40. What is the average increase each week?",
+            "options": [
+              "12.5",
+              "25",
+              "10",
+              "40"
+            ],
+            "correct_answer": "12.5"
+          },
+          {
+            "question": "Which is BEST for a line graph?",
+            "options": [
+              "temperature each hour",
+              "pets of each pupil",
+              "favorite fruits",
+              "colors of cars in a lot"
+            ],
+            "correct_answer": "temperature each hour"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 4)\n\n- **na / -ng** · **kung saan** (lugar) · **kung kailan** (panahon) · **na siyang**\n- Pinag-uugnay ang pangngalan at sugnay\n- Iwas ulit ng pangngalan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Ito ang bayan ___ isinilang si Rizal.\" Ano ang angkop?",
+            "options": [
+              "kung saan",
+              "kung kailan",
+              "siya",
+              "sila"
+            ],
+            "correct_answer": "kung saan"
+          },
+          {
+            "question": "\"Hindi ko malilimutan ang gabi ___ nanalo kami.\" Ano ang angkop?",
+            "options": [
+              "kung kailan",
+              "kung saan",
+              "ako",
+              "kayo"
+            ],
+            "correct_answer": "kung kailan"
+          },
+          {
+            "question": "\"Bumili si Ate ng damit ___ pula.\" Ano ang angkop?",
+            "options": [
+              "na",
+              "kung saan",
+              "kung kailan",
+              "nila"
+            ],
+            "correct_answer": "na"
+          },
+          {
+            "question": "Pagsamahin: \"May bata. Ang bata ay masipag.\"",
+            "options": [
+              "May batang masipag.",
+              "May bata masipag.",
+              "May bata kung saan masipag.",
+              "Ang bata ay bata na masipag."
+            ],
+            "correct_answer": "May batang masipag."
+          },
+          {
+            "question": "Ano ang panghalip pamanggit sa \"Ito ang ilog kung saan kami naligo.\"?",
+            "options": [
+              "kung saan",
+              "ilog",
+              "kami",
+              "naligo"
+            ],
+            "correct_answer": "kung saan"
+          },
+          {
+            "question": "\"Si Tatay ang ___ nag-ayos ng bubong.\" Ano ang angkop?",
+            "options": [
+              "siyang",
+              "kung kailan",
+              "kung saan",
+              "kanila"
+            ],
+            "correct_answer": "siyang"
+          },
+          {
+            "question": "Alin ang wastong pangungusap?",
+            "options": [
+              "Naaalala ko ang araw kung kailan tayo nagkita.",
+              "Naaalala ko ang araw kung saan tayo nagkita sa umaga.",
+              "Naaalala ko ang araw siya tayo nagkita.",
+              "Naaalala ko ang araw nila tayo nagkita."
+            ],
+            "correct_answer": "Naaalala ko ang araw kung kailan tayo nagkita."
+          },
+          {
+            "question": "Anong salita ang tinutukoy ng \"na\" sa \"Ang aso na tumahol ay kay Ben.\"?",
+            "options": [
+              "aso",
+              "Ben",
+              "tumahol",
+              "ay"
+            ],
+            "correct_answer": "aso"
+          },
+          {
+            "question": "Alin ang HINDI panghalip pamanggit?",
+            "options": [
+              "masaya",
+              "na",
+              "kung saan",
+              "kung kailan"
+            ],
+            "correct_answer": "masaya"
+          },
+          {
+            "question": "Ano ang sugnay sa \"Ito ang aklat na binasa ko.\"?",
+            "options": [
+              "binasa ko",
+              "ito",
+              "aklat",
+              "ang"
+            ],
+            "correct_answer": "binasa ko"
+          },
+          {
+            "question": "Bakit mas maganda ang \"May punong mataas\" kaysa \"May puno. Ang puno ay mataas.\"?",
+            "options": [
+              "Hindi inuulit ang pangngalan",
+              "Mas mahaba ito",
+              "Mas maraming salita",
+              "May tanong ito"
+            ],
+            "correct_answer": "Hindi inuulit ang pangngalan"
+          },
+          {
+            "question": "Alin ang panghalip pamanggit para sa tao?",
+            "options": [
+              "na siyang",
+              "kung saan",
+              "kung kailan",
+              "dito"
+            ],
+            "correct_answer": "na siyang"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 4)\n\n- **Sandy**: big grains, drains fast\n- **Silt**: smooth, near rivers\n- **Clay**: sticky, holds water (good for rice)\n- **Loam**: mix + humus, best for most plants\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which soil feels gritty?",
+            "options": [
+              "sandy",
+              "clay",
+              "silt",
+              "loam that is soft and dark"
+            ],
+            "correct_answer": "sandy"
+          },
+          {
+            "question": "Which soil becomes hard and cracked when dry?",
+            "options": [
+              "clay",
+              "sand",
+              "loam",
+              "silt by the river"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which soil has lots of humus and is dark?",
+            "options": [
+              "loam",
+              "sand",
+              "clay",
+              "gravel"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "Pour water on sand and clay. Which drains SLOWER?",
+            "options": [
+              "clay",
+              "sand",
+              "same speed",
+              "neither drains at all"
+            ],
+            "correct_answer": "clay"
+          },
+          {
+            "question": "Which crop grows well in clay soil?",
+            "options": [
+              "rice",
+              "cactus",
+              "peanuts",
+              "coconut by the sea"
+            ],
+            "correct_answer": "rice"
+          },
+          {
+            "question": "Which soil is often left by floods near rivers?",
+            "options": [
+              "silt",
+              "gravel",
+              "pebbles",
+              "rocks"
+            ],
+            "correct_answer": "silt"
+          },
+          {
+            "question": "What makes loam good for plants?",
+            "options": [
+              "It holds water and air well",
+              "It is very sticky",
+              "It drains too fast",
+              "It has no nutrients at all"
+            ],
+            "correct_answer": "It holds water and air well"
+          },
+          {
+            "question": "Which soil is best for a vegetable garden?",
+            "options": [
+              "loam",
+              "pure sand",
+              "pure clay",
+              "gravel"
+            ],
+            "correct_answer": "loam"
+          },
+          {
+            "question": "What is added to soil to give it humus?",
+            "options": [
+              "compost",
+              "plastic",
+              "glass",
+              "sand only"
+            ],
+            "correct_answer": "compost"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "sandy — drains fast",
+              "clay — drains fast",
+              "loam — no humus",
+              "silt — big grains"
+            ],
+            "correct_answer": "sandy — drains fast"
+          },
+          {
+            "question": "Why do coconut trees grow well near the beach?",
+            "options": [
+              "They like sandy soil",
+              "They need clay",
+              "They need no water",
+              "They grow only in rocks"
+            ],
+            "correct_answer": "They like sandy soil"
+          },
+          {
+            "question": "Which soil type has the smallest grains?",
+            "options": [
+              "clay",
+              "sand",
+              "gravel",
+              "silt mixed with sand"
+            ],
+            "correct_answer": "clay"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 4)\n\n- **Panlipunan**: edukasyon, kalusugan, pabahay, malinis na kapaligiran\n- **Pangkabuhayan**: trabaho, makatarungang sahod, ari-arian, negosyo, ligtas na trabaho\n- Kasama ng karapatan ang **tungkulin**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ang libreng gamot sa health center ay para sa karapatan sa ___.",
+            "options": [
+              "kalusugan",
+              "pagboto",
+              "pagnenegosyo",
+              "relihiyon"
+            ],
+            "correct_answer": "kalusugan"
+          },
+          {
+            "question": "Ang pagkakaroon ng sariling lupa ay karapatan sa ___.",
+            "options": [
+              "pagmamay-ari",
+              "edukasyon",
+              "pagboto",
+              "pananalita"
+            ],
+            "correct_answer": "pagmamay-ari"
+          },
+          {
+            "question": "Alin ang karapatang pangkabuhayan?",
+            "options": [
+              "makatarungang sahod",
+              "malayang pananalita",
+              "pagboto",
+              "relihiyon"
+            ],
+            "correct_answer": "makatarungang sahod"
+          },
+          {
+            "question": "Alin ang karapatang panlipunan?",
+            "options": [
+              "pabahay",
+              "pagboto",
+              "pagtakbo sa halalan",
+              "pagsali sa partido"
+            ],
+            "correct_answer": "pabahay"
+          },
+          {
+            "question": "Ano ang tungkulin kapag may karapatan sa malinis na kapaligiran?",
+            "options": [
+              "magtapon sa tamang basurahan",
+              "magkalat",
+              "magsunog ng basura sa likod ng bahay",
+              "itapon sa kanal"
+            ],
+            "correct_answer": "magtapon sa tamang basurahan"
+          },
+          {
+            "question": "Ano ang tungkulin ng manggagawa na may karapatan sa sahod?",
+            "options": [
+              "magtrabaho nang tapat",
+              "lumiban lagi",
+              "matulog sa trabaho",
+              "magnakaw ng gamit sa opisina"
+            ],
+            "correct_answer": "magtrabaho nang tapat"
+          },
+          {
+            "question": "Ang libreng pampublikong paaralan ay para sa karapatan sa ___.",
+            "options": [
+              "edukasyon",
+              "kalusugan",
+              "pabahay",
+              "negosyo"
+            ],
+            "correct_answer": "edukasyon"
+          },
+          {
+            "question": "Bakit mahalaga ang karapatang pangkabuhayan?",
+            "options": [
+              "para may maayos na pamumuhay",
+              "para walang trabaho",
+              "para dumami ang utang ng bawat pamilya",
+              "para maging tamad"
+            ],
+            "correct_answer": "para may maayos na pamumuhay"
+          },
+          {
+            "question": "Nagtitinda si Mang Lito ng isda sa palengke. Anong karapatan ito?",
+            "options": [
+              "pagnenegosyo",
+              "pagboto",
+              "edukasyon",
+              "pabahay"
+            ],
+            "correct_answer": "pagnenegosyo"
+          },
+          {
+            "question": "Ano ang dapat gawin ng mag-aaral para sa karapatan sa edukasyon?",
+            "options": [
+              "pumasok at mag-aral",
+              "lumiban",
+              "mandaya",
+              "matulog sa klase araw-araw"
+            ],
+            "correct_answer": "pumasok at mag-aral"
+          },
+          {
+            "question": "Alin ang karapatang sibil at HINDI panlipunan?",
+            "options": [
+              "malayang pananalita",
+              "edukasyon",
+              "kalusugan",
+              "pabahay"
+            ],
+            "correct_answer": "malayang pananalita"
+          },
+          {
+            "question": "Sino ang may pangunahing tungkuling tiyakin ang mga karapatang ito?",
+            "options": [
+              "pamahalaan",
+              "mga artista",
+              "mga turista",
+              "mga hayop"
+            ],
+            "correct_answer": "pamahalaan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 4)\n\n- **Keywords** = important words you type\n- Be **specific** · skip small words · use **\"quotation marks\"** · spell correctly\n- Click **trusted** results · avoid strange ads · tell a grown-up\n\nSearch smart! 🌟",
+        "quiz": [
+          {
+            "question": "Which search is more specific?",
+            "options": [
+              "Taal Volcano last eruption",
+              "volcano",
+              "fire",
+              "things that are hot in our big country"
+            ],
+            "correct_answer": "Taal Volcano last eruption"
+          },
+          {
+            "question": "What do quotation marks do in a search?",
+            "options": [
+              "find the exact phrase",
+              "make text bigger",
+              "delete results",
+              "change the language"
+            ],
+            "correct_answer": "find the exact phrase"
+          },
+          {
+            "question": "Which words can you skip in keywords?",
+            "options": [
+              "a, the, is",
+              "Rizal, Calamba",
+              "rice, Ifugao",
+              "eagle, Davao"
+            ],
+            "correct_answer": "a, the, is"
+          },
+          {
+            "question": "Which site ending is usually trusted?",
+            "options": [
+              ".edu",
+              ".win-prize",
+              ".free-stuff",
+              ".click-now"
+            ],
+            "correct_answer": ".edu"
+          },
+          {
+            "question": "Why should you spell keywords correctly?",
+            "options": [
+              "to get the right results",
+              "to make the computer faster",
+              "to win points",
+              "to change the screen color"
+            ],
+            "correct_answer": "to get the right results"
+          },
+          {
+            "question": "A flashing ad says \"You won!\" What do you do?",
+            "options": [
+              "Ignore it",
+              "Click it",
+              "Type your name",
+              "Tell all your friends to click it too"
+            ],
+            "correct_answer": "Ignore it"
+          },
+          {
+            "question": "What should you do if a search shows something scary?",
+            "options": [
+              "Tell a grown-up",
+              "Keep looking",
+              "Share it",
+              "Hide it from everyone"
+            ],
+            "correct_answer": "Tell a grown-up"
+          },
+          {
+            "question": "What is the box where you type keywords called?",
+            "options": [
+              "search box",
+              "mail box",
+              "toolbox",
+              "lunch box"
+            ],
+            "correct_answer": "search box"
+          },
+          {
+            "question": "You need facts about mangroves in Palawan. Which keywords are best?",
+            "options": [
+              "mangroves Palawan facts",
+              "trees",
+              "nature",
+              "the most beautiful place I have ever seen"
+            ],
+            "correct_answer": "mangroves Palawan facts"
+          },
+          {
+            "question": "Which is a kid-friendly search habit?",
+            "options": [
+              "use a safe search engine",
+              "click every ad",
+              "share your address",
+              "open strange links"
+            ],
+            "correct_answer": "use a safe search engine"
+          },
+          {
+            "question": "What helps a search engine find the right page?",
+            "options": [
+              "good keywords",
+              "typing very fast",
+              "using all capital letters",
+              "pressing Enter many times"
+            ],
+            "correct_answer": "good keywords"
+          },
+          {
+            "question": "Which search finds the exact song title?",
+            "options": [
+              "\"Bahay Kubo\" lyrics",
+              "house song",
+              "small house",
+              "song about a house with vegetables around it"
+            ],
+            "correct_answer": "\"Bahay Kubo\" lyrics"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (FCS) (Grade 4)\n\n- Maligo araw-araw · magsipilyo · maghugas ng kamay · gupitin ang kuko\n- Suklayin ang buhok · malinis na damit at sapatos\n- Huwag ipahiram ang suklay, sipilyo, tuwalya\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ilang beses dapat magsipilyo sa isang araw?",
+            "options": [
+              "pagkatapos kumain at bago matulog",
+              "isang beses isang linggo",
+              "hindi na kailangan",
+              "kapag masakit lang ang ngipin"
+            ],
+            "correct_answer": "pagkatapos kumain at bago matulog"
+          },
+          {
+            "question": "Alin ang HINDI dapat ipahiram?",
+            "options": [
+              "tuwalya",
+              "krayola",
+              "aklat",
+              "lapis"
+            ],
+            "correct_answer": "tuwalya"
+          },
+          {
+            "question": "Bakit tayo naghuhugas ng kamay bago kumain?",
+            "options": [
+              "para matanggal ang mikrobyo",
+              "para lumambot ang kamay",
+              "para mabasa ang pagkain",
+              "para mas mabilis kumain at matapos agad"
+            ],
+            "correct_answer": "para matanggal ang mikrobyo"
+          },
+          {
+            "question": "Ano ang gagawin bago pumasok sa paaralan?",
+            "options": [
+              "maligo at magbihis nang maayos",
+              "matulog ulit",
+              "maglaro sa putik",
+              "kumain ng kendi lang at manood ng TV"
+            ],
+            "correct_answer": "maligo at magbihis nang maayos"
+          },
+          {
+            "question": "Ano ang ginagamit sa paglilinis ng ngipin?",
+            "options": [
+              "sipilyo at toothpaste",
+              "suklay",
+              "sabon panlaba at tubig sa timba",
+              "tuwalya lang"
+            ],
+            "correct_answer": "sipilyo at toothpaste"
+          },
+          {
+            "question": "Bakit ginugupit ang kuko?",
+            "options": [
+              "para hindi pamahayan ng dumi",
+              "para gumanda lang",
+              "para lumaki",
+              "para may makagat kapag naiinip ka"
+            ],
+            "correct_answer": "para hindi pamahayan ng dumi"
+          },
+          {
+            "question": "Alin ang maayos na pananamit sa paaralan?",
+            "options": [
+              "malinis na uniporme",
+              "gusot na damit",
+              "pantulog na may larawan ng cartoons",
+              "basang damit"
+            ],
+            "correct_answer": "malinis na uniporme"
+          },
+          {
+            "question": "Ano ang mabuting gawin pagkatapos gumamit ng CR?",
+            "options": [
+              "maghugas ng kamay",
+              "kumain agad",
+              "hawakan ang mukha",
+              "punasan ang kamay sa damit"
+            ],
+            "correct_answer": "maghugas ng kamay"
+          },
+          {
+            "question": "Ano ang epekto ng hindi paliligo?",
+            "options": [
+              "mabaho at madaling magkasakit",
+              "mas malusog",
+              "mas mabango",
+              "mas maraming kaibigan sa paaralan"
+            ],
+            "correct_answer": "mabaho at madaling magkasakit"
+          },
+          {
+            "question": "Paano inaalagaan ang buhok?",
+            "options": [
+              "hugasan at suklayin",
+              "pabayaan",
+              "huwag hugasan",
+              "lagyan ng putik para lumambot ito"
+            ],
+            "correct_answer": "hugasan at suklayin"
+          },
+          {
+            "question": "Bakit mahalaga ang malinis na sapatos?",
+            "options": [
+              "maayos tingnan at tumatagal",
+              "mas mabigat",
+              "mas maingay",
+              "mas mabilis masira at mapunit ang suwelas"
+            ],
+            "correct_answer": "maayos tingnan at tumatagal"
+          },
+          {
+            "question": "Ano ang nararamdaman ng batang malinis at maayos?",
+            "options": [
+              "tiwala sa sarili",
+              "hiya",
+              "takot",
+              "inis"
+            ],
+            "correct_answer": "tiwala sa sarili"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 4)\n\n- Ibalik ang sobrang sukli · isauli ang napulot · bayaran ang utang\n- Sundin ang batas kahit walang nakakakita · huwag mandaya\n- Bunga: tiwala, kapayapaan, huwaran\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang gagawin mo sa napulot na cellphone sa paaralan?",
+            "options": [
+              "Ibigay sa guro",
+              "Itago",
+              "Ibenta",
+              "Gamitin sa paglalaro hanggang may maghanap"
+            ],
+            "correct_answer": "Ibigay sa guro"
+          },
+          {
+            "question": "Kulang ng ₱5 ang bayad mo pero hindi napansin ng tindera. Ano ang gagawin mo?",
+            "options": [
+              "Sabihin at bayaran",
+              "Umalis agad",
+              "Manahimik",
+              "Ipagmalaki sa kaibigan na nakalusot ka"
+            ],
+            "correct_answer": "Sabihin at bayaran"
+          },
+          {
+            "question": "Ano ang katapatan sa laro?",
+            "options": [
+              "sumunod sa patakaran",
+              "mandaya",
+              "magtago ng bola",
+              "baguhin ang iskor"
+            ],
+            "correct_answer": "sumunod sa patakaran"
+          },
+          {
+            "question": "Alin ang nagpapakita ng katapatan?",
+            "options": [
+              "Pagsasabi ng totoo kahit mapagalitan",
+              "Pagsisinungaling para makaiwas",
+              "Pagkuha ng hindi sa iyo",
+              "Pandaraya sa pagsusulit"
+            ],
+            "correct_answer": "Pagsasabi ng totoo kahit mapagalitan"
+          },
+          {
+            "question": "Ano ang kapalit ng katapatan?",
+            "options": [
+              "tiwala ng iba",
+              "galit ng iba",
+              "parusa",
+              "pagkawala ng kaibigan"
+            ],
+            "correct_answer": "tiwala ng iba"
+          },
+          {
+            "question": "Walang nakakakita, at may nakaiwang pera sa mesa. Ano ang gagawin mo?",
+            "options": [
+              "Hanapin ang may-ari",
+              "Kunin ito",
+              "Ibili ng meryenda",
+              "Hatiin sa mga kaibigan"
+            ],
+            "correct_answer": "Hanapin ang may-ari"
+          },
+          {
+            "question": "Bakit hindi dapat mandaya?",
+            "options": [
+              "Hindi ito patas",
+              "Mas masaya ito",
+              "Walang makakaalam",
+              "Laging nananalo ang nandaraya"
+            ],
+            "correct_answer": "Hindi ito patas"
+          },
+          {
+            "question": "Ano ang mangyayari sa pamayanang tapat ang mga tao?",
+            "options": [
+              "mapayapa",
+              "magulo",
+              "maraming magnanakaw",
+              "walang tiwala"
+            ],
+            "correct_answer": "mapayapa"
+          },
+          {
+            "question": "Nangako kang tutulong sa paglilinis ng barangay. Ano ang gagawin mo?",
+            "options": [
+              "Tuparin ang pangako",
+              "Huwag pumunta",
+              "Magdahilan",
+              "Matulog na lang buong araw"
+            ],
+            "correct_answer": "Tuparin ang pangako"
+          },
+          {
+            "question": "Alin ang HINDI katapatan?",
+            "options": [
+              "Kopyahin ang sagot ng katabi",
+              "Isauli ang hiniram",
+              "Sabihin ang totoo",
+              "Bayaran ang utang"
+            ],
+            "correct_answer": "Kopyahin ang sagot ng katabi"
+          },
+          {
+            "question": "Paano nagiging huwaran ang tapat na bata?",
+            "options": [
+              "Ginagaya siya ng iba",
+              "Kinatatakutan siya",
+              "Iniiwasan siya",
+              "Pinagtatawanan siya"
+            ],
+            "correct_answer": "Ginagaya siya ng iba"
+          },
+          {
+            "question": "Anong salita ang kahulugan ng katapatan?",
+            "options": [
+              "honesty",
+              "laziness",
+              "anger",
+              "pride"
+            ],
+            "correct_answer": "honesty"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 4)\n\n- 3/4 time: **1-2-3**, first beat strong\n- **Waltz**: step, step, close · **Change step**: step, close, step\n- **Mazurka**: slide, cut, hop · **Step-swing**\n- Tall posture, smooth moves\n\nKeep dancing! 🌟",
+        "quiz": [
+          {
+            "question": "What does the top number 3 in 3/4 tell?",
+            "options": [
+              "3 beats in each measure",
+              "3 dancers",
+              "3 songs",
+              "3 minutes for the whole dance"
+            ],
+            "correct_answer": "3 beats in each measure"
+          },
+          {
+            "question": "Which count fits a waltz?",
+            "options": [
+              "1-2-3",
+              "1-2",
+              "1-2-3-4",
+              "1-2-3-4-5"
+            ],
+            "correct_answer": "1-2-3"
+          },
+          {
+            "question": "Which step is step, step, close?",
+            "options": [
+              "waltz",
+              "mazurka",
+              "hop",
+              "gallop"
+            ],
+            "correct_answer": "waltz"
+          },
+          {
+            "question": "Which step is slide, cut, hop?",
+            "options": [
+              "mazurka",
+              "waltz",
+              "change step",
+              "march"
+            ],
+            "correct_answer": "mazurka"
+          },
+          {
+            "question": "How many counts in 2 measures of 3/4 time?",
+            "options": [
+              "6",
+              "5",
+              "8",
+              "3"
+            ],
+            "correct_answer": "6"
+          },
+          {
+            "question": "Which beat do you stress in 3/4 time?",
+            "options": [
+              "beat 1",
+              "beat 2",
+              "beat 3",
+              "none, all are soft"
+            ],
+            "correct_answer": "beat 1"
+          },
+          {
+            "question": "Which describes a good waltz?",
+            "options": [
+              "smooth and graceful",
+              "stiff and jerky",
+              "loud stomping",
+              "fast running"
+            ],
+            "correct_answer": "smooth and graceful"
+          },
+          {
+            "question": "Which dance is a Filipino folk dance with 3/4 parts?",
+            "options": [
+              "Cariñosa",
+              "ballet",
+              "hip-hop",
+              "breakdance"
+            ],
+            "correct_answer": "Cariñosa"
+          },
+          {
+            "question": "What is the change step?",
+            "options": [
+              "step, close, step",
+              "jump, jump, jump",
+              "clap, stomp, clap",
+              "turn, turn, turn"
+            ],
+            "correct_answer": "step, close, step"
+          },
+          {
+            "question": "What should you do with your back while dancing?",
+            "options": [
+              "keep it straight",
+              "bend it low",
+              "twist it a lot",
+              "lean far back"
+            ],
+            "correct_answer": "keep it straight"
+          },
+          {
+            "question": "How do you find the strong beat in 3/4 music?",
+            "options": [
+              "listen for the loudest first beat",
+              "watch the singer",
+              "count to ten",
+              "look at the clock"
+            ],
+            "correct_answer": "listen for the loudest first beat"
+          },
+          {
+            "question": "Why do dancers count the beats?",
+            "options": [
+              "to stay with the music",
+              "to get tired",
+              "to stop dancing",
+              "to skip steps"
+            ],
+            "correct_answer": "to stay with the music"
+          }
+        ]
+      }
+    }
+  }
+}

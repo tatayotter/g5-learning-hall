@@ -1,0 +1,646 @@
+{
+  "grade": 6,
+  "week_starting_date": "2027-01-03",
+  "term": 3,
+  "subjects": {
+    "English": {
+      "topic": "Persuasive Texts and Author's Purpose",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "In PIE, what does the letter I stand for?",
+          "options": [
+            "inform",
+            "imagine",
+            "invite",
+            "interview"
+          ],
+          "correct_answer": "inform"
+        },
+        {
+          "tier": 1,
+          "question": "Which part of a persuasive text gives facts, numbers or examples?",
+          "options": [
+            "evidence",
+            "the title",
+            "the claim only",
+            "the author's name"
+          ],
+          "correct_answer": "evidence"
+        },
+        {
+          "tier": 2,
+          "question": "\"Our barangay should build a bike lane.\" What part of a persuasive text is this?",
+          "options": [
+            "claim",
+            "evidence",
+            "call to action",
+            "a quoted statistic"
+          ],
+          "correct_answer": "claim"
+        },
+        {
+          "tier": 2,
+          "question": "\"Doctors say kids need 60 minutes of play daily.\" Which technique is this?",
+          "options": [
+            "expert opinion",
+            "bandwagon",
+            "loaded, emotional words",
+            "a joke"
+          ],
+          "correct_answer": "expert opinion"
+        },
+        {
+          "tier": 3,
+          "question": "An ad says \"Millions already switched to Brand X!\" but gives no other reason. Why should a careful reader doubt it?",
+          "options": [
+            "Popularity alone does not prove it is good",
+            "Millions is too small a number",
+            "Brand names are never real",
+            "Ads are always written as poems"
+          ],
+          "correct_answer": "Popularity alone does not prove it is good"
+        },
+        {
+          "tier": 3,
+          "question": "Which text has the purpose of BOTH informing and persuading?",
+          "options": [
+            "a poster with dengue facts urging people to clean canals",
+            "a joke book about talking animals",
+            "a list of words in a dictionary",
+            "a comic about a flying carabao"
+          ],
+          "correct_answer": "a poster with dengue facts urging people to clean canals"
+        }
+      ]
+    },
+    "Mathematics": {
+      "topic": "Volume and Capacity",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "How many mL are in 1 L?",
+          "options": [
+            "1,000 mL",
+            "100 mL",
+            "10 mL",
+            "10,000 mL"
+          ],
+          "correct_answer": "1,000 mL"
+        },
+        {
+          "tier": 1,
+          "question": "Volume is measured in ___ units.",
+          "options": [
+            "cubic",
+            "square",
+            "linear",
+            "round"
+          ],
+          "correct_answer": "cubic"
+        },
+        {
+          "tier": 2,
+          "question": "A box is 25 cm × 20 cm × 10 cm. How many liters can it hold?",
+          "options": [
+            "5 L",
+            "50 L",
+            "0.5 L",
+            "55 L"
+          ],
+          "correct_answer": "5 L"
+        },
+        {
+          "tier": 2,
+          "question": "How many liters fit in a tank that is 3 m × 2 m × 1 m?",
+          "options": [
+            "6,000 L",
+            "600 L",
+            "60 L",
+            "6 L"
+          ],
+          "correct_answer": "6,000 L"
+        },
+        {
+          "tier": 3,
+          "question": "A tank 40 cm × 30 cm × 50 cm has 24 L of water. How many more liters will fill it?",
+          "options": [
+            "36 L",
+            "60 L",
+            "24 L",
+            "12 L"
+          ],
+          "correct_answer": "36 L"
+        },
+        {
+          "tier": 3,
+          "question": "A cooler holds 18 L. How many 1.5 L bottles of water will fill it?",
+          "options": [
+            "12",
+            "18",
+            "9",
+            "27"
+          ],
+          "correct_answer": "12"
+        }
+      ]
+    },
+    "Filipino": {
+      "topic": "Idyoma bilang Pahiwatig ng Kahulugan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang kahulugan ng \"ilaw ng tahanan\"?",
+          "options": [
+            "ina",
+            "ama",
+            "bombilya",
+            "kandila"
+          ],
+          "correct_answer": "ina"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang kahulugan ng \"itaga sa bato\"?",
+          "options": [
+            "tandaan at tuparin",
+            "basagin ang bato",
+            "magtayo ng bahay na bato",
+            "mag-ukit sa kahoy"
+          ],
+          "correct_answer": "tandaan at tuparin"
+        },
+        {
+          "tier": 2,
+          "question": "\"Nagbibilang ng poste si Mang Ramon kaya naghahanap siya ng trabaho.\" Ano ang pahiwatig?",
+          "options": [
+            "naghahanap siya ng trabaho",
+            "si Mang Ramon ang tauhan",
+            "may poste sa kalsada",
+            "nagbibilang siya ng numero"
+          ],
+          "correct_answer": "naghahanap siya ng trabaho"
+        },
+        {
+          "tier": 2,
+          "question": "\"Mabigat ang kamay ni Lito kaya laging siya ang huling natatapos sa gawain.\" Ano ang ibig sabihin ng idyoma?",
+          "options": [
+            "tamad magtrabaho",
+            "malakas ang katawan",
+            "may sugat sa daliri",
+            "may dalang mabigat na bag"
+          ],
+          "correct_answer": "tamad magtrabaho"
+        },
+        {
+          "tier": 3,
+          "question": "Alin ang HINDI idyoma?",
+          "options": [
+            "mabigat ang bag ni Lito",
+            "balat-sibuyas",
+            "kapit-tuko",
+            "nagbibilang ng poste"
+          ],
+          "correct_answer": "mabigat ang bag ni Lito"
+        },
+        {
+          "tier": 3,
+          "question": "Aling idyoma ang angkop? \"Hindi binitawan ni Ana ang kamay ng nanay sa mataong palengke; ___ siya.\"",
+          "options": [
+            "kapit-tuko",
+            "balat-sibuyas",
+            "magaan ang loob",
+            "mabigat ang kamay"
+          ],
+          "correct_answer": "kapit-tuko"
+        }
+      ]
+    },
+    "Science": {
+      "topic": "Earthquakes: Causes and Safety",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the spot on the surface directly above where an earthquake starts?",
+          "options": [
+            "epicenter",
+            "focus",
+            "fault",
+            "crater"
+          ],
+          "correct_answer": "epicenter"
+        },
+        {
+          "tier": 1,
+          "question": "What are the three safety steps DURING an earthquake?",
+          "options": [
+            "Duck, Cover and Hold",
+            "Run, Shout and Jump",
+            "Stop, Drop and Roll",
+            "Look, Listen and Wait"
+          ],
+          "correct_answer": "Duck, Cover and Hold"
+        },
+        {
+          "tier": 2,
+          "question": "Which describes MAGNITUDE?",
+          "options": [
+            "the energy released by the quake",
+            "how scared people felt",
+            "the color of the ground",
+            "the number of houses and roads nearby"
+          ],
+          "correct_answer": "the energy released by the quake"
+        },
+        {
+          "tier": 2,
+          "question": "Why is the Philippines often hit by earthquakes?",
+          "options": [
+            "It sits on the Pacific Ring of Fire",
+            "It has more rain than all other places on Earth",
+            "It has many tall buildings",
+            "It is near the equator"
+          ],
+          "correct_answer": "It sits on the Pacific Ring of Fire"
+        },
+        {
+          "tier": 3,
+          "question": "During an earthquake you are in bed at night. What is the SAFEST action?",
+          "options": [
+            "Stay in bed and cover your head with a pillow",
+            "Run down the stairs in the dark",
+            "Stand next to the window to look out",
+            "Hide under the hanging cabinet"
+          ],
+          "correct_answer": "Stay in bed and cover your head with a pillow"
+        },
+        {
+          "tier": 3,
+          "question": "Two towns feel the same quake. Town A is near the epicenter; Town B is far. Which statement is TRUE?",
+          "options": [
+            "Town A feels a higher intensity",
+            "Town B feels a higher magnitude",
+            "Both feel exactly the same shaking",
+            "Town B is nearer to the focus"
+          ],
+          "correct_answer": "Town A feels a higher intensity"
+        }
+      ]
+    },
+    "Araling Panlipunan": {
+      "topic": "Mga Hamon sa Bansa Matapos ang EDSA",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang ibinalik ng Rebolusyong EDSA noong 1986?",
+          "options": [
+            "demokrasya",
+            "kolonyalismo",
+            "diktadura",
+            "monarkiya"
+          ],
+          "correct_answer": "demokrasya"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa paggamit ng posisyon sa gobyerno para sa pansariling interes?",
+          "options": [
+            "katiwalian",
+            "bayanihan",
+            "kooperasyon",
+            "kalayaan"
+          ],
+          "correct_answer": "katiwalian"
+        },
+        {
+          "tier": 2,
+          "question": "Aling ahensiya ang nangangasiwa sa malinis at tapat na halalan?",
+          "options": [
+            "COMELEC",
+            "PAGASA",
+            "DepEd",
+            "PHIVOLCS"
+          ],
+          "correct_answer": "COMELEC"
+        },
+        {
+          "tier": 2,
+          "question": "Ano ang isa sa layunin ng paglilimita ng termino ng Pangulo sa Saligang Batas ng 1987?",
+          "options": [
+            "Maiwasan ang matagal na paghawak ng kapangyarihan",
+            "Mapabilis ang pagdami ng mga batas",
+            "Mapalaki ang sahod ng mga opisyal",
+            "Madagdagan ang mga holiday sa bansa"
+          ],
+          "correct_answer": "Maiwasan ang matagal na paghawak ng kapangyarihan"
+        },
+        {
+          "tier": 3,
+          "question": "Paano nakaaapekto ang katiwalian sa mga paaralan?",
+          "options": [
+            "Nababawasan ang pondo para sa silid-aralan at aklat",
+            "Dumarami ang aklat sa bawat paaralan",
+            "Mas mabilis natatapos ang mga gusali",
+            "Lumalaki ang baon ng mga mag-aaral"
+          ],
+          "correct_answer": "Nababawasan ang pondo para sa silid-aralan at aklat"
+        },
+        {
+          "tier": 3,
+          "question": "Bilang botante balang araw, alin ang PINAKAMABUTING batayan sa pagpili ng kandidato?",
+          "options": [
+            "Ang plataporma at katapatan niya",
+            "Ang kasikatan ng kaniyang pamilya",
+            "Ang dami ng regalo niyang ibinibigay",
+            "Ang ganda ng kaniyang mga poster"
+          ],
+          "correct_answer": "Ang plataporma at katapatan niya"
+        }
+      ]
+    },
+    "EPP (ICT)": {
+      "topic": "Spreadsheets: Cells, Rows, Columns and Formulas",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "What is the cell address of column C, row 7?",
+          "options": [
+            "C7",
+            "7C",
+            "CC7",
+            "C-7"
+          ],
+          "correct_answer": "C7"
+        },
+        {
+          "tier": 1,
+          "question": "Which goes LEFT to RIGHT across the sheet?",
+          "options": [
+            "a row",
+            "a column",
+            "a chart",
+            "a tab"
+          ],
+          "correct_answer": "a row"
+        },
+        {
+          "tier": 2,
+          "question": "A3 has 40 and B3 has 8. What does =A3/B3 show?",
+          "options": [
+            "5",
+            "32",
+            "48",
+            "320"
+          ],
+          "correct_answer": "5"
+        },
+        {
+          "tier": 2,
+          "question": "Which formula subtracts C4 from B4?",
+          "options": [
+            "=B4-C4",
+            "=C4-B4",
+            "=B4+C4",
+            "B4-C4="
+          ],
+          "correct_answer": "=B4-C4"
+        },
+        {
+          "tier": 3,
+          "question": "B2 has ₱50 (price) and C2 has 6 (quantity). D2 has =B2*C2. The price changes to ₱45. What does D2 show?",
+          "options": [
+            "₱270",
+            "₱300",
+            "₱51",
+            "₱56"
+          ],
+          "correct_answer": "₱270"
+        },
+        {
+          "tier": 3,
+          "question": "You want E2 to show the total of B2, C2 and D2. Which formula is CORRECT?",
+          "options": [
+            "=B2+C2+D2",
+            "=B2*C2*D2",
+            "=E2+B2",
+            "B2+C2+D2"
+          ],
+          "correct_answer": "=B2+C2+D2"
+        }
+      ]
+    },
+    "EPP (AFA/FCS/IA)": {
+      "topic": "Gawaing Metal: Pagputol, Pagbaluktot at Pagdugtong",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Anong kasangkapan ang humahawak nang mahigpit sa metal habang ginagawa?",
+          "options": [
+            "bise",
+            "liha",
+            "brotsa",
+            "metro"
+          ],
+          "correct_answer": "bise"
+        },
+        {
+          "tier": 1,
+          "question": "Ano ang tawag sa manipis na metal na pambubong?",
+          "options": [
+            "yero",
+            "pawid",
+            "kogon",
+            "tisa"
+          ],
+          "correct_answer": "yero"
+        },
+        {
+          "tier": 2,
+          "question": "Gagawa ka ng dustpan mula sa yero. Anong kasangkapan ang gagamitin sa pagputol?",
+          "options": [
+            "tin snips",
+            "lagaring kahoy",
+            "gunting pantela",
+            "katam"
+          ],
+          "correct_answer": "tin snips"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit nililiha o tinutupi ang gilid ng pinutol na lata?",
+          "options": [
+            "Para hindi makasugat",
+            "Para kuminang ito",
+            "Para lumaki ito",
+            "Para bumigat ito"
+          ],
+          "correct_answer": "Para hindi makasugat"
+        },
+        {
+          "tier": 3,
+          "question": "Ayusin ang hakbang sa paggawa ng lalagyan ng lapis mula sa lata: (A) liha ang gilid (B) putulin ang lata (C) pinturahan",
+          "options": [
+            "B, A, C",
+            "A, B, C",
+            "C, B, A",
+            "B, C, A"
+          ],
+          "correct_answer": "B, A, C"
+        },
+        {
+          "tier": 3,
+          "question": "Gusto mong pagdugtungin ang dalawang alambre sa hanger nang matibay at walang apoy. Ano ang PINAKAANGKOP?",
+          "options": [
+            "Pilipitin nang mahigpit gamit ang plais",
+            "Idikit gamit ang glue stick",
+            "Itali gamit ang sinulid",
+            "Lagyan ng masking tape"
+          ],
+          "correct_answer": "Pilipitin nang mahigpit gamit ang plais"
+        }
+      ]
+    },
+    "GMRC": {
+      "topic": "Mabuting Katiwala ng Kalikasan",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Ano ang tatlong R sa pangangalaga ng kalikasan?",
+          "options": [
+            "Reduce, Reuse, Recycle",
+            "Read, Run, Rest",
+            "Rain, River, Rock",
+            "Rice, Root, Rope"
+          ],
+          "correct_answer": "Reduce, Reuse, Recycle"
+        },
+        {
+          "tier": 1,
+          "question": "Alin ang NABUBULOK?",
+          "options": [
+            "dahon",
+            "lata",
+            "plastik",
+            "baso"
+          ],
+          "correct_answer": "dahon"
+        },
+        {
+          "tier": 2,
+          "question": "Gumamit ka ng lumang lata bilang lalagyan ng lapis. Anong R ito?",
+          "options": [
+            "Reuse",
+            "Reduce",
+            "Recycle",
+            "Refuse"
+          ],
+          "correct_answer": "Reuse"
+        },
+        {
+          "tier": 2,
+          "question": "Bakit mahalaga ang paghihiwalay ng nabubulok at di-nabubulok na basura?",
+          "options": [
+            "Para madaling i-compost at i-recycle",
+            "Para mas bumigat at mapuno ang basurahan",
+            "Para mas mabaho ang paligid",
+            "Para mahirapan ang kolektor"
+          ],
+          "correct_answer": "Para madaling i-compost at i-recycle"
+        },
+        {
+          "tier": 3,
+          "question": "Ang tunay na katiwala ay nag-aalaga ng kalikasan kahit walang nakatingin. Anong ugali ito?",
+          "options": [
+            "katapatan at malasakit",
+            "pagpapakitang-tao sa ibang tao",
+            "takot sa parusa",
+            "pagmamadali"
+          ],
+          "correct_answer": "katapatan at malasakit"
+        },
+        {
+          "tier": 3,
+          "question": "Ang klase ay may 40 mag-aaral. Kung bawat isa ay magdadala ng tumbler sa halip na bumili ng bote araw-araw, ilang bote ang hindi na magagamit sa 5 araw?",
+          "options": [
+            "200",
+            "40",
+            "45",
+            "400"
+          ],
+          "correct_answer": "200"
+        }
+      ]
+    },
+    "MAPEH": {
+      "topic": "Texture: Monophony, Homophony and Polyphony",
+      "questions": [
+        {
+          "tier": 1,
+          "question": "Which texture is a single melody with no accompaniment?",
+          "options": [
+            "monophony",
+            "homophony",
+            "polyphony",
+            "symphony"
+          ],
+          "correct_answer": "monophony"
+        },
+        {
+          "tier": 1,
+          "question": "Which texture has a main melody supported by chords?",
+          "options": [
+            "homophony",
+            "monophony",
+            "polyphony",
+            "a cappella round"
+          ],
+          "correct_answer": "homophony"
+        },
+        {
+          "tier": 2,
+          "question": "Three groups sing the same song but start at different times. What is this called?",
+          "options": [
+            "a round",
+            "a solo",
+            "unison",
+            "a chord"
+          ],
+          "correct_answer": "a round"
+        },
+        {
+          "tier": 2,
+          "question": "A priest chants alone with no instruments. Which texture is this?",
+          "options": [
+            "monophony",
+            "homophony",
+            "polyphony",
+            "thick harmony"
+          ],
+          "correct_answer": "monophony"
+        },
+        {
+          "tier": 3,
+          "question": "Which change turns monophony into POLYPHONY?",
+          "options": [
+            "Add a second, different melody at the same time",
+            "Add guitar chords under the melody",
+            "Sing the melody louder",
+            "Sing the melody faster"
+          ],
+          "correct_answer": "Add a second, different melody at the same time"
+        },
+        {
+          "tier": 3,
+          "question": "A band plays a fiesta song. The trumpet plays the tune while the others play chords. Which texture is this?",
+          "options": [
+            "homophony",
+            "monophony",
+            "polyphony",
+            "unison"
+          ],
+          "correct_answer": "homophony"
+        }
+      ]
+    }
+  }
+}

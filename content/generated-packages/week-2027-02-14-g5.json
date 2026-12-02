@@ -1,0 +1,2285 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-02-14",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧩 English — Noun Complements\n\nA **complement** **completes** the meaning of a sentence. A **noun complement** is a **noun** that completes it. 🧱\n\n## 1️⃣ Subject Complement (Predicate Nominative)\nA noun after a **linking verb** (is, am, are, was, were, became) that **renames the subject**.\n- *My mother is a **nurse**.* (mother = nurse)\n- *Jose Rizal became a **hero**.*\n\n## 2️⃣ Object Complement\nA noun after the **direct object** that **renames the object**.\n- *The class elected **Ana** **president**.* (Ana = president)\n- *They named the puppy **Bantay**.*\n\n## 🔍 Quick Check\n- After a linking verb, renaming the subject → **subject complement**\n- After a direct object, renaming that object → **object complement**\n\n**Key words:** complement, linking verb, subject complement, object complement",
+        "quiz": [
+          {
+            "question": "What does a complement do?",
+            "options": [
+              "completes the meaning of a sentence",
+              "shows the time of an action",
+              "joins two words together",
+              "replaces every verb in the sentence"
+            ],
+            "correct_answer": "completes the meaning of a sentence"
+          },
+          {
+            "question": "In \"My mother is a nurse,\" what is the noun complement?",
+            "options": [
+              "nurse",
+              "mother",
+              "is",
+              "my"
+            ],
+            "correct_answer": "nurse"
+          },
+          {
+            "question": "Which verb is a linking verb?",
+            "options": [
+              "became",
+              "kicked",
+              "wrote",
+              "threw the ball across the yard"
+            ],
+            "correct_answer": "became"
+          },
+          {
+            "question": "In \"Jose Rizal became a hero,\" what does \"hero\" rename?",
+            "options": [
+              "Jose Rizal",
+              "became",
+              "nothing",
+              "a different person in the story"
+            ],
+            "correct_answer": "Jose Rizal"
+          },
+          {
+            "question": "In \"The class elected Ana president,\" what is the object complement?",
+            "options": [
+              "president",
+              "Ana",
+              "class",
+              "elected"
+            ],
+            "correct_answer": "president"
+          },
+          {
+            "question": "In \"They named the puppy Bantay,\" what does \"Bantay\" rename?",
+            "options": [
+              "the puppy",
+              "they",
+              "named",
+              "the owner of the puppy"
+            ],
+            "correct_answer": "the puppy"
+          },
+          {
+            "question": "A noun after a linking verb that renames the subject is a ___.",
+            "options": [
+              "subject complement",
+              "object complement",
+              "direct object",
+              "adverb that tells how"
+            ],
+            "correct_answer": "subject complement"
+          },
+          {
+            "question": "A noun after the direct object that renames it is an ___.",
+            "options": [
+              "object complement",
+              "subject complement",
+              "adjective",
+              "linking verb used as an action"
+            ],
+            "correct_answer": "object complement"
+          },
+          {
+            "question": "Find the subject complement: \"Mr. Cruz is our principal.\"",
+            "options": [
+              "principal",
+              "Mr. Cruz",
+              "is",
+              "our"
+            ],
+            "correct_answer": "principal"
+          },
+          {
+            "question": "Find the object complement: \"We call our dog Brownie.\"",
+            "options": [
+              "Brownie",
+              "dog",
+              "we",
+              "call"
+            ],
+            "correct_answer": "Brownie"
+          },
+          {
+            "question": "Which sentence has a subject complement?",
+            "options": [
+              "Lea is a singer.",
+              "Lea sang a song.",
+              "Lea named her cat Muning.",
+              "Lea threw the ball over the fence."
+            ],
+            "correct_answer": "Lea is a singer."
+          },
+          {
+            "question": "Which sentence has an object complement?",
+            "options": [
+              "The team chose Ben captain.",
+              "Ben is the captain.",
+              "Ben ran fast.",
+              "Ben was happy and excited after the game."
+            ],
+            "correct_answer": "The team chose Ben captain."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🏷️ Mathematics — Discounts and Sales Tax\n\n## 💸 Discount\nA **discount** is money taken **off** the original price.\n- **Discount = Original price × Rate**\n- **Sale price = Original price − Discount**\n- *₱500 shirt, 20% off* → 500 × 0.20 = **₱100** off → sale price **₱400**\n\n## 🧾 Sales Tax\n**Sales tax** is money **added** to the price. In the Philippines, it is **VAT** (12%).\n- **Tax = Price × Rate**\n- **Total = Price + Tax**\n- *₱200 item, 12% tax* → 200 × 0.12 = **₱24** → total **₱224**\n\n## 💡 Remember\n- Discount → **subtract** ➖\n- Tax → **add** ➕\n\n**Key words:** discount, sale price, sales tax, VAT, rate",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Finding a Sale Price",
+          "expression": "₱500 shirt, 20% off",
+          "steps": [
+            {
+              "label": "Change % to decimal",
+              "detail": "20% = 0.20"
+            },
+            {
+              "label": "Find the discount",
+              "detail": "500 × 0.20 = ₱100"
+            },
+            {
+              "label": "Subtract",
+              "detail": "500 − 100 = ₱400 sale price"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What does a discount do to the price?",
+            "options": [
+              "takes money off",
+              "adds money",
+              "doubles it",
+              "keeps it exactly the same"
+            ],
+            "correct_answer": "takes money off"
+          },
+          {
+            "question": "What does sales tax do to the price?",
+            "options": [
+              "adds money",
+              "takes money off",
+              "cuts it in half",
+              "makes it free"
+            ],
+            "correct_answer": "adds money"
+          },
+          {
+            "question": "A ₱500 shirt is 20% off. How much is the discount?",
+            "options": [
+              "₱100",
+              "₱20",
+              "₱400",
+              "₱480"
+            ],
+            "correct_answer": "₱100"
+          },
+          {
+            "question": "A ₱500 shirt is 20% off. What is the sale price?",
+            "options": [
+              "₱400",
+              "₱100",
+              "₱480",
+              "₱520"
+            ],
+            "correct_answer": "₱400"
+          },
+          {
+            "question": "A ₱200 bag is 10% off. What is the sale price?",
+            "options": [
+              "₱180",
+              "₱20",
+              "₱190",
+              "₱220"
+            ],
+            "correct_answer": "₱180"
+          },
+          {
+            "question": "An item costs ₱200 with 12% tax. How much is the tax?",
+            "options": [
+              "₱24",
+              "₱12",
+              "₱224",
+              "₱212"
+            ],
+            "correct_answer": "₱24"
+          },
+          {
+            "question": "An item costs ₱200 with 12% tax. What is the total?",
+            "options": [
+              "₱224",
+              "₱24",
+              "₱212",
+              "₱176"
+            ],
+            "correct_answer": "₱224"
+          },
+          {
+            "question": "What is VAT in the Philippines?",
+            "options": [
+              "12%",
+              "5%",
+              "20%",
+              "50% of the price"
+            ],
+            "correct_answer": "12%"
+          },
+          {
+            "question": "A ₱1,000 bike is 25% off. What is the sale price?",
+            "options": [
+              "₱750",
+              "₱250",
+              "₱975",
+              "₱1,250"
+            ],
+            "correct_answer": "₱750"
+          },
+          {
+            "question": "Sale price = Original price ___ Discount.",
+            "options": [
+              "minus",
+              "plus",
+              "times",
+              "divided by"
+            ],
+            "correct_answer": "minus"
+          },
+          {
+            "question": "A ₱50 notebook has 10% tax. What is the total?",
+            "options": [
+              "₱55",
+              "₱5",
+              "₱60",
+              "₱45"
+            ],
+            "correct_answer": "₱55"
+          },
+          {
+            "question": "Which is the better deal for a ₱400 toy?",
+            "options": [
+              "30% off",
+              "20% off",
+              "10% off",
+              "5% off"
+            ],
+            "correct_answer": "30% off"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 🧭 Filipino — Pokus ng Pandiwa: Direksiyonal\n\nSa **pokus na direksiyonal** (pokus sa direksiyon), ang **paksa** ng pangungusap ay ang **direksiyon** o **pinatutunguhan** ng kilos. ➡️📍\n\n## 🔍 Mga Panlapi\n- **-an / -han**: puntahan, sulatan, padalhan, bilhan\n- Sinasagot ang tanong na **\"saan?\"** o **\"kanino?\"** (patungo)\n\n## 📖 Mga Halimbawa\n- ***Pinuntahan*** ni Ana **ang palengke**. (direksiyon: palengke)\n- ***Sinulatan*** ko **si Lola**. (pinatungkulan ng sulat: Lola)\n- ***Pinadalhan*** namin ng regalo **ang mga bata**.\n\n## 🆚 Huwag Ipagkamali\n- **Pokus sa layon** (-in): *Kinain ni Ben ang mangga.* (ang bagay)\n- **Pokus sa direksiyon** (-an): *Pinuntahan ni Ben ang tindahan.* (ang pinuntahan)\n\n**Mahahalagang salita:** pokus, direksiyon, panlapi, paksa",
+        "quiz": [
+          {
+            "question": "Sa pokus na direksiyonal, ano ang paksa?",
+            "options": [
+              "ang direksiyon o pinatutunguhan ng kilos",
+              "ang gumagawa ng kilos",
+              "ang gamit sa kilos",
+              "ang dahilan ng kilos ng tauhan"
+            ],
+            "correct_answer": "ang direksiyon o pinatutunguhan ng kilos"
+          },
+          {
+            "question": "Anong panlapi ang madalas sa pokus na direksiyonal?",
+            "options": [
+              "-an / -han",
+              "-in",
+              "ma-",
+              "ipa- sa unahan ng salita"
+            ],
+            "correct_answer": "-an / -han"
+          },
+          {
+            "question": "\"Pinuntahan ni Ana ang palengke.\" Ano ang paksa?",
+            "options": [
+              "ang palengke",
+              "Ana",
+              "pinuntahan",
+              "walang paksa sa pangungusap"
+            ],
+            "correct_answer": "ang palengke"
+          },
+          {
+            "question": "\"Sinulatan ko si Lola.\" Ano ang pandiwa?",
+            "options": [
+              "sinulatan",
+              "ko",
+              "Lola",
+              "si"
+            ],
+            "correct_answer": "sinulatan"
+          },
+          {
+            "question": "Alin ang nasa pokus na direksiyonal?",
+            "options": [
+              "Pinadalhan namin ng sulat ang guro.",
+              "Kinain ni Ben ang mangga.",
+              "Tumakbo si Leo.",
+              "Ipinanghiwa ni Nanay ang kutsilyo sa karne."
+            ],
+            "correct_answer": "Pinadalhan namin ng sulat ang guro."
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng pokus na direksiyonal?",
+            "options": [
+              "saan o kanino patungo",
+              "ano ang kulay",
+              "ilan",
+              "kailan ito mangyayari sa susunod na taon"
+            ],
+            "correct_answer": "saan o kanino patungo"
+          },
+          {
+            "question": "\"Binilhan ni Tatay ng sapatos si Mia.\" Sino ang paksa?",
+            "options": [
+              "si Mia",
+              "Tatay",
+              "sapatos",
+              "binilhan"
+            ],
+            "correct_answer": "si Mia"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus na direksiyonal?",
+            "options": [
+              "puntahan",
+              "kainin",
+              "tumalon",
+              "ipanghiwa"
+            ],
+            "correct_answer": "puntahan"
+          },
+          {
+            "question": "\"Kinain ni Ben ang mangga.\" Anong pokus ito?",
+            "options": [
+              "pokus sa layon",
+              "pokus sa direksiyon",
+              "pokus sa tagaganap",
+              "pokus sa gamit ng kilos"
+            ],
+            "correct_answer": "pokus sa layon"
+          },
+          {
+            "question": "Gawing pokus na direksiyonal: \"Pumunta si Ana sa simbahan.\"",
+            "options": [
+              "Pinuntahan ni Ana ang simbahan.",
+              "Pupunta si Ana.",
+              "Si Ana ay simbahan.",
+              "Ipinunta ni Ana ang simbahan sa bayan."
+            ],
+            "correct_answer": "Pinuntahan ni Ana ang simbahan."
+          },
+          {
+            "question": "\"Tinawagan ni Lito ang kaniyang kaibigan.\" Ano ang direksiyon ng kilos?",
+            "options": [
+              "ang kaniyang kaibigan",
+              "Lito",
+              "tinawagan",
+              "telepono"
+            ],
+            "correct_answer": "ang kaniyang kaibigan"
+          },
+          {
+            "question": "Bakit mahalaga ang pokus ng pandiwa?",
+            "options": [
+              "ipinapakita nito kung ano ang binibigyang-diin",
+              "pinahahaba nito ang pangungusap",
+              "walang dahilan",
+              "para malito ang mambabasa"
+            ],
+            "correct_answer": "ipinapakita nito kung ano ang binibigyang-diin"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌀 Science — Before, During and After a Typhoon\n\nA **typhoon** (bagyo) is a strong storm with **heavy rain** and **very strong winds**. The Philippines gets about **20 typhoons a year**! 🇵🇭\n\n## 📢 Warning Signals (PAGASA)\n**Tropical Cyclone Wind Signals (TCWS) No. 1 to 5** — the higher the number, the **stronger** the winds.\n\n## 🎒 Before\n- Listen to **PAGASA** updates\n- Prepare a **go bag**: water, food, flashlight, radio, first aid, medicine\n- **Secure** loose things outside; **charge** phones\n- Know your **evacuation center**\n\n## 🏠 During\n- **Stay indoors**, away from windows\n- **Evacuate** if told by officials\n- **Avoid** floodwater (germs, open drains, live wires)\n- Turn off the **main power** if water enters\n\n## 🧹 After\n- Wait for the **all-clear**\n- Watch out for **fallen wires** and **damaged buildings**\n- **Boil** drinking water; **clean** to prevent dengue and leptospirosis\n\n**Key words:** typhoon, PAGASA, wind signal, evacuate, go bag",
+        "quiz": [
+          {
+            "question": "What is a typhoon?",
+            "options": [
+              "a strong storm with heavy rain and strong winds",
+              "a small rain shower",
+              "a dry, sunny day",
+              "an earthquake that shakes the ground"
+            ],
+            "correct_answer": "a strong storm with heavy rain and strong winds"
+          },
+          {
+            "question": "Who gives typhoon warnings in the Philippines?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "DTI",
+              "PhilPost"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "What does a higher wind signal number mean?",
+            "options": [
+              "stronger winds",
+              "weaker winds",
+              "no rain",
+              "the storm is already over and gone"
+            ],
+            "correct_answer": "stronger winds"
+          },
+          {
+            "question": "What should you prepare BEFORE a typhoon?",
+            "options": [
+              "a go bag",
+              "a party",
+              "a beach trip",
+              "a kite to fly in the strong wind"
+            ],
+            "correct_answer": "a go bag"
+          },
+          {
+            "question": "During a typhoon, where should you stay?",
+            "options": [
+              "indoors, away from windows",
+              "outside in the yard",
+              "on the roof",
+              "near the river to watch the water rise"
+            ],
+            "correct_answer": "indoors, away from windows"
+          },
+          {
+            "question": "Why should you avoid floodwater?",
+            "options": [
+              "it may have germs and hidden dangers",
+              "it is too clean",
+              "it is always warm",
+              "it is good for swimming practice"
+            ],
+            "correct_answer": "it may have germs and hidden dangers"
+          },
+          {
+            "question": "What should you do if officials say to evacuate?",
+            "options": [
+              "leave right away for the evacuation center",
+              "stay and wait",
+              "go to the beach",
+              "ignore them and watch TV"
+            ],
+            "correct_answer": "leave right away for the evacuation center"
+          },
+          {
+            "question": "After a typhoon, what should you watch out for?",
+            "options": [
+              "fallen electric wires",
+              "new toys",
+              "rainbows only",
+              "birds singing on the roof"
+            ],
+            "correct_answer": "fallen electric wires"
+          },
+          {
+            "question": "What disease can spread through floodwater?",
+            "options": [
+              "leptospirosis",
+              "chickenpox",
+              "a cold from ice cream",
+              "a sprained ankle"
+            ],
+            "correct_answer": "leptospirosis"
+          },
+          {
+            "question": "Why should drinking water be boiled after a typhoon?",
+            "options": [
+              "to kill germs",
+              "to make it cold",
+              "to change its color",
+              "to make it taste like soup"
+            ],
+            "correct_answer": "to kill germs"
+          },
+          {
+            "question": "About how many typhoons enter the Philippines each year?",
+            "options": [
+              "about 20",
+              "about 2",
+              "about 100",
+              "none at all"
+            ],
+            "correct_answer": "about 20"
+          },
+          {
+            "question": "Water is entering your house. What should a grown-up turn off?",
+            "options": [
+              "the main power switch",
+              "the TV only",
+              "the faucet",
+              "the lights in the yard"
+            ],
+            "correct_answer": "the main power switch"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 📜 Araling Panlipunan — Emilio Jacinto at ang Kartilya\n\nSi **Emilio Jacinto** (1875–1899) ay tinaguriang **\"Utak ng Katipunan\"**. 🧠🇵🇭\n\n## 👤 Sino Siya?\n- Ipinanganak sa **Tondo, Maynila**\n- Sumali sa **Katipunan** sa edad na **18**\n- Naging **kalihim** at **tagapayo** ni **Andres Bonifacio**\n- Sagisag-panulat: **\"Pingkian\"** at **\"Dimas-ilaw\"**\n- Patnugot ng pahayagang **Kalayaan**\n\n## 📜 Ang Kartilya ng Katipunan\nAng **Kartilya** ay ang **mga aral o alituntunin** ng Katipunan na isinulat ni Jacinto. Ilan dito:\n- Ang buhay na hindi ginugugol sa **malaki at banal na layunin** ay walang saysay\n- **Pantay-pantay** ang lahat ng tao, anuman ang kulay o yaman\n- Ang tunay na **kabanalan** ay ang pagkakawanggawa\n- **Pahalagahan ang oras**; ang nawalang oras ay hindi na maibabalik\n- **Ipagtanggol ang inaapi**\n\n**Mahahalagang salita:** Kartilya, Katipunan, Utak ng Katipunan, Pingkian",
+        "quiz": [
+          {
+            "question": "Sino ang tinaguriang \"Utak ng Katipunan\"?",
+            "options": [
+              "Emilio Jacinto",
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Emilio Aguinaldo"
+            ],
+            "correct_answer": "Emilio Jacinto"
+          },
+          {
+            "question": "Ano ang Kartilya ng Katipunan?",
+            "options": [
+              "mga aral o alituntunin ng Katipunan",
+              "isang uri ng sandata",
+              "pangalan ng barko",
+              "isang awit tuwing pista ng bayan"
+            ],
+            "correct_answer": "mga aral o alituntunin ng Katipunan"
+          },
+          {
+            "question": "Saan ipinanganak si Emilio Jacinto?",
+            "options": [
+              "Tondo, Maynila",
+              "Calamba, Laguna",
+              "Kawit, Cavite",
+              "Malolos, Bulacan"
+            ],
+            "correct_answer": "Tondo, Maynila"
+          },
+          {
+            "question": "Ilang taon si Jacinto nang sumali sa Katipunan?",
+            "options": [
+              "18",
+              "30",
+              "10",
+              "45"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "Anong sagisag-panulat ang ginamit ni Jacinto?",
+            "options": [
+              "Pingkian",
+              "Laong Laan",
+              "Plaridel",
+              "Agapito Bagumbayan"
+            ],
+            "correct_answer": "Pingkian"
+          },
+          {
+            "question": "Kanino naging kalihim at tagapayo si Jacinto?",
+            "options": [
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Apolinario Mabini",
+              "Emilio Aguinaldo sa Cavite"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Anong pahayagan ang pinamatnugutan ni Jacinto?",
+            "options": [
+              "Kalayaan",
+              "La Solidaridad",
+              "Diaryo Tagalog",
+              "Noli Me Tangere"
+            ],
+            "correct_answer": "Kalayaan"
+          },
+          {
+            "question": "Ayon sa Kartilya, paano dapat tingnan ang lahat ng tao?",
+            "options": [
+              "pantay-pantay",
+              "mas mataas ang mayaman",
+              "mas mababa ang mahirap",
+              "ayon sa kulay ng kanilang balat"
+            ],
+            "correct_answer": "pantay-pantay"
+          },
+          {
+            "question": "Ayon sa Kartilya, ano ang dapat gawin sa oras?",
+            "options": [
+              "pahalagahan dahil hindi na maibabalik",
+              "sayangin",
+              "itago",
+              "gamitin lang sa paglalaro buong araw"
+            ],
+            "correct_answer": "pahalagahan dahil hindi na maibabalik"
+          },
+          {
+            "question": "Ayon sa Kartilya, ano ang tunay na kabanalan?",
+            "options": [
+              "pagkakawanggawa",
+              "pagyayabang",
+              "pag-iipon ng yaman para sa sarili",
+              "pagdalo lang sa pista"
+            ],
+            "correct_answer": "pagkakawanggawa"
+          },
+          {
+            "question": "Paano maisasabuhay ng mag-aaral ang Kartilya ngayon?",
+            "options": [
+              "igalang ang lahat at tumulong sa inaapi",
+              "manlait ng kapuwa",
+              "sayangin ang oras",
+              "mang-api ng mas maliit na kaklase"
+            ],
+            "correct_answer": "igalang ang lahat at tumulong sa inaapi"
+          },
+          {
+            "question": "Bakit mahalaga si Emilio Jacinto sa kasaysayan?",
+            "options": [
+              "isinulat niya ang mga aral na gumabay sa Katipunan",
+              "siya ang unang pangulo",
+              "siya ang sumulat ng Noli",
+              "siya ang gumawa ng watawat"
+            ],
+            "correct_answer": "isinulat niya ang mga aral na gumabay sa Katipunan"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🔁 EPP (ICT) — Loops\n\nA **loop** makes the computer **repeat** steps. It saves time and makes code **shorter**! ♻️\n\n## 🔢 Kinds of Loops\n- **repeat (N)** — repeats a set number of times\n  - *repeat 5 [jump]* → jumps **5 times**\n- **forever** — repeats **nonstop** until you click stop\n  - *forever [move 10, if on edge bounce]*\n- **repeat until** — repeats **until** something becomes true\n  - *repeat until touching wall [move 5]*\n\n## 🎨 Example: Draw a Square\nWithout a loop: 8 blocks (move, turn × 4)\nWith a loop: **repeat 4 [move 100, turn 90]** ✅\n\n## 🐞 Common Loop Bugs\n- Wrong **number** of repeats\n- Blocks placed **outside** the loop by mistake\n- A forever loop that never stops when it should\n\n**Key words:** loop, repeat, forever, repeat until",
+        "quiz": [
+          {
+            "question": "What does a loop do?",
+            "options": [
+              "repeats steps",
+              "deletes the program",
+              "changes the sprite's name",
+              "stops the computer from working"
+            ],
+            "correct_answer": "repeats steps"
+          },
+          {
+            "question": "Which loop repeats a set number of times?",
+            "options": [
+              "repeat (N)",
+              "forever",
+              "repeat until",
+              "when green flag clicked"
+            ],
+            "correct_answer": "repeat (N)"
+          },
+          {
+            "question": "Which loop repeats nonstop until you click stop?",
+            "options": [
+              "forever",
+              "repeat 3",
+              "repeat until",
+              "wait 1 second then stop"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Which loop stops when something becomes true?",
+            "options": [
+              "repeat until",
+              "forever",
+              "repeat 10",
+              "say Hello for 2 seconds"
+            ],
+            "correct_answer": "repeat until"
+          },
+          {
+            "question": "What does \"repeat 5 [jump]\" do?",
+            "options": [
+              "jumps 5 times",
+              "jumps once",
+              "jumps forever",
+              "jumps 10 times then hides"
+            ],
+            "correct_answer": "jumps 5 times"
+          },
+          {
+            "question": "To draw a square with a loop, which is correct?",
+            "options": [
+              "repeat 4 [move 100, turn 90]",
+              "repeat 3 [move 100, turn 90]",
+              "repeat 4 [move 100, turn 45]",
+              "forever [say square]"
+            ],
+            "correct_answer": "repeat 4 [move 100, turn 90]"
+          },
+          {
+            "question": "Why are loops useful?",
+            "options": [
+              "they make code shorter and easier",
+              "they make code longer",
+              "they add bugs",
+              "they slow down the computer on purpose"
+            ],
+            "correct_answer": "they make code shorter and easier"
+          },
+          {
+            "question": "A sprite should jump 3 times but jumps 5 times. What is the bug?",
+            "options": [
+              "the repeat number is wrong",
+              "the backdrop is wrong",
+              "the sprite is the wrong color",
+              "the sound is too loud"
+            ],
+            "correct_answer": "the repeat number is wrong"
+          },
+          {
+            "question": "\"repeat until touching wall [move 5]\" — when does it stop?",
+            "options": [
+              "when it touches the wall",
+              "after 5 moves",
+              "never",
+              "when the music ends"
+            ],
+            "correct_answer": "when it touches the wall"
+          },
+          {
+            "question": "A block meant to repeat was placed below the loop. What happens?",
+            "options": [
+              "it runs only once after the loop",
+              "it repeats too",
+              "the program deletes it",
+              "the sprite disappears"
+            ],
+            "correct_answer": "it runs only once after the loop"
+          },
+          {
+            "question": "How many blocks do you save drawing a square with a loop instead of 8 separate blocks?",
+            "options": [
+              "about 5 or more",
+              "none",
+              "1",
+              "you use more blocks"
+            ],
+            "correct_answer": "about 5 or more"
+          },
+          {
+            "question": "Which is a real-life loop?",
+            "options": [
+              "brushing each tooth again and again",
+              "eating lunch once",
+              "sleeping one night",
+              "opening a door one time"
+            ],
+            "correct_answer": "brushing each tooth again and again"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# ⚡ EPP (IA) — Kaligtasan sa Kuryente\n\nAng **kuryente** ay nagpapagana ng ilaw, bentilador at telebisyon. Pero **mapanganib** ito kung pababayaan! ⚠️\n\n## ⚡ Mga Panganib\n- **Pagkakuryente** (electric shock)\n- **Sunog** dahil sa **overloading** o **sirang kawad**\n\n## ✅ Mga Tuntunin sa Bahay\n1. **Huwag** humawak ng saksakan o appliance kung **basa** ang kamay\n2. **Huwag** sumaksak ng **maraming plug** sa iisang outlet (octopus connection)\n3. **Hugutin** ang plug sa **ulo**, hindi sa kurdon\n4. **Patayin at hugutin** ang appliance kapag hindi ginagamit\n5. **Takpan** ang outlet kung may maliliit na bata\n6. **Ipaayos** sa **lisensiyadong elektrisyan** ang sira\n7. **Huwag** magpalipad ng saranggola malapit sa **linya ng kuryente**\n\n## 🔌 Kapag Nakita mong May Spark o Usok\n**Lumayo** at **sabihan agad ang nakatatanda**.\n\n**Mahahalagang salita:** pagkakuryente, overloading, octopus connection, elektrisyan",
+        "quiz": [
+          {
+            "question": "Bakit bawal humawak ng saksakan kapag basa ang kamay?",
+            "options": [
+              "maaaring makuryente",
+              "madudumihan ang saksakan",
+              "lalamig ang kamay",
+              "mawawala ang kuryente sa buong barangay"
+            ],
+            "correct_answer": "maaaring makuryente"
+          },
+          {
+            "question": "Ano ang octopus connection?",
+            "options": [
+              "maraming plug sa iisang outlet",
+              "isang uri ng isda",
+              "bagong ilaw",
+              "isang kurdon na mahaba at matibay"
+            ],
+            "correct_answer": "maraming plug sa iisang outlet"
+          },
+          {
+            "question": "Paano ang tamang paghugot ng plug?",
+            "options": [
+              "hawakan ang ulo ng plug",
+              "hilahin ang kurdon",
+              "sipain ang kurdon",
+              "basain muna ang plug bago hugutin"
+            ],
+            "correct_answer": "hawakan ang ulo ng plug"
+          },
+          {
+            "question": "Ano ang gagawin sa appliance na hindi ginagamit?",
+            "options": [
+              "patayin at hugutin",
+              "iwanang nakasaksak buong araw",
+              "takpan ng basang tela",
+              "laruin ito"
+            ],
+            "correct_answer": "patayin at hugutin"
+          },
+          {
+            "question": "Sino ang dapat mag-ayos ng sirang kawad?",
+            "options": [
+              "lisensiyadong elektrisyan",
+              "batang kapitbahay",
+              "kahit sino",
+              "ang pinakabatang kapatid na mahilig magkalikot"
+            ],
+            "correct_answer": "lisensiyadong elektrisyan"
+          },
+          {
+            "question": "Bakit tinatakpan ang outlet kung may maliit na bata?",
+            "options": [
+              "para hindi maisuksok ng bata ang daliri o bagay",
+              "para gumanda ang pader",
+              "para lumamig",
+              "para hindi maalikabukan ang sahig"
+            ],
+            "correct_answer": "para hindi maisuksok ng bata ang daliri o bagay"
+          },
+          {
+            "question": "Saan HINDI dapat magpalipad ng saranggola?",
+            "options": [
+              "malapit sa linya ng kuryente",
+              "sa malawak na parke",
+              "sa bukid na walang kawad",
+              "sa tabing-dagat na malayo sa poste"
+            ],
+            "correct_answer": "malapit sa linya ng kuryente"
+          },
+          {
+            "question": "May nakita kang spark sa saksakan. Ano ang gagawin mo?",
+            "options": [
+              "lumayo at sabihan ang nakatatanda",
+              "hawakan ito",
+              "buhusan ng tubig",
+              "takpan ng papel at kalimutan na lang ang nakita"
+            ],
+            "correct_answer": "lumayo at sabihan ang nakatatanda"
+          },
+          {
+            "question": "Ano ang maaaring idulot ng overloading?",
+            "options": [
+              "sunog",
+              "mas malakas na hangin",
+              "mas malinis na bahay",
+              "mas murang bayarin sa kuryente"
+            ],
+            "correct_answer": "sunog"
+          },
+          {
+            "question": "Alin ang ligtas na gawain?",
+            "options": [
+              "hugutin ang charger kapag puno na",
+              "matulog habang nakasaksak ang plantsa",
+              "gumamit ng sirang kurdon",
+              "isaksak ang lahat sa isang outlet"
+            ],
+            "correct_answer": "hugutin ang charger kapag puno na"
+          },
+          {
+            "question": "Ano ang electric shock?",
+            "options": [
+              "pagdaloy ng kuryente sa katawan",
+              "pagkagulat sa palabas",
+              "pagpatay ng ilaw",
+              "pagbukas ng bentilador"
+            ],
+            "correct_answer": "pagdaloy ng kuryente sa katawan"
+          },
+          {
+            "question": "Bakit mahalaga ang kaligtasan sa kuryente?",
+            "options": [
+              "para makaiwas sa sunog at pagkakuryente",
+              "para tumaas ang bayarin",
+              "para mas maliwanag ang ilaw",
+              "walang dahilan"
+            ],
+            "correct_answer": "para makaiwas sa sunog at pagkakuryente"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# ⛪ GMRC — Paggalang sa mga Simbolong Panrelihiyon\n\nAng **simbolong panrelihiyon** ay bagay o tanda na **banal** o mahalaga sa isang **relihiyon**. 🙏\n\n## ✨ Mga Halimbawa\n- **Krus** — Kristiyano\n- **Bituin at buwan (crescent)** — Islam\n- **Rosaryo** — Katoliko\n- **Mosque**, **simbahan**, **templo** — mga lugar ng pagsamba\n- **Bibliya**, **Qur'an** — banal na aklat\n\n## 🤝 Paano Magpakita ng Paggalang?\n- **Huwag** pagtawanan o sirain ang simbolo ng ibang relihiyon\n- **Tumahimik** at **magbihis nang maayos** sa lugar ng pagsamba\n- **Alisin ang sapatos** kung ito ang tuntunin (hal. sa mosque)\n- **Huwag** gamitin ang banal na simbolo sa **biro**\n- **Igalang** ang paniniwala ng kaklase, kahit iba sa iyo\n\n## 💡 Tandaan\nAng **paggalang** sa relihiyon ng iba ay daan sa **pagkakaisa** at **kapayapaan**.\n\n**Mahahalagang salita:** simbolong panrelihiyon, paggalang, pagsamba, pagkakaisa",
+        "quiz": [
+          {
+            "question": "Ano ang simbolong panrelihiyon?",
+            "options": [
+              "bagay o tanda na banal sa isang relihiyon",
+              "bagong laruan",
+              "logo ng tindahan",
+              "larawan ng artista sa telebisyon"
+            ],
+            "correct_answer": "bagay o tanda na banal sa isang relihiyon"
+          },
+          {
+            "question": "Anong simbolo ang kilala sa mga Kristiyano?",
+            "options": [
+              "krus",
+              "bituin at buwan",
+              "gulong",
+              "isang bilog na walang laman"
+            ],
+            "correct_answer": "krus"
+          },
+          {
+            "question": "Anong simbolo ang kilala sa Islam?",
+            "options": [
+              "bituin at buwan (crescent)",
+              "krus",
+              "puso",
+              "bahaghari sa langit"
+            ],
+            "correct_answer": "bituin at buwan (crescent)"
+          },
+          {
+            "question": "Ano ang banal na aklat ng mga Muslim?",
+            "options": [
+              "Qur'an",
+              "Bibliya",
+              "diksiyonaryo",
+              "aklat ng mga kuwentong pambata"
+            ],
+            "correct_answer": "Qur'an"
+          },
+          {
+            "question": "Ano ang gagawin mo sa loob ng lugar ng pagsamba?",
+            "options": [
+              "tumahimik at kumilos nang maayos",
+              "sumigaw",
+              "tumakbo",
+              "kumain ng chichirya habang naglalakad"
+            ],
+            "correct_answer": "tumahimik at kumilos nang maayos"
+          },
+          {
+            "question": "Ano ang dapat gawin bago pumasok sa mosque kung ito ang tuntunin?",
+            "options": [
+              "alisin ang sapatos",
+              "magsuot ng sombrero",
+              "kumanta nang malakas",
+              "magdala ng bola para maglaro"
+            ],
+            "correct_answer": "alisin ang sapatos"
+          },
+          {
+            "question": "May kaklase kang iba ang relihiyon. Paano mo siya tratuhin?",
+            "options": [
+              "igalang ang kaniyang paniniwala",
+              "pagtawanan siya",
+              "iwasan siya",
+              "pilitin siyang magpalit ng relihiyon"
+            ],
+            "correct_answer": "igalang ang kaniyang paniniwala"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "gawing biro ang banal na simbolo",
+              "tumahimik sa simbahan",
+              "magbihis nang maayos",
+              "makinig sa paliwanag ng kaibigan"
+            ],
+            "correct_answer": "gawing biro ang banal na simbolo"
+          },
+          {
+            "question": "Bakit dapat igalang ang relihiyon ng iba?",
+            "options": [
+              "daan ito sa pagkakaisa at kapayapaan",
+              "para mag-away",
+              "para maging sikat",
+              "walang dahilan"
+            ],
+            "correct_answer": "daan ito sa pagkakaisa at kapayapaan"
+          },
+          {
+            "question": "Nakita mong may sumusulat sa pader ng simbahan. Ano ang gagawin mo?",
+            "options": [
+              "sabihan ang nakatatanda",
+              "tumulong sumulat",
+              "tumawa",
+              "kunan ng video at i-post para sumikat"
+            ],
+            "correct_answer": "sabihan ang nakatatanda"
+          },
+          {
+            "question": "Ano ang rosaryo?",
+            "options": [
+              "simbolong panrelihiyon ng mga Katoliko",
+              "laruan",
+              "kuwintas na pang-party",
+              "pang-akyat sa puno"
+            ],
+            "correct_answer": "simbolong panrelihiyon ng mga Katoliko"
+          },
+          {
+            "question": "Paano dapat humawak ng banal na aklat ng iba?",
+            "options": [
+              "nang may paggalang",
+              "ihagis",
+              "sulatan",
+              "gamitin bilang upuan"
+            ],
+            "correct_answer": "nang may paggalang"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🩹 MAPEH (Health) — Basic First Aid\n\n**First aid** is the **first help** given to an injured person **before** a doctor or nurse arrives. 🚑\n\n## 🎯 Goals of First Aid\n- **Save life**\n- **Prevent** the injury from getting **worse**\n- **Help** the person **recover**\n\n## 🧰 First Aid Kit\nBandage, gauze, adhesive tape, cotton, antiseptic, gloves, scissors, cold pack\n\n## 🩹 Common Injuries\n- **Small cut** — wash with **clean water and soap**, apply antiseptic, cover with a **bandage**\n- **Nosebleed** — sit up, **lean forward**, pinch the soft part of the nose for **10 minutes**\n- **Minor burn** — cool under **running water** for **10–20 minutes**; **no toothpaste or butter**\n- **Sprain** — **RICE**: **R**est, **I**ce, **C**ompression, **E**levation\n- **Insect sting** — remove stinger, wash, apply cold pack\n\n## ☎️ Emergency Hotline\nCall **911** for serious emergencies.\n\n**Key words:** first aid, first aid kit, RICE, antiseptic, 911",
+        "quiz": [
+          {
+            "question": "What is first aid?",
+            "options": [
+              "first help given before a doctor arrives",
+              "a hospital operation",
+              "a vitamin",
+              "a type of sport for kids played after school"
+            ],
+            "correct_answer": "first help given before a doctor arrives"
+          },
+          {
+            "question": "What should you do first for a small cut?",
+            "options": [
+              "wash it with clean water and soap",
+              "put mud on it",
+              "ignore it",
+              "cover it with leaves from the yard"
+            ],
+            "correct_answer": "wash it with clean water and soap"
+          },
+          {
+            "question": "For a nosebleed, how should the person sit?",
+            "options": [
+              "sit up and lean forward",
+              "lie flat on the back",
+              "stand on one foot",
+              "lie flat and lean the head far back"
+            ],
+            "correct_answer": "sit up and lean forward"
+          },
+          {
+            "question": "What should you put on a minor burn?",
+            "options": [
+              "cool running water",
+              "toothpaste",
+              "butter",
+              "hot water"
+            ],
+            "correct_answer": "cool running water"
+          },
+          {
+            "question": "What does RICE stand for?",
+            "options": [
+              "Rest, Ice, Compression, Elevation",
+              "Run, Ice, Cool, Exercise",
+              "Rest, Itch, Cream, Eat",
+              "Rub, Ice, Cover, Elevate, and Exercise"
+            ],
+            "correct_answer": "Rest, Ice, Compression, Elevation"
+          },
+          {
+            "question": "Which injury uses RICE?",
+            "options": [
+              "sprain",
+              "nosebleed",
+              "small cut",
+              "insect bite on the arm"
+            ],
+            "correct_answer": "sprain"
+          },
+          {
+            "question": "Which is found in a first aid kit?",
+            "options": [
+              "bandage",
+              "toy car",
+              "candy",
+              "comic book"
+            ],
+            "correct_answer": "bandage"
+          },
+          {
+            "question": "What is the emergency hotline in the Philippines?",
+            "options": [
+              "911",
+              "123",
+              "000",
+              "555"
+            ],
+            "correct_answer": "911"
+          },
+          {
+            "question": "How long should you cool a minor burn?",
+            "options": [
+              "10 to 20 minutes",
+              "5 seconds",
+              "2 hours",
+              "1 day"
+            ],
+            "correct_answer": "10 to 20 minutes"
+          },
+          {
+            "question": "What should you do after a bee sting?",
+            "options": [
+              "remove the stinger and apply a cold pack",
+              "scratch it hard",
+              "put sugar on it",
+              "rub dirt on it and keep scratching until it stops"
+            ],
+            "correct_answer": "remove the stinger and apply a cold pack"
+          },
+          {
+            "question": "What is one goal of first aid?",
+            "options": [
+              "to prevent the injury from getting worse",
+              "to make it hurt more",
+              "to waste time",
+              "to scare the person so they stop playing outside"
+            ],
+            "correct_answer": "to prevent the injury from getting worse"
+          },
+          {
+            "question": "Why wear gloves when giving first aid?",
+            "options": [
+              "to protect both you and the injured person from germs",
+              "to look cool",
+              "to keep hands warm",
+              "to hide your hands"
+            ],
+            "correct_answer": "to protect both you and the injured person from germs"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- **Subject complement**: after a linking verb, renames the subject (*She is a **doctor**.*)\n- **Object complement**: after the direct object, renames it (*We named the cat **Mingming**.*)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "In \"Carlo is the team captain,\" what is the noun complement?",
+            "options": [
+              "captain",
+              "Carlo",
+              "is",
+              "the team that won the game"
+            ],
+            "correct_answer": "captain"
+          },
+          {
+            "question": "In \"They voted Maria leader,\" what is the object complement?",
+            "options": [
+              "leader",
+              "Maria",
+              "they",
+              "voted"
+            ],
+            "correct_answer": "leader"
+          },
+          {
+            "question": "Which is a linking verb?",
+            "options": [
+              "is",
+              "jumped",
+              "drew",
+              "carried the heavy box"
+            ],
+            "correct_answer": "is"
+          },
+          {
+            "question": "What kind of complement is \"teacher\" in \"Ms. Reyes is a teacher\"?",
+            "options": [
+              "subject complement",
+              "object complement",
+              "direct object",
+              "an adverb that tells how"
+            ],
+            "correct_answer": "subject complement"
+          },
+          {
+            "question": "What kind of complement is \"Whitey\" in \"We call the cat Whitey\"?",
+            "options": [
+              "object complement",
+              "subject complement",
+              "linking verb",
+              "the subject of the sentence"
+            ],
+            "correct_answer": "object complement"
+          },
+          {
+            "question": "Which sentence has a subject complement?",
+            "options": [
+              "My uncle is a farmer.",
+              "My uncle planted rice.",
+              "My uncle named his carabao Kalabaw.",
+              "My uncle drove his truck to the market early."
+            ],
+            "correct_answer": "My uncle is a farmer."
+          },
+          {
+            "question": "Which sentence has an object complement?",
+            "options": [
+              "The judges declared Lea winner.",
+              "Lea is the winner.",
+              "Lea won.",
+              "Lea was very happy with her prize and medal."
+            ],
+            "correct_answer": "The judges declared Lea winner."
+          },
+          {
+            "question": "A subject complement renames the ___.",
+            "options": [
+              "subject",
+              "object",
+              "verb",
+              "adverb at the end of the sentence"
+            ],
+            "correct_answer": "subject"
+          },
+          {
+            "question": "An object complement renames the ___.",
+            "options": [
+              "direct object",
+              "subject",
+              "linking verb",
+              "preposition before the noun"
+            ],
+            "correct_answer": "direct object"
+          },
+          {
+            "question": "Find the subject complement: \"Mango is my favorite fruit.\"",
+            "options": [
+              "fruit",
+              "Mango",
+              "is",
+              "favorite"
+            ],
+            "correct_answer": "fruit"
+          },
+          {
+            "question": "Find the object complement: \"The people made him mayor.\"",
+            "options": [
+              "mayor",
+              "people",
+              "him",
+              "made"
+            ],
+            "correct_answer": "mayor"
+          },
+          {
+            "question": "In \"The baby became a strong boy,\" what does \"boy\" rename?",
+            "options": [
+              "the baby",
+              "became",
+              "strong",
+              "a different child in the family"
+            ],
+            "correct_answer": "the baby"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- Discount = price × rate → **subtract** for the sale price\n- Tax = price × rate → **add** for the total (VAT = 12%)\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "A ₱300 toy is 10% off. How much is the discount?",
+            "options": [
+              "₱30",
+              "₱10",
+              "₱270",
+              "₱330"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "A ₱300 toy is 10% off. What is the sale price?",
+            "options": [
+              "₱270",
+              "₱30",
+              "₱290",
+              "₱330"
+            ],
+            "correct_answer": "₱270"
+          },
+          {
+            "question": "A ₱800 pair of shoes is 25% off. What is the sale price?",
+            "options": [
+              "₱600",
+              "₱200",
+              "₱775",
+              "₱1,000"
+            ],
+            "correct_answer": "₱600"
+          },
+          {
+            "question": "A ₱100 item has 12% tax. How much is the tax?",
+            "options": [
+              "₱12",
+              "₱1.20",
+              "₱112",
+              "₱88"
+            ],
+            "correct_answer": "₱12"
+          },
+          {
+            "question": "A ₱100 item has 12% tax. What is the total?",
+            "options": [
+              "₱112",
+              "₱12",
+              "₱88",
+              "₱120"
+            ],
+            "correct_answer": "₱112"
+          },
+          {
+            "question": "A ₱60 pen has 5% tax. What is the total?",
+            "options": [
+              "₱63",
+              "₱3",
+              "₱65",
+              "₱57"
+            ],
+            "correct_answer": "₱63"
+          },
+          {
+            "question": "Which is the bigger discount on a ₱1,000 bag?",
+            "options": [
+              "40% off",
+              "30% off",
+              "₱250 off",
+              "₱100 off"
+            ],
+            "correct_answer": "40% off"
+          },
+          {
+            "question": "To get the sale price, you ___ the discount.",
+            "options": [
+              "subtract",
+              "add",
+              "multiply by",
+              "divide by"
+            ],
+            "correct_answer": "subtract"
+          },
+          {
+            "question": "To get the total with tax, you ___ the tax.",
+            "options": [
+              "add",
+              "subtract",
+              "divide by",
+              "ignore"
+            ],
+            "correct_answer": "add"
+          },
+          {
+            "question": "A ₱250 book is 20% off. What is the sale price?",
+            "options": [
+              "₱200",
+              "₱50",
+              "₱230",
+              "₱270"
+            ],
+            "correct_answer": "₱200"
+          },
+          {
+            "question": "What is VAT in the Philippines?",
+            "options": [
+              "12%",
+              "10%",
+              "20%",
+              "2%"
+            ],
+            "correct_answer": "12%"
+          },
+          {
+            "question": "A ₱400 jacket is 50% off. What is the sale price?",
+            "options": [
+              "₱200",
+              "₱350",
+              "₱450",
+              "₱50"
+            ],
+            "correct_answer": "₱200"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- **Pokus na direksiyonal**: paksa ang direksiyon o pinatutunguhan ng kilos\n- Panlapi: **-an / -han** (puntahan, sulatan, padalhan, bilhan)\n- Iba sa pokus sa layon (**-in**: kinain, binasa)\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "\"Pinuntahan ni Lea ang aklatan.\" Ano ang paksa?",
+            "options": [
+              "ang aklatan",
+              "Lea",
+              "pinuntahan",
+              "walang paksa sa pangungusap"
+            ],
+            "correct_answer": "ang aklatan"
+          },
+          {
+            "question": "Anong panlapi ang ginagamit sa pokus na direksiyonal?",
+            "options": [
+              "-an / -han",
+              "-in",
+              "um-",
+              "mag- sa unahan ng salita"
+            ],
+            "correct_answer": "-an / -han"
+          },
+          {
+            "question": "\"Sinulatan ni Ben ang kaniyang lolo.\" Ano ang direksiyon ng kilos?",
+            "options": [
+              "ang kaniyang lolo",
+              "Ben",
+              "sinulatan",
+              "isang liham na mahaba"
+            ],
+            "correct_answer": "ang kaniyang lolo"
+          },
+          {
+            "question": "Alin ang pandiwang nasa pokus na direksiyonal?",
+            "options": [
+              "padalhan",
+              "basahin",
+              "tumakbo",
+              "ipanlinis sa sahig"
+            ],
+            "correct_answer": "padalhan"
+          },
+          {
+            "question": "\"Binasa ni Ana ang aklat.\" Anong pokus ito?",
+            "options": [
+              "pokus sa layon",
+              "pokus sa direksiyon",
+              "pokus sa tagaganap",
+              "pokus sa gamit"
+            ],
+            "correct_answer": "pokus sa layon"
+          },
+          {
+            "question": "Alin ang nasa pokus na direksiyonal?",
+            "options": [
+              "Tinawagan ni Nanay ang doktor.",
+              "Kumain si Nanay.",
+              "Niluto ni Nanay ang adobo.",
+              "Si Nanay ay nagluto ng masarap na adobo."
+            ],
+            "correct_answer": "Tinawagan ni Nanay ang doktor."
+          },
+          {
+            "question": "Gawing pokus na direksiyonal: \"Nagpadala si Tito ng regalo sa amin.\"",
+            "options": [
+              "Pinadalhan kami ni Tito ng regalo.",
+              "Nagpadala si Tito.",
+              "Ipinadala ni Tito ang regalo.",
+              "Regalo ang padala ni Tito sa bahay."
+            ],
+            "correct_answer": "Pinadalhan kami ni Tito ng regalo."
+          },
+          {
+            "question": "\"Binilhan ni Lolo ng laruan ang apo.\" Sino ang paksa?",
+            "options": [
+              "ang apo",
+              "Lolo",
+              "laruan",
+              "binilhan"
+            ],
+            "correct_answer": "ang apo"
+          },
+          {
+            "question": "Anong tanong ang sinasagot ng pokus na direksiyonal?",
+            "options": [
+              "saan o kanino patungo ang kilos",
+              "ano ang ginamit",
+              "bakit ginawa",
+              "gaano kahaba ang kilos"
+            ],
+            "correct_answer": "saan o kanino patungo ang kilos"
+          },
+          {
+            "question": "\"Pinuntahan namin ang Luneta.\" Ano ang pandiwa?",
+            "options": [
+              "pinuntahan",
+              "namin",
+              "Luneta",
+              "ang"
+            ],
+            "correct_answer": "pinuntahan"
+          },
+          {
+            "question": "Alin ang HINDI nasa pokus na direksiyonal?",
+            "options": [
+              "Kinain ng bata ang tinapay.",
+              "Sinulatan ko si Ate.",
+              "Pinuntahan ko ang tindahan.",
+              "Tinawagan ko ang aking kaibigan."
+            ],
+            "correct_answer": "Kinain ng bata ang tinapay."
+          },
+          {
+            "question": "Ano ang binibigyang-diin sa pokus na direksiyonal?",
+            "options": [
+              "ang pinatutunguhan ng kilos",
+              "ang gumawa ng kilos",
+              "ang oras ng kilos",
+              "ang kulay ng gamit sa kilos"
+            ],
+            "correct_answer": "ang pinatutunguhan ng kilos"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Before**: PAGASA updates, go bag, secure things, know the evacuation center\n- **During**: stay indoors away from windows, evacuate if told, avoid floodwater\n- **After**: wait for all-clear, watch for wires, boil water, clean up\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which agency announces wind signals?",
+            "options": [
+              "PAGASA",
+              "DepEd",
+              "LTO",
+              "DTI"
+            ],
+            "correct_answer": "PAGASA"
+          },
+          {
+            "question": "Signal No. 4 is ___ than Signal No. 2.",
+            "options": [
+              "stronger",
+              "weaker",
+              "the same",
+              "quieter and calmer"
+            ],
+            "correct_answer": "stronger"
+          },
+          {
+            "question": "What goes in a go bag?",
+            "options": [
+              "water, food, flashlight and medicine",
+              "video games and toys",
+              "party hats",
+              "only snacks, candy and your favorite toys"
+            ],
+            "correct_answer": "water, food, flashlight and medicine"
+          },
+          {
+            "question": "During a typhoon, why stay away from windows?",
+            "options": [
+              "glass may break from strong winds",
+              "to keep the room bright",
+              "to watch the rain",
+              "to hear the wind better and watch the trees bend"
+            ],
+            "correct_answer": "glass may break from strong winds"
+          },
+          {
+            "question": "Why is wading in floodwater dangerous?",
+            "options": [
+              "germs, open drains and live wires",
+              "it is too shallow",
+              "it smells nice",
+              "it is good exercise and fun for the whole family"
+            ],
+            "correct_answer": "germs, open drains and live wires"
+          },
+          {
+            "question": "Which disease comes from floodwater with animal urine?",
+            "options": [
+              "leptospirosis",
+              "measles",
+              "toothache",
+              "a sunburn"
+            ],
+            "correct_answer": "leptospirosis"
+          },
+          {
+            "question": "After a typhoon, what should you do with drinking water?",
+            "options": [
+              "boil it",
+              "drink it straight from the flood",
+              "add salt",
+              "leave it in the sun"
+            ],
+            "correct_answer": "boil it"
+          },
+          {
+            "question": "What should you do with loose things in the yard before a typhoon?",
+            "options": [
+              "secure or bring them inside",
+              "leave them out",
+              "throw them on the road",
+              "tie them to the electric power line near the road"
+            ],
+            "correct_answer": "secure or bring them inside"
+          },
+          {
+            "question": "When is it safe to go outside after a typhoon?",
+            "options": [
+              "after officials give the all-clear",
+              "as soon as the rain slows",
+              "during the eye of the storm",
+              "right when the wind is strongest"
+            ],
+            "correct_answer": "after officials give the all-clear"
+          },
+          {
+            "question": "Why charge phones before a typhoon?",
+            "options": [
+              "power may go out",
+              "to play more games",
+              "phones get wet",
+              "it makes the storm weaker"
+            ],
+            "correct_answer": "power may go out"
+          },
+          {
+            "question": "Standing water after a typhoon can breed mosquitoes that cause ___.",
+            "options": [
+              "dengue",
+              "a broken bone",
+              "a cough from cold drinks",
+              "a sprain"
+            ],
+            "correct_answer": "dengue"
+          },
+          {
+            "question": "What should you do if officials order an evacuation?",
+            "options": [
+              "go to the evacuation center right away",
+              "stay home and wait until the water reaches the roof",
+              "go to the beach",
+              "go to the mall"
+            ],
+            "correct_answer": "go to the evacuation center right away"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **Emilio Jacinto**: \"Utak ng Katipunan\", Tondo, sumali sa edad 18, \"Pingkian\", pahayagang **Kalayaan**\n- **Kartilya**: pantay-pantay ang tao, pahalagahan ang oras, kabanalan = pagkakawanggawa, ipagtanggol ang inaapi\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Sino ang sumulat ng Kartilya ng Katipunan?",
+            "options": [
+              "Emilio Jacinto",
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Emilio Jacinto"
+          },
+          {
+            "question": "Ano ang tawag kay Jacinto?",
+            "options": [
+              "Utak ng Katipunan",
+              "Ama ng Katipunan",
+              "Dakilang Lumpo",
+              "Ina ng Katipunan sa Balintawak"
+            ],
+            "correct_answer": "Utak ng Katipunan"
+          },
+          {
+            "question": "Ano ang sagisag-panulat ni Jacinto?",
+            "options": [
+              "Pingkian",
+              "Plaridel",
+              "Laong Laan",
+              "Dimasalang"
+            ],
+            "correct_answer": "Pingkian"
+          },
+          {
+            "question": "Saang lugar ipinanganak si Jacinto?",
+            "options": [
+              "Tondo",
+              "Calamba",
+              "Kawit",
+              "Malolos"
+            ],
+            "correct_answer": "Tondo"
+          },
+          {
+            "question": "Ano ang pahayagan ng Katipunan?",
+            "options": [
+              "Kalayaan",
+              "La Solidaridad",
+              "Noli Me Tangere",
+              "Diaryo ng Bayan sa Cebu"
+            ],
+            "correct_answer": "Kalayaan"
+          },
+          {
+            "question": "Ayon sa Kartilya, paano dapat tratuhin ang lahat ng tao?",
+            "options": [
+              "pantay-pantay",
+              "ayon sa yaman",
+              "ayon sa kulay ng balat",
+              "ayon sa tangkad at itsura"
+            ],
+            "correct_answer": "pantay-pantay"
+          },
+          {
+            "question": "Ayon sa Kartilya, bakit dapat pahalagahan ang oras?",
+            "options": [
+              "hindi na ito maibabalik",
+              "marami pa naman",
+              "walang halaga ang oras",
+              "para may oras sa paglalaro lang"
+            ],
+            "correct_answer": "hindi na ito maibabalik"
+          },
+          {
+            "question": "Ayon sa Kartilya, ano ang tunay na kabanalan?",
+            "options": [
+              "pagkakawanggawa",
+              "pagyayabang",
+              "pagpapayaman",
+              "pagdalo lang sa pista"
+            ],
+            "correct_answer": "pagkakawanggawa"
+          },
+          {
+            "question": "Ano ang dapat gawin sa inaapi ayon sa Kartilya?",
+            "options": [
+              "ipagtanggol",
+              "pagtawanan",
+              "iwasan",
+              "apihin din"
+            ],
+            "correct_answer": "ipagtanggol"
+          },
+          {
+            "question": "Kanino naging kalihim si Jacinto?",
+            "options": [
+              "Andres Bonifacio",
+              "Jose Rizal",
+              "Emilio Aguinaldo",
+              "Juan Luna"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Ilang taon si Jacinto nang sumapi sa Katipunan?",
+            "options": [
+              "18",
+              "25",
+              "12",
+              "40"
+            ],
+            "correct_answer": "18"
+          },
+          {
+            "question": "Paano maisasabuhay ang Kartilya sa paaralan?",
+            "options": [
+              "igalang ang lahat ng kaklase",
+              "manukso ng kaklase",
+              "sayangin ang oras sa klase",
+              "mang-api ng mas maliit"
+            ],
+            "correct_answer": "igalang ang lahat ng kaklase"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **repeat (N)**: set number of times · **forever**: nonstop · **repeat until**: until something is true\n- Loops make code shorter · check the repeat number and what's inside the loop\n\nNice work! 🌟",
+        "quiz": [
+          {
+            "question": "Which loop runs nonstop?",
+            "options": [
+              "forever",
+              "repeat 4",
+              "repeat until",
+              "when flag clicked"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "Which loop repeats exactly 7 times?",
+            "options": [
+              "repeat 7",
+              "forever",
+              "repeat until touching edge",
+              "wait 7 seconds"
+            ],
+            "correct_answer": "repeat 7"
+          },
+          {
+            "question": "Which loop stops when a condition becomes true?",
+            "options": [
+              "repeat until",
+              "forever",
+              "repeat 3",
+              "say Hi for 3 seconds"
+            ],
+            "correct_answer": "repeat until"
+          },
+          {
+            "question": "To draw a triangle, which loop is correct?",
+            "options": [
+              "repeat 3 [move 100, turn 120]",
+              "repeat 4 [move 100, turn 90]",
+              "repeat 3 [move 100, turn 90]",
+              "forever [turn 120]"
+            ],
+            "correct_answer": "repeat 3 [move 100, turn 120]"
+          },
+          {
+            "question": "What does \"repeat 2 [clap]\" do?",
+            "options": [
+              "claps 2 times",
+              "claps once",
+              "claps forever",
+              "claps 20 times"
+            ],
+            "correct_answer": "claps 2 times"
+          },
+          {
+            "question": "Why use loops?",
+            "options": [
+              "to make code shorter",
+              "to make code longer",
+              "to add bugs",
+              "to confuse others"
+            ],
+            "correct_answer": "to make code shorter"
+          },
+          {
+            "question": "A sprite should spin 4 times but spins 8. What is the bug?",
+            "options": [
+              "the repeat number",
+              "the backdrop",
+              "the costume color",
+              "the sound volume"
+            ],
+            "correct_answer": "the repeat number"
+          },
+          {
+            "question": "\"repeat until key space pressed [move 2]\" — when does it stop?",
+            "options": [
+              "when space is pressed",
+              "after 2 moves",
+              "never",
+              "when the sprite turns blue"
+            ],
+            "correct_answer": "when space is pressed"
+          },
+          {
+            "question": "A block that should repeat is outside the loop. What happens?",
+            "options": [
+              "it runs only once",
+              "it repeats",
+              "it disappears",
+              "the computer shuts down"
+            ],
+            "correct_answer": "it runs only once"
+          },
+          {
+            "question": "Which is a real-life loop?",
+            "options": [
+              "stirring a pot round and round",
+              "opening a gift once",
+              "waking up one time",
+              "mailing one letter"
+            ],
+            "correct_answer": "stirring a pot round and round"
+          },
+          {
+            "question": "Which loop makes a game character keep moving all game long?",
+            "options": [
+              "forever",
+              "repeat 1",
+              "repeat 2",
+              "wait 1"
+            ],
+            "correct_answer": "forever"
+          },
+          {
+            "question": "How many times does \"repeat 3 [repeat 2 [jump]]\" jump?",
+            "options": [
+              "6",
+              "5",
+              "3",
+              "2"
+            ],
+            "correct_answer": "6"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- Tuyong kamay · hugutin ang ulo ng plug · iwasan ang octopus connection\n- Patayin at hugutin ang hindi ginagamit · takpan ang outlet para sa bata\n- Elektrisyan ang mag-aayos · lumayo sa spark at sabihan ang nakatatanda\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang octopus connection?",
+            "options": [
+              "maraming plug sa iisang outlet",
+              "isang uri ng hayop sa dagat",
+              "bagong bentilador",
+              "mahabang extension na bago at matibay"
+            ],
+            "correct_answer": "maraming plug sa iisang outlet"
+          },
+          {
+            "question": "Paano dapat hugutin ang plug?",
+            "options": [
+              "sa ulo ng plug",
+              "sa kurdon",
+              "gamit ang paa",
+              "gamit ang basang kamay"
+            ],
+            "correct_answer": "sa ulo ng plug"
+          },
+          {
+            "question": "Sino ang dapat mag-ayos ng sirang saksakan?",
+            "options": [
+              "lisensiyadong elektrisyan",
+              "batang kapitbahay",
+              "kaklase",
+              "kahit sinong may gunting at tape sa bahay"
+            ],
+            "correct_answer": "lisensiyadong elektrisyan"
+          },
+          {
+            "question": "Ano ang dapat gawin kapag basa ang kamay?",
+            "options": [
+              "patuyuin muna bago humawak ng saksakan",
+              "humawak agad ng plug habang basa pa ang kamay",
+              "isaksak ang charger",
+              "buksan ang TV"
+            ],
+            "correct_answer": "patuyuin muna bago humawak ng saksakan"
+          },
+          {
+            "question": "Saan bawal magpalipad ng saranggola?",
+            "options": [
+              "malapit sa kawad ng kuryente",
+              "sa bukas na parke",
+              "sa bukid",
+              "sa tabing-dagat na malayo sa anumang poste"
+            ],
+            "correct_answer": "malapit sa kawad ng kuryente"
+          },
+          {
+            "question": "Ano ang gagawin kung may usok sa saksakan?",
+            "options": [
+              "lumayo at sabihan ang nakatatanda",
+              "hawakan ito",
+              "buhusan ng tubig",
+              "takpan ng kumot"
+            ],
+            "correct_answer": "lumayo at sabihan ang nakatatanda"
+          },
+          {
+            "question": "Bakit hinuhugot ang charger kapag puno na?",
+            "options": [
+              "para makaiwas sa sobrang init at sunog",
+              "para lumakas ang signal",
+              "para lumamig ang kuwarto",
+              "para gumanda ang kulay ng cellphone sa araw"
+            ],
+            "correct_answer": "para makaiwas sa sobrang init at sunog"
+          },
+          {
+            "question": "Ano ang maaaring idulot ng sirang kurdon?",
+            "options": [
+              "pagkakuryente o sunog",
+              "mas maliwanag na ilaw",
+              "mas tahimik na bentilador",
+              "mas malamig na ref"
+            ],
+            "correct_answer": "pagkakuryente o sunog"
+          },
+          {
+            "question": "Bakit tinatakpan ang outlet kapag may sanggol?",
+            "options": [
+              "para hindi niya maisuksok ang daliri",
+              "para gumanda",
+              "para lumamig",
+              "para tumahimik"
+            ],
+            "correct_answer": "para hindi niya maisuksok ang daliri"
+          },
+          {
+            "question": "Alin ang HINDI ligtas?",
+            "options": [
+              "matulog habang nakasaksak ang plantsa",
+              "hugutin ang plug sa ulo",
+              "patayin ang mga appliance na hindi ginagamit",
+              "tumawag sa elektrisyan"
+            ],
+            "correct_answer": "matulog habang nakasaksak ang plantsa"
+          },
+          {
+            "question": "Ano ang electric shock?",
+            "options": [
+              "pagdaloy ng kuryente sa katawan",
+              "pagkagulat sa sorpresa",
+              "pagbukas ng ilaw",
+              "pag-ikot ng bentilador"
+            ],
+            "correct_answer": "pagdaloy ng kuryente sa katawan"
+          },
+          {
+            "question": "Ano ang dapat gawin sa appliance kapag aalis ng bahay?",
+            "options": [
+              "patayin at hugutin",
+              "iwanang nakabukas",
+              "takpan ng basang tela",
+              "laksan ang volume"
+            ],
+            "correct_answer": "patayin at hugutin"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Krus (Kristiyano) · bituin at buwan (Islam) · rosaryo (Katoliko) · Bibliya, Qur'an\n- Tumahimik sa lugar ng pagsamba · alisin ang sapatos kung tuntunin · huwag gawing biro ang banal na simbolo\n- Paggalang = pagkakaisa at kapayapaan\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang banal na aklat ng mga Kristiyano?",
+            "options": [
+              "Bibliya",
+              "Qur'an",
+              "diksiyonaryo",
+              "aklat ng mga recipe ni Lola"
+            ],
+            "correct_answer": "Bibliya"
+          },
+          {
+            "question": "Anong simbolo ang makikita sa maraming mosque?",
+            "options": [
+              "bituin at buwan",
+              "krus",
+              "puso",
+              "bahaghari na makulay"
+            ],
+            "correct_answer": "bituin at buwan"
+          },
+          {
+            "question": "Paano kumilos sa loob ng simbahan o mosque?",
+            "options": [
+              "tahimik at maayos",
+              "maingay",
+              "tumatakbo",
+              "kumakain habang naglalakad sa gitna"
+            ],
+            "correct_answer": "tahimik at maayos"
+          },
+          {
+            "question": "May kaibigan kang Muslim na nag-aayuno. Ano ang gagawin mo?",
+            "options": [
+              "igalang ito at huwag siyang tuksuhin ng pagkain",
+              "kumain sa harap niya para mainggit",
+              "pagtawanan siya",
+              "pilitin siyang kumain ng tanghalian kasama ninyo sa kantina"
+            ],
+            "correct_answer": "igalang ito at huwag siyang tuksuhin ng pagkain"
+          },
+          {
+            "question": "Alin ang paggalang sa simbolong panrelihiyon?",
+            "options": [
+              "hindi ito ginagawang biro",
+              "sinusulatan ito",
+              "ginagawang laruan",
+              "itinatapon sa basurahan kapag luma na"
+            ],
+            "correct_answer": "hindi ito ginagawang biro"
+          },
+          {
+            "question": "Bakit inaalis ang sapatos sa ilang lugar ng pagsamba?",
+            "options": [
+              "bahagi ito ng kanilang tuntunin at paggalang",
+              "para lumamig ang paa",
+              "para tumakbo nang mabilis",
+              "walang dahilan"
+            ],
+            "correct_answer": "bahagi ito ng kanilang tuntunin at paggalang"
+          },
+          {
+            "question": "Paano tratuhin ang kaklaseng iba ang relihiyon?",
+            "options": [
+              "igalang at kaibiganin",
+              "iwasan",
+              "tuksuhin",
+              "pagtawanan ang dasal niya"
+            ],
+            "correct_answer": "igalang at kaibiganin"
+          },
+          {
+            "question": "Ano ang mangyayari kung igagalang natin ang relihiyon ng iba?",
+            "options": [
+              "magkakaroon ng pagkakaisa at kapayapaan",
+              "mag-aaway ang lahat",
+              "magagalit ang lahat",
+              "walang mangyayari kailanman sa ating bayan at bansa"
+            ],
+            "correct_answer": "magkakaroon ng pagkakaisa at kapayapaan"
+          },
+          {
+            "question": "May nakita kang nagtatapon ng basura sa harap ng templo. Ano ang gagawin mo?",
+            "options": [
+              "magalang na sabihang huwag gawin iyon",
+              "sumali",
+              "tumawa",
+              "kunan ng video para pagtawanan"
+            ],
+            "correct_answer": "magalang na sabihang huwag gawin iyon"
+          },
+          {
+            "question": "Ano ang rosaryo?",
+            "options": [
+              "simbolong panrelihiyon ng Katoliko",
+              "laruang kuwintas",
+              "pang-akyat",
+              "pantali ng sapatos na pang-eskuwela"
+            ],
+            "correct_answer": "simbolong panrelihiyon ng Katoliko"
+          },
+          {
+            "question": "Paano hawakan ang banal na aklat ng ibang relihiyon?",
+            "options": [
+              "nang may paggalang",
+              "ihagis",
+              "sulatan",
+              "upuan"
+            ],
+            "correct_answer": "nang may paggalang"
+          },
+          {
+            "question": "Alin ang HINDI paggalang?",
+            "options": [
+              "paggaya sa dasal ng iba para pagtawanan",
+              "pakikinig nang tahimik",
+              "pagtatanong nang magalang tungkol sa kanilang paniniwala",
+              "pagbibihis nang maayos"
+            ],
+            "correct_answer": "paggaya sa dasal ng iba para pagtawanan"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- First aid = first help before a doctor arrives\n- Cut: wash, antiseptic, bandage · Nosebleed: lean forward, pinch 10 min\n- Burn: cool running water 10–20 min · Sprain: RICE · Emergency: **911**\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "For a nosebleed, which way should the head lean?",
+            "options": [
+              "forward",
+              "far back",
+              "sideways while lying down",
+              "upside down"
+            ],
+            "correct_answer": "forward"
+          },
+          {
+            "question": "What should NEVER go on a burn?",
+            "options": [
+              "toothpaste or butter",
+              "cool running water",
+              "a clean, loose cover",
+              "nothing at all"
+            ],
+            "correct_answer": "toothpaste or butter"
+          },
+          {
+            "question": "What does the \"I\" in RICE stand for?",
+            "options": [
+              "Ice",
+              "Itch",
+              "Iron",
+              "Insect"
+            ],
+            "correct_answer": "Ice"
+          },
+          {
+            "question": "What does the \"E\" in RICE mean?",
+            "options": [
+              "Elevation (raise the injured part)",
+              "Exercise hard",
+              "Eat sweets",
+              "Erase the pain with lotion and rub it hard"
+            ],
+            "correct_answer": "Elevation (raise the injured part)"
+          },
+          {
+            "question": "What is the first step for a small cut?",
+            "options": [
+              "wash with clean water and soap",
+              "cover with dirt",
+              "put a leaf on it",
+              "ignore it"
+            ],
+            "correct_answer": "wash with clean water and soap"
+          },
+          {
+            "question": "Which item is in a first aid kit?",
+            "options": [
+              "gauze",
+              "a toy",
+              "a ball",
+              "a magazine"
+            ],
+            "correct_answer": "gauze"
+          },
+          {
+            "question": "What number do you call for a serious emergency?",
+            "options": [
+              "911",
+              "117",
+              "100",
+              "123"
+            ],
+            "correct_answer": "911"
+          },
+          {
+            "question": "Why give first aid?",
+            "options": [
+              "to prevent the injury from getting worse",
+              "to make it worse",
+              "to waste time",
+              "to scare people so they stay away from you"
+            ],
+            "correct_answer": "to prevent the injury from getting worse"
+          },
+          {
+            "question": "A classmate twisted an ankle. What do you use?",
+            "options": [
+              "RICE",
+              "toothpaste",
+              "hot water",
+              "a bandage on the head"
+            ],
+            "correct_answer": "RICE"
+          },
+          {
+            "question": "How long do you pinch the nose for a nosebleed?",
+            "options": [
+              "about 10 minutes",
+              "5 seconds",
+              "1 hour",
+              "all day"
+            ],
+            "correct_answer": "about 10 minutes"
+          },
+          {
+            "question": "What should you do with a bee stinger?",
+            "options": [
+              "remove it carefully",
+              "push it deeper",
+              "leave it",
+              "rub dirt on it"
+            ],
+            "correct_answer": "remove it carefully"
+          },
+          {
+            "question": "Why wear gloves when helping with a bleeding cut?",
+            "options": [
+              "to protect from germs",
+              "to look nice",
+              "to keep warm",
+              "to hide your hands so no one sees them shake"
+            ],
+            "correct_answer": "to protect from germs"
+          }
+        ]
+      }
+    }
+  }
+}

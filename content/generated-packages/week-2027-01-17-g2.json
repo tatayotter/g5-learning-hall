@@ -1,0 +1,1681 @@
+{
+  "grade": 2,
+  "week_starting_date": "2027-01-17",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🧺 English — VCCV Words (basket, window, insect)\n\nSome words have a **vowel**, then **two consonants**, then another **vowel**. We call them **VCCV** words! 🔤\n\n## ✂️ Split Between the Two Consonants\n- **bas | ket** 🧺\n- **win | dow** 🪟\n- **in | sect** 🐜\n- **rab | bit** 🐰\n\n## 🔊 The First Vowel Is Short\nThe first syllable **ends with a consonant**, so the vowel is **short**: b**a**s, w**i**n, **i**n.\n\n## 🧩 Try It!\n- **nap | kin** · **pic | nic** · **sun | set** · **muf | fin**\n\n**Key words:** syllable, vowel, consonant, VCCV",
+        "quiz": [
+          {
+            "question": "Which shows \"basket\" split the right way?",
+            "options": [
+              "bas | ket",
+              "ba | sket",
+              "bask | et",
+              "b | asket"
+            ],
+            "correct_answer": "bas | ket"
+          },
+          {
+            "question": "Where do we split a VCCV word?",
+            "options": [
+              "between the two consonants",
+              "after the first letter",
+              "before the last letter"
+            ],
+            "correct_answer": "between the two consonants"
+          },
+          {
+            "question": "Which is a VCCV word?",
+            "options": [
+              "window",
+              "cat",
+              "tree",
+              "go"
+            ],
+            "correct_answer": "window"
+          },
+          {
+            "question": "How many syllables are in \"insect\"?",
+            "options": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "Which shows \"rabbit\" split the right way?",
+            "options": [
+              "rab | bit",
+              "ra | bbit",
+              "rabb | it"
+            ],
+            "correct_answer": "rab | bit"
+          },
+          {
+            "question": "In \"nap | kin\", is the a short or long?",
+            "options": [
+              "short",
+              "long",
+              "silent"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "Which word fits? \"We ate lunch on a mat. It was a fun ___.\"",
+            "options": [
+              "picnic",
+              "pencil",
+              "puppy",
+              "pillow"
+            ],
+            "correct_answer": "picnic"
+          },
+          {
+            "question": "Join the syllables: sun + set =",
+            "options": [
+              "sunset",
+              "sunsit",
+              "sanset",
+              "sunnet"
+            ],
+            "correct_answer": "sunset"
+          },
+          {
+            "question": "What is the FIRST syllable of \"muffin\"?",
+            "options": [
+              "muf",
+              "mu",
+              "muff",
+              "fin"
+            ],
+            "correct_answer": "muf"
+          },
+          {
+            "question": "Which word does NOT have two syllables?",
+            "options": [
+              "bird",
+              "kitten",
+              "button",
+              "lesson"
+            ],
+            "correct_answer": "bird"
+          },
+          {
+            "question": "Which shows \"helmet\" split the right way?",
+            "options": [
+              "hel | met",
+              "he | lmet",
+              "helm | et",
+              "h | elmet"
+            ],
+            "correct_answer": "hel | met"
+          },
+          {
+            "question": "Tom reads \"win-dow\" as \"WINE-dow\". What should the i sound like?",
+            "options": [
+              "short i, like in pin",
+              "long i, like in pine",
+              "no sound at all"
+            ],
+            "correct_answer": "short i, like in pin"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🍕 Mathematics — Similar Fractions\n\nLast week we met **unit fractions** like 1/2 and 1/4. Now let's meet **similar fractions**! 🧩\n\n## 🔗 What Are Similar Fractions?\nFractions with the **same bottom number** (denominator).\n- **1/5, 2/5, 4/5** are similar fractions ✔\n- **1/2 and 1/3** are NOT similar ✘\n\n## ⚖️ Comparing Similar Fractions\nThe parts are the **same size**, so look at the **top number** (numerator).\n- **More parts = bigger fraction**\n- **4/5 > 2/5** because 4 parts is more than 2 parts\n\n## 📈 Ordering\nFrom least to greatest: **1/6, 3/6, 5/6**\n\n**Key words:** similar fractions, numerator, denominator, compare",
+        "visual_aid": {
+          "type": "bar-compare",
+          "title": "Same size parts",
+          "bars": [
+            {
+              "label": "2/5",
+              "totalParts": 5,
+              "filledParts": 2
+            },
+            {
+              "label": "4/5",
+              "totalParts": 5,
+              "filledParts": 4
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What do similar fractions have the same of?",
+            "options": [
+              "denominator",
+              "numerator",
+              "color",
+              "size of pizza"
+            ],
+            "correct_answer": "denominator"
+          },
+          {
+            "question": "Which are similar fractions?",
+            "options": [
+              "2/7 and 5/7",
+              "1/2 and 1/3",
+              "3/4 and 3/5",
+              "1/6 and 2/8"
+            ],
+            "correct_answer": "2/7 and 5/7"
+          },
+          {
+            "question": "Which is bigger?",
+            "options": [
+              "3/4",
+              "1/4",
+              "they are equal"
+            ],
+            "correct_answer": "3/4"
+          },
+          {
+            "question": "Which is smaller?",
+            "options": [
+              "2/6",
+              "5/6",
+              "they are equal"
+            ],
+            "correct_answer": "2/6"
+          },
+          {
+            "question": "Which sign makes this true? 4/5 ___ 2/5",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correct_answer": ">"
+          },
+          {
+            "question": "Order from least to greatest: 3/8, 1/8, 6/8",
+            "options": [
+              "1/8, 3/8, 6/8",
+              "6/8, 3/8, 1/8",
+              "3/8, 1/8, 6/8",
+              "1/8, 6/8, 3/8"
+            ],
+            "correct_answer": "1/8, 3/8, 6/8"
+          },
+          {
+            "question": "In 3/5, what is the numerator?",
+            "options": [
+              "3",
+              "5",
+              "8",
+              "2"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Ana ate 2/6 of a cake. Ben ate 4/6. Who ate more?",
+            "options": [
+              "Ben",
+              "Ana",
+              "They ate the same"
+            ],
+            "correct_answer": "Ben"
+          },
+          {
+            "question": "Which fraction is similar to 2/9?",
+            "options": [
+              "7/9",
+              "2/7",
+              "9/2",
+              "2/3"
+            ],
+            "correct_answer": "7/9"
+          },
+          {
+            "question": "Which is the GREATEST?",
+            "options": [
+              "5/7",
+              "2/7",
+              "4/7",
+              "1/7"
+            ],
+            "correct_answer": "5/7"
+          },
+          {
+            "question": "A pizza has 8 equal slices. Lia ate 3 and Jon ate 3. Which is TRUE?",
+            "options": [
+              "3/8 = 3/8",
+              "Lia ate more",
+              "Jon ate more"
+            ],
+            "correct_answer": "3/8 = 3/8"
+          },
+          {
+            "question": "Why do we only look at the numerator to compare similar fractions?",
+            "options": [
+              "The parts are the same size",
+              "The numerator is always 1",
+              "The bottom numbers are different"
+            ],
+            "correct_answer": "The parts are the same size"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# 👉 Filipino — Pamatlig: Ito, Iyan, Iyon\n\nAng **pamatlig** ay panghalip na **itinuturo** ang bagay ayon sa **layo** nito. 👆\n\n## 📍 Tatlong Pamatlig\n| Pamatlig | Saan ang bagay? |\n|---|---|\n| **Ito** | malapit sa **nagsasalita** |\n| **Iyan** | malapit sa **kausap** |\n| **Iyon** | **malayo** sa dalawa |\n\n## ✏️ Mga Halimbawa\n- **Ito** ang lapis ko. *(hawak ko)*\n- **Iyan** ba ang bag mo? *(hawak mo)*\n- **Iyon** ang bahay namin. *(malayo sa ating dalawa)*\n\n**Mahahalagang salita:** pamatlig, ito, iyan, iyon",
+        "quiz": [
+          {
+            "question": "Anong pamatlig ang ginagamit kapag hawak mo ang bagay?",
+            "options": [
+              "ito",
+              "iyan",
+              "iyon"
+            ],
+            "correct_answer": "ito"
+          },
+          {
+            "question": "Anong pamatlig ang ginagamit kapag malapit sa kausap ang bagay?",
+            "options": [
+              "iyan",
+              "ito",
+              "iyon"
+            ],
+            "correct_answer": "iyan"
+          },
+          {
+            "question": "Anong pamatlig ang ginagamit kapag malayo sa inyong dalawa ang bagay?",
+            "options": [
+              "iyon",
+              "ito",
+              "iyan"
+            ],
+            "correct_answer": "iyon"
+          },
+          {
+            "question": "Hawak ni Ana ang bola. Sabi niya, \"___ ang bola ko.\"",
+            "options": [
+              "Ito",
+              "Iyan",
+              "Iyon"
+            ],
+            "correct_answer": "Ito"
+          },
+          {
+            "question": "Tinuro ni Ben ang buwan sa langit. \"___ ang buwan.\"",
+            "options": [
+              "Iyon",
+              "Ito",
+              "Iyan"
+            ],
+            "correct_answer": "Iyon"
+          },
+          {
+            "question": "Hawak ng kaibigan mo ang aklat. Tanong mo, \"___ ba ang bago mong aklat?\"",
+            "options": [
+              "Iyan",
+              "Ito",
+              "Iyon"
+            ],
+            "correct_answer": "Iyan"
+          },
+          {
+            "question": "Ano ang tawag sa ito, iyan at iyon?",
+            "options": [
+              "pamatlig",
+              "pandiwa",
+              "pang-uri",
+              "pangngalan"
+            ],
+            "correct_answer": "pamatlig"
+          },
+          {
+            "question": "\"Iyon ang paaralan namin.\" Nasaan ang paaralan?",
+            "options": [
+              "malayo",
+              "hawak ko",
+              "hawak mo"
+            ],
+            "correct_answer": "malayo"
+          },
+          {
+            "question": "\"Ito ang baon ko.\" Nasaan ang baon?",
+            "options": [
+              "malapit sa nagsasalita",
+              "malapit sa kausap",
+              "malayo sa dalawa"
+            ],
+            "correct_answer": "malapit sa nagsasalita"
+          },
+          {
+            "question": "Nasa kabilang kalye ang tindahan. Alin ang tama?",
+            "options": [
+              "Iyon ang tindahan.",
+              "Ito ang tindahan.",
+              "Iyan ang tindahan."
+            ],
+            "correct_answer": "Iyon ang tindahan."
+          },
+          {
+            "question": "Suot ng kapatid mo ang bagong sapatos. Alin ang tama?",
+            "options": [
+              "Ang ganda niyan!",
+              "Ang ganda nito!",
+              "Ang ganda niyon!"
+            ],
+            "correct_answer": "Ang ganda niyan!"
+          },
+          {
+            "question": "Ano ang tinutukoy ng pamatlig?",
+            "options": [
+              "layo ng bagay sa nag-uusap",
+              "kulay ng bagay",
+              "laki ng bagay",
+              "presyo ng bagay"
+            ],
+            "correct_answer": "layo ng bagay sa nag-uusap"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🧊 Science — Solids Keep Their Shape, Liquids Take the Container's Shape\n\nLast week we met **solids**, **liquids** and **gases**. Let's look closer at solids and liquids! 🔍\n\n## 🧱 Solids\n- Keep their **own shape**\n- A **block** stays a block in a cup or on a plate\n- Examples: **rock**, **spoon**, **book**, **ice cube**\n\n## 💧 Liquids\n- **Flow** and can be **poured**\n- Take the **shape of their container**\n- Water in a **glass** looks like a glass; in a **bowl**, it looks like a bowl\n- The **amount stays the same** when you pour it\n- Examples: **water**, **milk**, **juice**, **oil**\n\n**Key words:** solid, liquid, shape, container, pour",
+        "quiz": [
+          {
+            "question": "Which keeps its own shape?",
+            "options": [
+              "a rock",
+              "water",
+              "milk",
+              "juice"
+            ],
+            "correct_answer": "a rock"
+          },
+          {
+            "question": "What happens to water when you pour it into a bowl?",
+            "options": [
+              "it takes the bowl's shape",
+              "it stays the shape of a glass",
+              "it turns into a rock"
+            ],
+            "correct_answer": "it takes the bowl's shape"
+          },
+          {
+            "question": "Which is a liquid?",
+            "options": [
+              "oil",
+              "spoon",
+              "book",
+              "chair"
+            ],
+            "correct_answer": "oil"
+          },
+          {
+            "question": "Can you pour a liquid?",
+            "options": [
+              "yes",
+              "no",
+              "only if it is a toy"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "You move a toy car from a box to a plate. What happens to its shape?",
+            "options": [
+              "it stays the same",
+              "it becomes flat",
+              "it takes the plate's shape"
+            ],
+            "correct_answer": "it stays the same"
+          },
+          {
+            "question": "Which is a solid?",
+            "options": [
+              "ice cube",
+              "juice",
+              "vinegar",
+              "rain"
+            ],
+            "correct_answer": "ice cube"
+          },
+          {
+            "question": "Juice is poured from a tall glass into a short wide cup. Is there more juice now?",
+            "options": [
+              "no, the same amount",
+              "yes, much more",
+              "no, it all disappeared"
+            ],
+            "correct_answer": "no, the same amount"
+          },
+          {
+            "question": "Why does milk look different in a cup and in a bottle?",
+            "options": [
+              "Liquids take the shape of the container",
+              "Milk turns into a solid",
+              "The milk got bigger"
+            ],
+            "correct_answer": "Liquids take the shape of the container"
+          },
+          {
+            "question": "Which can flow?",
+            "options": [
+              "water",
+              "stone",
+              "pencil",
+              "coin"
+            ],
+            "correct_answer": "water"
+          },
+          {
+            "question": "Which group has ONLY solids?",
+            "options": [
+              "book, spoon, rock",
+              "milk, water, rock",
+              "oil, juice, book",
+              "water, milk, oil"
+            ],
+            "correct_answer": "book, spoon, rock"
+          },
+          {
+            "question": "Mia puts a marble in a cup, then in a bowl. What happens?",
+            "options": [
+              "It keeps its round shape",
+              "It spreads out flat",
+              "It fills the whole bowl"
+            ],
+            "correct_answer": "It keeps its round shape"
+          },
+          {
+            "question": "Which container gives water a square shape?",
+            "options": [
+              "a square box",
+              "a round bowl",
+              "a long bottle"
+            ],
+            "correct_answer": "a square box"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Makabansa": {
+        "summary_markdown": "# 🏘️ Makabansa — Mga Tungkulin ng Bata sa Komunidad\n\nKahit **bata**, may **tungkulin** ka sa inyong **komunidad**! 🤝\n\n## 📋 Mga Tungkulin\n- **Panatilihing malinis** ang paligid\n- **Igalang** ang mga kapitbahay at nakatatanda\n- **Sumunod** sa mga batas at alituntunin\n- **Tumulong** sa mga gawain ng komunidad\n- **Alagaan** ang mga halaman at hayop\n\n## 💡 Bakit Mahalaga?\nKapag **lahat** ay tumutupad sa tungkulin, nagiging **maayos**, **malinis** at **masaya** ang komunidad.\n\n**Mahahalagang salita:** tungkulin, komunidad, paggalang, kalinisan",
+        "quiz": [
+          {
+            "question": "Alin ang tungkulin ng bata sa komunidad?",
+            "options": [
+              "Itapon ang basura sa basurahan",
+              "Magkalat sa kalye",
+              "Sirain ang halaman",
+              "Itago ang basura sa ilalim ng upuan sa parke"
+            ],
+            "correct_answer": "Itapon ang basura sa basurahan"
+          },
+          {
+            "question": "Paano igagalang ang nakatatandang kapitbahay?",
+            "options": [
+              "Bumati at gumamit ng po at opo",
+              "Huwag siyang pansinin",
+              "Sigawan siya",
+              "Tawagin siya sa pangalan at tumakbo palayo"
+            ],
+            "correct_answer": "Bumati at gumamit ng po at opo"
+          },
+          {
+            "question": "Ano ang mangyayari kung lahat ay tumutupad sa tungkulin?",
+            "options": [
+              "Magiging maayos ang komunidad",
+              "Magiging magulo",
+              "Dadami ang basura",
+              "Mas maraming away sa bawat kalye araw-araw"
+            ],
+            "correct_answer": "Magiging maayos ang komunidad"
+          },
+          {
+            "question": "Alin ang pag-aalaga sa halaman sa parke?",
+            "options": [
+              "Huwag pitasin ang bulaklak",
+              "Tapakan ang damo",
+              "Bunutin ang halaman",
+              "Pitasin ang lahat ng bulaklak para iuwi"
+            ],
+            "correct_answer": "Huwag pitasin ang bulaklak"
+          },
+          {
+            "question": "May clean-up sa inyong kalye. Ano ang gagawin mo?",
+            "options": [
+              "Tumulong kasama ang pamilya",
+              "Manood lang",
+              "Magkalat pa",
+              "Magtago sa bahay hanggang matapos ang lahat"
+            ],
+            "correct_answer": "Tumulong kasama ang pamilya"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng tungkulin?",
+            "options": [
+              "gawaing dapat gawin",
+              "laruan",
+              "pagkain",
+              "isang laro na ginagawa tuwing gabi"
+            ],
+            "correct_answer": "gawaing dapat gawin"
+          },
+          {
+            "question": "Alin ang pagsunod sa alituntunin?",
+            "options": [
+              "Tumawid sa tamang tawiran",
+              "Tumawid kahit saan",
+              "Maglaro sa gitna ng daan",
+              "Tumakbo sa daan kahit maraming sasakyan"
+            ],
+            "correct_answer": "Tumawid sa tamang tawiran"
+          },
+          {
+            "question": "May asong gutom sa labas ng bahay ninyo. Ano ang mabuting gawin?",
+            "options": [
+              "Sabihan si Nanay at bigyan ng tubig",
+              "Batuhin ang aso",
+              "Pagtawanan ang aso",
+              "Habulin ang aso hanggang tumakbo ito palayo"
+            ],
+            "correct_answer": "Sabihan si Nanay at bigyan ng tubig"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin ng bata?",
+            "options": [
+              "Magsulat sa pader",
+              "Maging magalang",
+              "Tumulong sa iba"
+            ],
+            "correct_answer": "Magsulat sa pader"
+          },
+          {
+            "question": "Nakita mong may balat ng kendi sa daan. Ano ang gagawin mo?",
+            "options": [
+              "Pulutin at itapon sa basurahan",
+              "Sipain sa kanal",
+              "Hayaan na lang"
+            ],
+            "correct_answer": "Pulutin at itapon sa basurahan"
+          },
+          {
+            "question": "Sino ang may tungkulin sa komunidad?",
+            "options": [
+              "lahat, pati mga bata",
+              "matatanda lang",
+              "wala"
+            ],
+            "correct_answer": "lahat, pati mga bata"
+          },
+          {
+            "question": "Paano ka makatutulong sa matandang may dalang mabigat?",
+            "options": [
+              "Tulungan siyang magbuhat",
+              "Tumakbo palayo",
+              "Tawanan siya"
+            ],
+            "correct_answer": "Tulungan siyang magbuhat"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🔐 Computer — Secret Passwords\n\nA **password** is a **secret word** that keeps your account **safe**, like a key to your house! 🗝️\n\n## 🤫 Keep It Secret\n- Share it **only** with your **parents** or **guardian**\n- **Never** tell friends, even best friends\n- **Never** type it on a site a grown-up hasn't checked\n\n## 💪 Make It Strong\n- Mix **letters** and **numbers**: *Mango7Kite3*\n- Make it **long**\n- Do **NOT** use your **name** or **birthday**\n\n## 🚪 Log Out\nWhen you finish on a **shared** computer or tablet, **log out**.\n\n**Key words:** password, secret, strong, log out",
+        "quiz": [
+          {
+            "question": "What is a password?",
+            "options": [
+              "a secret word that keeps you safe",
+              "a game on the computer",
+              "a picture on the screen"
+            ],
+            "correct_answer": "a secret word that keeps you safe"
+          },
+          {
+            "question": "Who can you share your password with?",
+            "options": [
+              "your parents",
+              "your best friend",
+              "a stranger online",
+              "everyone in class"
+            ],
+            "correct_answer": "your parents"
+          },
+          {
+            "question": "Which password is STRONGER?",
+            "options": [
+              "Mango7Kite3",
+              "1234",
+              "ana",
+              "password"
+            ],
+            "correct_answer": "Mango7Kite3"
+          },
+          {
+            "question": "Should you use your name as your password?",
+            "options": [
+              "no",
+              "yes",
+              "only on Sundays"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "A friend asks for your game password. What do you say?",
+            "options": [
+              "Sorry, it's a secret.",
+              "Here it is!",
+              "I'll write it on your hand."
+            ],
+            "correct_answer": "Sorry, it's a secret."
+          },
+          {
+            "question": "What should you do when you finish on a shared tablet?",
+            "options": [
+              "log out",
+              "leave it open",
+              "give it your password"
+            ],
+            "correct_answer": "log out"
+          },
+          {
+            "question": "Which is NOT a good password idea?",
+            "options": [
+              "your birthday",
+              "letters and numbers mixed",
+              "a long secret phrase"
+            ],
+            "correct_answer": "your birthday"
+          },
+          {
+            "question": "A password is like a ___.",
+            "options": [
+              "key to your house",
+              "toy for everyone",
+              "song to sing loudly"
+            ],
+            "correct_answer": "key to your house"
+          },
+          {
+            "question": "A pop-up says \"Type your password to win a prize!\" What should you do?",
+            "options": [
+              "Close it and tell a grown-up",
+              "Type your password fast",
+              "Share it with friends"
+            ],
+            "correct_answer": "Close it and tell a grown-up"
+          },
+          {
+            "question": "Why mix letters and numbers in a password?",
+            "options": [
+              "It is harder to guess",
+              "It looks colorful",
+              "It is easier to forget"
+            ],
+            "correct_answer": "It is harder to guess"
+          },
+          {
+            "question": "Where is the BEST place to keep your password?",
+            "options": [
+              "in your memory or with a parent",
+              "on a note stuck to the screen",
+              "posted online",
+              "on a paper taped to the front of your bag"
+            ],
+            "correct_answer": "in your memory or with a parent"
+          },
+          {
+            "question": "Leo saw his sister's password by accident. What should he do?",
+            "options": [
+              "Keep it secret and tell her",
+              "Use it to play her games",
+              "Tell all his friends"
+            ],
+            "correct_answer": "Keep it secret and tell her"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "GMRC": {
+        "summary_markdown": "# 🎉 GMRC — Pagiging Palakaibigan sa mga Pagdiriwang\n\nMasaya ang **pista**, **kaarawan** at **Pasko**! Mas masaya kung **palakaibigan** tayo sa lahat. 😊\n\n## 🤗 Paano Maging Palakaibigan?\n- **Bumati** at **ngumiti** sa mga bisita\n- **Isali** ang batang walang kalaro\n- **Magbahagi** ng pagkain at laruan\n- **Magpasalamat** sa nag-imbita\n- **Maghintay** ng pagkakataon sa laro\n\n## 💡 Tandaan\nAng tunay na saya ng pagdiriwang ay ang **pagsasama-sama** at **pagbabahagi**.\n\n**Mahahalagang salita:** palakaibigan, pagdiriwang, pagbabahagi, pasasalamat",
+        "quiz": [
+          {
+            "question": "Ano ang ginagawa ng batang palakaibigan sa bisita?",
+            "options": [
+              "bumabati at ngumingiti",
+              "nagtatago",
+              "sumisimangot",
+              "nagtatago sa likod ng pinto buong araw"
+            ],
+            "correct_answer": "bumabati at ngumingiti"
+          },
+          {
+            "question": "May batang walang kalaro sa pista. Ano ang gagawin mo?",
+            "options": [
+              "Isali siya sa laro",
+              "Huwag siyang pansinin",
+              "Paalisin siya"
+            ],
+            "correct_answer": "Isali siya sa laro"
+          },
+          {
+            "question": "Ano ang sasabihin mo sa nag-imbita sa kaarawan?",
+            "options": [
+              "Salamat po sa imbitasyon!",
+              "Bakit ang tagal?",
+              "Wala na bang pagkain?",
+              "Kailan po ba matatapos itong handaan?"
+            ],
+            "correct_answer": "Salamat po sa imbitasyon!"
+          },
+          {
+            "question": "Alin ang pagbabahagi sa pagdiriwang?",
+            "options": [
+              "Bigyan ng kendi ang katabi",
+              "Itago ang lahat ng kendi",
+              "Agawin ang kendi ng iba",
+              "Ibigay ang kendi kay Nanay para itago niya"
+            ],
+            "correct_answer": "Bigyan ng kendi ang katabi"
+          },
+          {
+            "question": "Naglalaro kayo ng pabitin. Ano ang dapat gawin?",
+            "options": [
+              "Maghintay ng pagkakataon",
+              "Itulak ang iba",
+              "Kunin lahat ng premyo",
+              "Umakyat agad at kunin ang lahat ng premyo"
+            ],
+            "correct_answer": "Maghintay ng pagkakataon"
+          },
+          {
+            "question": "Ano ang tunay na saya ng pagdiriwang?",
+            "options": [
+              "pagsasama-sama at pagbabahagi",
+              "pagkain nang mag-isa",
+              "pag-aaway sa laro",
+              "pagtulog nang maaga habang nagkakasayahan ang iba"
+            ],
+            "correct_answer": "pagsasama-sama at pagbabahagi"
+          },
+          {
+            "question": "Alin ang HINDI palakaibigan?",
+            "options": [
+              "Pagtawanan ang suot ng bisita",
+              "Batiin ang bisita",
+              "Isali ang bagong bata"
+            ],
+            "correct_answer": "Pagtawanan ang suot ng bisita"
+          },
+          {
+            "question": "May bagong kapitbahay sa inyong Christmas party. Ano ang gagawin mo?",
+            "options": [
+              "Kaibiganin at batiin siya",
+              "Iwasan siya buong gabi",
+              "Sabihing umuwi na siya"
+            ],
+            "correct_answer": "Kaibiganin at batiin siya"
+          },
+          {
+            "question": "Natalo ka sa palaro sa pista. Ano ang tamang gawin?",
+            "options": [
+              "Batiin ang nanalo",
+              "Umiyak at magalit",
+              "Sirain ang laro"
+            ],
+            "correct_answer": "Batiin ang nanalo"
+          },
+          {
+            "question": "Saan maipapakita ang pagiging palakaibigan?",
+            "options": [
+              "pista, kaarawan at Pasko",
+              "sa bahay lang",
+              "wala kahit saan"
+            ],
+            "correct_answer": "pista, kaarawan at Pasko"
+          },
+          {
+            "question": "Ano ang tawag sa batang madaling makipagkaibigan?",
+            "options": [
+              "palakaibigan",
+              "mahiyain",
+              "masungit",
+              "madamot"
+            ],
+            "correct_answer": "palakaibigan"
+          },
+          {
+            "question": "Paano mo maipapakita ang pasasalamat pagkatapos ng handaan?",
+            "options": [
+              "Tumulong magligpit",
+              "Umalis nang walang paalam",
+              "Iwan ang kalat"
+            ],
+            "correct_answer": "Tumulong magligpit"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 2)\n\n- **VCCV** words split **between the two consonants**: bas | ket, win | dow\n- The first vowel is **short**\n\nGreat reading! 🌟",
+        "quiz": [
+          {
+            "question": "Which shows \"window\" split the right way?",
+            "options": [
+              "win | dow",
+              "wi | ndow",
+              "wind | ow",
+              "w | indow"
+            ],
+            "correct_answer": "win | dow"
+          },
+          {
+            "question": "Which is a VCCV word?",
+            "options": [
+              "napkin",
+              "sun",
+              "box",
+              "me"
+            ],
+            "correct_answer": "napkin"
+          },
+          {
+            "question": "Join the syllables: pic + nic =",
+            "options": [
+              "picnic",
+              "picnick",
+              "pecnic",
+              "picnac"
+            ],
+            "correct_answer": "picnic"
+          },
+          {
+            "question": "How many syllables are in \"basket\"?",
+            "options": [
+              "2",
+              "1",
+              "3"
+            ],
+            "correct_answer": "2"
+          },
+          {
+            "question": "In \"bas | ket\", is the a short or long?",
+            "options": [
+              "short",
+              "long",
+              "silent"
+            ],
+            "correct_answer": "short"
+          },
+          {
+            "question": "Which shows \"insect\" split the right way?",
+            "options": [
+              "in | sect",
+              "ins | ect",
+              "i | nsect",
+              "inse | ct"
+            ],
+            "correct_answer": "in | sect"
+          },
+          {
+            "question": "Which word fits? \"The ___ hopped into the garden.\"",
+            "options": [
+              "rabbit",
+              "rocket",
+              "ribbon",
+              "robot"
+            ],
+            "correct_answer": "rabbit"
+          },
+          {
+            "question": "What is the LAST syllable of \"sunset\"?",
+            "options": [
+              "set",
+              "sun",
+              "unset",
+              "nset"
+            ],
+            "correct_answer": "set"
+          },
+          {
+            "question": "Which word has TWO syllables?",
+            "options": [
+              "kitten",
+              "cat",
+              "hat",
+              "bat"
+            ],
+            "correct_answer": "kitten"
+          },
+          {
+            "question": "Which shows \"button\" split the right way?",
+            "options": [
+              "but | ton",
+              "bu | tton",
+              "butt | on",
+              "b | utton"
+            ],
+            "correct_answer": "but | ton"
+          },
+          {
+            "question": "Join the syllables: muf + fin =",
+            "options": [
+              "muffin",
+              "mufin",
+              "muffen",
+              "mafin"
+            ],
+            "correct_answer": "muffin"
+          },
+          {
+            "question": "Which pair of words are BOTH VCCV words?",
+            "options": [
+              "helmet, lesson",
+              "cat, helmet",
+              "tiger, lesson",
+              "go, button"
+            ],
+            "correct_answer": "helmet, lesson"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 2)\n\n- **Similar fractions** have the **same denominator**\n- Compare by the **numerator**: more parts = bigger\n- 1/6 < 3/6 < 5/6\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which are similar fractions?",
+            "options": [
+              "1/4 and 3/4",
+              "1/4 and 1/3",
+              "2/5 and 2/6"
+            ],
+            "correct_answer": "1/4 and 3/4"
+          },
+          {
+            "question": "Which is bigger?",
+            "options": [
+              "5/8",
+              "2/8",
+              "they are equal"
+            ],
+            "correct_answer": "5/8"
+          },
+          {
+            "question": "Which sign makes this true? 1/3 ___ 2/3",
+            "options": [
+              "<",
+              ">",
+              "="
+            ],
+            "correct_answer": "<"
+          },
+          {
+            "question": "Order from greatest to least: 2/5, 4/5, 1/5",
+            "options": [
+              "4/5, 2/5, 1/5",
+              "1/5, 2/5, 4/5",
+              "2/5, 4/5, 1/5"
+            ],
+            "correct_answer": "4/5, 2/5, 1/5"
+          },
+          {
+            "question": "In 4/7, what is the denominator?",
+            "options": [
+              "7",
+              "4",
+              "11",
+              "3"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "A bar has 6 equal parts. 5 are blue. What fraction is blue?",
+            "options": [
+              "5/6",
+              "1/6",
+              "6/5",
+              "5/1"
+            ],
+            "correct_answer": "5/6"
+          },
+          {
+            "question": "Leo drank 3/4 of his milk. Mia drank 2/4. Who drank more?",
+            "options": [
+              "Leo",
+              "Mia",
+              "They drank the same"
+            ],
+            "correct_answer": "Leo"
+          },
+          {
+            "question": "Which is the SMALLEST?",
+            "options": [
+              "1/9",
+              "4/9",
+              "7/9",
+              "8/9"
+            ],
+            "correct_answer": "1/9"
+          },
+          {
+            "question": "Which fraction is similar to 3/10?",
+            "options": [
+              "7/10",
+              "3/7",
+              "10/3",
+              "3/5"
+            ],
+            "correct_answer": "7/10"
+          },
+          {
+            "question": "Which is TRUE?",
+            "options": [
+              "2/4 = 2/4",
+              "1/4 > 3/4",
+              "3/4 < 1/4"
+            ],
+            "correct_answer": "2/4 = 2/4"
+          },
+          {
+            "question": "A cake has 8 slices. Ana took 2. Ben took 5. Who took the bigger part?",
+            "options": [
+              "Ben",
+              "Ana",
+              "They took the same"
+            ],
+            "correct_answer": "Ben"
+          },
+          {
+            "question": "What do you compare in similar fractions?",
+            "options": [
+              "the numerators",
+              "the denominators",
+              "the colors"
+            ],
+            "correct_answer": "the numerators"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 2)\n\n- **Ito** — malapit sa nagsasalita\n- **Iyan** — malapit sa kausap\n- **Iyon** — malayo sa dalawa\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Hawak mo ang lapis. \"___ ang lapis ko.\"",
+            "options": [
+              "Ito",
+              "Iyan",
+              "Iyon"
+            ],
+            "correct_answer": "Ito"
+          },
+          {
+            "question": "Hawak ng kaklase mo ang krayola. \"Akin ba ___?\"",
+            "options": [
+              "iyan",
+              "ito",
+              "iyon"
+            ],
+            "correct_answer": "iyan"
+          },
+          {
+            "question": "Nasa tuktok ng bundok ang puno. \"___ ang pinakamataas na puno.\"",
+            "options": [
+              "Iyon",
+              "Ito",
+              "Iyan"
+            ],
+            "correct_answer": "Iyon"
+          },
+          {
+            "question": "Alin ang pamatlig?",
+            "options": [
+              "iyan",
+              "maganda",
+              "tumakbo",
+              "bahay"
+            ],
+            "correct_answer": "iyan"
+          },
+          {
+            "question": "\"Ito ang aso ko.\" Nasaan ang aso?",
+            "options": [
+              "malapit sa nagsasalita",
+              "malayo sa dalawa",
+              "malapit sa kausap"
+            ],
+            "correct_answer": "malapit sa nagsasalita"
+          },
+          {
+            "question": "Tinuro ni Lola ang eroplano sa langit. Ano ang sasabihin niya?",
+            "options": [
+              "Iyon ang eroplano.",
+              "Ito ang eroplano.",
+              "Iyan ang eroplano."
+            ],
+            "correct_answer": "Iyon ang eroplano."
+          },
+          {
+            "question": "Ilang pamatlig ang pinag-aralan natin?",
+            "options": [
+              "tatlo",
+              "isa",
+              "dalawa",
+              "lima"
+            ],
+            "correct_answer": "tatlo"
+          },
+          {
+            "question": "Suot mo ang bagong damit. \"Bago ___.\"",
+            "options": [
+              "ito",
+              "iyan",
+              "iyon"
+            ],
+            "correct_answer": "ito"
+          },
+          {
+            "question": "\"Iyan ba ang baon mo?\" Nasaan ang baon?",
+            "options": [
+              "malapit sa kausap",
+              "malapit sa nagsasalita",
+              "malayo sa dalawa"
+            ],
+            "correct_answer": "malapit sa kausap"
+          },
+          {
+            "question": "Nasa dulo ng kalye ang tindahan. Alin ang tama?",
+            "options": [
+              "Iyon ang tindahan ni Aling Rosa.",
+              "Ito ang tindahan ni Aling Rosa.",
+              "Iyan ang tindahan ni Aling Rosa."
+            ],
+            "correct_answer": "Iyon ang tindahan ni Aling Rosa."
+          },
+          {
+            "question": "Alin ang tamang pares?",
+            "options": [
+              "iyon — malayo",
+              "ito — malayo",
+              "iyan — hawak ko"
+            ],
+            "correct_answer": "iyon — malayo"
+          },
+          {
+            "question": "Hawak ni Kuya ang gitara. Tanong mo, \"Kanino ___?\"",
+            "options": [
+              "iyan",
+              "ito",
+              "iyon"
+            ],
+            "correct_answer": "iyan"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 2)\n\n- **Solids** keep their own shape\n- **Liquids** flow and take the shape of their container\n- The **amount** of liquid stays the same when poured\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which keeps its shape in any container?",
+            "options": [
+              "a spoon",
+              "water",
+              "milk"
+            ],
+            "correct_answer": "a spoon"
+          },
+          {
+            "question": "Which takes the shape of its container?",
+            "options": [
+              "juice",
+              "rock",
+              "coin",
+              "pencil"
+            ],
+            "correct_answer": "juice"
+          },
+          {
+            "question": "Which is a solid?",
+            "options": [
+              "book",
+              "oil",
+              "milk",
+              "water"
+            ],
+            "correct_answer": "book"
+          },
+          {
+            "question": "What happens to oil poured into a round pan?",
+            "options": [
+              "it takes a round shape",
+              "it stays in a bottle shape",
+              "it turns hard"
+            ],
+            "correct_answer": "it takes a round shape"
+          },
+          {
+            "question": "Water is poured from a bottle into a pail. Is it still the same amount?",
+            "options": [
+              "yes",
+              "no, it is more",
+              "no, it is gone"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Which can be poured?",
+            "options": [
+              "milk",
+              "brick",
+              "spoon",
+              "shoe"
+            ],
+            "correct_answer": "milk"
+          },
+          {
+            "question": "A block is moved from a box to a bag. What happens?",
+            "options": [
+              "It keeps its shape",
+              "It spreads out",
+              "It turns to water"
+            ],
+            "correct_answer": "It keeps its shape"
+          },
+          {
+            "question": "Which group has ONLY liquids?",
+            "options": [
+              "water, juice, oil",
+              "rock, juice, oil",
+              "book, milk, water"
+            ],
+            "correct_answer": "water, juice, oil"
+          },
+          {
+            "question": "Why can't we hold water in our open hands for long?",
+            "options": [
+              "It flows away",
+              "It is a solid",
+              "It is too heavy"
+            ],
+            "correct_answer": "It flows away"
+          },
+          {
+            "question": "Which container makes water look tall and thin?",
+            "options": [
+              "a tall thin glass",
+              "a wide plate",
+              "a flat tray"
+            ],
+            "correct_answer": "a tall thin glass"
+          },
+          {
+            "question": "Which is TRUE about solids?",
+            "options": [
+              "They have their own shape",
+              "They flow like water",
+              "They fill any container"
+            ],
+            "correct_answer": "They have their own shape"
+          },
+          {
+            "question": "An ice cube melts into water in a cup. What changed?",
+            "options": [
+              "solid to liquid",
+              "liquid to solid",
+              "nothing changed"
+            ],
+            "correct_answer": "solid to liquid"
+          }
+        ]
+      },
+      "Makabansa": {
+        "summary_markdown": "# 🌟 Friday Review — Makabansa (Grade 2)\n\n- Tungkulin ng bata: kalinisan, paggalang, pagsunod, pagtulong, pag-aalaga sa halaman at hayop\n- Kapag lahat ay tumutupad, maayos ang komunidad\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Saan dapat itapon ang basura?",
+            "options": [
+              "sa basurahan",
+              "sa kalye",
+              "sa ilog"
+            ],
+            "correct_answer": "sa basurahan"
+          },
+          {
+            "question": "Alin ang paggalang sa kapitbahay?",
+            "options": [
+              "pagbati sa kanila",
+              "pag-iingay sa gabi",
+              "pagtapon ng basura sa bakuran nila"
+            ],
+            "correct_answer": "pagbati sa kanila"
+          },
+          {
+            "question": "Alin ang pagtulong sa komunidad?",
+            "options": [
+              "Sumali sa paglilinis",
+              "Magkalat sa plaza",
+              "Sirain ang upuan sa parke"
+            ],
+            "correct_answer": "Sumali sa paglilinis"
+          },
+          {
+            "question": "Ano ang dapat gawin sa halaman sa parke?",
+            "options": [
+              "alagaan",
+              "pitasin lahat",
+              "tapakan"
+            ],
+            "correct_answer": "alagaan"
+          },
+          {
+            "question": "Sino ang may tungkulin na panatilihing malinis ang komunidad?",
+            "options": [
+              "lahat ng tao",
+              "basurero lang",
+              "kapitan lang"
+            ],
+            "correct_answer": "lahat ng tao"
+          },
+          {
+            "question": "Alin ang pagsunod sa batas?",
+            "options": [
+              "Tumawid sa pedestrian lane",
+              "Tumawid kahit pula ang ilaw",
+              "Umakyat sa bakod"
+            ],
+            "correct_answer": "Tumawid sa pedestrian lane"
+          },
+          {
+            "question": "May nahulog na barya ang matanda. Ano ang gagawin mo?",
+            "options": [
+              "Pulutin at ibalik",
+              "Itago sa bulsa",
+              "Tumakbo palayo"
+            ],
+            "correct_answer": "Pulutin at ibalik"
+          },
+          {
+            "question": "Alin ang HINDI tungkulin ng bata sa komunidad?",
+            "options": [
+              "Pagbato sa mga hayop",
+              "Pagtulong sa iba",
+              "Paggalang sa matatanda"
+            ],
+            "correct_answer": "Pagbato sa mga hayop"
+          },
+          {
+            "question": "Ano ang komunidad?",
+            "options": [
+              "lugar kung saan magkakasamang nakatira ang mga tao",
+              "isang laruan",
+              "isang uri ng pagkain"
+            ],
+            "correct_answer": "lugar kung saan magkakasamang nakatira ang mga tao"
+          },
+          {
+            "question": "Paano makatutulong ang bata sa tahimik na gabi sa komunidad?",
+            "options": [
+              "Huwag mag-ingay",
+              "Magpatugtog nang malakas",
+              "Sumigaw sa labas"
+            ],
+            "correct_answer": "Huwag mag-ingay"
+          },
+          {
+            "question": "Bakit mahalaga ang tungkulin ng bata?",
+            "options": [
+              "Bahagi rin siya ng komunidad",
+              "Wala siyang silbi",
+              "Matatanda lang ang mahalaga",
+              "Para lang may gawin siya kapag walang pasok"
+            ],
+            "correct_answer": "Bahagi rin siya ng komunidad"
+          },
+          {
+            "question": "May pusang naiipit sa bakod. Ano ang mabuting gawin?",
+            "options": [
+              "Tumawag ng nakatatanda para tumulong",
+              "Pagtawanan ang pusa",
+              "Batuhin ang pusa"
+            ],
+            "correct_answer": "Tumawag ng nakatatanda para tumulong"
+          }
+        ]
+      },
+      "Computer": {
+        "summary_markdown": "# 🌟 Friday Review — Computer (Grade 2)\n\n- Keep your **password** secret, share only with parents\n- Make it **strong**: long, letters + numbers, not your name or birthday\n- **Log out** on shared devices\n\nStay safe! 🌟",
+        "quiz": [
+          {
+            "question": "Who should know your password?",
+            "options": [
+              "you and your parents",
+              "all your classmates",
+              "anyone who asks",
+              "the people who play games with you online"
+            ],
+            "correct_answer": "you and your parents"
+          },
+          {
+            "question": "Which password is the WEAKEST?",
+            "options": [
+              "1111",
+              "Sun5Tree8",
+              "Blue4Fish9"
+            ],
+            "correct_answer": "1111"
+          },
+          {
+            "question": "What should a strong password have?",
+            "options": [
+              "letters and numbers",
+              "only your name",
+              "only one letter"
+            ],
+            "correct_answer": "letters and numbers"
+          },
+          {
+            "question": "What do you do after using the school computer?",
+            "options": [
+              "log out",
+              "leave your account open",
+              "write your password on the desk"
+            ],
+            "correct_answer": "log out"
+          },
+          {
+            "question": "Is your birthday a good password?",
+            "options": [
+              "no",
+              "yes",
+              "only for games"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "A message says, \"Tell me your password and I'll give you coins.\" What do you do?",
+            "options": [
+              "Don't answer and tell a grown-up",
+              "Send your password",
+              "Ask for more coins"
+            ],
+            "correct_answer": "Don't answer and tell a grown-up"
+          },
+          {
+            "question": "Why do we keep passwords secret?",
+            "options": [
+              "So no one else can open our account",
+              "So we can forget them",
+              "So they look nice",
+              "So we can share them with our classmates later"
+            ],
+            "correct_answer": "So no one else can open our account"
+          },
+          {
+            "question": "Which is a strong password?",
+            "options": [
+              "Kite9Rain2Ball",
+              "abc",
+              "mina",
+              "0000"
+            ],
+            "correct_answer": "Kite9Rain2Ball"
+          },
+          {
+            "question": "Your best friend says, \"Let's share passwords!\" What do you say?",
+            "options": [
+              "No thanks, passwords are secret.",
+              "Sure, here's mine!",
+              "Let's post them online!"
+            ],
+            "correct_answer": "No thanks, passwords are secret."
+          },
+          {
+            "question": "Where should you NOT write your password?",
+            "options": [
+              "on a sticky note on the screen",
+              "nowhere, keep it in your head",
+              "only where your parent keeps it safe"
+            ],
+            "correct_answer": "on a sticky note on the screen"
+          },
+          {
+            "question": "A password is like a key. What does it lock?",
+            "options": [
+              "your account",
+              "your bedroom door",
+              "your lunch box"
+            ],
+            "correct_answer": "your account"
+          },
+          {
+            "question": "You think someone knows your password. What should you do?",
+            "options": [
+              "Tell a parent and change it",
+              "Do nothing",
+              "Tell more people",
+              "Wait and hope that nothing bad happens later"
+            ],
+            "correct_answer": "Tell a parent and change it"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 2)\n\n- Palakaibigan: bumati, ngumiti, isali ang iba, magbahagi, magpasalamat, maghintay ng pagkakataon\n- Saya ng pagdiriwang = pagsasama-sama at pagbabahagi\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang gagawin mo sa batang mag-isa sa kaarawan?",
+            "options": [
+              "Kaibiganin siya",
+              "Iwasan siya",
+              "Pagtawanan siya"
+            ],
+            "correct_answer": "Kaibiganin siya"
+          },
+          {
+            "question": "Ano ang sasabihin mo paglabas mo sa handaan?",
+            "options": [
+              "Salamat po!",
+              "Ang konti ng pagkain.",
+              "Ayoko na rito."
+            ],
+            "correct_answer": "Salamat po!"
+          },
+          {
+            "question": "Alin ang palakaibigan sa Pasko?",
+            "options": [
+              "Batiin ng Maligayang Pasko ang lahat",
+              "Huwag kausapin ang iba",
+              "Itago ang regalo sa iba",
+              "Manood ng TV nang mag-isa sa kuwarto buong gabi"
+            ],
+            "correct_answer": "Batiin ng Maligayang Pasko ang lahat"
+          },
+          {
+            "question": "Nanalo ang kaibigan mo sa palaro. Ano ang gagawin mo?",
+            "options": [
+              "Batiin siya",
+              "Magalit sa kaniya",
+              "Agawin ang premyo"
+            ],
+            "correct_answer": "Batiin siya"
+          },
+          {
+            "question": "May isang hiwa na lang ng keyk. Gusto rin ito ng pinsan mo. Ano ang gagawin mo?",
+            "options": [
+              "Hatiin at magbahagi",
+              "Kainin agad lahat",
+              "Itago ang keyk",
+              "Ibigay sa aso ang huling hiwa ng keyk"
+            ],
+            "correct_answer": "Hatiin at magbahagi"
+          },
+          {
+            "question": "Ano ang tawag sa pista, kaarawan at Pasko?",
+            "options": [
+              "pagdiriwang",
+              "pagsusulit",
+              "paglilinis",
+              "pagtulog"
+            ],
+            "correct_answer": "pagdiriwang"
+          },
+          {
+            "question": "Alin ang HINDI palakaibigan?",
+            "options": [
+              "Pagsisingit sa pila ng laro",
+              "Pagbati sa bisita",
+              "Pagbabahagi ng laruan"
+            ],
+            "correct_answer": "Pagsisingit sa pila ng laro"
+          },
+          {
+            "question": "Nahihiya ang bagong bata sa party. Ano ang mabuting gawin?",
+            "options": [
+              "Yayain siyang maglaro",
+              "Pagtawanan siya",
+              "Sabihing umalis siya",
+              "Hayaan siyang mag-isa hanggang umuwi siya"
+            ],
+            "correct_answer": "Yayain siyang maglaro"
+          },
+          {
+            "question": "Paano ka tutulong pagkatapos ng handaan?",
+            "options": [
+              "Tumulong magligpit",
+              "Umalis agad",
+              "Magkalat pa",
+              "Matulog na lang sa sofa habang naglilinis ang iba"
+            ],
+            "correct_answer": "Tumulong magligpit"
+          },
+          {
+            "question": "Ano ang ipinapakita ng batang nagbabahagi ng laruan?",
+            "options": [
+              "kabaitan",
+              "kadamutan",
+              "katamaran"
+            ],
+            "correct_answer": "kabaitan"
+          },
+          {
+            "question": "Bakit masaya ang pagdiriwang kapag palakaibigan ang lahat?",
+            "options": [
+              "Masaya ang lahat ng kasama",
+              "Mas marami ang away",
+              "Mas konti ang pagkain"
+            ],
+            "correct_answer": "Masaya ang lahat ng kasama"
+          },
+          {
+            "question": "May bisitang matanda sa pista. Paano mo siya babatiin?",
+            "options": [
+              "Magmano at magsabi ng magandang araw po",
+              "Huwag pansinin",
+              "Tawagin sa pangalan lang"
+            ],
+            "correct_answer": "Magmano at magsabi ng magandang araw po"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2285 @@
+{
+  "grade": 5,
+  "week_starting_date": "2027-01-24",
+  "days": {
+    "Monday": {
+      "English": {
+        "summary_markdown": "# 🎭 English — Personification in Texts About Culture\n\n**Personification** gives **human actions or feelings** to things that are **not human**. 🌬️\n\n## ✨ Examples\n- *The **wind whispered** through the bamboo.*\n- *The old **church watched** over the town.*\n- *The **drums called** the dancers to the plaza.*\n- *The **rice terraces smiled** under the morning sun.*\n\n## 🇵🇭 In Texts About Culture\nWriters use personification to make **festivals**, **places** and **traditions** feel **alive**.\n- *The **parol danced** in the December breeze.*\n\n## 🔍 How to Spot It\n1. Find the **non-human** thing (wind, drum, church)\n2. Check the **verb** or **feeling**. Can only people do it? (whisper, smile, call)\n3. If yes, it's **personification**!\n\n**Key words:** personification, figurative language, human qualities",
+        "quiz": [
+          {
+            "question": "What is personification?",
+            "options": [
+              "giving human actions to non-human things",
+              "comparing with like or as",
+              "repeating sounds",
+              "a word that sounds like its meaning"
+            ],
+            "correct_answer": "giving human actions to non-human things"
+          },
+          {
+            "question": "Which sentence uses personification?",
+            "options": [
+              "The wind whispered through the trees.",
+              "The wind was strong.",
+              "The wind blew at 20 kph.",
+              "The wind came from the cold north mountains."
+            ],
+            "correct_answer": "The wind whispered through the trees."
+          },
+          {
+            "question": "\"The drums called the dancers.\" What is being personified?",
+            "options": [
+              "drums",
+              "dancers",
+              "called",
+              "the plaza where the festival happened"
+            ],
+            "correct_answer": "drums"
+          },
+          {
+            "question": "\"The old church watched over the town.\" Which word shows a human action?",
+            "options": [
+              "watched",
+              "old",
+              "church",
+              "town"
+            ],
+            "correct_answer": "watched"
+          },
+          {
+            "question": "Which is NOT personification?",
+            "options": [
+              "The parol was bright.",
+              "The parol danced in the wind.",
+              "The parol winked at us.",
+              "The parol smiled at the children."
+            ],
+            "correct_answer": "The parol was bright."
+          },
+          {
+            "question": "Why do writers use personification in texts about festivals?",
+            "options": [
+              "to make them feel alive",
+              "to give exact numbers",
+              "to make them boring",
+              "to list every date and place in order"
+            ],
+            "correct_answer": "to make them feel alive"
+          },
+          {
+            "question": "\"The rice terraces smiled under the sun.\" Can rice terraces really smile?",
+            "options": [
+              "No, it is personification",
+              "Yes, every morning",
+              "Yes, when it rains",
+              "Only during the harvest festival in Banaue"
+            ],
+            "correct_answer": "No, it is personification"
+          },
+          {
+            "question": "Complete with personification: \"The bells ___ the people to Simbang Gabi.\"",
+            "options": [
+              "invited",
+              "were",
+              "rang at 4 AM",
+              "were made of"
+            ],
+            "correct_answer": "invited"
+          },
+          {
+            "question": "Which shows a human FEELING given to a thing?",
+            "options": [
+              "The lonely jeepney waited.",
+              "The jeepney was red.",
+              "The jeepney stopped.",
+              "The jeepney had ten seats."
+            ],
+            "correct_answer": "The lonely jeepney waited."
+          },
+          {
+            "question": "\"The kulintang sang a happy tune.\" What does this mean?",
+            "options": [
+              "The kulintang made happy music.",
+              "The kulintang has a mouth.",
+              "A person named Kulintang sang.",
+              "The kulintang is broken."
+            ],
+            "correct_answer": "The kulintang made happy music."
+          },
+          {
+            "question": "What is the FIRST step in finding personification?",
+            "options": [
+              "find the non-human thing",
+              "count the words",
+              "look for like or as",
+              "read only the title and the last line"
+            ],
+            "correct_answer": "find the non-human thing"
+          },
+          {
+            "question": "Which is the best personification about the Sinulog festival?",
+            "options": [
+              "The streets of Cebu danced with joy.",
+              "The streets of Cebu were crowded.",
+              "The festival is in January.",
+              "Many people go to Sinulog every year."
+            ],
+            "correct_answer": "The streets of Cebu danced with joy."
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# ⚖️ Mathematics — Proportion\n\nLast week you learned **ratio**. A **proportion** says that **two ratios are equal**! 🟰\n\n## ✏️ Writing a Proportion\n**1 : 2 = 3 : 6** or **1/2 = 3/6**\n\n## ✅ Checking with Cross Products\nMultiply across. If the products are **equal**, it's a proportion.\n- 2/3 = 4/6 → 2 × 6 = **12**, 3 × 4 = **12** ✔️\n\n## 🔍 Finding the Missing Term\n3/4 = n/12\n- Cross multiply: 3 × 12 = 4 × n → 36 = 4n\n- n = 36 ÷ 4 = **9**\n\n## 🛒 Real Life\n2 pandesal cost ₱8. How much for 6?\n2/8 = 6/n → 2n = 48 → n = **₱24**\n\n**Key words:** proportion, cross products, missing term",
+        "visual_aid": {
+          "type": "steps",
+          "title": "Solve 3/4 = n/12",
+          "expression": "3/4 = n/12",
+          "steps": [
+            {
+              "label": "Cross multiply",
+              "detail": "3 × 12 = 4 × n"
+            },
+            {
+              "label": "Simplify",
+              "detail": "36 = 4n"
+            },
+            {
+              "label": "Divide",
+              "detail": "n = 36 ÷ 4 = 9"
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "question": "What is a proportion?",
+            "options": [
+              "two equal ratios",
+              "two different numbers",
+              "a kind of fraction",
+              "the sum of two ratios"
+            ],
+            "correct_answer": "two equal ratios"
+          },
+          {
+            "question": "Is 1/3 = 2/6 a proportion?",
+            "options": [
+              "yes",
+              "no",
+              "only if you add them",
+              "only on a calculator"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "What are the cross products of 2/5 = 4/10?",
+            "options": [
+              "20 and 20",
+              "8 and 50",
+              "6 and 15",
+              "10 and 4"
+            ],
+            "correct_answer": "20 and 20"
+          },
+          {
+            "question": "Is 3/4 = 6/9 a proportion?",
+            "options": [
+              "no",
+              "yes",
+              "always",
+              "only when simplified"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Find n: 1/2 = n/8",
+            "options": [
+              "4",
+              "2",
+              "6",
+              "16"
+            ],
+            "correct_answer": "4"
+          },
+          {
+            "question": "Find n: 2/3 = 6/n",
+            "options": [
+              "9",
+              "6",
+              "4",
+              "12"
+            ],
+            "correct_answer": "9"
+          },
+          {
+            "question": "Find n: 5/n = 10/14",
+            "options": [
+              "7",
+              "5",
+              "10",
+              "28"
+            ],
+            "correct_answer": "7"
+          },
+          {
+            "question": "3 pencils cost ₱15. How much do 6 pencils cost?",
+            "options": [
+              "₱30",
+              "₱18",
+              "₱45",
+              "₱20"
+            ],
+            "correct_answer": "₱30"
+          },
+          {
+            "question": "A car travels 60 km in 1 hour. How far in 3 hours at the same speed?",
+            "options": [
+              "180 km",
+              "63 km",
+              "120 km",
+              "20 km"
+            ],
+            "correct_answer": "180 km"
+          },
+          {
+            "question": "How do you check if two ratios form a proportion?",
+            "options": [
+              "compare the cross products",
+              "add all the numbers",
+              "compare only the tops",
+              "subtract the bottoms"
+            ],
+            "correct_answer": "compare the cross products"
+          },
+          {
+            "question": "4 eggs make 2 cakes. How many eggs for 5 cakes?",
+            "options": [
+              "10",
+              "8",
+              "9",
+              "20"
+            ],
+            "correct_answer": "10"
+          },
+          {
+            "question": "A map scale is 1 cm : 5 km. Two towns are 4 cm apart. How far are they really?",
+            "options": [
+              "20 km",
+              "9 km",
+              "5 km",
+              "1.25 km"
+            ],
+            "correct_answer": "20 km"
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Filipino": {
+        "summary_markdown": "# ⚖️ Filipino — Pang-uri: Pahambing na Magkatulad\n\nKapag **pantay** o **pareho** ang katangian ng dalawang bagay, ginagamit ang **pahambing na magkatulad**. 🟰\n\n## 🔤 Mga Panlapi at Salita\n- **kasing-** / **sing-** → *Kasingtaas ni Ben si Leo.*\n- **magkasing-** / **magsing-** → *Magkasingtaas sina Ben at Leo.*\n- **ga-** → *Gabundok ang labahin.*\n- **pareho** / **kapwa** → *Pareho silang matalino.*\n\n## ⚠️ Tandaan\n- **kasing-/sing-** → sinusundan ng **ni / ng** (*kasingganda **ni** Ana*)\n- **magkasing-/magsing-** → para sa **dalawang** pinaghahambing nang sabay (*magkasingganda **sina** Ana at Mia*)\n\n## 🆚 Iba sa Di-Magkatulad\n- Magkatulad: *kasinglaki*\n- Di-magkatulad: *mas malaki*, *higit na malaki*, *di-gaanong malaki*\n\n**Mahahalagang salita:** pahambing na magkatulad, kasing-, magkasing-, ga-",
+        "quiz": [
+          {
+            "question": "Kailan ginagamit ang pahambing na magkatulad?",
+            "options": [
+              "kapag pantay ang katangian",
+              "kapag mas mataas ang isa",
+              "kapag iisa lang ang bagay",
+              "kapag tanong ang pangungusap"
+            ],
+            "correct_answer": "kapag pantay ang katangian"
+          },
+          {
+            "question": "Alin ang panlapi ng pahambing na magkatulad?",
+            "options": [
+              "kasing-",
+              "pinaka-",
+              "napaka-",
+              "mas"
+            ],
+            "correct_answer": "kasing-"
+          },
+          {
+            "question": "\"___ ni Ana si Mia.\" (parehong maganda)",
+            "options": [
+              "Kasingganda",
+              "Mas maganda",
+              "Pinakamaganda",
+              "Napakaganda"
+            ],
+            "correct_answer": "Kasingganda"
+          },
+          {
+            "question": "\"___ sina Ben at Leo.\" (parehong matangkad)",
+            "options": [
+              "Magkasintangkad",
+              "Kasintangkad",
+              "Mas matangkad",
+              "Pinakamatangkad"
+            ],
+            "correct_answer": "Magkasintangkad"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"Gabundok ang labahin\"?",
+            "options": [
+              "napakarami ng labahin",
+              "may bundok sa bahay",
+              "malinis ang labahin",
+              "kaunti ang labahin"
+            ],
+            "correct_answer": "napakarami ng labahin"
+          },
+          {
+            "question": "Alin ang pahambing na DI-magkatulad?",
+            "options": [
+              "mas malaki",
+              "kasinglaki",
+              "magkasinglaki",
+              "singlaki"
+            ],
+            "correct_answer": "mas malaki"
+          },
+          {
+            "question": "Alin ang wastong pangungusap?",
+            "options": [
+              "Kasimbilis ni Lito si Carlo.",
+              "Kasimbilis sina Lito at Carlo.",
+              "Magkasimbilis ni Lito si Carlo.",
+              "Mas kasimbilis ni Lito si Carlo."
+            ],
+            "correct_answer": "Kasimbilis ni Lito si Carlo."
+          },
+          {
+            "question": "\"Pareho silang masipag.\" Anong uri ng paghahambing ito?",
+            "options": [
+              "magkatulad",
+              "di-magkatulad",
+              "pasukdol",
+              "lantay"
+            ],
+            "correct_answer": "magkatulad"
+          },
+          {
+            "question": "Buuin: \"Sintamis ng asukal ang mangga ___ Guimaras.\"",
+            "options": [
+              "ng",
+              "sina",
+              "mas",
+              "pinaka"
+            ],
+            "correct_answer": "ng"
+          },
+          {
+            "question": "Alin ang gumagamit ng \"magsing-\"?",
+            "options": [
+              "Magsinglaki ang dalawang bahay.",
+              "Singlaki ng bahay ang kotse.",
+              "Mas malaki ang bahay.",
+              "Napakalaki ng bahay."
+            ],
+            "correct_answer": "Magsinglaki ang dalawang bahay."
+          },
+          {
+            "question": "Ilang bagay ang karaniwang pinaghahambing sa pahambing na magkatulad?",
+            "options": [
+              "dalawa",
+              "isa",
+              "tatlo o higit pa",
+              "wala"
+            ],
+            "correct_answer": "dalawa"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"kasinglamig ng yelo\"?",
+            "options": [
+              "kasing-lamig ng yelo",
+              "mas mainit kaysa yelo",
+              "hindi malamig",
+              "ang yelo ay mainit"
+            ],
+            "correct_answer": "kasing-lamig ng yelo"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌧️ Science — Clouds and Precipitation\n\nLast week you learned how **condensation** makes clouds. Let's meet the **kinds of clouds** and the water that **falls** from them! ☁️\n\n## ☁️ Three Main Cloud Types\n- **Cirrus** — **thin**, **wispy**, very **high**; often fair weather\n- **Cumulus** — **puffy**, like **cotton**; fair weather (but can grow into storm clouds)\n- **Stratus** — **flat**, **gray** sheets, low; cloudy or drizzly days\n- **Cumulonimbus** — **tall**, dark **storm clouds**; thunder, lightning, heavy rain\n\n## 💧 Precipitation\nWater that **falls** from clouds:\n- **Rain** 🌧️\n- **Drizzle** (tiny drops)\n- **Hail** (balls of ice) 🧊\n- **Snow** (in cold countries) ❄️\n\n## 🔄 Why Does It Fall?\nTiny droplets **join** into bigger, **heavier** drops. When too heavy, they **fall**!\n\n**Key words:** cirrus, cumulus, stratus, cumulonimbus, precipitation, hail",
+        "quiz": [
+          {
+            "question": "What is precipitation?",
+            "options": [
+              "water falling from clouds",
+              "water going into the air",
+              "water in the ground",
+              "water in a river"
+            ],
+            "correct_answer": "water falling from clouds"
+          },
+          {
+            "question": "Which clouds are puffy like cotton?",
+            "options": [
+              "cumulus",
+              "cirrus",
+              "stratus",
+              "fog"
+            ],
+            "correct_answer": "cumulus"
+          },
+          {
+            "question": "Which clouds are thin, wispy and very high?",
+            "options": [
+              "cirrus",
+              "cumulus",
+              "stratus",
+              "cumulonimbus"
+            ],
+            "correct_answer": "cirrus"
+          },
+          {
+            "question": "Which clouds are flat, gray sheets?",
+            "options": [
+              "stratus",
+              "cirrus",
+              "cumulus",
+              "puffy white clouds on a sunny day"
+            ],
+            "correct_answer": "stratus"
+          },
+          {
+            "question": "Which clouds bring thunderstorms?",
+            "options": [
+              "cumulonimbus",
+              "cirrus",
+              "thin cumulus",
+              "high, wispy clouds on a fair day"
+            ],
+            "correct_answer": "cumulonimbus"
+          },
+          {
+            "question": "What is hail?",
+            "options": [
+              "balls of ice",
+              "tiny raindrops",
+              "fog",
+              "warm wind"
+            ],
+            "correct_answer": "balls of ice"
+          },
+          {
+            "question": "Why do raindrops fall?",
+            "options": [
+              "They get too heavy",
+              "The wind pushes them up",
+              "The sun pulls them",
+              "They become lighter than air"
+            ],
+            "correct_answer": "They get too heavy"
+          },
+          {
+            "question": "Which is a kind of precipitation?",
+            "options": [
+              "drizzle",
+              "dew",
+              "fog",
+              "steam"
+            ],
+            "correct_answer": "drizzle"
+          },
+          {
+            "question": "You see tall, dark clouds growing. What should you do?",
+            "options": [
+              "Go indoors",
+              "Fly a kite",
+              "Swim in the sea",
+              "Stand under a tall tree in an open field"
+            ],
+            "correct_answer": "Go indoors"
+          },
+          {
+            "question": "Which precipitation is common in the Philippines?",
+            "options": [
+              "rain",
+              "snow",
+              "sleet",
+              "blizzards"
+            ],
+            "correct_answer": "rain"
+          },
+          {
+            "question": "What usually comes with cirrus clouds?",
+            "options": [
+              "fair weather",
+              "heavy rain",
+              "hail",
+              "typhoons and thunder every hour"
+            ],
+            "correct_answer": "fair weather"
+          },
+          {
+            "question": "How do small cloud droplets become raindrops?",
+            "options": [
+              "They join together",
+              "They break apart",
+              "They freeze into rocks",
+              "They turn into dust"
+            ],
+            "correct_answer": "They join together"
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🤝 Araling Panlipunan — La Liga Filipina\n\nPagbalik ni **Rizal** sa Pilipinas, itinatag niya ang **La Liga Filipina**. 🇵🇭\n\n## 📅 Kailan at Saan?\n- **Hulyo 3, 1892**\n- Sa bahay ni **Doroteo Ongjunco** sa **Tondo, Maynila**\n\n## 🎯 Mga Layunin\n- **Pagkaisahin** ang buong kapuluan\n- **Tulungan** ang isa't isa sa oras ng pangangailangan\n- **Ipagtanggol** laban sa karahasan at kawalang-katarungan\n- Itaguyod ang **edukasyon**, **agrikultura** at **kalakalan**\n\n## ⚠️ Ano ang Nangyari?\n- **Hulyo 6, 1892** — **inaresto** si Rizal\n- **Ipinatapon** siya sa **Dapitan**, Zamboanga\n- Nahati ang Liga; ang ilang kasapi, kabilang si **Andres Bonifacio**, ay nagtatag ng **Katipunan** noong **Hulyo 7, 1892**\n\n**Mahahalagang salita:** La Liga Filipina, Dapitan, pagkakaisa, Katipunan",
+        "quiz": [
+          {
+            "question": "Sino ang nagtatag ng La Liga Filipina?",
+            "options": [
+              "José Rizal",
+              "Andres Bonifacio",
+              "Emilio Aguinaldo",
+              "Marcelo H. del Pilar"
+            ],
+            "correct_answer": "José Rizal"
+          },
+          {
+            "question": "Kailan itinatag ang La Liga Filipina?",
+            "options": [
+              "Hulyo 3, 1892",
+              "Hunyo 12, 1898",
+              "Agosto 23, 1896",
+              "Disyembre 30, 1896"
+            ],
+            "correct_answer": "Hulyo 3, 1892"
+          },
+          {
+            "question": "Saan itinatag ang La Liga Filipina?",
+            "options": [
+              "Tondo, Maynila",
+              "Dapitan",
+              "Calamba",
+              "Barcelona, Espanya"
+            ],
+            "correct_answer": "Tondo, Maynila"
+          },
+          {
+            "question": "Ano ang pangunahing layunin ng La Liga Filipina?",
+            "options": [
+              "pagkaisahin ang kapuluan",
+              "makipagdigma agad",
+              "magbenta ng aklat",
+              "magtayo ng simbahan"
+            ],
+            "correct_answer": "pagkaisahin ang kapuluan"
+          },
+          {
+            "question": "Saan ipinatapon si Rizal pagkatapos maaresto?",
+            "options": [
+              "Dapitan",
+              "Maynila",
+              "Hong Kong",
+              "Barcelona"
+            ],
+            "correct_answer": "Dapitan"
+          },
+          {
+            "question": "Ilang araw matapos itatag ang Liga inaresto si Rizal?",
+            "options": [
+              "3 araw",
+              "1 taon",
+              "1 buwan",
+              "10 taon"
+            ],
+            "correct_answer": "3 araw"
+          },
+          {
+            "question": "Anong samahan ang itinatag pagkatapos mahati ang Liga?",
+            "options": [
+              "Katipunan",
+              "La Solidaridad",
+              "Propaganda",
+              "Diariong Tagalog"
+            ],
+            "correct_answer": "Katipunan"
+          },
+          {
+            "question": "Sino ang kasapi ng Liga na nagtatag ng Katipunan?",
+            "options": [
+              "Andres Bonifacio",
+              "Graciano López Jaena",
+              "Juan Luna",
+              "Apolinario Mabini"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Alin ang layunin ng Liga na tungkol sa pagtutulungan?",
+            "options": [
+              "tulungan ang isa't isa",
+              "makipag-away",
+              "magtago ng yaman sa ibang bansa",
+              "iwasan ang kapwa"
+            ],
+            "correct_answer": "tulungan ang isa't isa"
+          },
+          {
+            "question": "Bakit natakot ang mga Espanyol sa La Liga Filipina?",
+            "options": [
+              "Baka magkaisa at lumaban ang mga Pilipino",
+              "Masyadong maliit ito",
+              "Wala itong kasapi",
+              "Nagbebenta ito ng pagkain"
+            ],
+            "correct_answer": "Baka magkaisa at lumaban ang mga Pilipino"
+          },
+          {
+            "question": "Saang lalawigan matatagpuan ang Dapitan?",
+            "options": [
+              "Zamboanga",
+              "Laguna",
+              "Cavite",
+              "Ilocos"
+            ],
+            "correct_answer": "Zamboanga"
+          },
+          {
+            "question": "Ano ang aral na makukuha natin sa La Liga Filipina?",
+            "options": [
+              "Mahalaga ang pagkakaisa",
+              "Mas mabuti ang mag-isa",
+              "Huwag tumulong sa iba kahit kailangan nila",
+              "Kalimutan ang bayan"
+            ],
+            "correct_answer": "Mahalaga ang pagkakaisa"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🏁 EPP (ICT) — Block Categories: Events and Motion\n\nLast week you met block coding. Now let's look closely at two block groups: **Events** and **Motion**! 🧩\n\n## 🟨 Events (yellow blocks)\nThey **start** your scripts.\n- **when green flag clicked**\n- **when [space] key pressed**\n- **when this sprite clicked**\n\n## 🟦 Motion (blue blocks)\nThey **move** the sprite.\n- **move (10) steps**\n- **turn ↻ (15) degrees** / **turn ↺ (15) degrees**\n- **go to x: () y: ()** — jump to a spot\n- **glide (1) secs to x: () y: ()** — move smoothly\n- **point in direction (90)** — 90 = right, −90 = left, 0 = up, 180 = down\n\n## 🎮 Example: Arrow Key Control\n*when [right arrow] key pressed → point in direction 90 → move 10 steps*\n\n**Key words:** Events, Motion, x and y, glide, direction, key pressed",
+        "quiz": [
+          {
+            "question": "What do Events blocks do?",
+            "options": [
+              "start scripts",
+              "change colors",
+              "play sounds",
+              "store numbers"
+            ],
+            "correct_answer": "start scripts"
+          },
+          {
+            "question": "What do Motion blocks do?",
+            "options": [
+              "move the sprite",
+              "start the program",
+              "show speech bubbles",
+              "save the project"
+            ],
+            "correct_answer": "move the sprite"
+          },
+          {
+            "question": "Which is an Events block?",
+            "options": [
+              "when space key pressed",
+              "move 10 steps",
+              "turn 15 degrees",
+              "glide 1 secs to x: 0 y: 0"
+            ],
+            "correct_answer": "when space key pressed"
+          },
+          {
+            "question": "Which block moves the sprite smoothly to a spot?",
+            "options": [
+              "glide",
+              "go to",
+              "when clicked",
+              "say"
+            ],
+            "correct_answer": "glide"
+          },
+          {
+            "question": "In \"point in direction\", what does 90 mean?",
+            "options": [
+              "right",
+              "left",
+              "up",
+              "down"
+            ],
+            "correct_answer": "right"
+          },
+          {
+            "question": "What does \"point in direction -90\" mean?",
+            "options": [
+              "left",
+              "right",
+              "up",
+              "down"
+            ],
+            "correct_answer": "left"
+          },
+          {
+            "question": "Which block makes the sprite jump instantly to a spot?",
+            "options": [
+              "go to x: y:",
+              "glide",
+              "move 10 steps",
+              "turn 15 degrees"
+            ],
+            "correct_answer": "go to x: y:"
+          },
+          {
+            "question": "You want the sprite to move when it is clicked. Which block starts the script?",
+            "options": [
+              "when this sprite clicked",
+              "when green flag clicked",
+              "move 10 steps",
+              "point in direction 90"
+            ],
+            "correct_answer": "when this sprite clicked"
+          },
+          {
+            "question": "What color are Events blocks in Scratch?",
+            "options": [
+              "yellow",
+              "blue",
+              "purple",
+              "green"
+            ],
+            "correct_answer": "yellow"
+          },
+          {
+            "question": "To make a sprite face up, which direction do you use?",
+            "options": [
+              "0",
+              "90",
+              "180",
+              "-90"
+            ],
+            "correct_answer": "0"
+          },
+          {
+            "question": "Which script moves the sprite right with the right arrow key?",
+            "options": [
+              "when right arrow pressed → point 90 → move 10",
+              "when right arrow pressed → point -90 → move 10",
+              "when green flag clicked → say Hi",
+              "when space pressed → turn 180"
+            ],
+            "correct_answer": "when right arrow pressed → point 90 → move 10"
+          },
+          {
+            "question": "What do x and y tell in \"go to x: y:\"?",
+            "options": [
+              "the position on the stage",
+              "the size of the sprite",
+              "the sprite's color",
+              "the sound volume"
+            ],
+            "correct_answer": "the position on the stage"
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🪑 EPP (IA) — Pagkukumpuni ng Kagamitang Kahoy\n\nMay sirang **upuan** o **mesa**? Huwag agad itapon. **Kumpunihin** natin! 🔨\n\n## 🔍 Karaniwang Sira\n- **Maluwag** na paa o hawakan\n- **Natanggal** na pako o turnilyo\n- **Gasgas** o **lumang pintura**\n- **Bitak** sa kahoy\n\n## 🛠️ Mga Hakbang\n1. **Suriin** kung ano ang sira\n2. **Ihanda** ang kasangkapan at materyales (martilyo, pako, turnilyo, pandikit, liha)\n3. **Kumpunihin**: higpitan ang turnilyo, palitan ang pako, lagyan ng **wood glue** ang bitak at **ipitin** (clamp)\n4. **Lihain** ang magaspang na bahagi\n5. **Pinturahan** o **barnisan** kung kailangan\n\n## ⚠️ Kaligtasan\n- Magsuot ng **gwantes** at **goggles**\n- Gumawa sa lugar na may **sapat na hangin** kapag nagpipintura\n\n**Mahahalagang salita:** pagkukumpuni, wood glue, liha, barnis, clamp",
+        "quiz": [
+          {
+            "question": "Ano ang unang hakbang sa pagkukumpuni?",
+            "options": [
+              "suriin ang sira",
+              "pinturahan agad",
+              "itapon ang sira",
+              "bumili ng bago"
+            ],
+            "correct_answer": "suriin ang sira"
+          },
+          {
+            "question": "Maluwag ang turnilyo ng upuan. Ano ang gagawin?",
+            "options": [
+              "higpitan ito",
+              "tanggalin lahat",
+              "pinturahan ito",
+              "basain ito"
+            ],
+            "correct_answer": "higpitan ito"
+          },
+          {
+            "question": "Ano ang ginagamit sa bitak ng kahoy?",
+            "options": [
+              "wood glue",
+              "tubig",
+              "sabon",
+              "asin"
+            ],
+            "correct_answer": "wood glue"
+          },
+          {
+            "question": "Ano ang gamit ng liha?",
+            "options": [
+              "pakinisin ang kahoy",
+              "magpako",
+              "magsukat",
+              "magputol"
+            ],
+            "correct_answer": "pakinisin ang kahoy"
+          },
+          {
+            "question": "Ano ang gamit ng clamp?",
+            "options": [
+              "ipitin habang natutuyo ang pandikit",
+              "magpako",
+              "magpinta",
+              "magsukat ng haba at lapad ng tabla ng mesa"
+            ],
+            "correct_answer": "ipitin habang natutuyo ang pandikit"
+          },
+          {
+            "question": "Ano ang ipinapahid para kuminang at maprotektahan ang kahoy?",
+            "options": [
+              "barnis",
+              "tubig",
+              "langis ng niyog",
+              "harina"
+            ],
+            "correct_answer": "barnis"
+          },
+          {
+            "question": "Bakit nagsusuot ng goggles?",
+            "options": [
+              "para maprotektahan ang mata",
+              "para gumanda",
+              "para makakita sa dilim habang nagkukumpuni",
+              "para hindi mapagod"
+            ],
+            "correct_answer": "para maprotektahan ang mata"
+          },
+          {
+            "question": "Saan dapat magpinta?",
+            "options": [
+              "sa lugar na may sapat na hangin",
+              "sa saradong kuwarto",
+              "sa ilalim ng kama",
+              "sa loob ng aparador na nakasara ang pinto"
+            ],
+            "correct_answer": "sa lugar na may sapat na hangin"
+          },
+          {
+            "question": "Bakit mabuting kumpunihin ang lumang upuan?",
+            "options": [
+              "nakatitipid at nakababawas ng basura",
+              "mas mahal ito",
+              "mas maraming basura sa bahay at sa kalye",
+              "walang dahilan"
+            ],
+            "correct_answer": "nakatitipid at nakababawas ng basura"
+          },
+          {
+            "question": "Natanggal ang pako ng mesa. Ano ang gagawin?",
+            "options": [
+              "palitan ng bagong pako",
+              "iwan na lang",
+              "lagyan ng makapal na tape sa paligid",
+              "itapon ang mesa"
+            ],
+            "correct_answer": "palitan ng bagong pako"
+          },
+          {
+            "question": "Ano ang gagawin pagkatapos lihain ang kahoy?",
+            "options": [
+              "pinturahan o barnisan",
+              "basain ng tubig",
+              "ilagay sa araw nang isang buwan",
+              "lagyan ng putik"
+            ],
+            "correct_answer": "pinturahan o barnisan"
+          },
+          {
+            "question": "Alin ang tamang pagkakasunod?",
+            "options": [
+              "suriin, ihanda, kumpunihin, lihain, pinturahan",
+              "pinturahan, suriin, lihain",
+              "lihain, itapon, bumili",
+              "kumpunihin, suriin, ihanda"
+            ],
+            "correct_answer": "suriin, ihanda, kumpunihin, lihain, pinturahan"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 😊 GMRC — Pagiging Masayahin sa Kapitbahay\n\nAng **masayahing** tao ay nagdadala ng **ngiti** at **saya** sa paligid! 🌞\n\n## 🌈 Paano Maging Masayahin sa Kapitbahay?\n- **Ngumiti** at **bumati** nang masigla\n- **Makipagkuwentuhan** nang magalang\n- **Magpasalamat** sa kanilang tulong\n- **Makisali** sa mga gawain ng pamayanan (paglilinis, pista)\n- **Magbigay ng papuri**: *\"Ang ganda po ng halaman ninyo!\"*\n- **Iwasan** ang pagrereklamo at tsismis\n\n## 💡 Bakit Mahalaga?\n- Nakakahawa ang **saya**\n- Nagiging **magaan** ang samahan\n- Mas **madaling magtulungan**\n\n**Mahahalagang salita:** masayahin, ngiti, papuri, tsismis, pakikisama",
+        "quiz": [
+          {
+            "question": "Ano ang katangian ng masayahing kapitbahay?",
+            "options": [
+              "nakangiti at magiliw",
+              "laging nakasimangot",
+              "laging nagrereklamo",
+              "laging nagtsitsismis"
+            ],
+            "correct_answer": "nakangiti at magiliw"
+          },
+          {
+            "question": "Nakita mo ang kapitbahay sa umaga. Ano ang gagawin mo?",
+            "options": [
+              "Ngumiti at bumati",
+              "Iwasan",
+              "Sumimangot",
+              "Magkunwaring hindi nakita"
+            ],
+            "correct_answer": "Ngumiti at bumati"
+          },
+          {
+            "question": "Alin ang magandang papuri sa kapitbahay?",
+            "options": [
+              "\"Ang ganda po ng halaman ninyo!\"",
+              "\"Ang pangit ng bahay ninyo.\"",
+              "\"Ang ingay ninyo.\"",
+              "\"Bakit ganyan ang suot mo?\""
+            ],
+            "correct_answer": "\"Ang ganda po ng halaman ninyo!\""
+          },
+          {
+            "question": "Ano ang dapat iwasan para manatiling masaya ang samahan?",
+            "options": [
+              "tsismis",
+              "ngiti",
+              "pagbati",
+              "pagpapasalamat"
+            ],
+            "correct_answer": "tsismis"
+          },
+          {
+            "question": "May paglilinis sa kalye ninyo. Ano ang gagawin mo?",
+            "options": [
+              "Makisali nang masaya",
+              "Magreklamo",
+              "Magtago sa bahay",
+              "Panoorin lang sila mula sa bintana"
+            ],
+            "correct_answer": "Makisali nang masaya"
+          },
+          {
+            "question": "Tinulungan ka ng kapitbahay. Ano ang sasabihin mo?",
+            "options": [
+              "\"Salamat po!\"",
+              "Wala",
+              "\"Bakit mo ginawa?\"",
+              "\"Kulang pa iyan.\""
+            ],
+            "correct_answer": "\"Salamat po!\""
+          },
+          {
+            "question": "Bakit sinasabing nakakahawa ang saya?",
+            "options": [
+              "Napapangiti rin ang iba",
+              "Nagkakasakit ang iba dahil sa ingay",
+              "Nalulungkot ang iba",
+              "Nagagalit ang iba"
+            ],
+            "correct_answer": "Napapangiti rin ang iba"
+          },
+          {
+            "question": "Alin ang HINDI masayahing gawi?",
+            "options": [
+              "Laging magreklamo sa kapitbahay",
+              "Bumati nang masigla",
+              "Ngumiti",
+              "Magpasalamat"
+            ],
+            "correct_answer": "Laging magreklamo sa kapitbahay"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng masayahing kapitbahay?",
+            "options": [
+              "magaan ang samahan",
+              "maraming away",
+              "walang nag-uusap sa buong kalye",
+              "takot ang lahat"
+            ],
+            "correct_answer": "magaan ang samahan"
+          },
+          {
+            "question": "May pista sa barangay. Paano ka magiging masayahing kasapi?",
+            "options": [
+              "Tumulong sa paghahanda nang nakangiti",
+              "Magreklamo sa ingay",
+              "Huwag lumabas ng bahay",
+              "Pagtawanan ang mga sumasayaw"
+            ],
+            "correct_answer": "Tumulong sa paghahanda nang nakangiti"
+          },
+          {
+            "question": "May nalungkot na kapitbahay. Ano ang mabuting gawin?",
+            "options": [
+              "Kumustahin at pasayahin siya",
+              "Pagtawanan siya",
+              "Ikuwento sa iba ang problema niya",
+              "Huwag pansinin"
+            ],
+            "correct_answer": "Kumustahin at pasayahin siya"
+          },
+          {
+            "question": "Anong pagpapahalaga ang masayahing pakikisama?",
+            "options": [
+              "pakikipagkapwa",
+              "pagkamakasarili",
+              "katamaran",
+              "pagmamataas"
+            ],
+            "correct_answer": "pakikipagkapwa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🎨 MAPEH (Arts) — Visual Arts of the Colonial Period\n\nDuring the **Spanish period**, art in the Philippines changed a lot! ⛪\n\n## ⛪ Architecture\n- **Stone churches** (like **Paoay Church** in Ilocos Norte and **Baclayon Church** in Bohol)\n- **Bahay na bato** — stone on the ground floor, wood on top, with **capiz** shell windows\n\n## 🖼️ Painting\n- At first, paintings were mostly **religious** (saints, the Virgin Mary)\n- Later, artists painted **portraits** and **landscapes**\n- Famous painters: **Damián Domingo** (\"Father of Philippine Painting\"), **Juan Luna** (*Spoliarium*), **Félix Resurrección Hidalgo**\n\n## 🗿 Sculpture\n- **Santos** carved from wood (the carver is called a **santero**)\n- **Retablo** — a decorated altar wall in a church\n\n**Key words:** bahay na bato, stone church, santo, retablo, Spoliarium",
+        "quiz": [
+          {
+            "question": "What was the most common subject of early Spanish-period paintings?",
+            "options": [
+              "religious figures",
+              "superheroes",
+              "cars",
+              "computers"
+            ],
+            "correct_answer": "religious figures"
+          },
+          {
+            "question": "Who is called the \"Father of Philippine Painting\"?",
+            "options": [
+              "Damián Domingo",
+              "Juan Luna",
+              "Fernando Amorsolo",
+              "José Rizal"
+            ],
+            "correct_answer": "Damián Domingo"
+          },
+          {
+            "question": "Who painted the Spoliarium?",
+            "options": [
+              "Juan Luna",
+              "Damián Domingo",
+              "Félix Hidalgo",
+              "Botong Francisco"
+            ],
+            "correct_answer": "Juan Luna"
+          },
+          {
+            "question": "What is a bahay na bato?",
+            "options": [
+              "stone below, wood above",
+              "a house made of ice",
+              "a house made of bamboo and nipa only",
+              "a house made of paper"
+            ],
+            "correct_answer": "stone below, wood above"
+          },
+          {
+            "question": "What material was used for bahay na bato windows?",
+            "options": [
+              "capiz shells",
+              "plastic",
+              "bricks",
+              "iron sheets"
+            ],
+            "correct_answer": "capiz shells"
+          },
+          {
+            "question": "What do we call a carver of saint statues?",
+            "options": [
+              "santero",
+              "painter",
+              "blacksmith",
+              "farmer"
+            ],
+            "correct_answer": "santero"
+          },
+          {
+            "question": "What is a retablo?",
+            "options": [
+              "a decorated altar wall",
+              "a kind of food",
+              "a dance",
+              "a song"
+            ],
+            "correct_answer": "a decorated altar wall"
+          },
+          {
+            "question": "Where is Paoay Church?",
+            "options": [
+              "Ilocos Norte",
+              "Bohol",
+              "Cebu",
+              "Davao"
+            ],
+            "correct_answer": "Ilocos Norte"
+          },
+          {
+            "question": "What material were most santos carved from?",
+            "options": [
+              "wood",
+              "plastic",
+              "rubber",
+              "paper"
+            ],
+            "correct_answer": "wood"
+          },
+          {
+            "question": "Why were many stone churches built during the Spanish period?",
+            "options": [
+              "to spread Christianity",
+              "to be shopping malls",
+              "to be dance schools for children",
+              "to park cars"
+            ],
+            "correct_answer": "to spread Christianity"
+          },
+          {
+            "question": "How can we take care of old churches and stone houses?",
+            "options": [
+              "Don't write on or damage them",
+              "Write our names on the walls",
+              "Take the stones home as souvenirs",
+              "Remove the capiz windows"
+            ],
+            "correct_answer": "Don't write on or damage them"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "Juan Luna — Spoliarium",
+              "Damián Domingo — Spoliarium",
+              "santero — landscape painter",
+              "retablo — bahay na bato"
+            ],
+            "correct_answer": "Juan Luna — Spoliarium"
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "English": {
+        "summary_markdown": "# 🌟 Friday Review — English (Grade 5)\n\n- **Personification** = human actions or feelings given to non-human things\n- Find the thing → check the verb or feeling → only people do it? → personification!\n- It makes culture, places and festivals feel **alive**\n\nGreat work! 🌟",
+        "quiz": [
+          {
+            "question": "Which sentence uses personification?",
+            "options": [
+              "The sun hugged the fields.",
+              "The sun was hot.",
+              "The sun rose at six in the morning today.",
+              "The sun is a star."
+            ],
+            "correct_answer": "The sun hugged the fields."
+          },
+          {
+            "question": "\"The bamboo sang in the wind.\" What is personified?",
+            "options": [
+              "bamboo",
+              "wind",
+              "sang",
+              "the forest where the bamboo grows"
+            ],
+            "correct_answer": "bamboo"
+          },
+          {
+            "question": "Which word gives a human action in \"The waves clapped on the shore\"?",
+            "options": [
+              "clapped",
+              "waves",
+              "shore",
+              "the"
+            ],
+            "correct_answer": "clapped"
+          },
+          {
+            "question": "Which is NOT personification?",
+            "options": [
+              "The fiesta was in May.",
+              "The fiesta woke the sleepy town.",
+              "The banderitas waved hello.",
+              "The town laughed all night."
+            ],
+            "correct_answer": "The fiesta was in May."
+          },
+          {
+            "question": "Complete with personification: \"The old ancestral house ___ stories of the past.\"",
+            "options": [
+              "told",
+              "had",
+              "was near",
+              "was built in"
+            ],
+            "correct_answer": "told"
+          },
+          {
+            "question": "What does \"The volcano slept for a hundred years\" mean?",
+            "options": [
+              "It did not erupt",
+              "It closed its eyes",
+              "It had a bed",
+              "It snored loudly"
+            ],
+            "correct_answer": "It did not erupt"
+          },
+          {
+            "question": "Which human FEELING is given in \"The angry storm hit the town\"?",
+            "options": [
+              "angry",
+              "storm",
+              "hit",
+              "town"
+            ],
+            "correct_answer": "angry"
+          },
+          {
+            "question": "Why is personification called figurative language?",
+            "options": [
+              "It is not meant literally",
+              "It uses numbers",
+              "It is always true",
+              "It is only used in science books and reports"
+            ],
+            "correct_answer": "It is not meant literally"
+          },
+          {
+            "question": "Which is the best personification about the Ati-Atihan?",
+            "options": [
+              "The drums of Kalibo shouted with joy.",
+              "Ati-Atihan is in Aklan.",
+              "It is held in January.",
+              "Many tourists visit it."
+            ],
+            "correct_answer": "The drums of Kalibo shouted with joy."
+          },
+          {
+            "question": "\"The moon peeked through the clouds.\" What human action is shown?",
+            "options": [
+              "peeked",
+              "moon",
+              "clouds",
+              "through"
+            ],
+            "correct_answer": "peeked"
+          },
+          {
+            "question": "Which of these can ONLY people do?",
+            "options": [
+              "whisper",
+              "fall",
+              "shine",
+              "blow"
+            ],
+            "correct_answer": "whisper"
+          },
+          {
+            "question": "How does personification help readers?",
+            "options": [
+              "It makes writing vivid",
+              "It makes writing shorter",
+              "It hides meaning",
+              "It adds numbers"
+            ],
+            "correct_answer": "It makes writing vivid"
+          }
+        ]
+      },
+      "Mathematics": {
+        "summary_markdown": "# 🌟 Friday Review — Mathematics (Grade 5)\n\n- **Proportion** = two equal ratios (1/2 = 3/6)\n- Check: **cross products** are equal\n- Missing term: cross multiply, then divide\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Is 2/4 = 3/6 a proportion?",
+            "options": [
+              "yes",
+              "no",
+              "only if simplified",
+              "only in word problems"
+            ],
+            "correct_answer": "yes"
+          },
+          {
+            "question": "Is 2/5 = 3/7 a proportion?",
+            "options": [
+              "no",
+              "yes",
+              "always",
+              "only if you add 1"
+            ],
+            "correct_answer": "no"
+          },
+          {
+            "question": "Find n: 1/4 = n/12",
+            "options": [
+              "3",
+              "4",
+              "8",
+              "48"
+            ],
+            "correct_answer": "3"
+          },
+          {
+            "question": "Find n: 3/5 = 9/n",
+            "options": [
+              "15",
+              "12",
+              "10",
+              "27"
+            ],
+            "correct_answer": "15"
+          },
+          {
+            "question": "Find n: n/6 = 10/12",
+            "options": [
+              "5",
+              "6",
+              "4",
+              "20"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "What are the cross products of 3/4 = 9/12?",
+            "options": [
+              "36 and 36",
+              "12 and 36",
+              "27 and 16",
+              "7 and 21"
+            ],
+            "correct_answer": "36 and 36"
+          },
+          {
+            "question": "5 notebooks cost ₱100. How much do 2 notebooks cost?",
+            "options": [
+              "₱40",
+              "₱20",
+              "₱50",
+              "₱200"
+            ],
+            "correct_answer": "₱40"
+          },
+          {
+            "question": "A recipe needs 2 cups rice for 4 people. How many cups for 10 people?",
+            "options": [
+              "5",
+              "4",
+              "8",
+              "20"
+            ],
+            "correct_answer": "5"
+          },
+          {
+            "question": "A jeep travels 30 km in 1 hour. How long to travel 90 km?",
+            "options": [
+              "3 hours",
+              "2 hours",
+              "30 hours",
+              "1 hour"
+            ],
+            "correct_answer": "3 hours"
+          },
+          {
+            "question": "Map scale 1 cm : 10 km. The real distance is 50 km. How far apart on the map?",
+            "options": [
+              "5 cm",
+              "50 cm",
+              "10 cm",
+              "500 cm"
+            ],
+            "correct_answer": "5 cm"
+          },
+          {
+            "question": "Which pair of ratios forms a proportion?",
+            "options": [
+              "4 : 6 and 6 : 9",
+              "4 : 6 and 6 : 8",
+              "2 : 3 and 3 : 2",
+              "1 : 5 and 2 : 5"
+            ],
+            "correct_answer": "4 : 6 and 6 : 9"
+          },
+          {
+            "question": "What do you do after cross multiplying to find n?",
+            "options": [
+              "divide",
+              "add",
+              "subtract",
+              "stop"
+            ],
+            "correct_answer": "divide"
+          }
+        ]
+      },
+      "Filipino": {
+        "summary_markdown": "# 🌟 Friday Review — Filipino (Grade 5)\n\n- Pahambing na **magkatulad**: kapag **pantay** ang katangian\n- **kasing-/sing-** + ni/ng · **magkasing-/magsing-** + sina/ang dalawa\n- **ga-** (gabundok) · **pareho, kapwa**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Alin ang pahambing na magkatulad?",
+            "options": [
+              "kasinlaki",
+              "mas malaki",
+              "pinakamalaki",
+              "napakalaki"
+            ],
+            "correct_answer": "kasinlaki"
+          },
+          {
+            "question": "\"___ ng kapatid niya si Rosa.\" (parehong mabait)",
+            "options": [
+              "Kasimbait",
+              "Mas mabait",
+              "Pinakamabait",
+              "Napakabait"
+            ],
+            "correct_answer": "Kasimbait"
+          },
+          {
+            "question": "\"___ ang dalawang puno.\" (parehong mataas)",
+            "options": [
+              "Magkasintaas",
+              "Kasintaas",
+              "Mas mataas",
+              "Pinakamataas"
+            ],
+            "correct_answer": "Magkasintaas"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"gabutil ng mais\"?",
+            "options": [
+              "kasinliit ng butil ng mais",
+              "kasinlaki ng bundok",
+              "kulay mais",
+              "maraming mais"
+            ],
+            "correct_answer": "kasinliit ng butil ng mais"
+          },
+          {
+            "question": "Alin ang wastong pangungusap?",
+            "options": [
+              "Magkasinghaba ang dalawang ilog.",
+              "Kasinghaba ang dalawang ilog.",
+              "Magkasinghaba ng ilog ang ilog.",
+              "Mas magkasinghaba ang ilog."
+            ],
+            "correct_answer": "Magkasinghaba ang dalawang ilog."
+          },
+          {
+            "question": "\"Kapwa sila mahusay sumayaw.\" Anong paghahambing ito?",
+            "options": [
+              "magkatulad",
+              "di-magkatulad",
+              "pasukdol",
+              "lantay"
+            ],
+            "correct_answer": "magkatulad"
+          },
+          {
+            "question": "Alin ang DI-magkatulad?",
+            "options": [
+              "higit na matalino",
+              "kasingtalino",
+              "magkasingtalino",
+              "singtalino"
+            ],
+            "correct_answer": "higit na matalino"
+          },
+          {
+            "question": "Buuin: \"Kasimputi ___ bulak ang ulap.\"",
+            "options": [
+              "ng",
+              "sina",
+              "mas",
+              "kay"
+            ],
+            "correct_answer": "ng"
+          },
+          {
+            "question": "Anong salita ang kasunod ng \"kasing-\" kapag tao ang pinaghahambingan?",
+            "options": [
+              "ni",
+              "sina",
+              "mga",
+              "ang mga"
+            ],
+            "correct_answer": "ni"
+          },
+          {
+            "question": "Alin ang tamang anyo para sa \"bilis\" (dalawang bagay nang sabay)?",
+            "options": [
+              "magkasimbilis",
+              "kasimbilis",
+              "pinakamabilis",
+              "napakabilis"
+            ],
+            "correct_answer": "magkasimbilis"
+          },
+          {
+            "question": "Ano ang kahulugan ng \"Singtigas ng bato ang ulo niya\"?",
+            "options": [
+              "matigas ang ulo niya",
+              "malambot ang ulo niya",
+              "may bato sa ulo niya",
+              "matalino siya"
+            ],
+            "correct_answer": "matigas ang ulo niya"
+          },
+          {
+            "question": "Bakit ginagamit ang pahambing na magkatulad?",
+            "options": [
+              "para ipakitang pantay ang katangian",
+              "para ipakitang mas mataas ang isa",
+              "para magtanong",
+              "para magbilang"
+            ],
+            "correct_answer": "para ipakitang pantay ang katangian"
+          }
+        ]
+      },
+      "Science": {
+        "summary_markdown": "# 🌟 Friday Review — Science (Grade 5)\n\n- **Cirrus**: thin, high · **Cumulus**: puffy · **Stratus**: flat gray · **Cumulonimbus**: storm\n- Precipitation: rain, drizzle, hail, snow\n- Droplets join → get heavy → fall\n\nGreat job! 🌟",
+        "quiz": [
+          {
+            "question": "Which cloud looks like a tall tower and brings storms?",
+            "options": [
+              "cumulonimbus",
+              "cirrus",
+              "stratus",
+              "small puffy cumulus"
+            ],
+            "correct_answer": "cumulonimbus"
+          },
+          {
+            "question": "Which clouds look like feathers high in the sky?",
+            "options": [
+              "cirrus",
+              "stratus",
+              "cumulonimbus",
+              "fog"
+            ],
+            "correct_answer": "cirrus"
+          },
+          {
+            "question": "Which clouds often bring a gray, drizzly day?",
+            "options": [
+              "stratus",
+              "cirrus",
+              "cumulus",
+              "no clouds at all"
+            ],
+            "correct_answer": "stratus"
+          },
+          {
+            "question": "Which clouds look like cotton balls?",
+            "options": [
+              "cumulus",
+              "cirrus",
+              "stratus",
+              "thin, wispy clouds"
+            ],
+            "correct_answer": "cumulus"
+          },
+          {
+            "question": "What is drizzle?",
+            "options": [
+              "very small raindrops",
+              "balls of ice",
+              "snowflakes",
+              "strong wind"
+            ],
+            "correct_answer": "very small raindrops"
+          },
+          {
+            "question": "Which is NOT precipitation?",
+            "options": [
+              "fog",
+              "rain",
+              "hail",
+              "snow"
+            ],
+            "correct_answer": "fog"
+          },
+          {
+            "question": "Hail is made of ___.",
+            "options": [
+              "ice",
+              "sand",
+              "salt",
+              "dust"
+            ],
+            "correct_answer": "ice"
+          },
+          {
+            "question": "Why does rain fall from clouds?",
+            "options": [
+              "Drops become too heavy",
+              "Clouds get thirsty",
+              "The sun pushes it",
+              "Wind lifts it up"
+            ],
+            "correct_answer": "Drops become too heavy"
+          },
+          {
+            "question": "What should you do during a thunderstorm?",
+            "options": [
+              "Stay indoors",
+              "Swim",
+              "Climb a tree",
+              "Fly a kite in an open field"
+            ],
+            "correct_answer": "Stay indoors"
+          },
+          {
+            "question": "Which kind of precipitation does NOT normally fall in the Philippines?",
+            "options": [
+              "snow",
+              "rain",
+              "drizzle",
+              "heavy rain"
+            ],
+            "correct_answer": "snow"
+          },
+          {
+            "question": "What do cumulus clouds usually mean?",
+            "options": [
+              "fair weather",
+              "a blizzard",
+              "hail every day",
+              "a typhoon"
+            ],
+            "correct_answer": "fair weather"
+          },
+          {
+            "question": "Clouds form by which process?",
+            "options": [
+              "condensation",
+              "melting",
+              "freezing only",
+              "boiling"
+            ],
+            "correct_answer": "condensation"
+          }
+        ]
+      },
+      "Araling Panlipunan": {
+        "summary_markdown": "# 🌟 Friday Review — Araling Panlipunan (Grade 5)\n\n- **La Liga Filipina**: itinatag ni **Rizal**, **Hulyo 3, 1892**, Tondo\n- Layunin: pagkakaisa, pagtutulungan, pagtatanggol, edukasyon at kabuhayan\n- **Hulyo 6**: inaresto si Rizal → **Dapitan**\n- **Hulyo 7, 1892**: itinatag ang **Katipunan**\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Anong samahan ang itinatag ni Rizal noong 1892?",
+            "options": [
+              "La Liga Filipina",
+              "Katipunan",
+              "La Solidaridad",
+              "Diariong Tagalog"
+            ],
+            "correct_answer": "La Liga Filipina"
+          },
+          {
+            "question": "Kanino ang bahay kung saan itinatag ang Liga?",
+            "options": [
+              "Doroteo Ongjunco",
+              "Andres Bonifacio",
+              "Juan Luna",
+              "Emilio Aguinaldo"
+            ],
+            "correct_answer": "Doroteo Ongjunco"
+          },
+          {
+            "question": "Ano ang nangyari kay Rizal noong Hulyo 6, 1892?",
+            "options": [
+              "inaresto",
+              "ikinasal",
+              "nagtapos",
+              "nanalo sa halalan"
+            ],
+            "correct_answer": "inaresto"
+          },
+          {
+            "question": "Kailan itinatag ang Katipunan?",
+            "options": [
+              "Hulyo 7, 1892",
+              "Hunyo 12, 1898",
+              "Hulyo 3, 1892",
+              "Disyembre 30, 1896"
+            ],
+            "correct_answer": "Hulyo 7, 1892"
+          },
+          {
+            "question": "Alin ang HINDI layunin ng La Liga Filipina?",
+            "options": [
+              "makipagdigma agad",
+              "pagkaisahin ang kapuluan",
+              "magtulungan",
+              "itaguyod ang edukasyon"
+            ],
+            "correct_answer": "makipagdigma agad"
+          },
+          {
+            "question": "Saan nanirahan si Rizal nang ipatapon?",
+            "options": [
+              "Dapitan",
+              "Tondo",
+              "Calamba",
+              "Madrid"
+            ],
+            "correct_answer": "Dapitan"
+          },
+          {
+            "question": "Bakit inaresto si Rizal ayon sa mga Espanyol?",
+            "options": [
+              "Itinuring siyang banta sa kanila",
+              "Nagnakaw siya",
+              "Nawala siya",
+              "Wala siyang ginawa"
+            ],
+            "correct_answer": "Itinuring siyang banta sa kanila"
+          },
+          {
+            "question": "Sino ang namuno sa Katipunan?",
+            "options": [
+              "Andres Bonifacio",
+              "José Rizal",
+              "Marcelo H. del Pilar",
+              "Graciano López Jaena"
+            ],
+            "correct_answer": "Andres Bonifacio"
+          },
+          {
+            "question": "Saang lungsod itinatag ang La Liga Filipina?",
+            "options": [
+              "Maynila",
+              "Cebu",
+              "Davao",
+              "Iloilo"
+            ],
+            "correct_answer": "Maynila"
+          },
+          {
+            "question": "Ano ang ibig sabihin ng \"pagkakaisa\"?",
+            "options": [
+              "sama-samang pagkilos",
+              "pag-iisa",
+              "pag-aaway ng magkakapatid",
+              "paglayo"
+            ],
+            "correct_answer": "sama-samang pagkilos"
+          },
+          {
+            "question": "Paano naiiba ang Katipunan sa La Liga Filipina?",
+            "options": [
+              "Handang lumaban ang Katipunan",
+              "Pareho silang tahimik",
+              "Mas maliit ang Katipunan",
+              "Walang kasapi ang Katipunan"
+            ],
+            "correct_answer": "Handang lumaban ang Katipunan"
+          },
+          {
+            "question": "Paano natin maisasabuhay ang layunin ng La Liga ngayon?",
+            "options": [
+              "Magtulungan sa komunidad",
+              "Mag-away sa kapitbahay",
+              "Huwag pansinin ang iba sa barangay",
+              "Sirain ang paaralan"
+            ],
+            "correct_answer": "Magtulungan sa komunidad"
+          }
+        ]
+      },
+      "EPP (ICT)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (ICT) (Grade 5)\n\n- **Events** (yellow): when flag clicked, when key pressed, when sprite clicked\n- **Motion** (blue): move, turn, go to, glide, point in direction\n- Directions: 90 right · −90 left · 0 up · 180 down\n\nHappy coding! 🌟",
+        "quiz": [
+          {
+            "question": "Which block group starts a script?",
+            "options": [
+              "Events",
+              "Motion",
+              "Looks",
+              "Sound"
+            ],
+            "correct_answer": "Events"
+          },
+          {
+            "question": "Which block group has \"glide\"?",
+            "options": [
+              "Motion",
+              "Events",
+              "Looks",
+              "Control"
+            ],
+            "correct_answer": "Motion"
+          },
+          {
+            "question": "What direction is 180?",
+            "options": [
+              "down",
+              "up",
+              "left",
+              "right"
+            ],
+            "correct_answer": "down"
+          },
+          {
+            "question": "What direction is 0?",
+            "options": [
+              "up",
+              "down",
+              "left",
+              "right"
+            ],
+            "correct_answer": "up"
+          },
+          {
+            "question": "Which block jumps the sprite to the center of the stage?",
+            "options": [
+              "go to x: 0 y: 0",
+              "move 10 steps",
+              "turn 90 degrees",
+              "when flag clicked"
+            ],
+            "correct_answer": "go to x: 0 y: 0"
+          },
+          {
+            "question": "Which block moves the sprite slowly to a spot over 2 seconds?",
+            "options": [
+              "glide 2 secs to x: y:",
+              "go to x: y:",
+              "move 2 steps",
+              "wait 2 seconds"
+            ],
+            "correct_answer": "glide 2 secs to x: y:"
+          },
+          {
+            "question": "You want something to happen when the space key is pressed. Which block?",
+            "options": [
+              "when space key pressed",
+              "when green flag clicked",
+              "move 10 steps",
+              "point in direction 90"
+            ],
+            "correct_answer": "when space key pressed"
+          },
+          {
+            "question": "What color are Motion blocks in Scratch?",
+            "options": [
+              "blue",
+              "yellow",
+              "purple",
+              "orange"
+            ],
+            "correct_answer": "blue"
+          },
+          {
+            "question": "Which script makes the sprite move left?",
+            "options": [
+              "point in direction -90, move 10 steps",
+              "point in direction 90, move 10 steps",
+              "point in direction 0, move 10 steps",
+              "say Left!"
+            ],
+            "correct_answer": "point in direction -90, move 10 steps"
+          },
+          {
+            "question": "What happens with \"turn 90 degrees\" four times?",
+            "options": [
+              "the sprite faces the same way again",
+              "the sprite disappears",
+              "the sprite grows",
+              "the sprite moves far away off the stage"
+            ],
+            "correct_answer": "the sprite faces the same way again"
+          },
+          {
+            "question": "What do x and y stand for on the stage?",
+            "options": [
+              "position",
+              "speed",
+              "color",
+              "size"
+            ],
+            "correct_answer": "position"
+          },
+          {
+            "question": "Which Events block reacts when you click the character?",
+            "options": [
+              "when this sprite clicked",
+              "when green flag clicked twice",
+              "when space key pressed",
+              "go to x: y:"
+            ],
+            "correct_answer": "when this sprite clicked"
+          }
+        ]
+      },
+      "EPP (AFA/FCS/IA)": {
+        "summary_markdown": "# 🌟 Friday Review — EPP (IA) (Grade 5)\n\n- Suriin → ihanda → kumpunihin → lihain → pinturahan/barnisan\n- Wood glue + clamp sa bitak · higpitan ang turnilyo · palitan ang pako\n- Goggles, gwantes, sapat na hangin\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Ano ang ginagamit para higpitan ang turnilyo?",
+            "options": [
+              "distornilyador",
+              "martilyo",
+              "lagari",
+              "liha"
+            ],
+            "correct_answer": "distornilyador"
+          },
+          {
+            "question": "May bitak ang paa ng upuan. Ano ang ilalagay?",
+            "options": [
+              "wood glue",
+              "tubig",
+              "mantika",
+              "pintura lang"
+            ],
+            "correct_answer": "wood glue"
+          },
+          {
+            "question": "Ano ang ginagamit para ipitin ang kahoy habang natutuyo ang pandikit?",
+            "options": [
+              "clamp",
+              "metro",
+              "pako",
+              "brotsa"
+            ],
+            "correct_answer": "clamp"
+          },
+          {
+            "question": "Magaspang ang ibabaw ng mesa. Ano ang gagamitin?",
+            "options": [
+              "liha",
+              "martilyo",
+              "pako",
+              "lagari"
+            ],
+            "correct_answer": "liha"
+          },
+          {
+            "question": "Ano ang huling hakbang sa pagkukumpuni ng mesa?",
+            "options": [
+              "pinturahan o barnisan",
+              "suriin",
+              "ihanda",
+              "bumili ng bagong mesa sa tindahan"
+            ],
+            "correct_answer": "pinturahan o barnisan"
+          },
+          {
+            "question": "Bakit nagsusuot ng gwantes?",
+            "options": [
+              "para maprotektahan ang kamay",
+              "para gumanda",
+              "para lumamig",
+              "para bumilis ang trabaho nang dalawang beses"
+            ],
+            "correct_answer": "para maprotektahan ang kamay"
+          },
+          {
+            "question": "Ano ang unang dapat gawin bago kumpunihin ang upuan?",
+            "options": [
+              "alamin ang sira",
+              "pinturahan",
+              "lihain",
+              "itapon"
+            ],
+            "correct_answer": "alamin ang sira"
+          },
+          {
+            "question": "Bakit hindi dapat magpinta sa saradong kuwarto?",
+            "options": [
+              "Nakakahilo ang amoy",
+              "Mabilis matuyo",
+              "Mas maganda ang kulay",
+              "Walang dahilan"
+            ],
+            "correct_answer": "Nakakahilo ang amoy"
+          },
+          {
+            "question": "Ano ang mabuting epekto ng pagkukumpuni?",
+            "options": [
+              "nakatitipid",
+              "nag-aaksaya",
+              "dumarami ang basura",
+              "nasisira ang gamit"
+            ],
+            "correct_answer": "nakatitipid"
+          },
+          {
+            "question": "Ano ang gamit ng barnis?",
+            "options": [
+              "proteksiyon at kinang ng kahoy",
+              "pandikit",
+              "panukat",
+              "pamutol ng makakapal na kahoy at tabla"
+            ],
+            "correct_answer": "proteksiyon at kinang ng kahoy"
+          },
+          {
+            "question": "Maluwag ang hawakan ng aparador. Ano ang gagawin?",
+            "options": [
+              "higpitan ang turnilyo",
+              "tanggalin at itapon ang aparador",
+              "lagyan ng tape",
+              "pabayaan"
+            ],
+            "correct_answer": "higpitan ang turnilyo"
+          },
+          {
+            "question": "Alin ang tamang kasangkapan sa pagpapalit ng pako?",
+            "options": [
+              "martilyo",
+              "liha",
+              "brotsa",
+              "metro"
+            ],
+            "correct_answer": "martilyo"
+          }
+        ]
+      },
+      "GMRC": {
+        "summary_markdown": "# 🌟 Friday Review — GMRC (Grade 5)\n\n- Ngumiti, bumati, magpasalamat, magpuri\n- Makisali sa gawain ng pamayanan\n- Iwasan ang reklamo at tsismis\n- Nakakahawa ang saya!\n\nMahusay! 🌟",
+        "quiz": [
+          {
+            "question": "Paano bumati nang masayahin sa kapitbahay?",
+            "options": [
+              "nang nakangiti at masigla",
+              "nang nakasimangot",
+              "nang pabulong at nakayuko",
+              "nang pasigaw at galit"
+            ],
+            "correct_answer": "nang nakangiti at masigla"
+          },
+          {
+            "question": "Ano ang dapat iwasan sa pakikipag-usap sa kapitbahay?",
+            "options": [
+              "tsismis",
+              "pagbati",
+              "pagngiti",
+              "papuri"
+            ],
+            "correct_answer": "tsismis"
+          },
+          {
+            "question": "Nagluto ng masarap na ulam ang kapitbahay at binigyan kayo. Ano ang sasabihin mo?",
+            "options": [
+              "\"Salamat po, ang sarap!\"",
+              "\"Kulang po ito.\"",
+              "\"Ayaw ko niyan.\"",
+              "Wala"
+            ],
+            "correct_answer": "\"Salamat po, ang sarap!\""
+          },
+          {
+            "question": "Alin ang masayahing gawi?",
+            "options": [
+              "Makisali sa paglilinis ng kalye",
+              "Magreklamo sa lahat",
+              "Magkulong sa bahay buong araw at gabi",
+              "Sumimangot sa lahat"
+            ],
+            "correct_answer": "Makisali sa paglilinis ng kalye"
+          },
+          {
+            "question": "Ano ang nangyayari kapag masayahin ang mga kapitbahay?",
+            "options": [
+              "magaan ang samahan",
+              "dumarami ang away",
+              "walang tiwala",
+              "nag-iiwasan ang lahat"
+            ],
+            "correct_answer": "magaan ang samahan"
+          },
+          {
+            "question": "Paano mo mapapasaya ang malungkot na kapitbahay?",
+            "options": [
+              "kumustahin siya",
+              "pagtawanan siya",
+              "iwasan siya",
+              "pagtsismisan siya"
+            ],
+            "correct_answer": "kumustahin siya"
+          },
+          {
+            "question": "Alin ang magandang papuri?",
+            "options": [
+              "\"Ang linis po ng bakuran ninyo!\"",
+              "\"Ang dumi ng bakuran ninyo.\"",
+              "\"Ang ingay ng aso ninyo.\"",
+              "\"Ang pangit ng pintura.\""
+            ],
+            "correct_answer": "\"Ang linis po ng bakuran ninyo!\""
+          },
+          {
+            "question": "Bakit masarap kasama ang masayahing tao?",
+            "options": [
+              "Nakakahawa ang saya niya",
+              "Lagi siyang nagrereklamo",
+              "Lagi siyang galit",
+              "Wala siyang kaibigan"
+            ],
+            "correct_answer": "Nakakahawa ang saya niya"
+          },
+          {
+            "question": "Alin ang HINDI masayahing gawi?",
+            "options": [
+              "Pagtsismisan ang kapitbahay",
+              "Bumati",
+              "Magpasalamat",
+              "Ngumiti"
+            ],
+            "correct_answer": "Pagtsismisan ang kapitbahay"
+          },
+          {
+            "question": "May bagong kapitbahay. Ano ang masayahing gawin?",
+            "options": [
+              "Batiin at salubungin sila",
+              "Huwag pansinin",
+              "Pagtawanan sila",
+              "Isara ang bintana at magtago sa loob"
+            ],
+            "correct_answer": "Batiin at salubungin sila"
+          },
+          {
+            "question": "Paano makatutulong ang masayahing bata sa pamayanan?",
+            "options": [
+              "Nagdadala siya ng saya at sigla",
+              "Nagdadala siya ng gulo",
+              "Nagdadala siya ng lungkot",
+              "Wala siyang naitutulong kahit kaunti sa iba"
+            ],
+            "correct_answer": "Nagdadala siya ng saya at sigla"
+          },
+          {
+            "question": "Anong pagpapahalaga ang pagiging masayahin sa kapitbahay?",
+            "options": [
+              "pakikipagkapwa",
+              "pagmamataas",
+              "pagkamakasarili",
+              "pagkainggit"
+            ],
+            "correct_answer": "pakikipagkapwa"
+          }
+        ]
+      },
+      "MAPEH": {
+        "summary_markdown": "# 🌟 Friday Review — MAPEH (Grade 5)\n\n- **Architecture**: stone churches (Paoay, Baclayon), bahay na bato (capiz windows)\n- **Painting**: religious → portraits and landscapes · Damián Domingo, Juan Luna, Hidalgo\n- **Sculpture**: santos (santero), retablo\n\nKeep creating! 🌟",
+        "quiz": [
+          {
+            "question": "What do we call a house with stone below and wood above?",
+            "options": [
+              "bahay na bato",
+              "bahay kubo",
+              "nipa hut",
+              "condominium"
+            ],
+            "correct_answer": "bahay na bato"
+          },
+          {
+            "question": "Where is Baclayon Church?",
+            "options": [
+              "Bohol",
+              "Ilocos Norte",
+              "Batangas",
+              "Pampanga"
+            ],
+            "correct_answer": "Bohol"
+          },
+          {
+            "question": "Which painting won a gold medal in Madrid in 1884?",
+            "options": [
+              "Spoliarium",
+              "Mona Lisa",
+              "Bayanihan",
+              "Planting Rice"
+            ],
+            "correct_answer": "Spoliarium"
+          },
+          {
+            "question": "What does a santero carve?",
+            "options": [
+              "saint statues",
+              "boats",
+              "toys",
+              "tables"
+            ],
+            "correct_answer": "saint statues"
+          },
+          {
+            "question": "What is the decorated altar wall in a church called?",
+            "options": [
+              "retablo",
+              "capiz",
+              "santo",
+              "bell tower"
+            ],
+            "correct_answer": "retablo"
+          },
+          {
+            "question": "What were capiz shells used for in a bahay na bato?",
+            "options": [
+              "windows",
+              "roofs",
+              "floors",
+              "car doors"
+            ],
+            "correct_answer": "windows"
+          },
+          {
+            "question": "Who won a medal in Madrid in 1884 together with Juan Luna?",
+            "options": [
+              "Félix Resurrección Hidalgo",
+              "Damián Domingo",
+              "José Rizal",
+              "Andres Bonifacio and Emilio Jacinto"
+            ],
+            "correct_answer": "Félix Resurrección Hidalgo"
+          },
+          {
+            "question": "How did painting subjects change later in the Spanish period?",
+            "options": [
+              "Portraits and landscapes appeared",
+              "Paintings became cartoons",
+              "All painting stopped in the whole country",
+              "Artists painted only cars"
+            ],
+            "correct_answer": "Portraits and landscapes appeared"
+          },
+          {
+            "question": "What were many old churches built from?",
+            "options": [
+              "stone and coral",
+              "plastic",
+              "glass only",
+              "paper"
+            ],
+            "correct_answer": "stone and coral"
+          },
+          {
+            "question": "Which pair is correct?",
+            "options": [
+              "Paoay — Ilocos Norte",
+              "Paoay — Bohol",
+              "Baclayon — Ilocos Norte",
+              "Spoliarium — Damián Domingo"
+            ],
+            "correct_answer": "Paoay — Ilocos Norte"
+          },
+          {
+            "question": "Why should we protect colonial-period art?",
+            "options": [
+              "It is part of our history",
+              "It is old, so throw it away",
+              "It has no value",
+              "It is only for foreign tourists to enjoy"
+            ],
+            "correct_answer": "It is part of our history"
+          },
+          {
+            "question": "What did the first church paintings usually show?",
+            "options": [
+              "saints and the Virgin Mary",
+              "cars",
+              "robots",
+              "games"
+            ],
+            "correct_answer": "saints and the Virgin Mary"
+          }
+        ]
+      }
+    }
+  }
+}
