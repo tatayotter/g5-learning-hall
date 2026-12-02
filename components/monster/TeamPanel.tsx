@@ -849,7 +849,11 @@ export default function TeamPanel({
                 // Not clickable into the detail modal — not yet a user_monsters
                 // row, so skill loadout/graduation/tutoring only apply once
                 // promoted below.
-                const def = ALL_MONSTERS[caught.monster_id];
+                // Guild companions are the exception: their form comes from the
+                // player's guild level, not graduation, so the bench shows the same
+                // evolved form (e.g. Admiral Psquawk) the team slot will.
+                const baseDef = ALL_MONSTERS[caught.monster_id];
+                const def = baseDef?.guildEvolution ? (monsterDisplay[caught.monster_id] ?? baseDef) : baseDef;
                 if (!def) return null;
                 return [
                   <div key={caught.id} className="flex flex-col">
