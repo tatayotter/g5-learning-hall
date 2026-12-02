@@ -364,7 +364,7 @@ export default function NumberRealm({ userId, weekStartingDate, currentStats, on
       overlays={
         <>
       {newCurioId && ALL_MONSTERS[newCurioId] && (
-        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} onClose={() => setNewCurioId(null)} />
+        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} playerLevel={currentStats.level} onClose={() => setNewCurioId(null)} />
       )}
       {companionGraduation && (
         <GraduationCeremonyModal {...companionGraduation} userId={userId} onGoToCompendium={() => setCompanionGraduation(null)} />

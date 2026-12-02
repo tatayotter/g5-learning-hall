@@ -356,7 +356,7 @@ export default function LexiconArena({ userId, weekStartingDate, currentStats, o
       overlays={
         <>
       {newCurioId && ALL_MONSTERS[newCurioId] && (
-        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} onClose={() => { setNewCurioId(null); onExit(); }} />
+        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} playerLevel={currentStats.level} onClose={() => { setNewCurioId(null); onExit(); }} />
       )}
       {companionGraduation && (
         <GraduationCeremonyModal {...companionGraduation} userId={userId} onGoToCompendium={() => { setCompanionGraduation(null); onExit(); }} />
