@@ -334,7 +334,7 @@ export default function Lorekeeper({ userId, weekStartingDate, currentStats, onG
       overlays={
         <>
       {newCurioId && ALL_MONSTERS[newCurioId] && (
-        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} onClose={() => setNewCurioId(null)} />
+        <CurioRevealModal monster={ALL_MONSTERS[newCurioId]} userId={userId} playerLevel={currentStats.level} onClose={() => setNewCurioId(null)} />
       )}
       {companionGraduation && (
         <GraduationCeremonyModal

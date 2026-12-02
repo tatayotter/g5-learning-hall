@@ -1687,7 +1687,12 @@ export default function Dashboard() {
             bossSealedCurioClaimed={bossProgress.sealedCurioClaimed}
             bossEndsAt={bossProgress.endsAt}
             onChallengeBoss={(subject) => setActiveBossFight(subject)}
-            onClaimSealedCurio={bossProgress.claimSealedCurio}
+            onClaimSealedCurio={async () => {
+              // The Term Boss reward gets the same new-curio reveal (and team offer) as any catch.
+              const ok = await bossProgress.claimSealedCurio();
+              if (ok && bossProgress.sealedCurio) setRevealEventMonster(bossProgress.sealedCurio.monsterId);
+              return ok;
+            }}
             onReplayBossStory={() => setShowBossIntro(true)}
             currentDayName={currentDayName}
             weekStartingDate={data.week_starting_date}
@@ -1903,6 +1908,7 @@ export default function Dashboard() {
           <CurioRevealModal
             monster={ALL_MONSTERS[revealEventMonster]}
             userId={activeUserId}
+            playerLevel={data?.character_stats?.level}
             onClose={() => setRevealEventMonster(null)}
           />
         )}

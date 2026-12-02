@@ -32,6 +32,7 @@ import { Nail } from '@/components/battle/MonsterHpPanel';
 import { questButtonFontFamily, questButtonLetterSpacing, questButtonDropShadow, questTextShadowStyle, questTextStyle } from '@/components/GameButton';
 import WildEncounterModal, { type WildEncounterQuestion } from '@/components/WildEncounterModal';
 import CurioRevealModal from '@/components/CurioRevealModal';
+import { promoteCaughtToTeam } from '@/lib/curioTeam';
 import DuplicateCatchModal from '@/components/DuplicateCatchModal';
 import {
   MONSTERS, WILD_MONSTERS, ALL_MONSTERS, GUILD_MONSTERS, BATTLE_CONSTANTS,
@@ -1090,22 +1091,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
 
   const handlePromoteCaughtMonster = async (caught: CaughtMonster, slot: number) => {
     if (needsConnection()) return;
-    // Bumped monster isn't lost — set_team_slot benches it (slot -> NULL) in
-    // place, keeping its own row (and level/exp/equipped_skills) untouched,
-    // so it comes back exactly as it was if it's ever slotted in again. The
-    // caught record only seeds a *fresh* row if this species has never been
-    // owned before; an already-owned (possibly benched) instance keeps its
-    // real progress instead of being reset to the new catch's stats.
-    const { error } = await supabase.rpc('set_team_slot', {
-      p_user_id: userId, p_monster_id: caught.monster_id, p_slot: slot,
-      p_init_level: caught.monster_level, p_init_exp: caught.monster_exp,
-      p_init_quality: caught.quality,
-    });
-    if (error) {
-      console.error('set_team_slot error:', error);
-      return;
-    }
-    await supabase.from('user_caught_monsters').delete().eq('id', caught.id);
+    if (!(await promoteCaughtToTeam(userId, caught, slot))) return;
     showNotification(`${displayMonsters[caught.monster_id]?.name} joined your team!`);
     loadData();
   };
@@ -1890,7 +1876,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
       )}
 
       {revealMonster && (
-        <CurioRevealModal monster={revealMonster.def} level={revealMonster.level} quality={revealMonster.quality} userId={userId} onClose={() => setRevealMonster(null)} />
+        <CurioRevealModal monster={revealMonster.def} level={revealMonster.level} quality={revealMonster.quality} userId={userId} playerLevel={playerLevel} onTeamChanged={() => loadData()} onClose={() => setRevealMonster(null)} />
       )}
 
       {liveBattleInbox.incomingInvite && (
