@@ -4,7 +4,7 @@ import { format } from 'date-fns';
 import { supabase } from '@/lib/supabase';
 import { trackParentEvent } from '@/lib/analytics';
 import { IOS, Icon, IosCapsule, IosGroup, IosRow, IosSheet, type IconName } from '@/components/parent/ios';
-import { MIN_GRADE_STAGE, MAX_GRADE_STAGE } from '@/lib/guildEngine';
+import { MIN_GRADE_STAGE, MAX_GRADE_STAGE, GRADE_STAGE_MOVE_UP } from '@/lib/guildEngine';
 import { gradeToNumber } from '@/lib/userSession';
 
 interface Props {
@@ -305,7 +305,7 @@ export default function ChildProgressPanel({ childId, grade, isPremium, coinBala
       {subclass && (
         <IosGroup
           header="Skills"
-          footer={`Every child starts each skill on Grade ${MIN_GRADE_STAGE} questions and moves up a grade after answering every question at the current one correctly, working up to their own grade (Grade ${childGrade}) and beyond, as far as Grade ${MAX_GRADE_STAGE}. Level grows with practice in that skill.`}
+          footer={`Every child starts each skill one grade below their own (Grade ${childGrade}), never below Grade ${MIN_GRADE_STAGE}, and moves up a grade after answering ${GRADE_STAGE_MOVE_UP} different questions at the current one correctly (or all of them, if there are fewer), working up to their own grade and beyond, as far as Grade ${MAX_GRADE_STAGE}. Level grows with practice in that skill.`}
         >
           {SKILLS.map((s) => (
             <IosRow
