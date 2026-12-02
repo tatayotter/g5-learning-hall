@@ -8,6 +8,7 @@
 // Consumed by the board's Trial takeover, the intro and the mist overlay.
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { supabase } from '@/lib/supabase';
+import { dropPrefetch } from '@/lib/tabPrefetch';
 import { CURRENT_TERM } from '@/lib/guildConfig';
 import { BossPersona, getPersonasForGrade } from '@/lib/bossPersonas';
 import { getScheduleForGrade } from '@/lib/subjectSchedule';
@@ -118,7 +119,12 @@ export function useBossFightProgress(userId: string, grade: number, term: number
       console.error('Failed to claim the sealed Curio:', error);
       return false;
     }
-    if (data) setSealedCurioClaimed(true);
+    if (data) {
+      setSealedCurioClaimed(true);
+      // The login prefetch of the curio list was taken before this claim, so My Team would
+      // open without the new Curio on the bench until a page reload.
+      dropPrefetch(userId, 'monsterGuild');
+    }
     return !!data;
   }, [userId, grade, term]);
 
