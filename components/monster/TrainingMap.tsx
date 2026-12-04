@@ -888,6 +888,14 @@ export default function TrainingMap({
   }, [campBuilt]);
   const [nearCurioId, setNearCurioId] = useState<string | null>(null);
   const [feedingCurio, setFeedingCurio] = useState<string | null>(null);
+  // Preview builds only (never learninghallph.com): ?mapcurios shows the map pixel test curios.
+  const [mapCuriosTest] = useState(() => {
+    if (typeof window === 'undefined' || process.env.NEXT_PUBLIC_VERCEL_ENV === 'production' || window.location.hostname.endsWith('learninghallph.com')) return false;
+    try {
+      if (new URLSearchParams(window.location.search).has('mapcurios')) sessionStorage.setItem('mapcurios', '1');
+      return !!sessionStorage.getItem('mapcurios');
+    } catch { return new URLSearchParams(window.location.search).has('mapcurios'); }
+  });
   const islandCurioList = useMemo(() => (campBuilt ? userMonsters.filter(m => !missionAway.has(m.id)) : []), [campBuilt, userMonsters, missionAway]);
   const curioName = useCallback((m: UserMonster) => {
     const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
@@ -895,18 +903,19 @@ export default function TrainingMap({
   }, [monsterDisplay]);
   const islandCurios: IslandCurioState | null = useMemo(() => {
     const camp = hideout.spots.find(sp => sp.id === 'camp');
-    if (!campBuilt || !camp || !islandCurioList.length) return null;
-    // Preview builds only: ?mapcurios adds one curio of each map pixel sprite (lib/curioMapSprites.ts)
-    // to the Hideout, so the art and motion can be checked without owning them.
-    const testCurios = process.env.NEXT_PUBLIC_VERCEL_ENV !== 'production' && typeof window !== 'undefined'
-      && !window.location.hostname.endsWith('learninghallph.com') && new URLSearchParams(window.location.search).has('mapcurios')
+    // Preview builds only: ?mapcurios (remembered for the tab, so moving between maps keeps it) adds
+    // one curio of each map pixel sprite (lib/curioMapSprites.ts) round the Camp's spot, built or
+    // not, so the art and motion can be checked without owning them.
+    const testCurios = mapCuriosTest && hideout.onIsland
       ? Object.keys(CURIO_MAP_SPRITES).map(sprite => {
         const shown = monsterDisplay[sprite];
         return { id: `test-${sprite}`, sprite, hearts: 0, size: shown?.size ?? 'medium', floats: !!shown?.floats, element: shown?.element };
       })
       : [];
+    const own = campBuilt ? islandCurioList : [];
+    if (!camp || (!own.length && !testCurios.length)) return null;
     return {
-      curios: [...islandCurioList.map(m => {
+      curios: [...own.map(m => {
         const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
         return { id: m.id, sprite: shown?.spriteId ?? shown?.id ?? m.monster_id, hearts: bondHeartsNow(m, heartsNow), size: shown?.size ?? 'medium', floats: !!shown?.floats, element: shown?.element };
       }), ...testCurios],
@@ -915,7 +924,7 @@ export default function TrainingMap({
       blocked: hideout.blocked,
       hold: feedingCurio,
     };
-  }, [campBuilt, islandCurioList, monsterDisplay, hideout.spots, hideout.blocked, feedingCurio, heartsNow]);
+  }, [campBuilt, islandCurioList, monsterDisplay, hideout.onIsland, hideout.spots, hideout.blocked, feedingCurio, heartsNow, mapCuriosTest]);
   const nearCurio = nearCurioId ? islandCurioList.find(m => m.id === nearCurioId) ?? null : null;
   const feedCurioOpen = useCallback(() => {
     if (!nearCurio) return;
