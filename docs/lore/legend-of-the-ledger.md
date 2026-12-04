@@ -67,7 +67,7 @@ But as Damien and Tala watched the cub, they noticed something alarming. Outside
 
 "The Ledger is too thin out there," Damien realized, his heart hammering. "The memories aren't strong enough to hold the landscape together. We have to secure the edges!"
 
-The wise Elders of the hall knew that to save the World, they had to build great bastions—strong watchposts—directly over the five places where the ink was tearing. Damien and Tala, with Solarch guiding the way with his bright, warm light, helped the builders lay the very first stones.
+The First Scribes of the hall knew that to save the World, they had to build great bastions—strong watchposts—directly over the five places where the ink was tearing. Damien and Tala, with Solarch guiding the way with his bright, warm light, helped the builders lay the very first stones.
 
 First, on the highest cliffs where the wind whispered old secrets, they built the Lorekeeper tower. Here, scribes recorded the grand history of everything that ever was, anchoring the past to the earth.
 

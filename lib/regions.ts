@@ -64,7 +64,7 @@ export const REGIONS: Record<string, Region> = {
   town: {
     id: 'town',
     name: 'Inkwell Town',
-    lore: 'The busy little town at the top of the Ledger\'s Heart, where tamers meet, trade and rest.',
+    lore: 'The busy little town at the top of the Ledger\'s Heart, where Keepers meet, trade and rest.',
     element: 'all',
     unlockLevel: 1,
     mapImage: '/maps/ledgers_heart.webp',
