@@ -705,7 +705,7 @@ export const WILD_MONSTERS: Record<string, MonsterDef> = {
   luminibee: {
     id: 'luminibee', name: 'Luminibee', element: 'light', archetype: 'balanced',
     size: 'tiny', floats: true,
-    emoji: '🐝', description: 'A nocturnal bee, a loose fragment of the Ledger, whose abdomen hardens into a lantern of solid light. It uses it to lure moths and to signal other Luminibee across meadows. The light never goes out, even after death.',
+    emoji: '🐝', description: 'A nocturnal bee, a loose fragment of the Ledger, whose abdomen hardens into a lantern of solid light. It uses it to lure moths and to signal other Luminibee across meadows. The light never goes out, even while it sleeps.',
     ...STAT_PRESETS.balanced,
     skills: ['flash', 'sacred_beam', 'divine_burst'],
     skillUnlocks: { tier2: 18, tier3: 30 },
@@ -761,7 +761,7 @@ export const WILD_MONSTERS: Record<string, MonsterDef> = {
     graduation: {
       first: {
         level: 20, name: 'VoidLore', emoji: '🕳️', spriteId: 'voidlore', size: 'large', floats: true,
-        description: 'Darkkor has torn wings from its own stitched shadow and learned to fly. It has no face — only two hollow yellow eyes, without pupils, that read every blank space a Trainer left behind.',
+        description: 'Darkkor has torn wings from its own stitched shadow and learned to fly. It has no face — only two hollow yellow eyes, without pupils, that read every blank space a Keeper left behind.',
       },
       second: {
         level: 32, name: 'Nuhilore', emoji: '🌌', spriteId: 'nuhilore', size: 'huge', floats: true,
@@ -806,18 +806,18 @@ export const WILD_MONSTERS: Record<string, MonsterDef> = {
   kasagbon: {
     id: 'kasagbon', name: 'Kasagbon', element: 'water', archetype: 'balanced',
     size: 'small', floats: false,
-    emoji: '🦀', description: 'A small stone crab dressed in Mamanwa gold and a raffia skirt, with wide amber eyes like the first stars after rain. Legend says the elders once stomped the river stones to thank San Nicolas de Tolentino after the year\'s first bonok, and wherever their feet landed, Kasagbon popped up clapping along. It keeps blessing droplets tucked in its skirt — let one fall on you and the day turns maradjaw, all good.',
+    emoji: '🦀', description: 'A small stone crab dressed in river gold and a raffia skirt, with wide amber eyes like the first stars after rain. Legend says the river elders once stomped the stones in a dance to thank the sky for the first rain of the year, and wherever their feet landed, Kasagbon popped up clapping along. It keeps lucky droplets tucked in its skirt — let one fall on you and the whole day turns out good.',
     ...STAT_PRESETS.balanced,
     skills: ['water_gun', 'hydro_pump', 'hydro_blast'],
     skillUnlocks: { tier2: 18, tier3: 30 },
     graduation: {
       first: {
         level: 20, name: 'Marabon', emoji: '🪇', spriteId: 'marabon', size: 'medium', floats: false,
-        description: 'Kasagbon after its first festival — taller now, in a beaded abaca headdress, shaking twin blessed-coconut maracas. Its old raffia skirt grew into a full bahag that rattles like rain; one maraca calls the rain down, the other sends it home. Locals say catching it mid-spin, seven turns without a stumble, means a lucky year ahead.',
+        description: 'Kasagbon after its first festival — taller now, in a beaded abaca headdress, shaking twin blessed-coconut maracas. Its old raffia skirt grew into a full woven skirt that rattles like rain; one maraca calls the rain down, the other sends it home. Locals say catching it mid-spin, seven turns without a stumble, means a lucky year ahead.',
       },
       second: {
         level: 32, name: 'Datubon', emoji: '👑', spriteId: 'datubon', size: 'large', floats: false,
-        description: 'The procession\'s elder — shield-backed, crowned like a chieftain, leaning on a staff capped with a blue scroll. Its shell is carved with every bonok-bonok step danced in the last forty years, and the Mamanwa say it carries the spirit of the datu who first prayed for rain after the worst typhoon anyone remembers. It has stopped dancing; when its staff comes down, confetti hangs in the air like rain that forgot to fall.',
+        description: 'The procession\'s elder — shield-backed, crowned like a chieftain, leaning on a staff capped with a blue scroll. Its shell is carved with every rain-dance step danced in the last forty years, and the river folk say it carries the spirit of the old chief who first asked for rain after the worst typhoon anyone remembers. It has stopped dancing; when its staff comes down, confetti hangs in the air like rain that forgot to fall.',
       },
     },
   },
@@ -1007,7 +1007,7 @@ export const EVENT_MONSTERS: Record<string, MonsterDef> = {
   tarsipling: {
     id: 'tarsipling', name: 'Tarsipling', element: 'leaf', archetype: 'balanced',
     size: 'small', floats: false,
-    emoji: '🐿️', description: 'A wide-eyed forest sprite, part tarsier, part sapling, that can never sit still around anything new — trainers say it only shows itself to those who keep asking questions long after the answer would\'ve been good enough. It tucks acorns, buttons, and stray answers alike into its cheeks, certain each one is worth knowing. Its ears swivel toward every rustle, every question, every "why."',
+    emoji: '🐿️', description: 'A wide-eyed forest sprite, part tarsier, part sapling, that can never sit still around anything new — Keepers say it only shows itself to those who keep asking questions long after the answer would\'ve been good enough. It tucks acorns, buttons, and stray answers alike into its cheeks, certain each one is worth knowing. Its ears swivel toward every rustle, every question, every "why."',
     ...STAT_PRESETS.balanced,
     skills: ['vine_whip', 'razor_leaf', 'solar_beam'],
     skillUnlocks: { tier2: 18, tier3: 30 },
@@ -1015,7 +1015,7 @@ export const EVENT_MONSTERS: Record<string, MonsterDef> = {
   tamablase: {
     id: 'tamablase', name: 'Tamablase', element: 'fire', archetype: 'balanced',
     size: 'medium', floats: false,
-    emoji: '🐃', description: 'A calm young tamaraw whose horns burn with a steady flame, never wild. Its kind is known for fierce tempers, but Tamablase only ever warms whatever curls up next to it. Trainers say it appears only when someone has kept their temper through a hard question.',
+    emoji: '🐃', description: 'A calm young tamaraw whose horns burn with a steady flame, never wild. Its kind is known for fierce tempers, but Tamablase only ever warms whatever curls up next to it. Keepers say it appears only when someone has kept their temper through a hard question.',
     ...STAT_PRESETS.balanced,
     skills: ['ember', 'flamethrower', 'inferno_blast'],
     skillUnlocks: { tier2: 18, tier3: 30 },
@@ -1031,7 +1031,7 @@ export const EVENT_MONSTERS: Record<string, MonsterDef> = {
   bleedune: {
     id: 'bleedune', name: 'Bleedune', element: 'shadow', archetype: 'balanced',
     size: 'small', floats: false,
-    emoji: '🕊️', description: 'A quiet ground dove with a red heart mark on its chest — a fragment of the Ledger that only comes out for a Trainer willing to sit with a hard problem overnight. It walks the dark forest floor, coos softly, and is gone by the time anyone looks twice.',
+    emoji: '🕊️', description: 'A quiet ground dove with a red heart mark on its chest — a fragment of the Ledger that only comes out for a Keeper willing to sit with a hard problem overnight. It walks the dark forest floor, coos softly, and is gone by the time anyone looks twice.',
     ...STAT_PRESETS.balanced,
     skills: ['shadow_claw', 'dark_pulse', 'void_strike'],
     skillUnlocks: { tier2: 18, tier3: 30 },
