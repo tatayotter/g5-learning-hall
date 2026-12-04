@@ -35,6 +35,7 @@ import { bondHeartsNow, recipeById, type StationId } from '@/lib/craftingConfig'
 import { fetchActiveMissions } from '@/lib/curioMissions';
 import { getOwnedMonsterDisplay } from '@/lib/monsterConfig';
 import type { IslandCurioState } from '@/lib/phaserMap/islandCurios';
+import { CURIO_MAP_SPRITES } from '@/lib/curioMapSprites';
 import { collectCooking } from '@/lib/crafting';
 import { useHideoutMap, type HideoutSpot } from '@/hooks/useHideoutMap';
 import { HIDEOUT_REGION, SIGNPOST, SIGNPOST_ARRIVE, TILE_CURSOR_ART, hideoutMapPath, pluralVeggie } from '@/lib/hideoutConfig';
@@ -895,11 +896,20 @@ export default function TrainingMap({
   const islandCurios: IslandCurioState | null = useMemo(() => {
     const camp = hideout.spots.find(sp => sp.id === 'camp');
     if (!campBuilt || !camp || !islandCurioList.length) return null;
+    // Preview builds only: ?mapcurios adds one curio of each map pixel sprite (lib/curioMapSprites.ts)
+    // to the Hideout, so the art and motion can be checked without owning them.
+    const testCurios = process.env.NEXT_PUBLIC_VERCEL_ENV !== 'production' && typeof window !== 'undefined'
+      && !window.location.hostname.endsWith('learninghallph.com') && new URLSearchParams(window.location.search).has('mapcurios')
+      ? Object.keys(CURIO_MAP_SPRITES).map(sprite => {
+        const shown = monsterDisplay[sprite];
+        return { id: `test-${sprite}`, sprite, hearts: 0, size: shown?.size ?? 'medium', floats: !!shown?.floats, element: shown?.element };
+      })
+      : [];
     return {
-      curios: islandCurioList.map(m => {
+      curios: [...islandCurioList.map(m => {
         const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
         return { id: m.id, sprite: shown?.spriteId ?? shown?.id ?? m.monster_id, hearts: bondHeartsNow(m, heartsNow), size: shown?.size ?? 'medium', floats: !!shown?.floats, element: shown?.element };
-      }),
+      }), ...testCurios],
       home: { x: camp.x, y: camp.y },
       range: 9,
       blocked: hideout.blocked,
