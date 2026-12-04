@@ -10,7 +10,7 @@
 // shadow and bobs instead of hopping. The curio art is big painted art (public/monsters/*.webp,
 // ~700 px); each is drawn once, trimmed, into a small canvas so it stays smooth at map size. A curio
 // with a map pixel sprite (lib/curioMapSprites.ts) is drawn with that instead, at 1:1 with hard
-// pixels like the tiles, and moves its own way (trot, waddle, drift, slither, scuttle). Everything sits in one Container that follows the
+// pixels like the tiles, and moves its own way (trot, waddle, bounce, drift, slither, scuttle). Everything sits in one Container that follows the
 // camera like a tilemap layer (the scene keeps it in its tilemapLayers list), in map units (32 per
 // tile), over the plants and under the players. With "reduce motion" on they stand still.
 //
@@ -371,6 +371,14 @@ export default class IslandCurios {
         // Short hops, rocking side to side on each step.
         if (walking) { lift = Math.abs(Math.sin(t / 150)) * 1.5; angle = Math.sin(t / 150) * 9; }
         else sy = 1 + Math.sin(t / 600) * 0.03;
+        break;
+      }
+      case 'bounce': {
+        // Springy hops: tall and thin in the air, squashed flat as it lands.
+        if (walking) {
+          const k = Math.abs(Math.sin(t / 160));
+          lift = k * 4; sy = 0.85 + k * 0.25; sx = 1.12 - k * 0.18;
+        } else { sy = 1 + Math.sin(t / 500) * 0.05; sx = 1 - Math.sin(t / 500) * 0.04; }
         break;
       }
       case 'drift': {
