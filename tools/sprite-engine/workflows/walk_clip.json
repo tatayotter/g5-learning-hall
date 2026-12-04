@@ -1,0 +1,142 @@
+{
+ "1": {
+  "class_type": "UnetLoaderGGUF",
+  "inputs": {
+   "unet_name": "Wan2.2-TI2V-5B-Q5_K_M.gguf"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoaderGGUF",
+  "inputs": {
+   "clip_name": "umt5-xxl-encoder-Q5_K_M.gguf",
+   "type": "wan"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "wan2.2_vae.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "example_side.png"
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "The character walks to the right with a steady, bouncy walk cycle, side view, arms swinging, full body always in view, same character and outfit. The camera is fixed and does not move. Plain flat white background, no shadow, no floor, nothing else.",
+   "clip": [
+    "2",
+    0
+   ]
+  }
+ },
+ "6": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "camera movement, zoom, pan, turning around, facing the camera, changing outfit, extra limbs, blurry, text, watermark, shadow, floor, scenery, background objects, cut off feet",
+   "clip": [
+    "2",
+    0
+   ]
+  }
+ },
+ "7": {
+  "class_type": "Wan22ImageToVideoLatent",
+  "inputs": {
+   "vae": [
+    "3",
+    0
+   ],
+   "width": 960,
+   "height": 544,
+   "length": 49,
+   "batch_size": 1,
+   "start_image": [
+    "4",
+    0
+   ]
+  }
+ },
+ "8": {
+  "class_type": "ModelSamplingSD3",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "shift": 8.0
+  }
+ },
+ "9": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "8",
+    0
+   ],
+   "positive": [
+    "5",
+    0
+   ],
+   "negative": [
+    "6",
+    0
+   ],
+   "latent_image": [
+    "7",
+    0
+   ],
+   "seed": 1,
+   "steps": 20,
+   "cfg": 5.0,
+   "sampler_name": "uni_pc",
+   "scheduler": "simple",
+   "denoise": 1.0
+  }
+ },
+ "10": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "9",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ],
+   "tile_size": 384,
+   "overlap": 64,
+   "temporal_size": 32,
+   "temporal_overlap": 8
+  }
+ },
+ "11": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "10",
+    0
+   ],
+   "filename_prefix": "sprite-engine/walk"
+  }
+ },
+ "12": {
+  "class_type": "SaveAnimatedWEBP",
+  "inputs": {
+   "images": [
+    "10",
+    0
+   ],
+   "filename_prefix": "sprite-engine/walk_preview",
+   "fps": 24.0,
+   "lossless": false,
+   "quality": 85,
+   "method": "default"
+  }
+ }
+}
