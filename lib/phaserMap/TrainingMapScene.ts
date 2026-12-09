@@ -189,6 +189,8 @@ export interface MapCanvasSyncState {
   cookFx?: CookFx[];
   /** The kid's curios roaming their Hideout (lib/phaserMap/islandCurios.ts). */
   islandCurios?: IslandCurioState | null;
+  /** NPCs told to run off the map (a Forgetful after the kid talked to them; guildNpcs.ts flee). */
+  npcFled?: string[];
   /** The latest swing at a tree (hit, miss, or the one that fells it); n goes up by one per swing. */
   treeSwing?: { id: string; n: number; kind: SwingKind } | null;
   /** The tree the kid is chopping (chop panel open): they stand ready with the axe. */
@@ -293,9 +295,11 @@ const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
   '/userpics/userpics_premium/ssb3.png': {
     // New name when the art turned to face right, so a device's cached copy of the old
     // left-facing sheet (public/sw.js keeps art) is never drawn with the new flip.
-    spriteSheet: '/sprite/ssb3_walk_right.png',
-    frameWidth: 64,
-    frameHeight: 64,
+    // 88px frames (2026-10-31): idle rebuilt from the avatar's own pixel art, walk frames
+    // re-cut with hard edges and the avatar's head, so the boy is crisp on phones.
+    spriteSheet: '/sprite/ssb3_walk_crisp_right.png',
+    frameWidth: 88,
+    frameHeight: 88,
     animKey: 'ssb3-walk',
     walkFirstFrame: 6,
     walkLastFrame: 30,
@@ -714,7 +718,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   // Where their feet are: the shadow under each.
   /** Where each guild NPC stands (tile, feet), for its DOM name tag; empty until it loads. */
   getNpcSpots(): { id: string; x: number; y: number }[] {
-    return (this.npcLayer?.npcs ?? []).filter(n => n.ready).map(n => ({ id: n.def.id, x: n.x, y: n.y }));
+    return (this.npcLayer?.npcs ?? []).filter(n => n.ready && !this.npcLayer?.isGone(n.def.id)).map(n => ({ id: n.def.id, x: n.x, y: n.y }));
   }
 
   /** Where each of the kid's curios stands at their Hideout (tile, feet). */
@@ -1260,6 +1264,7 @@ export default class TrainingMapScene extends Phaser.Scene {
       this.groundFx = w ? GroundFx.build(this, w.fx, { width: w.habitat.width, height: w.habitat.height, liquid: w.habitat.liquid, sand: w.sand, puddle: w.puddle }) : null;
     }
     this.npcLayer?.setMarks(state.npcMarks ?? {});
+    for (const id of state.npcFled ?? []) this.npcLayer?.flee(id);
     this.highlight = state.highlight ?? null;
     this.applyHighlight();
     this.chopSwing?.setTools(state.tools ?? {});

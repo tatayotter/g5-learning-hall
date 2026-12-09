@@ -8,7 +8,9 @@
 // transparent padding like the battle scene does, then shown at its size class's battle height
 // times MAP_SCALE, so a huge curio towers over a tiny one here too, and a floater hovers over its
 // shadow and bobs instead of hopping. The curio art is big painted art (public/monsters/*.webp,
-// ~700 px); each is drawn once, trimmed, into a small canvas so it stays smooth at map size. Everything sits in one Container that follows the
+// ~700 px); each is drawn once, trimmed, into a small canvas so it stays smooth at map size. A curio
+// with a map pixel sprite (lib/curioMapSprites.ts) is drawn with that instead, at 1:1 with hard
+// pixels like the tiles, and moves its own way (trot, waddle, bounce, drift, slither, scuttle). Everything sits in one Container that follows the
 // camera like a tilemap layer (the scene keeps it in its tilemapLayers list), in map units (32 per
 // tile), over the plants and under the players. With "reduce motion" on they stand still.
 //
@@ -18,6 +20,7 @@
 import Phaser from 'phaser';
 import { setTextureFilter } from './textureFilter';
 import { CURIO_MAX_WIDTH_PX, CURIO_SIZE_HEIGHT_PX, FLOAT_BOB_PX, FLOAT_LIFT_PX, type CurioSize } from '@/lib/curioBody';
+import { CURIO_MAP_SPRITES, MAP_MOTION_SPEED, curioMapSpriteUrl, type MapMotion } from '@/lib/curioMapSprites';
 
 export interface IslandCurio {
   id: string;
@@ -71,9 +74,14 @@ interface Walker {
   to: { x: number; y: number } | null;
   restUntil: number;
   facingRight: boolean;
+  // Which way it is heading (a crab scuttles sideways without turning round).
+  goingRight: boolean;
   phase: number;
   aspect: number;
   mood: Mood;
+  // Its map pixel sprite's way of moving, and the sprite's height (map px); null: painted art.
+  motion: MapMotion | null;
+  pixelH: number;
 }
 
 export default class IslandCurios {
@@ -186,10 +194,26 @@ export default class IslandCurios {
     this.container.add(box);
     const w: Walker = {
       def: c, box, body: null, shadow, hearts: [], x: 0, y: 0, to: null,
-      restUntil: 0, facingRight: Math.random() < 0.5, phase: Math.random() * Math.PI * 2, aspect: 1, mood: moodOf(c),
+      restUntil: 0, facingRight: Math.random() < 0.5, goingRight: true, phase: Math.random() * Math.PI * 2, aspect: 1, mood: moodOf(c),
+      motion: CURIO_MAP_SPRITES[c.sprite] ?? null, pixelH: 0,
     };
     this.placeRandom(w);
     this.walkers.set(c.id, w);
+    if (w.motion) {
+      // A map pixel sprite: shown 1:1 in map pixels with hard edges, like the tiles.
+      const key = `monster-map:${c.sprite}`;
+      this.loadTexture(key, curioMapSpriteUrl(c.sprite), () => {
+        if (this.walkers.get(c.id) !== w || w.body) return;
+        setTextureFilter(this.scene.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
+        const t = this.scene.textures.get(key).getSourceImage() as HTMLImageElement;
+        w.aspect = t.width / t.height;
+        w.pixelH = t.height;
+        w.body = this.scene.add.image(0, 0, key).setOrigin(0.5, 1);
+        w.box.add(w.body);
+        this.drawHearts(w);
+      });
+      return;
+    }
     const big = `monster:${c.sprite}`, small = `monster-small:${c.sprite}`;
     const ready = () => {
       if (this.walkers.get(c.id) !== w || w.body) return;
@@ -275,9 +299,9 @@ export default class IslandCurios {
       let walking = false;
       if (!this.still && !held) {
         if (w.to) {
-          const dx = w.to.x - w.x, dy = w.to.y - w.y, d = Math.hypot(dx, dy), step = SPEED * dt;
+          const dx = w.to.x - w.x, dy = w.to.y - w.y, d = Math.hypot(dx, dy), step = (w.motion ? MAP_MOTION_SPEED[w.motion] : SPEED) * dt;
           if (d <= step) { w.x = w.to.x; w.y = w.to.y; w.to = null; w.restUntil = time + 2000 + Math.random() * 5000; }
-          else { w.x += (dx / d) * step; w.y += (dy / d) * step; walking = true; if (Math.abs(dx) > 0.05) w.facingRight = dx > 0; }
+          else { w.x += (dx / d) * step; w.y += (dy / d) * step; walking = true; if (Math.abs(dx) > 0.05) { w.goingRight = dx > 0; if (w.motion !== 'scuttle') w.facingRight = dx > 0; } }
         } else if (time >= w.restUntil && this.zone[w.mood].length) {
           // A spot a few tiles away it can walk straight to. Most curios take the first one; a
           // water curio picks the wettest of a few (so it works its way to the shore and stays),
@@ -303,6 +327,7 @@ export default class IslandCurios {
         }
       }
       const px = w.x * UNIT, py = w.y * UNIT + 6;
+      if (w.motion) { this.pose(w, time, walking, px, py); continue; }
       // Its battle height, capped in width like the battle stage.
       const bodyH = Math.min(CURIO_SIZE_HEIGHT_PX[w.def.size] ?? CURIO_SIZE_HEIGHT_PX.medium, CURIO_MAX_WIDTH_PX / w.aspect) * MAP_SCALE;
       // A walker hops along and breathes at rest; a floater hovers over its shadow and bobs.
@@ -325,6 +350,69 @@ export default class IslandCurios {
     }
     // Farther down the island draws in front.
     this.container.sort('y');
+  }
+
+  // A map pixel sprite's pose this frame, by its way of moving (lib/curioMapSprites.ts). Angles in
+  // degrees; lift and sizes in map pixels. Hard pixels, on whole map pixels.
+  private pose(w: Walker, time: number, walking: boolean, px: number, py: number) {
+    const t = time + w.phase * 400;
+    const still = this.still;
+    let lift = 0, angle = 0, sx = 1, sy = 1;
+    const ahead = w.goingRight ? 1 : -1;
+    switch (w.motion) {
+      case 'trot': {
+        // Hops along, leaning into the run, squashing a little as it lands.
+        const k = Math.abs(Math.sin(t / 120));
+        if (walking) { lift = k * 3; angle = 5 * ahead; sy = 0.94 + k * 0.08; sx = 1.04 - k * 0.06; }
+        else sy = 1 + Math.sin(t / 600) * 0.03;
+        break;
+      }
+      case 'waddle': {
+        // Short hops, rocking side to side on each step.
+        if (walking) { lift = Math.abs(Math.sin(t / 150)) * 1.5; angle = Math.sin(t / 150) * 9; }
+        else sy = 1 + Math.sin(t / 600) * 0.03;
+        break;
+      }
+      case 'bounce': {
+        // Springy hops: tall and thin in the air, squashed flat as it lands.
+        if (walking) {
+          const k = Math.abs(Math.sin(t / 160));
+          lift = k * 4; sy = 0.85 + k * 0.25; sx = 1.12 - k * 0.18;
+        } else { sy = 1 + Math.sin(t / 500) * 0.05; sx = 1 - Math.sin(t / 500) * 0.04; }
+        break;
+      }
+      case 'drift': {
+        // No steps: hovers over its shadow, bobbing, tilting the way it glides.
+        lift = FLOAT_LIFT_PX * MAP_SCALE * 3 + (still ? 0 : Math.sin(t / 700) * 2);
+        angle = walking ? 7 * ahead : Math.sin(t / 900) * 3;
+        break;
+      }
+      case 'slither': {
+        // No hop: stretches and squashes as it slides, with a slight sway.
+        const k = Math.sin(t / 170);
+        if (walking) { sx = 1 + k * 0.1; sy = 1 - k * 0.08; angle = Math.sin(t / 340) * 3; }
+        else { sx = 1 + Math.sin(t / 700) * 0.03; sy = 1 - Math.sin(t / 700) * 0.03; }
+        break;
+      }
+      case 'scuttle': {
+        // Quick little hops with a side-to-side jiggle; it doesn't turn round.
+        if (walking) { lift = Math.abs(Math.sin(t / 55)) * 1.5; angle = Math.sin(t / 55) * 4; }
+        else angle = Math.sin(t / 1300) > 0.97 ? Math.sin(t / 25) * 4 : 0;
+        break;
+      }
+    }
+    if (still) { lift = w.motion === 'drift' ? FLOAT_LIFT_PX * MAP_SCALE * 3 : 0; angle = 0; sx = 1; sy = 1; }
+    w.box.setPosition(Math.round(px), Math.round(py));
+    const h = w.pixelH || 20, wd = h * w.aspect;
+    const shadowW = Math.max(8, Math.min(30, wd * 0.75));
+    w.shadow.setSize(shadowW, shadowW / 3).setScale(1 - Math.min(0.4, lift * 0.04)).setAlpha(w.motion === 'drift' ? 0.2 : 0.3);
+    if (w.body) {
+      w.body.setPosition(0, -Math.round(lift)).setAngle(angle).setScale(w.facingRight ? sx : -sx, sy);
+    }
+    const n = w.hearts.length;
+    const rowW = n * HEART_W + (n - 1) * HEART_GAP;
+    const top = -lift - h - 3 + (still ? 0 : Math.sin(t / 450) * 1.2);
+    w.hearts.forEach((hh, i) => hh.setPosition(-rowW / 2 + HEART_W / 2 + i * (HEART_W + HEART_GAP), Math.round(top)));
   }
 
   destroy() {
