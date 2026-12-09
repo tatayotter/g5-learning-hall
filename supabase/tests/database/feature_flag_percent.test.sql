@@ -1,4 +1,4 @@
--- pgTAP tests for 20261030090000_feature_flag_percent.sql: a percent switch reaches a steady
+-- pgTAP tests for 20261209120000_feature_flag_percent.sql: a percent switch reaches a steady
 -- share of kids plus its allowlist, and the same kids across switches.
 
 begin;
