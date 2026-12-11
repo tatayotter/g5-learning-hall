@@ -122,13 +122,13 @@ class Lpc:
     # ── layers ─────────────────────────────────────────────────────────────
     def layer_file(self, path: str, anim: str, variant: str | None) -> Path | None:
         base = f'spritesheets/{path}'
-        f = self.blob(f'{base}{anim}.png')
-        if f:
-            return f
         if variant:
             f = self.blob(f'{base}{anim}/{variant}.png')
             if f:
                 return f
+        f = self.blob(f'{base}{anim}.png')
+        if f:
+            return f
         names = [n for n in self.ls(f'{base}{anim}') if n.endswith('.png')]
         return self.blob(f'{base}{anim}/{names[0]}') if names else None
 

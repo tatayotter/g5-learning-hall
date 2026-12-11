@@ -67,6 +67,7 @@
 import Phaser from 'phaser';
 import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
+import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT } from '@/lib/lpc/look';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -290,6 +291,8 @@ interface AnimatedAvatarDef {
   // setFrame) for the true idle/stopped pose, just never part of the loop.
   walkFirstFrame: number;
   walkLastFrame: number;
+  /** Pixel art (a Stylist look, lib/lpc/look.ts): hard pixels, not smoothed. */
+  pixelArt?: boolean;
 }
 const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
   '/userpics/userpics_premium/ssb3.png': {
@@ -343,7 +346,7 @@ const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
 };
 
 function textureKeyFor(spriteSrc: string): string {
-  return ANIMATED_AVATARS[spriteSrc] ? `sheet:${spriteSrc}` : `sprite:${spriteSrc}`;
+  return ANIMATED_AVATARS[spriteSrc] || spriteSrc.startsWith(LOOK_PREFIX) ? `sheet:${spriteSrc}` : `sprite:${spriteSrc}`;
 }
 
 // Player silhouettes under leaves: over every canopy (wild trees' at 11.5, and above the map's Objects
@@ -1141,6 +1144,20 @@ export default class TrainingMapScene extends Phaser.Scene {
   // of one shared sheet image, and downscaling the whole sheet as one bitmap
   // would bleed adjacent frames into each other at the seams.
   private loadSpriteVisual(spriteSrc: string, targetSize: number, onReady: (textureKey: string) => void) {
+    // A Stylist look (lib/lpc/look.ts): its parts are stacked into one sheet on the device first,
+    // then it's an animated avatar like any other (front idle, side walk).
+    if (spriteSrc.startsWith(LOOK_PREFIX) && !ANIMATED_AVATARS[spriteSrc]) {
+      const look = decodeLook(spriteSrc.slice(LOOK_PREFIX.length));
+      if (!look) return;
+      lookSheetUrl(look).then(url => {
+        ANIMATED_AVATARS[spriteSrc] = {
+          spriteSheet: url, frameWidth: FRAME_W, frameHeight: FRAME_H, animKey: `walk:${spriteSrc}`,
+          walkFirstFrame: WALK_RIGHT.first, walkLastFrame: WALK_RIGHT.last, pixelArt: true,
+        };
+        if (this.sys.isActive()) this.loadSpriteVisual(spriteSrc, targetSize, onReady);
+      }).catch(() => {});
+      return;
+    }
     const animated = ANIMATED_AVATARS[spriteSrc];
     if (!animated) {
       const key = textureKeyFor(spriteSrc);
@@ -1154,7 +1171,8 @@ export default class TrainingMapScene extends Phaser.Scene {
     }
     const key = textureKeyFor(spriteSrc);
     this.ensureSpritesheet(key, animated.spriteSheet, animated.frameWidth, animated.frameHeight, () => {
-      this.setSmoothFilter(key);
+      if (animated.pixelArt) setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
+      else this.setSmoothFilter(key);
       if (!this.anims.exists(animated.animKey)) {
         this.anims.create({
           key: animated.animKey,

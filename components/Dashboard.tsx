@@ -62,6 +62,7 @@ import BonusQuestsTab from '@/components/dashboard/BonusQuestsTab';
 import VaultTab from '@/components/dashboard/VaultTab';
 import VaultKeeperNpc from '@/components/VaultKeeperNpc';
 import ShopPopup from '@/components/game/ShopPopup';
+import WardrobePopup from '@/components/game/WardrobePopup';
 import CurioExpertNpc from '@/components/CurioExpertNpc';
 import EventAnnouncementPopup from '@/components/EventAnnouncementPopup';
 import CurioRevealModal from '@/components/CurioRevealModal';
@@ -573,10 +574,12 @@ export default function Dashboard() {
   // A town NPC on the map opens a page (lib/townNpcs.ts). The Shopkeeper opens the Shop as a
   // pop-up over the map (components/game/ShopPopup.tsx); the Vault tab keeps the full page.
   const [shopPopup, setShopPopup] = useState(false);
+  const [wardrobePopup, setWardrobePopup] = useState(false);
   const openTownPage = useCallback((page: TownPage) => {
     if (page === 'quests') { setActiveTab('board'); return; }
     if (page === 'journal' || page === 'curios') { setActiveTab(page === 'curios' ? 'monster' : 'journal'); return; }
     if (page === 'shop') { setShopPopup(true); return; }
+    if (page === 'wardrobe') { setWardrobePopup(true); return; }
     setActiveTab('vault');
   }, [setActiveTab]);
   // The five-tab navigation (components/nav/GameNav.tsx), per kid behind the
@@ -1814,6 +1817,14 @@ export default function Dashboard() {
             onSpendGold={setCharacterStatsDirect}
             onThemeChange={handleThemeChange}
             onClose={() => setShopPopup(false)}
+          />
+        )}
+        {wardrobePopup && (
+          <WardrobePopup
+            userId={activeUserId}
+            currentStats={data.character_stats}
+            onSpendGold={setCharacterStatsDirect}
+            onClose={() => setWardrobePopup(false)}
           />
         )}
 

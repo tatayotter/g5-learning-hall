@@ -7,7 +7,7 @@
 import type { GuildKey } from '@/lib/dailyChecklist';
 
 /** A page a town NPC opens when talked to (instead of a guild). */
-export type TownPage = 'quests' | 'shop' | 'vault' | 'journal' | 'curios';
+export type TownPage = 'quests' | 'shop' | 'vault' | 'journal' | 'curios' | 'wardrobe';
 
 export interface TownNpc {
   id: string;
@@ -82,8 +82,8 @@ export const TOWN_NPCS: Record<string, TownNpc[]> = {
     { id: 'knight_commander', name: 'Knight Commander', sheet: '/npcs/walk/commander_right.webp', frameW: 87, frameH: 132, walkFrames: 11, home: { x: 24, y: 16 }, range: 0, patrol: { route: 'plaza', slot: 0 } },
     ...[1, 2, 3, 4].map(slot => ({ id: `squad_${slot}`, name: 'Town Guard', ...SOLDIER, home: { x: 24, y: 16 }, range: 0, patrol: { route: 'plaza', slot }, noTag: true })),
     // The Stylist (2026-12-11) stands at the purple-roofed house south of the Shopkeeper. She's built
-    // from LPC parts (tools/lpc/, credits in the game's Art Credits) like the outfits she'll sell.
-    { id: 'stylist', name: 'Stylist Mira', sheet: '/npcs/walk/stylist_right.webp', frameW: 32, frameH: 52, walkFrames: 8, bodyPx: 51, pixelArt: true, home: { x: 46, y: 35 }, range: 3 },
+    // from LPC parts (tools/lpc/, credits in her Art Credits page) like the outfits she sells.
+    { id: 'stylist', name: 'Stylist Mira', opens: 'wardrobe', opensLabel: 'Outfits', sheet: '/npcs/walk/stylist_right.webp', frameW: 32, frameH: 52, walkFrames: 8, bodyPx: 51, pixelArt: true, home: { x: 46, y: 35 }, range: 3 },
     { id: 'logiclabyrinth', name: 'Logic Master', guild: 'logic_labyrinth', sheet: '/npcs/walk/logiclabyrinth_right.webp', frameW: 79, frameH: 117, home: { x: 54, y: 19 }, range: 5 },
   ],
 };

@@ -22,6 +22,9 @@ export interface UserProfile {
   showCrown: boolean;
   // children.school_name / classmates.school_name.
   school?: string;
+  // The Stylist look they wear on the map (lib/lpc/look.ts encodeLook), from user_looks. None =
+  // the map shows their avatar picture.
+  look?: string;
 }
 
 // Filled at runtime by loadClassmates()/loadChildren()/loginReturningChild().
@@ -210,11 +213,45 @@ export async function saveTheme(userId: UserId, themeKey: string): Promise<boole
   return true;
 }
 
+// Outfits from the Stylist (lib/lpc/look.ts). Kept on this device too, so a look still shows
+// when the save to the account didn't go through (no internet, or the table isn't there yet).
+let looksLoaded = false;
+const LOOK_KEY = (id: UserId) => `g5_look_${id}`;
+
+export async function loadLookOverrides(): Promise<void> {
+  if (looksLoaded) return;
+  const { data, error } = await supabase.from('user_looks').select('user_id, look');
+  (data || []).forEach((row: { user_id: string; look: string | null }) => {
+    if (USERS[row.user_id]) USERS[row.user_id].look = row.look || undefined;
+  });
+  if (typeof window !== 'undefined') {
+    const me = getActiveUser();
+    const local = me ? localStorage.getItem(LOOK_KEY(me)) : null;
+    if (me && USERS[me] && (error || !(data || []).some((r: { user_id: string }) => r.user_id === me))) {
+      USERS[me].look = local || undefined;
+    }
+  }
+  looksLoaded = true;
+}
+
+/** Saves (or with null, takes off) a kid's look. True when it reached their account. */
+export async function saveLook(userId: UserId, look: string | null): Promise<boolean> {
+  if (USERS[userId]) USERS[userId].look = look || undefined;
+  if (typeof window !== 'undefined') {
+    if (look) localStorage.setItem(LOOK_KEY(userId), look);
+    else localStorage.removeItem(LOOK_KEY(userId));
+  }
+  const { error } = await supabase
+    .from('user_looks')
+    .upsert({ user_id: userId, look, updated_at: new Date().toISOString() }, { onConflict: 'user_id' });
+  return !error;
+}
+
 // Populates USERS (classmates, children, avatar/theme
 // overrides) the way Dashboard needs at hydration time.
 export async function loadAllUsersData(): Promise<void> {
   await Promise.all([loadClassmates(), loadChildren()]);
-  await Promise.all([loadAvatarOverrides(), loadThemeOverrides()]);
+  await Promise.all([loadAvatarOverrides(), loadThemeOverrides(), loadLookOverrides()]);
 }
 
 const SESSION_KEY = 'g5_active_user';

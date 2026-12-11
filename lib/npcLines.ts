@@ -136,7 +136,7 @@ const STYLIST: Line[] = [
   { say: 'Every hero needs a look. What is yours?' },
   { say: 'Pink hair? Blue hair? Why not both!' },
   { say: 'A new outfit feels like a new adventure.' },
-  { say: 'My new outfits are almost ready. Come back soon!' },
+  { say: 'Trying on clothes is free. Tap me and play dress-up!' },
   { say: 'Finish your quest first. Then we play dress-up!', when: ['quest_waiting'] },
   { say: 'Quest done! You deserve a new look.', when: ['quest_done'] },
   { say: 'Even at night, a hero should look sharp.', when: ['night'] },

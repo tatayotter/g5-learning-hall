@@ -13,6 +13,7 @@ import { useClientValue } from '@/hooks/useClientValue';
 import { coverArea } from '@/hooks/useStageScale';
 import { MapScaleContext, MapHudContext } from '@/components/MapStage';
 import { USERS, gradeToNumber } from '@/lib/userSession';
+import { lookSprite } from '@/lib/lpc/look';
 import { GMBadge, MonsterImage } from '@/components/battle/shared';
 import { ELEMENT_ICON_SRC, type MonsterDef } from '@/lib/monsterConfig';
 import { REGIONS } from '@/lib/regions';
@@ -44,6 +45,8 @@ function spriteSrcFor(userId: string, userpicOverride?: string): string {
   // Bot userpic takes highest priority — set explicitly in BotProfile.
   if (userpicOverride) return userpicOverride;
   const profile = USERS[userId];
+  // Dressed by the Stylist: their outfit walks the map (lib/lpc/look.ts).
+  if (profile?.look) return lookSprite(profile.look);
   // Use whatever avatar the profile has (covers /userpics/…, /tala-avatar.png,
   if (profile?.avatar) return profile.avatar;
   return profile?.gender === 'girl'
