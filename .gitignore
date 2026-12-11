@@ -66,3 +66,4 @@ repomix-output.xml
 
 graphify-out/
 supabase/.temp/
+__pycache__/
