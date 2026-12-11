@@ -161,7 +161,7 @@ export default class GuildNpcLayer {
       layer.npcs.push(npc);
       load(key, def.sheet, def.frameW, def.frameH, () => {
         if (!image.active) return;
-        setTextureFilter(scene.textures.get(key), Phaser.Textures.FilterMode.LINEAR);
+        setTextureFilter(scene.textures.get(key), def.pixelArt ? Phaser.Textures.FilterMode.NEAREST : Phaser.Textures.FilterMode.LINEAR);
         const anim = `${key}:walk`;
         if (!scene.anims.exists(anim)) {
           scene.anims.create({ key: anim, frames: scene.anims.generateFrameNumbers(key, { start: 0, end: npc.idle - 1 }), frameRate: FPS, repeat: -1 });
@@ -308,7 +308,7 @@ export default class GuildNpcLayer {
       const u = n.nodAt < 0 ? 1 : (time - n.nodAt) / 700;
       const hop = u < 1 ? Math.abs(Math.sin(u * Math.PI * 2)) * h * 0.07 : 0;
       const feet = t.offsetY + (n.y + 0.5) * t.tileH + h * 0.47 - hop;
-      const s = (BODY_TILES * h) / BODY_PX;
+      const s = (BODY_TILES * h) / (n.def.bodyPx ?? BODY_PX);
       // A slow breath while standing.
       const breathe = n.walking || this.still ? 1 : 1 + 0.012 * Math.sin(time / 520 + n.def.home.x);
       n.baseScaleY = s;

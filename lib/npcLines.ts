@@ -129,6 +129,19 @@ const LOGIC: Line[] = [
   { say: 'I once got lost in my own maze. For a whole day.' },
 ];
 
+const STYLIST: Line[] = [
+  { say: 'Hi, {name}! Ooh, I love your look today.', when: ['first_today'] },
+  { say: 'Good morning! Fresh day, fresh style!', when: ['first_today', 'morning'] },
+  { say: 'Hats, hair, shirts, shoes... I can fix it all!' },
+  { say: 'Every hero needs a look. What is yours?' },
+  { say: 'Pink hair? Blue hair? Why not both!' },
+  { say: 'A new outfit feels like a new adventure.' },
+  { say: 'My new outfits are almost ready. Come back soon!' },
+  { say: 'Finish your quest first. Then we play dress-up!', when: ['quest_waiting'] },
+  { say: 'Quest done! You deserve a new look.', when: ['quest_done'] },
+  { say: 'Even at night, a hero should look sharp.', when: ['night'] },
+];
+
 const SHOPKEEPER: Line[] = [
   { say: 'Welcome, welcome, {name}! New things on the shelf!', when: ['first_today'] },
   { say: 'Morning! The shop is open and the deals are hot!', when: ['first_today', 'morning'] },
@@ -287,6 +300,7 @@ export const LINES: Record<string, Line[]> = {
   lexiconarena: LEXICON,
   logiclabyrinth: LOGIC,
   shopkeeper: SHOPKEEPER,
+  stylist: STYLIST,
   curioexpert: CURIO_EXPERT,
   guard_gate_s: REX,
   guard_road_w: BO,
