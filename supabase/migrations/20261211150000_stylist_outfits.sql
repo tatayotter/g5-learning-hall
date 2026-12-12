@@ -128,7 +128,8 @@ values
   ('outfit_clothes_sleeveless_2_polo', 'Outfit: Sleeveless Polo', 'sprite', 500),
   ('outfit_clothes_sleeveless_2_scoop', 'Outfit: Scoop Tank', 'sprite', 500),
   ('outfit_clothes_sleeveless_2_vneck', 'Outfit: V-neck Tank', 'sprite', 500),
-  ('outfit_sash_obi', 'Outfit: Obi Belt', 'sprite', 800)
+  ('outfit_sash_obi', 'Outfit: Obi Belt', 'sprite', 800),
+  ('outfit_vest_open', 'Outfit: Open Vest', 'sprite', 500)
 on conflict (key) do update set name = excluded.name, cost = excluded.cost, category = excluded.category;
 
 -- ── 2. What each kid wears ───────────────────────────────────────────────────

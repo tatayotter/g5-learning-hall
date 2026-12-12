@@ -53,9 +53,10 @@ export interface Look {
   wear: Record<string, Worn>;
 }
 
-/** One hair, one top, one bottom, one pair of shoes (and socks), one hat; extras one of each type. */
+/** One hair, one top (and a vest over it), one bottom, one pair of shoes (and socks), one hat;
+ *  extras one of each type. */
 export function slotOf(item: WardrobeItem): string {
-  if (item.type === 'socks') return 'socks';
+  if (item.type === 'socks' || item.type === 'vest') return item.type;
   return item.group === 'extra' ? `extra:${item.type}` : item.group;
 }
 
@@ -96,6 +97,23 @@ export function starterLook(gender: 'boy' | 'girl'): Look {
       bottom: { id: 'legs_long_pants', colour: 'black' },
       shoes: { id: 'shoes_basic_shoes', colour: 'black' },
     } };
+}
+
+/** A made-up look for a map bot, the same every time for the same bot. */
+export function botLook(id: string): Look {
+  let h = 2166136261;
+  for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 16777619) >>> 0;
+  const pick = <T,>(xs: T[]): T => { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; return xs[h % xs.length]; };
+  const look: Look = { skin: pick(SKINS), eyes: pick(EYES), face: pick(FACES), wear: {} };
+  for (const g of ['hair', 'top', 'bottom', 'shoes'] as const) {
+    const item = pick(WARDROBE.items.filter(i => i.group === g && i.type !== 'socks' && i.type !== 'vest'));
+    look.wear[g] = { id: item.id, colour: pick(coloursOf(item)) };
+  }
+  if (pick([0, 0, 1])) {
+    const hat = pick(WARDROBE.items.filter(i => i.group === 'hat'));
+    look.wear.hat = { id: hat.id, colour: pick(coloursOf(hat)) };
+  }
+  return look;
 }
 
 // ── The string form ───────────────────────────────────────────────────────

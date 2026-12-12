@@ -15,6 +15,7 @@ import { USERS, saveLook, type UserId } from '@/lib/userSession';
 import type { CharacterStats } from '@/hooks/useWeeklyData';
 import { playPageFlip, playShopPurchase } from '@/lib/sounds';
 import { logAction } from '@/lib/playerlog';
+import { HERO_SETS, ownedSets, itemsFromSets, lookFromPicture, type HeroSet } from '@/lib/lpc/sets';
 
 const LINES = [
   'Try on anything you like. Trying is free!',
@@ -24,9 +25,10 @@ const LINES = [
   'A new outfit feels like a new adventure.',
 ];
 
-type Tab = 'me' | Exclude<WardrobeGroup, 'base'>;
+type Tab = 'me' | 'set' | Exclude<WardrobeGroup, 'base'>;
 const TABS: { id: Tab; label: string }[] = [
   { id: 'me', label: '🙂 Me' },
+  { id: 'set', label: '⭐ Sets' },
   { id: 'hair', label: '💇 Hair' },
   { id: 'top', label: '👕 Tops' },
   { id: 'bottom', label: '👖 Bottoms' },
@@ -137,7 +139,7 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
   const [line] = useState(() => LINES[Math.floor(Math.random() * LINES.length)]);
   const profile = USERS[userId];
   const saved = useMemo(() => decodeLook(profile?.look), [profile?.look]);
-  const [look, setLook] = useState<Look>(() => saved ?? starterLook(profile?.gender ?? 'boy'));
+  const [look, setLook] = useState<Look>(() => saved ?? lookFromPicture(profile?.avatar) ?? starterLook(profile?.gender ?? 'boy'));
   const [tab, setTab] = useState<Tab>('hair');
   const [owned, setOwned] = useState<InventoryMap>({});
   const [busy, setBusy] = useState(false);
@@ -150,15 +152,20 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
     return () => { alive = false; };
   }, [userId]);
 
-  const isOwned = (item: WardrobeItem) => item.price === 0 || (owned[outfitKey(item.id)] ?? 0) > 0;
+  // Sets: the old pictures remade as looks. A bought picture's pieces are the kid's for free.
+  const mySets = useMemo(() => ownedSets(owned, profile?.avatar), [owned, profile?.avatar]);
+  const fromSets = useMemo(() => itemsFromSets(mySets), [mySets]);
+  const ownsItem = (inv: InventoryMap, item: WardrobeItem) =>
+    item.price === 0 || fromSets.has(item.id) || (inv[outfitKey(item.id)] ?? 0) > 0;
+  const isOwned = (item: WardrobeItem) => ownsItem(owned, item);
   const worn = Object.values(look.wear).map(w => ITEMS[w.id]).filter(Boolean);
   const toBuy = worn.filter(i => !isOwned(i));
   const cost = toBuy.reduce((n, i) => n + i.price, 0);
   const changed = encodeLook(look) !== (profile?.look ?? '');
 
-  const items = tab === 'me' ? [] : WARDROBE.items.filter(i => i.group === tab);
-  const slotForTab = (t: Tab) => (t === 'me' ? null : t);
-  const wornHere = tab === 'extra'
+  const items = tab === 'me' || tab === 'set' ? [] : WARDROBE.items.filter(i => i.group === tab);
+  const slotForTab = (t: Tab) => (t === 'me' || t === 'set' ? null : t);
+  const wornHere = tab === 'extra' || tab === 'set'
     ? null
     : look.wear[slotForTab(tab) ?? ''];
   const selected = wornHere ? ITEMS[wornHere.id] : undefined;
@@ -169,13 +176,21 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
     setLook(l => {
       const slot = slotOf(item);
       const wear = { ...l.wear };
-      if (wear[slot]?.id === item.id && (item.group === 'hat' || item.group === 'extra' || slot === 'socks')) delete wear[slot];
+      if (wear[slot]?.id === item.id && (item.group === 'hat' || item.group === 'extra' || slot === 'socks' || slot === 'vest')) delete wear[slot];
       else wear[slot] = { id: item.id, colour: wear[slot]?.id === item.id ? wear[slot].colour : startColour(item) };
       return { ...l, wear };
     });
   }
   function recolour(item: WardrobeItem, colour: string) {
     setLook(l => ({ ...l, wear: { ...l.wear, [slotOf(item)]: { id: item.id, colour } } }));
+  }
+  /** Try on a whole set: its clothes and hair; the kid keeps their own skin, eyes and face. */
+  function trySet(set: HeroSet) {
+    const l = decodeLook(set.look);
+    if (!l) return;
+    playPageFlip();
+    setNote(null);
+    setLook(cur => ({ ...cur, wear: l.wear }));
   }
   function takeOff(slot: string) {
     setLook(l => { const wear = { ...l.wear }; delete wear[slot]; return { ...l, wear }; });
@@ -199,7 +214,7 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
       if (stats) { onSpendGold(stats); playShopPurchase(); }
       const nowOwned = { ...owned, ...got };
       setOwned(nowOwned);
-      const stillMissing = worn.some(i => !(i.price === 0 || (nowOwned[outfitKey(i.id)] ?? 0) > 0));
+      const stillMissing = worn.some(i => !ownsItem(nowOwned, i));
       if (!stillMissing) {
         await saveLook(userId, encodeLook(look));
         setNote('Looking great! Everyone on the map can see it.');
@@ -289,17 +304,33 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
             </div>
           </section>
           <section className="flex flex-wrap gap-2 pt-1">
-            {profile?.look && (
-              <button type="button" onClick={async () => { await saveLook(userId, null); setNote('Back to your picture on the map.'); }}
-                className="rounded-xl border-2 border-[#8b5e2a] bg-[#fffdf7] px-3 py-1.5 text-xs font-black text-[#6b4820]" data-testid="wardrobe-use-picture">
-                Use my old picture on the map
-              </button>
-            )}
             <button type="button" onClick={() => setCredits(true)}
               className="rounded-xl border-2 border-[#8b5e2a] bg-[#fffdf7] px-3 py-1.5 text-xs font-black text-[#6b4820]" data-testid="wardrobe-credits">
               🎨 Art credits
             </button>
           </section>
+        </div>
+      ) : tab === 'set' ? (
+        <div className="space-y-2">
+          <p className="text-xs font-bold text-[#7a4a0f]">The old hero pictures, now outfits! If you had the picture, its outfit is yours.</p>
+          <div className="grid grid-cols-3 gap-1 sm:grid-cols-5 sm:gap-1.5">
+            {HERO_SETS.map(set => {
+              const mine = mySets.includes(set);
+              const setItems = Object.values(decodeLook(set.look)?.wear ?? {}).map(w => ITEMS[w.id]).filter(Boolean);
+              const price = setItems.filter(i => !isOwned(i)).reduce((n, i) => n + i.price, 0);
+              return (
+                <button key={set.pic} type="button" onClick={() => trySet(set)}
+                  className="flex flex-col items-center rounded-lg border-2 border-[#8b5e2a] bg-[#fffdf7] p-1"
+                  data-testid={`wardrobe-set-${set.pic}`}>
+                  <SetThumb look={set.look} skin={look.skin} eyes={look.eyes} face={look.face} />
+                  <span className="line-clamp-2 min-h-[2.2em] text-center text-[10.5px] font-bold leading-tight text-[#2a1505]">{set.name}</span>
+                  <span className={`mt-0.5 rounded-full px-1.5 text-[10px] font-black ${mine || price === 0 ? 'bg-[#d9ecc6] text-[#2f5d34]' : 'bg-[#f5c542] text-[#2a1505]'}`}>
+                    {mine ? 'Yours' : price === 0 ? 'Free' : `🪙 ${price.toLocaleString()}`}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </div>
       ) : (
         <div className="space-y-3">
@@ -348,6 +379,26 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
       )}
     </GamePopup>
   );
+}
+
+/** A set's look on the kid (their skin, eyes, face), front standing, small. */
+function SetThumb({ look, skin, eyes, face }: { look: string; skin: string; eyes: string; face: string }) {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    const l = decodeLook(look);
+    if (!l) return;
+    let alive = true;
+    composeLook({ ...l, skin, eyes, face }).then(sheet => {
+      const c = ref.current;
+      const ctx = c?.getContext('2d');
+      if (!alive || !c || !ctx) return;
+      ctx.imageSmoothingEnabled = false;
+      ctx.clearRect(0, 0, c.width, c.height);
+      ctx.drawImage(sheet, 0, 0, FRAME_W, FRAME_H, 0, 0, c.width, c.height);
+    }).catch(() => {});
+    return () => { alive = false; };
+  }, [look, skin, eyes, face]);
+  return <canvas ref={ref} width={FRAME_W} height={FRAME_H} style={{ width: FRAME_W * 1.25, height: FRAME_H * 1.25, imageRendering: 'pixelated' }} />;
 }
 
 /** Who made the art (the licences ask for it): every LPC artist, their licences and parts. */

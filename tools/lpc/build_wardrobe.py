@@ -68,9 +68,9 @@ SHOWCASE = {'cloth': ['red', 'blue', 'teal', 'purple', 'green', 'orange', 'pink'
 # Colours offered per material (kid-friendly, readable on the map), in shop order.
 OFFER = {
     'cloth': ['white', 'gray', 'black', 'red', 'orange', 'yellow', 'green', 'forest', 'teal', 'sky',
-              'blue', 'navy', 'purple', 'pink', 'brown', 'tan'],
-    'hair': ['black', 'dark_brown', 'chestnut', 'light_brown', 'blonde', 'ginger', 'red', 'pink',
-             'purple', 'blue', 'green', 'white'],
+              'blue', 'navy', 'purple', 'lavender', 'pink', 'brown', 'tan'],
+    'hair': ['black', 'dark_brown', 'chestnut', 'light_brown', 'blonde', 'platinum', 'ginger', 'red', 'pink',
+             'violet', 'purple', 'blue', 'green', 'white'],
     'metal': ['gold', 'silver', 'copper', 'steel'],
     'body': ['light', 'amber', 'olive', 'taupe', 'bronze', 'brown', 'black'],
     'eye': ['brown', 'gray', 'blue', 'green'],
@@ -171,6 +171,83 @@ def write_credits_summary(credits: dict, names: dict):
         'links': sorted(urls),
     }
     (ROOT / 'lib/lpc/credits.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')
+
+
+# ── Pieces made from LPC art (for the old avatar pictures' looks, lib/lpc/sets.ts) ──────────────
+LANYARD_ROPES = {  # dark, mid, light
+    'orange': ['#7a2e10', '#d85a1c', '#f28a2c'], 'red': ['#6a1018', '#c0283a', '#e85a64'],
+    'blue': ['#142a6a', '#2e5ad0', '#6a9af0'], 'green': ['#14501e', '#2e9a3a', '#6ad06a'],
+}
+
+
+def make_lanyard(neck: np.ndarray, rope: list[str]) -> np.ndarray:
+    """A school lanyard with an ID card, from the simple necklace's art (front + right rows): the
+    chain recoloured as a strap, and a small card hung from its lowest point in every frame, so it
+    bobs with the walk."""
+    a = neck.copy()
+    m = a[..., 3] > 0
+    lum = a[..., :3].astype(int).sum(-1)
+    lo, hi = np.percentile(lum[m], 33), np.percentile(lum[m], 66)
+    for sel, col in [(lum <= lo, rope[0]), ((lum > lo) & (lum <= hi), rope[1]), (lum > hi, rope[2])]:
+        a[sel & m, :3] = Lpc.rgb(col)
+    edge, card, stripe = Lpc.rgb('#4a4a5a'), Lpc.rgb('#f4f4ee'), Lpc.rgb('#6a9ad8')
+    for r in range(2):
+        for c in range(9):
+            f = a[r * 64:(r + 1) * 64, c * 64:(c + 1) * 64]
+            ys, xs = np.nonzero(f[..., 3])
+            if not len(ys):
+                continue
+            y0 = ys.max()
+            if r == 0:  # front: a 5x5 card centred under the strap
+                x0 = int(round(xs[ys == y0].mean())) - 2
+                f[y0:y0 + 5, x0:x0 + 5, :3] = edge
+                f[y0:y0 + 5, x0:x0 + 5, 3] = 255
+                f[y0 + 1:y0 + 4, x0 + 1:x0 + 4, :3] = card
+                f[y0 + 2, x0 + 1:x0 + 4, :3] = stripe
+            else:       # side: a thin card at the front of the chest
+                x = int(xs[ys == y0].max())
+                f[y0:y0 + 4, x - 1:x + 1, :3] = edge
+                f[y0:y0 + 4, x - 1:x + 1, 3] = 255
+                f[y0 + 1:y0 + 3, x - 1, :3] = card
+    return a
+
+
+def icon_of(rows: np.ndarray) -> Image.Image:
+    frame = Image.fromarray(rows[:64, :64])
+    crop = frame.crop(frame.getbbox())
+    k = min(ICON / crop.width, ICON / crop.height)
+    k = max(1, int(k)) if k >= 1 else k
+    crop = crop.resize((max(1, int(crop.width * k)), max(1, int(crop.height * k))), Image.NEAREST)
+    cell = Image.new('RGBA', (ICON, ICON))
+    cell.alpha_composite(crop, ((ICON - crop.width) // 2, (ICON - crop.height) // 2))
+    return cell
+
+
+def add_derived(items: list, credits: dict, icons: list, parts_dir: Path):
+    by = {it['id']: it for it in items}
+    # Open Vest: the sleeveless cardigan worn OVER a shirt (its own "vest" slot, one layer up).
+    src = by.get('clothes_sleeveless_2_cardigan')
+    if src:
+        items.append({**src, 'id': 'vest_open', 'name': 'Open Vest', 'type': 'vest', 'price': 500,
+                      'layers': [{**L, 'z': L['z'] + 1} for L in src['layers']]})
+        credits['vest_open'] = credits['clothes_sleeveless_2_cardigan']
+    # Lanyard: the simple necklace as a school ID strap, one file per strap colour.
+    neck = by.get('necklace_simple_necklace')
+    if neck:
+        base = ROOT / 'public' / neck['layers'][0]['variants']['gold'].lstrip('/')
+        arr = np.array(Image.open(base).convert('RGBA'))
+        files = {}
+        for i, (name, rope) in enumerate(LANYARD_ROPES.items()):
+            fn = f'lanyard{"_" + str(i) if i else ""}.webp'
+            out = make_lanyard(arr, rope)
+            Image.fromarray(out).save(parts_dir / fn, lossless=True, method=6)
+            files[name] = f'/lpc/parts/{fn}'
+            if i == 0:
+                icons.append(icon_of(out))
+        items.append({'id': 'lanyard', 'name': 'School Lanyard', 'group': 'extra', 'type': 'lanyard',
+                      'price': 0, 'layers': [{'z': neck['layers'][0]['z'], 'src': None, 'variants': files}],
+                      'slots': [], 'variants': list(files), 'icon': len(icons) - 1})
+        credits['lanyard'] = credits['necklace_simple_necklace']
 
 
 def main(repo: str):
@@ -307,6 +384,8 @@ def main(repo: str):
                         if any(L[BODY].startswith(c.get('file', '').rstrip('/')) or
                                c.get('file', '').startswith(L[BODY].rstrip('/').rsplit('/', 1)[0])
                                for _, L in layers) or len(d.get('credits', [])) == 1]
+
+    add_derived(items, credits, icons, parts_dir)
 
     cols = 16
     sheet = Image.new('RGBA', (cols * ICON, ((len(icons) + cols - 1) // cols) * ICON))
