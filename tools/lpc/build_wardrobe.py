@@ -31,7 +31,6 @@ from lpc_compose import Lpc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 BODY = 'teen'
-ROWS = [2, 3]          # LPC walk rows: up, left, DOWN, RIGHT
 ICON = 40
 DRM_SAFE = re.compile(r'^(CC0|OGA-BY|CC-BY [0-9])')
 
@@ -135,7 +134,8 @@ def drm_ok(d: dict) -> bool:
 
 # A part's sheet: row 0 front walk, row 1 right walk (9 frames each), row 2 the right-facing
 # actions: slash (6 frames, the axe and pickaxe swing) then thrust (8 frames, watering, digging,
-# casting). lib/lpc/look.ts reads the same layout.
+# casting), row 3 the back walk (walking up), rows 4-6 the run (8 frames) down, right and up.
+# lib/lpc/look.ts reads the same layout.
 ACT_COLS = {'slash': 6, 'thrust': 8}
 SHEET_W = 64 * sum(ACT_COLS.values())  # 14 frames, wider than the 9 walk frames
 missing_actions: dict[str, set] = {}
@@ -145,9 +145,9 @@ def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray
     walk = lpc.layer_file(path, 'walk', variant)
     if not walk:
         return None
-    out = np.zeros((64 * 3, SHEET_W, 4), np.uint8)
+    out = np.zeros((64 * 7, SHEET_W, 4), np.uint8)
     a = np.array(Image.open(walk).convert('RGBA'))
-    for i, r in enumerate(ROWS):
+    for i, r in [(0, 2), (1, 3), (3, 0)]:  # sheet row <- LPC walk row (0 up, 2 down, 3 right)
         part = a[r * 64:(r + 1) * 64, :64 * 9]
         out[i * 64:i * 64 + part.shape[0], :part.shape[1]] = part
     x = 0
@@ -160,6 +160,17 @@ def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray
         else:
             missing_actions.setdefault(anim, set()).add(iid)
         x += 64 * n
+    run = lpc.layer_file(path, 'run', variant)
+    if run:
+        b = np.array(Image.open(run).convert('RGBA'))
+        for i, r in [(4, 2), (5, 3), (6, 0)]:
+            part = b[r * 64:(r + 1) * 64, :64 * 8]
+            out[i * 64:i * 64 + part.shape[0], :part.shape[1]] = part
+    else:
+        # No run drawn (some skirts, capes, kimonos): its walk frames stand in, stride for stride.
+        missing_actions.setdefault('run', set()).add(iid)
+        for i, w in [(4, 0), (5, 1), (6, 3)]:
+            out[i * 64:(i + 1) * 64, :64 * 8] = out[w * 64:(w + 1) * 64, 64:64 * 9]
     return out
 
 
@@ -227,7 +238,9 @@ def make_lanyard(neck: np.ndarray, rope: list[str]) -> np.ndarray:
             if not len(ys):
                 continue
             y0 = ys.max()
-            if r == 0:  # front: a 5x5 card centred under the strap
+            if r in (3, 6):  # back: just the strap round the neck
+                continue
+            if r in (0, 4):  # front: a 5x5 card centred under the strap
                 x0 = int(round(xs[ys == y0].mean())) - 2
                 f[y0:y0 + 5, x0:x0 + 5, :3] = edge
                 f[y0:y0 + 5, x0:x0 + 5, 3] = 255
@@ -408,6 +421,9 @@ def main(repo: str):
         items.append({
             'id': iid, 'name': kid_name(name), 'group': group, 'type': tname, 'price': price,
             'layers': layer_out, 'slots': slots, 'variants': vnames or None, 'icon': icon_i,
+            # No run drawn: walk frames fill the run rows, so on the map it walks faster sideways
+            # instead (a necklace looks fine either way).
+            **({'noRun': True} if iid in missing_actions.get('run', set()) and tname != 'necklace' else {}),
         })
         credits[iid] = [{'file': c.get('file', ''), 'authors': c.get('authors', []),
                          'licenses': c.get('licenses', []), 'urls': c.get('urls', [])}

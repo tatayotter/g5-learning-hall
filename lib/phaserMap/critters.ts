@@ -64,6 +64,12 @@ const WISP_COLORS: Record<WispColor, { W: string; Y: string; y: string; o: strin
   cyan: { W: '#eafffe', Y: '#9ef4ff', y: '#4cd4ec', o: '#1e8eb8', glow: ['rgba(120,240,255,0.55)', 'rgba(50,190,230,0.2)', 'rgba(30,150,210,0)'] },
   ash: { W: '#d8d8d8', Y: '#a8a8a8', y: '#848484', o: '#5e5e5e', glow: ['rgba(160,160,160,0.3)', 'rgba(120,120,120,0.1)', 'rgba(100,100,100,0)'] },
   gold: { W: '#fffbe8', Y: '#ffe680', y: '#ffc23c', o: '#e88a1c', glow: ['rgba(255,214,110,0.6)', 'rgba(255,170,50,0.22)', 'rgba(255,140,30,0)'] },
+  // The rest of the elements, for the curios that float around a kid (companionWisps.ts).
+  water: { W: '#eef8ff', Y: '#8fd0ff', y: '#3c94f0', o: '#1a52c4', glow: ['rgba(110,180,255,0.55)', 'rgba(50,120,240,0.2)', 'rgba(30,80,220,0)'] },
+  leaf: { W: '#f2ffe8', Y: '#a8f07a', y: '#5cc83c', o: '#2a8a2a', glow: ['rgba(150,240,110,0.5)', 'rgba(80,200,70,0.18)', 'rgba(40,160,50,0)'] },
+  storm: { W: '#ffffff', Y: '#e6e2ff', y: '#a99cff', o: '#6a4cf0', glow: ['rgba(200,190,255,0.6)', 'rgba(130,100,250,0.22)', 'rgba(100,70,240,0)'] },
+  light: { W: '#ffffff', Y: '#fffbd6', y: '#fff07a', o: '#f2c21e', glow: ['rgba(255,250,200,0.65)', 'rgba(255,230,120,0.24)', 'rgba(255,210,80,0)'] },
+  shadow: { W: '#f0dcff', Y: '#b46ce8', y: '#7a2cc0', o: '#3a0e6e', glow: ['rgba(170,90,230,0.45)', 'rgba(110,40,190,0.18)', 'rgba(70,20,150,0)'] },
 };
 const ART: Record<string, string[]> = {
   'dragonfly0': ['.ww.ww.', '..w.w..', 'BbbbbHH', '..w.w..', '.ww.ww.'],

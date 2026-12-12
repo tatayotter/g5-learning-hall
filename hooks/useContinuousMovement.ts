@@ -20,7 +20,13 @@ import { MAP_WALK_TARGET_EVENT } from '@/lib/mapTap';
 
 export type Direction = 'up' | 'down' | 'left' | 'right';
 
-const SPEED_TILES_PER_SEC = 4;
+// Walk, then after RUN_AFTER_SEC of keeping on, run (Rowil 2026-12-12: the LPC heroes' walk looked
+// rushed at the old 4 tiles a second, so walking is slower and running faster).
+const WALK_TILES_PER_SEC = 2.5;
+const RUN_TILES_PER_SEC = 4.5;
+const RUN_AFTER_SEC = 2;
+// A stop shorter than this (a quick turn, a corner) doesn't break the run.
+const RUN_KEEP_SEC = 0.2;
 // Player's collision footprint, in tiles — deliberately much smaller than
 // the sprite's visual size, and offset downward, so collision roughly
 // tracks just the character's legs/feet rather than their whole body
@@ -76,6 +82,8 @@ export interface ContinuousMovementHandle {
   // throughout lib/phaserMap/TrainingMapScene.ts and MapCanvas.tsx.
   getFloatPos(): { x: number; y: number };
   isMoving(): boolean;
+  /** Walked long enough without stopping to break into a run. */
+  isRunning(): boolean;
   // The walk-cycle art faces left as authored — true means the sprite
   // should be mirrored (facing right). Only updates while there's actual
   // horizontal input; holding straight up/down or standing still keeps
@@ -144,6 +152,9 @@ export function useContinuousMovement(opts: ContinuousMovementOptions): Continuo
   const prevTileRef = useRef<Tile>({ x: opts.initialTile.x, y: opts.initialTile.y });
   const heldRef = useRef<Record<Direction, boolean>>({ up: false, down: false, left: false, right: false });
   const isMovingRef = useRef(false);
+  // How long the kid has kept moving, and how long since they last moved (for the run).
+  const walkSecRef = useRef(0);
+  const stillSecRef = useRef(0);
   const facingRightRef = useRef(false);
   const wasBlockedRef = useRef(false);
   const lastTsRef = useRef<number | null>(null);
@@ -215,7 +226,7 @@ export function useContinuousMovement(opts: ContinuousMovementOptions): Continuo
       const mapWidth = mapWidthRef.current;
       const mapHeight = mapHeightRef.current;
       const pos = posRef.current;
-      let step = SPEED_TILES_PER_SEC * dt;
+      let step = (walkSecRef.current >= RUN_AFTER_SEC ? RUN_TILES_PER_SEC : WALK_TILES_PER_SEC) * dt;
 
       // No key or stick: follow the tap-to-walk route, if any, toward its next point.
       const route = dx === 0 && dy === 0 ? routeRef.current : null;
@@ -257,6 +268,8 @@ export function useContinuousMovement(opts: ContinuousMovementOptions): Continuo
       }
 
       isMovingRef.current = moved;
+      if (moved) { walkSecRef.current += dt; stillSecRef.current = 0; }
+      else if ((stillSecRef.current += dt) > RUN_KEEP_SEC) walkSecRef.current = 0;
 
       // A route that runs into something (a bot or a closing gap) just stops, without the bump.
       const blockedNow = hasInput && !moved && !route;
@@ -287,6 +300,7 @@ export function useContinuousMovement(opts: ContinuousMovementOptions): Continuo
   const [handle] = useState<ContinuousMovementHandle>(() => ({
     getFloatPos: () => ({ x: posRef.current.x, y: posRef.current.y }),
     isMoving: () => isMovingRef.current,
+    isRunning: () => isMovingRef.current && walkSecRef.current >= RUN_AFTER_SEC,
     isFacingRight: () => facingRightRef.current,
     setDirectionPressed: (dir, pressed) => {
       heldRef.current[dir] = pressed;
