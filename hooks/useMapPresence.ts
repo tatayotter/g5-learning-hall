@@ -14,6 +14,8 @@ export interface OnlinePlayer {
   userpic?: string;
   /** Their grade ('G2'..'G6'), shown under their name on the map. */
   grade?: string;
+  /** Their team curios' elements, floating around them as wisps (lib/companions.ts encodeTeam). */
+  team?: string;
 }
 
 const WAVE_TTL_MS = 1500;
@@ -40,7 +42,7 @@ const WAVE_TTL_MS = 1500;
 // player, not the same path in sync. TrainingMapScene.ts already tweens any
 // "other player" sprite to its new tile over 200ms whenever its position
 // changes, so this glides exactly like a bot's wander step — no blink.
-export function useMapPresence(userId: string, name: string, gender: 'boy' | 'girl', x: number, y: number, enabled = true, grade?: string) {
+export function useMapPresence(userId: string, name: string, gender: 'boy' | 'girl', x: number, y: number, enabled = true, grade?: string, team = '') {
   // Raw presence state — one entry per other online player, holding the tile
   // they entered on. Never updated again after their initial track() below.
   const [rawPlayers, setRawPlayers] = useState<Record<string, OnlinePlayer>>({});
@@ -52,6 +54,16 @@ export function useMapPresence(userId: string, name: string, gender: 'boy' | 'gi
   // channel — and therefore re-announce enter/leave — on every move.
   const posRef = useRef({ x, y });
   useEffect(() => { posRef.current = { x, y }; }, [x, y]);
+  // The team too, so the one track() below sends the latest; a team change re-announces once
+  // (rare: only when the kid swaps curios, far under the presence rate limit).
+  const teamRef = useRef(team);
+  const subscribedRef = useRef(false);
+  useEffect(() => {
+    if (teamRef.current === team) return;
+    teamRef.current = team;
+    if (subscribedRef.current) void channelRef.current?.track({ userId, name, gender, grade, team, x: posRef.current.x, y: posRef.current.y });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [team]);
 
   useEffect(() => {
     // No reset needed here for the disabled case: rawPlayers starts empty,
@@ -93,13 +105,15 @@ export function useMapPresence(userId: string, name: string, gender: 'boy' | 'gi
       if (status === 'SUBSCRIBED') {
         // Tracked exactly once per session (enter) — never re-tracked on
         // movement, see the header comment above.
-        await channel.track({ userId, name, gender, grade, x: posRef.current.x, y: posRef.current.y });
+        subscribedRef.current = true;
+        await channel.track({ userId, name, gender, grade, team: teamRef.current, x: posRef.current.x, y: posRef.current.y });
       }
     });
 
     return () => {
       supabase.removeChannel(channel); // implicitly untracks (leave) for everyone else
       channelRef.current = null;
+      subscribedRef.current = false;
       setRawPlayers({});
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

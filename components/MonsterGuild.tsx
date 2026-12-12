@@ -23,6 +23,7 @@ import { logAction } from '@/lib/playerlog';
 import { trackEvent } from '@/lib/analytics';
 import { UserId, USERS, gradeToNumber } from '@/lib/userSession';
 import { useMapPresence } from '@/hooks/useMapPresence';
+import { encodeTeam } from '@/lib/companions';
 import { useBotPresence } from '@/hooks/useBotPresence';
 import { BOT_PROFILES, BOT_IDS, buildBotTeam, type BotProfile } from '@/lib/botProfiles';
 
@@ -603,6 +604,12 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
   // otherwise their sprite would vanish for everyone else the instant a
   // challenge is accepted, instead of staying visible with a battle badge.
   const selfProfileForMap = USERS[userId];
+  // The team as other kids see it floating around this kid (lib/companions.ts).
+  const activeSlotForMap = battleState?.active_monster_slot || 1;
+  const teamForMap = encodeTeam(userMonsters
+    .filter(m => m.slot !== null && displayMonsters[m.monster_id]?.element)
+    .sort((a, b) => Number(b.slot === activeSlotForMap) - Number(a.slot === activeSlotForMap) || (a.slot ?? 0) - (b.slot ?? 0))
+    .map(m => ({ element: displayMonsters[m.monster_id].element, active: m.slot === activeSlotForMap })));
   const mapPresence = useMapPresence(
     userId,
     selfProfileForMap?.name || userId,
@@ -611,6 +618,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
     battleState?.map_y ?? 0,
     true,
     selfProfileForMap?.grade,
+    teamForMap,
   );
   const botOnlinePlayers = useBotPresence();
   // Merge bots into onlinePlayers so TrainingMap's Online tab, sprite renderer,

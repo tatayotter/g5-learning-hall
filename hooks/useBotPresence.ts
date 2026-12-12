@@ -9,6 +9,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BOT_PROFILES } from '@/lib/botProfiles';
 import type { OnlinePlayer } from '@/hooks/useMapPresence';
+import { botTeam } from '@/lib/companions';
 import { wanderStep, TICK_MS_MIN, TICK_MS_MAX, STAGGER_MS_MAX } from '@/lib/wander';
 
 const BOTS_ONLINE = 5;
@@ -72,6 +73,7 @@ export function useBotPresence(): Record<string, OnlinePlayer> {
             y: positions[b.id]?.y ?? b.homeY,
             userpic: b.userpic,
             grade: b.grade,
+            team: botTeam(b.id),
           } satisfies OnlinePlayer,
         ]),
       ),
