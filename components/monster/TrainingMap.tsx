@@ -902,6 +902,13 @@ export default function TrainingMap({
       return !!sessionStorage.getItem('mapcurios');
     } catch { return new URLSearchParams(window.location.search).has('mapcurios'); }
   });
+  // The team, floating around the kid on the map as wisps of each curio's element (active first).
+  const activeSlot = battleState.active_monster_slot;
+  const companions = useMemo(() => userMonsters
+    .filter(m => m.slot !== null && !missionAway.has(m.id) && monsterDisplay[m.monster_id]?.element)
+    .sort((a, b) => Number(b.slot === activeSlot) - Number(a.slot === activeSlot) || (a.slot ?? 0) - (b.slot ?? 0))
+    .map(m => ({ element: monsterDisplay[m.monster_id].element, active: m.slot === activeSlot })),
+  [userMonsters, missionAway, monsterDisplay, activeSlot]);
   const islandCurioList = useMemo(() => (campBuilt ? userMonsters.filter(m => !missionAway.has(m.id)) : []), [campBuilt, userMonsters, missionAway]);
   const curioName = useCallback((m: UserMonster) => {
     const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
@@ -1695,6 +1702,7 @@ export default function TrainingMap({
         onExitLabelClick={onExitLabelClick}
         scrollMarkers={scrolls}
         scrollFates={scrollFates}
+        companions={companions}
         curioMarker={activeCurio && curioPos ? { ...curioPos, monsterDef: monsterDisplay[activeCurio.monsterId], quality: activeCurio.quality } : null}
         trainerMarker={activeMapTrainer ? { id: activeMapTrainer.id, x: activeMapTrainer.x, y: activeMapTrainer.y, emoji: activeMapTrainer.emoji, name: activeMapTrainer.name, spriteOverride: activeMapTrainer.spriteOverride } : null}
         trashItems={trashItems}

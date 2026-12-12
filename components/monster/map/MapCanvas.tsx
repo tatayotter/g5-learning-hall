@@ -16,7 +16,7 @@ import { USERS, gradeToNumber } from '@/lib/userSession';
 import { lookSprite, botLook, encodeLook, starterLook } from '@/lib/lpc/look';
 import { lookFromPicture } from '@/lib/lpc/sets';
 import { GMBadge, MonsterImage } from '@/components/battle/shared';
-import { ELEMENT_ICON_SRC, type MonsterDef } from '@/lib/monsterConfig';
+import { ELEMENT_ICON_SRC, type Element as CurioElement, type MonsterDef } from '@/lib/monsterConfig';
 import { REGIONS } from '@/lib/regions';
 import { getQualityGroundGlowColor, type QualityTier } from '@/lib/curioQuality';
 import type { MapCanvasSyncState, MapCanvasPlayer, MapBackground, Transform } from '@/lib/phaserMap/TrainingMapScene';
@@ -128,6 +128,8 @@ interface MapCanvasProps {
   scrollMarkers?: { id: number; x: number; y: number }[];
   /** How each answered scroll ended, for its ending on the map (lib/phaserMap/scrollGlow.ts). */
   scrollFates?: Record<number, 'right' | 'wrong'>;
+  /** The kid's team curios, as wisps of their element floating around them. */
+  companions?: { element: CurioElement; active: boolean }[];
   curioMarker?: { x: number; y: number; monsterDef: MonsterDef; quality: QualityTier } | null;
   /** Trainer NPC currently on the map — renders as a DOM overlay; cleared on encounter. */
   trainerMarker?: { id: string; x: number; y: number; emoji: string; name: string; spriteOverride?: string } | null;
@@ -190,7 +192,7 @@ const NPC_APPROACH = 3;
 
 export default function MapCanvas({
   mapWidth, mapHeight, background, bumping, stepping, posX, posY, movement, userId, waves,
-  dustPuffs, onlinePlayers, inBattle, resultWon, townMarkerTile, portalMarkers, scrollMarkers, scrollFates,
+  dustPuffs, onlinePlayers, inBattle, resultWon, townMarkerTile, portalMarkers, scrollMarkers, scrollFates, companions,
   curioMarker, trainerMarker, trashItems, collectingTrashIds, recyclerTile, gardenPlants, wildTrees, props, growBars, cookFx, islandCurios, onCurioNear, treeSwing, npcFled, chopTree, tools, toolStrike, canPour, highlight, onMapTap, ambience, wildlife, soundRegion, onPlayerClick, onExitLabelClick,
   npcMarks, onNpcNear, onNpcClick, npcSay, onNpcApproach, onSquadHalt, paused,
 }: MapCanvasProps) {
@@ -492,6 +494,7 @@ export default function MapCanvas({
       npcMarks,
       scrolls: scrollMarkers,
       scrollFates,
+      companions,
     };
     latestStateRef.current = state;
     sceneRef.current?.sync(state);

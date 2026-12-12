@@ -94,6 +94,7 @@ import GuildNpcLayer, { type NpcMark } from './guildNpcs';
 import type { TownNpc } from '@/lib/townNpcs';
 import GroundFx from './groundFx';
 import ScrollGlow, { type ScrollFate } from './scrollGlow';
+import CompanionWisps, { type Companion } from './companionWisps';
 import GroundTexture from './groundTexture';
 import type { CritterGroup, GroundFxKinds } from '@/lib/wildlife';
 import type { Ambience } from '@/lib/ambience';
@@ -171,6 +172,8 @@ export interface MapCanvasSyncState {
   scrolls?: { id: number; x: number; y: number }[];
   /** How each answered scroll ended (right or wrong), so its ending plays as it leaves. */
   scrollFates?: Record<number, ScrollFate>;
+  /** The kid's team curios, floating around them as wisps of their element (companionWisps.ts). */
+  companions?: Companion[];
   /** Trash items to render below the foliage layer (depth 9). */
   trashItems?: Array<{ id: string; type: string; x: number; y: number }>;
   /** IDs of trash items currently in pickup animation. */
@@ -432,6 +435,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   private floorLayer: Phaser.Tilemaps.TilemapLayer | null = null;
   private groundFx: GroundFx | null = null;
   private scrollGlow: ScrollGlow | null = null;
+  private companions: CompanionWisps | null = null;
   // The texture on the plain ground (see groundTexture.ts).
   private groundTexture: GroundTexture | null = null;
   private nightLight: Phaser.GameObjects.Image | null = null;
@@ -515,6 +519,7 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.updateExits(time);
     this.updateWalkMark();
     this.scrollGlow?.update(this.lastTransform, time);
+    this.companions?.update(this.lastTransform, time, delta, this.self?.shadow ?? null, this.self?.image.depth ?? 10, !this.self?.image.visible);
     if (this.critters || this.groundFx) {
       const walkers = this.walkers();
       this.critters?.update(this.lastTransform, time, walkers, this.ambience?.nightLevel ?? 0, this.windStrength);
@@ -1207,6 +1212,8 @@ export default class TrainingMapScene extends Phaser.Scene {
       }));
     }
     this.scrollGlow.setScrolls(state.scrolls ?? [], state.scrollFates);
+    this.companions ??= new CompanionWisps(this);
+    this.companions.set(state.companions ?? []);
   }
 
   private ensureTexture(key: string, url: string, onReady: () => void) {
