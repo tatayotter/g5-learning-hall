@@ -907,7 +907,7 @@ export default function TrainingMap({
   const companions = useMemo(() => userMonsters
     .filter(m => m.slot !== null && !missionAway.has(m.id) && monsterDisplay[m.monster_id]?.element)
     .sort((a, b) => Number(b.slot === activeSlot) - Number(a.slot === activeSlot) || (a.slot ?? 0) - (b.slot ?? 0))
-    .map(m => ({ element: monsterDisplay[m.monster_id].element, active: m.slot === activeSlot })),
+    .map(m => ({ element: monsterDisplay[m.monster_id].element, active: m.slot === activeSlot, legendary: !!monsterDisplay[m.monster_id].isLegendary })),
   [userMonsters, missionAway, monsterDisplay, activeSlot]);
   const islandCurioList = useMemo(() => (campBuilt ? userMonsters.filter(m => !missionAway.has(m.id)) : []), [campBuilt, userMonsters, missionAway]);
   const curioName = useCallback((m: UserMonster) => {

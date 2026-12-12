@@ -130,7 +130,7 @@ interface MapCanvasProps {
   /** How each answered scroll ended, for its ending on the map (lib/phaserMap/scrollGlow.ts). */
   scrollFates?: Record<number, 'right' | 'wrong'>;
   /** The kid's team curios, as wisps of their element floating around them. */
-  companions?: { element: CurioElement; active: boolean }[];
+  companions?: { element: CurioElement; active: boolean; legendary?: boolean }[];
   curioMarker?: { x: number; y: number; monsterDef: MonsterDef; quality: QualityTier } | null;
   /** Trainer NPC currently on the map — renders as a DOM overlay; cleared on encounter. */
   trainerMarker?: { id: string; x: number; y: number; emoji: string; name: string; spriteOverride?: string } | null;
