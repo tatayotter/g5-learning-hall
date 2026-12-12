@@ -53,8 +53,9 @@ export interface Look {
   wear: Record<string, Worn>;
 }
 
-/** One hair, one top, one bottom, one pair of shoes, one hat; extras one of each type. */
+/** One hair, one top, one bottom, one pair of shoes (and socks), one hat; extras one of each type. */
 export function slotOf(item: WardrobeItem): string {
+  if (item.type === 'socks') return 'socks';
   return item.group === 'extra' ? `extra:${item.type}` : item.group;
 }
 
@@ -78,20 +79,22 @@ const VARIANT_SWATCH: Record<string, string> = {
   silver: '#c9ced6', gray: '#8a8a8a', bluegray: '#6d7f99', charcoal: '#45454d', forest: '#2f5d34',
 };
 
-/** A kid's first look, before they change anything (all free items). */
+/** The base outfit a hero starts in before changing anything (all free items): the School look
+ *  (Rowil 2026-12-12), a white shirt with black pants, or a red skirt with white socks. */
 export function starterLook(gender: 'boy' | 'girl'): Look {
   return gender === 'girl'
     ? { skin: 'olive', eyes: 'brown', face: 'head_a', wear: {
       hair: { id: 'hair_ponytail2', colour: 'black' },
-      top: { id: 'clothes_tshirt', colour: 'pink' },
-      bottom: { id: 'legs_plain_skirt', colour: 'navy' },
-      shoes: { id: 'shoes_basic_shoes', colour: 'brown' },
+      top: { id: 'clothes_tshirt_scoop', colour: 'white' },
+      bottom: { id: 'legs_plain_skirt', colour: 'red' },
+      socks: { id: 'socks_high_socks', colour: 'white' },
+      shoes: { id: 'shoes_basic_shoes', colour: 'black' },
     } }
     : { skin: 'olive', eyes: 'brown', face: 'head_b', wear: {
       hair: { id: 'hair_plain', colour: 'black' },
-      top: { id: 'clothes_tshirt', colour: 'blue' },
-      bottom: { id: 'legs_shorts', colour: 'navy' },
-      shoes: { id: 'shoes_basic_shoes', colour: 'brown' },
+      top: { id: 'clothes_tshirt_buttoned', colour: 'white' },
+      bottom: { id: 'legs_long_pants', colour: 'black' },
+      shoes: { id: 'shoes_basic_shoes', colour: 'black' },
     } };
 }
 

@@ -80,6 +80,8 @@ FREE = {  # every kid owns these (a starter look)
     'hair_plain', 'hair_bob', 'hair_ponytail2', 'hair_short_topknot', 'hair_buzzcut', 'hair_curly_short',
     'clothes_tshirt', 'clothes_shortsleeve', 'legs_pants', 'legs_shorts', 'legs_plain_skirt',
     'shoes_basic_shoes',
+    # The base outfit every hero starts in (starterLook in lib/lpc/look.ts, Rowil 2026-12-12).
+    'clothes_tshirt_buttoned', 'clothes_tshirt_scoop', 'legs_long_pants', 'socks_high_socks',
 }
 # Prices (gold). Active kids earn ~1,300-2,350 gold a week and sit on 22-28k, so a full fancy outfit
 # (~5,000) is a few weeks of saving; colours are free once you own an item.

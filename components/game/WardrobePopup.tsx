@@ -169,7 +169,7 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
     setLook(l => {
       const slot = slotOf(item);
       const wear = { ...l.wear };
-      if (wear[slot]?.id === item.id && (item.group === 'hat' || item.group === 'extra')) delete wear[slot];
+      if (wear[slot]?.id === item.id && (item.group === 'hat' || item.group === 'extra' || slot === 'socks')) delete wear[slot];
       else wear[slot] = { id: item.id, colour: wear[slot]?.id === item.id ? wear[slot].colour : startColour(item) };
       return { ...l, wear };
     });
@@ -309,7 +309,7 @@ export default function WardrobePopup({ userId, currentStats, onSpendGold, onClo
               <Swatches colours={coloursOf(selected)} value={wornHere!.colour} onPick={c => recolour(selected, c)} colour={c => swatch(selected, c)} />
             </section>
           )}
-          {tab === 'extra' && worn.filter(i => i.group === 'extra').map(i => coloursOf(i).length > 1 && (
+          {worn.filter(i => i.group === tab && i.id !== selected?.id).map(i => coloursOf(i).length > 1 && (
             <section key={i.id} className="rounded-xl border-2 border-[#8b5e2a] bg-[#fffdf7] p-2">
               <p className="mb-1.5 text-xs font-black text-[#7a4a0f]">{i.name}: pick a color (free!)</p>
               <Swatches colours={coloursOf(i)} value={look.wear[slotOf(i)].colour} onPick={c => recolour(i, c)} colour={c => swatch(i, c)} />
