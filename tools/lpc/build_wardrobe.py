@@ -167,11 +167,60 @@ def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray
             part = b[r * 64:(r + 1) * 64, :64 * 8]
             out[i * 64:i * 64 + part.shape[0], :part.shape[1]] = part
     else:
-        # No run drawn (some skirts, capes, kimonos): its walk frames stand in, stride for stride.
+        # No run drawn (some skirts, capes, kimonos): each run frame takes the walk frame whose legs
+        # match it best, moved onto the running hips (see run_plan), so the skirt stays on.
         missing_actions.setdefault('run', set()).add(iid)
         for i, w in [(4, 0), (5, 1), (6, 3)]:
-            out[i * 64:(i + 1) * 64, :64 * 8] = out[w * 64:(w + 1) * 64, 64:64 * 9]
+            for r, (wf, dx, dy) in enumerate(run_plan(lpc)[i]):
+                src = out[w * 64:(w + 1) * 64, wf * 64:(wf + 1) * 64]
+                out[i * 64:(i + 1) * 64, r * 64:(r + 1) * 64] = shift(src, dx, dy)
     return out
+
+
+def shift(img: np.ndarray, dx: int, dy: int) -> np.ndarray:
+    out = np.zeros_like(img)
+    h, w = img.shape[:2]
+    out[max(0, dy):min(h, h + dy), max(0, dx):min(w, w + dx)] = \
+        img[max(0, -dy):min(h, h - dy), max(0, -dx):min(w, w - dx)]
+    return out
+
+
+_run_plan: dict[int, list] = {}
+
+
+def run_plan(lpc: Lpc) -> dict[int, list]:
+    """For each run row (4 down, 5 right, 6 up), per run frame: (walk frame, dx, dy). Worked out
+    from the plain pants, which have both: the walk frame whose legs overlap the run frame's most
+    once their waistbands line up, and how far that waistband moved. Down and up keep the walk
+    stride for stride: from the front the walk skirt already sits right on the run."""
+    if _run_plan:
+        return _run_plan
+    walk = np.array(Image.open(lpc.layer_file('legs/pants/thin/', 'walk', None)).convert('RGBA'))
+    run = np.array(Image.open(lpc.layer_file('legs/pants/thin/', 'run', None)).convert('RGBA'))
+    fr = lambda a, row, f: a[row * 64:(row + 1) * 64, f * 64:(f + 1) * 64]
+
+    def waist(m):
+        ys, xs = np.nonzero(m[..., 3])
+        return int(ys.min()), int(round(xs[ys <= ys.min() + 2].mean()))
+    for i in (4, 6):
+        _run_plan[i] = [(w, 0, 0) for w in range(1, 9)]
+    for i, lrow in [(5, 3)]:  # sheet row <- LPC row (same in walk and run)
+        plan = []
+        for r in range(8):
+            t = fr(run, lrow, r)
+            ty, tx = waist(t)
+            best = None
+            for w in range(1, 9):
+                c = fr(walk, lrow, w)
+                wy, wx = waist(c)
+                dx, dy = tx - wx, ty - wy
+                s, m = shift(c, dx, dy)[..., 3] > 0, t[..., 3] > 0
+                iou = (s & m).sum() / max(1, (s | m).sum())
+                if best is None or iou > best[0]:
+                    best = (iou, w, dx, dy)
+            plan.append(best[1:])
+        _run_plan[i] = plan
+    return _run_plan
 
 
 def rows_of(a: np.ndarray) -> np.ndarray:
