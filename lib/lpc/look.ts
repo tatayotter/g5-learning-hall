@@ -26,6 +26,8 @@ export interface WardrobeItem {
   /** Items drawn once per colour (no recolour): the colours there are. */
   variants: string[] | null;
   icon: number;
+  /** No run drawn for it (some skirts, capes, kimonos): its walk frames fill the run rows. */
+  noRun?: boolean;
 }
 interface Catalog {
   frame: number;
@@ -157,6 +159,11 @@ export const WALK_UP = { idle: SHEET_COLS * 3, first: SHEET_COLS * 3 + 1, last: 
 export const RUN_DOWN = { first: SHEET_COLS * 4, last: SHEET_COLS * 4 + 7 };
 export const RUN_RIGHT = { first: SHEET_COLS * 5, last: SHEET_COLS * 5 + 7 };
 export const RUN_UP = { first: SHEET_COLS * 6, last: SHEET_COLS * 6 + 7 };
+/** Whether this look plays the side run. Pieces with no run drawn would slide off the striding
+ *  legs, so those looks walk faster to the side instead (up and down runs look fine). */
+export function runsSideways(look: Look): boolean {
+  return !Object.values(look.wear).some(w => ITEMS[w.id]?.noRun);
+}
 /** The right-facing actions (row 3): slash 0-5 (axe, pickaxe) and thrust 0-7 (watering can,
  *  shovel). Frame k of a tool's sheet (public/lpc/tools, tools/lpc/build_tools.py) goes with
  *  action frame k. */
@@ -217,7 +224,7 @@ function partsOf(look: Look): { src: string; map: Map<number, number>; z: number
 
 // Bumped when the parts' layout changes (v2: the action row, v3: back walk and run), so no device
 // draws an old copy.
-const PARTS_VERSION = 4;
+const PARTS_VERSION = 5;
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
 /** The kid's whole look as one sheet (14 x 7 frames of 48 x 60). Cached per look. */

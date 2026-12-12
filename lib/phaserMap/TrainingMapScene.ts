@@ -67,7 +67,7 @@
 import Phaser from 'phaser';
 import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
-import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN } from '@/lib/lpc/look';
+import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN, runsSideways } from '@/lib/lpc/look';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -299,7 +299,7 @@ interface AnimatedAvatarDef {
    *  and the frame they stand on facing each way. */
   dirs?: Record<WalkDir, { idle: number; first: number; last: number }>;
   /** And their run, each way (anims `${animKey}:run:<dir>`). */
-  run?: Record<WalkDir, { first: number; last: number }>;
+  run?: Record<WalkDir, { first: number; last: number; fps?: number }>;
 }
 type WalkDir = 'side' | 'up' | 'down';
 /** Which way a step goes: up/down when it's mostly vertical, else to the side. */
@@ -1250,7 +1250,7 @@ export default class TrainingMapScene extends Phaser.Scene {
           spriteSheet: url, frameWidth: FRAME_W, frameHeight: FRAME_H, animKey: `walk:${spriteSrc}`,
           walkFirstFrame: WALK_RIGHT.first, walkLastFrame: WALK_RIGHT.last, pixelArt: true,
           dirs: { side: WALK_RIGHT, up: WALK_UP, down: WALK_DOWN },
-          run: { side: RUN_RIGHT, up: RUN_UP, down: RUN_DOWN },
+          run: { side: runsSideways(look) ? RUN_RIGHT : { ...WALK_RIGHT, fps: 15 }, up: RUN_UP, down: RUN_DOWN },
         };
         if (this.sys.isActive()) this.loadSpriteVisual(spriteSrc, targetSize, onReady);
       }).catch(() => {});
@@ -1288,7 +1288,7 @@ export default class TrainingMapScene extends Phaser.Scene {
       for (const d of ['side', 'up', 'down'] as const) {
         const r = animated.run?.[d];
         if (r && !this.anims.exists(`${animated.animKey}:run:${d}`)) {
-          this.anims.create({ key: `${animated.animKey}:run:${d}`, frames: this.anims.generateFrameNumbers(key, { start: r.first, end: r.last }), frameRate: 12, repeat: -1 });
+          this.anims.create({ key: `${animated.animKey}:run:${d}`, frames: this.anims.generateFrameNumbers(key, { start: r.first, end: r.last }), frameRate: r.fps ?? 12, repeat: -1 });
         }
       }
       onReady(key);
