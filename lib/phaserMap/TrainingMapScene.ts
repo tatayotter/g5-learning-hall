@@ -67,6 +67,7 @@
 import Phaser from 'phaser';
 import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
+import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT } from '@/lib/lpc/look';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -76,7 +77,7 @@ import HideoutProps, { type PropSprite } from './hideoutProps';
 import GrowBars, { type GrowBar } from './growBars';
 import CookFire, { type CookFx } from './cookFire';
 import IslandCurios, { type Grounds as IslandCurioGrounds, type IslandCurioState } from './islandCurios';
-import ChopSwing from './chopSwing';
+import ChopSwing, { type HeroTool } from './chopSwing';
 import type { SwingKind } from '@/lib/gardenConfig';
 import type { ToolId } from '@/lib/gearConfig';
 
@@ -290,6 +291,8 @@ interface AnimatedAvatarDef {
   // setFrame) for the true idle/stopped pose, just never part of the loop.
   walkFirstFrame: number;
   walkLastFrame: number;
+  /** Pixel art (a Stylist look, lib/lpc/look.ts): hard pixels, not smoothed. */
+  pixelArt?: boolean;
 }
 const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
   '/userpics/userpics_premium/ssb3.png': {
@@ -343,7 +346,7 @@ const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
 };
 
 function textureKeyFor(spriteSrc: string): string {
-  return ANIMATED_AVATARS[spriteSrc] ? `sheet:${spriteSrc}` : `sprite:${spriteSrc}`;
+  return ANIMATED_AVATARS[spriteSrc] || spriteSrc.startsWith(LOOK_PREFIX) ? `sheet:${spriteSrc}` : `sprite:${spriteSrc}`;
 }
 
 // Player silhouettes under leaves: over every canopy (wild trees' at 11.5, and above the map's Objects
@@ -382,6 +385,10 @@ export default class TrainingMapScene extends Phaser.Scene {
   private islandGrounds: IslandCurioGrounds | null = null;
   private wildTrees: WildTrees | null = null;
   private chopSwing: ChopSwing | null = null;
+  // An LPC hero in the middle of an action (chopSwing.ts HeroActor): the sheet frame shown, and
+  // the tool's two sprites (behind and in front of the body), placed over the kid every frame.
+  private heroActing = false;
+  private heroTool: { bg: Phaser.GameObjects.Sprite; fg: Phaser.GameObjects.Sprite } | null = null;
   private chopTree: string | null = null;
   // The map's "Objects Top" layer (canopy drawn over players), when it has one.
   private topLayer: Phaser.Tilemaps.TilemapLayer | null = null;
@@ -1035,8 +1042,59 @@ export default class TrainingMapScene extends Phaser.Scene {
     tracked.wasMoving = isMoving;
   }
 
+  private selfIsHero(): boolean {
+    return !!this.self && this.self.image.texture.key.startsWith(`sheet:${LOOK_PREFIX}`);
+  }
+
+  /** An LPC hero's action frame (and its tool's), or null: back to standing/walking. */
+  private heroAct(frame: number | null, tool?: HeroTool | null) {
+    const self = this.self;
+    if (frame === null) {
+      if (!this.heroActing) return;
+      this.heroActing = false;
+      this.heroTool?.bg.setVisible(false);
+      this.heroTool?.fg.setVisible(false);
+      if (self?.image.active) { self.image.stop(); self.image.setFrame(0); }
+      this.selfWasMoving = false;
+      return;
+    }
+    if (!self || !this.selfIsHero()) return;
+    this.heroActing = true;
+    self.image.stop();
+    self.image.setFrame(frame);
+    if (!tool) {
+      this.heroTool?.bg.setVisible(false);
+      this.heroTool?.fg.setVisible(false);
+      return;
+    }
+    const key = `lpctool:${tool.name}_${tool.tier}`;
+    this.ensureSpritesheet(key, `/lpc/tools/${tool.name}_${tool.tier}.webp`, 128, 128, () => {
+      if (!this.heroActing || !this.self) return;
+      setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
+      if (!this.heroTool) {
+        // The tool frame's centre lines up with the hero frame's: the 48 x 60 cut of the body's
+        // 64 px frame sits at (40, 36) in the tool's 128 px frame (lib/lpc/look.ts CROP_X/Y).
+        const mk = () => this.add.sprite(0, 0, key, 0).setOrigin(0.5, 66 / 128);
+        this.heroTool = { bg: mk(), fg: mk() };
+      }
+      this.heroTool.bg.setTexture(key, tool.frame).setVisible(true);
+      this.heroTool.fg.setTexture(key, tool.frames + tool.frame).setVisible(true);
+      this.placeHeroTool();
+    });
+  }
+
+  private placeHeroTool() {
+    const t = this.heroTool;
+    const img = this.self?.image;
+    if (!t || !img || !this.heroActing) return;
+    for (const [s, d] of [[t.bg, -0.001], [t.fg, 0.001]] as const) {
+      s.setPosition(img.x, img.y).setScale(img.scaleX, img.scaleY).setFlipX(img.flipX).setAngle(img.angle).setDepth(img.depth + d);
+    }
+  }
+
   private updateSelfAnimation(isMoving: boolean) {
     if (!this.self) return;
+    if (this.heroActing) { this.placeHeroTool(); return; }
     const sprite = this.self.image;
     const key = sprite.texture.key;
     if (!key.startsWith('sheet:')) return;
@@ -1141,6 +1199,20 @@ export default class TrainingMapScene extends Phaser.Scene {
   // of one shared sheet image, and downscaling the whole sheet as one bitmap
   // would bleed adjacent frames into each other at the seams.
   private loadSpriteVisual(spriteSrc: string, targetSize: number, onReady: (textureKey: string) => void) {
+    // A Stylist look (lib/lpc/look.ts): its parts are stacked into one sheet on the device first,
+    // then it's an animated avatar like any other (front idle, side walk).
+    if (spriteSrc.startsWith(LOOK_PREFIX) && !ANIMATED_AVATARS[spriteSrc]) {
+      const look = decodeLook(spriteSrc.slice(LOOK_PREFIX.length));
+      if (!look) return;
+      lookSheetUrl(look).then(url => {
+        ANIMATED_AVATARS[spriteSrc] = {
+          spriteSheet: url, frameWidth: FRAME_W, frameHeight: FRAME_H, animKey: `walk:${spriteSrc}`,
+          walkFirstFrame: WALK_RIGHT.first, walkLastFrame: WALK_RIGHT.last, pixelArt: true,
+        };
+        if (this.sys.isActive()) this.loadSpriteVisual(spriteSrc, targetSize, onReady);
+      }).catch(() => {});
+      return;
+    }
     const animated = ANIMATED_AVATARS[spriteSrc];
     if (!animated) {
       const key = textureKeyFor(spriteSrc);
@@ -1154,7 +1226,8 @@ export default class TrainingMapScene extends Phaser.Scene {
     }
     const key = textureKeyFor(spriteSrc);
     this.ensureSpritesheet(key, animated.spriteSheet, animated.frameWidth, animated.frameHeight, () => {
-      this.setSmoothFilter(key);
+      if (animated.pixelArt) setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
+      else this.setSmoothFilter(key);
       if (!this.anims.exists(animated.animKey)) {
         this.anims.create({
           key: animated.animKey,
@@ -1514,6 +1587,7 @@ export default class TrainingMapScene extends Phaser.Scene {
         });
         this.wildTrees.setPeekers(this.peekersOn, peekBushes);
         this.chopSwing = new ChopSwing(this, this.wildTrees.tools, (key, url, onReady) => this.ensureTexture(key, url, onReady));
+        this.chopSwing.setActor({ active: () => this.selfIsHero(), act: (frame, tool) => this.heroAct(frame, tool) });
         this.applyHighlight();
       }
       // Over every layer drawn over the players (roofs included), so silhouettes show on them.

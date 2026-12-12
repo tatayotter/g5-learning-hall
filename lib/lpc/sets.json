@@ -1,0 +1,138 @@
+{
+ "note": "Each old avatar picture remade as an LPC look (Rowil 2026-12-12). Made by tools/lpc/sets_src.py.",
+ "sets": [
+  {
+   "pic": "ssb1",
+   "name": "Trainer Boy I",
+   "look": "1~olive~brown~head_b~clothes_tshirt_buttoned.white~hair_plain.black~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "ssb2",
+   "name": "Trainer Boy II",
+   "look": "1~bronze~brown~head_b~clothes_tshirt_buttoned.white~hair_buzzcut.black~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "ssb3",
+   "name": "Trainer Boy III",
+   "look": "1~olive~brown~head_b~clothes_tshirt_buttoned.white~facial_eyes_glasses.black~hair_parted_3.black~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "ssb4",
+   "name": "Trainer Boy IV",
+   "look": "1~bronze~brown~head_b~clothes_tshirt_buttoned.white~facial_eyes_glasses.black~hair_side_parted_w_bangs.black~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "ssb5",
+   "name": "Trainer Boy V",
+   "look": "1~bronze~brown~head_b~clothes_tshirt.white~hair_spiked_liberty2.black~legs_pants.red~shoes_basic_shoes.white"
+  },
+  {
+   "pic": "ssb6",
+   "name": "Trainer Boy VI",
+   "look": "1~brown~brown~head_b~clothes_tshirt.red~hair_plain.black~legs_pants.red~shoes_basic_shoes.white"
+  },
+  {
+   "pic": "ssg1",
+   "name": "Trainer Girl I",
+   "look": "1~bronze~brown~head_a~clothes_tshirt_scoop.white~hair_curly_long.black~lanyard.red~legs_plain_skirt.red~shoes_basic_shoes.black~socks_high_socks.white"
+  },
+  {
+   "pic": "ssg2",
+   "name": "Trainer Girl II",
+   "look": "1~olive~brown~head_a~clothes_tshirt_scoop.white~hair_bob.black~lanyard.red~legs_plain_skirt.red~shoes_basic_shoes.black~socks_high_socks.white"
+  },
+  {
+   "pic": "ssg3",
+   "name": "Trainer Girl III",
+   "look": "1~olive~brown~head_a~clothes_tshirt_scoop.white~facial_eyes_glasses.black~hair_bob_side_part.black~lanyard.red~legs_plain_skirt.red~shoes_basic_shoes.black~socks_high_socks.white"
+  },
+  {
+   "pic": "ssg4",
+   "name": "Trainer Girl IV",
+   "look": "1~olive~brown~head_a~clothes_tshirt_scoop.white~facial_eyes_glasses.black~hair_xlong_wavy.black~lanyard.red~legs_plain_skirt.red~shoes_basic_shoes.black~socks_high_socks.white"
+  },
+  {
+   "pic": "ssg5",
+   "name": "Trainer Girl V",
+   "look": "1~olive~brown~head_a~clothes_tshirt.white~hair_high_ponytail.black~legs_pants.red~shoes_basic_shoes.white"
+  },
+  {
+   "pic": "ssg6",
+   "name": "Trainer Girl VI",
+   "look": "1~bronze~brown~head_a~clothes_tshirt.white~hair_wavy.dark_brown~legs_pants.red~shoes_basic_shoes.white"
+  },
+  {
+   "pic": "bsp1",
+   "name": "Rare Boy Portrait I",
+   "look": "1~olive~brown~head_b~clothes_shortsleeve.tan~hair_plain.dark_brown~hat_bonnie.brown~legs_shorts.tan~neck_bowtie_2.green~shoes_basic_boots.brown~socks_high_socks.green"
+  },
+  {
+   "pic": "bsp2",
+   "name": "Rare Boy Portrait II",
+   "look": "1~olive~brown~head_b~clothes_shortsleeve.tan~hair_plain.black~legs_shorts.tan~neck_bowtie_2.green~shoes_basic_shoes.brown~socks_high_socks.green"
+  },
+  {
+   "pic": "gsp1",
+   "name": "Rare Girl Portrait I",
+   "look": "1~bronze~brown~head_a~bandana_bandana.green~clothes_tshirt.green~hair_ponytail2.dark_brown~legs_plain_skirt.green~neck_bowtie_2.yellow~shoes_basic_shoes.brown~socks_high_socks.green"
+  },
+  {
+   "pic": "gsp2",
+   "name": "Rare Girl Portrait II",
+   "look": "1~olive~brown~head_a~clothes_tshirt.teal~hair_high_ponytail.black~legs_plain_skirt.teal~neck_bowtie_2.yellow~shoes_basic_shoes.brown~socks_high_socks.green"
+  },
+  {
+   "pic": "premium_boy2",
+   "name": "Legendary Boy",
+   "look": "1~bronze~brown~head_b~cape_solid.red~clothes_tshirt_buttoned.white~facial_eyes_glasses.yellow~hair_plain.black~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "premium_girl1",
+   "name": "Legendary Girl",
+   "look": "1~bronze~brown~head_a~clothes_tshirt.white~hair_relm_w_ponytail.dark_brown~headcover_thick_headband.yellow~legs_pants.red~shoes_basic_shoes.white"
+  },
+  {
+   "pic": "dynokid",
+   "name": "Dynokid",
+   "look": "1~olive~brown~head_b~clothes_tshirt_buttoned.white~facial_eyes_glasses.black~hat_hood.orange~lanyard.orange~legs_long_pants.brown~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "purplegirl",
+   "name": "Purple Girl",
+   "look": "1~light~brown~head_a~clothes_tshirt_buttoned.lavender~facial_eyes_glasses.black~hair_bob.purple~lanyard.orange~legs_long_pants.lavender~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "blondegirl",
+   "name": "Blonde Girl",
+   "look": "1~light~brown~head_a~clothes_shortsleeve.green~facial_eyes_glasses.black~hair_wavy.blonde~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "outdoorgirl",
+   "name": "Outdoor Girl",
+   "look": "1~olive~brown~head_a~bandana_bandana.green~clothes_tshirt.white~hair_bob.chestnut~legs_shorts.tan~shoes_basic_boots.brown~vest_open.teal"
+  },
+  {
+   "pic": "shaggyboy",
+   "name": "Shaggy Boy",
+   "look": "1~olive~brown~head_b~clothes_tshirt_buttoned.white~facial_eyes_glasses.black~hair_halfmessy.dark_brown~lanyard.orange~legs_long_pants.black~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "spikyboy",
+   "name": "Spiky Boy",
+   "look": "1~olive~brown~head_b~clothes_original_sleeveless.black~facial_eyes_glasses.black~hair_spiked_liberty2.blonde~legs_long_pants.purple~shoes_basic_shoes.black"
+  },
+  {
+   "pic": "vestboy",
+   "name": "Vest Boy",
+   "look": "1~bronze~brown~head_b~clothes_tshirt.gray~hair_spiked_liberty2.dark_brown~legs_long_pants.forest~shoes_basic_boots.brown~vest_open.orange"
+  }
+ ],
+ "same": {
+  "orig_1": "outdoorgirl",
+  "orig_2": "blondegirl",
+  "orig_3": "vestboy",
+  "orig_4": "spikyboy",
+  "orig_5": "shaggyboy",
+  "orig_6": "purplegirl"
+ }
+}

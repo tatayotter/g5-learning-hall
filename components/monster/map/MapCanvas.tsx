@@ -13,6 +13,8 @@ import { useClientValue } from '@/hooks/useClientValue';
 import { coverArea } from '@/hooks/useStageScale';
 import { MapScaleContext, MapHudContext } from '@/components/MapStage';
 import { USERS, gradeToNumber } from '@/lib/userSession';
+import { lookSprite, botLook, encodeLook, starterLook } from '@/lib/lpc/look';
+import { lookFromPicture } from '@/lib/lpc/sets';
 import { GMBadge, MonsterImage } from '@/components/battle/shared';
 import { ELEMENT_ICON_SRC, type MonsterDef } from '@/lib/monsterConfig';
 import { REGIONS } from '@/lib/regions';
@@ -40,15 +42,15 @@ import type { OnlinePlayer } from '@/hooks/useMapPresence';
 import type { ContinuousMovementHandle } from '@/hooks/useContinuousMovement';
 import type { TrashItem } from '@/hooks/useTrashItems';
 
-function spriteSrcFor(userId: string, userpicOverride?: string): string {
-  // Bot userpic takes highest priority — set explicitly in BotProfile.
-  if (userpicOverride) return userpicOverride;
+// Everyone walks the map as an LPC hero (Rowil 2026-12-12: no more pictures): their Stylist look;
+// else the look their old bought picture became (lib/lpc/sets.ts); else the School base outfit.
+// Bots get a made-up outfit, the same every time.
+function spriteSrcFor(userId: string, isBot = false): string {
+  if (isBot) return lookSprite(botLook(userId));
   const profile = USERS[userId];
-  // Use whatever avatar the profile has (covers /userpics/…, /tala-avatar.png,
-  if (profile?.avatar) return profile.avatar;
-  return profile?.gender === 'girl'
-    ? '/userpics/userpics_premium/ssg3.png'
-    : '/userpics/userpics_premium/ssb3.png';
+  if (profile?.look) return lookSprite(profile.look);
+  const look = lookFromPicture(profile?.avatar) ?? starterLook(profile?.gender ?? 'boy');
+  return lookSprite(encodeLook(look));
 }
 
 // Converts the Phaser scene's own camera transform (canvas-pixel tile size +
@@ -447,7 +449,7 @@ export default function MapCanvas({
 
   useEffect(() => {
     const others: MapCanvasPlayer[] = Object.values(onlinePlayers).map(p => ({
-      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, p.userpic),
+      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, !!p.userpic),
     }));
     const state: MapCanvasSyncState = {
       mapWidth,
