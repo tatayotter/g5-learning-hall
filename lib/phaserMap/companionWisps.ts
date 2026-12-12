@@ -13,13 +13,14 @@ import { GLOW_DEPTH, type Transform } from './ambience';
 import { makeTextures } from './critters';
 import type { WispColor } from '@/lib/wildlife';
 import type { Element } from '@/lib/monsterConfig';
+import type { Companion } from '@/lib/companions';
 
 const UNIT = 32;
 const COLOR: Record<Element, WispColor> = {
   fire: 'fire', water: 'water', leaf: 'leaf', storm: 'storm', shadow: 'shadow', light: 'light',
 };
 
-export interface Companion { element: Element; active: boolean }
+export type { Companion };
 
 interface Wisp {
   color: WispColor;

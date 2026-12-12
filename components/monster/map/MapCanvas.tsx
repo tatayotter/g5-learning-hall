@@ -41,6 +41,7 @@ import { playPageFlip } from '@/lib/sounds';
 import type { OnlinePlayer } from '@/hooks/useMapPresence';
 import type { ContinuousMovementHandle } from '@/hooks/useContinuousMovement';
 import type { TrashItem } from '@/hooks/useTrashItems';
+import { decodeTeam } from '@/lib/companions';
 
 // Everyone walks the map as an LPC hero (Rowil 2026-12-12: no more pictures): their Stylist look;
 // else the look their old bought picture became (lib/lpc/sets.ts); else the School base outfit.
@@ -451,7 +452,7 @@ export default function MapCanvas({
 
   useEffect(() => {
     const others: MapCanvasPlayer[] = Object.values(onlinePlayers).map(p => ({
-      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, !!p.userpic),
+      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, !!p.userpic), team: decodeTeam(p.team),
     }));
     const state: MapCanvasSyncState = {
       mapWidth,

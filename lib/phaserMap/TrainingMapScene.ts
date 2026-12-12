@@ -113,6 +113,8 @@ export interface MapCanvasPlayer {
   x: number; // tile coords
   y: number;
   spriteSrc: string;
+  /** Their team curios, floating around them as wisps (companionWisps.ts). */
+  team?: Companion[];
 }
 
 export type MapBackground =
@@ -262,6 +264,8 @@ interface OtherTrackedSprite extends TrackedSprite {
   facingRight: boolean;
   // Up, down or to the side, for LPC heroes (their four-way walk); also per leg.
   dir: WalkDir;
+  // Their team's wisps, once they have a team.
+  wisps?: CompanionWisps;
   // Whether the walk-cycle animation is currently playing — lets
   // updateOtherAnimation only call sprite.play()/stop() on an actual
   // moving⇄idle transition instead of every frame.
@@ -305,10 +309,16 @@ interface AnimatedAvatarDef {
   run?: Record<WalkDir, { first: number; last: number; fps?: number }>;
 }
 type WalkDir = 'side' | 'up' | 'down';
-/** Which way a step goes: up/down when it's mostly vertical, else to the side. */
+/** Which way a step goes: up/down when it's mostly vertical, else to the side. Near a diagonal
+ *  it keeps the way it was already facing (one axis has to win clearly to turn), so walking on a
+ *  slant doesn't flick between the side and up/down walks every frame. */
+const TURN_RATIO = 1.4;
 function walkDir(dx: number, dy: number, prev: WalkDir): WalkDir {
-  if (Math.abs(dx) < 1e-4 && Math.abs(dy) < 1e-4) return prev;
-  return Math.abs(dy) > Math.abs(dx) ? (dy < 0 ? 'up' : 'down') : 'side';
+  const ax = Math.abs(dx), ay = Math.abs(dy);
+  if (ax < 1e-4 && ay < 1e-4) return prev;
+  const vertical: WalkDir = dy < 0 ? 'up' : 'down';
+  if (prev === 'side') return ay > ax * TURN_RATIO ? vertical : 'side';
+  return ax > ay * TURN_RATIO ? 'side' : ay > 1e-4 ? vertical : prev;
 }
 const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
   '/userpics/userpics_premium/ssb3.png': {
@@ -475,6 +485,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   private followInitialized = false;
   private selfWasMoving = false;
   private selfDir: WalkDir = 'down';
+  private selfHeading = { x: 0, y: 0 };
   private selfFacingRight = false;
   // Trash items rendered below the foliage layer.
   // Key = trash id; value = { image sprite, tile coords }.
@@ -520,6 +531,7 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.updateWalkMark();
     this.scrollGlow?.update(this.lastTransform, time);
     this.companions?.update(this.lastTransform, time, delta, this.self?.shadow ?? null, this.self?.image.depth ?? 10, !this.self?.image.visible);
+    for (const o of this.others.values()) o.wisps?.update(this.lastTransform, time, delta, o.shadow, o.image.depth, !o.image.visible || o.image.alpha < 0.5);
     if (this.critters || this.groundFx) {
       const walkers = this.walkers();
       this.critters?.update(this.lastTransform, time, walkers, this.ambience?.nightLevel ?? 0, this.windStrength);
@@ -1010,7 +1022,16 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.self.image.setPosition(px + (pose?.dx ?? 0) * k, py + (pose?.dy ?? 0) * k).setAngle(pose?.angle ?? 0);
     // Up or down when the step is mostly vertical (LPC heroes walk four ways); chopping and other
     // actions always face the side.
-    if (isMoving) this.selfDir = walkDir(xTile - this.self.x, yTile - this.self.y, this.selfDir);
+    if (isMoving) {
+      // Heading smoothed over a few frames: one frame's step can be all one axis (sliding along
+      // a wall, a path's corner), which alone shouldn't turn the kid.
+      const k = 0.25;
+      this.selfHeading.x += (xTile - this.self.x - this.selfHeading.x) * k;
+      this.selfHeading.y += (yTile - this.self.y - this.selfHeading.y) * k;
+      this.selfDir = walkDir(this.selfHeading.x, this.selfHeading.y, this.selfDir);
+    } else {
+      this.selfHeading.x = 0; this.selfHeading.y = 0;
+    }
     if (pose?.face) this.selfDir = 'side';
     // Every character's raw art faces right (Rowil 2026-10-28), so it's mirrored only facing left
     // (and never when an LPC hero faces up or down).
@@ -1898,10 +1919,15 @@ export default class TrainingMapScene extends Phaser.Scene {
         this.others.get(player.id) ?? null, player, this.lastTransform, 9, true, state.onPlayerClick,
       );
       this.others.set(player.id, tracked);
+      if (player.team?.length || tracked.wisps) {
+        tracked.wisps ??= new CompanionWisps(this);
+        tracked.wisps.set(player.team ?? []);
+      }
     }
     for (const [id, tracked] of this.others) {
       if (!seen.has(id)) {
         this.others.delete(id);
+        tracked.wisps?.destroy();
         // Spawn-out fade rather than disappearing instantly.
         tracked.shadow.destroy();
         this.tweens.add({
