@@ -228,6 +228,7 @@ export interface BotProgress {
   monstersCollected: number;
   trainerBattlesWon: number;
   liveBattleWins: number;
+  pureBattleWins: number;
 }
 
 /**
@@ -240,11 +241,12 @@ export function getBotProgress(bot: BotProfile, now: Date = new Date()): BotProg
   const questionsAnswered = Math.floor(weeks * bot.questionsPerWeek);
   const trainerBattlesWon = Math.floor(weeks * bot.trainerWinsPerWeek);
   const liveBattleWins    = Math.floor(weeks * bot.liveWinsPerWeek);
+  const pureBattleWins    = Math.floor(weeks * bot.liveWinsPerWeek * 0.5);
   const gold              = questionsAnswered * 2 + trainerBattlesWon * 15 + liveBattleWins * 30;
   // monstersCollected mirrors teamSizeForLevel — the wilds are caught as
   // slots open up, so the count never exceeds 3 (1 starter + 2 wilds).
   const monstersCollected = teamSizeForLevel(level);
-  return { level, gold, questionsAnswered, monstersCollected, trainerBattlesWon, liveBattleWins };
+  return { level, gold, questionsAnswered, monstersCollected, trainerBattlesWon, liveBattleWins, pureBattleWins };
 }
 
 // ── Battle team ───────────────────────────────────────────────────────────────

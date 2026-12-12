@@ -18,6 +18,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { playPvpChallenge, playPvpAccept, playPvpDecline, playMiss } from '@/lib/sounds';
 import GameButton, { questButtonFontFamily, questButtonLetterSpacing, questButtonDropShadow, questTextShadowStyle, questTextStyle } from '@/components/GameButton';
 import { woodTextureStyle, Nail } from '@/components/battle/MonsterHpPanel';
+import { BATTLE_MODES, type BattleMode } from '@/lib/battleMode';
 
 const INVITE_EXPIRY_MS = 15000;
 
@@ -30,9 +31,11 @@ interface LiveBattleInviteToastProps {
   noExpiry?: boolean;
   // Replaces the "{fromName} wants to battle!" headline.
   headline?: string;
+  // Smart or Pure Battle (lib/battleMode.ts) — named under the headline.
+  mode?: BattleMode;
 }
 
-export default function LiveBattleInviteToast({ fromName, onAccept, onDecline, onExpire, noExpiry, headline }: LiveBattleInviteToastProps) {
+export default function LiveBattleInviteToast({ fromName, onAccept, onDecline, onExpire, noExpiry, headline, mode }: LiveBattleInviteToastProps) {
   // Drives the countdown bar's width via inline style rather than a CSS
   // transition kicked off post-mount — starting the width transition from
   // the very first paint (see the `useEffect` below) keeps the bar and the
@@ -100,6 +103,11 @@ export default function LiveBattleInviteToast({ fromName, onAccept, onDecline, o
                   <span style={questTextStyle}>{headline ?? `${fromName} wants to battle!`}</span>
                 </span>
               </h3>
+              {mode && (
+                <p className="text-sm font-bold mt-0.5" style={{ color: '#fde7a8', textShadow: '0 1px 2px rgba(0,0,0,0.9)' }} data-testid="invite-mode">
+                  {BATTLE_MODES[mode].icon} {BATTLE_MODES[mode].name} · {mode === 'pure' ? 'no questions, just for fun' : 'questions, earns EXP'}
+                </p>
+              )}
             </div>
           </div>
           <div className="flex gap-3 mt-4" style={{ fontSize: 15 }}>

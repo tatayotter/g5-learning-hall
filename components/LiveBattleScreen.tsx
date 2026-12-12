@@ -29,6 +29,7 @@ import { SHOP_CATALOG } from '@/lib/inventory';
 import { USERS } from '@/lib/userSession';
 import { playAttackWhoosh, playBattleSfx, playPageFlip, startBattleTheme, stopBattleTheme, pauseBattleTheme } from '@/lib/sounds';
 import InfoTag from '@/components/InfoTag';
+import { BATTLE_MODES, powerLabel, powerOdds, type BattleMode } from '@/lib/battleMode';
 
 // Sentinel skillIds for non-skill round actions — not real SKILLS entries, so
 // the round-resolution damage lookup in hooks/useLiveBattle.ts naturally
@@ -68,6 +69,15 @@ interface LiveBattleScreenProps {
   opponentAvatarSrc?: string;
   // Dev previews only: see BattleQuestionModal's gradeOverride.
   gradeOverride?: BattleQuestionProps['gradeOverride'];
+  // Smart Battle (questions, earns EXP) or Pure Battle (no questions, earns
+  // nothing; Power Roll + Focus instead) — see lib/battleMode.ts.
+  mode?: BattleMode;
+}
+
+// " 💥 Critical hit! 🔥 Focus +20%" after a Pure Battle hit ('' otherwise).
+function powerSuffix(tier: Parameters<typeof powerLabel>[0], focus: number): string {
+  const label = powerLabel(tier, focus);
+  return label ? ` ${label}` : '';
 }
 
 export type BattleCoachMoment =
@@ -82,13 +92,14 @@ export type BattleCoachMoment =
 
 export default function LiveBattleScreen({
   battleId, myUserId, opponentId, opponentName, side, myTeam, opponentTeam, questions, gradingUserId, inventory, onUseItem, onBattleEnd,
-  onBattleResultKnown, botAccuracy, gold, onSpendGold, untimed, onCoachMoment, opponentAvatarSrc, gradeOverride,
+  onBattleResultKnown, botAccuracy, gold, onSpendGold, untimed, onCoachMoment, opponentAvatarSrc, gradeOverride, mode = 'smart',
 }: LiveBattleScreenProps) {
+  const isPure = mode === 'pure';
   const [myRoster, setMyRoster] = useState<ActiveBattleMonster[]>(myTeam);
   const [myActiveIdx, setMyActiveIdx] = useState(0);
   const [oppRoster, setOppRoster] = useState<ActiveBattleMonster[]>(opponentTeam);
   const [oppActiveIdx, setOppActiveIdx] = useState(0);
-  const [log, setLog] = useState<string[]>([`Live battle started against ${opponentName}!`]);
+  const [log, setLog] = useState<string[]>([`${BATTLE_MODES[mode].icon} ${BATTLE_MODES[mode].name} started against ${opponentName}!`]);
   const [answering, setAnswering] = useState(false);
   const [pendingSkillId, setPendingSkillId] = useState<string | null>(null);
   const [showItemMenu, setShowItemMenu] = useState(false);
@@ -131,7 +142,7 @@ export default function LiveBattleScreen({
     submitRoundAnswer, advanceToNextRound, declareBattleEnd, registerMonsterGetters,
     sendStatusEffectToOpponent, sendSelfStateSync, sendMonsterSwitch, sendBenchRevive,
     onBattleEvent,
-  } = useLiveBattle(battleId, myUserId, side, SKILLS, botAccuracy);
+  } = useLiveBattle(battleId, myUserId, side, SKILLS, botAccuracy, mode);
   const timedOutRoundRef = useRef<number | null>(null);
 
   const updateMyActive = (updater: (m: ActiveBattleMonster) => ActiveBattleMonster) => {
@@ -270,7 +281,7 @@ export default function LiveBattleScreen({
           ? `⏰ Your attack missed! (took too long to decide)`
           : lastOutcome.myAttackMissed
             ? `❌ You used ${mySkillDef.name}, but it missed! (wrong answer)`
-            : `You used ${mySkillDef.name}! → ${lastOutcome.myDamageDealt} damage!`,
+            : `You used ${mySkillDef.name}! → ${lastOutcome.myDamageDealt} damage!${powerSuffix(lastOutcome.myPowerTier, lastOutcome.myFocus)}`,
       iconSrc: getSkillIconSrc(mySkillDef),
       damage: lastOutcome.myDamageDealt,
       missed: lastOutcome.myDamageDealt === 0,
@@ -324,7 +335,7 @@ export default function LiveBattleScreen({
           ? `⏰ ${opponentName}'s attack missed! (took too long to decide)`
           : lastOutcome.opponentAttackMissed
             ? `❌ ${opponentName} used ${oppSkillDef.name}, but it missed!`
-            : `${opponentName} used ${oppSkillDef.name}! → ${lastOutcome.opponentDamageDealt} damage!`,
+            : `${opponentName} used ${oppSkillDef.name}! → ${lastOutcome.opponentDamageDealt} damage!${powerSuffix(lastOutcome.oppPowerTier, lastOutcome.oppFocus)}`,
       iconSrc: getSkillIconSrc(oppSkillDef),
       damage: lastOutcome.opponentDamageDealt,
       missed: lastOutcome.opponentDamageDealt === 0,
@@ -553,6 +564,12 @@ export default function LiveBattleScreen({
   }, [beatsDoneForRound]);
 
   const handleSkillSelect = (skillId: string) => {
+    if (isPure) {
+      // No questions: the attack's power is rolled when the round resolves.
+      addLog(`You picked ${SKILLS[skillId].name}!`);
+      submitRoundAnswer(skillId, 1, 1, false);
+      return;
+    }
     setPendingSkillId(skillId);
     setAnswering(true);
   };
@@ -729,11 +746,12 @@ export default function LiveBattleScreen({
       battleEnded.reason === 'forfeit_disconnect' ? `${opponentName} disconnected`
       : battleEnded.reason === 'surrender' ? (iWon ? `${opponentName} surrendered` : 'You surrendered')
       : 'Fight complete';
+    const modeLabel = `${BATTLE_MODES[mode].icon} ${BATTLE_MODES[mode].name}${isPure ? ' · just for fun' : ''}`;
 
     return (
       <PostBattleSummary
         outcome={isDraw ? 'draw' : iWon ? 'win' : 'loss'}
-        reasonLabel={reasonLabel}
+        reasonLabel={`${modeLabel} · ${reasonLabel}`}
         left={{ avatarSrc: me?.avatar || '/userpics/userpics_premium/ssb3.png', name: me?.fullName ?? myUserId, mon: myMon, team: myRoster, isWinner: iWon }}
         right={{ avatarSrc: opponentAvatarSrc || opponent?.avatar || '/userpics/userpics_premium/ssb3.png', name: opponent?.fullName ?? opponentName, mon: oppMon, team: oppRoster, isWinner: !iWon && !isDraw }}
         log={log}
@@ -861,7 +879,9 @@ export default function LiveBattleScreen({
     <div className="w-full max-w-sm bg-neutral-950 border border-red-900 rounded-2xl p-4 text-center space-y-3 battle-panel-in">
       <p className="text-white font-bold">Surrender the battle?</p>
       <p className="text-xs text-gray-400">
-        You&apos;ll earn no Curio EXP or Gold. {opponentName} will win with half EXP and no Gold.
+        {isPure
+          ? <>{opponentName} will get the win.</>
+          : <>You&apos;ll earn no Curio EXP or Gold. {opponentName} will win with half EXP and no Gold.</>}
       </p>
       <div className="flex gap-2">
         <button
@@ -899,7 +919,9 @@ export default function LiveBattleScreen({
               onClick={() => handleSkillSelect(equippedSkill.id)}
               icon={<img src={getSkillIconSrc(equippedSkill)} alt="" className="w-full h-full object-contain" />}
               title={equippedSkill.name}
-              sub={`${equippedSkill.questionCount} question${equippedSkill.questionCount > 1 ? 's' : ''}`}
+              sub={isPure
+                ? `💥 ${Math.round(powerOdds(equippedSkill.questionCount).crit * 100)}% critical`
+                : `${equippedSkill.questionCount} question${equippedSkill.questionCount > 1 ? 's' : ''}`}
               element={equippedSkill.element}
             />
           );
@@ -937,7 +959,7 @@ export default function LiveBattleScreen({
           onClick={() => { setConfirmSurrender(true); setShowItemMenu(false); setShowSwitchMenu(false); }}
           danger
           icon={<img src="/icons/stats/surrender.svg" alt="" className="w-full h-full object-contain" />}
-          title={<>Surrender <InfoTag text="Ends the match immediately. You earn no EXP or Gold; your opponent wins with half EXP and no Gold." /></>}
+          title={<>Surrender <InfoTag text={isPure ? 'Ends the match right away. Your opponent gets the win.' : 'Ends the match immediately. You earn no EXP or Gold; your opponent wins with half EXP and no Gold.'} /></>}
           sub="Forfeit the match"
         />
       </div>
@@ -964,7 +986,7 @@ export default function LiveBattleScreen({
       rightTeam={oppRoster.map((m, i) => ({ fainted: m.currentHp <= 0, active: i === oppActiveIdx, spriteUrl: curioSpriteUrl(m.def) }))}
       leftMon={{ name: myMon.def.name, level: myMon.level, def: myMon.def, currentHp: myMon.currentHp, maxHp: myMon.maxHp, status: myMon.status, animClassName: myAnim, action: myAction, damagePopup: myDamagePopup, quality: myMon.userMonster?.quality }}
       rightMon={{ name: oppMon.def.name, level: oppMon.level, def: oppMon.def, currentHp: oppMon.currentHp, maxHp: oppMon.maxHp, status: oppMon.status, animClassName: oppAnim, action: oppAction, damagePopup: oppDamagePopup, quality: oppMon.userMonster?.quality }}
-      roundBadge={secondsLeft !== null ? `⏱ ${secondsLeft}s` : null}
+      roundBadge={secondsLeft !== null ? `${isPure ? '⚔️ Pure · ' : ''}⏱ ${secondsLeft}s` : (isPure ? '⚔️ Pure' : null)}
       log={log}
       banner={banner}
       statusBanner={statusBanner}

@@ -10,6 +10,7 @@ import { RealtimeChannel } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase';
 import { Skill, calculateDamage, getScaledStats, ELEMENT_STATUS, SELF_TARGETING_ELEMENT_STATUSES, StatusEffect, ActiveModifier, getModifierMultiplier, tickModifiers, applySkillEffects, BATTLE_CONSTANTS, statusDuration, tickStatus } from '@/lib/monsterConfig';
 import { ActiveBattleMonster } from '@/components/battle/shared';
+import { type BattleMode, type PowerTier, rollPowerTier, powerTierAsAnswers, focusBonus, seededUnit, FOCUS_MAX_STACKS } from '@/lib/battleMode';
 
 export type BattlePhase = 'waiting_for_opponent' | 'select_skill' | 'awaiting_opponent' | 'round_resolved' | 'ended';
 
@@ -102,6 +103,13 @@ export interface RoundOutcome {
   // action ids itself.
   mySkillId: string | null;
   oppSkillId: string | null;
+  // Pure Battles only (lib/battleMode.ts): each side's Power Roll for this
+  // round's attack (null = no attack, or a Smart Battle) and the Focus stacks
+  // that boosted it (0 = none).
+  myPowerTier: PowerTier | null;
+  oppPowerTier: PowerTier | null;
+  myFocus: number;
+  oppFocus: number;
 }
 
 interface RoundAnswer {
@@ -127,6 +135,8 @@ export interface SelfStatePatch {
 }
 
 const ROUND_DURATION_MS = 30_000;
+// Pure Battles have no questions to answer, so a round is just a pick.
+const PURE_ROUND_DURATION_MS = 20_000;
 const FORFEIT_GRACE_MS = 20_000;
 
 // Opponent-initiated changes the battle screen applies to its own view.
@@ -147,8 +157,17 @@ export function useLiveBattle(
    *  function gets the round number, so a scripted bot (battle training's
    *  Tatay) can change how well it plays as the fight goes on. */
   botAccuracy?: number | ((round: number) => number),
+  /** Smart (questions) or Pure (no questions: Power Roll + Focus). */
+  mode: BattleMode = 'smart',
 ) {
   const isBotMode = botAccuracy !== undefined;
+  const isPure = mode === 'pure';
+  const roundMs = isPure ? PURE_ROUND_DURATION_MS : ROUND_DURATION_MS;
+  // Pure Battle Focus: attacks in a row by the same curio, per side. Both
+  // screens update it from the same round results, so it stays in step.
+  const focusRef = useRef<{ mine: { key: string; streak: number }; opp: { key: string; streak: number } }>({
+    mine: { key: '', streak: 0 }, opp: { key: '', streak: 0 },
+  });
   const [phase, setPhase] = useState<BattlePhase>('waiting_for_opponent');
   const [round, setRound] = useState(0);
   const [deadlineAt, setDeadlineAt] = useState<number | null>(null);
@@ -180,6 +199,14 @@ export function useLiveBattle(
     [],
   );
 
+  // Same curio as last round? (Focus only builds on one curio.)
+  const monKey = (m: ActiveBattleMonster) => m.userMonster?.id ?? m.def.id;
+  const advanceFocus = (myKey: string, oppKey: string, myAttacked: boolean, oppAttacked: boolean) => {
+    const f = focusRef.current;
+    f.mine = myAttacked ? { key: myKey, streak: f.mine.key === myKey ? f.mine.streak + 1 : 1 } : { key: myKey, streak: 0 };
+    f.opp = oppAttacked ? { key: oppKey, streak: f.opp.key === oppKey ? f.opp.streak + 1 : 1 } : { key: oppKey, streak: 0 };
+  };
+
   const resolveRound = useCallback((mine: RoundAnswer, theirs: RoundAnswer) => {
     if (resolvedRoundsRef.current.has(mine.round)) return;
     resolvedRoundsRef.current.add(mine.round);
@@ -191,6 +218,36 @@ export function useLiveBattle(
 
     const mySkill = skills[mine.skillId];
     const oppSkill = skills[theirs.skillId];
+
+    // Pure Battle: no answers, so each attack gets a Power Roll instead,
+    // seeded so both screens roll the same (lib/battleMode.ts).
+    const myKey = monKey(myMonster);
+    const oppKey = monKey(oppMonster);
+    let myPowerTier: PowerTier | null = null;
+    let oppPowerTier: PowerTier | null = null;
+    let myFocus = 0;
+    let oppFocus = 0;
+    let myPowerBonus = 1;
+    let oppPowerBonus = 1;
+    if (isPure) {
+      const mySideName = side;
+      const oppSideName = side === 'challenger' ? 'opponent' : 'challenger';
+      const roll = (who: string) => (isBotMode ? Math.random() : seededUnit(`${battleId}|${mine.round}|${who}|power`));
+      if (mySkill) {
+        myPowerTier = rollPowerTier(mySkill.questionCount, roll(mySideName));
+        const a = powerTierAsAnswers(myPowerTier);
+        mine = { ...mine, correctCount: a.correctCount, totalQuestions: a.totalQuestions, isPerfect: a.isPerfect };
+        myFocus = focusRef.current.mine.key === myKey ? Math.min(FOCUS_MAX_STACKS, focusRef.current.mine.streak) : 0;
+        myPowerBonus = a.bonus * focusBonus(myFocus);
+      }
+      if (oppSkill) {
+        oppPowerTier = rollPowerTier(oppSkill.questionCount, roll(oppSideName));
+        const a = powerTierAsAnswers(oppPowerTier);
+        theirs = { ...theirs, correctCount: a.correctCount, totalQuestions: a.totalQuestions, isPerfect: a.isPerfect };
+        oppFocus = focusRef.current.opp.key === oppKey ? Math.min(FOCUS_MAX_STACKS, focusRef.current.opp.streak) : 0;
+        oppPowerBonus = a.bonus * focusBonus(oppFocus);
+      }
+    }
 
     const myAtkMult = getModifierMultiplier(myMonster.modifiers, 'atk');
     const oppDefMult = getModifierMultiplier(oppMonster.modifiers, 'def');
@@ -208,6 +265,8 @@ export function useLiveBattle(
     let opponentDamageDealt = oppSkill
       ? calculateDamage(oppSkill, getScaledStats(oppMonster.def, oppMonster.level, oppQuality).attack * oppAtkMult, theirs.correctCount, theirs.totalQuestions, oppMonster.def.element, myMonster.def.element, oppMonster.status === 'blessed', getScaledStats(myMonster.def, myMonster.level, myQuality).defense * myDefMult, oppAccuracyBonus)
       : 0;
+    if (myPowerBonus !== 1) myDamageDealt = Math.round(myDamageDealt * myPowerBonus);
+    if (oppPowerBonus !== 1) opponentDamageDealt = Math.round(opponentDamageDealt * oppPowerBonus);
 
     // Attack Scroll's atk_boost multiplies damage dealt while active — matches
     // the solo BattleScreen's computeNpcDamage/handleQuestionsComplete handling
@@ -355,26 +414,30 @@ export function useLiveBattle(
     const oppNextStatus = oppNext.status;
     const oppNextStatusTurns = oppNext.statusTurns;
 
-    setLastOutcome({ round: mine.round, myDamageDealt, opponentDamageDealt, myStatusInflicted, opponentStatusInflicted, mySelfStatus, oppSelfStatus, myAttackMissed, opponentAttackMissed, myTimedOut, opponentTimedOut, myParalyzed, opponentParalyzed: oppParalyzed, myBurnDamage, oppBurnDamage, myCursed, opponentCursed, myBlessedConsumed, oppBlessedConsumed, myNextStatus, myNextStatusTurns, oppNextStatus, oppNextStatusTurns, speedWinner, firstMover, coinToss, myModifiers, oppModifiers, myHpDelta, oppHpDelta, myCleanse, oppCleanse, mySkillId, oppSkillId });
+    if (isPure) {
+      advanceFocus(myKey, oppKey, !!mySkill && !myParalyzed && !myCancelled, !!oppSkill && !oppParalyzed && !oppCancelled);
+    }
+
+    setLastOutcome({ round: mine.round, myDamageDealt, opponentDamageDealt, myStatusInflicted, opponentStatusInflicted, mySelfStatus, oppSelfStatus, myAttackMissed, opponentAttackMissed, myTimedOut, opponentTimedOut, myParalyzed, opponentParalyzed: oppParalyzed, myBurnDamage, oppBurnDamage, myCursed, opponentCursed, myBlessedConsumed, oppBlessedConsumed, myNextStatus, myNextStatusTurns, oppNextStatus, oppNextStatusTurns, speedWinner, firstMover, coinToss, myModifiers, oppModifiers, myHpDelta, oppHpDelta, myCleanse, oppCleanse, mySkillId, oppSkillId, myPowerTier, oppPowerTier, myFocus, oppFocus });
     setPhase('round_resolved');
 
     channelRef.current?.send({
       type: 'broadcast',
       event: 'round_result',
-      payload: { round: mine.round, myDamageDealt, opponentDamageDealt, myStatusInflicted, opponentStatusInflicted, mySelfStatus, oppSelfStatus, myAttackMissed, opponentAttackMissed, myTimedOut, opponentTimedOut, myParalyzed, opponentParalyzed: oppParalyzed, myBurnDamage, oppBurnDamage, myCursed, opponentCursed, myBlessedConsumed, oppBlessedConsumed, myNextStatus, myNextStatusTurns, oppNextStatus, oppNextStatusTurns, speedWinner, firstMover, coinToss, myModifiers, oppModifiers, myHpDelta, oppHpDelta, myCleanse, oppCleanse, mySkillId, oppSkillId, from: userId },
+      payload: { round: mine.round, myDamageDealt, opponentDamageDealt, myStatusInflicted, opponentStatusInflicted, mySelfStatus, oppSelfStatus, myAttackMissed, opponentAttackMissed, myTimedOut, opponentTimedOut, myParalyzed, opponentParalyzed: oppParalyzed, myBurnDamage, oppBurnDamage, myCursed, opponentCursed, myBlessedConsumed, oppBlessedConsumed, myNextStatus, myNextStatusTurns, oppNextStatus, oppNextStatusTurns, speedWinner, firstMover, coinToss, myModifiers, oppModifiers, myHpDelta, oppHpDelta, myCleanse, oppCleanse, mySkillId, oppSkillId, myPowerTier, oppPowerTier, myFocus, oppFocus, from: userId },
     });
-  }, [skills, userId, side, battleId, isBotMode]);
+  }, [skills, userId, side, battleId, isBotMode, isPure]);
 
   // extraMs: round 1 only — covers the battle intro screen (see the
   // round_start broadcast below and BATTLE_INTRO_PVP_GRACE_MS).
   const startNextRound = useCallback((nextRound: number, extraMs = 0) => {
     myAnswerRef.current = null;
     opponentAnswerRef.current = null;
-    const deadline = Date.now() + ROUND_DURATION_MS + extraMs;
+    const deadline = Date.now() + roundMs + extraMs;
     setRound(nextRound);
     setDeadlineAt(deadline);
     setPhase('select_skill');
-  }, []);
+  }, [roundMs]);
 
   // Bot mode: simulate the opponent "joining" and kick off round 1 after a
   // short connecting delay, then clean up any pending bot answer on unmount.
@@ -416,7 +479,7 @@ export function useLiveBattle(
           // plus its auto-starting Ready button can block input for up to
           // BATTLE_INTRO_PVP_GRACE_MS — added so nobody's first decision
           // window shrinks.
-          channel.send({ type: 'broadcast', event: 'round_start', payload: { round: 1, deadlineAt: Date.now() + ROUND_DURATION_MS + BATTLE_INTRO_PVP_GRACE_MS } });
+          channel.send({ type: 'broadcast', event: 'round_start', payload: { round: 1, deadlineAt: Date.now() + roundMs + BATTLE_INTRO_PVP_GRACE_MS } });
         }
       }
     });
@@ -502,7 +565,22 @@ export function useLiveBattle(
         oppCleanse: payload.myCleanse ?? false,
         mySkillId: payload.oppSkillId ?? null,
         oppSkillId: payload.mySkillId ?? null,
+        myPowerTier: payload.oppPowerTier ?? null,
+        oppPowerTier: payload.myPowerTier ?? null,
+        myFocus: payload.oppFocus ?? 0,
+        oppFocus: payload.myFocus ?? 0,
       });
+      if (isPure) {
+        // Keep Focus in step when the other screen resolved this round first.
+        const g = monsterGettersRef.current;
+        const mine = g?.getMine();
+        const theirs = g?.getOpponent();
+        if (mine && theirs) {
+          const myAttacked = !!payload.oppSkillId && !payload.opponentParalyzed && payload.speedWinner !== 'me';
+          const oppAttacked = !!payload.mySkillId && !payload.myParalyzed && payload.speedWinner !== 'opponent';
+          advanceFocus(monKey(mine), monKey(theirs), myAttacked, oppAttacked);
+        }
+      }
       setPhase('round_resolved');
     });
 
@@ -612,9 +690,9 @@ export function useLiveBattle(
       // broadcasting a round_start that nobody would receive.
       startNextRound(next);
     } else if (side === 'challenger') {
-      channelRef.current?.send({ type: 'broadcast', event: 'round_start', payload: { round: next, deadlineAt: Date.now() + ROUND_DURATION_MS } });
+      channelRef.current?.send({ type: 'broadcast', event: 'round_start', payload: { round: next, deadlineAt: Date.now() + roundMs } });
     }
-  }, [round, side, isBotMode, startNextRound]);
+  }, [round, side, isBotMode, startNextRound, roundMs]);
 
   const declareBattleEnd = useCallback((winnerId: string | null, reason: NonNullable<LiveBattleEndReason>) => {
     // In bot mode there's no channel — just update local state.

@@ -6,7 +6,7 @@ import { ALL_MONSTERS, GUILD_MONSTERS, MonsterDef, getGuildMonsterDisplay, getOw
 import { fetchSubclassProfile, guildLevelForKey, SubclassProfile } from '@/lib/guildEngine';
 import { GMBadge } from '@/components/battle/shared';
 import { MonsterImage } from '@/components/battle/shared';
-import { BOT_IDS } from '@/lib/botProfiles';
+import { BOT_IDS, BOT_PROFILES, getBotProgress } from '@/lib/botProfiles';
 import { fetchFriendRelation, sendFriendRequest, respondToFriendRequest, FriendRequestRow } from '@/lib/friends';
 import GameButton, { questButtonFontFamily, questButtonLetterSpacing, questButtonDropShadow, questTextShadowStyle, questTextStyle } from '@/components/GameButton';
 import { woodTextureStyle, Nail } from '@/components/battle/MonsterHpPanel';
@@ -46,6 +46,8 @@ export default function PlayerStatsPopup({ viewerId, targetId, onClose, onWave, 
   const [activeSlot, setActiveSlot] = useState<number | null>(null);
   const [avatarFailed, setAvatarFailed] = useState(false);
   const [subclassProfile, setSubclassProfile] = useState<SubclassProfile | null>(null);
+  // Live battle wins by type (lib/battleMode.ts): Smart (questions) and Pure.
+  const [wins, setWins] = useState<{ smart: number; pure: number } | null>(null);
 
   const profile = USERS[targetId];
   const displayName = profile?.fullName || targetId;
@@ -54,7 +56,7 @@ export default function PlayerStatsPopup({ viewerId, targetId, onClose, onWave, 
     let cancelled = false;
     async function load() {
       setLoading(true);
-      const [stateRes, monstersRes, weeklyRes, subProfile] = await Promise.all([
+      const [stateRes, monstersRes, weeklyRes, subProfile, winsRes] = await Promise.all([
         supabase.from('user_battle_state').select('active_monster_slot').eq('user_id', targetId).single(),
         supabase.from('user_monsters').select('slot, monster_id, nickname, monster_level, graduation_tier').eq('user_id', targetId).not('slot', 'is', null).order('slot'),
         // One row per user (lifetime, not week-keyed) — see
@@ -64,17 +66,33 @@ export default function PlayerStatsPopup({ viewerId, targetId, onClose, onWave, 
         // of "latest row" flaw) — player_progress sidesteps the whole problem, one row, no sort.
         supabase.from('player_progress').select('level').eq('user_id', targetId).maybeSingle(),
         fetchSubclassProfile(targetId),
+        isBot ? Promise.resolve({ data: [] as { opponent: string; battle_mode: string | null }[] })
+          : supabase.from('monster_battle_log').select('opponent, battle_mode').eq('user_id', targetId).eq('result', 'win'),
       ]);
       if (cancelled) return;
       setActiveSlot(stateRes.data?.active_monster_slot ?? null);
       setTeam(monstersRes.data || []);
       setLevel(weeklyRes.data?.level ?? null);
       setSubclassProfile(subProfile);
+      if (isBot) {
+        const bot = BOT_PROFILES.find(b => b.id === targetId);
+        const p = bot ? getBotProgress(bot) : null;
+        setWins(p ? { smart: p.liveBattleWins, pure: p.pureBattleWins } : null);
+      } else {
+        // Only wins over other players are live battle wins (NPC trainers and
+        // wild curios log their own ids); a null mode is an older Smart win.
+        const tally = { smart: 0, pure: 0 };
+        for (const row of (winsRes.data || []) as { opponent: string; battle_mode: string | null }[]) {
+          if (!USERS[row.opponent] && !BOT_IDS.has(row.opponent)) continue;
+          if (row.battle_mode === 'pure') tally.pure++; else tally.smart++;
+        }
+        setWins(tally);
+      }
       setLoading(false);
     }
     load();
     return () => { cancelled = true; };
-  }, [targetId]);
+  }, [targetId, isBot]);
 
   // Separate effect (and separate loading flag — friend status shouldn't
   // block the stats above from appearing) since it's keyed on the pair, not
@@ -169,9 +187,17 @@ export default function PlayerStatsPopup({ viewerId, targetId, onClose, onWave, 
           <p className="text-[#e8d0a0] text-sm animate-pulse">Loading stats...</p>
         ) : (
           <>
-            <div className="bg-[#0a0807]/70 border border-[#3a2610] rounded-lg px-4 py-3 mb-3">
-              <p className="text-xs text-[#c9a87a] uppercase tracking-widest mb-1">Level</p>
-              <p className="text-white font-bold">{level ?? '?'}</p>
+            <div className="grid grid-cols-3 gap-2 mb-3">
+              {[
+                { label: 'Level', value: level ?? '?' },
+                { label: '🧠 Smart wins', value: wins?.smart ?? '?' },
+                { label: '⚔️ Pure wins', value: wins?.pure ?? '?' },
+              ].map(t => (
+                <div key={t.label} className="bg-[#0a0807]/70 border border-[#3a2610] rounded-lg px-2 py-2 text-center">
+                  <p className="text-[10px] text-[#c9a87a] uppercase tracking-wide mb-0.5 whitespace-nowrap">{t.label}</p>
+                  <p className="text-white font-bold" data-testid={`trainer-card-${t.label.split(' ')[1] ?? 'level'}`}>{t.value}</p>
+                </div>
+              ))}
             </div>
 
             {team.length > 0 && (

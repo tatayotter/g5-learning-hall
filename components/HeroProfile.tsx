@@ -302,7 +302,8 @@ export default function HeroProfile({ userId, data, onViewAchievements }: HeroPr
   const battleTiles: { label: string; value: number }[] = [
     { label: 'Guild Sessions', value: activeBattle.guildSessions },
     { label: 'Trainer Wins', value: activeBattle.trainerWins },
-    { label: 'Live Battle Wins', value: activeBattle.liveBattleWins },
+    // Pure Battles (no questions) don't count here; see the leaderboard.
+    { label: 'Smart Battle Wins', value: activeBattle.liveBattleWins },
     { label: 'Dummy Wins', value: activeBattle.dummyWins },
     { label: 'Perfect Quizzes', value: activeBattle.perfectQuizzes },
   ];

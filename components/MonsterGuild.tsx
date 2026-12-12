@@ -73,6 +73,8 @@ import { recordCurioStory } from '@/lib/curioStory';
 import BattleViews from '@/components/monster/BattleViews';
 import TrainersView from '@/components/monster/TrainersView';
 import BattleTraining from '@/components/monster/BattleTraining';
+import BattleModePicker from '@/components/monster/BattleModePicker';
+import { BATTLE_MODES, battleModeOf, type BattleMode } from '@/lib/battleMode';
 import { prefetchBattleStage } from '@/lib/phaserBattle/prefetch';
 
 // ─── TYPES ───────────────────────────────────────────────────────────────────
@@ -373,6 +375,10 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
   const [liveBattleTeams, setLiveBattleTeams] = useState<{ mine: ActiveBattleMonster[]; opp: ActiveBattleMonster[] } | null>(null);
   /** Accuracy (0–1) for the current bot battle, undefined for real PvP. */
   const [liveBattleBotAccuracy, setLiveBattleBotAccuracy] = useState<number | undefined>(undefined);
+  /** Smart (questions, earns EXP) or Pure (no questions, no rewards) — lib/battleMode.ts. */
+  const [liveBattleMode, setLiveBattleMode] = useState<BattleMode>('smart');
+  /** Classmate the kid tapped Challenge on, while they pick Smart or Pure. */
+  const [challengePick, setChallengePick] = useState<{ id: UserId; name: string } | null>(null);
   /** Bot that has "challenged" the player — shown via LiveBattleInviteToast. */
   const [pendingBotChallenge, setPendingBotChallenge] = useState<BotProfile | null>(null);
 
@@ -649,6 +655,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
       mine: isChallenger ? battle.challenger_team : battle.opponent_team,
       opp: isChallenger ? battle.opponent_team : battle.challenger_team,
     });
+    setLiveBattleMode(battleModeOf(battle.mode ?? invite.mode));
     setView('live_battle');
   };
 
@@ -1145,7 +1152,19 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
     setView('trade');
   };
 
-  const handleChallengePlayer = async (opponentId: UserId, opponentName: string) => {
+  // Challenge button (map trainer card, Trainers list): quick checks, then
+  // the kid picks Smart or Pure (BattleModePicker) and startChallenge runs.
+  const handleChallengePlayer = (opponentId: UserId, opponentName: string) => {
+    if (isGatedUnlinked) {
+      setShowPvpParentGate(true);
+      return;
+    }
+    if (needsTeam()) return;
+    if (needsConnection()) return;
+    setChallengePick({ id: opponentId, name: opponentName });
+  };
+
+  const startChallenge = async (opponentId: UserId, opponentName: string, mode: BattleMode) => {
     // Battling anyone — real students AND bot classmates — requires a linked
     // parent. For real PvP, trg_pvp_requires_linked_parent on live_battles is
     // the actual enforcement (createInvite below hits the DB directly); bot
@@ -1169,6 +1188,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
       setLiveBattleSide('challenger');
       setLiveBattleTeams({ mine: myTeam, opp: oppTeam });
       setLiveBattleBotAccuracy(bot.accuracy);
+      setLiveBattleMode(mode);
       setView('live_battle');
       return;
     }
@@ -1219,19 +1239,20 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
     });
 
     const myTeam = buildPlayerTeam();
-    const battle = await createInvite(userId, opponentId, myTeam, opponentTeam);
+    const battle = await createInvite(userId, opponentId, myTeam, opponentTeam, mode);
     if (!battle) {
       showNotification('Could not start a live battle right now — try again.');
       return;
     }
 
-    await liveBattleInbox.sendInvite(opponentId, battle.id);
+    await liveBattleInbox.sendInvite(opponentId, battle.id, mode);
     setLiveBattleId(battle.id);
     setLiveBattleOpponent({ id: opponentId, name: opponentName });
     setLiveBattleSide('challenger');
     setLiveBattleTeams({ mine: myTeam, opp: opponentTeam });
+    setLiveBattleMode(mode);
     setView('live_battle');
-    showNotification(`Challenge sent to ${opponentName} — waiting for them to accept...`);
+    showNotification(`${BATTLE_MODES[mode].name} challenge sent to ${opponentName}. Waiting for them to accept...`);
 
     // Mirrors LiveBattleInviteToast's 15s countdown on the invitee's side.
     // Normally their response (accept/decline/expire) arrives via
@@ -1843,6 +1864,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
         liveBattleSide={liveBattleSide}
         liveBattleTeams={liveBattleTeams}
         liveBattleBotAccuracy={liveBattleBotAccuracy}
+        liveBattleMode={liveBattleMode}
         liveBattleInbox={liveBattleInbox}
         showNotification={showNotification}
         onBattleWon={onBattleWon}
@@ -1887,9 +1909,22 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
         <CurioRevealModal monster={revealMonster.def} level={revealMonster.level} quality={revealMonster.quality} userId={userId} playerLevel={playerLevel} onTeamChanged={() => loadData()} onClose={() => setRevealMonster(null)} />
       )}
 
+      {challengePick && (
+        <BattleModePicker
+          opponentName={challengePick.name}
+          onClose={() => setChallengePick(null)}
+          onPick={mode => {
+            const target = challengePick;
+            setChallengePick(null);
+            startChallenge(target.id, target.name, mode);
+          }}
+        />
+      )}
+
       {liveBattleInbox.incomingInvite && (
         <LiveBattleInviteToast
           fromName={liveBattleInbox.incomingInvite.fromName}
+          mode={battleModeOf(liveBattleInbox.incomingInvite.mode)}
           onAccept={handleAcceptLiveBattleInvite}
           onDecline={handleDeclineLiveBattleInvite}
           onExpire={handleExpireLiveBattleInvite}
@@ -1943,6 +1978,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
             setLiveBattleSide('challenger');
             setLiveBattleTeams({ mine: myTeam, opp: oppTeam });
             setLiveBattleBotAccuracy(bot.accuracy);
+            setLiveBattleMode('smart');
             setView('live_battle');
           }}
           onDecline={() => setPendingBotChallenge(null)}
