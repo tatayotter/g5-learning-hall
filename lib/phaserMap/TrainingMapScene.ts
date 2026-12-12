@@ -67,7 +67,7 @@
 import Phaser from 'phaser';
 import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
-import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT } from '@/lib/lpc/look';
+import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN } from '@/lib/lpc/look';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -257,6 +257,8 @@ interface OtherTrackedSprite extends TrackedSprite {
   // Facing direction of the CURRENT leg (true = flipped/facing right) —
   // persists across frames since it only changes when a new leg starts.
   facingRight: boolean;
+  // Up, down or to the side, for LPC heroes (their four-way walk); also per leg.
+  dir: WalkDir;
   // Whether the walk-cycle animation is currently playing — lets
   // updateOtherAnimation only call sprite.play()/stop() on an actual
   // moving⇄idle transition instead of every frame.
@@ -293,6 +295,17 @@ interface AnimatedAvatarDef {
   walkLastFrame: number;
   /** Pixel art (a Stylist look, lib/lpc/look.ts): hard pixels, not smoothed. */
   pixelArt?: boolean;
+  /** LPC heroes walk four ways: their up and down walks too (anims `${animKey}:up` / `:down`),
+   *  and the frame they stand on facing each way. */
+  dirs?: Record<WalkDir, { idle: number; first: number; last: number }>;
+  /** And their run, each way (anims `${animKey}:run:<dir>`). */
+  run?: Record<WalkDir, { first: number; last: number }>;
+}
+type WalkDir = 'side' | 'up' | 'down';
+/** Which way a step goes: up/down when it's mostly vertical, else to the side. */
+function walkDir(dx: number, dy: number, prev: WalkDir): WalkDir {
+  if (Math.abs(dx) < 1e-4 && Math.abs(dy) < 1e-4) return prev;
+  return Math.abs(dy) > Math.abs(dx) ? (dy < 0 ? 'up' : 'down') : 'side';
 }
 const ANIMATED_AVATARS: Record<string, AnimatedAvatarDef> = {
   '/userpics/userpics_premium/ssb3.png': {
@@ -457,6 +470,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   // the very first placement snaps instead of tweening (see applyState).
   private followInitialized = false;
   private selfWasMoving = false;
+  private selfDir: WalkDir = 'down';
   private selfFacingRight = false;
   // Trash items rendered below the foliage layer.
   // Key = trash id; value = { image sprite, tile coords }.
@@ -978,7 +992,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   // +0.5 to reach pixel-center" convention as everywhere else in this file
   // (MapCanvas.tsx converts the movement hook's center-based float position
   // by subtracting 0.5 before calling this).
-  updateSelfPosition(xTile: number, yTile: number, isMoving: boolean, facingRight: boolean) {
+  updateSelfPosition(xTile: number, yTile: number, isMoving: boolean, facingRight: boolean, running = false) {
     if (!this.ready || !this.self || !this.lastBackground) return;
     this.lastTransform = this.computeTransform(this.lastBackground, this.lastMapWidth, this.lastMapHeight, xTile, yTile);
     for (const layer of this.tilemapLayers) layer.setPosition(this.lastTransform.offsetX, this.lastTransform.offsetY);
@@ -989,8 +1003,13 @@ export default class TrainingMapScene extends Phaser.Scene {
     const pose = this.chopSwing?.pose;
     const k = this.lastTransform.tileW / 32;
     this.self.image.setPosition(px + (pose?.dx ?? 0) * k, py + (pose?.dy ?? 0) * k).setAngle(pose?.angle ?? 0);
-    // Every character's raw art faces right (Rowil 2026-10-28), so it's mirrored only facing left.
-    this.self.image.setFlipX(!(pose?.face ? pose.face > 0 : facingRight));
+    // Up or down when the step is mostly vertical (LPC heroes walk four ways); chopping and other
+    // actions always face the side.
+    if (isMoving) this.selfDir = walkDir(xTile - this.self.x, yTile - this.self.y, this.selfDir);
+    if (pose?.face) this.selfDir = 'side';
+    // Every character's raw art faces right (Rowil 2026-10-28), so it's mirrored only facing left
+    // (and never when an LPC hero faces up or down).
+    this.self.image.setFlipX(this.selfDir === 'side' || !this.selfIsHero() ? !(pose?.face ? pose.face > 0 : facingRight) : false);
     this.selfFacingRight = facingRight;
     if (this.self.shadow) this.self.shadow.setPosition(px, py + h * 0.44);
     this.self.x = xTile;
@@ -1017,12 +1036,12 @@ export default class TrainingMapScene extends Phaser.Scene {
       const iy = tracked.animFromY + (tracked.y - tracked.animFromY) * eased;
       const { px: opx, py: opy, h: oh } = this.tileToPixel(this.lastTransform, ix, iy);
       tracked.image.setPosition(opx, opy);
-      tracked.image.setFlipX(!tracked.facingRight);
+      tracked.image.setFlipX(tracked.dir === 'side' || !tracked.image.texture.key.startsWith(`sheet:${LOOK_PREFIX}`) ? !tracked.facingRight : false);
       tracked.shadow.setPosition(opx, opy + oh * 0.44);
       this.updateOtherAnimation(tracked, t < 1);
     }
 
-    this.updateSelfAnimation(isMoving);
+    this.updateSelfAnimation(isMoving, running);
   }
 
   private updateOtherAnimation(tracked: OtherTrackedSprite, isMoving: boolean) {
@@ -1030,7 +1049,9 @@ export default class TrainingMapScene extends Phaser.Scene {
     const key = sprite.texture.key;
     if (key.startsWith('sheet:')) {
       const def = ANIMATED_AVATARS[key.slice('sheet:'.length)];
-      if (def) {
+      if (def?.dirs) {
+        this.playFourWay(sprite, def, tracked.dir, isMoving, tracked.wasMoving);
+      } else if (def) {
         if (isMoving && !tracked.wasMoving) {
           sprite.play(def.animKey, true);
         } else if (!isMoving && tracked.wasMoving) {
@@ -1054,7 +1075,8 @@ export default class TrainingMapScene extends Phaser.Scene {
       this.heroActing = false;
       this.heroTool?.bg.setVisible(false);
       this.heroTool?.fg.setVisible(false);
-      if (self?.image.active) { self.image.stop(); self.image.setFrame(0); }
+      if (self?.image.active) { self.image.stop(); self.image.setFrame(WALK_RIGHT.idle); }
+      this.selfDir = 'side';
       this.selfWasMoving = false;
       return;
     }
@@ -1092,7 +1114,21 @@ export default class TrainingMapScene extends Phaser.Scene {
     }
   }
 
-  private updateSelfAnimation(isMoving: boolean) {
+  /** An LPC hero's walk: the way they're going, or standing facing it. */
+  private playFourWay(sprite: Phaser.GameObjects.Sprite, def: AnimatedAvatarDef, dir: WalkDir, isMoving: boolean, wasMoving: boolean, running = false) {
+    if (isMoving) {
+      const anim = running && def.run ? `${def.animKey}:run:${dir}` : dir === 'side' ? def.animKey : `${def.animKey}:${dir}`;
+      if (sprite.anims.currentAnim?.key !== anim || !sprite.anims.isPlaying) sprite.play(anim, true);
+    } else if (wasMoving || sprite.anims.isPlaying) {
+      sprite.stop();
+      sprite.setFrame(def.dirs![dir].idle);
+    } else if (Number(sprite.frame.name) !== def.dirs![dir].idle && Number(sprite.frame.name) === 0) {
+      // Standing still but turned since (or first drawn): face the last way they went.
+      sprite.setFrame(def.dirs![dir].idle);
+    }
+  }
+
+  private updateSelfAnimation(isMoving: boolean, running = false) {
     if (!this.self) return;
     if (this.heroActing) { this.placeHeroTool(); return; }
     const sprite = this.self.image;
@@ -1100,6 +1136,11 @@ export default class TrainingMapScene extends Phaser.Scene {
     if (!key.startsWith('sheet:')) return;
     const def = ANIMATED_AVATARS[key.slice('sheet:'.length)];
     if (!def) return;
+    if (def.dirs) {
+      this.playFourWay(sprite, def, this.selfDir, isMoving, this.selfWasMoving, running);
+      this.selfWasMoving = isMoving;
+      return;
+    }
     if (isMoving && !this.selfWasMoving) {
       sprite.play(def.animKey, true);
     } else if (!isMoving && this.selfWasMoving) {
@@ -1208,6 +1249,8 @@ export default class TrainingMapScene extends Phaser.Scene {
         ANIMATED_AVATARS[spriteSrc] = {
           spriteSheet: url, frameWidth: FRAME_W, frameHeight: FRAME_H, animKey: `walk:${spriteSrc}`,
           walkFirstFrame: WALK_RIGHT.first, walkLastFrame: WALK_RIGHT.last, pixelArt: true,
+          dirs: { side: WALK_RIGHT, up: WALK_UP, down: WALK_DOWN },
+          run: { side: RUN_RIGHT, up: RUN_UP, down: RUN_DOWN },
         };
         if (this.sys.isActive()) this.loadSpriteVisual(spriteSrc, targetSize, onReady);
       }).catch(() => {});
@@ -1235,6 +1278,18 @@ export default class TrainingMapScene extends Phaser.Scene {
           frameRate: 10,
           repeat: -1,
         });
+      }
+      for (const d of ['up', 'down'] as const) {
+        const w = animated.dirs?.[d];
+        if (w && !this.anims.exists(`${animated.animKey}:${d}`)) {
+          this.anims.create({ key: `${animated.animKey}:${d}`, frames: this.anims.generateFrameNumbers(key, { start: w.first, end: w.last }), frameRate: 10, repeat: -1 });
+        }
+      }
+      for (const d of ['side', 'up', 'down'] as const) {
+        const r = animated.run?.[d];
+        if (r && !this.anims.exists(`${animated.animKey}:run:${d}`)) {
+          this.anims.create({ key: `${animated.animKey}:run:${d}`, frames: this.anims.generateFrameNumbers(key, { start: r.first, end: r.last }), frameRate: 12, repeat: -1 });
+        }
       }
       onReady(key);
     });
@@ -1684,7 +1739,7 @@ export default class TrainingMapScene extends Phaser.Scene {
         // Spawns already "at rest" on its own tile — nothing to interpolate
         // from, so from === to (see updateSelfPosition's per-frame loop).
         animFromX: player.x, animFromY: player.y, animMoveStart: performance.now(),
-        facingRight: false, wasMoving: false,
+        facingRight: false, wasMoving: false, dir: 'down',
       };
       this.loadSpriteVisual(player.spriteSrc, h * 0.95, (texKey) => {
         // setTexture() swaps the frame but doesn't preserve the display size
@@ -1731,6 +1786,7 @@ export default class TrainingMapScene extends Phaser.Scene {
       const curX = tracked.animFromX + (tracked.x - tracked.animFromX) * prevEased;
       const curY = tracked.animFromY + (tracked.y - tracked.animFromY) * prevEased;
       tracked.facingRight = player.x > tracked.x ? true : player.x < tracked.x ? false : tracked.facingRight;
+      tracked.dir = walkDir(player.x - curX, player.y - curY, tracked.dir);
       tracked.animFromX = curX;
       tracked.animFromY = curY;
       tracked.animMoveStart = now;

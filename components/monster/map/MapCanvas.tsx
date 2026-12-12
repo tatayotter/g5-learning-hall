@@ -513,7 +513,7 @@ export default function MapCanvas({
       const { x, y } = movement.getFloatPos();
       const isMoving = movement.isMoving();
       const facingRight = movement.isFacingRight();
-      sceneRef.current?.updateSelfPosition(x - 0.5, y - 0.5, isMoving, facingRight);
+      sceneRef.current?.updateSelfPosition(x - 0.5, y - 0.5, isMoving, facingRight, movement.isRunning());
       sceneRef.current?.updateTrashPositions(x - 0.5, y - 0.5);
       if (selfWrapRef.current) {
         // pctFromTransform's leftPct/topPct expect a raw tile-index-style
