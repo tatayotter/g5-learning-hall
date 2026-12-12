@@ -217,7 +217,7 @@ function partsOf(look: Look): { src: string; map: Map<number, number>; z: number
 
 // Bumped when the parts' layout changes (v2: the action row, v3: back walk and run), so no device
 // draws an old copy.
-const PARTS_VERSION = 3;
+const PARTS_VERSION = 4;
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
 /** The kid's whole look as one sheet (14 x 7 frames of 48 x 60). Cached per look. */
