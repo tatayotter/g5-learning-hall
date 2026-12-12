@@ -2,7 +2,7 @@
 // Thumbnail of a curio's trading card (components/monster/CurioCard.tsx) for
 // lists and grids: the curio picker, My Team, Training Missions and the
 // Compendium. Same frame foil, element colors and quality symbol as the full
-// card, cut down to name, art, level, HP and element. `mystery` draws the
+// card, cut down to name, art, level, Power and element. `mystery` draws the
 // face-down version for a curio the player hasn't met yet: a black silhouette
 // and "???", nothing that names the species.
 import { useState } from 'react';
@@ -11,6 +11,8 @@ import { QualityTier, QUALITY_LABEL, getQualityGlowClass } from '@/lib/curioQual
 import { MonsterImage, LegendaryBadge } from '@/components/battle/shared';
 import { ELEMENT_THEME, ELEMENT_NAME, QUALITY_FRAME, LEGENDARY_FRAME, QUALITY_SYMBOL } from '@/components/monster/CurioCard';
 import { questButtonFontFamily, questButtonLetterSpacing } from '@/components/GameButton';
+import PowerIcon from '@/components/monster/PowerIcon';
+import { formatPower } from '@/lib/curioPower';
 
 // Renders a monster's sprite as a flat black silhouette — deliberately
 // bypasses MonsterImage so the emoji fallback can't leak a hint about the
@@ -46,13 +48,13 @@ function nameFontSize(name: string) {
 const MYSTERY_FRAME = 'linear-gradient(135deg, #78716c 0%, #44403c 50%, #57534e 100%)';
 
 export default function MiniCurioCard({
-  def, mystery = false, level, quality, hp, name, tag, note, selected = false, dimmed = false,
+  def, mystery = false, level, quality, power, name, tag, note, selected = false, dimmed = false,
 }: {
   def: MonsterDef;
   mystery?: boolean;         // not met yet: silhouette + "???"
   level?: number;
   quality?: QualityTier;     // owned curios; drives the frame foil and the symbol
-  hp?: number;
+  power?: number;            // lib/curioPower.ts
   name?: string;             // a nickname, if the curio has one
   tag?: string;              // small ribbon on top, e.g. "Active", "Slot 1"
   note?: string;             // small line under the card face, e.g. "Bench"
@@ -127,14 +129,20 @@ export default function MiniCurioCard({
             <span className="absolute top-1 right-1 w-5 h-5 rounded-full bg-green-500 text-white text-xs font-black flex items-center justify-center shadow">✔</span>
           )}
         </div>
-        <div className="flex items-center justify-between gap-1 text-[10px] font-black text-[#2a1505] min-h-[14px]">
+        {/* Font follows the card's width so a 4-digit Power still fits a
+            phone's three-across grid. */}
+        <div className="flex items-center justify-between gap-0.5 font-black text-[#2a1505] min-h-[14px] whitespace-nowrap" style={{ fontSize: 'clamp(8px, 9.5cqi, 11px)' }}>
           {mystery ? (
             <span className="w-full text-center text-[#3a2610]/70 font-bold">Not met yet</span>
           ) : (
             <>
-              <span>{level !== undefined ? `Lv.${level}` : ''}</span>
-              {quality && <span className="text-[9px]" title={`${QUALITY_LABEL[quality]} quality`}>{QUALITY_SYMBOL[quality]}</span>}
-              <span style={{ color: theme.ink }}>{hp !== undefined ? `HP ${hp}` : ''}</span>
+              <span className="flex items-center gap-0.5">
+                {level !== undefined ? `Lv.${level}` : ''}
+                {quality && <span className="text-[0.85em]" title={`${QUALITY_LABEL[quality]} quality`}>{QUALITY_SYMBOL[quality]}</span>}
+              </span>
+              <span className="flex items-center gap-px" style={{ color: theme.ink }} title="Power" data-testid="mini-curio-power">
+                {power !== undefined && <><PowerIcon className="w-[1.05em] h-[1.05em]" />{formatPower(power)}</>}
+              </span>
             </>
           )}
         </div>

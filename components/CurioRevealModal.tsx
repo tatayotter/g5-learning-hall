@@ -10,7 +10,7 @@
 // straight away; a full team shows the team so the player picks one to swap out
 // (that one goes to the bench, nothing is lost). "Keep on bench" skips it.
 import { useEffect, useState } from 'react';
-import { ALL_MONSTERS, MonsterDef, getScaledStats, getUnlockedMonsterSlots } from '@/lib/monsterConfig';
+import { ALL_MONSTERS, MonsterDef, getUnlockedMonsterSlots } from '@/lib/monsterConfig';
 import { QualityTier } from '@/lib/curioQuality';
 import { playCurioCaught, playPageFlip } from '@/lib/sounds';
 import { supabase } from '@/lib/supabase';
@@ -22,6 +22,7 @@ import { promoteCaughtToTeam } from '@/lib/curioTeam';
 import CelebrationOverlay from '@/components/CelebrationOverlay';
 import GameButton from '@/components/GameButton';
 import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
 import { CurioEventFrame, CurioIdentity, TEXT_SHADOW } from '@/components/curio/CurioEventKit';
 import NewCardReveal from '@/components/curio/NewCardReveal';
 import type { CaughtMonster } from '@/components/monster/types';
@@ -151,7 +152,7 @@ export default function CurioRevealModal({ monster, userId, level, quality, play
                         name={row.nickname ?? undefined}
                         level={row.monster_level}
                         quality={row.quality}
-                        hp={getScaledStats(def, row.monster_level, row.quality).hp}
+                        power={getCurioPower(def, row.monster_level, row.quality)}
                         tag={`Slot ${row.slot}`}
                       />
                     </button>

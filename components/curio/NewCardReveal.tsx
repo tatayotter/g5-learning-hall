@@ -5,10 +5,11 @@
 // MiniCurioCard the team and Compendium use). Tapping the card flips it early.
 // Lives inside a CurioEventFrame, which provides the ce-* stage motion.
 import { useEffect, useEffectEvent, useState } from 'react';
-import { MonsterDef, getScaledStats } from '@/lib/monsterConfig';
+import { MonsterDef } from '@/lib/monsterConfig';
 import { QualityTier } from '@/lib/curioQuality';
 import { playPageFlip } from '@/lib/sounds';
 import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
 import { LEGENDARY_FRAME, QUALITY_FRAME } from '@/components/monster/CurioCard';
 import { ELEMENT_RGB } from '@/components/curio/CurioEventKit';
 import { questButtonFontFamily, questButtonLetterSpacing } from '@/components/GameButton';
@@ -109,7 +110,7 @@ export default function NewCardReveal({ def, level, quality, flipAfterMs = 1100,
               </div>
             </div>
             <div className="ncr-face ncr-front [grid-area:1/1] relative rounded-[11px] overflow-hidden" data-testid="new-card-front">
-              <MiniCurioCard def={def} level={level} quality={quality} hp={getScaledStats(def, level ?? 1, quality ?? 'normal').hp} />
+              <MiniCurioCard def={def} level={level} quality={quality} power={getCurioPower(def, level ?? 1, quality ?? 'normal')} />
               {flipped && (
                 <span aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden rounded-[11px]">
                   <span className="ncr-shine absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/70 to-transparent" />

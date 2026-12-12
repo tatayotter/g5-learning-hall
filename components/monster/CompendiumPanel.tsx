@@ -13,6 +13,7 @@ import { UserMonster, MonsterImage, LegendaryBadge } from '@/components/battle/s
 import { CaughtMonster } from '@/components/monster/types';
 import CurioCard from '@/components/monster/CurioCard';
 import MiniCurioCard, { MonsterSilhouette } from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
 import { playPageFlip } from '@/lib/sounds';
 import { woodTextureStyle, Nail } from '@/components/battle/MonsterHpPanel';
 import GameButton from '@/components/GameButton';
@@ -480,7 +481,7 @@ export default function CompendiumPanel({ userMonsters, caughtMonsters, seenMons
               <MiniCurioCard
                 def={entry.def}
                 mystery={!known}
-                hp={known ? entry.def.baseHp : undefined}
+                power={known ? getCurioPower(entry.def) : undefined}
                 tag={entry.guildLabel ? `Tier ${entry.tier}` : entry.isGraduationTier ? `Grad ${entry.tier - 1}` : undefined}
                 selected={selectedKey === entry.key}
                 note={

@@ -63,6 +63,10 @@ import StarterClaimModal from '@/components/monster/StarterClaimModal';
 import TutorRollModal from '@/components/TutorRollModal';
 import DailyBonusModal from '@/components/DailyBonusModal';
 import CurioRevealModal from '@/components/CurioRevealModal';
+import CurioCard from '@/components/monster/CurioCard';
+import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
+import { SKILLS } from '@/lib/monsterConfig';
 import WildEncounterModal from '@/components/WildEncounterModal';
 import EventAnnouncementPopup from '@/components/EventAnnouncementPopup';
 import DuplicateCatchModal from '@/components/DuplicateCatchModal';
@@ -655,6 +659,33 @@ export default function UiGallery() {
           goldEarned={outcome === 'win' ? 40 : undefined}
           onContinue={() => setContinueCount(c => c + 1)}
         />
+      </Section>
+
+      <Section title="Curio cards with Power" note="components/monster/CurioCard.tsx + MiniCurioCard.tsx: Power (lib/curioPower.ts) sits where HP was; HP is the first stat under the moves. Owned Lv.12 Good Torrenth, a Compendium species card (base stats), and mini cards at different levels.">
+        <div className="flex flex-wrap gap-6 items-start">
+          {(['torrenth', 'shadrak'] as const).map((id, i) => {
+            const def = ALL_MONSTERS[id];
+            const owned = i === 0;
+            return (
+              <CurioCard
+                key={id}
+                def={def}
+                speciesId={id}
+                stats={owned ? getScaledStats(def, 12, 'good') : { hp: def.baseHp, attack: def.baseAttack, defense: def.baseDefense, speed: def.baseSpeed }}
+                moves={def.skills.map((sid, t) => ({ skill: SKILLS[sid] ?? null, lockedUntil: t === 2 ? def.skillUnlocks.tier3 : undefined }))}
+                stage={{ index: 1, total: 1 }}
+                quality={owned ? 'good' : undefined}
+                level={owned ? 12 : undefined}
+                exp={owned ? 1150 : undefined}
+              />
+            );
+          })}
+          <div className="grid grid-cols-3 gap-3 w-[330px]">
+            {([['fernix', 1, 'normal'], ['voltmane', 10, 'good'], ['emberwyrm', 25, 'perfect']] as const).map(([id, lv, q]) => (
+              <MiniCurioCard key={id} def={ALL_MONSTERS[id]} level={lv} quality={q} power={getCurioPower(ALL_MONSTERS[id], lv, q)} />
+            ))}
+          </div>
+        </div>
       </Section>
 
       <Section title="Wild curio encounter" note="components/monster/map/panels/CurioEncounterPanel.tsx — shown when the player steps onto a wild curio">

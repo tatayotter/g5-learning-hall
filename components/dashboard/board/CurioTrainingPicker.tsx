@@ -12,6 +12,7 @@ import { fetchCurioCollection } from '@/lib/curioCollection';
 import { fetchSubclassProfile, guildLevelForKey, SubclassProfile } from '@/lib/guildEngine';
 import GameButton from '@/components/GameButton';
 import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
 import type { QualityTier } from '@/lib/curioQuality';
 import { playPageFlip } from '@/lib/sounds';
 
@@ -137,6 +138,7 @@ export default function CurioTrainingPicker({ userId, selectedId, onSelect, rewa
                   name={c.nickname ?? undefined}
                   level={c.monster_level}
                   quality={c.quality}
+                  power={getCurioPower(def, c.monster_level, c.quality)}
                   tag={c.id === activeCurio?.id ? 'Active' : undefined}
                   note={c.slot != null ? undefined : c.source === 'inbox' ? 'Inbox' : 'Bench'}
                   selected={selected}

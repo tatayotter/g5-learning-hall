@@ -17,6 +17,8 @@ import { consumeGrowthPill } from '@/lib/growthPill';
 import { UserMonster, getSkillSlotLock } from '@/components/battle/shared';
 import CurioCard, { buildCurioStory, getOwnedCurioStage } from '@/components/monster/CurioCard';
 import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { formatPower, getCurioPower } from '@/lib/curioPower';
+import PowerIcon from '@/components/monster/PowerIcon';
 import { CaughtMonster } from '@/components/monster/types';
 import {
   QualityTier, QUALITY_TIERS, QUALITY_LABEL, TUTOR_COST_BY_TIER, totalAdvanceChance, getQualityGlowClass,
@@ -75,6 +77,11 @@ export default function TeamPanel({
 }) {
   const unlockedSlots = getUnlockedMonsterSlots(playerLevel);
   const benchedMonsters = userMonsters.filter(m => m.slot === null);
+  const teamPower = userMonsters.reduce((sum, m) => {
+    if (m.slot === null) return sum;
+    const def = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
+    return def ? sum + getCurioPower(def, m.monster_level, m.quality) : sum;
+  }, 0);
   const [promotingId, setPromotingId] = useState<string | null>(null);
   const [promotingBenchId, setPromotingBenchId] = useState<string | null>(null);
 
@@ -681,6 +688,15 @@ export default function TeamPanel({
       </div>
       </>, document.body)}
 
+      {/* Team Power: every team curio's Power added up (lib/curioPower.ts). */}
+      {teamPower > 0 && (
+        <div className="flex items-center gap-1.5 mb-1 sm:max-w-md" title="All your team curios' Power added up" data-testid="team-power">
+          <PowerIcon className="w-4 h-4" />
+          <span className="text-[11px] font-black uppercase tracking-wider text-[#7a4a0f]">Team Power</span>
+          <span className="text-lg leading-none text-[#2a1505]" style={{ fontFamily: questButtonFontFamily }}>{formatPower(teamPower)}</span>
+        </div>
+      )}
+
       {/* Team slots as card thumbnails; tapping one opens its full card. */}
       <div className="grid grid-cols-3 gap-3 sm:max-w-md">
         {TEAM_SLOTS.map(slot => {
@@ -699,7 +715,7 @@ export default function TeamPanel({
                   def={def}
                   level={monster.monster_level}
                   quality={monster.quality}
-                  hp={getScaledStats(def, monster.monster_level, monster.quality).hp}
+                  power={getCurioPower(def, monster.monster_level, monster.quality)}
                   tag={`Slot ${slot}`}
                 />
               </button>
@@ -822,7 +838,7 @@ export default function TeamPanel({
                         def={def}
                         level={bm.monster_level}
                         quality={bm.quality}
-                        hp={getScaledStats(def, bm.monster_level, bm.quality).hp}
+                        power={getCurioPower(def, bm.monster_level, bm.quality)}
                         dimmed={onMission}
                       />
                     </button>
@@ -863,7 +879,7 @@ export default function TeamPanel({
                         name={caught.nickname ?? undefined}
                         level={caught.monster_level}
                         quality={caught.quality}
-                        hp={getScaledStats(def, caught.monster_level, caught.quality).hp}
+                        power={getCurioPower(def, caught.monster_level, caught.quality)}
                         tag="New"
                       />
                     </div>

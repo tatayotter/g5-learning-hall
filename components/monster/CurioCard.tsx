@@ -2,7 +2,7 @@
 // Trading-card view of one curio — the face of both the My Team detail modal
 // (one owned curio's live numbers) and the Compendium detail modal (a
 // species' base numbers). Laid out like a monster trading card: form + name +
-// HP across the top, a framed art window, moves with their question cost and
+// Power across the top, a framed art window, moves with their question cost and
 // power, the element match-up, flavor text, and a footer with the card number
 // and quality. The frame's foil gets shinier with quality (Normal → Perfect),
 // and legendaries get a rainbow foil on top of that. An owned curio's card
@@ -22,6 +22,8 @@ import { isNativeApp } from '@/lib/platform';
 import { QualityTier, QUALITY_LABEL, getQualityGlowClass } from '@/lib/curioQuality';
 import { MonsterImage, UserMonster } from '@/components/battle/shared';
 import { questButtonFontFamily, questButtonLetterSpacing, questTextShadowStyle, questTextStyle } from '@/components/GameButton';
+import { curioPower, formatPower } from '@/lib/curioPower';
+import PowerIcon from '@/components/monster/PowerIcon';
 
 export interface CurioCardMove {
   skill: Skill | null;       // null = an empty slot (unlearned, waiting for a scroll)
@@ -35,7 +37,7 @@ export interface CurioStage {
 }
 
 // Face colors per element: a light top fading into the element's color, plus
-// a darker ink for the HP number and move power.
+// a darker ink for the Power number and move power.
 export const ELEMENT_THEME: Record<Element, { top: string; bottom: string; ink: string; art: string }> = {
   fire:   { top: '#fff4e6', bottom: '#fdba74', ink: '#9a3412', art: '#fed7aa' },
   water:  { top: '#eef8ff', bottom: '#7dd3fc', ink: '#075985', art: '#bae6fd' },
@@ -182,7 +184,7 @@ function daysTogether(iso: string): number {
   return Math.max(1, Math.floor((Date.now() - new Date(iso).getTime()) / 86_400_000) + 1);
 }
 
-// A move's power: attack × the move's multiplier, the same formula battle uses
+// A move's damage: attack × the move's multiplier, the same formula battle uses
 // before the foe's Defense and the element bonus come in.
 function movePower(attack: number, skill: Skill): number {
   return Math.round(attack * skill.baseDamageMultiplier);
@@ -233,6 +235,7 @@ export default function CurioCard({
   const expPerLevel = BATTLE_CONSTANTS.MONSTER_EXP_PER_LEVEL;
   const atCap = level !== undefined && level >= BATTLE_CONSTANTS.MONSTER_LEVEL_CAP;
   const expInto = exp !== undefined ? exp % expPerLevel : 0;
+  const power = curioPower(stats);
 
   // Gentle tilt toward the pointer (mouse or finger), with the foil shine
   // following it. Skipped when the player asked for less motion.
@@ -331,9 +334,13 @@ export default function CurioCard({
                 </span>
               </p>
             </div>
-            <div className="flex items-center gap-1 flex-shrink-0 pt-1">
-              <span className="text-[10px] font-black" style={{ color: theme.ink }}>HP</span>
-              <span className="text-2xl leading-none" style={{ fontFamily: questButtonFontFamily, color: theme.ink }} data-testid="curio-card-hp">{stats.hp}</span>
+            <div className="flex items-center gap-1 flex-shrink-0 pt-0.5" title="Power: how strong this curio is in battle">
+              <div className="flex flex-col items-end leading-none">
+                <span className="flex items-center gap-0.5 text-[9px] font-black uppercase tracking-wider" style={{ color: theme.ink }}>
+                  <PowerIcon className="w-3 h-3" />Power
+                </span>
+                <span className="text-2xl leading-none" style={{ fontFamily: questButtonFontFamily, color: theme.ink }} data-testid="curio-card-power">{formatPower(power)}</span>
+              </div>
               <img src={ELEMENT_ICON_SRC[def.element]} alt={ELEMENT_NAME[def.element]} title={`${ELEMENT_NAME[def.element]} element`} className="w-7 h-7 object-contain drop-shadow" />
             </div>
           </div>
@@ -412,24 +419,27 @@ export default function CurioCard({
                   </div>
                   <div className="flex flex-col items-end flex-shrink-0">
                     <span className="text-lg leading-none" style={{ fontFamily: questButtonFontFamily, color: theme.ink }}>{movePower(stats.attack, skill)}</span>
-                    <span className="text-[8px] font-bold uppercase tracking-wider text-[#3a2610]">power</span>
+                    <span className="text-[8px] font-bold uppercase tracking-wider text-[#3a2610]">damage</span>
                   </div>
                 </div>
               );
             })}
           </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-3 gap-1 border-t border-[#4a2f18]/30 pt-1.5">
+          {/* Stats: HP first, right under the moves. */}
+          <div className="grid grid-cols-4 gap-1 border-t border-[#4a2f18]/30 pt-1.5" data-testid="curio-card-stats">
             {([
+              ['hp', 'HP', stats.hp],
               ['atk', 'Attack', stats.attack],
               ['def', 'Defense', stats.defense],
               ['spd', 'Speed', stats.speed],
             ] as const).map(([icon, label, value]) => (
-              <div key={icon} className="flex items-center justify-center gap-1 rounded-md bg-white/60 py-0.5">
-                <img src={`/icons/stats/${icon}.svg`} alt="" className="w-3.5 h-3.5 object-contain" />
-                <span className="text-[9px] font-bold uppercase text-[#3a2610]">{label}</span>
-                <span className="text-xs font-black">{value}</span>
+              <div key={icon} className="flex flex-col items-center rounded-md bg-white/60 py-0.5" data-testid={icon === 'hp' ? 'curio-card-hp' : undefined}>
+                <span className="flex items-center gap-0.5">
+                  <img src={`/icons/stats/${icon}.svg`} alt="" className="w-3.5 h-3.5 object-contain" />
+                  <span className="text-xs font-black">{value}</span>
+                </span>
+                <span className="text-[8px] font-bold uppercase leading-none text-[#3a2610]">{label}</span>
               </div>
             ))}
           </div>
