@@ -29,11 +29,17 @@
    "name": "bluecarrot16",
    "licenses": [
     "CC-BY 3.0",
+    "CC-BY 4.0",
+    "CC-BY 4.0+",
     "CC-BY-SA 3.0",
+    "CC-BY-SA 3.0+",
     "CC0",
     "GPL 2.0",
+    "GPL 2.0+",
     "GPL 3.0",
-    "OGA-BY 3.0"
+    "OGA-BY 3.0",
+    "OGA-BY 3.0+",
+    "OGA-BY-3.0"
    ],
    "works": [
     "Afro",
@@ -94,6 +100,9 @@
     "Stylist (Small Beaded Necklace)",
     "Tank Top",
     "Tights",
+    "Tool: Axe",
+    "Tool: Can",
+    "Tool: Pickaxe",
     "Tricorne",
     "Twists Fade",
     "Twists straight"
@@ -259,13 +268,17 @@
    "name": "JaidynReiman",
    "licenses": [
     "CC-BY 3.0+",
+    "CC-BY 4.0",
     "CC-BY-SA 3.0",
+    "CC-BY-SA 3.0+",
     "CC0",
     "GPL 2.0",
+    "GPL 2.0+",
     "GPL 3.0",
     "GPL 3.0+",
     "OGA-BY 3.0",
-    "OGA-BY 3.0+"
+    "OGA-BY 3.0+",
+    "OGA-BY-3.0"
    ],
    "works": [
     "Ankle Socks",
@@ -356,6 +369,8 @@
     "Tank Top",
     "Thick Headband",
     "Tights",
+    "Tool: Axe",
+    "Tool: Pickaxe",
     "V-neck Long Sleeve",
     "V-neck T-shirt",
     "V-neck Tank",
@@ -638,14 +653,20 @@
   {
    "name": "Pierre Vigier (pvigier)",
    "licenses": [
+    "CC-BY 4.0",
     "CC-BY-SA 3.0",
+    "CC-BY-SA 3.0+",
+    "GPL 2.0+",
     "GPL 3.0",
-    "OGA-BY 3.0"
+    "OGA-BY 3.0",
+    "OGA-BY-3.0"
    ],
    "works": [
     "Body",
     "Plain skirt",
-    "Stylist (Body Color)"
+    "Stylist (Body Color)",
+    "Tool: Axe",
+    "Tool: Pickaxe"
    ]
   },
   {
@@ -757,6 +778,19 @@
    ]
   },
   {
+   "name": "Tuomo Untinen (reemax)",
+   "licenses": [
+    "CC-BY 4.0",
+    "CC-BY-SA 3.0+",
+    "GPL 2.0+",
+    "OGA-BY-3.0"
+   ],
+   "works": [
+    "Tool: Axe",
+    "Tool: Pickaxe"
+   ]
+  },
+  {
    "name": "William.Thompsonj",
    "licenses": [
     "CC-BY 3.0",
@@ -814,6 +848,7 @@
   "https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle",
   "https://opengameart.org/content/lpc-gentleman",
   "https://opengameart.org/content/lpc-hair",
+  "https://opengameart.org/content/lpc-hand-tools",
   "https://opengameart.org/content/lpc-jewelry",
   "https://opengameart.org/content/lpc-jump-expanded",
   "https://opengameart.org/content/lpc-kimono-relm",

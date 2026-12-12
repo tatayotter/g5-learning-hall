@@ -77,7 +77,7 @@ import HideoutProps, { type PropSprite } from './hideoutProps';
 import GrowBars, { type GrowBar } from './growBars';
 import CookFire, { type CookFx } from './cookFire';
 import IslandCurios, { type Grounds as IslandCurioGrounds, type IslandCurioState } from './islandCurios';
-import ChopSwing from './chopSwing';
+import ChopSwing, { type HeroTool } from './chopSwing';
 import type { SwingKind } from '@/lib/gardenConfig';
 import type { ToolId } from '@/lib/gearConfig';
 
@@ -385,6 +385,10 @@ export default class TrainingMapScene extends Phaser.Scene {
   private islandGrounds: IslandCurioGrounds | null = null;
   private wildTrees: WildTrees | null = null;
   private chopSwing: ChopSwing | null = null;
+  // An LPC hero in the middle of an action (chopSwing.ts HeroActor): the sheet frame shown, and
+  // the tool's two sprites (behind and in front of the body), placed over the kid every frame.
+  private heroActing = false;
+  private heroTool: { bg: Phaser.GameObjects.Sprite; fg: Phaser.GameObjects.Sprite } | null = null;
   private chopTree: string | null = null;
   // The map's "Objects Top" layer (canopy drawn over players), when it has one.
   private topLayer: Phaser.Tilemaps.TilemapLayer | null = null;
@@ -1038,8 +1042,59 @@ export default class TrainingMapScene extends Phaser.Scene {
     tracked.wasMoving = isMoving;
   }
 
+  private selfIsHero(): boolean {
+    return !!this.self && this.self.image.texture.key.startsWith(`sheet:${LOOK_PREFIX}`);
+  }
+
+  /** An LPC hero's action frame (and its tool's), or null: back to standing/walking. */
+  private heroAct(frame: number | null, tool?: HeroTool | null) {
+    const self = this.self;
+    if (frame === null) {
+      if (!this.heroActing) return;
+      this.heroActing = false;
+      this.heroTool?.bg.setVisible(false);
+      this.heroTool?.fg.setVisible(false);
+      if (self?.image.active) { self.image.stop(); self.image.setFrame(0); }
+      this.selfWasMoving = false;
+      return;
+    }
+    if (!self || !this.selfIsHero()) return;
+    this.heroActing = true;
+    self.image.stop();
+    self.image.setFrame(frame);
+    if (!tool) {
+      this.heroTool?.bg.setVisible(false);
+      this.heroTool?.fg.setVisible(false);
+      return;
+    }
+    const key = `lpctool:${tool.name}_${tool.tier}`;
+    this.ensureSpritesheet(key, `/lpc/tools/${tool.name}_${tool.tier}.webp`, 128, 128, () => {
+      if (!this.heroActing || !this.self) return;
+      setTextureFilter(this.textures.get(key), Phaser.Textures.FilterMode.NEAREST);
+      if (!this.heroTool) {
+        // The tool frame's centre lines up with the hero frame's: the 48 x 60 cut of the body's
+        // 64 px frame sits at (40, 36) in the tool's 128 px frame (lib/lpc/look.ts CROP_X/Y).
+        const mk = () => this.add.sprite(0, 0, key, 0).setOrigin(0.5, 66 / 128);
+        this.heroTool = { bg: mk(), fg: mk() };
+      }
+      this.heroTool.bg.setTexture(key, tool.frame).setVisible(true);
+      this.heroTool.fg.setTexture(key, tool.frames + tool.frame).setVisible(true);
+      this.placeHeroTool();
+    });
+  }
+
+  private placeHeroTool() {
+    const t = this.heroTool;
+    const img = this.self?.image;
+    if (!t || !img || !this.heroActing) return;
+    for (const [s, d] of [[t.bg, -0.001], [t.fg, 0.001]] as const) {
+      s.setPosition(img.x, img.y).setScale(img.scaleX, img.scaleY).setFlipX(img.flipX).setAngle(img.angle).setDepth(img.depth + d);
+    }
+  }
+
   private updateSelfAnimation(isMoving: boolean) {
     if (!this.self) return;
+    if (this.heroActing) { this.placeHeroTool(); return; }
     const sprite = this.self.image;
     const key = sprite.texture.key;
     if (!key.startsWith('sheet:')) return;
@@ -1532,6 +1587,7 @@ export default class TrainingMapScene extends Phaser.Scene {
         });
         this.wildTrees.setPeekers(this.peekersOn, peekBushes);
         this.chopSwing = new ChopSwing(this, this.wildTrees.tools, (key, url, onReady) => this.ensureTexture(key, url, onReady));
+        this.chopSwing.setActor({ active: () => this.selfIsHero(), act: (frame, tool) => this.heroAct(frame, tool) });
         this.applyHighlight();
       }
       // Over every layer drawn over the players (roofs included), so silhouettes show on them.

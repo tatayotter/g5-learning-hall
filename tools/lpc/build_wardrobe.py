@@ -133,13 +133,38 @@ def drm_ok(d: dict) -> bool:
     return bool(cr) and all(any(DRM_SAFE.match(l) for l in c.get('licenses', [])) for c in cr)
 
 
-def rows_of(a: np.ndarray) -> np.ndarray:
-    """The front and right walk rows (2 x 9 frames) of a full LPC walk sheet."""
-    out = np.zeros((64 * len(ROWS), 64 * 9, 4), np.uint8)
+# A part's sheet: row 0 front walk, row 1 right walk (9 frames each), row 2 the right-facing
+# actions: slash (6 frames, the axe and pickaxe swing) then thrust (8 frames, watering, digging,
+# casting). lib/lpc/look.ts reads the same layout.
+ACT_COLS = {'slash': 6, 'thrust': 8}
+SHEET_W = 64 * sum(ACT_COLS.values())  # 14 frames, wider than the 9 walk frames
+missing_actions: dict[str, set] = {}
+
+
+def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray | None:
+    walk = lpc.layer_file(path, 'walk', variant)
+    if not walk:
+        return None
+    out = np.zeros((64 * 3, SHEET_W, 4), np.uint8)
+    a = np.array(Image.open(walk).convert('RGBA'))
     for i, r in enumerate(ROWS):
         part = a[r * 64:(r + 1) * 64, :64 * 9]
         out[i * 64:i * 64 + part.shape[0], :part.shape[1]] = part
+    x = 0
+    for anim, n in ACT_COLS.items():
+        f = lpc.layer_file(path, anim, variant)
+        if f:
+            b = np.array(Image.open(f).convert('RGBA'))
+            part = b[3 * 64:4 * 64, :64 * n]  # row 3 = facing right
+            out[128:128 + part.shape[0], x:x + part.shape[1]] = part
+        else:
+            missing_actions.setdefault(anim, set()).add(iid)
+        x += 64 * n
     return out
+
+
+def rows_of(a: np.ndarray) -> np.ndarray:
+    return a
 
 
 def hexes(ramp):
@@ -154,6 +179,10 @@ def write_credits_summary(credits: dict, names: dict):
     if npcs.exists():
         for npc, cs in json.loads(npcs.read_text()).items():
             entries += [(f"{npc.title()} ({c['part']})", c) for c in cs]
+    tools = ROOT / 'lib/lpc/credits-tools.json'
+    if tools.exists():
+        for tool, cs in json.loads(tools.read_text()).items():
+            entries += [(f'Tool: {tool.title()}', c) for c in cs]
     by: dict[str, dict] = {}
     urls: set[str] = set()
     for what, c in entries:
@@ -191,8 +220,8 @@ def make_lanyard(neck: np.ndarray, rope: list[str]) -> np.ndarray:
     for sel, col in [(lum <= lo, rope[0]), ((lum > lo) & (lum <= hi), rope[1]), (lum > hi, rope[2])]:
         a[sel & m, :3] = Lpc.rgb(col)
     edge, card, stripe = Lpc.rgb('#4a4a5a'), Lpc.rgb('#f4f4ee'), Lpc.rgb('#6a9ad8')
-    for r in range(2):
-        for c in range(9):
+    for r in range(a.shape[0] // 64):
+        for c in range(a.shape[1] // 64):
             f = a[r * 64:(r + 1) * 64, c * 64:(c + 1) * 64]
             ys, xs = np.nonzero(f[..., 3])
             if not len(ys):
@@ -204,7 +233,7 @@ def make_lanyard(neck: np.ndarray, rope: list[str]) -> np.ndarray:
                 f[y0:y0 + 5, x0:x0 + 5, 3] = 255
                 f[y0 + 1:y0 + 4, x0 + 1:x0 + 4, :3] = card
                 f[y0 + 2, x0 + 1:x0 + 4, :3] = stripe
-            else:       # side: a thin card at the front of the chest
+            else:       # side (walk and actions): a thin card at the front of the chest
                 x = int(xs[ys == y0].max())
                 f[y0:y0 + 4, x - 1:x + 1, :3] = edge
                 f[y0:y0 + 4, x - 1:x + 1, 3] = 255
@@ -251,6 +280,8 @@ def add_derived(items: list, credits: dict, icons: list, parts_dir: Path):
 
 
 def main(repo: str):
+    import build_tools
+    build_tools.main(repo)
     lpc = Lpc(repo)
     parts_dir = ROOT / 'public/lpc/parts'
     parts_dir.mkdir(parents=True, exist_ok=True)
@@ -300,15 +331,15 @@ def main(repo: str):
             path = L[BODY]
             arrs = []
             if slot_specs:
-                p = lpc.layer_file(path, 'walk', None)
-                if p:
-                    arrs.append((None, np.array(Image.open(p).convert('RGBA'))))
+                a = part_sheet(lpc, path, None, iid)
+                if a is not None:
+                    arrs.append((None, a))
             else:
                 pick = [v for v in VARIANT_PICK if v in variants][:8] or variants[:6]
                 for v in (pick or [None]):
-                    p = lpc.layer_file(path, 'walk', v)
-                    if p:
-                        arrs.append((v, np.array(Image.open(p).convert('RGBA'))))
+                    a = part_sheet(lpc, path, v, iid)
+                    if a is not None:
+                        arrs.append((v, a))
             if arrs:
                 imgs.append((L.get('zPos', 0), arrs))
         if not imgs:
@@ -403,6 +434,8 @@ def main(repo: str):
         by[it['group']] = by.get(it['group'], 0) + 1
     size = sum(p.stat().st_size for p in parts_dir.glob('*.webp'))
     print(f'{len(items)} items {by}; parts {size // 1024} KB; icons {sheet.size}')
+    for anim, ids in missing_actions.items():
+        print(f'no {anim} art:', ' '.join(sorted(ids)))
 
 
 if __name__ == '__main__':

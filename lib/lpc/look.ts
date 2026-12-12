@@ -3,7 +3,7 @@
 // LPC Spritesheet generator, teen body), cut by tools/lpc/build_wardrobe.py into one small sheet per
 // item (public/lpc/parts/) in the art's own colours, plus lib/lpc/wardrobe.json. Here the parts a kid
 // wears are recoloured and stacked into ONE sheet (so the clothes can never fall out of step with
-// the walk): 9 frames x 2 rows (front, right), each frame 48 x 60.
+// the walk): 14 frames x 3 rows (front walk, right walk, right actions), each frame 48 x 60.
 //
 // A look travels as a short string (the map shows it to other kids too): see encodeLook.
 import catalogJson from './wardrobe.json';
@@ -146,9 +146,14 @@ export const FRAME_W = 48;
 export const FRAME_H = 60;
 const CROP_X = 8; // the 64 px LPC frame, cut to the space any part ever uses
 const CROP_Y = 4;
-export const SHEET_COLS = 9;
-/** Frame numbers in the composed sheet: front idle 0, right walk 10..17 (idle side pose 9). */
-export const WALK_RIGHT = { first: 10, last: 17 };
+export const SHEET_COLS = 14;
+const SHEET_ROWS = 3;
+/** Frame numbers in the composed sheet: front idle 0; right idle 14, right walk 15..22. */
+export const WALK_RIGHT = { first: SHEET_COLS + 1, last: SHEET_COLS + 8 };
+/** The right-facing actions (row 3): slash 0-5 (axe, pickaxe) and thrust 0-7 (watering can,
+ *  shovel). Frame k of a tool's sheet (public/lpc/tools, tools/lpc/build_tools.py) goes with
+ *  action frame k. */
+export const ACTION = { slash: SHEET_COLS * 2, thrust: SHEET_COLS * 2 + 6 };
 
 const imgCache = new Map<string, Promise<HTMLImageElement>>();
 function loadImage(src: string): Promise<HTMLImageElement> {
@@ -197,15 +202,17 @@ function partsOf(look: Look): { src: string; map: Map<number, number>; z: number
     const map = recolourMap(item, colour, look);
     for (const L of item.layers) {
       const src = L.src ?? (L.variants ? (L.variants[colour] ?? Object.values(L.variants)[0]) : null);
-      if (src) out.push({ src, map, z: L.z, order });
+      if (src) out.push({ src: `${src}?v=${PARTS_VERSION}`, map, z: L.z, order });
     }
   });
   return out.sort((a, b) => a.z - b.z || a.order - b.order);
 }
 
+// Bumped when the parts' layout changes (v2: the action row), so no device draws an old copy.
+const PARTS_VERSION = 2;
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
-/** The kid's whole look as one sheet (9 x 2 frames of 48 x 60). Cached per look. */
+/** The kid's whole look as one sheet (14 x 3 frames of 48 x 60). Cached per look. */
 export function composeLook(look: Look): Promise<HTMLCanvasElement> {
   const key = encodeLook(look);
   let p = sheetCache.get(key);
@@ -213,7 +220,7 @@ export function composeLook(look: Look): Promise<HTMLCanvasElement> {
     p = (async () => {
       const parts = partsOf(look);
       const imgs = await Promise.all(parts.map(pt => loadImage(pt.src).catch(() => null)));
-      const W = SHEET_COLS * 64, H = 2 * 64;
+      const W = SHEET_COLS * 64, H = SHEET_ROWS * 64;
       const full = newCanvas(W, H);
       const ctx = full.getContext('2d', { willReadFrequently: true })!;
       const scratch = newCanvas(W, H);
@@ -235,9 +242,9 @@ export function composeLook(look: Look): Promise<HTMLCanvasElement> {
         ctx.drawImage(scratch, 0, 0);
       });
       // Cut every 64 px frame down to 48 x 60.
-      const out = newCanvas(SHEET_COLS * FRAME_W, 2 * FRAME_H);
+      const out = newCanvas(SHEET_COLS * FRAME_W, SHEET_ROWS * FRAME_H);
       const octx = out.getContext('2d')!;
-      for (let r = 0; r < 2; r++) {
+      for (let r = 0; r < SHEET_ROWS; r++) {
         for (let c = 0; c < SHEET_COLS; c++) {
           octx.drawImage(full, c * 64 + CROP_X, r * 64 + CROP_Y, FRAME_W, FRAME_H, c * FRAME_W, r * FRAME_H, FRAME_W, FRAME_H);
         }
