@@ -12,6 +12,7 @@ import { ActiveBattleMonster, type BattleQuestionProps } from '@/components/batt
 import { useLiveBattleInbox } from '@/hooks/useLiveBattleInbox';
 import BattleScreen from '@/components/monster/BattleScreen';
 import LiveBattleScreen from '@/components/LiveBattleScreen';
+import type { BattleMode } from '@/lib/battleMode';
 import { GuildView } from '@/components/monster/types';
 import type { BattleLogger } from '@/lib/battleLog';
 
@@ -50,6 +51,7 @@ interface BattleViewsProps {
   liveBattleSide: 'challenger' | 'opponent';
   liveBattleTeams: { mine: ActiveBattleMonster[]; opp: ActiveBattleMonster[] } | null;
   liveBattleBotAccuracy: number | undefined;
+  liveBattleMode: BattleMode;
   liveBattleInbox: LiveBattleInbox;
   showNotification: (msg: string) => void;
   onBattleWon: (kind: 'trainer' | 'sibling' | 'dummy') => void;
@@ -84,6 +86,7 @@ export default function BattleViews({
   liveBattleSide,
   liveBattleTeams,
   liveBattleBotAccuracy,
+  liveBattleMode,
   liveBattleInbox,
   showNotification,
   onBattleWon,
@@ -144,6 +147,7 @@ export default function BattleViews({
           myTeam={liveBattleTeams.mine}
           opponentTeam={liveBattleTeams.opp}
           botAccuracy={liveBattleBotAccuracy}
+          mode={liveBattleMode}
           questions={questions}
           gradingUserId={userId}
           inventory={inventory}
@@ -157,7 +161,9 @@ export default function BattleViews({
           }}
           onBattleEnd={(won) => {
             showNotification(won ? `🏆 Defeated ${liveBattleOpponent.name}!` : `💀 ${liveBattleOpponent.name} was too strong!`);
-            if (won) {
+            // Pure Battles earn nothing: no stats bump, no rewards to resync
+            // (the win itself is logged as a Pure win by resolve-live-battle).
+            if (won && liveBattleMode === 'smart') {
               onBattleWon('sibling');
               // Bot battles: no Edge Function ran, so skip onProgressSynced()
               // (there's no server-side gold credit to resync).

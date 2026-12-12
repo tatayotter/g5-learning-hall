@@ -163,10 +163,11 @@ function TopEntryCard({ entry, rank, badge, highlight, currentUserId, reactionCo
           onSent={onReactionSent}
         />
       </div>
-      <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 mb-4">
+      <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 mb-4">
         <StatChip label="Level" value={entry.level} />
         <StatChip label="Trainer Wins" value={entry.trainerBattlesWon} />
-        <StatChip label="Live Wins" value={entry.liveBattleWins} />
+        <StatChip label="🧠 Smart Wins" value={entry.liveBattleWins} />
+        <StatChip label="⚔️ Pure Wins" value={entry.pureBattleWins} />
         <StatChip label="Questions" value={entry.questionsAnswered} />
         <StatChip label="Curios" value={entry.monstersCollected} />
         <TopCurioChip topMonster={entry.topMonster} />
@@ -206,8 +207,12 @@ function RankRow({ entry, rank, currentUserId, reactionCounts, onReactionSent }:
           <p className="text-sm font-mono text-stone-800">{entry.trainerBattlesWon}</p>
         </div>
         <div>
-          <p className="text-xs text-stone-500">⚔️ Live</p>
+          <p className="text-xs text-stone-500">🧠 Smart</p>
           <p className="text-sm font-mono text-stone-800">{entry.liveBattleWins}</p>
+        </div>
+        <div>
+          <p className="text-xs text-stone-500">⚔️ Pure</p>
+          <p className="text-sm font-mono text-stone-800">{entry.pureBattleWins}</p>
         </div>
         <div>
           <p className="text-xs text-stone-500">❓ Qs</p>
@@ -368,7 +373,7 @@ export default function LeaderboardPanel({ userId }: { userId: string }) {
         emoji: '⭐',
         value: String(entry.score),
         label: 'Arena Score',
-        info: 'Score = Level×5 + Trainer Wins×10 + Live Battle Wins×25 + Questions Answered×1.',
+        info: 'Score = Level×5 + Trainer Wins×10 + Smart Battle Wins×25 + Pure Battle Wins×10 + Questions Answered×1.',
       }),
     },
     {

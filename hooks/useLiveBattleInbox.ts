@@ -11,6 +11,8 @@ export interface IncomingInvite {
   battleId: string;
   fromId: string;
   fromName: string;
+  // 'smart' | 'pure' (lib/battleMode.ts); missing from older clients = smart.
+  mode?: string;
 }
 
 export interface InviteResponse {
@@ -135,7 +137,7 @@ export function useLiveBattleInbox(userId: string, name: string, grade?: string)
 
     channel.on('broadcast', { event: 'invite' }, ({ payload }) => {
       if (!payload?.battleId || payload.toId !== userId) return;
-      setIncomingInvite({ battleId: payload.battleId, fromId: payload.fromId, fromName: payload.fromName });
+      setIncomingInvite({ battleId: payload.battleId, fromId: payload.fromId, fromName: payload.fromName, mode: payload.mode });
     });
 
     channel.on('broadcast', { event: 'invite_cancelled' }, ({ payload }) => {
@@ -161,7 +163,7 @@ export function useLiveBattleInbox(userId: string, name: string, grade?: string)
 
   // Sends an invite broadcast to the target player's own inbox channel —
   // this client isn't subscribed to it, so open a one-off channel just to send.
-  const sendInvite = async (toId: string, battleId: string) => {
+  const sendInvite = async (toId: string, battleId: string, mode: string = 'smart') => {
     const inboxChannel = supabase.channel(`player-inbox-${toId}`, { config: { broadcast: { self: false } } });
     await new Promise<void>(resolve => {
       inboxChannel.subscribe(status => {
@@ -171,7 +173,7 @@ export function useLiveBattleInbox(userId: string, name: string, grade?: string)
     await inboxChannel.send({
       type: 'broadcast',
       event: 'invite',
-      payload: { battleId, fromId: userId, fromName: name, toId },
+      payload: { battleId, fromId: userId, fromName: name, toId, mode },
     });
     supabase.removeChannel(inboxChannel);
   };

@@ -5,6 +5,7 @@
 import { supabase } from '@/lib/supabase';
 import type { ActiveBattleMonster } from '@/components/battle/shared';
 import { trackEvent } from '@/lib/analytics';
+import type { BattleMode } from '@/lib/battleMode';
 
 export type LiveBattleStatus =
   | 'pending_invite' | 'accepted' | 'declined' | 'in_progress'
@@ -33,6 +34,9 @@ export interface LiveBattleRow {
   ended_at: string | null;
   result_written_by: string | null;
   created_at: string;
+  // 'smart' (questions) or 'pure' (no questions). Missing on rows from before
+  // battle modes existed: treat as smart (lib/battleMode.ts battleModeOf).
+  mode?: BattleMode;
 }
 
 function channelNameFor(battleId: string): string {
@@ -47,6 +51,7 @@ export async function createInvite(
   opponentId: string,
   challengerTeam: ActiveBattleMonster[],
   opponentTeam: ActiveBattleMonster[],
+  mode: BattleMode = 'smart',
 ): Promise<LiveBattleRow | null> {
   const initialHp = (team: ActiveBattleMonster[]) =>
     Object.fromEntries(team.map((m, i) => [i, m.currentHp ?? m.maxHp]));
@@ -62,6 +67,9 @@ export async function createInvite(
       opponent_team: opponentTeam,
       challenger_hp: initialHp(challengerTeam),
       opponent_hp: initialHp(opponentTeam),
+      // Only sent for Pure: Smart is the column default, so a Smart challenge
+      // never depends on the battle-modes migration being live.
+      ...(mode === 'pure' ? { mode } : {}),
     })
     .select()
     .single();

@@ -24,7 +24,10 @@ export interface LeaderboardEntry {
   gold: number;
   questionsAnswered: number;
   trainerBattlesWon: number;
+  /** Smart Battle wins (live battles with questions; older live wins count here too). */
   liveBattleWins: number;
+  /** Pure Battle wins (no questions, lib/battleMode.ts). */
+  pureBattleWins: number;
   team: LeaderboardTeamMonster[];
   monstersCollected: number;
   topMonster: LeaderboardTeamMonster | null;
@@ -80,7 +83,7 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
     // with non-null-but-zeroed character_stats sorting as "latest".
     supabase.from('player_progress').select('user_id, level, gold').in('user_id', ids),
     supabase.from('user_completed_questions').select('user_id').eq('quest_type', MONSTER_ARENA_QUEST_TYPE).in('user_id', ids),
-    supabase.from('monster_battle_log').select('user_id, opponent').eq('result', 'win').in('user_id', ids),
+    supabase.from('monster_battle_log').select('user_id, opponent, battle_mode').eq('result', 'win').in('user_id', ids),
   ]);
 
   const defeatedByUser = new Map<string, number>();
@@ -142,10 +145,14 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
   // opponent was another known player — NPC trainers and wild encounters use
   // their own trainer/wild ids as `opponent`, which never collide with a
   // real user id, so this cleanly separates the two without a schema change.
+  // Smart and Pure wins are counted apart (lib/battleMode.ts); a win logged
+  // before battle modes existed (battle_mode null) was a question battle.
   const winsByUser = new Map<string, number>();
+  const pureWinsByUser = new Map<string, number>();
   (battleLogRes.data || []).forEach((row) => {
     if (!ids.includes(row.opponent)) return;
-    winsByUser.set(row.user_id, (winsByUser.get(row.user_id) || 0) + 1);
+    const bucket = (row as { battle_mode?: string | null }).battle_mode === 'pure' ? pureWinsByUser : winsByUser;
+    bucket.set(row.user_id, (bucket.get(row.user_id) || 0) + 1);
   });
 
   const entries: LeaderboardEntry[] = ids.map(id => {
@@ -154,11 +161,13 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
     const questionsAnswered = questionsByUser.get(id) || 0;
     const trainerBattlesWon = defeatedByUser.get(id) || 0;
     const liveBattleWins = winsByUser.get(id) || 0;
+    const pureBattleWins = pureWinsByUser.get(id) || 0;
     const monstersCollected = speciesByUser.get(id)?.size || 0;
     // Weighted so the two headline achievements (live battle wins, trainer
     // wins) matter most, with level and raw questions answered as a baseline
     // participation credit.
-    const score = stats.level * 5 + trainerBattlesWon * 10 + liveBattleWins * 25 + questionsAnswered;
+    // Pure wins earn no rewards, so they count for less than Smart wins.
+    const score = stats.level * 5 + trainerBattlesWon * 10 + liveBattleWins * 25 + pureBattleWins * 10 + questionsAnswered;
     return {
       userId: id,
       name: profile?.fullName ?? id,
@@ -170,6 +179,7 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
       questionsAnswered,
       trainerBattlesWon,
       liveBattleWins,
+      pureBattleWins,
       team: teamByUser.get(id) || [],
       monstersCollected,
       topMonster: topMonsterByUser.get(id) || null,
@@ -183,7 +193,7 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
   const now = new Date();
   const botEntries: LeaderboardEntry[] = BOT_PROFILES.map(bot => {
     const p = getBotProgress(bot, now);
-    const score = p.level * 5 + p.trainerBattlesWon * 10 + p.liveBattleWins * 25 + p.questionsAnswered;
+    const score = p.level * 5 + p.trainerBattlesWon * 10 + p.liveBattleWins * 25 + p.pureBattleWins * 10 + p.questionsAnswered;
     // Only show the team slots the bot has actually unlocked at their current level.
     const teamSize = teamSizeForLevel(p.level);
     const team: LeaderboardTeamMonster[] = botAllMonsterIds(bot).slice(0, teamSize).map(mId => ({
@@ -202,6 +212,7 @@ async function computeLeaderboard(): Promise<LeaderboardEntry[]> {
       questionsAnswered: p.questionsAnswered,
       trainerBattlesWon: p.trainerBattlesWon,
       liveBattleWins: p.liveBattleWins,
+      pureBattleWins: p.pureBattleWins,
       team,
       monstersCollected: p.monstersCollected,
       topMonster: team[0] ?? null,

@@ -98,14 +98,20 @@ Deno.serve(async (req: Request) => {
     if (winnerId) {
       const loserId = updated.challenger_id === winnerId ? updated.opponent_id : updated.challenger_id;
       const isSurrender = endReason === 'surrender';
-      const expReward = isSurrender ? SURRENDER_WIN_EXP : BASE_WIN_EXP;
+      // Pure Battles (no questions, lib/battleMode.ts) earn nothing: no Curio
+      // EXP, no gold. The mode was fixed when the challenge was sent (a DB
+      // trigger stops it changing), so it's read from the row, not the caller.
+      const isPure = updated.mode === 'pure';
+      const battleMode = isPure ? 'pure' : 'smart';
+      const modeName = isPure ? 'Pure Battle' : 'Smart Battle';
+      const expReward = isPure ? 0 : isSurrender ? SURRENDER_WIN_EXP : BASE_WIN_EXP;
 
       await admin.from('monster_battle_log').insert([
-        { user_id: winnerId, opponent: loserId, result: 'win', monster_exp_earned: expReward },
-        { user_id: loserId, opponent: winnerId, result: 'loss', monster_exp_earned: 0 },
+        { user_id: winnerId, opponent: loserId, result: 'win', monster_exp_earned: expReward, battle_mode: battleMode },
+        { user_id: loserId, opponent: winnerId, result: 'loss', monster_exp_earned: 0, battle_mode: battleMode },
       ]);
 
-      if (winnerMonsterId) {
+      if (winnerMonsterId && expReward > 0) {
         const { data: monsterRow } = await admin
           .from('user_monsters')
           .select('monster_exp')
@@ -121,7 +127,7 @@ Deno.serve(async (req: Request) => {
       }
 
       let goldReward = 0;
-      if (!isSurrender) {
+      if (!isSurrender && !isPure) {
         const { data: battleState } = await admin
           .from('user_battle_state')
           .select('last_pvp_win')
@@ -147,12 +153,14 @@ Deno.serve(async (req: Request) => {
         await admin.rpc('apply_progress_deltas', { p_user_id: winnerId, p_xp_delta: 0, p_gold_delta: goldReward });
       }
 
-      const winnerDesc = isSurrender
-        ? `⚔️ Live Battle vs ${loserId} — Won by surrender! +${expReward} Monster EXP`
-        : `⚔️ Live Battle vs ${loserId} — Victory! +${expReward} Monster EXP${goldReward > 0 ? ` +${goldReward} Gold` : ''}`;
+      const winnerDesc = isPure
+        ? `⚔️ ${modeName} vs ${loserId} — ${isSurrender ? 'Won by surrender!' : 'Victory!'}`
+        : isSurrender
+        ? `⚔️ ${modeName} vs ${loserId} — Won by surrender! +${expReward} Monster EXP`
+        : `⚔️ ${modeName} vs ${loserId} — Victory! +${expReward} Monster EXP${goldReward > 0 ? ` +${goldReward} Gold` : ''}`;
       const loserDesc = isSurrender
-        ? `🏳️ Live Battle vs ${winnerId} — Surrendered`
-        : `💀 Live Battle vs ${winnerId} — Defeated`;
+        ? `🏳️ ${modeName} vs ${winnerId} — Surrendered`
+        : `💀 ${modeName} vs ${winnerId} — Defeated`;
 
       await admin.from('player_log').insert({
         user_id: winnerId,
