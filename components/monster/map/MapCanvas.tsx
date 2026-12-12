@@ -13,8 +13,8 @@ import { useClientValue } from '@/hooks/useClientValue';
 import { coverArea } from '@/hooks/useStageScale';
 import { MapScaleContext, MapHudContext } from '@/components/MapStage';
 import { USERS, gradeToNumber } from '@/lib/userSession';
-import { lookSprite, botLook, encodeLook, starterLook } from '@/lib/lpc/look';
-import { lookFromPicture } from '@/lib/lpc/sets';
+import { lookSprite, encodeLook, starterLook } from '@/lib/lpc/look';
+import { botLookFor, lookFromPicture } from '@/lib/lpc/sets';
 import { GMBadge, MonsterImage } from '@/components/battle/shared';
 import { ELEMENT_ICON_SRC, type Element as CurioElement, type MonsterDef } from '@/lib/monsterConfig';
 import { REGIONS } from '@/lib/regions';
@@ -45,9 +45,9 @@ import { decodeTeam } from '@/lib/companions';
 
 // Everyone walks the map as an LPC hero (Rowil 2026-12-12: no more pictures): their Stylist look;
 // else the look their old bought picture became (lib/lpc/sets.ts); else the School base outfit.
-// Bots get a made-up outfit, the same every time.
-function spriteSrcFor(userId: string, isBot = false): string {
-  if (isBot) return lookSprite(botLook(userId));
+// Bots get a made-up outfit for their gender, the same every time.
+function spriteSrcFor(userId: string, isBot = false, gender: 'boy' | 'girl' = 'boy'): string {
+  if (isBot) return lookSprite(botLookFor(userId, gender));
   const profile = USERS[userId];
   if (profile?.look) return lookSprite(profile.look);
   const look = lookFromPicture(profile?.avatar) ?? starterLook(profile?.gender ?? 'boy');
@@ -452,7 +452,7 @@ export default function MapCanvas({
 
   useEffect(() => {
     const others: MapCanvasPlayer[] = Object.values(onlinePlayers).map(p => ({
-      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, !!p.userpic), team: decodeTeam(p.team),
+      id: p.userId, x: p.x, y: p.y, spriteSrc: spriteSrcFor(p.userId, !!p.userpic, p.gender), team: decodeTeam(p.team),
     }));
     const state: MapCanvasSyncState = {
       mapWidth,
