@@ -5,8 +5,9 @@
 import { useCallback, useEffect, useState } from 'react';
 import { MonsterImage, UserMonster } from '@/components/battle/shared';
 import { CaughtMonster } from '@/components/monster/types';
-import { MonsterDef, getOwnedMonsterDisplay, getScaledStats } from '@/lib/monsterConfig';
+import { MonsterDef, getOwnedMonsterDisplay } from '@/lib/monsterConfig';
 import MiniCurioCard from '@/components/monster/MiniCurioCard';
+import { getCurioPower } from '@/lib/curioPower';
 import { getQualityGlowClass } from '@/lib/curioQuality';
 import {
   MISSION_TIERS, MISSION_SLOT_LEVELS, MissionTier, CurioMission,
@@ -430,7 +431,7 @@ export default function MissionsPanel({
                           def={def}
                           level={um.monster_level}
                           quality={um.quality}
-                          hp={getScaledStats(def, um.monster_level, um.quality).hp}
+                          power={getCurioPower(def, um.monster_level, um.quality)}
                           note={busy === 'send' ? 'Sending…' : undefined}
                         />
                       </button>
