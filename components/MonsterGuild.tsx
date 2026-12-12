@@ -609,7 +609,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
   const teamForMap = encodeTeam(userMonsters
     .filter(m => m.slot !== null && displayMonsters[m.monster_id]?.element)
     .sort((a, b) => Number(b.slot === activeSlotForMap) - Number(a.slot === activeSlotForMap) || (a.slot ?? 0) - (b.slot ?? 0))
-    .map(m => ({ element: displayMonsters[m.monster_id].element, active: m.slot === activeSlotForMap })));
+    .map(m => ({ element: displayMonsters[m.monster_id].element, active: m.slot === activeSlotForMap, legendary: !!displayMonsters[m.monster_id].isLegendary })));
   const mapPresence = useMapPresence(
     userId,
     selfProfileForMap?.name || userId,

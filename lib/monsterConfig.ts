@@ -1214,7 +1214,8 @@ export const BATTLE_CONSTANTS = {
   // turns the buff waits around to be consumed by a perfect answer before it
   // expires unused.
   BLESSED_DURATION_TURNS:        3,
-  PLAYER_LEVEL_FOR_SLOT: { 1: 5, 2: 10, 3: 15 } as Record<1|2|3, number>,
+  // Five team slots (Rowil 2026-12-12; was three): a new one every 5 player levels.
+  PLAYER_LEVEL_FOR_SLOT: { 1: 5, 2: 10, 3: 15, 4: 20, 5: 25 } as Record<number, number>,
   // +8%/level over the monster\'s level-1 base stats, so a Lv.25 monster (the
   // highest-level NPC trainer) hits roughly 2.9x as hard/tanky as a fresh catch.
   STAT_GROWTH_PER_LEVEL:      0.08,
@@ -1533,7 +1534,12 @@ export function calculateDamage(
   return Math.round(damage);
 }
 
+/** The team's slots, in order (user_monsters.slot; the DB allows the same five). */
+export const TEAM_SLOTS = [1, 2, 3, 4, 5] as const;
+
 export function getUnlockedMonsterSlots(playerLevel: number): number {
+  if (playerLevel >= 25) return 5;
+  if (playerLevel >= 20) return 4;
   if (playerLevel >= 15) return 3;
   if (playerLevel >= 10) return 2;
   if (playerLevel >= 5)  return 1;

@@ -400,9 +400,9 @@ function GrowthSection() {
         </Fact>
         <Fact
           label="Team slots"
-          value={`Slot 2 at Lv.${BATTLE_CONSTANTS.PLAYER_LEVEL_FOR_SLOT[2]}, Slot 3 at Lv.${BATTLE_CONSTANTS.PLAYER_LEVEL_FOR_SLOT[3]}`}
+          value={[2, 3, 4, 5].map(s => `Slot ${s} at Lv.${BATTLE_CONSTANTS.PLAYER_LEVEL_FOR_SLOT[s]}`).join(', ')}
         >
-          You start with 1 active team slot and unlock 2 more as your player level rises.
+          You start with 1 team slot and unlock 4 more as your player level rises.
         </Fact>
       </div>
     </div>
