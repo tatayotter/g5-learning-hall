@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { needsConnection } from '@/lib/offlineReads';
 import {
   ALL_MONSTERS, BATTLE_CONSTANTS, MonsterDef, Skill, SKILLS,
-  getUnlockedMonsterSlots, getScaledStats, getEquippedSkills,
+  getUnlockedMonsterSlots, TEAM_SLOTS, getScaledStats, getEquippedSkills,
   getGraduatedMonsterDisplay, getOwnedMonsterDisplay, getMaxGraduationTier, GRADUATION_LEVEL_REQUIREMENT,
   getMonsterLevel, getAvailableSkillTiers,
 } from '@/lib/monsterConfig';
@@ -683,7 +683,7 @@ export default function TeamPanel({
 
       {/* Team slots as card thumbnails; tapping one opens its full card. */}
       <div className="grid grid-cols-3 gap-3 sm:max-w-md">
-        {[1, 2, 3].map(slot => {
+        {TEAM_SLOTS.map(slot => {
           const monster = userMonsters.find(m => m.slot === slot);
           const isUnlocked = slot <= unlockedSlots || !!monster;
           const def = monster ? getOwnedMonsterDisplay(monsterDisplay[monster.monster_id], monster.graduation_tier) : null;
@@ -712,7 +712,7 @@ export default function TeamPanel({
             >
               <span className="text-2xl" aria-hidden>{isUnlocked ? '＋' : '🔒'}</span>
               <p className="text-[11px] font-bold text-[#6b4820] leading-tight mt-1">
-                {isUnlocked ? `Slot ${slot} is empty` : `Unlocks at player Lv.${BATTLE_CONSTANTS.PLAYER_LEVEL_FOR_SLOT[slot as 1|2|3]}`}
+                {isUnlocked ? `Slot ${slot} is empty` : `Unlocks at player Lv.${BATTLE_CONSTANTS.PLAYER_LEVEL_FOR_SLOT[slot]}`}
               </p>
             </div>
           );
@@ -720,7 +720,7 @@ export default function TeamPanel({
       </div>
 
       {/* An open slot lists the bench curios that can fill it. */}
-      {[1, 2, 3].map(slot => {
+      {TEAM_SLOTS.map(slot => {
         const isOpen = slot <= unlockedSlots && !userMonsters.some(m => m.slot === slot);
         if (!isOpen) return null;
         return (
@@ -768,7 +768,7 @@ export default function TeamPanel({
       />
       </div>
 
-      {/* Everything not currently sitting in slot 1-3: monsters already owned but
+      {/* Everything not currently sitting in slot 1-5: monsters already owned but
           benched (slot IS NULL — displaced teammates, guild-reward familiars) and
           rare wild catches waiting to join for the first time. This has to be an
           always-visible section: the per-slot "choose a curio" list above only
@@ -779,7 +779,7 @@ export default function TeamPanel({
         // The slot picker for whichever bench/inbox card's "Move to Team" is open.
         const slotPicker = (onPick: (slot: number) => void) => (
           <div className="col-span-full p-3 rounded-xl border border-cyan-200 bg-cyan-50 flex flex-wrap gap-2">
-            {[1, 2, 3].map(slot => {
+            {TEAM_SLOTS.map(slot => {
               const existing = userMonsters.find(m => m.slot === slot);
               const isUnlocked = slot <= unlockedSlots || !!existing;
               if (!isUnlocked) return null;

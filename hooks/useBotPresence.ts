@@ -73,7 +73,7 @@ export function useBotPresence(): Record<string, OnlinePlayer> {
             y: positions[b.id]?.y ?? b.homeY,
             userpic: b.userpic,
             grade: b.grade,
-            team: botTeam(b.id),
+            team: botTeam(b),
           } satisfies OnlinePlayer,
         ]),
       ),
