@@ -16,7 +16,7 @@ import type { Element } from '@/lib/monsterConfig';
 
 const UNIT = 32;
 const COLOR: Record<Element, WispColor> = {
-  fire: 'fire', water: 'water', leaf: 'leaf', storm: 'storm', shadow: 'shadow', light: 'gold',
+  fire: 'fire', water: 'water', leaf: 'leaf', storm: 'storm', shadow: 'shadow', light: 'light',
 };
 
 export interface Companion { element: Element; active: boolean }
@@ -49,7 +49,7 @@ export default class CompanionWisps {
     this.key = key;
     const old = this.wisps;
     this.wisps = list.map((c, i) => {
-      const color = COLOR[c.element] ?? 'gold';
+      const color = COLOR[c.element] ?? 'light';
       const prev = old[i];
       const glow = this.scene.add.image(prev?.x ?? 0, prev?.y ?? 0, `critter:glow_${color}`)
         .setBlendMode(Phaser.BlendModes.ADD).setDepth(GLOW_DEPTH).setVisible(false);
