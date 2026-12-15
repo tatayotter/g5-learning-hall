@@ -32,6 +32,7 @@ interface Wisp {
   glow: Phaser.GameObjects.Image;
   rainbow: { halo: Phaser.GameObjects.Image; sparks: Phaser.GameObjects.Image[] } | null; // legendary
   x: number; y: number; // where it floats, in tiles on the map (its height above the ground included)
+  lift: number; // its height above the ground, tiles
   phase: number;
   speed: number; // how quickly it catches up (per second)
 }
@@ -89,7 +90,7 @@ export default class CompanionWisps {
         halo: this.scene.add.image(0, 0, 'companion:halo').setBlendMode(Phaser.BlendModes.ADD).setDepth(GLOW_DEPTH).setVisible(false),
         sparks: [0, 1, 2].map(() => this.scene.add.image(0, 0, 'companion:spark').setBlendMode(Phaser.BlendModes.ADD).setDepth(GLOW_DEPTH + 0.01).setVisible(false)),
       } : null;
-      return { color, active: c.active, img, glow, rainbow, x: prev?.x ?? NaN, y: prev?.y ?? NaN, phase: i * 1.9 + Math.random(), speed: 3.2 + i * 0.7 + Math.random() * 0.5 };
+      return { color, active: c.active, img, glow, rainbow, x: prev?.x ?? NaN, y: prev?.y ?? NaN, lift: 0.78, phase: i * 1.9 + Math.random(), speed: 3.2 + i * 0.7 + Math.random() * 0.5 };
     });
     for (const w of old) this.drop(w);
   }
@@ -98,6 +99,18 @@ export default class CompanionWisps {
     w.img.destroy(); w.glow.destroy();
     w.rainbow?.halo.destroy();
     w.rainbow?.sparks.forEach(s => s.destroy());
+  }
+
+  // Map combat (blots.ts): where the leader flies while it dashes at a Blot (tiles, lift included).
+  private pin: { x: number; y: number } | null = null;
+  pinActive(p: { x: number; y: number } | null) { this.pin = p; }
+
+  /** The leader wisp in world pixels: its body, and the ground under it (map combat shoots from here). */
+  activeSpot(t: Transform): { x: number; y: number; groundY: number } | null {
+    const w = this.wisps.find(q => q.active) ?? this.wisps[0];
+    if (!w || Number.isNaN(w.x) || !w.img.visible) return null;
+    const px = t.tileW / UNIT;
+    return { x: t.offsetX + w.x * t.tileW, y: t.offsetY + w.y * t.tileH - 3 * px, groundY: t.offsetY + (w.y + w.lift) * t.tileH };
   }
 
   /** Each frame, once the kid has moved. feet: the kid's shadow (world px); depth: the kid's sprite. */
@@ -137,8 +150,10 @@ export default class CompanionWisps {
       const gx = ox * (1 - moving) + (-hx * back - hy * side) * moving;
       const gz = oz * (1 - moving) + (-hy * back + hx * side) * moving;
       const lift = 0.78 + (this.still ? 0 : Math.sin(time / 420 + w.phase * 2) * 0.07);
-      const tx = fx + gx, ty = fy + gz - lift;
-      if (Number.isNaN(w.x) || this.still) { w.x = tx; w.y = ty; }
+      let tx = fx + gx, ty = fy + gz - lift;
+      w.lift = lift;
+      if (w.active && this.pin) { tx = this.pin.x; ty = this.pin.y; }
+      if (Number.isNaN(w.x) || this.still || (w.active && this.pin)) { w.x = tx; w.y = ty; }
       else {
         const k = 1 - Math.exp(-sec * w.speed);
         w.x += (tx - w.x) * k;

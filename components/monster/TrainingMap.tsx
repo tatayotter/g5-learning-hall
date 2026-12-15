@@ -31,6 +31,10 @@ import CraftPanel from '@/components/monster/map/panels/CraftPanel';
 import ForgetfulPanel from '@/components/monster/map/panels/ForgetfulPanel';
 import { FORGETFUL_ID, forgetfulAllowedOn, forgetfulHello, rollForgetful } from '@/lib/forgetful';
 import GamePopup from '@/components/game/GamePopup';
+import CombatHud, { SWAP_COOLDOWN_MS, type CombatTeamFace } from '@/components/monster/map/CombatHud';
+import { hasBlots, type CombatCurio } from '@/lib/mapCombat';
+import type { CombatHud as CombatHudState } from '@/lib/phaserMap/blots';
+import type { MapCombatState } from '@/lib/phaserMap/TrainingMapScene';
 import { MonsterImage } from '@/components/battle/shared';
 import CampFeed from '@/components/monster/map/panels/CampFeed';
 import { bondHeartsNow, recipeById, type StationId } from '@/lib/craftingConfig';
@@ -292,7 +296,11 @@ export default function TrainingMap({
 }: TrainingMapProps) {
   const offline = useIsOffline();
   // A page open over the map locks walking like any panel on the map does.
-  const movementLocked = movementLockedProp || !!paused;
+  // Map combat (preview only): the kid can't walk while knocked out.
+  // (Where it happened: waking in town, or leaving any other way, ends it.)
+  const [koRegion, setKoRegion] = useState<string | null>(null);
+  const knockedOut = koRegion !== null && koRegion === (regionId ?? 'ledgers_heart');
+  const movementLocked = movementLockedProp || !!paused || knockedOut;
   // Wild veggies and trees (garden switch): plants to pick, trees to chop, and their stacks in the bag.
   const gardenRegion = regionId ?? 'ledgers_heart';
   // Trees on today's map (lib/mapNature.ts), once it has loaded.
@@ -904,11 +912,62 @@ export default function TrainingMap({
   });
   // The team, floating around the kid on the map as wisps of each curio's element (active first).
   const activeSlot = battleState.active_monster_slot;
+  // Map combat, step 1 (preview builds only, never learninghallph.com): ?blots (remembered for
+  // the tab) brings Blots to the wild maps and Ledger's Heart; the leader wisp fights them.
+  const [blotsTest] = useState(() => {
+    if (typeof window === 'undefined' || process.env.NEXT_PUBLIC_VERCEL_ENV === 'production' || window.location.hostname.endsWith('learninghallph.com')) return false;
+    try {
+      if (new URLSearchParams(window.location.search).has('blots')) sessionStorage.setItem('blots', '1');
+      return !!sessionStorage.getItem('blots');
+    } catch { return new URLSearchParams(window.location.search).has('blots'); }
+  });
+  const combatRegion = regionId ?? 'ledgers_heart';
+  const combatOn = blotsTest && hasBlots(combatRegion);
+  // The same team as the wisps, in the same order (battle leader first).
+  const combatTeam = useMemo(() => userMonsters
+    .filter(m => m.slot !== null && !missionAway.has(m.id) && monsterDisplay[m.monster_id]?.element)
+    .sort((a, b) => Number(b.slot === activeSlot) - Number(a.slot === activeSlot) || (a.slot ?? 0) - (b.slot ?? 0))
+    .map(m => {
+      const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier) ?? monsterDisplay[m.monster_id];
+      return { id: m.id, name: m.nickname || shown.name, element: shown.element, level: m.monster_level, monster: shown, legendary: !!shown.isLegendary } as CombatTeamFace & { legendary: boolean };
+    }), [userMonsters, missionAway, monsterDisplay, activeSlot]);
+  // The map leader is the map's own pick (the battle leader doesn't change).
+  const [mapLeaderId, setMapLeaderId] = useState<string | null>(null);
+  const [swapAt, setSwapAt] = useState(0);
+  const mapLeader = Math.max(0, combatTeam.findIndex(c => c.id === mapLeaderId));
+  const [attacksOn, setAttacksOn] = useState(true);
+  const [combatHud, setCombatHud] = useState<CombatHudState | null>(null);
+  const [wakeN, setWakeN] = useState(0);
+  const [testKoN, setTestKoN] = useState(0);
+  const pickLeader = useCallback((i: number) => {
+    if (Date.now() - swapAt < SWAP_COOLDOWN_MS) return;
+    const c = combatTeam[i];
+    if (!c) return;
+    setMapLeaderId(c.id);
+    setSwapAt(Date.now());
+  }, [combatTeam, swapAt]);
+  const toggleAttacks = useCallback(() => setAttacksOn(v => !v), []);
+  const wakeUp = useCallback(() => {
+    setKoRegion(null);
+    setWakeN(n => n + 1);
+    if (combatRegion !== 'town') onEnterRegion?.('town');
+  }, [combatRegion, onEnterRegion]);
+  const combatConfigKey = JSON.stringify([combatRegion, playerLevel, combatTeam.map(c => [c.element, c.level, c.legendary]), mapLeader, attacksOn]);
+  const combatConfig = useMemo(() => ({
+    regionId: combatRegion,
+    regionElement: (combatRegion === 'ledgers_heart' ? 'all' : (REGIONS[combatRegion]?.element ?? 'all')) as CombatCurio['element'] | 'all',
+    kidLevel: playerLevel,
+    team: combatTeam.map(c => ({ element: c.element, level: c.level, legendary: c.legendary, name: c.name })),
+    leader: mapLeader,
+    attacksOn,
+    quickStart: true,
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }), [combatConfigKey]);
   const companions = useMemo(() => userMonsters
     .filter(m => m.slot !== null && !missionAway.has(m.id) && monsterDisplay[m.monster_id]?.element)
     .sort((a, b) => Number(b.slot === activeSlot) - Number(a.slot === activeSlot) || (a.slot ?? 0) - (b.slot ?? 0))
-    .map(m => ({ element: monsterDisplay[m.monster_id].element, active: m.slot === activeSlot, legendary: !!monsterDisplay[m.monster_id].isLegendary })),
-  [userMonsters, missionAway, monsterDisplay, activeSlot]);
+    .map(m => ({ element: monsterDisplay[m.monster_id].element, active: combatOn && mapLeaderId ? m.id === mapLeaderId : m.slot === activeSlot, legendary: !!monsterDisplay[m.monster_id].isLegendary })),
+  [userMonsters, missionAway, monsterDisplay, activeSlot, combatOn, mapLeaderId]);
   const islandCurioList = useMemo(() => (campBuilt ? userMonsters.filter(m => !missionAway.has(m.id)) : []), [campBuilt, userMonsters, missionAway]);
   const curioName = useCallback((m: UserMonster) => {
     const shown = getOwnedMonsterDisplay(monsterDisplay[m.monster_id], m.graduation_tier);
@@ -1385,6 +1444,11 @@ export default function TrainingMap({
     return !!t && t.type !== 'wall' && !(recyclerTile && recyclerTile.x === x && recyclerTile.y === y)
       && !hideout.blocked.some(b => b.x === x && b.y === y);
   }, [map, recyclerTile, hideout.blocked]);
+  // Map combat (preview only): what the Phaser layer needs, and the commands it takes (wake, test KO).
+  const onCombatKo = useCallback(() => setKoRegion(combatRegion), [combatRegion]);
+  const combat: MapCombatState | null = useMemo(() => (combatOn && combatTeam.length ? {
+    config: combatConfig, canWalk, onHud: setCombatHud, onKnockedOut: onCombatKo, wake: wakeN, testKo: testKoN,
+  } : null), [combatOn, combatTeam.length, combatConfig, canWalk, onCombatKo, wakeN, testKoN]);
   const walkToExit = useCallback((g: (typeof exitGroups)[number]) => {
     const goals = g.tiles.filter(t => canWalk(t.x, t.y));
     contMove.walkTo(goals, () => {
@@ -1682,6 +1746,20 @@ export default function TrainingMap({
       {/* Taps on the map walk there; on a phone, a press-and-drag anywhere on the map shows a
           joystick under the finger (hidden otherwise). See FloatingJoystick.tsx. */}
       <FloatingJoystick disabled={controlsDisabled} setStick={contMove.setStick} />
+      {combat && (
+        <CombatHud
+          hud={combatHud}
+          team={combatTeam}
+          leader={mapLeader}
+          onPickLeader={pickLeader}
+          swapAt={swapAt}
+          attacksOn={attacksOn}
+          onToggleAttacks={toggleAttacks}
+          knockedOut={knockedOut}
+          onWake={wakeUp}
+          onTestKnockOut={() => setTestKoN(n => n + 1)}
+        />
+      )}
       {sceneBackground && <MapCanvas
         mapWidth={activeRegion.mapWidth}
         mapHeight={activeRegion.mapHeight}
@@ -1703,6 +1781,7 @@ export default function TrainingMap({
         scrollMarkers={scrolls}
         scrollFates={scrollFates}
         companions={companions}
+        combat={combat}
         curioMarker={activeCurio && curioPos ? { ...curioPos, monsterDef: monsterDisplay[activeCurio.monsterId], quality: activeCurio.quality } : null}
         trainerMarker={activeMapTrainer ? { id: activeMapTrainer.id, x: activeMapTrainer.x, y: activeMapTrainer.y, emoji: activeMapTrainer.emoji, name: activeMapTrainer.name, spriteOverride: activeMapTrainer.spriteOverride } : null}
         trashItems={trashItems}
