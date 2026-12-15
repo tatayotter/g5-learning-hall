@@ -133,7 +133,7 @@ export const FRAME_H = 60;
 const CROP_X = 8; // the 64 px LPC frame, cut to the space any part ever uses
 const CROP_Y = 4;
 export const SHEET_COLS = 14;
-const SHEET_ROWS = 7;
+const SHEET_ROWS = 10;
 /** Frame numbers in the composed sheet: each walk is its row's frames 1-8, frame 0 standing. */
 export const WALK_DOWN = { idle: 0, first: 1, last: 8 };
 export const WALK_RIGHT = { idle: SHEET_COLS, first: SHEET_COLS + 1, last: SHEET_COLS + 8 };
@@ -151,6 +151,17 @@ export function runsSideways(look: Look): boolean {
  *  shovel). Frame k of a tool's sheet (public/lpc/tools, tools/lpc/build_tools.py) goes with
  *  action frame k. */
 export const ACTION = { slash: SHEET_COLS * 2, thrust: SHEET_COLS * 2 + 6 };
+/** The special moves, facing the viewer (rows 7-9, tools/lpc/build_wardrobe.py MOVES): first frame
+ *  and frame count of each. cast: fire/light specials, thrust: water, jump: leaf, armsUp: storm,
+ *  swing: shadow, fall: knocked out (ends lying down). Not played anywhere yet. */
+export const MOVE = {
+  cast: { first: SHEET_COLS * 7, frames: 7 },
+  fall: { first: SHEET_COLS * 7 + 7, frames: 6 },
+  thrust: { first: SHEET_COLS * 8, frames: 8 },
+  swing: { first: SHEET_COLS * 8 + 8, frames: 6 },
+  jump: { first: SHEET_COLS * 9, frames: 5 },
+  armsUp: { first: SHEET_COLS * 9 + 5, frames: 3 },
+} as const;
 
 const imgCache = new Map<string, Promise<HTMLImageElement>>();
 function loadImage(src: string): Promise<HTMLImageElement> {
@@ -205,12 +216,12 @@ function partsOf(look: Look): { src: string; map: Map<number, number>; z: number
   return out.sort((a, b) => a.z - b.z || a.order - b.order);
 }
 
-// Bumped when the parts' layout changes (v2: the action row, v3: back walk and run), so no device
-// draws an old copy.
-const PARTS_VERSION = 5;
+// Bumped when the parts' layout changes (v2: the action row, v3: back walk and run, v6: special
+// moves), so no device draws an old copy.
+const PARTS_VERSION = 6;
 const sheetCache = new Map<string, Promise<HTMLCanvasElement>>();
 
-/** The kid's whole look as one sheet (14 x 7 frames of 48 x 60). Cached per look. */
+/** The kid's whole look as one sheet (14 x 10 frames of 48 x 60). Cached per look. */
 export function composeLook(look: Look): Promise<HTMLCanvasElement> {
   const key = encodeLook(look);
   let p = sheetCache.get(key);
