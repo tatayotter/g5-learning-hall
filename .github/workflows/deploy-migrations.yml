@@ -26,7 +26,13 @@ name: Deploy database migrations
     paths:
       - "supabase/migrations/**"
       - "supabase/config.toml"
-  workflow_dispatch: {}
+      - "supabase/functions/**"
+  workflow_dispatch:
+    inputs:
+      functions:
+        description: "Edge Functions to deploy after the migrations (space-separated folder names under supabase/functions)"
+        required: false
+        default: ""
 
 jobs:
   test:
@@ -80,6 +86,9 @@ jobs:
     environment: supabase-production
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Enough history to see which Edge Functions this push changed.
+          fetch-depth: 0
 
       - uses: supabase/setup-cli@v1
         with:
@@ -101,3 +110,36 @@ jobs:
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+
+      # Edge Functions go out AFTER the migrations, in the same approved run, because a function
+      # can depend on a column a migration adds (e.g. resolve-live-battle writes
+      # monster_battle_log.battle_mode). Only functions this push changed are deployed (or the
+      # ones named when the workflow is run by hand): the other functions in prod were deployed by
+      # hand over time and aren't guaranteed to match the repo, so they're left alone.
+      - name: Deploy changed Edge Functions
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          INPUT_FUNCTIONS: ${{ github.event.inputs.functions }}
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            fns="$INPUT_FUNCTIONS"
+          elif [ -n "$BEFORE_SHA" ] && git cat-file -e "$BEFORE_SHA" 2>/dev/null; then
+            fns=$(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- supabase/functions \
+              | awk -F/ 'NF > 3 && $3 != "_shared" { print $3 }' | sort -u | tr '\n' ' ')
+          else
+            fns=""
+          fi
+          if [ -z "${fns// /}" ]; then
+            echo "No Edge Functions to deploy."
+            exit 0
+          fi
+          for fn in $fns; do
+            case "$fn" in *[!A-Za-z0-9_-]*) echo "::error::Bad function name: $fn"; exit 1;; esac
+            if [ ! -f "supabase/functions/$fn/index.ts" ]; then
+              echo "Skipping $fn (no index.ts, probably deleted)."
+              continue
+            fi
+            echo "Deploying $fn"
+            supabase functions deploy "$fn" --project-ref rsiupmbfhqtihmtahccg --use-api
+          done
