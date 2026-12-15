@@ -18,7 +18,7 @@ import { resolveBattle } from '@/lib/liveBattle';
 import { ActiveBattleMonster, BattleBeat, BattleQuestionModal, type BattleQuestionProps, runBattleBeats, resolveItemEffect, getSkillSlotLock, useSkipForGold } from '@/components/battle/shared';
 import BattleStage, { ActionTile, PlaceholderTile, type BattleStageMonster, makeStageAction } from '@/components/battle/BattleStage';
 import { attackClassHits } from '@/lib/attackClasses';
-import { curioSpriteUrl } from '@/components/battle/BattleCanvas';
+import { curioSpriteUrl, type PowerRollSignal } from '@/components/battle/BattleCanvas';
 import type { CoinTossState } from '@/components/battle/CoinToss';
 import { COIN_TOSS_BANNER, coinTossResultText } from '@/lib/coinToss';
 import { BATTLE_INTRO_READY_AUTOSTART_MS } from '@/lib/battleIntro';
@@ -122,6 +122,7 @@ export default function LiveBattleScreen({
   const [myAction, setMyAction] = useState<BattleStageMonster['action']>(null);
   const [oppAction, setOppAction] = useState<BattleStageMonster['action']>(null);
   const [coinToss, setCoinToss] = useState<CoinTossState | null>(null);
+  const [powerRoll, setPowerRoll] = useState<PowerRollSignal | null>(null);
   // Set to the round number once that round's attack beats have finished
   // playing — gates auto-advance/KO handling so they don't fire mid-sequence
   // while a beat's 2s window is still on screen.
@@ -426,6 +427,27 @@ export default function LiveBattleScreen({
         },
       };
       beats = [coinBeat, ...beats];
+    }
+
+    // Pure Battle: both sides' Power Rolls play first, as one dramatic beat
+    // (dice spin over each attacker and land on the result). Only for an
+    // attack that actually happens.
+    if (isPure) {
+      const myRolls = lastOutcome.myPowerTier && !lastOutcome.myParalyzed && !myCancelled
+        ? { tier: lastOutcome.myPowerTier, focus: lastOutcome.myFocus } : null;
+      const oppRolls = lastOutcome.oppPowerTier && !lastOutcome.opponentParalyzed && !oppCancelled
+        ? { tier: lastOutcome.oppPowerTier, focus: lastOutcome.oppFocus } : null;
+      if (myRolls || oppRolls) {
+        const rollBeat: BattleBeat = {
+          actor: 'player',
+          message: '🎲 Power Roll!',
+          iconSrc: null,
+          damage: null,
+          missed: false,
+          apply: () => setPowerRoll({ key: Date.now(), left: myRolls, right: oppRolls }),
+        };
+        beats = [rollBeat, ...beats];
+      }
     }
 
     runBattleBeats(
@@ -977,6 +999,7 @@ export default function LiveBattleScreen({
       leftName={myDisplayName}
       rightName={opponentName}
       coinToss={coinToss}
+      powerRoll={powerRoll}
       // Round clock is shared — the intro's Ready button counts down and
       // starts on its own (round 1 is extended to cover it).
       // Untimed (battle training): no clock, so the kid taps Ready themselves.

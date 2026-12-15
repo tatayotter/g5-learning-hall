@@ -25,6 +25,14 @@ function toStageMonster(mon: BattleStageMonster): StageMonster {
   };
 }
 
+// One Pure Battle Power Roll beat: which sides rolled what (null = that side
+// didn't attack). A new key plays it.
+export interface PowerRollSignal {
+  key: number;
+  left: { tier: 'weak' | 'solid' | 'critical'; focus: number } | null;
+  right: { tier: 'weak' | 'solid' | 'critical'; focus: number } | null;
+}
+
 export function curioSpriteUrl(def: { id: string; spriteId?: string }): string {
   return `/monsters/${def.spriteId ?? def.id}.webp`;
 }
@@ -69,7 +77,7 @@ function resolveBungeeFamily(): string {
 // into the scene as soon as it exists, then `onAssetsReady` fires. Curios
 // aren't placed on stage until `ready` — so their entrance animations play
 // right as the intro lifts, not hidden behind it.
-export default function BattleCanvas({ leftMon, rightMon, layout = 'landscape', ready = true, preloadUrls, onAssetsReady, onPlayerHurt }: {
+export default function BattleCanvas({ leftMon, rightMon, layout = 'landscape', ready = true, preloadUrls, onAssetsReady, onPlayerHurt, powerRoll }: {
   leftMon: BattleStageMonster;
   rightMon: BattleStageMonster;
   layout?: StageLayout;
@@ -78,6 +86,7 @@ export default function BattleCanvas({ leftMon, rightMon, layout = 'landscape', 
   onAssetsReady?: () => void;
   // See BattleStageScene.onPlayerHurt.
   onPlayerHurt?: (fraction: number, knockout: boolean) => void;
+  powerRoll?: PowerRollSignal | null;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
   // Phaser couldn't be loaded even after retries: show the curios as plain
@@ -197,6 +206,14 @@ export default function BattleCanvas({ leftMon, rightMon, layout = 'landscape', 
   useAnimSignal('right', rightMon.animClassName, sceneRef);
   useDamageSignal('left', leftMon.damagePopup, leftMon.maxHp, sceneRef);
   useDamageSignal('right', rightMon.damagePopup, rightMon.maxHp, sceneRef);
+
+  const rollKey = powerRoll?.key;
+  useEffect(() => {
+    if (!powerRoll) return;
+    if (powerRoll.left) sceneRef.current?.powerRoll('left', powerRoll.left.tier, powerRoll.left.focus);
+    if (powerRoll.right) sceneRef.current?.powerRoll('right', powerRoll.right.tier, powerRoll.right.focus);
+    // Keyed on the roll's key: one roll per beat.
+  }, [rollKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div ref={containerRef} aria-hidden className="absolute inset-0 pointer-events-none">
