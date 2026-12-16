@@ -93,8 +93,8 @@ export function blotLevelRange(regionId: string): [number, number] {
 /** Where Blots can appear: wild maps and Ledger's Heart, never town or the Hideout. */
 export const hasBlots = (regionId: string) => regionId !== 'town' && regionId !== 'hideout';
 
-export type BlotKind = 'plain' | 'spitter' | 'splitter' | 'brute';
-export const KIND_NAME: Record<BlotKind, string> = { plain: 'Blot', spitter: 'Spitter', splitter: 'Splitter', brute: 'Ink Brute' };
+export type BlotKind = 'plain' | 'spitter' | 'splitter' | 'sneaky' | 'brute';
+export const KIND_NAME: Record<BlotKind, string> = { plain: 'Blot', spitter: 'Spitter', splitter: 'Splitter', sneaky: 'Sneaky Blot', brute: 'Ink Brute' };
 
 export const EL_NAME: Record<Element, string> = { fire: 'Fire', water: 'Water', leaf: 'Leaf', storm: 'Storm', shadow: 'Shadow', light: 'Light' };
 

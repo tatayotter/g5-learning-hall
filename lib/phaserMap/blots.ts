@@ -367,7 +367,7 @@ interface Thorn { x: number; y: number; t0: number; r: number; vines: { a: numbe
 interface Bolt { pts: { x: number; y: number }[]; br: { x: number; y: number }[][]; t0: number; x: number; y: number }
 
 // ── the fight ─────────────────────────────────────────────────────────────
-type BState = 'spawn' | 'idle' | 'wander' | 'return' | 'flee' | 'alert' | 'chase' | 'lost' | 'attack' | 'spit' | 'dead';
+type BState = 'hidden' | 'spawn' | 'idle' | 'wander' | 'return' | 'flee' | 'alert' | 'chase' | 'lost' | 'attack' | 'spit' | 'dead';
 interface Hop { fx: number; fy: number; tx: number; ty: number; t0: number; dur: number; h: number; landed?: boolean }
 interface Blot {
   kind: BlotKind; el: Element; child: boolean; tier: number; type: BodyType; T: Tier; lv: number; bump: number;
@@ -378,7 +378,7 @@ interface Blot {
   blinkAt: number; blinkUntil: number; mark: { c: HTMLCanvasElement; t0: number } | null; phase: number; cool: number; lostAt: number;
   inflate: number; shiver: number; charge: number; lean: number; spat: boolean; hopA: number | null;
   atk: { fx: number; fy: number; tx: number; ty: number; hit?: boolean; bx?: number; by?: number; ex?: number; ey?: number } | null;
-  stunUntil: number; stunKind: 'stun' | 'root'; slowUntil: number; prickAt?: number; strongAt: number; dripAt: number; angryAfter: boolean;
+  stunUntil: number; stunKind: 'stun' | 'root'; slowUntil: number; prickAt?: number; jumpOut?: number; strongAt: number; dripAt: number; angryAfter: boolean;
 }
 interface Part { k: 'goo' | 'dust' | 'spark' | 'leaf' | 'trail' | 'heal'; x: number; y: number; z: number; vx: number; vy: number; vz: number; t0: number; life: number; c: string; o?: string; s?: number; grav?: number; landed?: boolean }
 interface Ring { x: number; y: number; t0: number; dur: number; c: string; r0: number; r1: number; flat: boolean; thick?: number }
@@ -473,7 +473,7 @@ export default class BlotLayer {
     const k = this.kid;
     k.ko = false; k.hp = k.maxHp; k.safeUntil = this.now + 2500; k.lastHitAt = this.now;
     KEEP.hp = k.hp;
-    for (const s of this.field) if (s.state !== 'dead') { this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now }; }
+    for (const s of this.field) if (s.state !== 'dead' && s.state !== 'hidden') { this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now }; }
     this.pushHud(true);
   }
 
@@ -573,7 +573,7 @@ export default class BlotLayer {
     if (kid.hp <= 0) {
       kid.ko = true;
       this.num(kid.x, kid.y - 44, "I'm too tired!", '#ffffff', true);
-      for (const s of this.field) if (s.state !== 'dead') { this.setState(s, 'idle', 2500); s.hop = null; }
+      for (const s of this.field) if (s.state !== 'dead' && s.state !== 'hidden') { this.setState(s, 'idle', 2500); s.hop = null; }
       this.globs = [];
       this.pushHud(true);
       this.hooks.onKnockedOut();
@@ -588,14 +588,15 @@ export default class BlotLayer {
     const alive = this.field.filter(s => s.state !== 'dead').length;
     if (alive >= want) return;
     this.spawnAt = this.now + SPAWN_EVERY * rnd(0.7, 1.3);
-    const spot = this.openSpot(7, 13);
-    if (!spot) return;
     const r = Math.random();
-    const kind: BlotKind = r < 0.45 ? 'plain' : r < 0.7 ? 'spitter' : r < 0.9 ? 'splitter' : 'brute';
+    const kind: BlotKind = r < 0.4 ? 'plain' : r < 0.62 ? 'spitter' : r < 0.8 ? 'splitter' : r < 0.92 ? 'sneaky' : 'brute';
+    // A Sneaky Blot hides in the grass a little closer, on the kid's way.
+    const spot = kind === 'sneaky' ? this.openSpot(4, 9) : this.openSpot(7, 13);
+    if (!spot) return;
     const [lo, hi] = blotLevelRange(cfg.regionId);
     const lv = Math.round(rnd(lo, hi)) + (kind === 'brute' ? 5 : 0) + (this.night > 0.5 ? 5 : 0);
     const s = this.makeSlime(kind, lv, spot.x, spot.y, {});
-    s.state = 'spawn';
+    s.state = kind === 'sneaky' ? 'hidden' : 'spawn';
     this.field.push(s);
   }
 
@@ -753,7 +754,16 @@ export default class BlotLayer {
       return;
     }
 
-    if (st === 'spawn') {
+    if (st === 'hidden') {
+      // a Sneaky Blot: two eyes in the grass, jumps out when the kid walks by
+      if (!kid.ko && dKid < 1.7 * TILE) {
+        this.setState(s, 'alert', 700); s.mark = { c: A.bang, t0: this.now }; s.jumpOut = this.now;
+        s.dir = kid.x >= s.x ? 1 : -1; s.look = Math.atan2(kid.y - s.y, kid.x - s.x);
+        const g = this.tuft();
+        for (let i = 0; i < 8; i++) this.part({ k: 'leaf', x: s.x + rnd(-6, 6), y: s.y, z: rnd(2, 8), vx: rnd(-40, 40), vy: rnd(-10, 10), vz: rnd(30, 70), t0: this.now, life: 600, c: i % 2 ? g.l : g.b, grav: 120 });
+      }
+      return;
+    } else if (st === 'spawn') {
       if (t > 520) { this.setState(s, 'idle', rnd(400, 1200)); if (s.angryAfter) { s.angryAfter = false; if (!kid.ko) this.alert(s); } }
     } else if (st === 'idle') {
       if (!s.lookGoal || this.now > s.lookGoal.at) s.lookGoal = { a: s.look + rnd(-1.4, 1.4), at: this.now + rnd(700, 1600) };
@@ -780,7 +790,7 @@ export default class BlotLayer {
         if (this.hopToward(s, a, 26, 240, 6, 0.77)) s.hop!.t0 -= 40;
       }
     } else if (st === 'alert') {
-      const p = clamp(t / 320, 0, 1); s.z = 7 * 4 * p * (1 - p);
+      const p = clamp(t / 320, 0, 1); s.z = (s.jumpOut && this.now - s.jumpOut < 800 ? 16 : 7) * 4 * p * (1 - p);
       if (t < 320) { s.sy = 1 + 0.15 * (1 - p); s.sx = 1 - 0.1 * (1 - p); } else if (t < 420) { s.sy = 0.84; s.sx = 1.16; }
       if (this.now > s.until) this.setState(s, 'chase');
     } else if (st === 'chase') {
@@ -866,7 +876,7 @@ export default class BlotLayer {
     return w.sleep;
   }
 
-  private alive(s: Blot) { return s.state !== 'dead' && s.state !== 'spawn'; }
+  private alive(s: Blot) { return s.state !== 'dead' && s.state !== 'spawn' && s.state !== 'hidden'; }
 
   private hitRoll(t: Blot, k: number, lucky: boolean, bonus = 0, el: Element = this.leaderEl) {
     const crit = lucky || Math.random() < this.stats.crit + bonus, e = elementBonus(el, t.el);
@@ -1253,7 +1263,7 @@ export default class BlotLayer {
       B.globalAlpha = 1; mark(this.back);
     }
     for (const s of this.field) {
-      if (s.state === 'dead' || s.state === 'spawn' || !inView(s.x, s.y, 200)) continue;
+      if (s.state === 'dead' || s.state === 'spawn' || s.state === 'hidden' || !inView(s.x, s.y, 200)) continue;
       const angry = s.state === 'alert' || s.state === 'chase' || s.state === 'attack' || s.state === 'spit';
       if (angry) continue;
       const R = s.T.view * TILE, half = (40 * Math.PI) / 180, col = '255,238,150';
@@ -1265,7 +1275,7 @@ export default class BlotLayer {
     }
     B.fillStyle = 'rgba(30,26,10,0.32)';
     for (const s of this.field) {
-      if (s.state === 'dead' || !inView(s.x, s.y)) continue;
+      if (s.state === 'dead' || s.state === 'hidden' || !inView(s.x, s.y)) continue;
       const sw = s.spr.W * 0.42 * Math.max(0.45, 1 - s.z / 30) * (s.state === 'spawn' ? Math.min(1, (now - s.t0) / 300) : 1);
       B.beginPath(); B.ellipse(s.x, s.y, sw, sw * 0.32, 0, 0, Math.PI * 2); B.fill(); mark(this.back);
     }
@@ -1549,8 +1559,33 @@ export default class BlotLayer {
     return drew;
   }
 
+  // The Sneaky Blot's tuft, in the colours of the region's ground.
+  private tuft() {
+    const r = this.cfg?.regionId ?? '';
+    return r === 'cinderreach' ? { d: '#5a3a1c', l: '#c89a5a', b: '#8a5e30' }
+      : r === 'tidewrit_shallows' ? { d: '#1f5a52', l: '#7fd0b8', b: '#3a8a78' }
+        : r === 'stormrun_reaches' ? { d: '#3a4a3a', l: '#a8b89a', b: '#6a7a62' }
+          : r === 'unread_margins' ? { d: '#2a2440', l: '#8a7ab8', b: '#4e4670' }
+            : { d: '#41692c', l: '#8fbf5a', b: '#5c8a3a' };
+  }
+  private tuftCache: { key: string; c: HTMLCanvasElement } | null = null;
+  private tuftArt() {
+    const key = this.cfg?.regionId ?? '';
+    if (this.tuftCache?.key !== key) this.tuftCache = { key, c: artCanvas(['..d...d..d....', '.dl..dl.dl..d.', '.dl.dlldl..dl.', 'dlbdlbbdlbdlb.', 'dbbdbbbdbbdbbd', 'dbbbbbbbbbbbbd', '.dddddddddddd.'], this.tuft()) };
+    return this.tuftCache.c;
+  }
+
   private drawSlime(ctx: Ctx, s: Blot): boolean {
     const sp = s.spr, T = s.T, now = this.now;
+    if (s.state === 'hidden') {
+      // only its eyes peek over a tuft of grass, blinking now and then
+      const x = Math.round(s.x), y = Math.round(s.y) - 6, bl = Math.sin(now / 900 + s.phase) > 0.93;
+      ctx.fillStyle = T.elite ? T.eye : '#fff6e0';
+      if (!bl) { ctx.fillRect(x - 2, y, 1, 2); ctx.fillRect(x + 1, y + (Math.sin(now / 1300 + s.phase) > 0 ? 0 : 1), 1, 2); }
+      else { ctx.fillRect(x - 2, y + 1, 1, 1); ctx.fillRect(x + 1, y + 1, 1, 1); }
+      ctx.drawImage(this.tuftArt(), x - 7, Math.round(s.y) - 8);
+      return true;
+    }
     let sx = s.sx, sy = s.sy, alpha = 1;
     if (s.state === 'spawn') { const p = clamp((now - s.t0) / 520, 0, 1); sy = p < 0.6 ? lerp(0.1, 1.2, easeOut(p / 0.6)) : lerp(1.2, 1, (p - 0.6) / 0.4); sx = p < 0.6 ? lerp(1.6, 0.9, p / 0.6) : lerp(0.9, 1, (p - 0.6) / 0.4); }
     if (s.state === 'dead') {
@@ -1603,7 +1638,7 @@ export default class BlotLayer {
   }
 
   private drawSlimeGlow(ctx: Ctx, s: Blot): boolean {
-    const T = s.T; if (!T.glow || s.state === 'dead') return false;
+    const T = s.T; if (!T.glow || s.state === 'dead' || s.state === 'hidden') return false;
     const sp = s.spr, now = this.now, night = this.night > 0.5;
     const pulse = T.elite ? 0.75 + 0.25 * Math.sin(now / 160) : 0.75 + 0.25 * Math.sin(now / 300 + s.phase);
     const sz = sp.W * (T.elite ? 3.2 : 2.4) * (night ? 1.25 : 1);
@@ -1626,6 +1661,7 @@ export default class BlotLayer {
   private drawOver(ctx: Ctx, s: Blot): boolean {
     const sp = s.spr, now = this.now, A = art();
     let drew = false;
+    if (s.state === 'hidden') return false;
     if (s.state !== 'dead' && s.state !== 'spawn') {
       const fr = A.acc[s.el];
       const img = fr[Math.floor(now / (s.el === 'storm' ? 120 : 260) + s.phase) % 2];
