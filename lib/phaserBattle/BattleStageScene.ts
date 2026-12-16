@@ -847,6 +847,165 @@ export default class BattleStageScene extends Phaser.Scene {
     this.scheduleImpact(a);
   }
 
+  // Pure Battle Power Roll (lib/battleMode.ts): a glowing die above the
+  // curio spins through its faces, slows, then slams down on the result.
+  // Weak fizzles grey, Solid pops gold, Critical goes big: white-gold flash,
+  // starburst, shake and a giant CRITICAL!. Focus (attacks in a row) adds a
+  // flame ring at the curio's feet. Fits inside one battle beat (~2.6s).
+  powerRoll(side: Side, tier: 'weak' | 'solid' | 'critical', focus: number) {
+    const a = this.actors[side];
+    if (!a?.sprite || a.collapsed) return;
+    const d = this.depth[side];
+    const s = a.sprite;
+    const x = s.x;
+    const topY = s.y - Math.abs(s.displayHeight);
+    const y = Math.max(HUD_CLEAR_Y + 34 * d, topY - 30 * d);
+    const SPIN_MS = 1050;
+
+    const FACES = ['WEAK', 'SOLID', 'CRIT!'];
+    const FACE_COLORS = [0x8a8f98, 0xffc93d, 0xff4d2e];
+    const size = 54 * d;
+    const die = this.add.container(x, y).setDepth(12).setScale(0.2).setAlpha(0);
+    const glow = this.add.image(0, 0, 'bstage-spark').setScale(4.2 * d).setAlpha(0.55).setBlendMode(Phaser.BlendModes.ADD);
+    const body = this.add.graphics();
+    const drawBody = (color: number) => {
+      body.clear();
+      body.fillStyle(0x1a0f06, 0.9).fillRoundedRect(-size / 2 - 4, -size / 2 - 4, size + 8, size + 8, 14 * d);
+      body.fillStyle(color, 1).fillRoundedRect(-size / 2, -size / 2, size, size, 11 * d);
+      body.fillStyle(0xffffff, 0.35).fillRoundedRect(-size / 2 + 5 * d, -size / 2 + 4 * d, size - 10 * d, size * 0.28, 7 * d);
+    };
+    const face = this.add.text(0, 2 * d, '?', {
+      fontFamily: this.fontFamily, fontSize: '30px', color: '#ffffff', stroke: '#2a1406', strokeThickness: 6,
+      resolution: this.res,
+    }).setOrigin(0.5).setScale(0.5 * d);
+    drawBody(0xffffff);
+    die.add([glow, body, face]);
+
+    // Appear, then spin with the faces flicking past, slowing to a stop.
+    this.tweens.add({ targets: die, scale: 1, alpha: 1, duration: 180, ease: 'Back.easeOut' });
+    this.tweens.add({ targets: die, angle: 720, duration: SPIN_MS, ease: 'Cubic.easeOut' });
+    this.tweens.add({ targets: die, y: y - 14 * d, duration: SPIN_MS / 2, yoyo: true, ease: 'Sine.easeOut' });
+    this.tweens.add({ targets: glow, angle: -360, duration: SPIN_MS });
+    let elapsed = 0;
+    let gap = 55;
+    let i = side === 'left' ? 0 : 1;
+    while (elapsed + gap < SPIN_MS - 80) {
+      const idx = i % 3;
+      this.time.delayedCall(elapsed, () => {
+        if (!face.active) return;
+        face.setText(FACES[idx]);
+        drawBody(FACE_COLORS[idx]);
+      });
+      elapsed += gap;
+      gap *= 1.17;
+      i++;
+    }
+
+    const resultIdx = tier === 'weak' ? 0 : tier === 'solid' ? 1 : 2;
+    this.time.delayedCall(SPIN_MS, () => {
+      if (!die.active) return;
+      face.setText(FACES[resultIdx]);
+      drawBody(FACE_COLORS[resultIdx]);
+      die.setAngle(0);
+      // Slam down onto the result.
+      die.setScale(tier === 'critical' ? 1.9 : 1.45);
+      this.tweens.add({ targets: die, scale: 1, duration: 260, ease: 'Bounce.easeOut' });
+      const ring = this.add.circle(x, y, 18 * d).setStrokeStyle(6, FACE_COLORS[resultIdx]).setBlendMode(Phaser.BlendModes.ADD).setDepth(11);
+      this.tweens.add({ targets: ring, scale: tier === 'critical' ? 7 : 3.5, alpha: 0, duration: 420, ease: 'Cubic.easeOut', onComplete: () => ring.destroy() });
+
+      if (tier === 'critical') {
+        this.flashRect.setFillStyle(0xfff1a8).setAlpha(0.65);
+        this.tweens.add({ targets: this.flashRect, alpha: 0, duration: 380, ease: 'Quad.easeOut', onComplete: () => this.flashRect.setFillStyle(0xffffff) });
+        this.cameras.main.shake(260, 0.012);
+        // Starburst rays behind the die.
+        const rays = this.add.graphics().setPosition(x, y).setDepth(10).setBlendMode(Phaser.BlendModes.ADD);
+        for (let r = 0; r < 12; r++) {
+          const ang = (r / 12) * Math.PI * 2;
+          const len = 120 * d;
+          const half = 0.09;
+          rays.fillStyle(r % 2 ? 0xffc93d : 0xff6a2e, 0.75);
+          rays.fillTriangle(0, 0, Math.cos(ang - half) * len, Math.sin(ang - half) * len, Math.cos(ang + half) * len, Math.sin(ang + half) * len);
+        }
+        rays.setScale(0.2);
+        this.tweens.add({ targets: rays, scale: 1.25, angle: 40, duration: 700, ease: 'Cubic.easeOut' });
+        this.tweens.add({ targets: rays, alpha: 0, delay: 450, duration: 450, onComplete: () => rays.destroy() });
+        const burst = this.spawnParticles(x, y, 'bstage-spark', {
+          speed: { min: 160, max: 420 }, angle: { min: 0, max: 360 }, lifespan: { min: 350, max: 800 },
+          scale: { start: 1.3 * d, end: 0 }, alpha: { start: 1, end: 0 },
+          tint: [0xffffff, 0xffe066, 0xff8a1a, 0xff3b0a], blendMode: 'ADD', emitting: false,
+        });
+        burst.setDepth(11);
+        burst.explode(60);
+        this.time.delayedCall(1000, () => burst.destroy());
+        // The curio flares with the power for a moment.
+        this.flashSelf(a, [0xfff1a8], 0.9);
+        this.bigText(x, Math.min(this.stageH - 40, y + size / 2 + 30 * d), 'CRITICAL!', '#ffe14a', 1.15 * d, true);
+      } else if (tier === 'solid') {
+        const pop = this.spawnParticles(x, y, 'bstage-spark', {
+          speed: { min: 80, max: 200 }, angle: { min: 0, max: 360 }, lifespan: { min: 250, max: 500 },
+          scale: { start: 0.8 * d, end: 0 }, alpha: { start: 1, end: 0 },
+          tint: [0xffffff, 0xffe38a, 0xffb020], blendMode: 'ADD', emitting: false,
+        });
+        pop.setDepth(11);
+        pop.explode(22);
+        this.time.delayedCall(700, () => pop.destroy());
+        this.bigText(x, y + size / 2 + 22 * d, 'SOLID!', '#ffe38a', 0.75 * d, false);
+      } else {
+        // Weak: the die sags and grey dust drifts off.
+        this.tweens.add({ targets: die, angle: 14, y: y + 6 * d, duration: 320, ease: 'Sine.easeInOut' });
+        const dust = this.spawnParticles(x, y + size / 2, 'bstage-spark', {
+          speed: { min: 20, max: 60 }, angle: { min: 60, max: 120 }, lifespan: { min: 400, max: 700 },
+          scale: { start: 0.6 * d, end: 0 }, alpha: { start: 0.7, end: 0 }, tint: [0x9aa0a8, 0x6b7078], emitting: false,
+        });
+        dust.setDepth(11);
+        dust.explode(14);
+        this.time.delayedCall(800, () => dust.destroy());
+        this.bigText(x, y + size / 2 + 20 * d, 'weak...', '#c8ccd2', 0.6 * d, false);
+      }
+
+      this.tweens.add({ targets: die, alpha: 0, scale: 0.6, delay: 1150, duration: 260, onComplete: () => die.destroy() });
+    });
+
+    if (focus > 0) this.focusFlames(a, focus);
+  }
+
+  // Focus stacks (attacks in a row): a flame ring at the curio's feet, hotter
+  // with each stack, plus a FOCUS +N% tag.
+  private focusFlames(a: Actor, focus: number) {
+    const s = a.sprite!;
+    const d = this.depth[a.side];
+    const gy = this.ground[a.side];
+    const stacks = Math.min(3, focus);
+    const rw = Math.abs(s.displayWidth) * 0.55 + 20;
+    const flames = this.spawnParticles(s.x, gy, 'bstage-spark', {
+      x: { min: -rw, max: rw }, y: { min: -6, max: 4 },
+      speedY: { min: -140 - 40 * stacks, max: -60 }, speedX: { min: -14, max: 14 },
+      lifespan: { min: 380, max: 700 }, scale: { start: (0.7 + 0.2 * stacks) * d, end: 0 },
+      alpha: { start: 0.9, end: 0 }, tint: [0xffe066, 0xff8a1a, 0xff3b0a],
+      frequency: Math.max(12, 40 - 9 * stacks), blendMode: 'ADD',
+    });
+    flames.setDepth(-0.4);
+    this.time.delayedCall(1700, () => flames.stop());
+    this.time.delayedCall(2500, () => flames.destroy());
+    this.time.delayedCall(250, () => {
+      this.bigText(s.x, Math.min(this.stageH - 24, gy + 8), `FOCUS +${stacks * 10}%`, '#ffb347', 0.55 * d, false, 1500);
+    });
+  }
+
+  // Punchy result text: pops in big, settles, then floats off.
+  private bigText(x: number, y: number, text: string, color: string, scale: number, wobble: boolean, holdMs = 950) {
+    const t = this.add.text(x, y, text, {
+      fontFamily: this.fontFamily, fontSize: '44px', color, stroke: '#2a1406', strokeThickness: 9,
+      resolution: this.res,
+    }).setOrigin(0.5).setScale(scale * 2.4).setAlpha(0).setDepth(13);
+    // Keep the whole word on stage (a curio near the edge would clip it).
+    const half = (t.width * scale) / 2 + 6;
+    t.x = Math.max(half, Math.min(this.stageW - half, x));
+    this.tweens.add({ targets: t, scale, alpha: 1, duration: 200, ease: 'Back.easeOut' });
+    if (wobble) this.tweens.add({ targets: t, angle: { from: -6, to: 6 }, duration: 90, yoyo: true, repeat: 3, delay: 200 });
+    this.tweens.add({ targets: t, y: y - 26, alpha: 0, delay: 200 + holdMs, duration: 420, ease: 'Quad.easeIn', onComplete: () => t.destroy() });
+  }
+
   // ─── Internals ──────────────────────────────────────────────────────────
 
   // The battle screens fire the damage popup, the attacker's anim, and the

@@ -9,6 +9,7 @@ import BattleStage, { type BattleStageMonster, makeStageAction, ActionTile } fro
 import { attackClassHits, type AttackClass } from '@/lib/attackClasses';
 import { curioSpriteUrl } from '@/components/battle/BattleCanvas';
 import type { CoinTossState } from '@/components/battle/CoinToss';
+import type { PowerRollSignal } from '@/components/battle/BattleCanvas';
 import { BATTLE_BEAT_MS } from '@/components/battle/shared';
 import { COIN_TOSS_BANNER, coinTossResultText, tossCoin } from '@/lib/coinToss';
 import { QUALITY_TIERS, type QualityTier } from '@/lib/curioQuality';
@@ -50,6 +51,13 @@ export default function BattleStagePlayground() {
   const [move, setMove] = useState<Record<SideKey, number>>({ left: 0, right: 1 });
   const [action, setAction] = useState<Record<SideKey, BattleStageMonster['action']>>({ left: null, right: null });
   const [coinToss, setCoinToss] = useState<CoinTossState | null>(null);
+  const [powerRoll, setPowerRoll] = useState<PowerRollSignal | null>(null);
+  // Pure Battle Power Roll beat (LiveBattleScreen): both dice at once.
+  const roll = (left: 'weak' | 'solid' | 'critical', right: 'weak' | 'solid' | 'critical', focus = 0) => {
+    setPowerRoll({ key: Date.now(), left: { tier: left, focus }, right: { tier: right, focus: 0 } });
+    setBanner({ text: '🎲 Power Roll!', iconSrc: null });
+    setTimeout(() => setBanner(null), BATTLE_BEAT_MS);
+  };
 
   // One coin-toss beat, as BattleScreen/LiveBattleScreen play it.
   const tossForTurn = () => {
@@ -170,6 +178,8 @@ export default function BattleStagePlayground() {
         <button className={btn} onClick={() => setHp({ left: 100, right: 100 })}>Heal both</button>
         <button className={btn} onClick={() => setIntroKey(k => k + 1)}>Replay intro</button>
         <button className={btn} onClick={tossForTurn}>Coin toss</button>
+        <button className={btn} onClick={() => roll('critical', 'weak', 2)}>Power Roll: crit + Focus vs weak</button>
+        <button className={btn} onClick={() => roll('solid', 'critical')}>Power Roll: solid vs crit</button>
       </div>
       <BattleStage
         key={introKey}
@@ -184,6 +194,7 @@ export default function BattleStagePlayground() {
         log={['Battle started!']}
         banner={banner}
         coinToss={coinToss}
+        powerRoll={powerRoll}
         layout={layout}
         actionPanel={(() => {
           // Same markup shape as BattleScreen's real panel (.bstage-moves +
