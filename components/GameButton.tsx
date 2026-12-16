@@ -110,10 +110,10 @@ export { questTextShadowStyle, questTextStyle };
 // one of: '' (idle/default), 'selected' (picked, not yet resolved),
 // 'correct', 'wrong', 'dim' (shown-but-not-picked once resolved).
 export const QUIZ_OPTION_STYLES = `
-  .qopt { display:flex; align-items:center; gap:12px; width:100%; text-align:left; padding:6px 10px;
-    font-weight:700; font-size:15px; color:#2a1505; border-radius:0; border-style:solid; border-width:calc(var(--px,2px)*4);
-    border-image:url('/ui/pixel/card.png') 30 fill / calc(var(--px,2px)*5) / 0 stretch; background:transparent;
-    transition:transform .1s, filter .15s; cursor:pointer; position:relative; }
+  .qopt { display:flex; align-items:center; gap:12px; width:100%; text-align:left; padding:9px 12px;
+    font-weight:700; font-size:15px; color:#2a1505; border-radius:0; border-style:solid; border-width:calc(var(--px,2px)*2);
+    border-image:url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px,2px)*2) / 0 stretch; background:transparent;
+    box-shadow:0 var(--px,2px) 0 #b89566; transition:transform .1s, filter .15s; cursor:pointer; position:relative; }
   .qopt:not(:disabled):hover { transform:translateY(calc(var(--px,2px) * -1)); filter:brightness(1.05); }
   .qopt:not(:disabled):active { transform:translateY(var(--px,2px)); }
   .qopt-badge { flex:none; width:32px; height:32px; display:flex; align-items:center; justify-content:center;
@@ -121,11 +121,11 @@ export const QUIZ_OPTION_STYLES = `
     box-shadow:inset 0 calc(var(--px,2px) * -2) 0 rgba(0,0,0,.25), inset 0 var(--px,2px) 0 rgba(255,255,255,.35); text-shadow:0 1px 0 rgba(0,0,0,.5); }
   .qopt-text { flex:1; min-width:0; }
   .qopt-mark { flex:none; font-size:20px; font-weight:900; }
-  .qopt-selected { border-image-slice:30; background:#f5c95c; box-shadow:0 0 0 var(--px,2px) #c9781a; transform:translateY(calc(var(--px,2px) * -1)); }
-  .qopt-correct { border-image-slice:30; background:#86efac; box-shadow:0 0 0 var(--px,2px) #15803d; animation:qopt-pop .35s ease-out; }
+  .qopt-selected { border-image-slice:12; background:#f5c95c; box-shadow:0 0 0 var(--px,2px) #c9781a; transform:translateY(calc(var(--px,2px) * -1)); }
+  .qopt-correct { border-image-slice:12; background:#86efac; box-shadow:0 0 0 var(--px,2px) #15803d; animation:qopt-pop .35s ease-out; }
   .qopt-correct .qopt-badge { background:#22a04b; border-color:#14532d; }
   .qopt-correct .qopt-mark { color:#15803d; }
-  .qopt-wrong { border-image-slice:30; background:#fca5a5; box-shadow:0 0 0 var(--px,2px) #b91c1c; animation:qopt-shake .35s ease-in-out; }
+  .qopt-wrong { border-image-slice:12; background:#fca5a5; box-shadow:0 0 0 var(--px,2px) #b91c1c; animation:qopt-shake .35s ease-in-out; }
   .qopt-wrong .qopt-badge { background:#c8322b; border-color:#7f1d1d; }
   .qopt-wrong .qopt-mark { color:#b91c1c; }
   .qopt-dim { opacity:.55; cursor:default; }

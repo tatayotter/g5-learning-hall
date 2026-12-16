@@ -39,6 +39,17 @@ save(settings.crop((93, 2, 103, 12)), 'close.png')   # 10 x 10
 save(tiles.crop((11, 144, 37, 181)), 'card.png')    # slice 5
 save(tiles.crop((107, 144, 133, 181)), 'card-dark.png')
 
+# --- Thin card: 1 kit px dark edge + 1 kit px tan line around parchment, for text boxes and
+#     info cards (the kit's own card frame reads too thick on small text, Rowil 2026-12-16).
+thin = Image.new('RGBA', (8, 8), (229, 214, 161, 255))
+for i in range(8):
+    for (x, y) in [(i, 0), (i, 7), (0, i), (7, i)]: thin.putpixel((x, y), (62, 31, 29, 255))
+for i in range(1, 7):
+    for (x, y) in [(i, 1), (1, i)]: thin.putpixel((x, y), (205, 166, 119, 255))
+    for (x, y) in [(i, 6), (6, i)]: thin.putpixel((x, y), (205, 166, 119, 255))
+for c in [(0, 0), (7, 0), (0, 7), (7, 7)]: thin.putpixel(c, (0, 0, 0, 0))   # clipped corners
+save(thin, 'card-thin.png')                         # slice 2
+
 # --- Buttons: the blank long button in its three states, re-coloured to a few ramps.
 states = {'': (212, 142, 254, 155), '-down': (260, 142, 302, 155), '-hover': (308, 142, 350, 155)}
 GREEN = [(41, 64, 64), (71, 135, 115), (80, 169, 120), (87, 199, 103), (106, 227, 86)]

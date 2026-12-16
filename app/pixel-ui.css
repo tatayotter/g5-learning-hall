@@ -92,8 +92,17 @@
 .px-skin [class~="border-[#8b5e2a]"]:is([class~="bg-[#f0ddb8]"], [class~="bg-[#fffdf7]"], [class~="bg-[#fbf3df]"], [class~="bg-white"], [class~="bg-[#f5f0e8]"]):not(.rounded-full):not(button):not(input):not(img):not(.px-keep),
 .px-skin [class~="border-[#c9a87a]"]:is([class~="bg-[#f0ddb8]"], [class~="bg-[#fffdf7]"], [class~="bg-[#f5f0e8]"]):not(.rounded-full):not(button):not(input):not(img):not(.px-keep) {
   border-style: solid;
-  border-image: url('/ui/pixel/card.png') 30 fill / calc(var(--px) * 5) / calc(var(--px) * 2) stretch;
+  border-image: url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px) * 2) / 0 stretch;
   border-radius: 0;
+}
+
+/* Thin framed parchment box (text boxes, info cards): 1 kit px edge + 1 tan line. */
+.px-card-thin {
+  border-style: solid;
+  border-width: calc(var(--px) * 2);
+  border-image: url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px) * 2) / 0 stretch;
+  border-radius: 0;
+  background: transparent;
 }
 
 /* Text inputs on parchment: a thin dark pixel box instead of a rounded field. */
