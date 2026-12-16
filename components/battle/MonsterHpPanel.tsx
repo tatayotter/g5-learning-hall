@@ -40,29 +40,26 @@ const STATUS_PILL_COLORS: Record<NonNullable<StatusEffect>, { bg: string; border
   revive:    { bg: '#bbf7d0', border: '#22c55e', text: '#15803d' },
 };
 
-// CSS-only wood grain: two layers of fine repeating streaks (dark + a
-// lighter one offset in spacing so they don't just cancel out) over a warm
-// brown gradient base — no image asset needed. Exported (alongside Nail
-// below) so other battle-adjacent surfaces (e.g. PostBattleSummary) can
-// reuse the exact same wood/gold-nail frame instead of re-deriving it
-// (2026-08-29).
+// Wood for headers, bars and frames. Since the pixel RPG skin (2026-12-16, app/pixel-ui.css) it's
+// the kit's flat plank wood: one flat brown with a dark seam and a light edge every few kit pixels,
+// sized in --px so it lines up with the pixel frames. Exported (with Nail) so every wood surface
+// in the game matches.
 export const woodTextureStyle: React.CSSProperties = {
+  backgroundColor: '#825c2f',
   backgroundImage:
-    'repeating-linear-gradient(94deg, rgba(0,0,0,0.16) 0px, rgba(0,0,0,0.16) 1px, transparent 1px, transparent 4px), ' +
-    'repeating-linear-gradient(94deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 9px), ' +
-    'linear-gradient(160deg, #a5713f 0%, #8a5a2e 45%, #6b431e 100%)',
+    'repeating-linear-gradient(180deg, #825c2f 0, #825c2f calc(var(--px, 2px) * 9), #70492a calc(var(--px, 2px) * 9), ' +
+    '#70492a calc(var(--px, 2px) * 10), #8e6a3a calc(var(--px, 2px) * 10), #8e6a3a calc(var(--px, 2px) * 11))',
 };
 
-// A small flat metal nail head — solid fill, thin outline, tiny off-center
-// dot for the screw detail — deliberately flat (no gradient/bevel) to read
-// as a 2D icon rather than a 3D stud. Exported — see woodTextureStyle above.
+// A square pixel rivet (the kit has no round studs): dark outline, wood-gold face, one light pixel.
 export function Nail({ className }: { className: string }) {
   return (
     <span
       aria-hidden
-      className={`absolute w-2.5 h-2.5 rounded-full bg-[#d4a017] border border-[#8a6a0e] ${className}`}
+      className={`absolute bg-[#3e1f1d] ${className}`}
+      style={{ width: 'calc(var(--px, 2px) * 4)', height: 'calc(var(--px, 2px) * 4)', padding: 'var(--px, 2px)' }}
     >
-      <span className="absolute top-[3px] left-[3px] w-[3px] h-[3px] rounded-full bg-[#8a6a0e]" />
+      <span className="block w-full h-full bg-[#c9a24a]" style={{ boxShadow: 'inset var(--px, 2px) var(--px, 2px) 0 #f0d58a' }} />
     </span>
   );
 }
@@ -81,7 +78,7 @@ export default function MonsterHpPanel({ name, level, currentHp, maxHp, status, 
       className="bstage-hp-card relative border-2 border-[#4a2f18] rounded-lg px-3 pt-[5px] pb-[6px]"
       style={{
         fontSize: 16,
-        boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`,
+        boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`,
         ...woodTextureStyle,
       }}
     >

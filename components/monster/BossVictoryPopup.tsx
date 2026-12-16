@@ -50,7 +50,7 @@ export default function BossVictoryPopup({ personaName, artUrl, glowColor, xp, g
                 gradient, gold trim, corner nails, quest-style title + button. */}
             <div
               className="relative border-2 border-[#1a0a2a] rounded-2xl p-8 text-center"
-              style={{ background: 'linear-gradient(180deg,#2a1640 0%,#150a24 100%)', boxShadow: `0 0 0 3px #d4a017, 0 0 24px ${glowColor}66, ${questButtonDropShadow}` }}
+              style={{ background: 'linear-gradient(180deg,#2a1640 0%,#150a24 100%)', boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, 0 0 24px ${glowColor}66, ${questButtonDropShadow}` }}
             >
               <Nail className="top-2 left-2" />
               <Nail className="top-2 right-2" />

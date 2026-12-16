@@ -138,6 +138,12 @@ export default function Dashboard() {
   // The hero the server has linked this device to this session (linkIdentity below). Offline
   // play only syncs for them: the server turns away an account this device isn't linked to.
   const [linkedUserId, setLinkedUserId] = useState<UserId | null>(null);
+  // The pixel RPG skin (app/pixel-ui.css) covers the whole player game, pop-ups included,
+  // but not the admin or blog pages, so it hangs off <body> only while the game is mounted.
+  useEffect(() => {
+    document.body.classList.add('px-skin');
+    return () => document.body.classList.remove('px-skin');
+  }, []);
   useEffect(() => {
     const update = () => setOnline(!isOffline());
     window.addEventListener('online', update);

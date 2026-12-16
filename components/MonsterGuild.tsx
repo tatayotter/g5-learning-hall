@@ -1641,7 +1641,7 @@ export default function MonsterGuild({ userId, playerLevel, currentGold, package
                     transition={{ duration: 0.3, ease: [0.32, 0.72, 0, 1] }}
                     style={{
                       ...(isLandscape ? { position: 'absolute', top: 0, left: 0, bottom: 0, width: '24rem' } : {}),
-                      boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`,
+                      boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`,
                     }}
                     className={`relative bg-white border-2 border-[#4a2f18]
                       ${isLandscape

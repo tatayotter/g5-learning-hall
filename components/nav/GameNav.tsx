@@ -95,7 +95,9 @@ const MENU_ITEMS: { id: PageId; label: string; icon: string }[] = [
   { id: 'bonus_quests', label: 'Bonus Quests', icon: '/main ui/bonusquest.png' },
 ];
 
-const DARK_BAR = `linear-gradient(rgba(10,8,7,0.55), rgba(10,8,7,0.55)), ${woodTextureStyle.backgroundImage}`;
+// Pixel RPG skin: the kit's plank wood, a little darker so the labels pop.
+const DARK_BAR = `linear-gradient(rgba(10,8,7,0.3), rgba(10,8,7,0.3)), ${woodTextureStyle.backgroundImage}`;
+const PX_EDGE = 'var(--px, 2px) solid #3e1f1d';
 const FOCUS_RING = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f5c542]';
 const TAB_TEXT = { fontFamily: questButtonFontFamily, letterSpacing: questButtonLetterSpacing } as const;
 
@@ -204,7 +206,7 @@ export default function GameNav({ activeTab, onNavigate, badges, hidden, hud, on
       {!hidden && calm && home && <CalmButtons questBang={questBang} onQuests={() => go('board')} onTown={() => { playPageFlip(); home.onGoTown(); }} onMenu={openMenu} onCurios={() => go('curios')} />}
 
       {!hidden && !calm && layout === 'sidebar' && (
-        <nav aria-label="Main" className="fixed top-0 bottom-0 left-0 z-[79] flex flex-col" style={{ width: SIDEBAR_W, backgroundImage: DARK_BAR, borderRight: '2px solid #d4a017', boxShadow: '2px 0 8px -1px rgba(0,0,0,0.5)' }}>
+        <nav aria-label="Main" className="fixed top-0 bottom-0 left-0 z-[79] flex flex-col" style={{ width: SIDEBAR_W, backgroundImage: DARK_BAR, borderRight: PX_EDGE, boxShadow: 'inset calc(var(--px, 2px) * -1) 0 0 #8e6a3a, 2px 0 8px -1px rgba(0,0,0,0.5)' }}>
           <div className="flex items-center justify-center h-16">
             <img src="/learning_hall_full_logo_optimize.png" alt="Learning Hall" className="h-10 object-contain" />
           </div>
@@ -220,7 +222,7 @@ export default function GameNav({ activeTab, onNavigate, badges, hidden, hud, on
                   aria-label={label(tab)}
                   aria-current={isActive ? 'page' : undefined}
                   className={`relative flex items-center gap-3 rounded-xl px-3 min-h-[52px] transition-colors ${FOCUS_RING} ${isActive ? 'bg-[#f5c542]/15' : 'hover:bg-[#ffffff]/5'}`}
-                  style={{ boxShadow: isActive ? 'inset 0 0 0 1px #d4a017' : undefined }}
+                  style={{ boxShadow: isActive ? 'inset 0 0 0 var(--px, 2px) #c9a24a' : undefined }}
                 >
                   <span className="relative shrink-0">
                     <img src={tab.icon} alt="" className={`object-contain ${isActive ? 'nav-icon-active' : ''}`} style={{ width: tab.id === 'monster' ? 44 : 36, height: tab.id === 'monster' ? 44 : 36 }} />
@@ -262,9 +264,9 @@ export default function GameNav({ activeTab, onNavigate, badges, hidden, hud, on
             height: layout === 'bar' ? `calc(${BAR_H}px + env(safe-area-inset-bottom, 0px))` : undefined,
             paddingLeft: layout === 'rail' ? 'env(safe-area-inset-left, 0px)' : undefined,
             backgroundImage: DARK_BAR,
-            boxShadow: layout === 'rail' ? '2px 0 8px -1px rgba(0,0,0,0.5)' : '0 -2px 8px -1px rgba(0,0,0,0.5)',
-            borderTop: layout === 'bar' ? '2px solid #d4a017' : undefined,
-            borderRight: layout === 'rail' ? '2px solid #d4a017' : undefined,
+            boxShadow: layout === 'rail' ? 'inset calc(var(--px, 2px) * -1) 0 0 #8e6a3a, 2px 0 8px -1px rgba(0,0,0,0.5)' : 'inset 0 var(--px, 2px) 0 #8e6a3a, 0 -2px 8px -1px rgba(0,0,0,0.5)',
+            borderTop: layout === 'bar' ? PX_EDGE : undefined,
+            borderRight: layout === 'rail' ? PX_EDGE : undefined,
           }}
         >
           {tabs.map(tab => {
@@ -349,7 +351,7 @@ function MenuSheet({ centred, showItems, items, onClose, onItem, onLogout, saveS
         className={centred
           ? 'fixed z-[91] left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(440px,calc(100vw-32px))] max-h-[88vh] overflow-y-auto bg-white border-2 border-[#4a2f18] rounded-3xl px-5 pt-6 pb-5'
           : 'fixed z-[91] left-0 right-0 bottom-0 max-h-[88vh] overflow-y-auto bg-white border-2 border-b-0 border-[#4a2f18] rounded-t-3xl px-5 pt-6'}
-        style={{ boxShadow: '0 0 0 3px #d4a017', paddingBottom: centred ? undefined : 'calc(1.5rem + env(safe-area-inset-bottom, 0px))' }}
+        style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d', paddingBottom: centred ? undefined : 'calc(1.5rem + env(safe-area-inset-bottom, 0px))' }}
       >
         <Nail className="top-2 left-2" />
         <Nail className="top-2 right-2" />
@@ -392,28 +394,28 @@ function MenuTile({ icon, label, onClick }: { icon: string; label: string; onCli
 // gold "!" while today's Main Quest waits, and Town, straight home to Baylan. They sit on the right
 // above the Curio Arena button; the Menu button stays in the top bar.
 function CalmButtons({ questBang, onQuests, onTown, onMenu, onCurios }: { questBang: boolean; onQuests: () => void; onTown: () => void; onMenu: () => void; onCurios: () => void }) {
-  const round = `relative flex flex-col items-center justify-center rounded-full border-[3px] active:scale-95 ${FOCUS_RING}`;
+  const round = `px-card-dark relative flex flex-col items-center justify-center active:translate-y-[2px] ${FOCUS_RING}`;
   return (
     <div className="home-calm-buttons fixed right-3 z-[80] flex flex-col items-center gap-2.5" style={{ bottom: 'calc(1rem + env(safe-area-inset-bottom, 0px))' }}>
       <button type="button" onClick={onQuests} aria-label={questBang ? "Quests, today's quest is waiting" : 'Quests'} data-testid="calm-quests"
-        className={round} style={{ width: 66, height: 66, backgroundImage: DARK_BAR, borderColor: questBang ? '#ffd23f' : '#d4a017', boxShadow: questBang ? '0 0 14px #ffd23f, 0 3px 8px rgba(0,0,0,0.5)' : '0 3px 8px rgba(0,0,0,0.5)' }}>
+        className={round} style={{ width: 66, height: 66, filter: questBang ? 'drop-shadow(0 0 8px #ffd23f) drop-shadow(0 3px 4px rgba(0,0,0,0.5))' : 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
         <img src="/main ui/mainquest.png" alt="" className="w-9 h-9 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#f5c542' }}>Quests</span>
         {questBang && <Bang big />}
       </button>
       <button type="button" onClick={onTown} aria-label="Go to town" data-testid="calm-town"
-        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
+        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
         <span aria-hidden className="text-[24px] leading-none">🏘️</span>
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Town</span>
       </button>
       {/* Stands in for the Curio Arena stadium button, which hides out of town (globals.css). */}
       <button type="button" onClick={onCurios} aria-label="Curios" data-testid="calm-curios"
-        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
+        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
         <img src="/nav/curios.png" alt="" className="w-7 h-7 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Curios</span>
       </button>
       <button type="button" onClick={onMenu} aria-label="Menu" aria-haspopup="dialog" data-testid="calm-menu"
-        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
+        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
         <img src="/nav/menu.png" alt="" className="w-7 h-7 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Menu</span>
       </button>
