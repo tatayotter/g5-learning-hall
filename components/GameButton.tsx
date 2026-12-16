@@ -59,6 +59,17 @@ const questButtonStyle: React.CSSProperties = {
     '0 0.1270em 0 0.0476em rgba(0,0,0,0.75)',
 };
 
+const questHighlightStyle: React.CSSProperties = {
+  position: 'absolute',
+  top: '0.22em', // clear of the 0.1587em top inner-shadow band
+  right: '0.15em',
+  width: '0.5em',
+  height: '0.22em',
+  background: 'rgba(255,255,255,0.75)',
+  borderRadius: '50%',
+  transform: 'rotate(10deg)',
+};
+
 const questTextShadowStyle: React.CSSProperties = {
   position: 'absolute',
   top: '0.09em',
@@ -140,37 +151,11 @@ export const CURIO_CARD_STYLES = `
   .ccard:active { transform:translateY(var(--px,2px)); }
   .ccard-lv { font-size:12px; font-weight:800; color:#fbf5bd; background:#825c2f; border:var(--px,2px) solid #3e1f1d; padding:0 8px; }
   .ccard-selected { border-image-slice:30; background:#f5c95c; box-shadow:0 0 0 var(--px,2px) #c9781a; transform:translateY(calc(var(--px,2px) * -1)); }
-  .ccard-tag { position:absolute; top:-12px; left:50%; transform:translateX(-50%); z-index:2; overflow:hidden; white-space:nowrap;
-    border-style:solid; border-width:calc(var(--px,2px)*2) calc(var(--px,2px)*2) calc(var(--px,2px)*3);
-    border-image:url('/ui/pixel/btn-gold.png') 18 18 24 fill / calc(var(--px,2px)*2) calc(var(--px,2px)*2) calc(var(--px,2px)*3) / 0 stretch; padding:.05em .5em; }
+  .ccard-tag { position:absolute; top:-10px; left:50%; transform:translateX(-50%); z-index:2; overflow:hidden; white-space:nowrap;
+    background:#f5c542; border:0.0476em solid #000; border-radius:0.508em; padding:.25em .7em; }
   .ccard-check { position:absolute; top:4px; right:4px; width:22px; height:22px; background:#22a04b; color:#fff;
     border:var(--px,2px) solid #14532d; font-size:12px; font-weight:900; display:flex; align-items:center; justify-content:center; z-index:2; }
 `;
-
-export type PixelButtonColor = 'green' | 'gold' | 'brown' | 'red' | 'blue' | 'purple' | 'gray';
-
-// Pixel RPG skin (2026-12-16): the 'quest' button is now one of the kit's pixel buttons
-// (app/pixel-ui.css .px-btn). Callers still pass any hex `color`; it picks the nearest kit
-// colour by hue, so the ~200 existing call sites keep their meaning (gray = done/disabled,
-// brown = back, blue = go...). The default (the old gold) is the kit's own green.
-export function pixelButtonColor(hex?: string): PixelButtonColor {
-  if (!hex || hex.toLowerCase() === QUEST_DEFAULT_COLOR) return 'green';
-  const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex.trim());
-  if (!m) return 'green';
-  const [r, g, b] = [m[1], m[2], m[3]].map(h => parseInt(h, 16) / 255);
-  const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
-  const sat = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
-  if (sat < 0.2) return 'gray';
-  let h = 0;
-  if (max === r) h = ((g - b) / d) % 6; else if (max === g) h = (b - r) / d + 2; else h = (r - g) / d + 4;
-  h = (h * 60 + 360) % 360;
-  if (h < 15 || h >= 340) return 'red';
-  if (h < 45) return l < 0.4 || sat < 0.6 ? 'brown' : 'gold';
-  if (h < 66) return 'gold';
-  if (h < 185) return 'green';
-  if (h < 250) return 'blue';
-  return 'purple';
-}
 
 export default function GameButton({ children, className, variant = 'plain', color, icon, sub, style, disabled, ...props }: GameButtonProps) {
   if (variant === 'quest') {
@@ -179,22 +164,21 @@ export default function GameButton({ children, className, variant = 'plain', col
       <motion.button
         disabled={disabled}
         whileHover={disabled ? undefined : { scale: 1.02 }}
-        whileTap={disabled ? undefined : { scale: 0.97 }}
+        whileTap={disabled ? undefined : { scale: 0.95 }}
         onTapStart={disabled ? undefined : () => playPageFlip()}
-        className={`px-btn px-btn-${pixelButtonColor(color)} ${className ?? ''}`}
+        className={className}
         style={{
-          fontFamily: questButtonStyle.fontFamily,
-          letterSpacing: questButtonStyle.letterSpacing,
-          position: 'relative',
-          padding: '0.2em 0.75em 0.25em',
+          ...questButtonStyle,
+          background: color ?? QUEST_DEFAULT_COLOR,
           ...(tileLayout
-            ? { display: 'flex', alignItems: 'center', gap: '0.3em', textAlign: 'left', padding: '0.15em 0.4em 0.2em' }
+            ? { display: 'flex', alignItems: 'center', gap: '0.3em', textAlign: 'left', padding: '0.25em 0.5em' }
             : null),
-          ...(disabled ? { opacity: 0.6, cursor: 'not-allowed' } : { cursor: 'pointer' }),
+          ...(disabled ? { opacity: 0.5, filter: 'saturate(0.6)', cursor: 'not-allowed' } : { cursor: 'pointer' }),
           ...style,
         }}
         {...props}
       >
+        <span aria-hidden style={questHighlightStyle} />
         {icon && <span style={{ position: 'relative', flexShrink: 0, width: '2.2em', height: '2.2em', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{icon}</span>}
         <span style={{ position: 'relative', minWidth: 0 }}>
           <span style={{ position: 'relative', display: 'inline-block' }}>

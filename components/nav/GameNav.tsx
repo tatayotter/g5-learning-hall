@@ -394,28 +394,28 @@ function MenuTile({ icon, label, onClick }: { icon: string; label: string; onCli
 // gold "!" while today's Main Quest waits, and Town, straight home to Baylan. They sit on the right
 // above the Curio Arena button; the Menu button stays in the top bar.
 function CalmButtons({ questBang, onQuests, onTown, onMenu, onCurios }: { questBang: boolean; onQuests: () => void; onTown: () => void; onMenu: () => void; onCurios: () => void }) {
-  const round = `px-card-dark relative flex flex-col items-center justify-center active:translate-y-[2px] ${FOCUS_RING}`;
+  const round = `relative flex flex-col items-center justify-center rounded-full border-[3px] active:scale-95 ${FOCUS_RING}`;
   return (
     <div className="home-calm-buttons fixed right-3 z-[80] flex flex-col items-center gap-2.5" style={{ bottom: 'calc(1rem + env(safe-area-inset-bottom, 0px))' }}>
       <button type="button" onClick={onQuests} aria-label={questBang ? "Quests, today's quest is waiting" : 'Quests'} data-testid="calm-quests"
-        className={round} style={{ width: 66, height: 66, filter: questBang ? 'drop-shadow(0 0 8px #ffd23f) drop-shadow(0 3px 4px rgba(0,0,0,0.5))' : 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
+        className={round} style={{ width: 66, height: 66, backgroundImage: DARK_BAR, borderColor: questBang ? '#ffd23f' : '#d4a017', boxShadow: questBang ? '0 0 14px #ffd23f, 0 3px 8px rgba(0,0,0,0.5)' : '0 3px 8px rgba(0,0,0,0.5)' }}>
         <img src="/main ui/mainquest.png" alt="" className="w-9 h-9 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#f5c542' }}>Quests</span>
         {questBang && <Bang big />}
       </button>
       <button type="button" onClick={onTown} aria-label="Go to town" data-testid="calm-town"
-        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
+        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
         <span aria-hidden className="text-[24px] leading-none">🏘️</span>
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Town</span>
       </button>
       {/* Stands in for the Curio Arena stadium button, which hides out of town (globals.css). */}
       <button type="button" onClick={onCurios} aria-label="Curios" data-testid="calm-curios"
-        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
+        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
         <img src="/nav/curios.png" alt="" className="w-7 h-7 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Curios</span>
       </button>
       <button type="button" onClick={onMenu} aria-label="Menu" aria-haspopup="dialog" data-testid="calm-menu"
-        className={round} style={{ width: 56, height: 56, filter: 'drop-shadow(0 3px 4px rgba(0,0,0,0.5))' }}>
+        className={round} style={{ width: 56, height: 56, backgroundImage: DARK_BAR, borderColor: '#d4a017', boxShadow: '0 3px 8px rgba(0,0,0,0.5)' }}>
         <img src="/nav/menu.png" alt="" className="w-7 h-7 object-contain" />
         <span style={{ ...TAB_TEXT, fontSize: 9, color: '#e8d0a0' }}>Menu</span>
       </button>
