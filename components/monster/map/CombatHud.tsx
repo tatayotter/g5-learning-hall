@@ -1,0 +1,219 @@
+'use client';
+// components/monster/map/CombatHud.tsx
+// Map combat, step 1 (preview only, ?blots): the kid's HP and MP bars, the team's faces (tap one
+// to make it the leader wisp that fights), the attack on/off switch (off saves MP) and the
+// "too tired" pop-up after a knock-out. The fights themselves run in lib/phaserMap/blots.ts.
+// Hard-edged, flat pixel frames to match the sprites (Rowil: the smooth GUI didn't fit).
+import { useContext, useEffect, useState, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
+import { MapHudContext } from '@/components/MapStage';
+import { MonsterImage } from '@/components/battle/shared';
+import GamePopup from '@/components/game/GamePopup';
+import { ELEMENT_COLOR } from '@/lib/regions';
+import type { CombatHud as HudState } from '@/lib/phaserMap/blots';
+import type { MonsterDef, Element } from '@/lib/monsterConfig';
+
+export interface CombatTeamFace {
+  id: string;
+  name: string;
+  element: Element;
+  level: number;
+  monster?: MonsterDef;
+}
+
+/** How long a new leader has to wait before the next swap. */
+export const SWAP_COOLDOWN_MS = 3000;
+/** The knock-out pop-up picks "Wake up in Inkwell Town" by itself after this long. */
+const KO_AUTO_S = 20;
+
+const FRAME = '#120b05';
+const PANEL = '#2a1d10';
+
+function Bar({ value, max, fill, back, label }: { value: number; max: number; fill: string; back: string; label: string }) {
+  const pct = max > 0 ? Math.max(0, Math.min(100, (value / max) * 100)) : 0;
+  return (
+    <div className="flex items-center gap-1.5">
+      <span className="w-6 text-[10px] font-bold text-[#ffe9b8] tracking-wide">{label}</span>
+      <div className="relative h-3 w-28 sm:w-36" style={{ background: back, boxShadow: `0 0 0 2px ${FRAME}` }}>
+        <div className="absolute inset-y-0 left-0 transition-[width] duration-150" style={{ width: `${pct}%`, background: fill }} />
+        <div className="absolute inset-x-0 top-0 h-[3px]" style={{ background: 'rgba(255,255,255,.22)', width: `${pct}%` }} />
+      </div>
+      <span className="text-[10px] font-bold text-[#ffe9b8] tabular-nums w-14">{value}/{max}</span>
+    </div>
+  );
+}
+
+// A little pixel sword, drawn square by square (12 x 12).
+const SWORD = ['..........WW', '.........WLW', '........WLW.', '.......WLW..', '......WLW...', '..G..WLW....', '..GG.LW.....', '...GGW......', '...BGG......', '..BB..GG....', '.BB.........', 'BB..........'];
+const SWORD_COL: Record<string, string> = { W: '#e8eef6', L: '#9aa8bc', G: '#e0a030', B: '#7a4a20' };
+function SwordIcon({ off }: { off: boolean }) {
+  return (
+    <svg viewBox="0 0 12 12" width={24} height={24} shapeRendering="crispEdges" style={off ? { filter: 'grayscale(1) brightness(.6)' } : undefined} aria-hidden>
+      {SWORD.flatMap((row, y) => [...row].map((ch, x) => (SWORD_COL[ch] ? <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill={SWORD_COL[ch]} /> : null)))}
+    </svg>
+  );
+}
+
+function PixelButton({ onClick, children, title, className = '', style }: { onClick: () => void; children: ReactNode; title: string; className?: string; style?: React.CSSProperties }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      title={title}
+      aria-label={title}
+      className={`pointer-events-auto select-none active:translate-y-px ${className}`}
+      style={{ background: PANEL, boxShadow: `0 0 0 2px ${FRAME}, inset 0 -3px 0 rgba(0,0,0,.35)`, ...style }}
+    >
+      {children}
+    </button>
+  );
+}
+
+export default function CombatHud({
+  hud, team, leader, onPickLeader, swapAt, attacksOn, onToggleAttacks, knockedOut, onWake, onTestKnockOut,
+}: {
+  hud: HudState | null;
+  team: CombatTeamFace[];
+  leader: number;
+  onPickLeader: (i: number) => void;
+  /** When the leader last changed (ms, Date.now()), for the cooldown sweep. */
+  swapAt: number;
+  attacksOn: boolean;
+  onToggleAttacks: () => void;
+  knockedOut: boolean;
+  onWake: () => void;
+  /** Preview builds: fall down on purpose, to check the knock-out. */
+  onTestKnockOut?: () => void;
+}) {
+  const hudBottom = useContext(MapHudContext);
+
+  // Q switches attacks on and off (desktop), like the playground.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (e.key === 'q' || e.key === 'Q') onToggleAttacks();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onToggleAttacks]);
+
+  // The leader-swap cooldown, ticking down on every face but the leader's.
+  const [now, setNow] = useState(() => Date.now());
+  const coolLeft = Math.min(SWAP_COOLDOWN_MS, Math.max(0, SWAP_COOLDOWN_MS - (now - swapAt)));
+  useEffect(() => {
+    if (coolLeft <= 0) return;
+    const id = window.setInterval(() => setNow(Date.now()), 100);
+    return () => window.clearInterval(id);
+  }, [coolLeft, swapAt]);
+
+  if (typeof document === 'undefined') return null;
+  const lowHp = hud && hud.hp > 0 && hud.hp / hud.maxHp < 0.25;
+
+  return createPortal(
+    <>
+      {/* HP and MP, top left under the top bar. */}
+      {hud && (
+        <div className="fixed z-[80] left-[calc(env(safe-area-inset-left,0px)+8px)] pointer-events-none px-2 py-1.5 flex flex-col gap-1.5"
+          style={{ top: (hudBottom || 64) + 8, background: 'rgba(18,11,5,.72)', boxShadow: `0 0 0 2px ${FRAME}` }}
+          data-testid="combat-bars">
+          <Bar label="HP" value={hud.hp} max={hud.maxHp} fill={lowHp ? '#e0442e' : '#5ec04a'} back="#3a1712" />
+          <Bar label="MP" value={hud.mp} max={hud.maxMp} fill="#4a9ae8" back="#121f3a" />
+          {hud.sleeping && <span className="text-[10px] font-bold text-[#bcd4ff]">Your leader is sleepy. Zzz…</span>}
+        </div>
+      )}
+
+      {/* The team's faces, just above the menu compass: tap one to make it the leader. */}
+      {!knockedOut && team.length > 0 && (
+        <div className="fixed z-[80] left-1/2 -translate-x-1/2 bottom-[calc(env(safe-area-inset-bottom,0px)+112px)] lg:bottom-[104px] [@media(max-height:500px)]:bottom-2 pointer-events-none flex items-end gap-2"
+          data-testid="combat-team">
+          {team.map((c, i) => {
+            const isLead = i === leader;
+            const col = ELEMENT_COLOR[c.element]?.text ?? '#ffe9b8';
+            const cooling = !isLead && coolLeft > 0;
+            return (
+              <PixelButton
+                key={c.id}
+                title={isLead ? `${c.name} is leading` : `Make ${c.name} the leader`}
+                onClick={() => { if (!isLead && !cooling) onPickLeader(i); }}
+                className={`relative flex flex-col items-center ${isLead ? '-translate-y-2' : ''}`}
+                style={{
+                  width: isLead ? 50 : 42, height: isLead ? 50 : 42,
+                  boxShadow: isLead
+                    ? `0 0 0 2px ${FRAME}, 0 0 0 4px #ffd34a, 0 0 0 6px ${FRAME}`
+                    : `0 0 0 2px ${FRAME}, inset 0 -3px 0 ${col}`,
+                }}
+              >
+                <MonsterImage monster={c.monster} className="w-full h-full object-contain p-0.5" emojiClassName="text-xl" />
+                <span className="absolute -bottom-1 right-0 text-[9px] font-bold px-0.5 leading-tight" style={{ background: FRAME, color: col }}>{c.level}</span>
+                {isLead && (
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 text-[8px] font-bold px-1 leading-tight whitespace-nowrap" style={{ background: '#ffd34a', color: FRAME, boxShadow: `0 0 0 1px ${FRAME}` }}>
+                    {hud?.sleeping ? 'Zzz' : 'Leader'}
+                  </span>
+                )}
+                {cooling && (
+                  <span className="absolute inset-0 pointer-events-none" style={{ background: 'rgba(10,8,7,.6)', clipPath: `inset(${100 - (coolLeft / SWAP_COOLDOWN_MS) * 100}% 0 0 0)` }} />
+                )}
+              </PixelButton>
+            );
+          })}
+          <div className="flex flex-col gap-2 ml-1">
+            <PixelButton
+              title={attacksOn ? 'Attacks on (Q): tap to rest and save MP' : 'Attacks off (Q): tap to fight again'}
+              onClick={onToggleAttacks}
+              className="w-11 h-12 flex flex-col items-center justify-center gap-0.5"
+              style={attacksOn ? undefined : { background: '#3a3430' }}
+            >
+              <SwordIcon off={!attacksOn} />
+              <span className="text-[9px] font-bold px-1 leading-tight" style={attacksOn ? { background: '#3fae4a', color: '#0d2a10' } : { background: '#8a2a22', color: '#ffd9d2' }}>
+                {attacksOn ? 'ON' : 'OFF'}
+              </span>
+            </PixelButton>
+          </div>
+          {onTestKnockOut && (
+            <PixelButton title="Test knock-out (preview only)" onClick={onTestKnockOut} className="w-11 h-12 text-[9px] font-bold text-[#ffd9d2] leading-tight" style={{ background: '#5a1f1a' }}>
+              Test<br />KO
+            </PixelButton>
+          )}
+        </div>
+      )}
+
+      {/* Low HP: a red glow round the screen edge. */}
+      {lowHp && <div className="fixed inset-0 z-[79] pointer-events-none" style={{ boxShadow: 'inset 0 0 60px 10px rgba(224,48,32,.45)' }} />}
+
+      {knockedOut && <KnockOutPopup onWake={onWake} />}
+    </>,
+    document.body,
+  );
+}
+
+// "Too tired!": wake up in Inkwell Town, picked by itself after 20 seconds.
+function KnockOutPopup({ onWake }: { onWake: () => void }) {
+  const [left, setLeft] = useState(KO_AUTO_S);
+  useEffect(() => {
+    const started = Date.now();
+    let done = false;
+    const id = window.setInterval(() => {
+      const l = Math.max(0, KO_AUTO_S - Math.floor((Date.now() - started) / 1000));
+      setLeft(l);
+      if (l <= 0 && !done) { done = true; window.clearInterval(id); onWake(); }
+    }, 250);
+    return () => window.clearInterval(id);
+  }, [onWake]);
+  return (
+    <GamePopup
+      title="Too tired!"
+      subtitle="The Blots got you this time."
+      onClose={onWake}
+      testId="combat-ko"
+      footer={
+        <button type="button" onClick={onWake} className="w-full py-2.5 font-bold text-[#0d2a10]" style={{ background: '#5ec04a', boxShadow: `0 0 0 2px ${FRAME}, inset 0 -3px 0 rgba(0,0,0,.25)` }}>
+          Wake up in Inkwell Town ({left})
+        </button>
+      }
+    >
+      <p className="text-sm text-[#3a2a18]">You fell down! Rest up in Inkwell Town and come back stronger. You keep everything you found.</p>
+    </GamePopup>
+  );
+}

@@ -67,7 +67,8 @@
 import Phaser from 'phaser';
 import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
-import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN, runsSideways } from '@/lib/lpc/look';
+import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN, MOVE, runsSideways } from '@/lib/lpc/look';
+import BlotLayer, { type BlotsConfig, type CombatHud } from './blots';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -146,6 +147,17 @@ export type MapBackground =
     };
 
 // `color`: the glow's tint (the next map's element color).
+/** Map combat on the map (lib/phaserMap/blots.ts). wake and testKo count up: each new number
+ *  wakes the kid after a knock-out (in Inkwell Town) or knocks them out (preview test button). */
+export interface MapCombatState {
+  config: BlotsConfig;
+  canWalk: (x: number, y: number) => boolean;
+  onHud: (s: CombatHud) => void;
+  onKnockedOut: () => void;
+  wake: number;
+  testKo: number;
+}
+
 export interface MapExit { x: number; y: number; w: number; h: number; side: 'n' | 's' | 'e' | 'w'; locked: boolean; color: number }
 
 export interface MapCanvasSyncState {
@@ -176,6 +188,8 @@ export interface MapCanvasSyncState {
   scrollFates?: Record<number, ScrollFate>;
   /** The kid's team curios, floating around them as wisps of their element (companionWisps.ts). */
   companions?: Companion[];
+  /** Map combat (blots.ts): Blots on this map and the leader wisp fighting them, or null. */
+  combat?: MapCombatState | null;
   /** Trash items to render below the foliage layer (depth 9). */
   trashItems?: Array<{ id: string; type: string; x: number; y: number }>;
   /** IDs of trash items currently in pickup animation. */
@@ -446,6 +460,14 @@ export default class TrainingMapScene extends Phaser.Scene {
   private groundFx: GroundFx | null = null;
   private scrollGlow: ScrollGlow | null = null;
   private companions: CompanionWisps | null = null;
+  // Map combat (blots.ts), and the knock-out fall it plays on the kid.
+  private blots: BlotLayer | null = null;
+  private blotsKey = '';
+  private blotsCalls = { wake: 0, testKo: 0 };
+  private combatState: MapCombatState | null = null;
+  private fallTimer: Phaser.Time.TimerEvent | null = null;
+  private knockedDown = false;
+  private hurtTimer: Phaser.Time.TimerEvent | null = null;
   // The texture on the plain ground (see groundTexture.ts).
   private groundTexture: GroundTexture | null = null;
   private nightLight: Phaser.GameObjects.Image | null = null;
@@ -532,6 +554,11 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.scrollGlow?.update(this.lastTransform, time);
     this.companions?.update(this.lastTransform, time, delta, this.self?.shadow ?? null, this.self?.image.depth ?? 10, !this.self?.image.visible);
     for (const o of this.others.values()) o.wisps?.update(this.lastTransform, time, delta, o.shadow, o.image.depth, !o.image.visible || o.image.alpha < 0.5);
+    if (this.blots) {
+      const feet = this.self?.shadow && this.self.image.visible ? { x: this.self.shadow.x, y: this.self.shadow.y } : null;
+      this.blots.update(this.lastTransform, delta, feet, this.companions?.activeSpot(this.lastTransform) ?? null, this.ambience?.nightLevel ?? 0);
+      this.companions?.pinActive(this.blots.wispPin());
+    }
     if (this.critters || this.groundFx) {
       const walkers = this.walkers();
       this.critters?.update(this.lastTransform, time, walkers, this.ambience?.nightLevel ?? 0, this.windStrength);
@@ -1089,6 +1116,60 @@ export default class TrainingMapScene extends Phaser.Scene {
     tracked.wasMoving = isMoving;
   }
 
+  private applyCombat(state: MapCanvasSyncState) {
+    const c = state.combat;
+    if (!c) {
+      if (this.blots) { this.blots.destroy(); this.blots = null; this.blotsKey = ''; this.combatState = null; this.companions?.pinActive(null); }
+      // Woke up in town (no Blots there): stand back up.
+      if (this.fallTimer || this.knockedDown) { this.fallTimer?.remove(); this.fallTimer = null; this.knockedDown = false; this.heroAct(null); }
+      return;
+    }
+    this.combatState = c;
+    if (!this.blots) {
+      this.blots = new BlotLayer(this, {
+        canWalk: (x, y) => this.combatState?.canWalk(x, y) ?? false,
+        onHud: h => this.combatState?.onHud(h),
+        onKnockedOut: () => { this.playKnockOut(); this.combatState?.onKnockedOut(); },
+        kidHurt: () => this.flashKidHurt(),
+      });
+      this.blotsCalls = { wake: c.wake, testKo: c.testKo };
+    }
+    const key = JSON.stringify(c.config);
+    if (key !== this.blotsKey) { this.blotsKey = key; this.blots.setConfig(c.config); }
+    if (c.wake !== this.blotsCalls.wake) { this.blotsCalls.wake = c.wake; this.wakeFromKnockOut(); }
+    if (c.testKo !== this.blotsCalls.testKo) { this.blotsCalls.testKo = c.testKo; this.blots.knockOut(); }
+  }
+
+  /** Map combat: the kid falls down (LPC fall), then lies there until wakeFromKnockOut(). */
+  private playKnockOut() {
+    this.fallTimer?.remove();
+    this.knockedDown = true;
+    let f = 0;
+    this.heroAct(MOVE.fall.first);
+    this.fallTimer = this.time.addEvent({
+      delay: 120, repeat: MOVE.fall.frames - 2,
+      callback: () => { f++; if (this.heroActing) this.self?.image.setFrame(MOVE.fall.first + f); },
+    });
+  }
+
+  /** Map combat: back on their feet (Inkwell Town), with full HP. */
+  private wakeFromKnockOut() {
+    this.fallTimer?.remove();
+    this.fallTimer = null;
+    this.knockedDown = false;
+    this.heroAct(null);
+    this.blots?.wake();
+  }
+
+  /** Map combat: a short red flash on the kid when a Blot hits them. */
+  private flashKidHurt() {
+    const img = this.self?.image;
+    if (!img) return;
+    img.setTint(0xff7a6a);
+    this.hurtTimer?.remove();
+    this.hurtTimer = this.time.delayedCall(140, () => this.self?.image.clearTint());
+  }
+
   private selfIsHero(): boolean {
     return !!this.self && this.self.image.texture.key.startsWith(`sheet:${LOOK_PREFIX}`);
   }
@@ -1235,6 +1316,7 @@ export default class TrainingMapScene extends Phaser.Scene {
     this.scrollGlow.setScrolls(state.scrolls ?? [], state.scrollFates);
     this.companions ??= new CompanionWisps(this);
     this.companions.set(state.companions ?? []);
+    this.applyCombat(state);
   }
 
   private ensureTexture(key: string, url: string, onReady: () => void) {

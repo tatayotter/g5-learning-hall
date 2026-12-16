@@ -2,8 +2,8 @@
 """Builds the Stylist's outfit shop from the Universal LPC generator.
 
 Writes
-  public/lpc/parts/<id>[_<n>].webp   each item's layer art for the teen body, walk only, two rows
-                                     (front, right) x 9 frames of 64 px, in the art's own colours
+  public/lpc/parts/<id>[_<n>].webp   each item's layer art for the teen body: walks, run, tool
+                                     actions and special moves (see part_sheet), in the art's own colours
   public/lpc/icons.webp              one 40x40 icon per item (front pose, first colour), a grid
   lib/lpc/wardrobe.json              the catalog the game reads: items, layers (z order), recolour
                                      ramps, offered colours, prices, icon cells
@@ -135,17 +135,39 @@ def drm_ok(d: dict) -> bool:
 # A part's sheet: row 0 front walk, row 1 right walk (9 frames each), row 2 the right-facing
 # actions: slash (6 frames, the axe and pickaxe swing) then thrust (8 frames, watering, digging,
 # casting), row 3 the back walk (walking up), rows 4-6 the run (8 frames) down, right and up.
+# Rows 7-9 are the special moves, facing the viewer: 7 spellcast (7) then hurt, the fall (6);
+# 8 thrust (8) then slash (6); 9 jump (5) then emote, arms up (3).
 # lib/lpc/look.ts reads the same layout.
 ACT_COLS = {'slash': 6, 'thrust': 8}
 SHEET_W = 64 * sum(ACT_COLS.values())  # 14 frames, wider than the 9 walk frames
+SHEET_H = 64 * 10
+# (sheet row, LPC animation, frames); LPC row 2 faces the viewer, hurt has only one row.
+MOVES = [(7, 'spellcast', 7), (7, 'hurt', 6), (8, 'thrust', 8), (8, 'slash', 6), (9, 'jump', 5), (9, 'emote', 3)]
 missing_actions: dict[str, set] = {}
+
+
+_lift: dict[str, list[int]] = {}
+
+
+def body_lift(lpc: Lpc, anim: str, n: int) -> list[int]:
+    """How far the feet move (px, down +) in each front frame of a move, against standing.
+    Lets a stand-in frame ride along with the jump (the crouch is not followed)."""
+    if anim not in _lift:
+        def foot(a):
+            ys = np.nonzero(a[..., 3])[0]
+            return int(ys.max()) if len(ys) else 0
+        walk = np.array(Image.open(lpc.layer_file('body/bodies/teen/', 'walk', 'light')).convert('RGBA'))
+        mv = np.array(Image.open(lpc.layer_file('body/bodies/teen/', anim, 'light')).convert('RGBA'))
+        t0 = foot(walk[128:192, :64])
+        _lift[anim] = [foot(mv[128:192, 64 * k:64 * (k + 1)]) - t0 for k in range(n)]
+    return _lift[anim]
 
 
 def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray | None:
     walk = lpc.layer_file(path, 'walk', variant)
     if not walk:
         return None
-    out = np.zeros((64 * 7, SHEET_W, 4), np.uint8)
+    out = np.zeros((SHEET_H, SHEET_W, 4), np.uint8)
     a = np.array(Image.open(walk).convert('RGBA'))
     for i, r in [(0, 2), (1, 3), (3, 0)]:  # sheet row <- LPC walk row (0 up, 2 down, 3 right)
         part = a[r * 64:(r + 1) * 64, :64 * 9]
@@ -171,6 +193,24 @@ def part_sheet(lpc: Lpc, path: str, variant: str | None, iid: str) -> np.ndarray
         missing_actions.setdefault('run', set()).add(iid)
         for i, w in [(4, 0), (5, 1), (6, 3)]:
             out[i * 64:(i + 1) * 64, :64 * 8] = out[w * 64:(w + 1) * 64, 64:64 * 9]
+    x = {7: 0, 8: 0, 9: 0}
+    for row, anim, n in MOVES:
+        f = lpc.layer_file(path, anim, variant)
+        if f:
+            b = np.array(Image.open(f).convert('RGBA'))
+            r = 0 if anim == 'hurt' else 2
+            part = b[r * 64:(r + 1) * 64, :64 * n]
+            out[row * 64:row * 64 + part.shape[0], x[row]:x[row] + part.shape[1]] = part
+        elif anim != 'hurt':
+            # Not drawn for this move: the standing front frame stands in, so a hat or shirt
+            # stays on (these moves keep the body roughly in place, except the jump's lift).
+            missing_actions.setdefault(anim, set()).add(iid)
+            for k, dy in enumerate(body_lift(lpc, anim, n)):
+                f0 = np.roll(out[0:64, 0:64], dy, axis=0)
+                out[row * 64:(row + 1) * 64, x[row] + 64 * k:x[row] + 64 * (k + 1)] = f0
+        else:
+            missing_actions.setdefault(anim, set()).add(iid)
+        x[row] += 64 * n
     return out
 
 
@@ -240,7 +280,7 @@ def make_lanyard(neck: np.ndarray, rope: list[str]) -> np.ndarray:
             y0 = ys.max()
             if r in (3, 6):  # back: just the strap round the neck
                 continue
-            if r in (0, 4):  # front: a 5x5 card centred under the strap
+            if r in (0, 4, 7, 8, 9):  # front: a 5x5 card centred under the strap
                 x0 = int(round(xs[ys == y0].mean())) - 2
                 f[y0:y0 + 5, x0:x0 + 5, :3] = edge
                 f[y0:y0 + 5, x0:x0 + 5, 3] = 255
