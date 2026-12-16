@@ -10,7 +10,8 @@ import { MapHudContext } from '@/components/MapStage';
 import { MonsterImage } from '@/components/battle/shared';
 import GamePopup from '@/components/game/GamePopup';
 import { ELEMENT_COLOR } from '@/lib/regions';
-import { SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME, SPECIAL_TIP, type CombatHud as HudState } from '@/lib/phaserMap/blots';
+import { SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME, SPECIAL_TIP } from '@/lib/mapCombat';
+import type { CombatHud as HudState } from '@/lib/phaserMap/blots';
 import type { MonsterDef, Element } from '@/lib/monsterConfig';
 
 export interface CombatTeamFace {

@@ -19,6 +19,7 @@ import { setTextureFilter } from './textureFilter';
 import type { Element } from '@/lib/monsterConfig';
 import {
   BASE_HIT, BLOT_HP, ELEMENTS, SHOT_MP, TIERS, WAKE_MP, blotLevelRange, elementBonus, levelGap, mapStats, tierFor,
+  SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME,
   type BlotKind, type CombatCurio, type MapStats, type Tier,
 } from '@/lib/mapCombat';
 
@@ -78,18 +79,6 @@ export interface BlotsHooks {
   shake: (amp: number) => void;
 }
 
-/** What each special costs and how long it rests (combat doc + Rowil, 2026-12-15). */
-export const SPECIAL_MP = 40;
-export const SPECIAL_CD = 12_000;
-export const SPECIAL_NAME: Record<Element, string> = { fire: 'Fire Ring', water: 'Tidal Wave', leaf: 'Thorn Wall', storm: 'Thunder', shadow: 'Lucky Three', light: 'Sunburst' };
-export const SPECIAL_TIP: Record<Element, string> = {
-  fire: 'A ring of flames burns every Blot around you',
-  water: 'Pushes Blots back, slows them and heals you 20%',
-  leaf: "Blots can't get through for 5 seconds",
-  storm: 'Zaps every Blot near you and stuns them for 2 seconds',
-  shadow: 'Your next 3 hits are Lucky Hits',
-  light: 'A burst of light heals you 40%',
-};
 
 /** Where the leader wisp is (world pixels, its body and the ground under it). */
 export interface WispSpot { x: number; y: number; groundY: number }
