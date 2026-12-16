@@ -93,7 +93,20 @@ export function blotLevelRange(regionId: string): [number, number] {
 /** Where Blots can appear: wild maps and Ledger's Heart, never town or the Hideout. */
 export const hasBlots = (regionId: string) => regionId !== 'town' && regionId !== 'hideout';
 
-export type BlotKind = 'plain' | 'spitter' | 'splitter' | 'brute';
-export const KIND_NAME: Record<BlotKind, string> = { plain: 'Blot', spitter: 'Spitter', splitter: 'Splitter', brute: 'Ink Brute' };
+export type BlotKind = 'plain' | 'spitter' | 'splitter' | 'sneaky' | 'brute';
+export const KIND_NAME: Record<BlotKind, string> = { plain: 'Blot', spitter: 'Spitter', splitter: 'Splitter', sneaky: 'Sneaky Blot', brute: 'Ink Brute' };
 
 export const EL_NAME: Record<Element, string> = { fire: 'Fire', water: 'Water', leaf: 'Leaf', storm: 'Storm', shadow: 'Shadow', light: 'Light' };
+
+/** What each special costs and how long it rests (combat doc + Rowil, 2026-12-15). */
+export const SPECIAL_MP = 40;
+export const SPECIAL_CD = 12_000;
+export const SPECIAL_NAME: Record<Element, string> = { fire: 'Fire Ring', water: 'Tidal Wave', leaf: 'Thorn Wall', storm: 'Thunder', shadow: 'Lucky Three', light: 'Sunburst' };
+export const SPECIAL_TIP: Record<Element, string> = {
+  fire: 'A ring of flames burns every Blot around you',
+  water: 'Pushes Blots back, slows them and heals you 20%',
+  leaf: "Blots can't get through for 5 seconds",
+  storm: 'Zaps every Blot near you and stuns them for 2 seconds',
+  shadow: 'Your next 3 hits are Lucky Hits',
+  light: 'A burst of light heals you 40%',
+};

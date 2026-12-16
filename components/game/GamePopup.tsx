@@ -14,7 +14,6 @@
 //
 // Esc, the X and a tap outside all close it.
 import { useEffect, useId, type ReactNode } from 'react';
-import { woodTextureStyle, Nail } from '@/components/battle/MonsterHpPanel';
 import { questButtonFontFamily, questButtonLetterSpacing, questTextShadowStyle, questTextStyle } from '@/components/GameButton';
 
 export interface GamePopupProps {
@@ -64,23 +63,23 @@ export default function GamePopup({ title, speaker, icon, subtitle, toolbar, foo
   const sheet = (
     <div
       className={inline
-        ? `gp-sheet gp-inline relative flex flex-col w-full max-h-[88dvh] rounded-t-[20px] overflow-hidden border-2 border-b-0 border-[#4a2f18] sm:max-h-[85dvh] sm:rounded-[20px] sm:border-b-2
+        ? `gp-sheet gp-inline px-panel relative flex flex-col w-full max-h-[88dvh] overflow-hidden sm:max-h-[85dvh]
           ${size === 'lg' ? 'sm:w-[min(720px,94vw)]' : 'sm:w-[min(480px,94vw)]'}`
-        : `gp-sheet absolute inset-x-0 bottom-0 flex flex-col max-h-[88dvh] rounded-t-[20px] overflow-hidden border-2 border-b-0 border-[#4a2f18]
-        sm:inset-x-auto sm:bottom-auto sm:left-1/2 sm:top-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:max-h-[85dvh] sm:rounded-[20px] sm:border-b-2
+        : `gp-sheet px-panel absolute inset-x-0 bottom-0 flex flex-col max-h-[88dvh] overflow-hidden
+        sm:inset-x-auto sm:bottom-auto sm:left-1/2 sm:top-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:max-h-[85dvh]
         ${size === 'lg' ? 'sm:w-[min(720px,94vw)]' : 'sm:w-[min(480px,94vw)]'}`}
-      style={{ boxShadow: '0 0 0 3px #d4a017, 0 -6px 30px rgba(0,0,0,.45)' }}
+      style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, 0 -6px 30px rgba(0,0,0,.45)' }}
       {...(inline ? { role: 'dialog', 'aria-labelledby': titleId, 'data-testid': testId, ...dataAttrs } : {})}
     >
       <GamePopupHeader title={title} titleId={titleId} speaker={speaker} icon={icon} subtitle={subtitle} onClose={onClose} testId={testId} />
-      {toolbar && <div className="flex-shrink-0 bg-[#e8d0a0] border-b-2 border-[#c9a87a] px-3 py-2">{toolbar}</div>}
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain bg-[#f0ddb8] px-3 py-3 sm:px-4">
+      {toolbar && <div className="flex-shrink-0 bg-[#d9c48c] border-b-2 border-[#b89566] px-3 py-2">{toolbar}</div>}
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 py-3 sm:px-3">
         {children}
       </div>
       {footer && (
-        <div className="flex-shrink-0 bg-[#e8d0a0] border-t-2 border-[#c9a87a] px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">{footer}</div>
+        <div className="flex-shrink-0 bg-[#d9c48c] border-t-2 border-[#b89566] px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">{footer}</div>
       )}
-      {!footer && <div className="flex-shrink-0 bg-[#f0ddb8] pb-[env(safe-area-inset-bottom)] sm:hidden" />}
+      {!footer && <div className="flex-shrink-0 pb-[env(safe-area-inset-bottom)] sm:hidden" />}
     </div>
   );
   if (inline) return <><style>{POPUP_CSS}</style>{sheet}</>;
@@ -98,14 +97,12 @@ export default function GamePopup({ title, speaker, icon, subtitle, toolbar, foo
  *  (Baylan's quests, components/nav/BaylanQuestHeader.tsx). */
 export function GamePopupHeader({ title, titleId, speaker, icon, subtitle, onClose, testId, className = '', grabBar = true, closeLabel = 'Close' }: Pick<GamePopupProps, 'title' | 'speaker' | 'icon' | 'subtitle' | 'onClose' | 'testId'> & { titleId?: string; className?: string; grabBar?: boolean; closeLabel?: string }) {
   return (
-    <div className={`relative flex-shrink-0 px-3 pt-2 pb-3 sm:pt-3 ${className}`} style={woodTextureStyle}>
-      <Nail className="top-2 left-2" />
-      <Nail className="top-2 right-2" />
+    <div className={`px-head relative flex-shrink-0 px-2 pt-1.5 pb-2 sm:pt-2 ${className}`}>
       {/* The grab bar says "this slides" on a phone. */}
-      {grabBar && <div className="sm:hidden mx-auto mb-1.5 h-1 w-10 rounded-full bg-[#f0ddb8]/50" aria-hidden />}
+      {grabBar && <div className="sm:hidden mx-auto mb-1.5 h-1 w-10 bg-[#294040]/40" aria-hidden />}
       <div className="flex items-center gap-3 pr-12">
         {(speaker?.portrait ?? icon) && (
-          <div className="flex-shrink-0 w-14 h-14 rounded-full overflow-hidden border-2 border-[#d4a017] bg-[radial-gradient(circle,#fff6d6_0%,#f0ddb8_80%)] flex items-start justify-center">
+          <div className="px-card flex-shrink-0 w-14 h-14 overflow-hidden flex items-start justify-center">
             {speaker?.portrait ?? icon}
           </div>
         )}
@@ -117,11 +114,11 @@ export function GamePopupHeader({ title, titleId, speaker, icon, subtitle, onClo
             </span>
           </h2>
           {speaker?.line ? (
-            <p className="mt-1 inline-block max-w-full rounded-xl rounded-tl-sm bg-[#fffdf7] border-2 border-[#2a1505] px-2.5 py-1 text-[13px] font-semibold leading-snug text-[#2a1505]" data-testid={testId ? `${testId}-line` : undefined}>
+            <p className="mt-1 inline-block max-w-full bg-[#fbf5bd] border-2 border-[#294040] px-2.5 py-1 text-[13px] font-semibold leading-snug text-[#2a1505]" data-testid={testId ? `${testId}-line` : undefined}>
               {speaker.line}
             </p>
           ) : subtitle ? (
-            <p className="text-xs font-semibold leading-snug text-[#f0ddb8]" style={{ textShadow: '0 1px 2px rgba(0,0,0,.8)' }}>{subtitle}</p>
+            <p className="text-xs font-semibold leading-snug text-[#fbf5bd]" style={{ textShadow: '0 1px 0 #294040' }}>{subtitle}</p>
           ) : null}
         </div>
       </div>
@@ -129,7 +126,7 @@ export function GamePopupHeader({ title, titleId, speaker, icon, subtitle, onClo
         type="button"
         onClick={onClose}
         aria-label={closeLabel}
-        className="absolute right-2 top-1/2 -translate-y-1/2 w-11 h-11 flex items-center justify-center rounded-full bg-[#2a1505] border-2 border-[#d4a017] text-[#fde68a] text-xl font-black leading-none shadow-[0_3px_0_#1a0d05] active:translate-y-[calc(-50%+2px)] active:shadow-none"
+        className="px-close absolute right-1 top-1/2 -translate-y-1/2 w-11 h-11"
         data-testid={testId ? `${testId}-close` : undefined}
       >
         ×

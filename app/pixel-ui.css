@@ -1,0 +1,123 @@
+/* Pixel RPG UI skin (2026-12-16): the game's frames, panels and cards drawn with the
+   "Free Basic Pixel Art UI for RPG" kit, cut into public/ui/pixel/ by
+   scripts/build-pixel-ui.py. Fonts are NOT touched: only frames, fills and cards; the game keeps its own buttons.
+
+   Every piece is saved at 6x, so border-image-slice values are kit pixels x 6, and
+   --px is how many CSS pixels one kit pixel takes on screen (2 on phones, 3 on big screens).
+   See docs/STYLE_GUIDE.md "Pixel RPG skin". */
+
+:root { --px: 2px; }
+@media (min-width: 1024px) { :root { --px: 3px; } }
+
+/* ---------- Building blocks (use these on new screens) ---------- */
+
+/* Big wood-and-parchment window: pop-ups, panels over the map. */
+.px-panel {
+  border-style: solid;
+  border-width: calc(var(--px) * 4);
+  border-image: url('/ui/pixel/panel.png') 24 fill / calc(var(--px) * 4) / 0 round;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+/* Green title bar (the kit's window header). */
+.px-head {
+  border-style: solid;
+  border-width: calc(var(--px) * 2) calc(var(--px) * 3) calc(var(--px) * 3);
+  border-image: url('/ui/pixel/header.png') 12 18 18 fill / calc(var(--px) * 2) calc(var(--px) * 3) calc(var(--px) * 3) / 0 stretch;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Small framed parchment tile (shop tiles, answer cards, info boxes). */
+.px-card {
+  border-style: solid;
+  border-width: calc(var(--px) * 4);
+  border-image: url('/ui/pixel/card.png') 30 fill / calc(var(--px) * 5) / 0 stretch;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Dark wood tile (bars, HUD chips). */
+.px-card-dark {
+  border-style: solid;
+  border-width: calc(var(--px) * 3);
+  border-image: url('/ui/pixel/card-dark.png') 18 fill / calc(var(--px) * 3) / 0 stretch;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Kit buttons (not used by default: the game keeps its own buttons). .px-btn + a colour. Hover lightens, press drops one kit pixel. */
+.px-btn {
+  --px-btn: url('/ui/pixel/btn-green.png');
+  --px-btn-hover: url('/ui/pixel/btn-green-hover.png');
+  --px-btn-down: url('/ui/pixel/btn-green-down.png');
+  border-style: solid !important;
+  border-width: calc(var(--px) * 3) calc(var(--px) * 3) calc(var(--px) * 4) !important;
+  border-image-source: var(--px-btn) !important;
+  border-image-slice: 18 18 24 fill !important;
+  border-image-width: calc(var(--px) * 3) calc(var(--px) * 3) calc(var(--px) * 4) !important;
+  border-image-repeat: stretch !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.px-btn:not(:disabled):hover { border-image-source: var(--px-btn-hover) !important; }
+.px-btn:not(:disabled):active { border-image-source: var(--px-btn-down) !important; }
+.px-btn:disabled { filter: saturate(0.35) brightness(0.95); }
+.px-btn-green { --px-btn: url('/ui/pixel/btn-green.png'); --px-btn-hover: url('/ui/pixel/btn-green-hover.png'); --px-btn-down: url('/ui/pixel/btn-green-down.png'); }
+.px-btn-gold  { --px-btn: url('/ui/pixel/btn-gold.png');  --px-btn-hover: url('/ui/pixel/btn-gold-hover.png');  --px-btn-down: url('/ui/pixel/btn-gold-down.png'); }
+.px-btn-brown { --px-btn: url('/ui/pixel/btn-brown.png'); --px-btn-hover: url('/ui/pixel/btn-brown-hover.png'); --px-btn-down: url('/ui/pixel/btn-brown-down.png'); }
+.px-btn-red   { --px-btn: url('/ui/pixel/btn-red.png');   --px-btn-hover: url('/ui/pixel/btn-red-hover.png');   --px-btn-down: url('/ui/pixel/btn-red-down.png'); }
+.px-btn-blue  { --px-btn: url('/ui/pixel/btn-blue.png');  --px-btn-hover: url('/ui/pixel/btn-blue-hover.png');  --px-btn-down: url('/ui/pixel/btn-blue-down.png'); }
+.px-btn-purple { --px-btn: url('/ui/pixel/btn-purple.png'); --px-btn-hover: url('/ui/pixel/btn-purple-hover.png'); --px-btn-down: url('/ui/pixel/btn-purple-down.png'); }
+.px-btn-gray  { --px-btn: url('/ui/pixel/btn-gray.png');  --px-btn-hover: url('/ui/pixel/btn-gray-hover.png');  --px-btn-down: url('/ui/pixel/btn-gray-down.png'); }
+
+/* The kit's square close X. */
+.px-close {
+  background: url('/ui/pixel/close.png') center / calc(var(--px) * 12) no-repeat !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: transparent !important;
+  font-size: 0 !important;
+}
+.px-close:active { background-position: center calc(50% + var(--px)) !important; }
+
+/* ---------- Whole-game sweep: older screens pick the skin up without edits ----------
+   Hand-made parchment cards (the STYLE_GUIDE tokens) become framed pixel cards. Buttons keep
+   the game's own look (Rowil, 2026-12-16: the old buttons look better). Round things (rounded-full: icons, badges,
+   avatars) and the admin/blog pages are left alone. */
+
+.px-skin [class~="border-[#8b5e2a]"]:is([class~="bg-[#f0ddb8]"], [class~="bg-[#fffdf7]"], [class~="bg-[#fbf3df]"], [class~="bg-white"], [class~="bg-[#f5f0e8]"]):not(.rounded-full):not(button):not(input):not(img):not(.px-keep),
+.px-skin [class~="border-[#c9a87a]"]:is([class~="bg-[#f0ddb8]"], [class~="bg-[#fffdf7]"], [class~="bg-[#f5f0e8]"]):not(.rounded-full):not(button):not(input):not(img):not(.px-keep) {
+  border-style: solid;
+  border-image: url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px) * 2) / 0 stretch;
+  border-radius: 0;
+}
+
+/* Thin framed parchment box (text boxes, info cards): 1 kit px edge + 1 tan line. */
+.px-card-thin {
+  border-style: solid;
+  border-width: calc(var(--px) * 2);
+  border-image: url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px) * 2) / 0 stretch;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Text inputs on parchment: a thin dark pixel box instead of a rounded field. */
+.px-skin input:is([type="text"], [type="number"], [type="password"], [type="search"], :not([type])):not(.px-keep),
+.px-skin textarea:not(.px-keep) {
+  border-radius: 0;
+  box-shadow: inset var(--px) var(--px) 0 rgba(42, 21, 5, 0.18);
+}
+
+/* Wood panels that used to wear a round gold ring now wear the kit's square pixel outline
+   (light wood line + dark edge, set in their inline box-shadow): square their corners too. */
+.px-skin [style*="#8e6a3a, 0 0 0 calc"]:not(button) { border-radius: 0 !important; }
+
+/* Square-ish corners on panels and cards (pixel art has no big round corners). Round
+   things (rounded-full) and buttons keep their shape. */
+.px-skin :is(.rounded, .rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl, .rounded-3xl, [class*="rounded-["]):not(.px-keep):not(button):not(button *) {
+  border-radius: var(--px) !important;
+}

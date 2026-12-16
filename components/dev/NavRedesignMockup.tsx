@@ -815,7 +815,7 @@ function ArenaSheet({ panel, day, ranksUnlocked, onClose, onSwitch, onStart, cen
         className={centred
           ? 'absolute z-20 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[440px] max-h-[85%] bg-white border-2 border-[#4a2f18] rounded-3xl flex flex-col'
           : 'absolute left-0 right-0 bottom-0 top-10 z-20 bg-white border-2 border-b-0 border-[#4a2f18] rounded-t-3xl flex flex-col'}
-        style={{ boxShadow: '0 0 0 3px #d4a017' }}
+        style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d' }}
       >
         <Nail className="top-2 left-2" />
         <Nail className="top-2 right-2" />
@@ -911,7 +911,7 @@ function Sheet({ centred, onClose, label, children }: { centred: boolean; onClos
         className={centred
           ? 'absolute z-40 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] max-h-[85%] overflow-y-auto bg-white border-2 border-[#4a2f18] rounded-3xl px-4 pt-5 pb-5'
           : 'absolute left-0 right-0 bottom-0 z-40 max-h-[88%] overflow-y-auto bg-white border-2 border-b-0 border-[#4a2f18] rounded-t-3xl px-4 pt-5 pb-6'}
-        style={{ boxShadow: '0 0 0 3px #d4a017' }}
+        style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d' }}
       >
         <Nail className="top-2 left-2" />
         <Nail className="top-2 right-2" />
@@ -997,7 +997,7 @@ function InboxSheet({ centred, onClose }: { centred: boolean; onClose: () => voi
 function LogoutDialog({ net, waiting, onCancel, onConfirm }: { net: Net; waiting: number; onCancel: () => void; onConfirm: () => void }) {
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0 z-50 bg-[#0a0807]/70 flex items-center justify-center p-6">
-      <div role="alertdialog" aria-label="Log out of this hero?" className="relative border-2 border-[#4a2f18] rounded-2xl p-5 w-full max-w-xs text-center" style={{ boxShadow: '0 0 0 3px #d4a017', ...woodTextureStyle }}>
+      <div role="alertdialog" aria-label="Log out of this hero?" className="relative border-2 border-[#4a2f18] rounded-2xl p-5 w-full max-w-xs text-center" style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d', ...woodTextureStyle }}>
         <Nail className="top-2 left-2" /><Nail className="top-2 right-2" />
         <p className="text-[#ffffff] font-bold text-lg mb-1" style={{ textShadow: '0 1px 2px rgba(0,0,0,0.9)' }}>Log out of this hero?</p>
         <p className="text-[#e8d0a0] text-xs mb-3">You&apos;ll go back to the hero select screen.</p>
@@ -1132,7 +1132,7 @@ function WildMoment({ onCatch }: { onCatch: () => void }) {
   return (
     <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/maps/fire_new.webp')" }}>
       <div className="absolute inset-0 bg-[#0a0807]/60 flex items-center justify-center p-4">
-        <div className="relative w-full max-w-xs border-2 border-[#4a2f18] rounded-2xl p-4 flex flex-col items-center gap-2" style={{ ...woodTextureStyle, boxShadow: '0 0 0 3px #d4a017' }}>
+        <div className="relative w-full max-w-xs border-2 border-[#4a2f18] rounded-2xl p-4 flex flex-col items-center gap-2" style={{ ...woodTextureStyle, boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d' }}>
           <Nail className="top-2 left-2" /><Nail className="top-2 right-2" />
           <QuestText size={16}>A wild curio appears</QuestText>
           <img src="/monsters/brambleon.webp" alt="" className="h-24 object-contain" />
@@ -1162,7 +1162,7 @@ function InviteChip({ onLater, onDismiss }: { onLater: () => void; onDismiss: ()
 
 function InviteToast({ onAccept, onDecline }: { onAccept: () => void; onDecline: () => void }) {
   return (
-    <motion.div initial={{ y: -10, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ opacity: 0 }} className="absolute z-40 left-1/2 -translate-x-1/2 w-[92%] max-w-sm border-2 border-[#4a2f18] rounded-2xl p-3" style={{ top: HUD_H + 8, ...woodTextureStyle, boxShadow: '0 0 0 3px #d4a017' }}>
+    <motion.div initial={{ y: -10, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ opacity: 0 }} className="absolute z-40 left-1/2 -translate-x-1/2 w-[92%] max-w-sm border-2 border-[#4a2f18] rounded-2xl p-3" style={{ top: HUD_H + 8, ...woodTextureStyle, boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d' }}>
       <Nail className="top-2 left-2" /><Nail className="top-2 right-2" />
       <p className="text-center text-[#ffffff] text-sm font-black" style={{ textShadow: '0 1px 2px rgba(0,0,0,.9)' }}>A classmate challenges you</p>
       <p className="text-center text-[#e8d0a0] text-[11px] mb-2">&quot;Not now&quot; gives you 5 minutes with no more invites from them.</p>

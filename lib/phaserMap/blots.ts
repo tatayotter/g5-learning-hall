@@ -19,6 +19,7 @@ import { setTextureFilter } from './textureFilter';
 import type { Element } from '@/lib/monsterConfig';
 import {
   BASE_HIT, BLOT_HP, ELEMENTS, SHOT_MP, TIERS, WAKE_MP, blotLevelRange, elementBonus, levelGap, mapStats, tierFor,
+  SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME,
   type BlotKind, type CombatCurio, type MapStats, type Tier,
 } from '@/lib/mapCombat';
 
@@ -61,6 +62,8 @@ export interface BlotsConfig {
 export interface CombatHud {
   hp: number; maxHp: number; mp: number; maxMp: number;
   sleeping: boolean; knockedOut: boolean;
+  /** The leader's special: ms of cooldown left (rounded), and whether a special is playing now. */
+  specialCool: number; specialBusy: boolean;
 }
 
 export interface BlotsHooks {
@@ -70,7 +73,15 @@ export interface BlotsHooks {
   onKnockedOut: () => void;
   /** The kid got hit (a red flash on their sprite). */
   kidHurt: () => void;
+  /** A special starts: the kid plays its LPC move (lib/lpc/look.ts MOVE). */
+  kidAct: (el: Element) => void;
+  /** A special's burst shakes the screen a little (amp 1-3). */
+  shake: (amp: number) => void;
+  /** A Blot popped: how much ink it drips into the map jar (1 fair, 0.5 when it was 5-14 levels
+   *  below the leader, 0 when it ran away scared or was a Splitter's small half). */
+  onPop: (ink: number) => void;
 }
+
 
 /** Where the leader wisp is (world pixels, its body and the ground under it). */
 export interface WispSpot { x: number; y: number; groundY: number }
@@ -304,8 +315,62 @@ class Layer {
   destroy() { this.img.destroy(); this.tex.destroy(); }
 }
 
+// ── the six specials (playground) ─────────────────────────────────────────
+const RING_C = 520, RING_E = 430, RING_H = 1250, RING_OUT = 380, RING_R = 2.3 * TILE;
+const SPEC_C: Record<Element, number> = { fire: RING_C, water: 480, leaf: 460, storm: 640, shadow: 500, light: 560 };
+const WAVE_R = 3.2 * TILE, WAVE_E = 760, WAVE_O = 360;
+const THORN_R = 1.75 * TILE, THORN_T = 5000;
+const DARK: Record<Element, [string, number]> = { fire: ['#1e0a00', 0.35], water: ['#001830', 0.3], leaf: ['#0a1a04', 0.3], storm: ['#0a0628', 0.5], shadow: ['#14001f', 0.5], light: ['#1a1400', 0.2] };
+const SPIRAL: Record<Element, string[]> = { fire: ['#ffa030', '#ffd24a', '#fff6d0'], water: ['#8fd0ff', '#eef8ff', '#3c94f0'], leaf: ['#a8f07a', '#5cc83c', '#f2ffe8'], storm: ['#e6e2ff', '#a99cff', '#ffffff'], shadow: ['#b46ce8', '#7a2cc0', '#f0dcff'], light: ['#fff07a', '#ffffff', '#fffbd6'] };
+const ringRadius = (t: number) => (t < RING_C ? 0 : RING_R * easeOut(Math.min(1, (t - RING_C) / RING_E)));
+const waveR = (u: number) => WAVE_R * easeOut(Math.min(1, u / WAVE_E));
+
+// one pixel flame: layered columns, flickering
+function drawFlame(ctx: Ctx, now: number, x: number, y: number, h: number, seed: number) {
+  x = Math.round(x); y = Math.round(y);
+  for (let i = 0; i < h; i++) {
+    const u = i / h, w = Math.max(0, Math.round(4.6 * Math.pow(1 - u, 0.75) * (0.85 + 0.25 * Math.sin(now / 55 + seed + i * 0.9))));
+    if (!w) continue;
+    const sway = Math.round(Math.sin(now / 90 + seed + u * 3) * u * 2.4);
+    ctx.fillStyle = u < 0.3 ? '#c8361a' : u < 0.6 ? '#ff6a20' : '#ffa030';
+    ctx.fillRect(x - w + sway, y - i, w * 2, 1);
+    if (w >= 2) { ctx.fillStyle = u < 0.5 ? '#ffd24a' : '#ffe68a'; ctx.fillRect(x - w + 1 + sway, y - i, w * 2 - 2, 1); }
+    if (u < 0.5 && w >= 3) { ctx.fillStyle = '#fff6d0'; ctx.fillRect(x - Math.max(1, w - 3) + sway, y - i, Math.max(2, (w - 3) * 2), 1); }
+  }
+}
+function drawWave(ctx: Ctx, now: number, x: number, y: number, h: number, seed: number, a: number) {
+  x = Math.round(x); y = Math.round(y); const lean = Math.cos(a) >= 0 ? 1 : -1;
+  ctx.fillStyle = '#d8f2ff'; ctx.fillRect(x - 5, y, 11, 1);
+  for (let i = 0; i < h; i++) {
+    const u = i / h, w = u < 0.8 ? 4 : 3, off = Math.round(lean * u * u * 2.5 + Math.sin(now / 90 + seed + i * 0.5) * 0.6);
+    ctx.fillStyle = u < 0.35 ? '#1a52c4' : u < 0.7 ? '#3c94f0' : '#8fd0ff';
+    ctx.fillRect(x - w + off, y - i, w * 2, 1);
+    if (u > 0.3 && u < 0.85) { ctx.fillStyle = '#6eb4ff'; ctx.fillRect(x - w + off + 1, y - i, 1, 1); }
+  }
+  const tx = x + Math.round(lean * 2.5); ctx.fillStyle = '#ffffff'; ctx.fillRect(tx - 3, y - h, 6, 2); ctx.fillRect(tx + lean * 2, y - h + 1, 1, 1);
+}
+function drawVine(ctx: Ctx, now: number, x: number, y: number, h: number, seed: number, rose: boolean) {
+  x = Math.round(x); y = Math.round(y);
+  for (let i = 0; i < h; i++) {
+    const u = i / h, sw = Math.round(Math.sin(now / 420 + seed + i * 0.35) * u * 1.6);
+    ctx.fillStyle = i < 2 ? '#3a2a12' : '#1f4a14'; ctx.fillRect(x - 1 + sw, y - i, i < 2 ? 4 : 3, 1);
+    ctx.fillStyle = i < 2 ? '#6a4a22' : u > 0.6 ? '#8fd84a' : '#5cc83c'; ctx.fillRect(x + sw, y - i, 1, 1);
+    if (i % 4 === 2) { const sd = (i / 4) % 2 ? 1 : -1; ctx.fillStyle = '#f0e0b0'; ctx.fillRect(x + sw + (sd > 0 ? 2 : -2), y - i, 1, 1); ctx.fillStyle = '#1f4a14'; ctx.fillRect(x + sw + (sd > 0 ? 3 : -3), y - i - 1, 1, 1); }
+    if (i % 6 === 4) { const sd = (i / 6) % 2 ? -1 : 1; ctx.fillStyle = '#a8f07a'; ctx.fillRect(x + sw + (sd > 0 ? 2 : -3), y - i - 1, 2, 1); }
+  }
+  if (rose && h > 6) { const sw = Math.round(Math.sin(now / 420 + seed + h * 0.35) * 1.6); ctx.fillStyle = '#7a1424'; ctx.fillRect(x - 1 + sw, y - h - 2, 3, 3); ctx.fillStyle = '#e4405a'; ctx.fillRect(x + sw, y - h - 2, 1, 2); ctx.fillRect(x - 1 + sw, y - h - 1, 1, 1); }
+}
+interface Spec {
+  el: Element; t0: number; c: number; x: number; y: number; hit: Set<Blot>; burst?: boolean;
+  segs?: { a: number; ph: number; h: number }[];
+  flames?: { a: number; ph: number; h: number }[];
+  queue?: { s?: Blot; x: number; y: number; at: number; done?: boolean }[];
+}
+interface Thorn { x: number; y: number; t0: number; r: number; vines: { a: number; o: number; ph: number; h: number; d: number; rose: boolean }[] }
+interface Bolt { pts: { x: number; y: number }[]; br: { x: number; y: number }[][]; t0: number; x: number; y: number }
+
 // ── the fight ─────────────────────────────────────────────────────────────
-type BState = 'spawn' | 'idle' | 'wander' | 'return' | 'flee' | 'alert' | 'chase' | 'lost' | 'attack' | 'spit' | 'dead';
+type BState = 'hidden' | 'spawn' | 'idle' | 'wander' | 'return' | 'flee' | 'alert' | 'chase' | 'lost' | 'attack' | 'spit' | 'dead';
 interface Hop { fx: number; fy: number; tx: number; ty: number; t0: number; dur: number; h: number; landed?: boolean }
 interface Blot {
   kind: BlotKind; el: Element; child: boolean; tier: number; type: BodyType; T: Tier; lv: number; bump: number;
@@ -316,7 +381,7 @@ interface Blot {
   blinkAt: number; blinkUntil: number; mark: { c: HTMLCanvasElement; t0: number } | null; phase: number; cool: number; lostAt: number;
   inflate: number; shiver: number; charge: number; lean: number; spat: boolean; hopA: number | null;
   atk: { fx: number; fy: number; tx: number; ty: number; hit?: boolean; bx?: number; by?: number; ex?: number; ey?: number } | null;
-  stunUntil: number; stunKind: 'stun' | 'root'; slowUntil: number; strongAt: number; dripAt: number; angryAfter: boolean;
+  stunUntil: number; stunKind: 'stun' | 'root'; slowUntil: number; prickAt?: number; jumpOut?: number; strongAt: number; dripAt: number; angryAfter: boolean;
 }
 interface Part { k: 'goo' | 'dust' | 'spark' | 'leaf' | 'trail' | 'heal'; x: number; y: number; z: number; vx: number; vy: number; vz: number; t0: number; life: number; c: string; o?: string; s?: number; grav?: number; landed?: boolean }
 interface Ring { x: number; y: number; t0: number; dur: number; c: string; r0: number; r1: number; flat: boolean; thick?: number }
@@ -361,6 +426,13 @@ export default class BlotLayer {
   private slashes: { x: number; y: number; t0: number }[] = [];
   private burns: { s: Blot; next: number; left: number; dmg: number }[] = [];
   private puddles: Puddle[] = [];
+  private spec: Spec | null = null;
+  private thorn: Thorn | null = null;
+  private luck = 0;
+  private luckUntil = 0;
+  private specCd: Partial<Record<Element, number>> = {};
+  private bolts: Bolt[] = [];
+  private flash = { t0: -1e9, col: '#ffffff', a: 0 };
   private kid = { x: 0, y: 0, hp: 100, maxHp: 100, mp: 100, maxMp: 100, hurtAt: -1e9, safeUntil: 0, lastHitAt: -1e9, ko: false };
   private wisp = { x: 0, y: 0, lift: 24, cool: 0, sleep: false, zAt: 0, dash: null as null | { t0: number; fx: number; fy: number; fl: number; t: Blot; lucky: boolean }, pin: null as null | { x: number; y: number; lift: number } };
   private hudKey = '';
@@ -385,7 +457,7 @@ export default class BlotLayer {
     this.leaderLv = lead?.level ?? 1;
     // A new map: start the calm time again, the old map's Blots go.
     if (!was || was.regionId !== cfg.regionId) {
-      this.field = []; this.globs = []; this.shots = []; this.blades = []; this.burns = [];
+      this.field = []; this.globs = []; this.shots = []; this.blades = []; this.burns = []; this.spec = null; this.thorn = null;
       this.visitAt = this.now;
       this.spawnAt = this.now + (cfg.quickStart ? QUICK_DELAY : START_DELAY);
     }
@@ -399,17 +471,51 @@ export default class BlotLayer {
     this.pushHud(true);
   }
 
-  /** Back on their feet after a knock-out (in Inkwell Town): full HP and a short safe time. */
-  wake() {
+  /** Back on their feet after a knock-out: full HP and a short safe time. In Inkwell Town, or
+   *  right where they fell with a Rewrite Scroll (`inPlace`): ink letters swirl up and nearby
+   *  Blots get pushed back a few tiles. */
+  wake(inPlace = false) {
     const k = this.kid;
     k.ko = false; k.hp = k.maxHp; k.safeUntil = this.now + 2500; k.lastHitAt = this.now;
     KEEP.hp = k.hp;
-    for (const s of this.field) if (s.state !== 'dead') { this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now }; }
+    for (const s of this.field) {
+      if (s.state === 'dead' || s.state === 'hidden') continue;
+      if (inPlace) {
+        const dx = s.x - k.x, dy = s.y - k.y, d = Math.hypot(dx, dy) || 1;
+        if (d < 5 * TILE) s.kb = { x: (dx / d) * 1100, y: (dy / d) * 700 };
+      }
+      this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now };
+    }
+    if (inPlace) {
+      for (let i = 0; i < 3; i++) this.rings.push({ x: k.x, y: k.y, t0: this.now + i * 120, dur: 520, c: '#e8d9a8', r0: 4, r1: 2.6 * TILE, flat: true });
+      this.sparks(k.x, k.y, 10, '#fff4c8', 18, 70);
+      this.num(k.x, k.y - 54, 'REWRITE!', '#fff1b0', true);
+      this.hooks.shake(2);
+    }
     this.pushHud(true);
   }
 
   /** For the Test knock-out button (preview only). */
-  knockOut() { if (!this.kid.ko) { this.kid.safeUntil = 0; this.hurtKid(this.kid.hp, this.kid.x + 10, this.kid.y); } }
+  knockOut() { if (!this.kid.ko) { this.spec = null; this.kid.safeUntil = 0; this.hurtKid(this.kid.hp, this.kid.x + 10, this.kid.y); } }
+
+  /** The special button: the leader's element's special (40 MP, then 12 s rest). */
+  castSpecial(): boolean {
+    const kid = this.kid, el = this.leaderEl;
+    if (!this.cfg || kid.ko || this.spec) return false;
+    if (this.now < (this.specCd[el] ?? 0)) return false;
+    if (kid.mp < SPECIAL_MP) { this.num(kid.x, kid.y - 40, 'Need 40 MP', '#9ad8ff'); return false; }
+    kid.mp -= SPECIAL_MP;
+    this.specCd[el] = this.now + SPECIAL_CD;
+    this.wisp.sleep = false;
+    this.hooks.kidAct(el);
+    this.num(kid.x, kid.y - 54, SPECIAL_NAME[el].toUpperCase() + '!', WC[el].Y, true);
+    const S: Spec = { el, t0: this.now, c: SPEC_C[el], x: kid.x, y: kid.y, hit: new Set() };
+    if (el === 'fire') S.flames = Array.from({ length: 30 }, (_, i) => ({ a: (i / 30) * Math.PI * 2 + rnd(-0.04, 0.04), ph: rnd(0, 6.28), h: rnd(0.75, 1.25) }));
+    if (el === 'water') S.segs = Array.from({ length: 64 }, (_, i) => ({ a: (i / 64) * Math.PI * 2 + rnd(-0.03, 0.03), ph: rnd(0, 6.28), h: rnd(0.8, 1.2) }));
+    this.spec = S;
+    this.pushHud(true);
+    return true;
+  }
 
   /** Where the leader wisp should be drawn while it dashes (tiles, its lift included), or null. */
   wispPin(): { x: number; y: number } | null {
@@ -442,6 +548,7 @@ export default class BlotLayer {
       if ((s.state === 'dead' && this.now - s.t0 > 1400) || far) this.field.splice(i, 1);
     }
     this.updateWisp(dt);
+    this.updateSpecial(dt);
     this.updateBits(dt);
     this.draw(t);
     this.pushHud(false);
@@ -456,8 +563,9 @@ export default class BlotLayer {
     const k = this.kid;
     KEEP.hp = k.hp; KEEP.mp = k.mp;
     if (!force && this.now - this.hudAt < 120) return;
-    const s: CombatHud = { hp: Math.ceil(k.hp), maxHp: k.maxHp, mp: Math.floor(k.mp), maxMp: k.maxMp, sleeping: this.wisp.sleep, knockedOut: k.ko };
-    const key = `${s.hp},${s.maxHp},${s.mp},${s.maxMp},${s.sleeping},${s.knockedOut}`;
+    const cool = Math.max(0, (this.specCd[this.leaderEl] ?? 0) - this.now);
+    const s: CombatHud = { hp: Math.ceil(k.hp), maxHp: k.maxHp, mp: Math.floor(k.mp), maxMp: k.maxMp, sleeping: this.wisp.sleep, knockedOut: k.ko, specialCool: Math.ceil(cool / 100) * 100, specialBusy: !!this.spec };
+    const key = `${s.hp},${s.maxHp},${s.mp},${s.maxMp},${s.sleeping},${s.knockedOut},${s.specialCool},${s.specialBusy}`;
     if (!force && key === this.hudKey) return;
     this.hudKey = key; this.hudAt = this.now;
     this.hooks.onHud(s);
@@ -483,7 +591,7 @@ export default class BlotLayer {
     if (kid.hp <= 0) {
       kid.ko = true;
       this.num(kid.x, kid.y - 44, "I'm too tired!", '#ffffff', true);
-      for (const s of this.field) if (s.state !== 'dead') { this.setState(s, 'idle', 2500); s.hop = null; }
+      for (const s of this.field) if (s.state !== 'dead' && s.state !== 'hidden') { this.setState(s, 'idle', 2500); s.hop = null; }
       this.globs = [];
       this.pushHud(true);
       this.hooks.onKnockedOut();
@@ -498,14 +606,15 @@ export default class BlotLayer {
     const alive = this.field.filter(s => s.state !== 'dead').length;
     if (alive >= want) return;
     this.spawnAt = this.now + SPAWN_EVERY * rnd(0.7, 1.3);
-    const spot = this.openSpot(7, 13);
-    if (!spot) return;
     const r = Math.random();
-    const kind: BlotKind = r < 0.45 ? 'plain' : r < 0.7 ? 'spitter' : r < 0.9 ? 'splitter' : 'brute';
+    const kind: BlotKind = r < 0.4 ? 'plain' : r < 0.62 ? 'spitter' : r < 0.8 ? 'splitter' : r < 0.92 ? 'sneaky' : 'brute';
+    // A Sneaky Blot hides in the grass a little closer, on the kid's way.
+    const spot = kind === 'sneaky' ? this.openSpot(4, 9) : this.openSpot(7, 13);
+    if (!spot) return;
     const [lo, hi] = blotLevelRange(cfg.regionId);
     const lv = Math.round(rnd(lo, hi)) + (kind === 'brute' ? 5 : 0) + (this.night > 0.5 ? 5 : 0);
     const s = this.makeSlime(kind, lv, spot.x, spot.y, {});
-    s.state = 'spawn';
+    s.state = kind === 'sneaky' ? 'hidden' : 'spawn';
     this.field.push(s);
   }
 
@@ -631,6 +740,8 @@ export default class BlotLayer {
 
   private die(s: Blot) {
     this.setState(s, 'dead'); s.hp = 0; s.mark = null;
+    const gap = this.leaderLv - s.lv;
+    this.hooks.onPop(s.flee || s.child ? 0 : gap >= 5 ? 0.5 : 1);
     this.burstGoo(s.x, s.y, s.T, 10, 1.2); this.dust(s.x, s.y, 6);
     this.sparks(s.x, s.y, 6, s.T.h, 6, 40);
     this.rings.push({ x: s.x, y: s.y, t0: this.now, dur: 420, c: s.T.l, r0: 3, r1: 18, flat: true });
@@ -663,7 +774,16 @@ export default class BlotLayer {
       return;
     }
 
-    if (st === 'spawn') {
+    if (st === 'hidden') {
+      // a Sneaky Blot: two eyes in the grass, jumps out when the kid walks by
+      if (!kid.ko && dKid < 1.7 * TILE) {
+        this.setState(s, 'alert', 700); s.mark = { c: A.bang, t0: this.now }; s.jumpOut = this.now;
+        s.dir = kid.x >= s.x ? 1 : -1; s.look = Math.atan2(kid.y - s.y, kid.x - s.x);
+        const g = this.tuft();
+        for (let i = 0; i < 8; i++) this.part({ k: 'leaf', x: s.x + rnd(-6, 6), y: s.y, z: rnd(2, 8), vx: rnd(-40, 40), vy: rnd(-10, 10), vz: rnd(30, 70), t0: this.now, life: 600, c: i % 2 ? g.l : g.b, grav: 120 });
+      }
+      return;
+    } else if (st === 'spawn') {
       if (t > 520) { this.setState(s, 'idle', rnd(400, 1200)); if (s.angryAfter) { s.angryAfter = false; if (!kid.ko) this.alert(s); } }
     } else if (st === 'idle') {
       if (!s.lookGoal || this.now > s.lookGoal.at) s.lookGoal = { a: s.look + rnd(-1.4, 1.4), at: this.now + rnd(700, 1600) };
@@ -690,7 +810,7 @@ export default class BlotLayer {
         if (this.hopToward(s, a, 26, 240, 6, 0.77)) s.hop!.t0 -= 40;
       }
     } else if (st === 'alert') {
-      const p = clamp(t / 320, 0, 1); s.z = 7 * 4 * p * (1 - p);
+      const p = clamp(t / 320, 0, 1); s.z = (s.jumpOut && this.now - s.jumpOut < 800 ? 16 : 7) * 4 * p * (1 - p);
       if (t < 320) { s.sy = 1 + 0.15 * (1 - p); s.sx = 1 - 0.1 * (1 - p); } else if (t < 420) { s.sy = 0.84; s.sx = 1.16; }
       if (this.now > s.until) this.setState(s, 'chase');
     } else if (st === 'chase') {
@@ -776,7 +896,7 @@ export default class BlotLayer {
     return w.sleep;
   }
 
-  private alive(s: Blot) { return s.state !== 'dead' && s.state !== 'spawn'; }
+  private alive(s: Blot) { return s.state !== 'dead' && s.state !== 'spawn' && s.state !== 'hidden'; }
 
   private hitRoll(t: Blot, k: number, lucky: boolean, bonus = 0, el: Element = this.leaderEl) {
     const crit = lucky || Math.random() < this.stats.crit + bonus, e = elementBonus(el, t.el);
@@ -798,23 +918,23 @@ export default class BlotLayer {
   }
 
   private wispAttack(t: Blot) {
-    const w = this.wisp, el = this.leaderEl, lucky = false;
+    const w = this.wisp, el = this.leaderEl, lucky = this.useLuck();
     let cd = 1000 / (1 + this.stats.speed);
     this.sparks(w.x, w.y, w.lift, WC[el].Y, 3, 25);
     if (el === 'fire' || el === 'water') this.shots.push({ x: w.x, y: w.y, z: w.lift, t, el, t0: this.now, lucky });
-    else if (el === 'leaf') this.leafBlades(t);
-    else if (el === 'storm') this.chainZap(t);
+    else if (el === 'leaf') this.leafBlades(t, lucky);
+    else if (el === 'storm') this.chainZap(t, lucky);
     else if (el === 'shadow') { w.dash = { t0: this.now, fx: w.x, fy: w.y, fl: w.lift, t, lucky }; cd *= 1.4; }
-    else if (el === 'light') this.lightBeam(t);
+    else if (el === 'light') this.lightBeam(t, lucky);
     w.cool = this.now + cd;
     this.kid.mp = Math.max(0, this.kid.mp - SHOT_MP);
   }
 
-  private leafBlades(t: Blot) {
+  private leafBlades(t: Blot, lucky = false) {
     const w = this.wisp, a0 = Math.atan2(t.y - w.y, t.x - w.x);
     for (let i = 0; i < 3; i++) {
       const a = a0 + (i - 1) * 0.75, sp = 120;
-      this.blades.push({ x: w.x, y: w.y, z: w.lift, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.7, vz: 20, t, t0: this.now + i * 70, spin: rnd(0, 8), last: i === 2, lucky: false, trail: [] });
+      this.blades.push({ x: w.x, y: w.y, z: w.lift, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.7, vz: 20, t, t0: this.now + i * 70, spin: rnd(0, 8), last: i === 2, lucky: lucky && i === 0, trail: [] });
     }
   }
 
@@ -824,7 +944,7 @@ export default class BlotLayer {
     return { pts, t0: this.now, x: bx, y: by };
   }
 
-  private chainZap(t: Blot) {
+  private chainZap(t: Blot, lucky = false) {
     const w = this.wisp, chain = [t];
     while (chain.length < 3) {
       const last = chain[chain.length - 1];
@@ -834,10 +954,11 @@ export default class BlotLayer {
       chain.push(nx);
     }
     let ax = w.x, ay = w.y - w.lift - 3;
-    chain.forEach(s => {
+    chain.forEach((s, i) => {
       const bx = s.x, by = s.y - s.spr.H * 0.5;
       this.strikes.push(this.jag(ax, ay, bx, by)); ax = bx; ay = by;
-      const { dmg, crit } = this.hitRoll(s, 0.8, false);
+      const { dmg, crit } = this.hitRoll(s, 0.8, lucky && i === 0);
+      if (lucky && i === 0) this.luckyHit(s, s.spr.H * 0.5);
       this.hurtSlime(s, dmg, s.x, s.y - 0.1, crit); s.kb = { x: 0, y: 0 }; this.elementHit('storm', s.x, s.y, s.spr.H * 0.5);
       if (s.state !== 'dead' && Math.random() < 0.12) { s.stunUntil = this.now + 800; s.stunKind = 'stun'; s.hop = null; }
     });
@@ -854,6 +975,7 @@ export default class BlotLayer {
       return;
     }
     const { dmg, crit } = this.hitRoll(t, 1.6, D.lucky, 0.15);
+    if (D.lucky) this.luckyHit(t, bl);
     this.hurtSlime(t, dmg, kid.x, kid.y, crit); this.slashes.push({ x: t.x, y: t.y - bl, t0: this.now });
     this.sparks(t.x, t.y, bl, '#b46ce8', 8, 50); this.sparks(t.x, t.y, bl, '#f0dcff', 4, 40);
     w.dash = null;
@@ -861,18 +983,199 @@ export default class BlotLayer {
     setTimeout(() => { this.wisp.pin = null; }, 160);
   }
 
-  private lightBeam(t: Blot) {
+  private lightBeam(t: Blot, lucky = false) {
     this.beams.push({ t, t0: this.now });
-    const tz = t.spr.H * 0.5, { dmg, crit } = this.hitRoll(t, 0.8, false);
+    const tz = t.spr.H * 0.5, { dmg, crit } = this.hitRoll(t, 0.8, lucky);
+    if (lucky) this.luckyHit(t, tz);
     this.hurtSlime(t, dmg, this.kid.x, this.kid.y, crit); this.sparks(t.x, t.y, tz, '#fff07a', 6, 40);
     this.motes.push({ x: t.x, y: t.y - tz, t0: this.now + 120, heal: Math.max(1, Math.round(this.kid.maxHp * 0.01)) });
   }
 
   private waterHit(t: Blot, tz: number, lucky: boolean) {
     const { dmg, crit } = this.hitRoll(t, 0.8, lucky);
+    if (lucky) this.luckyHit(t, tz);
     this.hurtSlime(t, dmg, this.kid.x, this.kid.y, crit); this.elementHit('water', t.x, t.y, tz); t.slowUntil = this.now + 2000;
     this.rings.push({ x: t.x, y: t.y, t0: this.now, dur: 340, c: '#8fd0ff', r0: 3, r1: 24, flat: true });
     for (const s of this.field) if (s !== t && this.alive(s) && Math.hypot(s.x - t.x, s.y - t.y) < 24) { const r = this.hitRoll(s, 0.5, false); this.hurtSlime(s, r.dmg, t.x, t.y, r.crit); s.slowUntil = this.now + 2000; }
+  }
+
+  // ── specials (the playground's six) ──
+  private useLuck() { if (this.luck > 0 && this.now < this.luckUntil) { this.luck--; return true; } return false; }
+  private luckyHit(t: Blot, tz: number) {
+    this.slashes.push({ x: t.x, y: t.y - tz, t0: this.now });
+    this.sparks(t.x, t.y, tz, '#ffd24a', 10, 70); this.sparks(t.x, t.y, tz, '#b46ce8', 8, 50);
+    this.num(t.x, t.y - t.spr.H - 14, 'Lucky Hit!', '#d9a6ff');
+  }
+  private healKid(frac: number) {
+    const kid = this.kid, n = Math.round(kid.maxHp * frac);
+    kid.hp = Math.min(kid.maxHp, kid.hp + n);
+    this.num(kid.x, kid.y - 44, '+' + n, '#9be36a', true);
+    for (let i = 0; i < 26; i++) this.part({ k: 'heal', x: kid.x + rnd(-10, 10), y: kid.y + rnd(-3, 3), z: rnd(0, 20), vx: 0, vy: 0, vz: rnd(16, 34), grav: 0, t0: this.now + rnd(0, 400), life: rnd(600, 1000), c: Math.random() < 0.5 ? '#fff07a' : '#b8ff9a' });
+  }
+  private burstAt(amp: number, col: string, a = 0.5) {
+    if (!this.still) this.hooks.shake(amp);
+    this.flash = { t0: this.now, col, a };
+  }
+  private inside(s: Blot, cx: number, cy: number, r: number) { return Math.hypot(s.x - cx, (s.y - cy) / 0.55) <= r; }
+  private specHit(s: Blot, el: Element, k: number, fx: number, fy: number) {
+    const crit = Math.random() < this.stats.crit, e = elementBonus(el, s.el);
+    this.pendingStrong = e > 1;
+    this.hurtSlime(s, Math.max(1, Math.round(BASE_HIT * k * e * (1 + this.stats.power) * s.mult * (crit ? 2 : 1))), fx, fy, crit);
+  }
+
+  private updateSpecial(dt: number) {
+    this.updateThorn(dt);
+    if (this.luck > 0 && this.now > this.luckUntil) this.luck = 0;
+    const S = this.spec; if (!S) return;
+    const t = this.now - S.t0, el = S.el, w = this.wisp, now = this.now;
+    if (t < S.c) { // charge: bits of the element swirl in to the kid
+      const cols = SPIRAL[el], far = el === 'light' ? 60 : 40;
+      for (let i = 0; i < 3; i++) { const a = rnd(0, 6.28), d = rnd(far * 0.65, far); this.part({ k: 'spark', x: S.x + Math.cos(a) * d, y: S.y + Math.sin(a) * d * 0.55, z: rnd(2, 24), vx: -Math.cos(a) * d * 2.2 - Math.sin(a) * 30, vy: -Math.sin(a) * d * 1.2 + Math.cos(a) * 16, vz: rnd(-5, 10), t0: now, life: 380, c: cols[i % 3], grav: 0 }); }
+      if (el === 'shadow' && Math.random() < 0.7) this.part({ k: 'dust', x: S.x + rnd(-14, 14), y: S.y + rnd(-6, 6), z: 0, vx: rnd(-6, 6), vy: 0, vz: 6, t0: now, life: 700, c: Math.random() < 0.5 ? '#3a0e6e' : '#7a2cc0' });
+      if (el === 'storm' && Math.random() < 0.5) this.sparks(w.x, w.y, w.lift, '#ffffff', 2, 70);
+      if (el === 'leaf' && Math.random() < 0.5) this.part({ k: 'leaf', x: S.x + rnd(-20, 20), y: S.y + rnd(-8, 8), z: rnd(20, 30), vx: rnd(-20, 20), vy: 0, vz: -10, t0: now, life: 600, c: Math.random() < 0.5 ? '#a8f07a' : '#5cc83c', grav: 40 });
+      return;
+    }
+    const u = t - S.c;
+    if (!S.burst) { S.burst = true; this.specBurst(S); }
+    if (el === 'fire') {
+      const r = ringRadius(t);
+      for (const s of this.field) {
+        if (!this.alive(s) || S.hit.has(s) || !this.inside(s, S.x, S.y, r + 4)) continue;
+        S.hit.add(s);
+        this.specHit(s, 'fire', 3, S.x, S.y);
+        s.kb.x *= 2.4; s.kb.y *= 2.4; s.jig = { t0: now, a: 0.5 };
+        if ((s.state as BState) !== 'dead') this.burns.push({ s, next: now + 1000, left: 3, dmg: 3 });
+        this.sparks(s.x, s.y, s.spr.H * 0.5, '#ffd24a', 8, 60);
+      }
+      if (t < RING_C + RING_E + RING_H && Math.random() < 0.9) { const f = S.flames![(Math.random() * S.flames!.length) | 0]; this.part({ k: 'spark', x: S.x + Math.cos(f.a) * r, y: S.y + Math.sin(f.a) * r * 0.55, z: rnd(6, 14), vx: rnd(-6, 6), vy: 0, vz: rnd(20, 40), t0: now, life: rnd(400, 700), c: Math.random() < 0.5 ? '#ffa030' : '#ffd24a', grav: 0 }); }
+      if (t > RING_C + RING_E + RING_H + RING_OUT) this.spec = null;
+    } else if (el === 'water') {
+      const r = waveR(u);
+      for (const s of this.field) {
+        if (!this.alive(s) || S.hit.has(s) || !this.inside(s, S.x, S.y, r + 4)) continue;
+        S.hit.add(s); const dx = s.x - S.x, dy = (s.y - S.y) / 0.55, d = Math.hypot(dx, dy) || 1;
+        s.hop = null; if (s.state === 'attack' || s.state === 'spit') this.setState(s, 'chase');
+        s.kb = { x: (dx / d) * 300, y: (dy / d) * 170 }; s.jig = { t0: now, a: 0.5 }; s.slowUntil = now + 2000; s.flashAt = now;
+        for (let i = 0; i < 8; i++) this.part({ k: 'goo', x: s.x, y: s.y, z: s.spr.H * 0.5, vx: rnd(-40, 40), vy: rnd(-12, 12), vz: rnd(40, 90), t0: now, life: 500, c: i % 2 ? '#8fd0ff' : '#eef8ff', o: '#3c94f0', s: 1 });
+        this.num(s.x, s.y - s.spr.H - 4, 'Slow', '#8fd0ff');
+      }
+      if (u < WAVE_E) for (let i = 0; i < 3; i++) { const g = S.segs![(Math.random() * S.segs!.length) | 0]; this.part({ k: 'goo', x: S.x + Math.cos(g.a) * r, y: S.y + Math.sin(g.a) * r * 0.55, z: rnd(6, 12), vx: Math.cos(g.a) * rnd(20, 50), vy: Math.sin(g.a) * rnd(8, 20), vz: rnd(30, 70), t0: now, life: 450, c: Math.random() < 0.5 ? '#eef8ff' : '#8fd0ff', o: '#3c94f0', s: 1 }); }
+      if (u > WAVE_E + WAVE_O) this.spec = null;
+    } else if (el === 'storm') {
+      const Q = S.queue!;
+      for (const q of Q) if (!q.done && now >= q.at) { q.done = true; this.strike(q); }
+      if (Q.every(q => q.done) && now - Q[Q.length - 1].at > 500) this.spec = null;
+    } else if (el === 'leaf') { if (u > 450) this.spec = null; }
+    else if (el === 'shadow') { if (u > 700) this.spec = null; }
+    else if (el === 'light') {
+      if (u < 900 && Math.random() < 0.8) this.part({ k: 'heal', x: S.x + rnd(-14, 14), y: S.y + rnd(-5, 5), z: rnd(0, 8), vx: 0, vy: 0, vz: rnd(24, 44), grav: 0, t0: now, life: rnd(600, 900), c: Math.random() < 0.6 ? '#fff6b0' : '#ffffff' });
+      if (u > 1300) this.spec = null;
+    }
+    if (!this.spec) this.pushHud(true);
+  }
+
+  private specBurst(S: Spec) {
+    const el = S.el, x = S.x, y = S.y, now = this.now, kid = this.kid, w = this.wisp;
+    if (el === 'fire') {
+      this.burstAt(3, '#ffbe6e', 0.55);
+      for (const [d, c, dur] of [[0, '#fff6d0', 260], [40, '#ffd24a', 420], [90, '#ff6a20', 560]] as const) this.rings.push({ x, y, t0: now + d, dur, c, r0: 4, r1: RING_R * 1.15, flat: true, thick: 2 });
+      for (let i = 0; i < 46; i++) { const a = rnd(0, 6.28), sp = rnd(70, 160); this.part({ k: 'spark', x, y, z: rnd(2, 10), vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.55, vz: rnd(10, 60), t0: now, life: rnd(350, 650), c: ['#fff6d0', '#ffd24a', '#ffa030', '#e0501e'][i % 4], grav: 40 }); }
+      this.dust(x, y, 10, '#8a6a4a');
+    }
+    if (el === 'water') {
+      this.burstAt(2.5, '#9fdcff'); this.healKid(0.2);
+      for (const [d, c, dur] of [[0, '#eef8ff', 300], [50, '#8fd0ff', 480], [110, '#3c94f0', 620]] as const) this.rings.push({ x, y, t0: now + d, dur, c, r0: 4, r1: WAVE_R * 1.05, flat: true, thick: 2 });
+      for (let i = 0; i < 46; i++) { const a = rnd(0, 6.28), sp = rnd(5, 30); this.part({ k: 'goo', x: x + rnd(-4, 4), y: y + rnd(-2, 2), z: rnd(6, 16), vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.5, vz: rnd(90, 170), t0: now, life: rnd(700, 1000), c: ['#eef8ff', '#8fd0ff', '#3c94f0'][i % 3], o: '#1a52c4', s: i % 4 ? 1 : 2 }); }
+    }
+    if (el === 'leaf') {
+      this.burstAt(2, '#c8ff9a');
+      this.thorn = { x, y, t0: now, r: THORN_R, vines: Array.from({ length: 34 }, (_, i) => ({ a: (i / 34) * Math.PI * 2 + rnd(-0.04, 0.04), o: rnd(-2, 2), ph: rnd(0, 6.28), h: rnd(0.75, 1.3), d: rnd(0, 160) + (i % 2) * 60, rose: i % 4 === 0 })) };
+      for (const [d, c, dur] of [[0, '#f2ffe8', 260], [60, '#96f06e', 460]] as const) this.rings.push({ x, y, t0: now + d, dur, c, r0: 4, r1: THORN_R * 1.1, flat: true, thick: 2 });
+      for (let i = 0; i < 28; i++) { const a = rnd(0, 6.28); this.part({ k: 'leaf', x: x + Math.cos(a) * THORN_R, y: y + Math.sin(a) * THORN_R * 0.55, z: rnd(4, 14), vx: Math.cos(a) * rnd(10, 40), vy: Math.sin(a) * rnd(5, 15), vz: rnd(40, 90), t0: now, life: rnd(700, 1100), c: ['#a8f07a', '#5cc83c', '#2a8a2a'][i % 3], grav: 90 }); }
+      for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2; this.dust(x + Math.cos(a) * THORN_R, y + Math.sin(a) * THORN_R * 0.55, 2, '#8a6a4a'); }
+    }
+    if (el === 'storm') {
+      this.burstAt(3, '#e6e2ff');
+      const near = this.field.filter(s => this.alive(s) && Math.hypot(s.x - kid.x, s.y - kid.y) < 8 * TILE)
+        .sort((p, q) => Math.hypot(p.x - kid.x, p.y - kid.y) - Math.hypot(q.x - kid.x, q.y - kid.y));
+      S.queue = near.map((s, i) => ({ s, x: s.x, y: s.y, at: now + 80 + i * 120 }));
+      while (S.queue.length < 3) { const a = rnd(0, 6.28), d = rnd(1.4, 3) * TILE; S.queue.push({ x: kid.x + Math.cos(a) * d, y: kid.y + Math.sin(a) * d * 0.6, at: now + 80 + S.queue.length * 120 }); }
+      this.bolts.push(this.boltPts(w.x, w.y - w.lift, 150));
+    }
+    if (el === 'shadow') {
+      this.burstAt(2, '#7a2cc0'); this.luck = 3; this.luckUntil = now + 20000;
+      for (const [d, c, dur] of [[0, '#f0dcff', 280], [50, '#d9a6ff', 460], [100, '#b46ce8', 620]] as const) this.rings.push({ x, y, t0: now + d, dur, c, r0: 3, r1: 2.2 * TILE, flat: true, thick: 2 });
+      for (let i = 0; i < 30; i++) { const a = rnd(0, 6.28), sp = rnd(20, 60); this.part({ k: 'dust', x, y, z: 0, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.5, vz: 6, t0: now, life: rnd(600, 900), c: i % 2 ? '#3a0e6e' : '#7a2cc0' }); }
+      this.sparks(w.x, w.y, w.lift, '#ffd24a', 14, 60); this.sparks(w.x, w.y, w.lift, '#b46ce8', 10, 40);
+      this.num(kid.x, kid.y - 44, 'Lucky x3!', '#ffd24a', true);
+    }
+    if (el === 'light') {
+      this.burstAt(1.5, '#fff6c0'); this.healKid(0.4);
+      for (const [d, c, dur] of [[0, '#ffffff', 320], [60, '#fff07a', 520], [120, '#f2c21e', 700]] as const) this.rings.push({ x, y, t0: now + d, dur, c, r0: 4, r1: 3.4 * TILE, flat: true, thick: 2 });
+      for (const s of this.field) if (this.alive(s) && Math.hypot(s.x - x, s.y - y) < 3.6 * TILE) {
+        s.flashAt = now + 60; s.jig = { t0: now, a: 0.35 };
+        if (s.state === 'alert' || s.state === 'chase' || s.state === 'attack' || s.state === 'spit') { this.setState(s, 'lost', 1500); s.mark = { c: art().huh, t0: now + 100 }; }
+      }
+    }
+  }
+
+  private boltPts(x: number, y: number, h: number): Bolt {
+    const pts: { x: number; y: number }[] = [], n = 10, bx = x + rnd(-24, 24);
+    for (let i = 0; i <= n; i++) { const p = i / n; pts.push({ x: i === n ? x : lerp(bx, x, p) + (i ? rnd(-6, 6) : 0), y: y - h + h * p }); }
+    const br: { x: number; y: number }[][] = [];
+    for (let k = 0; k < 2; k++) { const o = pts[2 + ((Math.random() * 5) | 0)]; let bx2 = o.x, by2 = o.y; const dir = Math.random() < 0.5 ? -1 : 1; const seg = [{ x: bx2, y: by2 }]; for (let i = 0; i < 4; i++) { bx2 += dir * rnd(3, 8); by2 += rnd(5, 10); seg.push({ x: bx2, y: by2 }); } br.push(seg); }
+    return { pts, br, t0: this.now, x, y };
+  }
+
+  private strike(q: { s?: Blot; x: number; y: number }) {
+    const s = q.s; let x = q.x, y = q.y;
+    if (s) { if (s.state === 'dead') return; x = s.x; y = s.y; }
+    this.bolts.push(this.boltPts(x, y - (s ? s.spr.H * 0.5 : 0), 190));
+    this.burstAt(1.5, '#e6e2ff', 0.22);
+    this.rings.push({ x, y, t0: this.now, dur: 360, c: '#ffffff', r0: 2, r1: 20, flat: true, thick: 2 });
+    this.rings.push({ x, y, t0: this.now + 40, dur: 480, c: '#a99cff', r0: 2, r1: 28, flat: true });
+    this.sparks(x, y, 4, '#ffffff', 10, 80); this.sparks(x, y, 4, '#a99cff', 8, 60); this.dust(x, y, 6, '#6a6a8a');
+    if (s) {
+      this.specHit(s, 'storm', 1.5, s.x, s.y - 0.1);
+      s.kb = { x: 0, y: 0 };
+      if ((s.state as BState) !== 'dead') { s.stunUntil = this.now + 2000; s.stunKind = 'stun'; s.hop = null; if (s.state === 'attack' || s.state === 'spit') this.setState(s, 'chase'); }
+    }
+  }
+
+  private updateThorn(dt: number) {
+    const W = this.thorn; if (!W) return;
+    const now = this.now, tt = now - W.t0;
+    if (tt > THORN_T + 500) { this.thorn = null; return; }
+    const v = W.vines[(Math.random() * W.vines.length) | 0];
+    if (tt > THORN_T) { if (Math.random() < 0.5) this.part({ k: 'leaf', x: W.x + Math.cos(v.a) * W.r, y: W.y + Math.sin(v.a) * W.r * 0.55, z: rnd(4, 14), vx: rnd(-10, 10), vy: 0, vz: -5, t0: now, life: 700, c: '#8a7a3a', grav: 40 }); return; }
+    if (Math.random() < dt * 3) this.part({ k: 'leaf', x: W.x + Math.cos(v.a) * W.r, y: W.y + Math.sin(v.a) * W.r * 0.55, z: 14, vx: rnd(-8, 8), vy: 0, vz: -6, t0: now, life: 900, c: '#a8f07a', grav: 30 });
+    for (const s of this.field) {
+      if (!this.alive(s)) continue;
+      const dx = s.x - W.x, dy = (s.y - W.y) / 0.55, d = Math.hypot(dx, dy) || 1, edge = W.r + 7 + s.spr.W * 0.2;
+      if (d >= edge) continue;
+      if (d < W.r - 12) { s.kb = { x: (dx / d) * 260, y: (dy / d) * 150 }; s.hop = null; } // caught inside: shoved out
+      else {
+        const nx = W.x + (dx / d) * edge, ny = W.y + (dy / d) * edge * 0.55;
+        if (this.walkable(nx, ny)) { s.x = nx; s.y = ny; }
+        s.hop = null; if (s.state === 'attack' || s.state === 'spit') this.setState(s, 'chase');
+      }
+      if (now > (s.prickAt ?? 0)) {
+        s.prickAt = now + 700;
+        this.specHit(s, 'leaf', 0.5, W.x, W.y);
+        for (let i = 0; i < 5; i++) this.part({ k: 'leaf', x: s.x - (dx / d) * 6, y: s.y, z: rnd(4, 12), vx: rnd(-30, 30), vy: rnd(-8, 8), vz: rnd(20, 50), t0: now, life: 500, c: i % 2 ? '#a8f07a' : '#5cc83c', grav: 90 });
+      }
+    }
+  }
+
+  /** A spit glob that would cross the Thorn Wall gets caught in it. */
+  private thornBlocks(g: Glob) {
+    const W = this.thorn; if (!W || this.now - W.t0 > THORN_T) return false;
+    const inT = Math.hypot(g.tx - W.x, (g.ty - W.y) / 0.55) < W.r, inF = Math.hypot(g.fx - W.x, (g.fy - W.y) / 0.55) < W.r;
+    if (inT === inF) return false;
+    const a = Math.atan2((g.fy - W.y) / 0.55, g.fx - W.x), x = W.x + Math.cos(a) * W.r, y = W.y + Math.sin(a) * W.r * 0.55;
+    for (let i = 0; i < 8; i++) this.part({ k: 'leaf', x, y, z: rnd(6, 14), vx: rnd(-30, 30), vy: rnd(-8, 8), vz: rnd(20, 50), t0: this.now, life: 600, c: i % 2 ? '#a8f07a' : '#5cc83c', grav: 90 });
+    this.num(x, y - 18, 'Blocked!', '#c8ff9a'); return true;
   }
 
   // ── shots, globs, bits ──
@@ -890,6 +1193,7 @@ export default class BlotLayer {
       const g = this.globs[i], p = (now - g.t0) / g.dur;
       if (p < 1) continue;
       this.globs.splice(i, 1);
+      if (this.thornBlocks(g)) continue;
       this.burstGoo(g.tx, g.ty, g.T, 7, 0.9);
       this.puddles.push({ x: g.tx, y: g.ty, t0: now, c: g.T.b, d: g.T.d, w: 12 });
       this.rings.push({ x: g.tx, y: g.ty, t0: now, dur: 300, c: g.T.l, r0: 3, r1: 14, flat: true });
@@ -903,6 +1207,7 @@ export default class BlotLayer {
         this.shots.splice(i, 1);
         if (f.el === 'water') { this.waterHit(t, tz, f.lucky); continue; }
         const { dmg, crit } = this.hitRoll(t, 1, f.lucky, 0, 'fire');
+        if (f.lucky) this.luckyHit(t, tz);
         this.hurtSlime(t, dmg, kid.x, kid.y, crit); this.elementHit('fire', t.x, t.y, tz);
         this.burns.push({ s: t, next: now + 1000, left: 3, dmg: Math.max(1, Math.round(dmg * 0.15)) });
         continue;
@@ -931,6 +1236,7 @@ export default class BlotLayer {
       if (d < 5) {
         this.blades.splice(i, 1);
         const { dmg, crit } = this.hitRoll(t, 0.45, b.lucky);
+        if (b.lucky) this.luckyHit(t, tz);
         this.hurtSlime(t, dmg, kid.x, kid.y, crit); this.sparks(t.x, t.y, tz, '#a8f07a', 4, 40);
         for (let k = 0; k < 3; k++) this.part({ k: 'leaf', x: t.x, y: t.y, z: tz, vx: rnd(-30, 30), vy: rnd(-8, 8), vz: rnd(10, 40), t0: now, life: 500, c: k % 2 ? '#8fd84a' : '#5cc83c', grav: 80 });
         if (b.last && (t.state as BState) !== 'dead') { t.stunUntil = now + 1000; t.stunKind = 'root'; t.hop = null; if (t.state === 'attack' || t.state === 'spit') this.setState(t, 'chase'); }
@@ -951,7 +1257,7 @@ export default class BlotLayer {
     const drop = <T extends { t0: number }>(list: T[], ms: number | ((x: T) => number)) => {
       for (let i = list.length - 1; i >= 0; i--) if (now - list[i].t0 > (typeof ms === 'number' ? ms : ms(list[i]))) list.splice(i, 1);
     };
-    drop(this.puddles, 2200); drop(this.rings, r => r.dur); drop(this.nums, 900); drop(this.strikes, 320); drop(this.beams, 280); drop(this.slashes, 300);
+    drop(this.puddles, 2200); drop(this.rings, r => r.dur); drop(this.nums, 900); drop(this.strikes, 320); drop(this.beams, 280); drop(this.slashes, 300); drop(this.bolts, 320);
   }
 
   // ── drawing ──
@@ -966,6 +1272,8 @@ export default class BlotLayer {
     const B = this.back.ctx, F = this.front.ctx, G = this.glow.ctx, T = this.top.ctx;
     const mark = (L: Layer) => { L.drew = true; };
 
+    // specials on the ground: the dark while charging, the fire/water sheets, the charge runes
+    if (this.drawSpecialGround(B, ax0, ay0, w, h)) mark(this.back);
     // ground: puddles, cones, shadows (under the kid)
     for (const p of this.puddles) {
       if (!inView(p.x, p.y)) continue;
@@ -975,7 +1283,7 @@ export default class BlotLayer {
       B.globalAlpha = 1; mark(this.back);
     }
     for (const s of this.field) {
-      if (s.state === 'dead' || s.state === 'spawn' || !inView(s.x, s.y, 200)) continue;
+      if (s.state === 'dead' || s.state === 'spawn' || s.state === 'hidden' || !inView(s.x, s.y, 200)) continue;
       const angry = s.state === 'alert' || s.state === 'chase' || s.state === 'attack' || s.state === 'spit';
       if (angry) continue;
       const R = s.T.view * TILE, half = (40 * Math.PI) / 180, col = '255,238,150';
@@ -987,7 +1295,7 @@ export default class BlotLayer {
     }
     B.fillStyle = 'rgba(30,26,10,0.32)';
     for (const s of this.field) {
-      if (s.state === 'dead' || !inView(s.x, s.y)) continue;
+      if (s.state === 'dead' || s.state === 'hidden' || !inView(s.x, s.y)) continue;
       const sw = s.spr.W * 0.42 * Math.max(0.45, 1 - s.z / 30) * (s.state === 'spawn' ? Math.min(1, (now - s.t0) / 300) : 1);
       B.beginPath(); B.ellipse(s.x, s.y, sw, sw * 0.32, 0, 0, Math.PI * 2); B.fill(); mark(this.back);
     }
@@ -1000,6 +1308,12 @@ export default class BlotLayer {
       if (this.drawSlime(L.ctx, s)) mark(L);
     }
 
+    // the specials' walls (flames, waves, thorns): behind or in front of the kid by height on screen
+    {
+      const things: { y: number; f: (c: Ctx) => void }[] = [];
+      this.specialThings(things);
+      for (const th of things) { const L = th.y < kid.y ? this.back : this.front; th.f(L.ctx); mark(L); }
+    }
     // in the air: globs, shots, blades, bits, rings (over the kid)
     for (const g of this.globs) {
       const p = (now - g.t0) / g.dur, x = Math.round(lerp(g.fx, g.tx, p)), y = Math.round(lerp(g.fy, g.ty, p) - (lerp(g.fz, 4, p) + g.h * 4 * p * (1 - p)));
@@ -1098,6 +1412,7 @@ export default class BlotLayer {
       const x = Math.round(qx), y = Math.round(qy); F.fillStyle = '#b8ff9a'; F.fillRect(x - 1, y, 3, 1); F.fillRect(x, y - 1, 1, 3); F.fillStyle = '#ffffff'; F.fillRect(x, y, 1, 1);
       mark(this.front); mark(this.glow);
     }
+    if (this.drawSpecialGlow(G, F)) { mark(this.glow); mark(this.front); }
     // glows of the strong Blots (they shine at night)
     for (const s of sorted) if (this.drawSlimeGlow(G, s)) mark(this.glow);
 
@@ -1115,12 +1430,182 @@ export default class BlotLayer {
       g.addColorStop(0, 'rgba(200,20,10,0)'); g.addColorStop(1, `rgba(200,20,10,${a})`);
       T.fillStyle = g; T.fillRect(ax0, ay0, w, h); mark(this.top);
     }
+    if (this.drawSpecialTop(T, ax0, ay0, w, h)) mark(this.top);
     if (kid.ko) { T.fillStyle = 'rgba(10,8,20,0.35)'; T.fillRect(ax0, ay0, w, h); mark(this.top); }
     for (const L of [this.back, this.front, this.glow, this.top]) L.end(t);
   }
 
+  // ── drawing the specials ──
+  private drawSpecialGround(B: Ctx, ax0: number, ay0: number, w: number, h: number): boolean {
+    const S = this.spec; if (!S) return false;
+    const now = this.now, t = now - S.t0, el = S.el;
+    let drew = false;
+    // the world dims while the special charges (the kid stays bright: they're drawn over this)
+    const [col, m] = DARK[el];
+    let d = t < S.c ? m * (t / S.c) : Math.max(0, m * (1 - (t - S.c) / 260));
+    if (el === 'storm' && t >= S.c) d = m * 0.8 * clamp(1 - (t - S.c - (S.queue?.length ?? 0) * 120) / 400, 0, 1);
+    if (d > 0) { B.fillStyle = rgba(col, d); B.fillRect(ax0, ay0, w, h); drew = true; }
+    const sheet = (r: number, k: number, c: [number, number, number], a1: number, a2: number) => {
+      if (r < 1 || k <= 0) return;
+      const g = B.createRadialGradient(S.x, S.y, 0, S.x, S.y, r);
+      g.addColorStop(0, `rgba(${c},0)`); g.addColorStop(0.6, `rgba(${c},${a1 * k})`); g.addColorStop(0.9, `rgba(${c},${a2 * k})`); g.addColorStop(1, `rgba(${c},0)`);
+      B.save(); B.translate(S.x, S.y); B.scale(1, 0.55); B.translate(-S.x, -S.y); B.fillStyle = g; B.beginPath(); B.arc(S.x, S.y, r, 0, Math.PI * 2); B.fill(); B.restore();
+      drew = true;
+    };
+    if (el === 'fire' && t >= S.c) { const end = RING_C + RING_E + RING_H; sheet(ringRadius(t), t < end ? 1 : Math.max(0, 1 - (t - end) / RING_OUT), [255, 160, 55], 0.1, 0.16); }
+    if (el === 'water' && S.burst) { const u = t - S.c; sheet(waveR(u), u < WAVE_E ? 1 : Math.max(0, 1 - (u - WAVE_E) / WAVE_O), [160, 215, 255], 0.08, 0.22); }
+    // a rune draws itself round the kid while charging
+    if (t < S.c + 220 && el !== 'water' && el !== 'leaf') {
+      const p = Math.min(1, t / S.c), rot = now / 400;
+      const pal = el === 'fire' ? ['#ffa030', '#ffd24a'] : el === 'shadow' ? ['#b46ce8', '#f0dcff'] : el === 'storm' ? ['#a99cff', '#ffffff'] : ['#fff07a', '#ffffff'];
+      B.globalAlpha = t > S.c ? 1 - (t - S.c) / 220 : 1;
+      for (const [rr, n, c] of [[17, 26, pal[0]], [11, 13, pal[1]]] as const) for (let i = 0; i < n * p; i++) {
+        const a = rot * (rr > 12 ? 1 : -1.6) + (i / n) * Math.PI * 2;
+        B.fillStyle = c; B.fillRect(Math.round(S.x + Math.cos(a) * rr), Math.round(S.y + Math.sin(a) * rr * 0.55), 1, 1);
+      }
+      B.globalAlpha = 1; drew = true;
+    }
+    return drew;
+  }
+
+  private specialThings(things: { y: number; f: (c: Ctx) => void }[]) {
+    const S = this.spec, now = this.now;
+    if (S && S.el === 'fire' && S.flames) {
+      const t = now - S.t0;
+      if (t >= RING_C) {
+        const r = ringRadius(t), end = RING_C + RING_E + RING_H;
+        const grow = t < RING_C + RING_E ? 0.55 + 0.45 * ((t - RING_C) / RING_E) : t < end ? 1 : Math.max(0, 1 - (t - end) / RING_OUT);
+        for (const f of S.flames) {
+          const fx = S.x + Math.cos(f.a) * r, fy = S.y + Math.sin(f.a) * r * 0.55;
+          const hh = Math.round(26 * f.h * grow * (0.8 + 0.2 * Math.sin(now / 70 + f.ph)) * (0.85 + 0.15 * Math.sin(f.a * 3 + now / 200)));
+          if (hh > 1) things.push({ y: fy, f: c => drawFlame(c, now, fx, fy, hh, f.ph) });
+        }
+      }
+    }
+    if (S && S.el === 'water' && S.burst && S.segs) {
+      const u = now - S.t0 - S.c, r = waveR(u);
+      const grow = u < WAVE_E ? Math.min(1, u / 120) * (1 - 0.35 * u / WAVE_E) : Math.max(0, 1 - (u - WAVE_E) / WAVE_O) * 0.65;
+      for (const g of S.segs) {
+        const x = S.x + Math.cos(g.a) * r, y = S.y + Math.sin(g.a) * r * 0.55;
+        const hh = Math.round(13 * g.h * grow * (0.85 + 0.15 * Math.sin(now / 80 + g.ph)));
+        if (hh > 1) things.push({ y, f: c => drawWave(c, now, x, y, hh, g.ph, g.a) });
+      }
+    }
+    const W = this.thorn;
+    if (W) {
+      const tt = now - W.t0;
+      for (const v of W.vines) {
+        let g = clamp((tt - v.d) / 260, 0, 1); g = g < 1 ? easeOut(g) * 1.15 : 1;
+        if (tt > THORN_T) g *= Math.max(0, 1 - (tt - THORN_T) / 500);
+        const hh = Math.round(16 * v.h * g); if (hh < 1) continue;
+        const x = W.x + Math.cos(v.a) * (W.r + v.o), y = W.y + Math.sin(v.a) * (W.r + v.o) * 0.55;
+        things.push({ y, f: c => drawVine(c, now, x, y, hh, v.ph, v.rose) });
+      }
+    }
+  }
+
+  private drawSpecialGlow(G: Ctx, F: Ctx): boolean {
+    const S = this.spec, now = this.now, lw = this.wisp;
+    const wx = lw.pin?.x ?? lw.x, wy = (lw.pin?.y ?? lw.y) - (lw.pin?.lift ?? lw.lift) - 3;
+    let drew = false;
+    if (S) {
+      const t = now - S.t0, el = S.el;
+      if (t < S.c) { // the leader wisp swells with light, and the kid glows
+        const p = t / S.c, sz = 16 + 34 * p;
+        G.globalAlpha = 0.9; G.drawImage(glowSprite(WC[el].g), wx - sz / 2, wy - sz / 2, sz, sz);
+        G.globalAlpha = 0.45 * p; G.drawImage(glowSprite(WC[el].g), S.x - 22, S.y - 30, 44, 44); G.globalAlpha = 1; drew = true;
+      }
+      if (el === 'fire' && t >= S.c && S.flames) {
+        const r = ringRadius(t), end = RING_C + RING_E + RING_H, k = t < end ? 1 : Math.max(0, 1 - (t - end) / RING_OUT);
+        G.globalAlpha = 0.55 * k;
+        for (const f of S.flames) G.drawImage(glowSprite('#ff7a2a'), S.x + Math.cos(f.a) * r - 15, S.y + Math.sin(f.a) * r * 0.55 - 26, 30, 30);
+        G.globalAlpha = 1; drew = true;
+      }
+      if (el === 'water' && S.burst && S.segs) {
+        const u = t - S.c, r = waveR(u), k = u < WAVE_E ? 1 : Math.max(0, 1 - (u - WAVE_E) / WAVE_O);
+        G.globalAlpha = 0.3 * k;
+        for (let i = 0; i < S.segs.length; i += 2) { const g = S.segs[i]; G.drawImage(glowSprite('#6eb4ff'), S.x + Math.cos(g.a) * r - 10, S.y + Math.sin(g.a) * r * 0.55 - 16, 20, 20); }
+        G.globalAlpha = 1; drew = true;
+      }
+      if (el === 'light') { // a pillar of light comes down on the kid, then rays spread on the ground
+        const top = S.y - 220;
+        if (t < S.c) { const p = t / S.c, pw = 1 + p * 3; G.fillStyle = `rgba(255,246,190,${0.35 * p})`; G.fillRect(S.x - pw / 2, top, pw, S.y - 36 - top); }
+        else {
+          const u = t - S.c, k = Math.max(0, 1 - u / 1000), pw = 6 + 18 * k;
+          const g = G.createLinearGradient(S.x - pw / 2, 0, S.x + pw / 2, 0);
+          g.addColorStop(0, 'rgba(255,240,160,0)'); g.addColorStop(0.5, `rgba(255,255,235,${0.85 * k})`); g.addColorStop(1, 'rgba(255,240,160,0)');
+          G.fillStyle = g; G.fillRect(S.x - pw / 2, top, pw, S.y - 36 - top); // stops above the kid's head
+          const rk = Math.max(0, 1 - u / 1200);
+          G.save(); G.translate(S.x, S.y - 2); G.scale(1, 0.5);
+          for (let i = 0; i < 12; i++) { const a = now / 700 + (i / 12) * Math.PI * 2, L = (40 + 14 * Math.sin(i * 2.3 + now / 150)) * (0.6 + 0.4 * Math.min(1, u / 200)); G.fillStyle = `rgba(255,236,140,${0.2 * rk})`; G.beginPath(); G.moveTo(0, 0); G.lineTo(Math.cos(a - 0.07) * L, Math.sin(a - 0.07) * L); G.lineTo(Math.cos(a + 0.07) * L, Math.sin(a + 0.07) * L); G.closePath(); G.fill(); }
+          G.restore();
+          G.globalAlpha = 0.55 * k; G.drawImage(glowSprite('#fff0a0'), S.x - 30, S.y - 14, 60, 28); G.globalAlpha = 1;
+        }
+        drew = true;
+      }
+    }
+    for (const b of this.bolts) {
+      const a = Math.max(0, 1 - (now - b.t0) / 320);
+      G.globalAlpha = a; G.drawImage(glowSprite('#c8beff'), b.x - 28, b.y - 28, 56, 56);
+      for (let i = 0; i < b.pts.length; i += 3) G.drawImage(glowSprite('#a99cff'), b.pts[i].x - 10, b.pts[i].y - 10, 20, 20);
+      G.globalAlpha = 1; drew = true;
+    }
+    // Lucky Three: three little stars circle the leader wisp until they're used
+    if (this.luck > 0 && this.now < this.luckUntil) {
+      for (let j = 0; j < this.luck; j++) {
+        const a = now / 300 + (j * Math.PI * 2) / 3, sx = wx + Math.cos(a) * 8, sy = wy + Math.sin(a) * 4;
+        G.globalAlpha = 0.7; G.drawImage(glowSprite('#b46ce8'), sx - 6, sy - 6, 12, 12); G.globalAlpha = 1;
+        const x = Math.round(sx), y = Math.round(sy);
+        F.fillStyle = '#3a0e6e'; F.fillRect(x - 2, y - 1, 5, 3); F.fillRect(x - 1, y - 2, 3, 5);
+        F.fillStyle = '#ffd24a'; F.fillRect(x - 1, y, 3, 1); F.fillRect(x, y - 1, 1, 3); F.fillStyle = '#fff6d0'; F.fillRect(x, y, 1, 1);
+      }
+      drew = true;
+    }
+    return drew;
+  }
+
+  private drawSpecialTop(T: Ctx, ax0: number, ay0: number, w: number, h: number): boolean {
+    const now = this.now;
+    let drew = false;
+    for (const b of this.bolts) {
+      const age = now - b.t0; if (age > 260 || (age > 120 && Math.floor(age / 40) % 2)) continue;
+      const line = (pts: { x: number; y: number }[], lw: number, col: string) => { T.strokeStyle = col; T.lineWidth = lw; T.lineJoin = 'miter'; T.beginPath(); pts.forEach((p, i) => i ? T.lineTo(Math.round(p.x) + 0.5, Math.round(p.y)) : T.moveTo(Math.round(p.x) + 0.5, Math.round(p.y))); T.stroke(); };
+      line(b.pts, 3, '#6a4cf0'); for (const br of b.br) line(br, 2, '#6a4cf0');
+      line(b.pts, 1, '#ffffff'); for (const br of b.br) line(br, 1, '#e6e2ff');
+      drew = true;
+    }
+    const fa = this.flash.a * (1 - (now - this.flash.t0) / 220);
+    if (fa > 0 && !this.still) { T.fillStyle = rgba(this.flash.col, fa * 0.6); T.fillRect(ax0, ay0, w, h); drew = true; }
+    return drew;
+  }
+
+  // The Sneaky Blot's tuft, in the colours of the region's ground.
+  private tuft() {
+    const r = this.cfg?.regionId ?? '';
+    return r === 'cinderreach' ? { d: '#5a3a1c', l: '#c89a5a', b: '#8a5e30' }
+      : r === 'tidewrit_shallows' ? { d: '#1f5a52', l: '#7fd0b8', b: '#3a8a78' }
+        : r === 'stormrun_reaches' ? { d: '#3a4a3a', l: '#a8b89a', b: '#6a7a62' }
+          : r === 'unread_margins' ? { d: '#2a2440', l: '#8a7ab8', b: '#4e4670' }
+            : { d: '#41692c', l: '#8fbf5a', b: '#5c8a3a' };
+  }
+  private tuftCache: { key: string; c: HTMLCanvasElement } | null = null;
+  private tuftArt() {
+    const key = this.cfg?.regionId ?? '';
+    if (this.tuftCache?.key !== key) this.tuftCache = { key, c: artCanvas(['..d...d..d....', '.dl..dl.dl..d.', '.dl.dlldl..dl.', 'dlbdlbbdlbdlb.', 'dbbdbbbdbbdbbd', 'dbbbbbbbbbbbbd', '.dddddddddddd.'], this.tuft()) };
+    return this.tuftCache.c;
+  }
+
   private drawSlime(ctx: Ctx, s: Blot): boolean {
     const sp = s.spr, T = s.T, now = this.now;
+    if (s.state === 'hidden') {
+      // only its eyes peek over a tuft of grass, blinking now and then
+      const x = Math.round(s.x), y = Math.round(s.y) - 6, bl = Math.sin(now / 900 + s.phase) > 0.93;
+      ctx.fillStyle = T.elite ? T.eye : '#fff6e0';
+      if (!bl) { ctx.fillRect(x - 2, y, 1, 2); ctx.fillRect(x + 1, y + (Math.sin(now / 1300 + s.phase) > 0 ? 0 : 1), 1, 2); }
+      else { ctx.fillRect(x - 2, y + 1, 1, 1); ctx.fillRect(x + 1, y + 1, 1, 1); }
+      ctx.drawImage(this.tuftArt(), x - 7, Math.round(s.y) - 8);
+      return true;
+    }
     let sx = s.sx, sy = s.sy, alpha = 1;
     if (s.state === 'spawn') { const p = clamp((now - s.t0) / 520, 0, 1); sy = p < 0.6 ? lerp(0.1, 1.2, easeOut(p / 0.6)) : lerp(1.2, 1, (p - 0.6) / 0.4); sx = p < 0.6 ? lerp(1.6, 0.9, p / 0.6) : lerp(0.9, 1, (p - 0.6) / 0.4); }
     if (s.state === 'dead') {
@@ -1173,7 +1658,7 @@ export default class BlotLayer {
   }
 
   private drawSlimeGlow(ctx: Ctx, s: Blot): boolean {
-    const T = s.T; if (!T.glow || s.state === 'dead') return false;
+    const T = s.T; if (!T.glow || s.state === 'dead' || s.state === 'hidden') return false;
     const sp = s.spr, now = this.now, night = this.night > 0.5;
     const pulse = T.elite ? 0.75 + 0.25 * Math.sin(now / 160) : 0.75 + 0.25 * Math.sin(now / 300 + s.phase);
     const sz = sp.W * (T.elite ? 3.2 : 2.4) * (night ? 1.25 : 1);
@@ -1196,6 +1681,7 @@ export default class BlotLayer {
   private drawOver(ctx: Ctx, s: Blot): boolean {
     const sp = s.spr, now = this.now, A = art();
     let drew = false;
+    if (s.state === 'hidden') return false;
     if (s.state !== 'dead' && s.state !== 'spawn') {
       const fr = A.acc[s.el];
       const img = fr[Math.floor(now / (s.el === 'storm' ? 120 : 260) + s.phase) % 2];

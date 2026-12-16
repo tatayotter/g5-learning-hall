@@ -411,6 +411,9 @@ function ArtCredits({ onBack, onClose }: { onBack: () => void; onClose: () => vo
       {!data ? <p className="text-sm text-[#6b4820]">Loading…</p> : (
         <div className="space-y-3 text-[#2a1505]">
           <p className="text-xs font-semibold leading-snug text-[#6b4820]">
+            Game windows and buttons: <a className="underline" href="https://free-game-assets.itch.io/free-basic-pixel-art-ui-for-rpg" target="_blank" rel="noreferrer">Free Basic Pixel Art UI for RPG</a> by Free Game Assets (CraftPix.net).
+          </p>
+          <p className="text-xs font-semibold leading-snug text-[#6b4820]">
             {data.note} <a className="underline" href={data.generator} target="_blank" rel="noreferrer">LPC character generator</a>
           </p>
           <ul className="space-y-1.5">

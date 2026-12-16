@@ -233,7 +233,7 @@ export default function TrialBoard({
       {/* ── Hero ── */}
       <div
         className="relative overflow-hidden rounded-2xl border-2 border-[#1a0a2a]"
-        style={{ boxShadow: '0 0 0 3px #d4a017, 0 12px 28px rgba(20,8,40,0.45)' }}
+        style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, 0 12px 28px rgba(20,8,40,0.45)' }}
       >
         <img src="/intro/tb_charge.webp" alt="" className="absolute inset-0 w-full h-full object-cover" style={{ filter: 'saturate(0.7) brightness(0.55)' }} />
         <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(90deg, rgba(21,10,36,0.95) 0%, rgba(21,10,36,0.75) 45%, rgba(21,10,36,0.35) 100%), linear-gradient(0deg, rgba(10,6,18,0.85) 0%, transparent 60%)' }} />

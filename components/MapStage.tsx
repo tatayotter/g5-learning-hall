@@ -123,7 +123,7 @@ export default function MapStage({
               on a height:0 element would otherwise paint as a stray line. */}
           <div
             className={`mstage-drawer relative ${drawerOpen ? 'open border-2 border-[#4a2f18]' : ''}`}
-            style={drawerOpen ? { boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, ...woodTextureStyle } : undefined}
+            style={drawerOpen ? { boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, ...woodTextureStyle } : undefined}
           >
             {drawerOpen && (
               <>
@@ -200,7 +200,7 @@ export default function MapStage({
               {drawerOpen && (
                 <div
                   className="relative pointer-events-auto w-full max-w-md mx-auto border-2 border-[#4a2f18] rounded-b-2xl overflow-hidden"
-                  style={{ maxHeight: 340, boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, ...woodTextureStyle }}
+                  style={{ maxHeight: 340, boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, ...woodTextureStyle }}
                 >
                   <Nail className="bottom-1.5 left-1.5" />
                   <Nail className="bottom-1.5 right-1.5" />

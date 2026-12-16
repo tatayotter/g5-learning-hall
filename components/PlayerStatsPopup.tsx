@@ -149,7 +149,7 @@ export default function PlayerStatsPopup({ viewerId, targetId, onClose, onWave, 
           pieces rather than re-deriving them. */}
       <div
         className="relative border-2 border-[#4a2f18] rounded-2xl p-6 max-w-sm w-full"
-        style={{ boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, ...woodTextureStyle }}
+        style={{ boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, ...woodTextureStyle }}
         onClick={e => e.stopPropagation()}
       >
         <Nail className="top-2 left-2" />

@@ -48,7 +48,7 @@ function SessionStatsCard({ guild, correct, wrong }: { guild: GuardianGuild; cor
   return (
     <div
       className="vs-rise relative mx-auto max-w-md rounded-lg border-2 border-[#4a2f18] px-4 py-4 text-center"
-      style={{ animationDelay: '900ms', boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, ...woodTextureStyle }}
+      style={{ animationDelay: '900ms', boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, ...woodTextureStyle }}
     >
       <Nail className="top-1 left-1" />
       <Nail className="top-1 right-1" />
