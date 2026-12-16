@@ -69,6 +69,7 @@ import { ViewCuller, cullToView, setVisibleStrip, viewRect } from './viewCull';
 import { setTextureFilter } from './textureFilter';
 import { LOOK_PREFIX, decodeLook, lookSheetUrl, FRAME_W, FRAME_H, WALK_RIGHT, WALK_UP, WALK_DOWN, RUN_RIGHT, RUN_UP, RUN_DOWN, MOVE, runsSideways } from '@/lib/lpc/look';
 import BlotLayer, { type BlotsConfig, type CombatHud } from './blots';
+import type { Element as CurioElement } from '@/lib/monsterConfig';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_ART_ZOOM, OTHER_PLAYER_MOVE_TWEEN_MS, easeInOutSine } from './constants';
 import SwayingGrass from './swayingGrass';
 import GardenPlants, { type PlantSprite } from './gardenPlants';
@@ -147,6 +148,16 @@ export type MapBackground =
     };
 
 // `color`: the glow's tint (the next map's element color).
+// The kid's move for each special: which LPC move (lib/lpc/look.ts MOVE) and its [frame, ms] steps.
+const SPECIAL_ACTS: Record<CurioElement, { move: { first: number }; frames: [number, number][] }> = {
+  fire: { move: MOVE.cast, frames: [[0, 104], [1, 104], [2, 104], [3, 104], [4, 104], [5, 700], [6, 120], [0, 80]] },
+  water: { move: MOVE.thrust, frames: [[0, 120], [1, 120], [2, 120], [3, 120], [4, 80], [5, 80], [6, 420], [7, 120]] },
+  leaf: { move: MOVE.jump, frames: [[0, 80], [1, 140], [2, 80], [3, 160], [1, 220], [0, 60]] },
+  storm: { move: MOVE.armsUp, frames: [[0, 160], [1, 160], [2, 1500], [1, 120], [0, 60]] },
+  shadow: { move: MOVE.swing, frames: [[0, 100], [1, 100], [2, 150], [3, 150], [4, 80], [5, 320], [0, 60]] },
+  light: { move: MOVE.cast, frames: [[0, 112], [1, 112], [2, 112], [3, 112], [4, 112], [5, 1000], [6, 120], [0, 60]] },
+};
+
 /** Map combat on the map (lib/phaserMap/blots.ts). wake and testKo count up: each new number
  *  wakes the kid after a knock-out (in Inkwell Town) or knocks them out (preview test button). */
 export interface MapCombatState {
@@ -156,6 +167,8 @@ export interface MapCombatState {
   onKnockedOut: () => void;
   wake: number;
   testKo: number;
+  /** Counts up: each new number casts the leader's special. */
+  special: number;
 }
 
 export interface MapExit { x: number; y: number; w: number; h: number; side: 'n' | 's' | 'e' | 'w'; locked: boolean; color: number }
@@ -463,7 +476,8 @@ export default class TrainingMapScene extends Phaser.Scene {
   // Map combat (blots.ts), and the knock-out fall it plays on the kid.
   private blots: BlotLayer | null = null;
   private blotsKey = '';
-  private blotsCalls = { wake: 0, testKo: 0 };
+  private blotsCalls = { wake: 0, testKo: 0, special: 0 };
+  private actTimer: Phaser.Time.TimerEvent | null = null;
   private combatState: MapCombatState | null = null;
   private fallTimer: Phaser.Time.TimerEvent | null = null;
   private knockedDown = false;
@@ -1131,18 +1145,40 @@ export default class TrainingMapScene extends Phaser.Scene {
         onHud: h => this.combatState?.onHud(h),
         onKnockedOut: () => { this.playKnockOut(); this.combatState?.onKnockedOut(); },
         kidHurt: () => this.flashKidHurt(),
+        kidAct: el => this.playSpecialAct(el),
+        shake: amp => this.cameras.main.shake(160, amp * 0.0025),
       });
-      this.blotsCalls = { wake: c.wake, testKo: c.testKo };
+      this.blotsCalls = { wake: c.wake, testKo: c.testKo, special: c.special };
     }
     const key = JSON.stringify(c.config);
     if (key !== this.blotsKey) { this.blotsKey = key; this.blots.setConfig(c.config); }
     if (c.wake !== this.blotsCalls.wake) { this.blotsCalls.wake = c.wake; this.wakeFromKnockOut(); }
-    if (c.testKo !== this.blotsCalls.testKo) { this.blotsCalls.testKo = c.testKo; this.blots.knockOut(); }
+    if (c.testKo !== this.blotsCalls.testKo) { this.blotsCalls.testKo = c.testKo; this.actTimer?.remove(); this.actTimer = null; this.blots.knockOut(); }
+    if (c.special !== this.blotsCalls.special) { this.blotsCalls.special = c.special; this.blots.castSpecial(); }
+  }
+
+  /** Map combat: the kid's LPC move for a special (frame of the move, ms), as in the playground. */
+  private playSpecialAct(el: CurioElement) {
+    if (this.knockedDown) return;
+    const A = SPECIAL_ACTS[el];
+    const steps = A.frames;
+    let i = 0;
+    this.actTimer?.remove();
+    this.heroAct(A.move.first + steps[0][0]);
+    const next = () => {
+      i++;
+      if (this.knockedDown) { this.actTimer = null; return; }
+      if (i >= steps.length) { this.actTimer = null; this.heroAct(null); return; }
+      if (this.heroActing) this.self?.image.setFrame(A.move.first + steps[i][0]);
+      this.actTimer = this.time.delayedCall(steps[i][1], next);
+    };
+    this.actTimer = this.time.delayedCall(steps[0][1], next);
   }
 
   /** Map combat: the kid falls down (LPC fall), then lies there until wakeFromKnockOut(). */
   private playKnockOut() {
     this.fallTimer?.remove();
+    this.actTimer?.remove(); this.actTimer = null;
     this.knockedDown = true;
     let f = 0;
     this.heroAct(MOVE.fall.first);

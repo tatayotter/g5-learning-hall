@@ -153,7 +153,8 @@ export function runsSideways(look: Look): boolean {
 export const ACTION = { slash: SHEET_COLS * 2, thrust: SHEET_COLS * 2 + 6 };
 /** The special moves, facing the viewer (rows 7-9, tools/lpc/build_wardrobe.py MOVES): first frame
  *  and frame count of each. cast: fire/light specials, thrust: water, jump: leaf, armsUp: storm,
- *  swing: shadow, fall: knocked out (ends lying down). Not played anywhere yet. */
+ *  swing: shadow, fall: knocked out (ends lying down). Played by map combat
+ *  (lib/phaserMap/TrainingMapScene.ts SPECIAL_ACTS, playKnockOut). */
 export const MOVE = {
   cast: { first: SHEET_COLS * 7, frames: 7 },
   fall: { first: SHEET_COLS * 7 + 7, frames: 6 },

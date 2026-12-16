@@ -939,6 +939,8 @@ export default function TrainingMap({
   const [combatHud, setCombatHud] = useState<CombatHudState | null>(null);
   const [wakeN, setWakeN] = useState(0);
   const [testKoN, setTestKoN] = useState(0);
+  const [specialN, setSpecialN] = useState(0);
+  const castSpecial = useCallback(() => setSpecialN(n => n + 1), []);
   const pickLeader = useCallback((i: number) => {
     if (Date.now() - swapAt < SWAP_COOLDOWN_MS) return;
     const c = combatTeam[i];
@@ -1447,8 +1449,8 @@ export default function TrainingMap({
   // Map combat (preview only): what the Phaser layer needs, and the commands it takes (wake, test KO).
   const onCombatKo = useCallback(() => setKoRegion(combatRegion), [combatRegion]);
   const combat: MapCombatState | null = useMemo(() => (combatOn && combatTeam.length ? {
-    config: combatConfig, canWalk, onHud: setCombatHud, onKnockedOut: onCombatKo, wake: wakeN, testKo: testKoN,
-  } : null), [combatOn, combatTeam.length, combatConfig, canWalk, onCombatKo, wakeN, testKoN]);
+    config: combatConfig, canWalk, onHud: setCombatHud, onKnockedOut: onCombatKo, wake: wakeN, testKo: testKoN, special: specialN,
+  } : null), [combatOn, combatTeam.length, combatConfig, canWalk, onCombatKo, wakeN, testKoN, specialN]);
   const walkToExit = useCallback((g: (typeof exitGroups)[number]) => {
     const goals = g.tiles.filter(t => canWalk(t.x, t.y));
     contMove.walkTo(goals, () => {
@@ -1755,6 +1757,7 @@ export default function TrainingMap({
           swapAt={swapAt}
           attacksOn={attacksOn}
           onToggleAttacks={toggleAttacks}
+          onSpecial={castSpecial}
           knockedOut={knockedOut}
           onWake={wakeUp}
           onTestKnockOut={() => setTestKoN(n => n + 1)}

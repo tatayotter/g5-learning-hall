@@ -10,7 +10,7 @@ import { MapHudContext } from '@/components/MapStage';
 import { MonsterImage } from '@/components/battle/shared';
 import GamePopup from '@/components/game/GamePopup';
 import { ELEMENT_COLOR } from '@/lib/regions';
-import type { CombatHud as HudState } from '@/lib/phaserMap/blots';
+import { SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME, SPECIAL_TIP, type CombatHud as HudState } from '@/lib/phaserMap/blots';
 import type { MonsterDef, Element } from '@/lib/monsterConfig';
 
 export interface CombatTeamFace {
@@ -70,7 +70,7 @@ function PixelButton({ onClick, children, title, className = '', style }: { onCl
 }
 
 export default function CombatHud({
-  hud, team, leader, onPickLeader, swapAt, attacksOn, onToggleAttacks, knockedOut, onWake, onTestKnockOut,
+  hud, team, leader, onPickLeader, swapAt, attacksOn, onToggleAttacks, onSpecial, knockedOut, onWake, onTestKnockOut,
 }: {
   hud: HudState | null;
   team: CombatTeamFace[];
@@ -80,6 +80,8 @@ export default function CombatHud({
   swapAt: number;
   attacksOn: boolean;
   onToggleAttacks: () => void;
+  /** The leader's special (the button, or R on a keyboard). */
+  onSpecial: () => void;
   knockedOut: boolean;
   onWake: () => void;
   /** Preview builds: fall down on purpose, to check the knock-out. */
@@ -94,10 +96,11 @@ export default function CombatHud({
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
       if (e.key === 'q' || e.key === 'Q') onToggleAttacks();
+      if (e.key === 'r' || e.key === 'R') onSpecial();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onToggleAttacks]);
+  }, [onToggleAttacks, onSpecial]);
 
   // The leader-swap cooldown, ticking down on every face but the leader's.
   const [now, setNow] = useState(() => Date.now());
@@ -110,6 +113,7 @@ export default function CombatHud({
 
   if (typeof document === 'undefined') return null;
   const lowHp = hud && hud.hp > 0 && hud.hp / hud.maxHp < 0.25;
+  const lead = team[leader];
 
   return createPortal(
     <>
@@ -159,6 +163,7 @@ export default function CombatHud({
             );
           })}
           <div className="flex flex-col gap-2 ml-1">
+            {lead && <SpecialButton el={lead.element} hud={hud} onCast={onSpecial} />}
             <PixelButton
               title={attacksOn ? 'Attacks on (Q): tap to rest and save MP' : 'Attacks off (Q): tap to fight again'}
               onClick={onToggleAttacks}
@@ -215,5 +220,32 @@ function KnockOutPopup({ onWake }: { onWake: () => void }) {
     >
       <p className="text-sm text-[#3a2a18]">You fell down! Rest up in Inkwell Town and come back stronger. You keep everything you found.</p>
     </GamePopup>
+  );
+}
+
+// The leader's special: its skill icon, the MP it costs, and the rest time after use.
+function SpecialButton({ el, hud, onCast }: { el: Element; hud: HudState | null; onCast: () => void }) {
+  const cool = hud?.specialCool ?? 0;
+  const noMp = !hud || hud.mp < SPECIAL_MP;
+  const off = cool > 0 || noMp || !!hud?.specialBusy;
+  const col = ELEMENT_COLOR[el]?.text ?? '#ffe9b8';
+  return (
+    <PixelButton
+      title={`${SPECIAL_NAME[el]} (R): ${SPECIAL_TIP[el]}. Costs ${SPECIAL_MP} MP.`}
+      onClick={onCast}
+      className="relative w-12 h-12"
+      style={{ background: '#1c140c', boxShadow: `0 0 0 2px ${FRAME}, 0 0 0 4px ${off ? '#5a4a3a' : col}, 0 0 0 6px ${FRAME}`, filter: noMp && !cool ? 'saturate(.35) brightness(.7)' : undefined }}
+    >
+      <img src={`/skills/${el}.png`} alt="" className="absolute inset-0.5 w-[calc(100%-4px)] h-[calc(100%-4px)]" style={{ imageRendering: 'pixelated' }} />
+      {cool > 0 && (
+        <span className="absolute inset-0 flex items-center justify-center text-base font-bold text-white"
+          style={{ background: `linear-gradient(to top, rgba(14,9,4,.72) ${(cool / SPECIAL_CD) * 100}%, transparent 0)`, textShadow: '2px 2px 0 #000' }}>
+          {Math.ceil(cool / 1000)}
+        </span>
+      )}
+      <span className="absolute -right-1.5 -bottom-1.5 text-[10px] font-bold px-0.5 leading-tight" style={{ background: '#2a1505', color: '#9ad8ff', boxShadow: `0 0 0 2px ${FRAME}` }}>
+        {SPECIAL_MP}<span className="text-[8px]"> MP</span>
+      </span>
+    </PixelButton>
   );
 }
