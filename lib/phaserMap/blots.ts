@@ -77,6 +77,9 @@ export interface BlotsHooks {
   kidAct: (el: Element) => void;
   /** A special's burst shakes the screen a little (amp 1-3). */
   shake: (amp: number) => void;
+  /** A Blot popped: how much ink it drips into the map jar (1 fair, 0.5 when it was 5-14 levels
+   *  below the leader, 0 when it ran away scared or was a Splitter's small half). */
+  onPop: (ink: number) => void;
 }
 
 
@@ -468,12 +471,27 @@ export default class BlotLayer {
     this.pushHud(true);
   }
 
-  /** Back on their feet after a knock-out (in Inkwell Town): full HP and a short safe time. */
-  wake() {
+  /** Back on their feet after a knock-out: full HP and a short safe time. In Inkwell Town, or
+   *  right where they fell with a Rewrite Scroll (`inPlace`): ink letters swirl up and nearby
+   *  Blots get pushed back a few tiles. */
+  wake(inPlace = false) {
     const k = this.kid;
     k.ko = false; k.hp = k.maxHp; k.safeUntil = this.now + 2500; k.lastHitAt = this.now;
     KEEP.hp = k.hp;
-    for (const s of this.field) if (s.state !== 'dead' && s.state !== 'hidden') { this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now }; }
+    for (const s of this.field) {
+      if (s.state === 'dead' || s.state === 'hidden') continue;
+      if (inPlace) {
+        const dx = s.x - k.x, dy = s.y - k.y, d = Math.hypot(dx, dy) || 1;
+        if (d < 5 * TILE) s.kb = { x: (dx / d) * 1100, y: (dy / d) * 700 };
+      }
+      this.setState(s, 'return'); s.mark = { c: art().huh, t0: this.now };
+    }
+    if (inPlace) {
+      for (let i = 0; i < 3; i++) this.rings.push({ x: k.x, y: k.y, t0: this.now + i * 120, dur: 520, c: '#e8d9a8', r0: 4, r1: 2.6 * TILE, flat: true });
+      this.sparks(k.x, k.y, 10, '#fff4c8', 18, 70);
+      this.num(k.x, k.y - 54, 'REWRITE!', '#fff1b0', true);
+      this.hooks.shake(2);
+    }
     this.pushHud(true);
   }
 
@@ -722,6 +740,8 @@ export default class BlotLayer {
 
   private die(s: Blot) {
     this.setState(s, 'dead'); s.hp = 0; s.mark = null;
+    const gap = this.leaderLv - s.lv;
+    this.hooks.onPop(s.flee || s.child ? 0 : gap >= 5 ? 0.5 : 1);
     this.burstGoo(s.x, s.y, s.T, 10, 1.2); this.dust(s.x, s.y, 6);
     this.sparks(s.x, s.y, 6, s.T.h, 6, 40);
     this.rings.push({ x: s.x, y: s.y, t0: this.now, dur: 420, c: s.T.l, r0: 3, r1: 18, flat: true });

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, useEffectEvent, type ReactNode } from 'react';
+import { REWRITE_COST, REWRITE_MAX, blotsPreviewOn, buyRewriteScroll } from '@/lib/mapInk';
 import { UserId } from '@/lib/userSession';
 import {
   SHOP_CATALOG,
@@ -75,6 +76,15 @@ interface ShopDetailItem {
   // Tools and bags (lib/gearConfig.ts): bought one tier at a time through buy_gear.
   gear?: GearId;
 }
+
+// Map combat (preview only, ?blots): the Rewrite Scroll, a gold sink (lib/mapInk.ts).
+const REWRITE_DETAIL: ShopDetailItem = {
+  key: 'rewrite_scroll',
+  name: 'Rewrite Scroll',
+  icon: '/items/rewrite_scroll.png',
+  desc: `If the Blots knock you down on the map, use it to get back up right there with full HP and keep your ink. You can carry ${REWRITE_MAX}.`,
+  cost: REWRITE_COST,
+};
 
 const trackingDetail = (def: (typeof TRACKABLE_CURIOS)[number]): ShopDetailItem => ({
   key: trackingScrollKey(def.id),
@@ -230,6 +240,7 @@ export default function MonsterShop({ userId, currentStats, onSpendGold, compact
     return () => { cancelled = true; };
   }, [userId]);
   const buyBusyRef = useRef(false);
+  const [blotsOn] = useState(blotsPreviewOn);
 
   // First-visit tutorial for this tab — same mount-once pattern as
   // MonsterGuild's (this component unmounts when leaving the vault tab, so
@@ -292,6 +303,17 @@ export default function MonsterShop({ userId, currentStats, onSpendGold, compact
     buyBusyRef.current = true;
     setBuyingKey(key);
     try {
+      if (key === 'rewrite_scroll') {
+        const r = await buyRewriteScroll(userId);
+        if (r?.status === 'full') { alert(`Your bag already has ${REWRITE_MAX} Rewrite Scrolls.`); return; }
+        if (r?.status !== 'bought' || r.gold == null) { alert('❌ Purchase failed — you may not have enough Gold anymore.'); return; }
+        onSpendGold({ ...currentStats, gold: r.gold });
+        await loadInventory();
+        logAction(userId, new Date().toISOString().split('T')[0], 'purchase', `Bought ${name} from Curio Arena Shop`, 0, -cost);
+        trackEvent('shop_purchase_attempt', { item_key: key, cost, success: true });
+        playShopPurchase();
+        return;
+      }
       const newStats = await spendGoldAndGrantItem(userId, key, 1);
       if (!newStats) {
         alert('❌ Purchase failed — you may not have enough Gold anymore.');
@@ -524,6 +546,17 @@ export default function MonsterShop({ userId, currentStats, onSpendGold, compact
                 onClick={() => setSelectedItem(item)}
               />
             ))}
+            {blotsOn && (
+              <ShopCard
+                icon={REWRITE_DETAIL.icon}
+                imageSize="w-full h-full [image-rendering:pixelated]"
+                name={REWRITE_DETAIL.name}
+                cost={REWRITE_COST}
+                inBag={inventory.rewrite_scroll || 0}
+                affordable={currentStats.gold >= REWRITE_COST}
+                onClick={() => setSelectedItem(REWRITE_DETAIL)}
+              />
+            )}
           </div>
         </div>
       )}

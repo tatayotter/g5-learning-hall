@@ -12,6 +12,8 @@ import type { GardenBag } from '@/lib/gardenConfig';
 import type { TrashCounts } from '@/lib/itemBar';
 import { RECIPES, STATIONS, checkRecipe, recipeById, recipesAt, type RecipeDef, type StationId } from '@/lib/craftingConfig';
 import { craftItem, fetchMadeRecipes, type CraftResult } from '@/lib/crafting';
+import { blotsPreviewOn } from '@/lib/mapInk';
+import InkKettle from './InkKettle';
 
 interface Props {
   station: StationId;
@@ -31,6 +33,8 @@ interface Props {
   onCrafted: (res: CraftResult) => void;
   /** Closes the panel; `say` is shown over the map, `fly` flies into the bag. */
   onDone: (say?: string, fly?: string[]) => void;
+  /** The Kitchen's Ink Kettle (map combat, preview only): a poured jar gives the team EXP. */
+  onInkPoured?: (exp: number) => void;
 }
 
 const Coin = () => <img src="/icons/rewards/gold_coin.svg" alt="" className="w-3.5 h-3.5 inline-block" />;
@@ -39,12 +43,14 @@ const STATION_ICON: Record<StationId, string> = {
   kitchen: '/hideout/kitchen.png', workbench: '/hideout/workbench.png', compost: '/hideout/compost_bin.png',
 };
 
-export default function CraftPanel({ station, userId, built, bag, trash, gold, offline, questions, gradingUserId, potBusy = false, onAnswered, onCrafted, onDone }: Props) {
+export default function CraftPanel({ station, userId, built, bag, trash, gold, offline, questions, gradingUserId, potBusy = false, onAnswered, onCrafted, onDone, onInkPoured }: Props) {
   const [tab, setTab] = useState<'make' | 'book'>('make');
   const [picked, setPicked] = useState<string | null>(null);
   const [made, setMade] = useState<Record<string, number>>({});
   const lastRes = useRef<CraftResult | null>(null);
   const entryId = useRef<string>(crypto.randomUUID());
+  const [inkOn] = useState(() => station === 'kitchen' && !!onInkPoured && blotsPreviewOn());
+  const [pouring, setPouring] = useState(false);
 
   useEffect(() => {
     if (offline) return;
@@ -117,6 +123,12 @@ export default function CraftPanel({ station, userId, built, bag, trash, gold, o
         />
       </>
     );
+  } else if (pouring) {
+    head = { icon: '/items/ink_jar_brewed.png', title: 'Pour an Ink Jar', sub: 'Answer right to pour it for your team.' };
+    body = (
+      <InkKettle userId={userId} offline={offline} questions={questions} gradingUserId={gradingUserId} onAnswered={onAnswered}
+        pouring setPouring={setPouring} onPoured={exp => onInkPoured?.(exp)} onSay={(say, fly) => onDone(say, fly)} />
+    );
   } else if (tab === 'book') {
     head = { icon: '/craft/recipe_book.png', title: 'Recipe Book', sub: `You have made ${RECIPES.filter(r => made[r.id]).length} of ${RECIPES.length} recipes.` };
     body = (
@@ -147,6 +159,10 @@ export default function CraftPanel({ station, userId, built, bag, trash, gold, o
     body = (
       <>
         {offline && <p className="text-xs text-red-700 font-bold mb-2">Your Hideout needs internet right now. Try again when you are back online.</p>}
+        {inkOn && (
+          <InkKettle userId={userId} offline={offline} questions={questions} gradingUserId={gradingUserId} onAnswered={onAnswered}
+            pouring={false} setPouring={setPouring} onPoured={exp => onInkPoured?.(exp)} onSay={(say, fly) => onDone(say, fly)} />
+        )}
         {potBusy && <p className="text-xs text-amber-800 font-bold mb-2" data-testid="craft-pot-busy">Something is cooking in the pot. Take it out first!</p>}
         <div className="space-y-2" data-testid="craft-list">
           {list.map(r => {

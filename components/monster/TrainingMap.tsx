@@ -34,6 +34,7 @@ import GamePopup from '@/components/game/GamePopup';
 import CombatHud, { SWAP_COOLDOWN_MS, type CombatTeamFace } from '@/components/monster/map/CombatHud';
 import { hasBlots, type CombatCurio } from '@/lib/mapCombat';
 import type { CombatHud as CombatHudState } from '@/lib/phaserMap/blots';
+import { INK_PER_JAR, POUR_EXP, bankInkJar, blotsPreviewOn, splitPourExp, getMapInk, readJar, spendRewriteScroll, writeJar } from '@/lib/mapInk';
 import type { MapCombatState } from '@/lib/phaserMap/TrainingMapScene';
 import { MonsterImage } from '@/components/battle/shared';
 import CampFeed from '@/components/monster/map/panels/CampFeed';
@@ -914,13 +915,7 @@ export default function TrainingMap({
   const activeSlot = battleState.active_monster_slot;
   // Map combat, step 1 (preview builds only, never learninghallph.com): ?blots (remembered for
   // the tab) brings Blots to the wild maps and Ledger's Heart; the leader wisp fights them.
-  const [blotsTest] = useState(() => {
-    if (typeof window === 'undefined' || process.env.NEXT_PUBLIC_VERCEL_ENV === 'production' || window.location.hostname.endsWith('learninghallph.com')) return false;
-    try {
-      if (new URLSearchParams(window.location.search).has('blots')) sessionStorage.setItem('blots', '1');
-      return !!sessionStorage.getItem('blots');
-    } catch { return new URLSearchParams(window.location.search).has('blots'); }
-  });
+  const [blotsTest] = useState(blotsPreviewOn);
   const combatRegion = regionId ?? 'ledgers_heart';
   const combatOn = blotsTest && hasBlots(combatRegion);
   // The same team as the wisps, in the same order (battle leader first).
@@ -949,11 +944,79 @@ export default function TrainingMap({
     setSwapAt(Date.now());
   }, [combatTeam, swapAt]);
   const toggleAttacks = useCallback(() => setAttacksOn(v => !v), []);
+  // The map ink jar (this device) and the Rewrite Scrolls in the bag (lib/mapInk.ts).
+  const [ink, setInk] = useState(() => readJar(userId));
+  const [inkNote, setInkNote] = useState<string | null>(null);
+  const [rewriteScrolls, setRewriteScrolls] = useState<number | null>(null);
+  const [rewriteN, setRewriteN] = useState(0);
+  const bankRef = useRef({ busy: false, triedAt: 0 });
+  const noteTimer = useRef<number | null>(null);
+  const showInkNote = useCallback((note: string | null, ms = 3500) => {
+    setInkNote(note);
+    if (noteTimer.current) window.clearTimeout(noteTimer.current);
+    if (note && ms > 0) noteTimer.current = window.setTimeout(() => setInkNote(null), ms);
+  }, []);
+  useEffect(() => {
+    if (!combatOn) return;
+    let gone = false;
+    void getMapInk(userId).then(r => { if (!gone && r) setRewriteScrolls(r.scrolls); });
+    return () => { gone = true; };
+  }, [combatOn, userId]);
+  // A full jar goes to the bag (tried again at most once a minute when the bag is full).
+  const bankJar = useCallback(() => {
+    const b = bankRef.current;
+    if (b.busy || Date.now() - b.triedAt < 60_000) return;
+    b.busy = true; b.triedAt = Date.now();
+    void bankInkJar(userId, crypto.randomUUID()).then(r => {
+      b.busy = false;
+      if (!r) return;
+      if (r.status === 'banked') {
+        b.triedAt = 0;
+        setInk(n => Math.max(0, n - INK_PER_JAR));
+        flyToBag(['/items/ink_jar.png']);
+        showInkNote(r.kitchen ? 'Ink jar in your bag! Brew it in your Kitchen.' : 'Ink jar in your bag! Brew it once you build a Kitchen.');
+      } else {
+        showInkNote('Your bag has 3 ink jars. Brew one in your Kitchen!', 0);
+      }
+    });
+  }, [userId, showInkNote]);
+  const onPop = useCallback((drop: number) => {
+    setInk(n => (drop > 0 ? Math.min(INK_PER_JAR, n + drop) : n === INK_PER_JAR ? n + 1e-9 : n));
+  }, []);
+  // The jar is kept on this device; a full one goes to the bag.
+  useEffect(() => {
+    if (!combatOn) return;
+    writeJar(userId, ink);
+    if (ink >= INK_PER_JAR) bankJar();
+  }, [ink, combatOn, userId, bankJar]);
   const wakeUp = useCallback(() => {
     setKoRegion(null);
     setWakeN(n => n + 1);
+    setInk(0);
+    writeJar(userId, 0);
+    showInkNote(null);
     if (combatRegion !== 'town') onEnterRegion?.('town');
-  }, [combatRegion, onEnterRegion]);
+  }, [combatRegion, onEnterRegion, showInkNote, userId]);
+  // A poured ink jar (the Kitchen's Ink Kettle): half the EXP to the map leader, half shared.
+  const giveInkExp = useCallback((exp: number) => {
+    const lead = combatTeam[mapLeader];
+    if (!lead) return;
+    const split = splitPourExp(lead.id, combatTeam.filter(c => c.id !== lead.id).map(c => c.id));
+    for (const [id, add] of split) {
+      const m = userMonsters.find(u => u.id === id);
+      if (!m || add <= 0) continue;
+      onMonsterExpGained(id, add * exp / POUR_EXP);
+      const newExp = m.monster_exp + add * exp / POUR_EXP;
+      void supabase.from('user_monsters').update({ monster_exp: newExp, monster_level: getMonsterLevel(newExp) }).eq('id', id)
+        .then(({ error }) => { if (error) console.error('ink exp error:', error); });
+    }
+  }, [combatTeam, mapLeader, userMonsters, onMonsterExpGained]);
+  const rewriteUp = useCallback(() => {
+    void spendRewriteScroll(userId, crypto.randomUUID()).then(r => {
+      if (r) setRewriteScrolls(r.scrolls);
+      if (r?.status === 'used') { setKoRegion(null); setRewriteN(n => n + 1); } else wakeUp();
+    });
+  }, [userId, wakeUp]);
   const combatConfigKey = JSON.stringify([combatRegion, playerLevel, combatTeam.map(c => [c.element, c.level, c.legendary]), mapLeader, attacksOn]);
   const combatConfig = useMemo(() => ({
     regionId: combatRegion,
@@ -1449,8 +1512,9 @@ export default function TrainingMap({
   // Map combat (preview only): what the Phaser layer needs, and the commands it takes (wake, test KO).
   const onCombatKo = useCallback(() => setKoRegion(combatRegion), [combatRegion]);
   const combat: MapCombatState | null = useMemo(() => (combatOn && combatTeam.length ? {
-    config: combatConfig, canWalk, onHud: setCombatHud, onKnockedOut: onCombatKo, wake: wakeN, testKo: testKoN, special: specialN,
-  } : null), [combatOn, combatTeam.length, combatConfig, canWalk, onCombatKo, wakeN, testKoN, specialN]);
+    config: combatConfig, canWalk, onHud: setCombatHud, onKnockedOut: onCombatKo, wake: wakeN, rewrite: rewriteN, testKo: testKoN,
+    special: specialN, onPop,
+  } : null), [combatOn, combatTeam.length, combatConfig, canWalk, onCombatKo, wakeN, rewriteN, testKoN, specialN, onPop]);
   const walkToExit = useCallback((g: (typeof exitGroups)[number]) => {
     const goals = g.tiles.filter(t => canWalk(t.x, t.y));
     contMove.walkTo(goals, () => {
@@ -1761,6 +1825,10 @@ export default function TrainingMap({
           knockedOut={knockedOut}
           onWake={wakeUp}
           onTestKnockOut={() => setTestKoN(n => n + 1)}
+          ink={ink}
+          inkNote={inkNote}
+          scrolls={rewriteScrolls}
+          onRewrite={rewriteUp}
         />
       )}
       {sceneBackground && <MapCanvas
@@ -2008,6 +2076,7 @@ export default function TrainingMap({
       gradingUserId={gradingUserId}
       onAnswered={answered => onQuestionsAnswered?.(answered)}
       potBusy={hideout.pots.some(p => p.station === craftStation)}
+      onInkPoured={giveInkExp}
       onCrafted={res => {
         if (res.status === 'cooking' && res.readyAt) {
           const food = res.recipe ? recipeById(res.recipe) : null;

@@ -4,7 +4,7 @@
 // to make it the leader wisp that fights), the attack on/off switch (off saves MP) and the
 // "too tired" pop-up after a knock-out. The fights themselves run in lib/phaserMap/blots.ts.
 // Hard-edged, flat pixel frames to match the sprites (Rowil: the smooth GUI didn't fit).
-import { useContext, useEffect, useState, type ReactNode } from 'react';
+import { useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { MapHudContext } from '@/components/MapStage';
 import { MonsterImage } from '@/components/battle/shared';
@@ -13,6 +13,7 @@ import { ELEMENT_COLOR } from '@/lib/regions';
 import { SPECIAL_MP, SPECIAL_CD, SPECIAL_NAME, SPECIAL_TIP } from '@/lib/mapCombat';
 import type { CombatHud as HudState } from '@/lib/phaserMap/blots';
 import type { MonsterDef, Element } from '@/lib/monsterConfig';
+import { INK_PER_JAR, REWRITE_COST } from '@/lib/mapInk';
 
 export interface CombatTeamFace {
   id: string;
@@ -47,6 +48,25 @@ function Bar({ value, max, fill, back, label }: { value: number; max: number; fi
 // A little pixel sword, drawn square by square (12 x 12).
 const SWORD = ['..........WW', '.........WLW', '........WLW.', '.......WLW..', '......WLW...', '..G..WLW....', '..GG.LW.....', '...GGW......', '...BGG......', '..BB..GG....', '.BB.........', 'BB..........'];
 const SWORD_COL: Record<string, string> = { W: '#e8eef6', L: '#9aa8bc', G: '#e0a030', B: '#7a4a20' };
+// A little pixel ink jar (10 x 12): glass, cork, and ink up to `fill` (0-1).
+const JAR = ['...CCCC...', '...CCCC...', '..GGGGGG..', '...G..G...', '..G....G..', '.G......G.', '.G......G.', '.G......G.', '.G......G.', '.G......G.', '..G....G..', '...GGGG...'];
+export function InkJarIcon({ fill, size = 22, glow = false }: { fill: number; size?: number; glow?: boolean }) {
+  const inside = [5, 6, 7, 8, 9, 10];
+  const top = 11 - Math.round(Math.max(0, Math.min(1, fill)) * inside.length);
+  return (
+    <svg viewBox="0 0 10 12" width={size} height={size * 1.2} shapeRendering="crispEdges" aria-hidden style={glow ? { filter: 'drop-shadow(0 0 3px #b48cff)' } : undefined}>
+      {JAR.flatMap((row, y) => [...row].map((ch, x) => {
+        if (ch === 'C') return <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill="#a87a48" />;
+        if (ch === 'G') return <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill="#cfe4ee" />;
+        const wide = y >= 4 && y <= 10 && x > (y === 4 || y === 10 ? 2 : 1) && x < (y === 4 || y === 10 ? 7 : 8);
+        if (wide && y > top) return <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill={y === top + 1 ? '#8a5ae0' : '#4a2a8a'} />;
+        if (wide) return <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} fill="rgba(160,200,220,.18)" />;
+        return null;
+      }))}
+    </svg>
+  );
+}
+
 function SwordIcon({ off }: { off: boolean }) {
   return (
     <svg viewBox="0 0 12 12" width={24} height={24} shapeRendering="crispEdges" style={off ? { filter: 'grayscale(1) brightness(.6)' } : undefined} aria-hidden>
@@ -72,6 +92,7 @@ function PixelButton({ onClick, children, title, className = '', style }: { onCl
 
 export default function CombatHud({
   hud, team, leader, onPickLeader, swapAt, attacksOn, onToggleAttacks, onSpecial, knockedOut, onWake, onTestKnockOut,
+  ink, inkNote, scrolls, onRewrite,
 }: {
   hud: HudState | null;
   team: CombatTeamFace[];
@@ -87,6 +108,12 @@ export default function CombatHud({
   onWake: () => void;
   /** Preview builds: fall down on purpose, to check the knock-out. */
   onTestKnockOut?: () => void;
+  /** Ink in the map jar (0-30), and a short note under it ("Bag full!"). */
+  ink: number;
+  inkNote?: string | null;
+  /** Rewrite Scrolls in the bag (null while it loads), and using one on the knock-out pop-up. */
+  scrolls: number | null;
+  onRewrite: () => void;
 }) {
   const hudBottom = useContext(MapHudContext);
 
@@ -125,6 +152,14 @@ export default function CombatHud({
           data-testid="combat-bars">
           <Bar label="HP" value={hud.hp} max={hud.maxHp} fill={lowHp ? '#e0442e' : '#5ec04a'} back="#3a1712" />
           <Bar label="MP" value={hud.mp} max={hud.maxMp} fill="#4a9ae8" back="#121f3a" />
+          <div className="flex items-center gap-1.5" data-testid="combat-ink" title="Pop Blots to fill your ink jar. A full jar goes in your bag.">
+            <span className="w-6 flex justify-center"><InkJarIcon fill={ink / INK_PER_JAR} size={12} glow={ink >= INK_PER_JAR} /></span>
+            <div className="relative h-2 w-28 sm:w-36" style={{ background: '#1e1230', boxShadow: `0 0 0 2px ${FRAME}` }}>
+              <div className="absolute inset-y-0 left-0 transition-[width] duration-300" style={{ width: `${(ink / INK_PER_JAR) * 100}%`, background: '#8a5ae0' }} />
+            </div>
+            <span className="text-[10px] font-bold text-[#e2d4ff] tabular-nums w-14">{Math.floor(ink)}/{INK_PER_JAR}</span>
+          </div>
+          {inkNote && <span className="text-[10px] font-bold text-[#e2d4ff]">{inkNote}</span>}
           {hud.sleeping && <span className="text-[10px] font-bold text-[#bcd4ff]">Your leader is sleepy. Zzz…</span>}
         </div>
       )}
@@ -188,25 +223,29 @@ export default function CombatHud({
       {/* Low HP: a red glow round the screen edge. */}
       {lowHp && <div className="fixed inset-0 z-[79] pointer-events-none" style={{ boxShadow: 'inset 0 0 60px 10px rgba(224,48,32,.45)' }} />}
 
-      {knockedOut && <KnockOutPopup onWake={onWake} />}
+      {knockedOut && <KnockOutPopup onWake={onWake} scrolls={scrolls} onRewrite={onRewrite} ink={ink} />}
     </>,
     document.body,
   );
 }
 
-// "Too tired!": wake up in Inkwell Town, picked by itself after 20 seconds.
-function KnockOutPopup({ onWake }: { onWake: () => void }) {
+// "Too tired!": wake up in Inkwell Town (free, picked by itself after 20 seconds; the map jar's
+// ink spills) or use a Rewrite Scroll to get up right here with the ink kept.
+function KnockOutPopup({ onWake, scrolls, onRewrite, ink }: { onWake: () => void; scrolls: number | null; onRewrite: () => void; ink: number }) {
   const [left, setLeft] = useState(KO_AUTO_S);
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
   useEffect(() => {
     const started = Date.now();
     let done = false;
     const id = window.setInterval(() => {
       const l = Math.max(0, KO_AUTO_S - Math.floor((Date.now() - started) / 1000));
       setLeft(l);
-      if (l <= 0 && !done) { done = true; window.clearInterval(id); onWake(); }
+      if (l <= 0 && !done && !busyRef.current) { done = true; window.clearInterval(id); onWake(); }
     }, 250);
     return () => window.clearInterval(id);
   }, [onWake]);
+  const have = scrolls ?? 0;
   return (
     <GamePopup
       title="Too tired!"
@@ -214,12 +253,28 @@ function KnockOutPopup({ onWake }: { onWake: () => void }) {
       onClose={onWake}
       testId="combat-ko"
       footer={
-        <button type="button" onClick={onWake} className="w-full py-2.5 font-bold text-[#0d2a10]" style={{ background: '#5ec04a', boxShadow: `0 0 0 2px ${FRAME}, inset 0 -3px 0 rgba(0,0,0,.25)` }}>
-          Wake up in Inkwell Town ({left})
-        </button>
+        <div className="flex flex-col gap-2.5">
+          <button type="button" disabled={have < 1 || busy}
+            onClick={() => { busyRef.current = true; setBusy(true); onRewrite(); }}
+            className="w-full py-2.5 font-bold flex items-center justify-center gap-2 disabled:opacity-60"
+            style={{ background: have > 0 ? '#e8c45a' : '#b8a890', color: '#2a1505', boxShadow: `0 0 0 2px ${FRAME}, inset 0 -3px 0 rgba(0,0,0,.25)` }}
+            data-testid="combat-rewrite">
+            <img src="/items/rewrite_scroll.png" alt="" className="w-6 h-6" style={{ imageRendering: 'pixelated' }} />
+            {have > 0 ? `Use a Rewrite Scroll (you have ${have})` : 'No Rewrite Scrolls'}
+          </button>
+          <button type="button" onClick={onWake} className="w-full py-2.5 font-bold text-[#0d2a10]" style={{ background: '#5ec04a', boxShadow: `0 0 0 2px ${FRAME}, inset 0 -3px 0 rgba(0,0,0,.25)` }}>
+            Wake up in Inkwell Town ({left})
+          </button>
+        </div>
       }
     >
-      <p className="text-sm text-[#3a2a18]">You fell down! Rest up in Inkwell Town and come back stronger. You keep everything you found.</p>
+      <p className="text-sm text-[#3a2a18]">
+        A Rewrite Scroll gets you up right here with full HP.
+        {have < 1 && <> Buy one in the Shop for {REWRITE_COST} gold.</>}
+      </p>
+      <p className="text-sm text-[#3a2a18] mt-1.5">
+        Waking in Inkwell Town is free{ink > 0 ? ', but your ink jar spills' : ''}. You keep everything in your bag.
+      </p>
     </GamePopup>
   );
 }

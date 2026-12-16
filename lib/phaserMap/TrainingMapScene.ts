@@ -166,7 +166,11 @@ export interface MapCombatState {
   onHud: (s: CombatHud) => void;
   onKnockedOut: () => void;
   wake: number;
+  /** Counts up: each new number gets the kid up where they fell (a Rewrite Scroll). */
+  rewrite: number;
   testKo: number;
+  /** A Blot popped: ink for the map jar. */
+  onPop: (ink: number) => void;
   /** Counts up: each new number casts the leader's special. */
   special: number;
 }
@@ -476,7 +480,7 @@ export default class TrainingMapScene extends Phaser.Scene {
   // Map combat (blots.ts), and the knock-out fall it plays on the kid.
   private blots: BlotLayer | null = null;
   private blotsKey = '';
-  private blotsCalls = { wake: 0, testKo: 0, special: 0 };
+  private blotsCalls = { wake: 0, rewrite: 0, testKo: 0, special: 0 };
   private actTimer: Phaser.Time.TimerEvent | null = null;
   private combatState: MapCombatState | null = null;
   private fallTimer: Phaser.Time.TimerEvent | null = null;
@@ -1147,12 +1151,14 @@ export default class TrainingMapScene extends Phaser.Scene {
         kidHurt: () => this.flashKidHurt(),
         kidAct: el => this.playSpecialAct(el),
         shake: amp => this.cameras.main.shake(160, amp * 0.0025),
+        onPop: ink => this.combatState?.onPop(ink),
       });
-      this.blotsCalls = { wake: c.wake, testKo: c.testKo, special: c.special };
+      this.blotsCalls = { wake: c.wake, rewrite: c.rewrite, testKo: c.testKo, special: c.special };
     }
     const key = JSON.stringify(c.config);
     if (key !== this.blotsKey) { this.blotsKey = key; this.blots.setConfig(c.config); }
     if (c.wake !== this.blotsCalls.wake) { this.blotsCalls.wake = c.wake; this.wakeFromKnockOut(); }
+    if (c.rewrite !== this.blotsCalls.rewrite) { this.blotsCalls.rewrite = c.rewrite; this.wakeFromKnockOut(true); }
     if (c.testKo !== this.blotsCalls.testKo) { this.blotsCalls.testKo = c.testKo; this.actTimer?.remove(); this.actTimer = null; this.blots.knockOut(); }
     if (c.special !== this.blotsCalls.special) { this.blotsCalls.special = c.special; this.blots.castSpecial(); }
   }
@@ -1188,13 +1194,13 @@ export default class TrainingMapScene extends Phaser.Scene {
     });
   }
 
-  /** Map combat: back on their feet (Inkwell Town), with full HP. */
-  private wakeFromKnockOut() {
+  /** Map combat: back on their feet with full HP (Inkwell Town, or in place with a Rewrite Scroll). */
+  private wakeFromKnockOut(inPlace = false) {
     this.fallTimer?.remove();
     this.fallTimer = null;
     this.knockedDown = false;
     this.heroAct(null);
-    this.blots?.wake();
+    this.blots?.wake(inPlace);
   }
 
   /** Map combat: a short red flash on the kid when a Blot hits them. */
