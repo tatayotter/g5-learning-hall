@@ -177,8 +177,8 @@ function HudName({ children, size }: { children: string; size: number }) {
 function HudChip({ icon, iconSrc, value, ring, text, small, testId }: { icon?: string; iconSrc?: string; value: string; ring: string; text: string; small: boolean; testId?: string }) {
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-full font-bold leading-none shrink-0 bg-[#0a0807]/60 ${small ? 'text-xs px-1.5 py-1' : 'text-sm px-2 py-1'}`}
-      style={{ boxShadow: `inset 0 0 0 1px ${ring}` }}
+      className={`inline-flex items-center gap-1 font-bold leading-none shrink-0 bg-[#2b1a10]/80 ${small ? 'text-xs px-1.5 py-1' : 'text-sm px-2 py-1'}`}
+      style={{ border: 'var(--px, 2px) solid #3e1f1d', boxShadow: `inset 0 0 0 1px ${ring}` }}
       data-testid={testId}
     >
       {iconSrc
@@ -274,8 +274,9 @@ export function TopHud({ isDesktop, isLandscape, playerName, playerGrade, player
       ${isDesktop ? 'px-8 pt-1.5 pb-2' : 'px-4 pt-1 pb-1.5'}`}
       style={{
         left,
-        boxShadow: '0 2px 8px -1px rgba(0,0,0,0.5)',
-        backgroundImage: `linear-gradient(rgba(10,8,7,0.55), rgba(10,8,7,0.55)), ${woodTextureStyle.backgroundImage}`,
+        boxShadow: 'inset 0 calc(var(--px, 2px) * -1) 0 #8e6a3a, 0 2px 8px -1px rgba(0,0,0,0.5)',
+        borderBottom: 'var(--px, 2px) solid #3e1f1d',
+        backgroundImage: `linear-gradient(rgba(10,8,7,0.3), rgba(10,8,7,0.3)), ${woodTextureStyle.backgroundImage}`,
       }}>
       {leading && <div className="pointer-events-auto shrink-0 -my-1">{leading}</div>}
       <HudName size={isDesktop ? 16 : 13}>{playerName}</HudName>
@@ -323,7 +324,7 @@ export function TopHud({ isDesktop, isLandscape, playerName, playerGrade, player
           transition={{ type: 'spring', stiffness: 380, damping: 22 }}
           data-testid="level-up-banner"
         >
-          <div className="relative flex items-center gap-3 rounded-2xl border-2 border-[#4a2f18] px-5 py-2.5" style={{ ...woodTextureStyle, boxShadow: '0 0 0 3px #d4a017, 0 8px 24px rgba(0,0,0,.5)' }}>
+          <div className="relative flex items-center gap-3 rounded-2xl border-2 border-[#4a2f18] px-5 py-2.5" style={{ ...woodTextureStyle, boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, 0 8px 24px rgba(0,0,0,.5)' }}>
             <Nail className="top-1.5 left-1.5" />
             <Nail className="top-1.5 right-1.5" />
             <div className="text-center" style={{ fontFamily: questButtonFontFamily, letterSpacing: questButtonLetterSpacing }}>
@@ -366,7 +367,7 @@ export function LogoutConfirmDialog({ open, online, saveStatus, onCancel, onLogo
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.95, opacity: 0 }}
             className="relative border-2 border-[#4a2f18] rounded-2xl p-6 w-full max-w-xs text-center"
-            style={{ boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, ...woodTextureStyle }}
+            style={{ boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, ...woodTextureStyle }}
           >
             <Nail className="top-2 left-2" />
             <Nail className="top-2 right-2" />
@@ -489,7 +490,7 @@ export default function SidebarRail({
               transition={{ duration: 0.3, ease: [0.32, 0.72, 0, 1] }}
               style={{
                 ...(isLandscape ? { position: 'absolute', top: 0, left: 0, bottom: 0, width: '24rem' } : {}),
-                boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`,
+                boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`,
               }}
               className={`relative bg-white border-2 border-[#4a2f18]
                 ${isLandscape

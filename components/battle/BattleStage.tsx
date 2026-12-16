@@ -463,7 +463,7 @@ export default function BattleStage({
       <div
         ref={actionPanelRef}
         className={`bstage-action-panel border-2 border-[#4a2f18] rounded-xl p-[9px] ${banner ? 'bstage-fade-out' : 'bstage-fade-in'}`}
-        style={{ boxShadow: '0 0 0 3px #d4a017, 0 2px 0 1px rgba(0,0,0,0.75)', ...woodTextureStyle }}
+        style={{ boxShadow: '0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, 0 2px 0 1px rgba(0,0,0,0.75)', ...woodTextureStyle }}
       >
         <Nail className="top-[3px] left-[3px]" />
         <Nail className="top-[3px] right-[3px]" />

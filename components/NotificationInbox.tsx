@@ -59,7 +59,7 @@ export default function NotificationInbox({
             className="absolute right-0 top-10 z-50 w-80 max-w-[calc(100vw-2rem)] max-h-96 flex flex-col
                        bg-white border-2 border-[#4a2f18] rounded-2xl battle-panel-in"
             // Pin the body font — the HUD this sits in uses the display face.
-            style={{ boxShadow: `0 0 0 3px #d4a017, ${questButtonDropShadow}`, fontFamily: 'var(--font-inter), sans-serif', textTransform: 'none', letterSpacing: 'normal' }}
+            style={{ boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d, ${questButtonDropShadow}`, fontFamily: 'var(--font-inter), sans-serif', textTransform: 'none', letterSpacing: 'normal' }}
           >
             <Nail className="top-2 left-2" />
             <Nail className="top-2 right-2" />

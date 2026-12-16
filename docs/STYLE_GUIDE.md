@@ -6,6 +6,29 @@ most recently on the Topic Mastery Gauntlet (2026-08-28), which copied `BossFigh
 theme instead of the parchment palette everything around it already uses. Don't let it happen a
 third time: check this file first, not habit or an old component you happened to copy from.
 
+## Pixel RPG skin (2026-12-16) — read this first
+
+The whole player game now wears a pixel RPG UI kit ("Free Basic Pixel Art UI for RPG", Free Game
+Assets / CraftPix, credited in Me -> Stylist -> Art credits). **Fonts did not change** (Bungee for
+titles and buttons, Inter for body); only frames, fills and panel corners did.
+
+- Pieces live in `public/ui/pixel/`, cut by `scripts/build-pixel-ui.py <kit PNG folder>` and saved
+  at 6x. `app/pixel-ui.css` draws them with `border-image`; one kit pixel = `var(--px)` CSS px
+  (2 on phones, 3 from 1024 px up). Size pixel details (outlines, rivets, press offsets) in `--px`.
+- Building blocks for new screens: `.px-panel` (wood + parchment window), `.px-head` (green title
+  bar), `.px-card` (framed parchment tile), `.px-card-dark` (wood tile), `.px-close` (the kit's X).
+- **Buttons keep the game's own look** (Rowil, 2026-12-16: "the old game buttons look better"):
+  `GameButton variant="quest"` and the coloured Tailwind buttons are unchanged. `.px-btn` exists
+  but isn't used. `GamePopup` = `.px-panel` + `.px-head` + `.px-close`. `.qopt` answers and `.ccard` curio cards use `.px-card`.
+  `woodTextureStyle` is the kit's flat plank wood and `Nail` a square rivet.
+- `body.px-skin` (set by `Dashboard`) turns on a sweep for older screens: parchment cards with the
+  tokens below get the pixel card frame, and `rounded-*` corners on panels shrink to one kit pixel
+  (`rounded-full` and buttons keep their shape). Add `px-keep` to any element that must keep its old look. Admin and
+  blog pages don't mount `Dashboard`, so they're untouched.
+- Wood panels that used the old round gold ring now use a square pixel outline
+  (`0 0 0 var(--px) #8e6a3a, 0 0 0 calc(var(--px)*2) #3e1f1d`).
+- The colour tokens below still hold for text, fills and feedback states.
+
 ## The shell defaults to light now, and "white" means true white (2026-08-28)
 
 Two related changes landed together:

@@ -110,29 +110,25 @@ export { questTextShadowStyle, questTextStyle };
 // one of: '' (idle/default), 'selected' (picked, not yet resolved),
 // 'correct', 'wrong', 'dim' (shown-but-not-picked once resolved).
 export const QUIZ_OPTION_STYLES = `
-  .qopt { display:flex; align-items:center; gap:12px; width:100%; text-align:left; padding:10px 14px;
-    font-weight:700; font-size:15px; color:#2a1505; border-radius:14px; border:2px solid #8b5e2a;
-    background:linear-gradient(180deg,#fff8e6 0%,#f0ddb8 100%); box-shadow:0 4px 0 #8b5e2a, 0 6px 8px rgba(42,21,5,.25);
-    transition:transform .1s, box-shadow .1s, background .15s; cursor:pointer; position:relative; }
-  .qopt:not(:disabled):hover { transform:translateY(-2px); box-shadow:0 6px 0 #8b5e2a, 0 9px 12px rgba(42,21,5,.3);
-    background:linear-gradient(180deg,#fffdf2 0%,#f7e6c2 100%); }
-  .qopt:not(:disabled):active { transform:translateY(3px); box-shadow:0 1px 0 #8b5e2a; }
-  .qopt-badge { flex:none; width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center;
-    font-weight:900; font-size:14px; color:#fff; background:radial-gradient(circle at 30% 25%,#e8a13a,#b5651a);
-    border:2px solid #7a4a0f; box-shadow:inset 0 -2px 0 rgba(0,0,0,.25); text-shadow:0 1px 1px rgba(0,0,0,.4); }
+  .qopt { display:flex; align-items:center; gap:12px; width:100%; text-align:left; padding:9px 12px;
+    font-weight:700; font-size:15px; color:#2a1505; border-radius:0; border-style:solid; border-width:calc(var(--px,2px)*2);
+    border-image:url('/ui/pixel/card-thin.png') 12 fill / calc(var(--px,2px)*2) / 0 stretch; background:transparent;
+    box-shadow:0 var(--px,2px) 0 #b89566; transition:transform .1s, filter .15s; cursor:pointer; position:relative; }
+  .qopt:not(:disabled):hover { transform:translateY(calc(var(--px,2px) * -1)); filter:brightness(1.05); }
+  .qopt:not(:disabled):active { transform:translateY(var(--px,2px)); }
+  .qopt-badge { flex:none; width:32px; height:32px; display:flex; align-items:center; justify-content:center;
+    font-weight:900; font-size:14px; color:#fff; background:#c9781a; border:var(--px,2px) solid #3e1f1d;
+    box-shadow:inset 0 calc(var(--px,2px) * -2) 0 rgba(0,0,0,.25), inset 0 var(--px,2px) 0 rgba(255,255,255,.35); text-shadow:0 1px 0 rgba(0,0,0,.5); }
   .qopt-text { flex:1; min-width:0; }
   .qopt-mark { flex:none; font-size:20px; font-weight:900; }
-  .qopt-selected { border-color:#c9781a; background:linear-gradient(180deg,#ffe9a8 0%,#f5c95c 100%);
-    box-shadow:0 4px 0 #c9781a, 0 0 0 3px rgba(245,201,92,.6), 0 6px 12px rgba(201,120,26,.4); transform:translateY(-1px); }
-  .qopt-correct { border-color:#15803d; background:linear-gradient(180deg,#dcfce7 0%,#86efac 100%);
-    box-shadow:0 4px 0 #15803d, 0 0 14px rgba(34,197,94,.6); animation:qopt-pop .35s ease-out; }
-  .qopt-correct .qopt-badge { background:radial-gradient(circle at 30% 25%,#4ade80,#15803d); border-color:#14532d; }
+  .qopt-selected { border-image-slice:12; background:#f5c95c; box-shadow:0 0 0 var(--px,2px) #c9781a; transform:translateY(calc(var(--px,2px) * -1)); }
+  .qopt-correct { border-image-slice:12; background:#86efac; box-shadow:0 0 0 var(--px,2px) #15803d; animation:qopt-pop .35s ease-out; }
+  .qopt-correct .qopt-badge { background:#22a04b; border-color:#14532d; }
   .qopt-correct .qopt-mark { color:#15803d; }
-  .qopt-wrong { border-color:#b91c1c; background:linear-gradient(180deg,#fee2e2 0%,#fca5a5 100%);
-    box-shadow:0 4px 0 #b91c1c; animation:qopt-shake .35s ease-in-out; }
-  .qopt-wrong .qopt-badge { background:radial-gradient(circle at 30% 25%,#f87171,#b91c1c); border-color:#7f1d1d; }
+  .qopt-wrong { border-image-slice:12; background:#fca5a5; box-shadow:0 0 0 var(--px,2px) #b91c1c; animation:qopt-shake .35s ease-in-out; }
+  .qopt-wrong .qopt-badge { background:#c8322b; border-color:#7f1d1d; }
   .qopt-wrong .qopt-mark { color:#b91c1c; }
-  .qopt-dim { opacity:.55; box-shadow:0 2px 0 #8b5e2a; cursor:default; }
+  .qopt-dim { opacity:.55; cursor:default; }
   @keyframes qopt-pop { 0%{transform:scale(1)} 50%{transform:scale(1.04)} 100%{transform:scale(1)} }
   @keyframes qopt-shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)} }
 `;
@@ -148,19 +144,17 @@ export const QUIZ_OPTION_STYLES = `
 // `ccard-tag` (a pill flag pinned to the top edge, e.g. "Active") and/or a
 // `ccard-check` (a green checkmark badge, top-right) for the selected state.
 export const CURIO_CARD_STYLES = `
-  .ccard { position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; padding:22px 10px 12px; cursor:pointer;
-    border-radius:16px; border:2px solid #8b5e2a; background:linear-gradient(180deg,#fffdf7 0%,#fbf3df 100%);
-    box-shadow:0 4px 0 #8b5e2a, 0 8px 12px rgba(42,21,5,.22); transition:transform .1s, box-shadow .1s; }
-  .ccard::before { content:''; position:absolute; inset:4px; border:1px dashed #c9a87a; border-radius:11px; pointer-events:none; }
-  .ccard:hover { transform:translateY(-2px); box-shadow:0 6px 0 #8b5e2a, 0 11px 14px rgba(42,21,5,.28); }
-  .ccard:active { transform:translateY(3px); box-shadow:0 1px 0 #8b5e2a; }
-  .ccard-lv { font-size:12px; font-weight:800; color:#6b4820; background:#f0ddb8; border:1px solid #c9a87a; border-radius:999px; padding:1px 10px; }
-  .ccard-selected { border-color:#c9781a; background:linear-gradient(180deg,#ffe9a8 0%,#f5c95c 100%);
-    box-shadow:0 4px 0 #c9781a, 0 0 0 3px rgba(245,201,92,.6), 0 8px 14px rgba(201,120,26,.4); transform:translateY(-1px); }
+  .ccard { position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; padding:16px 6px 8px; cursor:pointer;
+    border-radius:0; border-style:solid; border-width:calc(var(--px,2px)*4); background:transparent;
+    border-image:url('/ui/pixel/card.png') 30 fill / calc(var(--px,2px)*5) / 0 stretch; transition:transform .1s, filter .15s; }
+  .ccard:hover { transform:translateY(calc(var(--px,2px) * -1)); filter:brightness(1.05); }
+  .ccard:active { transform:translateY(var(--px,2px)); }
+  .ccard-lv { font-size:12px; font-weight:800; color:#fbf5bd; background:#825c2f; border:var(--px,2px) solid #3e1f1d; padding:0 8px; }
+  .ccard-selected { border-image-slice:30; background:#f5c95c; box-shadow:0 0 0 var(--px,2px) #c9781a; transform:translateY(calc(var(--px,2px) * -1)); }
   .ccard-tag { position:absolute; top:-10px; left:50%; transform:translateX(-50%); z-index:2; overflow:hidden; white-space:nowrap;
     background:#f5c542; border:0.0476em solid #000; border-radius:0.508em; padding:.25em .7em; }
-  .ccard-check { position:absolute; top:6px; right:8px; width:22px; height:22px; border-radius:50%; background:#22c55e; color:#fff;
-    border:2px solid #14532d; font-size:12px; font-weight:900; display:flex; align-items:center; justify-content:center; z-index:2; }
+  .ccard-check { position:absolute; top:4px; right:4px; width:22px; height:22px; background:#22a04b; color:#fff;
+    border:var(--px,2px) solid #14532d; font-size:12px; font-weight:900; display:flex; align-items:center; justify-content:center; z-index:2; }
 `;
 
 export default function GameButton({ children, className, variant = 'plain', color, icon, sub, style, disabled, ...props }: GameButtonProps) {

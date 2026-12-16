@@ -93,11 +93,15 @@ export function CurioEventFrame({ title, titleColor, ringColor = '#d4a017', zCla
       <style>{CURIO_EVENT_CSS}</style>
       <div className={`fixed inset-0 bg-black/85 ${zClass} flex items-center justify-center p-4 select-none overflow-y-auto`} onClick={onBackdropClick}>
         <div
-          className="relative border-2 border-[#4a2f18] rounded-2xl p-5 sm:p-7 max-w-md w-full text-center battle-panel-in my-auto"
-          style={{ boxShadow: `0 0 0 3px ${ringColor}, ${questButtonDropShadow}`, ...woodTextureStyle }}
+          className="relative border-2 border-[#3e1f1d] p-5 sm:p-7 max-w-md w-full text-center battle-panel-in my-auto"
+          style={{
+            // Pixel RPG skin: light-wood line + dark edge, plus the event's own colour as an outer pixel ring.
+            boxShadow: `0 0 0 var(--px, 2px) #8e6a3a, 0 0 0 calc(var(--px, 2px) * 2) #3e1f1d${ringColor === '#d4a017' ? '' : `, 0 0 0 calc(var(--px, 2px) * 4) ${ringColor}`}, ${questButtonDropShadow}`,
+            ...woodTextureStyle,
+          }}
           onClick={e => e.stopPropagation()}
         >
-          {/* Same wood-plank + gold trim + corner-nail frame as the battle
+          {/* Same pixel plank wood + square rivets as the battle
               screen's MonsterHpPanel/PostBattleSummary. */}
           <Nail className="top-2 left-2" />
           <Nail className="top-2 right-2" />

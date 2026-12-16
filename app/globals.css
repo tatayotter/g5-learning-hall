@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./pixel-ui.css";
 
 /* offline-shell/ builds this exact file via a relative import
    ("../../app/globals.css") from its own separate Next.js project (its own
@@ -1806,11 +1807,14 @@ body.new-nav .map-home-panel {
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: 1rem;
-  background: #ffffff;
   color: #2a1505;
-  border: 3px solid #8b5e2a;
-  border-radius: 18px;
-  box-shadow: 0 10px 30px rgba(26, 13, 5, 0.45);
+  /* Pixel RPG skin: the kit's wood + parchment window (app/pixel-ui.css .px-panel). */
+  border-style: solid;
+  border-width: calc(var(--px) * 4);
+  border-image: url('/ui/pixel/panel.png') 24 fill / calc(var(--px) * 4) / 0 round;
+  background: transparent;
+  border-radius: 0;
+  filter: drop-shadow(0 10px 24px rgba(26, 13, 5, 0.45));
 }
 @media (min-width: 1024px) {
   body.new-nav .map-home-panel { top: 5rem; padding: 1.5rem 2rem; }
@@ -1818,8 +1822,11 @@ body.new-nav .map-home-panel {
 body.new-nav.new-nav-hidden .map-home-panel {
   inset: 0;
   border: 0;
+  border-image: none;
+  background: #e5d6a1;
   border-radius: 0;
   box-shadow: none;
+  filter: none;
 }
 body.map-panel-open .arena-fab,
 body.map-panel-open .map-joystick-wrap,
@@ -1859,10 +1866,6 @@ body.new-nav-calm .arena-fab { display: none; }
    and the wood header (BaylanQuestHeader.tsx) pinned to the top while the page scrolls. */
 body.new-nav .map-home-panel.game-panel {
   padding: 0 0.75rem 1rem;
-  background: #f0ddb8;
-  border: 2px solid #4a2f18;
-  border-radius: 20px;
-  box-shadow: 0 0 0 3px #d4a017, 0 10px 30px rgba(26, 13, 5, 0.45);
 }
 body.new-nav .map-home-panel.game-panel .map-panel-head {
   position: sticky;
