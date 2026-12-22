@@ -20,7 +20,7 @@ import { useState, useEffect, useRef, useCallback, ReactNode, type CSSProperties
 import { MonsterDef, StatusEffect, type Element, ELEMENT_ICON_SRC, NORMAL_SKILL_ICON_SRC, STATUS_DEFINITIONS } from '@/lib/monsterConfig';
 import type { AttackClass } from '@/lib/attackClasses';
 import { AttackBanner } from '@/components/battle/shared';
-import BattleCanvas, { curioSpriteUrl } from '@/components/battle/BattleCanvas';
+import BattleCanvas, { curioSpriteUrl, type PowerRollSignal } from '@/components/battle/BattleCanvas';
 import BattleIntro from '@/components/battle/BattleIntro';
 import CoinToss, { type CoinTossState } from '@/components/battle/CoinToss';
 import { BATTLE_INTRO_MIN_MS, BATTLE_INTRO_MAX_MS } from '@/lib/battleIntro';
@@ -97,6 +97,9 @@ interface BattleStageProps {
   // start the fight on its own. onIntroDone fires as it lifts.
   // Speed-tie coin toss (lib/coinToss.ts), shown over the stage while set.
   coinToss?: CoinTossState | null;
+  // Pure Battle Power Roll (lib/battleMode.ts): a new key plays the dice over
+  // each side that rolled (see BattleStageScene.powerRoll).
+  powerRoll?: PowerRollSignal | null;
   intro?: boolean;
   // Stay inline (scaled to the container) even on a phone-width screen,
   // instead of taking over the whole screen. For the /dev/ui-gallery
@@ -250,7 +253,7 @@ function useAutoPortrait(): boolean {
 export default function BattleStage({
   leftName, rightName, leftMon, rightMon, leftTeam, rightTeam, roundBadge, log, banner, statusBanner, actionPanel, overlay,
   layout: layoutProp = 'auto',
-  intro = true, introMinMs = BATTLE_INTRO_MIN_MS, introAutoStartMs, onIntroDone, coinToss, inline = false,
+  intro = true, introMinMs = BATTLE_INTRO_MIN_MS, introAutoStartMs, onIntroDone, coinToss, powerRoll, inline = false,
 }: BattleStageProps) {
   const [logOpen, setLogOpen] = useState(false);
   // Red damage vignette when the player's curio takes a hit (on the stage's
@@ -407,6 +410,7 @@ export default function BattleStage({
           preloadUrls={curioUrls}
           onAssetsReady={() => setSceneLoaded(true)}
           onPlayerHurt={onPlayerHurt}
+          powerRoll={powerRoll}
         />
         {coinToss && <CoinToss toss={coinToss} />}
       </div>
